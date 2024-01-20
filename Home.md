@@ -9,7 +9,7 @@ I am building an AI drone. This is the wiki (a work in progress) that will
 
 The organization and structure of this wiki and the docs are my own. I learned how to build AI drones by doing Youtube examples. However, those videos were usually disorganized, missing critical details, and did not explain the big picture. This wiki does all that (or at least it will in the future).
 
-Why "Aux"? In October 2023 I started talking with Auxiliumua.org (an American NGO) about working an Auxilium on drone projects in Ukraine. One of their projects is to build drones that can search for and classify mines (in mine fields). The company, the project, and AI drones in general really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
+Why "Aux"? In October 2023 I started talking with Auxiliumua.org (an American NGO) about possibly working on Auxilium drone projects in Ukraine. The company, the project, and AI drones in general really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
   
 So I started to research and hack away. At first I did AI examples (openCV, TensorFlow, Pytorch, etc.). My notes (docs 7a/b, 8, 9) are available on my Google Drive @ [https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q). 
 
