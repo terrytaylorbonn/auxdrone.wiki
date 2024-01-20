@@ -1,0 +1,1 @@
+In response to AI output, the real CC Pymavlink Python program sends flight control commands (Mavlink) to the sim FC. The sim FC/copter response will be very similar to that of a real FC/copter (the objective is to test the Python program).  
