@@ -16,6 +16,6 @@ The solution: Simulate. Part A describes the following:
 ​
 - [3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC). Send flight commands from the real CC (Nano or PI4) to the sim copter (FC).
 
-- [4 Flight plan -> Sim FC](4-Flight-plan-Sim-FC). Use flight planning software (running on Ubuntu or Windows) to fly the sim copter (FC). And send flight commands from the real CC in response to AI output.
+- [4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC). Use flight planning software (running on Ubuntu or Windows) to fly the sim copter (FC). And send flight commands from the real CC in response to AI output.
 ​
 
