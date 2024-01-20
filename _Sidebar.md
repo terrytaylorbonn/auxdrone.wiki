@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Goals and progress](Goals-and-progress)
+
 [Sim concepts](Sim-concepts)
 
 **[PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))**
