@@ -1,2 +1,4 @@
-https://github.com/terrytaylorbonn/auxdrone/wiki
+[https://github.com/terrytaylorbonn/auxdrone/wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
 https://github.com/terrytaylorbonn/auxdrone/wiki/New-page
+
+[a relative link](other_file.md)
