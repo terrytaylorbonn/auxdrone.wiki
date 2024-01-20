@@ -1,16 +1,17 @@
-Welcome to the auxdrone wiki!
+This is the Auxdrone wiki (a work in progress) that will 
+- Provide an up-to-date overview of the AI drone building process 
+- Reference the .docx (MS Word) docs on my Gdrive (URL in footer below) that provide the detailed instructions (and notes) on how to build the drone with minimal experience
 
-This wiki (a work in progress) will describe from start to finish how to build an AI drone. The organization and structure are my own. The Gdrive .docx documents (links below) are working documents that have all the critical details you need to build a drone from scratch with minimal experience. This bare-bones site is an overview of those .docx files (which are exactl what you need if you really want to build a drone).
+"AI" drone means that the drone has a camera that performs object recognition in flight. The drone CC (companion computer) issues flight commands depending on the AI output.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c8c175c-5bfc-495b-93c9-91682d59ac39)
+The organization and structure of this wiki and the docs are my own. I learned how to do this with no (human) assistance mainly by doing Youtube examples. However, those videos were usually disorganized, missing critial details, and not explaining the big picture. This wiki does (will do in the future) all that.
 
-I began discussions with Auxiliumua.org (an American NGO) in October 2023 about working with Auxilium on drone projects in Ukraine (thus the name "Auxdrone"). One of their projects is to build drones that can search for and classify mines (in mine fields). This project, and AI drones in general, really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
+In October 2023 I began discussions with Auxiliumua.org (an American NGO) about working an Auxilium on drone projects in Ukraine (thus the name of this wiki "Auxdrone"). One of their projects is to build drones that can search for and classify mines (in mine fields). This project, and AI drones in general, really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
   
-So I started to do some research.  At first I did AI examples (openCV, TensorFlow, Pytorch, etc.). My notes (docs 7a/b, 8, 9) are available on my Google Drive at   
+So I started to research. At first I did AI examples (openCV, TensorFlow, Pytorch, etc.). My notes (docs 7a/b, 8, 9) are available on my Google Drive at   
 
     https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q
 ​
-I then started working on drone simulation. I had no previous drone experience, and I was working alone with only search engines, Youtube and StackOverflow as assistance. Detailed technical documentation is critical in such a situation. My main drone working files (.docx) are all located on my Gdrive (the chapters in this Gitbook correspond to documents on my Gdrive) at
-
-    https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm
+I then started working on drone simulation. I had no previous drone experience, and I was working alone with only search engines, Youtube and StackOverflow as assistance. Detailed technical documentation is critical in such a situation. This wiki is a user friendly overview of those documents.
+    
 
