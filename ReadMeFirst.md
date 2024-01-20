@@ -3,9 +3,8 @@ Welcome to the auxdrone wiki!
 This wiki (a work in progress) will describe from start to finish how to build an AI drone. The organization and structure are my own.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c8c175c-5bfc-495b-93c9-91682d59ac39)
-<figure><figcaption>A single track trail outside of Albuquerque, New Mexico.</figcaption></figure>
 
-Yolo AI (camera view) running in a drone simulator
+(above) Yolo AI (camera view) running in a drone simulator
 
 I began discussions with Auxiliumua.org (an American NGO) in October 2023 about working with Auxilium on drone projects in Ukraine. One of their projects is to build drones that can search for and classify mines (in mine fields). This project, and AI drones in general, really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
   
