@@ -2,4 +2,4 @@ Configure AI object recognition (OR) for CC (Nvidia Jetson Nano and camera).  Th
 
 Also use PI4 as the CC and different cameras. 
 
-The Gdrive (URL in footer below) has several document for this chapter (PI4 and Nano are documented separately.
+The Gdrive (URL in footer below) has several document for this chapter (PI4 and Nano are documented separately).
