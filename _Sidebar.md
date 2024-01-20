@@ -2,6 +2,8 @@
 
 [Goals and progress](Goals-and-progress)
 
+[Why-docx,-Gdrive,-Git-wik](Why-docx,-Gdrive,-Git-wik)
+
 **[PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))**
 
 [Sim concepts](Sim-concepts)
