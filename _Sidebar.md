@@ -1,8 +1,13 @@
 [Home](Home)
-
 [Sim concepts](Sim-concepts)
-
 [PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))
+[1 Sim all](1-Sim-all)
+[2 AI Nvidia / Sim FC](2-AI-Nvidia-Sim-FC)
+[3 AI commands / Sim FC](3-AI-commands-Sim-FC)
+[4 Flight plan / Sim FC](4-Flight-plan-Sim-FC)
+[PART B Real FC](PART-B-Real-FC)
+[5 Drone build](5-Drone-build)
+[6 AI commands / Real FC](6-AI-comands-Real-FC)
+[PART C Further study](PART-C-Further-study)
 
-[blob main](https://github.com/terrytaylorbonn/auxdrone/blob/main/ch-1-sitl.md)
 
