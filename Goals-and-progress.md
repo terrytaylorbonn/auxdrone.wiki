@@ -7,17 +7,26 @@ My goal is to simulate, build and fly an AI (object recognition) drone with the 
 
 The goal will be completed in [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC).
 
-Also using 
-- Ubuntu PC (for dev and simulation).
-- Win11 for some tasks
+I am also using 
+- Ubuntu 20.04 (for dev and simulation)
+- Win11
 
-## Status 24.0120 
+## Status (newest first) 
 
-- Completed [1 Sim all](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Sim-all)
+24.0120 I have an implementation of Part A that implements basic autonomous flight using 
+- Sim FC (SITL),
+- PI4, 
+- openCV Haarcascades, 
+- Logitech 920s camera
+
+Details
+
+- (next few days) Do [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) using Nvidia Jetson Nano and openCV. I almost had this running a week ago, but after upgrading Jetson version the camera drivers (for TensorFlow) did not work.   
 - 24.0119 Completed [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) with 
   - PI4 running openCV
   - Logi 920s camera
-- (next few days) Do [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) using Nvidia Jetson Nano and openCV. I almost had this running a week ago, but after upgrading Jetson version the camera drivers (for TensorFlow) did not work.   
+- 24.0111 Flight control with QGC and Mission Planner (ongoing tasks) [4-Flight-plan-Sim-FC](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Flight-plan-Sim-FC).
+- 23.1217 Completed [1 Sim all](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Sim-all)
 
 
 
