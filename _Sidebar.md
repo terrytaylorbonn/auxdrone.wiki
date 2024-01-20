@@ -16,7 +16,7 @@
 
 [3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC)
 
-[4 Flight plan -> Sim FC](4-Flight-plan-Sim-FC)
+[4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC)
 
 **[PART B Real FC](PART-B-Real-FC)**
 
