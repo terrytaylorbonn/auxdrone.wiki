@@ -1,0 +1,19 @@
+Welcome to the auxdrone wiki!
+
+This wiki (a work in progress) will describe from start to finish how to build an AI drone. The organization and structure are my own.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c8c175c-5bfc-495b-93c9-91682d59ac39)
+
+For now I am posting this info in a simple Github wiki (after running into bugs with the "new" Gitbook).
+
+I began discussions with Auxiliumua.org (an American NGO) in October 2023 about working with Auxilium on drone projects in Ukraine. One of their projects is to build drones that can search for and classify mines (in mine fields). This project, and AI drones in general, really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
+  
+So I started to do some research.  At first I did AI examples (openCV, TensorFlow, Pytorch, etc.). My notes (docs 7a/b, 8, 9) are available on my Google Drive at   
+
+    https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q
+​
+I then started working on drone simulation. I had no previous drone experience, and I was working alone with only search engines, Youtube and StackOverflow as assistance. Detailed technical documentation is critical in such a situation. My main drone working files (.docx) are all located on my Gdrive (the chapters in this Gitbook correspond to documents on my Gdrive) at
+
+    https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm
+
+The Gdrive .docx documents are working documents that have all the critical details you need to build a drone from scratch with minimal experience. This site focuses on concise, useful, and accurrate content (not fancy formatting). 
