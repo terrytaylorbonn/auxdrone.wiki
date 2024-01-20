@@ -22,7 +22,7 @@
 
 [5 Drone build](5-Drone-build)
 
-[6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC)
+[6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-&-real-FC)
 
 **[PART C Further study](PART-C-Further-study)**
 
