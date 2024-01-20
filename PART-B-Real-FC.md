@@ -1,1 +1,1 @@
-Real FC (with real copter, CC, camera, and world) with FIELD TESTS
+Build a real drone (with real CC, camera, and world), flight test, and test with flight planners.
