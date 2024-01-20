@@ -2,7 +2,7 @@
 
 [Goals and progress](Goals-and-progress)
 
-[Why docx, Gdrive, Git wiki](Why-docx,-Gdrive,-Git-wik)
+[Why docx, Gdrive, Git wiki](Why-docx,-Gdrive,-Git-wiki)
 
 **[PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))**
 
