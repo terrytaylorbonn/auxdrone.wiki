@@ -1,1 +1,1 @@
-PART C Further study xxxxxxxxxxxxxxxxxxxxxxx
+Topics to study after the basic goal (and autonomous flight drone) was achieved in parts A/B.
