@@ -1,12 +1,14 @@
 [Home](Home)
 
-[Goals and progress](Goals-and-progress)
+[Goal](Goal)
+
+[Drone build process](Drone-build-process)
 
 [Why docx, Gdrive, Git wiki](Why-docx,-Gdrive,-Git-wiki)
 
 **[PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))**
 
-   [Sim concepts](Sim-concepts)
+[Sim concepts](Sim-concepts)
 
 [1 Sim all](1-Sim-all)
 
