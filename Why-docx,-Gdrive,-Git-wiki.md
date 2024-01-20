@@ -1,11 +1,22 @@
-Why did I used docx, Gdrive, Git wiki?
+Why docx, Gdrive, Git wiki?
 
 ### .docx (MS Word docs)
 
-When I started on this project, I had idea where it was going. I started doing any Youtube examples I could find that worked. I was careful to document the key parts of the examples as best I could. The resulting docs are messy, but the important stuff is there. 
+I started on this project by doing any Youtube examples I could find that worked. I was careful to document the key parts of the examples as best I could. The resulting docs are messy, but the important stuff is there. 
 
-MS Word is simply the best tool for the job. It works, its reliable and has the required functionality. Trying to manage such docs on Gitbook or wiki would be impossible. I did have to use Libre Office on Linux, which was rather unpleasant (a very unpolished product). 
+MS Word is simply the best tool for such a job. Trying to manage such docs on Gitbook or wiki would be impossible. I did have to use Libre Office on Linux, which slowed down my progress significantly (a very unpolished product). 
 
 ### Google drive
+
+Git was designed to manage simple text files and to be able to backtrack to a known working version of code. .docx files are binary, so even the smallest change means the whole file changes. And there is no need to track all the versions. What you type in is not going to cause (usually) MS Word to crash and not work anymore. Its not code. Git is not the proper tool to use. Although I might eventually move the .docs files to Github after the content has stabilized. 
+
+Gdrive is simple and gets the job done. And its easy to access while on Windows, Ubuntu 20.04, Jetson Nano OS, or PI4. 
+
+### Git wiki
+
+I first started putting this wiki content on the "new" Gitbook. And Gitbook at some point stopped syncing to Github. I tried everything. There are other tools, but you end up spending a lot of time on installation, formatting and maintenance. 
+
+Git wiki is simple, reliable, and gets the job done. 
+
 
 
