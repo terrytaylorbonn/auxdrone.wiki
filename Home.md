@@ -9,7 +9,7 @@ This is the Auxdrone wiki (a work in progress) that will
 
 The organization and structure of this wiki and the docs are my own. I learned how to do this with no (human) assistance mainly by doing Youtube examples. However, those videos were usually disorganized, missing critial details, and not explaining the big picture. This wiki does (will do in the future) all that.
 
-In October 2023 I began discussions with Auxiliumua.org (an American NGO) about working an Auxilium on drone projects in Ukraine (thus the name of this wiki "Auxdrone"). One of their projects is to build drones that can search for and classify mines (in mine fields). This project, and AI drones in general, really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
+In October 2023 I started talking with Auxiliumua.org (an American NGO) about working an Auxilium on drone projects in Ukraine (thus the name of this wiki "Auxdrone"). One of their projects is to build drones that can search for and classify mines (in mine fields). This project, and AI drones in general, really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
   
 So I started to research. At first I did AI examples (openCV, TensorFlow, Pytorch, etc.). My notes (docs 7a/b, 8, 9) are available on my Google Drive at   
 
