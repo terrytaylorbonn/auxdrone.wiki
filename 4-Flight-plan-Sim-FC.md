@@ -1,1 +1,10 @@
 Use a ground control station (Mission Planner or QGroundControl) to run realistic **flight plans** on a *sim FC*. 
+
+QGroundControl
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4bf0e311-fa61-4189-a242-1cc5bdeef7ab)
+
+Mission Planner
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4efe1f2f-80b5-4eb2-a6a9-24cf9fb32d7b)
+
