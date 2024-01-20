@@ -1,22 +1,8 @@
-//heading
-//=======
+[Home](Home)
 
-sub-heading
------------
+[0 Sim concepts](Sim-concepts)
 
-
-# alt heading
-## alt subheading
-### 3rd level
-#### 4rd level
-##### 5rd level
-
-[readMeFirst](readmefirst)
-
-
-[Sim concepts](Sim-concepts)
-
-[PART-A:-Sim-FC-(SITL)](PART_A_Sim_FC_SITL)
+[PART A: Sim FC (SITL)](PART_A_Sim_FC_SITL)
 
 [blob main](https://github.com/terrytaylorbonn/auxdrone/blob/main/ch-1-sitl.md)
 
