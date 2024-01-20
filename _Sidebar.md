@@ -20,5 +20,8 @@
 
 [PART C Further study](PART-C-Further-study)
 
+[7 ROS](7-ROS)
+
+[8 AI algoritms](8-AI-algorithms)
 
 
