@@ -4,6 +4,7 @@ I started with an outdated 4-year-old Youtube demo series that was missing a few
 
 (outdated diagram)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21fb9010-31f0-45d9-997d-9d11bb6f57d5)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21fb9010-31f0-45d9-997d-9d11bb6f57d5)![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7ec81205-facd-4c9e-bee8-c7b21b79f2a5)
+
 
 
