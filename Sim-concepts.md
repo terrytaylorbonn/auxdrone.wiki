@@ -12,6 +12,4 @@ The diagram below (which needs to be updated) sums up the drone build process.
 - 5_autonomous highlights the Pymavlink (Python) program that runs on the CC and sends flight commands to the FC based on AI outputs (autonomous flight). This process will be described in document #5 (chapter 5 of this site).
 - Document #6 AI-controlled flight is not shown in the diagram. The (outdated) diagram shows 6_ROS. I recently discovered that I could build the autonomous drone without using the complex ROS installation.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5cf20159-ae30-446a-8386-8cd62dde2749)
-
-A conceptual diagram of my drone from the simulation concepts document
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b4f36a68-08c6-4b4c-90b0-0446fb1fc433)
