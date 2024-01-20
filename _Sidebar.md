@@ -12,7 +12,7 @@
 
 [1 Sim all](1-Sim-all)
 
-[2 Real AI CC + camera](2-Real-AI-CC-Sim-FC)
+[2 Real AI CC + camera](2-Real-AI-CC-&-camera)
 
 [3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-Sim-FC)
 
