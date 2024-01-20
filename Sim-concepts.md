@@ -4,6 +4,8 @@ The Gdrive document 0_sim_concepts_.docx (draft) explains the major AI and drone
 
 The diagram below sums up the AI drone build process.
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)
+
 - 1_drone_sim highlights all of the simulated components described in document #1 (chapter 1 of this site).
 - 2_object_recognition (AI) highlights the camera and CC (companion computer, Nvidia Jetson Nano or PI4) that perform object recognition in document #2 (chapter 2 of this site).
 - I need to update this diagram to include AI controlled simulation in document #3 and flight plan controlled simulation in document #4 (chapters 3 and 4 of this site).
@@ -12,4 +14,3 @@ The diagram below sums up the AI drone build process.
 - 5_autonomous highlights the Pymavlink (Python) program that runs on the CC and sends flight commands to the FC based on AI outputs (autonomous flight). This process will be described in document #5 (chapter 5 of this site).
 - Document #6 AI-controlled flight is not shown in the diagram. The (outdated) diagram shows 6_ROS. I recently discovered that I could build the autonomous drone without using the complex ROS installation.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)
