@@ -11,6 +11,10 @@ I am also using
 - Ubuntu 20.04 (for dev and simulation)
 - Win11
 
+## About CC versions
+
+I am using the Nvidia Jetson Nano (devkit $160) and the PI4 ($30) as the CC. Both are quite old models (4 years or more). I knew there would be problems when I got them, but I wanted to keep costs down on my first try. I will probably switch to Nvidia Orin Nano (devkit $500) and PI5 ($100) in the near future. There are lot of driver issues with the older models.
+
 ## Status
 
 24.0120 I have an implementation of [Part A](PART-A-Sim-FC-(SITL)) that implements basic simulated autonomous flight using 
