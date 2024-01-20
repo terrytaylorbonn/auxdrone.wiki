@@ -1,3 +1,5 @@
+# Goal
+
 My goal is to simulate, build and fly an AI (object recognition) drone with the following components
 - Drone kit (Holybro X500)
 - Companion computer (CC) that performs AI and sends commands to the drone computer (flight controller, FC)
