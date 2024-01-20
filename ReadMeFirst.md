@@ -3,6 +3,7 @@ Welcome to the auxdrone wiki!
 This wiki (a work in progress) will describe from start to finish how to build an AI drone. The organization and structure are my own.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c8c175c-5bfc-495b-93c9-91682d59ac39)
+<figure><figcaption>A single track trail outside of Albuquerque, New Mexico.</figcaption></figure>
 
 Yolo AI (camera view) running in a drone simulator
 
