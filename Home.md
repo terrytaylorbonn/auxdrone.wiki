@@ -2,7 +2,10 @@ This is the Auxdrone wiki (a work in progress) that will
 - Provide an up-to-date overview of the AI drone building process 
 - Reference the .docx (MS Word) docs on my Gdrive (URL in footer below) that provide the detailed instructions (and notes) on how to build the drone with minimal experience
 
-"AI" drone means that the drone has a camera that performs object recognition in flight. The drone CC (companion computer) issues flight commands depending on the AI output.
+"AI" drone means that the drone has a camera that performs object recognition in flight. The drone CC (companion computer) issues flight commands depending on the AI output. The following is a screenshot from my simulation testing.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
+
 
 The organization and structure of this wiki and the docs are my own. I learned how to do this with no (human) assistance mainly by doing Youtube examples. However, those videos were usually disorganized, missing critial details, and not explaining the big picture. This wiki does (will do in the future) all that.
 
