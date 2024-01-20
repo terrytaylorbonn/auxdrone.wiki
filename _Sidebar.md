@@ -6,7 +6,7 @@
 
 [1 Sim all](1-Sim-all)
 
-[2 AI Nvidia / Sim FC](2-AI-Nvidia-Sim-FC)
+[2 Real AI CC / Sim FC](2-Real-AI-CC-Sim-FC)
 
 [3 AI commands / Sim FC](3-AI-commands-Sim-FC)
 
