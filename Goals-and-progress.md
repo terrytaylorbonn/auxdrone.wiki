@@ -21,7 +21,7 @@ I am also using
 
 Details (newest first) 
 
-- (next few days) Do [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) using Nvidia Jetson Nano and openCV. I almost had this running a week ago, but after upgrading Jetson version the camera drivers (for TensorFlow) did not work.   
+- (next few days) Do [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) using Nvidia Jetson Nano and openCV. I almost had this running a week ago, but after upgrading Jetson version the camera drivers (for TensorFlow) did not work. Need to reinstall SDCard OS and start over.   
 - 24.0119 Completed [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) with 
   - PI4 running openCV
   - Logi 920s camera
