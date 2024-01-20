@@ -18,6 +18,6 @@ The diagram below sums up the AI drone build process.
 
 - 5_drone_build highlights the components of the basic drone to be built in February 2024 from a Holybro kit ("DRONE + GC" below the dashed line shows the drone and ground control components of the basic non-AI drone to be built). This process will be described in document #5 (chapter 5 of this site).
 
-- Document #6 AI-controlled flight is not shown in the diagram. 
+- **6_autonomous** highlights AI-controlled flight for a real copter (FC). See [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC). 
 
-- 7_ROS highlights the ROS and lidar. This was originally to be a part of the first goal, but I discovered that (I think) I dont need it. Will do afte the first goal reached. 
+- **7_ROS** highlights the ROS and lidar (see [7 ROS](7-ROS)). This was originally to be a part of the first goal, but I discovered that (I think) I dont need it. Will do afte the first goal reached. 
