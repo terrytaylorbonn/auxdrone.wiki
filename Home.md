@@ -2,7 +2,7 @@ I am building an AI drone. This is the wiki (a work in progress) that will
 - Provide an up-to-date overview of the AI drone building process 
 - Reference the .docx (MS Word) docs on my Gdrive (URL in footer below) that provide the detailed instructions (and notes)
 
-"AI" drone means that the drone has a camera that performs object recognition in flight. The drone CC (companion computer) issues flight commands depending on the AI output. The following is a screenshot from my simulation testing.
+"AI" drone means that the drone has a CC (companion computer) that performs object recognition in flight on camera output. The CC issues flight commands depending on the AI output. The following is a schematic of the Holybro drone and a screenshot from my simulation testing.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 
