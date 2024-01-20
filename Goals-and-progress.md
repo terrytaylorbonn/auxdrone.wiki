@@ -11,7 +11,7 @@ I am also using
 - Ubuntu 20.04 (for dev and simulation)
 - Win11
 
-## Status (newest first) 
+## Status
 
 24.0120 I have an implementation of [Part A](PART-A-Sim-FC-(SITL)) that implements basic simulated autonomous flight using 
 - Sim FC (SITL),
@@ -19,7 +19,7 @@ I am also using
 - openCV Haarcascades, 
 - Logitech 920s camera
 
-Details
+Details (newest first) 
 
 - (next few days) Do [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) using Nvidia Jetson Nano and openCV. I almost had this running a week ago, but after upgrading Jetson version the camera drivers (for TensorFlow) did not work.   
 - 24.0119 Completed [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) with 
