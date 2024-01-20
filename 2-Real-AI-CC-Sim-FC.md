@@ -2,7 +2,7 @@ There are several Gdrive documents (2a_ai-nvidia_sim-fc_.docx, etc) that describ
 
 The following shows the PI camera, Logi 920s, PI4, and Jetson Nano.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/629f6d04-991d-438c-a9a2-41318cd86abe)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fab53696-0d04-4130-9731-0db1e93a1393)
 
 The following shows the sim FC setup.
 
