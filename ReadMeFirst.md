@@ -16,4 +16,4 @@ I then started working on drone simulation. I had no previous drone experience, 
 
     https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm
 
-The Gdrive documents are working documents that have all the critical details you need to build a drone from scratch with minimal experience.  It's not possible to use GitBook to create and manage such large and complicated documents. This GitBook website will be a "distilled" version of my working docs. Basically a conceptual overview that will introduce the drone concepts in a logical and orderly fashion. Something that I could not find on the internet. 
+The Gdrive .docx documents are working documents that have all the critical details you need to build a drone from scratch with minimal experience. 
