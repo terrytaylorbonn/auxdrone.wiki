@@ -1,6 +1,6 @@
 [Home](Home)
 
-[0 Sim concepts](Sim-concepts)
+[Sim concepts](Sim-concepts)
 
 [PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))
 
