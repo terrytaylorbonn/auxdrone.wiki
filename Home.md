@@ -7,7 +7,7 @@ I am building an AI drone. This is the wiki (a work in progress) that will
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 
 
-The organization and structure of this wiki and the docs are my own. I learned how to do this with no (human) assistance mainly by doing Youtube examples. However, those videos were usually disorganized, missing critical details, and not explaining the big picture. This wiki does (will do in the future) all that.
+The organization and structure of this wiki and the docs are my own. I learned how to build AI drones by doing Youtube examples. However, those videos were usually disorganized, missing critical details, and did not explain the big picture. This wiki does all that (or at least will in the future).
 
 Why "Aux"? In October 2023 I started talking with Auxiliumua.org (an American NGO) about working an Auxilium on drone projects in Ukraine. One of their projects is to build drones that can search for and classify mines (in mine fields). The company, the project, and AI drones in general really intrigued me. It would also be a good way to improve my Linux, Python and C++ skills.
   
