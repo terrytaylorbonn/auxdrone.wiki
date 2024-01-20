@@ -1,5 +1,3 @@
-Configure AI object recognition (OR) for CC (Nvidia Jetson Nano and camera).  The CC/camera used in phase (1) sim were just crude approximations.
+The CC/camera used in [1 Sim all](1-Sim-all) were just a crude approximations. In this chapter you configure AI object recognition (OR) for a real CC (Nvidia Jetson Nano and camera). With a PI camera or Logi 920s.
 
-Also use PI4 as the CC and different cameras. 
-
-The Gdrive (URL in footer below) has several document for this chapter (PI4 and Nano are documented separately).
+The Gdrive (URL in footer below) has several documents for this chapter (PI4 and Nano are documented separately).
