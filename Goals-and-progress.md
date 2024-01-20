@@ -13,7 +13,7 @@ I am also using
 
 ## Status (newest first) 
 
-24.0120 I have an implementation of Part A that implements basic autonomous flight using 
+24.0120 I have an implementation of [Part A](PART-A-Sim-FC-(SITL)) that implements basic autonomous flight using 
 - Sim FC (SITL),
 - PI4, 
 - openCV Haarcascades, 
