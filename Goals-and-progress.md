@@ -1,4 +1,4 @@
-# Goal
+## Goal
 
 My goal is to simulate, build and fly an AI (object recognition) drone with the following components
 - Drone kit (Holybro X500)
@@ -11,5 +11,10 @@ Also using
 - Ubuntu PC (for dev and simulation).
 - Win11 for some tasks
 
+## Status 
+
+### 24.0120 
+
+### xxxx
 
 
