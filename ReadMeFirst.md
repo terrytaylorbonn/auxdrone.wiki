@@ -11,9 +11,9 @@ I began discussions with Auxiliumua.org (an American NGO) in October 2023 about 
 So I started to do some research.  At first I did AI examples (openCV, TensorFlow, Pytorch, etc.). My notes (docs 7a/b, 8, 9) are available on my Google Drive at   
 
     https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q
-     ​
+​
 I then started working on drone simulation. I had no previous drone experience, and I was working alone with only search engines, Youtube and StackOverflow as assistance. Detailed technical documentation is critical in such a situation. My main drone working files (.docx) are all located on my Gdrive (the chapters in this Gitbook correspond to documents on my Gdrive) at
 
     https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm
-     ​
+
 The Gdrive documents are working documents that have all the critical details you need to build a drone from scratch with minimal experience.  It's not possible to use GitBook to create and manage such large and complicated documents. This GitBook website will be a "distilled" version of my working docs. Basically a conceptual overview that will introduce the drone concepts in a logical and orderly fashion. Something that I could not find on the internet. 
