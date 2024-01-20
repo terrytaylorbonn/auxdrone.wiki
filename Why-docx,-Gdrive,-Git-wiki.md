@@ -10,11 +10,11 @@ MS Word is simply the best tool for such a job. Trying to manage such docs on Gi
 
 Git was designed to manage simple text files and to be able to backtrack to a known working version of code. .docx files are binary, so even the smallest change means the whole file changes. And there is no need to track all the versions. What you type in is not going to cause (usually) MS Word to crash and not work anymore. Its not code. Git is not the proper tool to use. Although I might eventually move the .docs files to Github after the content has stabilized. 
 
-Gdrive is simple and gets the job done. And its easy to access while on Windows, Ubuntu 20.04, Jetson Nano OS, or PI4. 
+Gdrive is simple and gets the job done. And its easy to access while on Windows, Ubuntu, Jetson Nano OS, or PI4 Raspbian. 
 
 ### Git wiki
 
-I first started putting this wiki content on the "new" Gitbook. And Gitbook at some point stopped syncing to Github. I tried everything. There are other tools, but you end up spending a lot of time on installation, formatting and maintenance. 
+I first started putting this wiki content on the "new" Gitbook. And Gitbook at some point stopped syncing to Github. I tried everything. Gitbook also had a 5-10 sec delay when opening/saving pages. There are other tools, but with most you end up spending a lot of time on installation, formatting and maintenance. 
 
 Git wiki is simple, reliable, and gets the job done. 
 
