@@ -3,7 +3,7 @@ The flight controller (FC) is a small computer that is the brains that keeps a q
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4253f80-e237-4ec4-9edf-174bcb9dda8d)
 
-The PixHawk flight controller (FC)
+Above: The PixHawk flight controller (FC)
 
 You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes.  
 
