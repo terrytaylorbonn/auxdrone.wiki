@@ -1,6 +1,4 @@
-(this page is outdated)
-
-The Gdrive document 0_sim_concepts_.docx (draft) explains the concepts (as I understand them) for my AI drone project. This document is currently low priority. I will be better able to create the conceptual documentation after I have finished building and testing a drone. The only reason I created this document was because I could find no such document in the internet that provided a good presentation of the subject, and I needed something.
+The Gdrive document 0_sim_concepts_.docx (draft) explains the concepts (as I understand them) for the AI drone project. 
 
 The diagram below sums up the AI drone build process.
 
