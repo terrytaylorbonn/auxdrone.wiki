@@ -12,13 +12,13 @@
 
 [4 Flight plan -> Sim FC](4-Flight-plan-Sim-FC)
 
-[PART B Real FC](PART-B-Real-FC)
+**[PART B Real FC](PART-B-Real-FC)**
 
 [5 Drone build](5-Drone-build)
 
 [6 Real CC flight commands -> Real FC (autonomous flight)](6-AI-comands-Real-FC)
 
-[PART C Further study](PART-C-Further-study)
+**[PART C Further study](PART-C-Further-study)**
 
 [7 ROS](7-ROS)
 
