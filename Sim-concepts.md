@@ -1,8 +1,8 @@
-The Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) document 0_sim_concepts_.docx (draft) explains the major AI and drone concepts. The content and organization are my own.
+(this page is outdated)
 
-This document is currently low priority. I will be better able to create the conceptual documentation after I have finished building and testing a drone. The only reason created this document was because I could find no such document in the internet that provided a good presentation of the subject.
+The Gdrive document 0_sim_concepts_.docx (draft) explains the major AI and drone concepts as I understand them. This document is currently low priority. I will be better able to create the conceptual documentation after I have finished building and testing a drone. The only reason I created this document was because I could find no such document in the internet that provided a good presentation of the subject.
 
-The diagram below (which needs to be updated) sums up the drone build process.
+The diagram below sums up the AI drone build process.
 
 - 1_drone_sim highlights all of the simulated components described in document #1 (chapter 1 of this site).
 - 2_object_recognition (AI) highlights the camera and CC (companion computer, Nvidia Jetson Nano or PI4) that perform object recognition in document #2 (chapter 2 of this site).
