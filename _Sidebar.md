@@ -22,6 +22,6 @@
 
 [7 ROS](7-ROS)
 
-[8 AI algoritms](8-AI-algorithms)
+[8 AI algorithms](8-AI-algorithms)
 
 
