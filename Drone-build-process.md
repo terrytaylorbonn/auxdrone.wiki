@@ -1,8 +1,8 @@
-The diagram below sums up the AI drone build process.
+The diagram below sums up the AI drone build process (the diagram includes 7_ROS (Lidar, ROS nodes, and MAVROS) that are not part of the initial goal).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)
 
-- **1_sim_all** highlights all of the simulated components described [1 Sim all](1-Sim-all). Note: The diagram includes 7_ROS (Lidar, ROS nodes, and MAVROS) that are not part of the first end goal.
+- **1_sim_all** highlights all of the simulated components described [1 Sim all](1-Sim-all). 
 
 - **2_AI (object_recognition)** highlights the CC (Nvidia Jetson Nano or PI4) that performs object recognition on the camera output in [2 Real AI CC + camera](2-Real-AI-CC-Sim-FC).
 
