@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Goal](Goal)
+[Goals and progress](Goals-and-progress)
 
 [Drone build process](Drone-build-process)
 
