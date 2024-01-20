@@ -1,6 +1,6 @@
-Use a GCS (ground control station) (Mission Planner or QGroundControl) to run realistic **flight plans** on a *sim FC*. 
+Use a GCS (ground control station) (Mission Planner or QGroundControl) to run realistic **flight plans** on a *sim FC*. There are quite a few settings on a flight planner, and not all documented.
 
-Note: GCS has a lot of settings, and Mission Planner is used to do the initial configuration on a new drone. 
+Note: Mission Planner (runs only on Windows) is used to do the initial configuration on a new drone. 
 
 QGroundControl
 
