@@ -6,17 +6,17 @@
 
 [1 Sim all](1-Sim-all)
 
-[2 Real AI CC / Sim FC](2-Real-AI-CC-Sim-FC)
+[2 Real AI CC + camera](2-Real-AI-CC-Sim-FC)
 
-[3 AI commands / Sim FC](3-AI-commands-Sim-FC)
+[3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-Sim-FC)
 
-[4 Flight plan / Sim FC](4-Flight-plan-Sim-FC)
+[4 Flight plan -> Sim FC](4-Flight-plan-Sim-FC)
 
 [PART B Real FC](PART-B-Real-FC)
 
 [5 Drone build](5-Drone-build)
 
-[6 AI commands / Real FC](6-AI-comands-Real-FC)
+[6 AI commands / Real FC (autonomous flight)](6-AI-comands-Real-FC)
 
 [PART C Further study](PART-C-Further-study)
 
