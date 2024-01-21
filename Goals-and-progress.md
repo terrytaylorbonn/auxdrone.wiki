@@ -2,8 +2,9 @@
 
 Goal #1: Run various AI algorithms on a real Nvidia Jetson Nano or PI4 ([2 Real AI CC + camera](2-Real-AI-CC-&-camera)).
 Why this is the primary goal:
-- I believe the focus in the future will be (semi-) autonomous drones. 
-- The drone aircraft will more and more become just a platform for the intelligence.
+- I believe the focus in the future will be on (semi-) autonomous drones. 
+- The drone aircraft will more and more become a carrier for intelligence (like the big-time military drones). 
+- Such intelligent drones will become more lethal (Elbit Lanius https://www.youtube.com/watch?v=G7yIzY1BxuI).
 - AI (object recognition) is what really interests me personally.  
 - Small AI packages (that can fit on a small drone) are rapidly gaining capability
 - There are so many people who know how to build a flying FPV drone. 
