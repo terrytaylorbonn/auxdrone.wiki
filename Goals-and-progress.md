@@ -1,8 +1,8 @@
 ## Goal
 
 My primary goal is to 
-- Run various AI algorithms on a real Nvidia Jetson Nano or PI4 (see [2 Real AI CC + camera](2-Real-AI-CC-&-camera))
-- Based on the AI output, send flight commands a sim drone following a flight plan in a sim world
+- Run various AI algorithms on a real Nvidia Jetson Nano or PI4 ([2 Real AI CC + camera](2-Real-AI-CC-&-camera))
+- Based on the AI output, send flight commands ([3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC)) to a sim drone following a flight plan in a sim world ([4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC))
 
 This goal will be completed in [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC).
 
