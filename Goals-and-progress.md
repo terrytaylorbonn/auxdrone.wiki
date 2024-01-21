@@ -1,6 +1,12 @@
 ## Goal
 
-My goal is to simulate, build and fly an AI (object recognition) drone with the following components
+My primary goal is to 
+- Run various AI algorithms on a real Nvidia Jetson Nano or PI4 (see [2 Real AI CC + camera](2-Real-AI-CC-&-camera))
+- Based on the AI output, send flight commands a sim drone following a flight plan in a sim world
+
+This goal will be completed in [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC).
+
+My primary goal is to simulate, build and fly an AI (object recognition) drone with the following components
 - Drone kit (Holybro X500)
 - Companion computer (CC) that performs AI and sends commands to the drone computer (flight controller, FC)
 - Camera
