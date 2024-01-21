@@ -8,9 +8,9 @@ MS Word is simply the best tool for such a job. Trying to manage such docs on Gi
 
 ### Google drive
 
-Git was designed to manage simple text files and to be able to backtrack to a known working version of code. .docx files are binary, so even the smallest change means the whole file changes. And there is no need to track all the versions. What you type in is not going to cause (usually) MS Word to crash and not work anymore. Its not code. Git is not the proper tool to use. Although I might eventually move the .docs files to Github after the content has stabilized. 
+Git was designed to manage simple text files (code source files) and to be able to backtrack to a known working version of the code. .docx files are binary, so even the smallest change means the whole file changes. And there is no need to track all the versions. What you type in is not going to cause MS Word to crash and not work anymore. Docs are not code and Git is not the tool to manage doc versions. But I might eventually move the .docs files to Github after the content has stabilized. 
 
-Gdrive is simple and gets the job done. And its easy to access while on Windows, Ubuntu, Jetson Nano OS, or PI4 Raspbian. 
+Gdrive is simple and gets the job done. And its easy to access while on Windows, Ubuntu, Jetson Nano OS, or PI4 Raspbian. Inevitably, the more complicated the doc tools become, the more inaccurate and out-of-date the docs become.  
 
 ### Git wiki
 
