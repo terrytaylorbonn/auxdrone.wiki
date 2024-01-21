@@ -1,4 +1,4 @@
-Why docx, Gdrive, Git wiki?
+Documentation is a critical part of this project. I use the following doc tools:
 
 ### .docx (MS Word docs)
 
