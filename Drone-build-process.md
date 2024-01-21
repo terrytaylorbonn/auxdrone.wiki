@@ -1,4 +1,4 @@
-The diagram below sums up the AI drone build process (the diagram includes 7_ROS (Lidar, ROS nodes, and MAVROS) that is not part of the initial goal).
+The diagram below sums up the AI drone build process.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)
 
