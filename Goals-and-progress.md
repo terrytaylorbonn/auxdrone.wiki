@@ -9,6 +9,7 @@ Why this is the primary goal:
 - There are so many people who know how to build a flying FPV drone. 
 
 Below: PI camera, logi920s, PI4, Nano 
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fab53696-0d04-4130-9731-0db1e93a1393)
 
 Goal #2: Based on the AI output, send flight commands ([3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC)) to a sim drone following a flight plan in a sim world ([4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC))
