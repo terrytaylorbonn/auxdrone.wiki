@@ -6,7 +6,7 @@ This is my primary goal because I believe that
 - The level of autonomy will increase rapidly (the Elbit Lanius is a lethal example https://www.youtube.com/watch?v=G7yIzY1BxuI), but the same trend will apply to non-lethal drones).
 - Small AI packages (that can fit on a small drone) will rapidly gain capability while requiring less power.
 
-Below: PI camera, logi920s, PI4, Nano 
+Below: Cameras (PICam, Logi920s) and CC's (PI4, Nano) 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fab53696-0d04-4130-9731-0db1e93a1393)
 
