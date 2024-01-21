@@ -4,7 +4,7 @@ Goal #1: Run various AI algorithms on a real Nvidia Jetson Nano or PI4 ([2 Real 
 This is my primary goal because I believe that 
 - The focus in the future will be on (semi-) autonomous drones. 
 - Drone aircraft will more and more become a carrier for intelligence (like the big-time military drones). 
-- The level of autonomy will increase rapidly (the Elbit Lanius is a lethal example https://www.youtube.com/watch?v=G7yIzY1BxuI), but the same trend will apply to humanitarian drones).
+- The level of autonomy will increase rapidly (the Elbit Lanius is a lethal example https://www.youtube.com/watch?v=G7yIzY1BxuI), but the same trend will apply to non-lethal drones).
 - Small AI packages (that can fit on a small drone) are rapidly gaining capability (while requiring less power).
 
 Below: PI camera, logi920s, PI4, Nano 
@@ -17,20 +17,11 @@ Goal #2: Based on the AI output, send flight commands ([3 Real CC flight command
 
 Goal #3: Build ([5 Drone build](5-Drone-build)) and "fly-by-AI" ([6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC)) real drone (Holybro X500).
 
-## Progress
+## Progress (newest first)
 
-24.0120 I have an implementation of [Part A](PART-A-Sim-FC-(SITL)) that implements basic simulated autonomous flight using 
-- Sim FC (SITL),
-- PI4, 
-- openCV Haarcascades, 
-- Logitech 920s camera
-
-Details (newest first) 
-
-- (next few days) Do [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) using Nvidia Jetson Nano and openCV. I almost had this running a week ago, but after upgrading Jetson version the camera drivers (for TensorFlow) did not work. Need to reinstall SDCard OS and start over.   
-- 24.0119 Completed [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) with 
-  - PI4 running openCV
-  - Logi 920s camera
+- 24.0121 tflite with PI4 / Logi920s (see 2c_ai-pi4-raspbian_sim-fc_.docx).
+- 24.0120 Implementation of [Part A](PART-A-Sim-FC-(SITL)) that implements basic simulated autonomous flight using Sim FC (SITL), PI4, openCV Haarcascades, Logitech 920s camera (see 2c_ai-pi4-raspbian_sim-fc_.docx).
+- 24.0119 Completed [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) with PI4 running openCV, Logi 920s camera.
 - 24.0111 Flight control with QGC and Mission Planner (ongoing tasks) [4-Flight-plan-Sim-FC](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Flight-plan-Sim-FC).
 - 23.1217 Completed [1 Sim all](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Sim-all)
 
