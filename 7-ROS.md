@@ -12,7 +12,7 @@ This is a very important topic, but one I avoided early because
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3cf4a06f-77d8-4c5b-9e13-2a7a3e48ba5b)
 
 
-There is also MavROS that links MavLink and ROS. Lots of fun and new toys after the basic AI drone has been built.
+There is also MavROS that links MavLink and ROS. Endless fun with all these new toys (after the basic AI drone has been built).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1e803fb7-83f3-4f52-bf85-7effa7ad933f)
 
