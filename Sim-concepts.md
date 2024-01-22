@@ -13,11 +13,11 @@ Below is a good diagram from Intelligent Quads. A college student put that great
   - Receives mavlink commands (where to fly) and sensor input (position, speed, orientation).
   - Computes the required outputs to the 4 copter rotors to fly the copter.
 
-- (3) Sim CC for simulation has 2 main functions:
-  - Platform that runs the C++/Python programs that receive sensor (camera) input and sends the required flight commands to the FC
-(for autonomous flight where the CC acts as an autopilot**).
+- (3) Sim CC has 2 main functions:
+  - Platform that runs the C++/Python programs that receive sensor (camera) input and perform AI
+  - Sends the required flight commands to the FC (thus autonomous flight where the CC acts as an autopilot**).
   - Platform for the ROS server that implements messaging between add-on components like cameras, lidar (a simpler protocol than MavLink, but its yet another component that requires install and configuration).
 
-- GC (ground control) SW (runs on PC) that is used to create a flight plan. The flight plan sends the series of Mavlink commands required to complete the flight plan. (But I think, unlike the C++/Python autopilot programs, does not take into account input from the sim world?).
+- (4) GC (ground control) software (runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
 
-** Note that the flight controller software is called "Ardupilot".
+** The FC firmware program that actually flies the copter only by changing rotor speed (a complex task) is "Ardupilot". 
