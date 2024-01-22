@@ -25,4 +25,4 @@ The diagram below sums up the AI drone build process.
 
   - **7_ROS** highlights the ROS and lidar (see [7 ROS](7-ROS)). This was originally to be a part of the first goal, but I discovered that (I think) I dont need it. Will do afte the first goal reached. 
 
-  - 8 AI algorithms (see [8 AI algorithms](8-AI-algorithms)).
+  - **8 AI algorithms** (see [8 AI algorithms](8-AI-algorithms)).
