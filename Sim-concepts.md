@@ -1,14 +1,14 @@
 The Gdrive document 0_concepts_.docx (draft) explains the concepts (as I understand them) for the AI drone project. 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aeba9d4b-51f5-4360-9c67-d98bfb9d2d26)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4d5a0780-e81a-477a-a30a-84d530db0447)
 
-●	(1) Sim world (Gazebo) that includes
-o	Sim external world (air, sun, land, objects)
-o	Sim copter “model” (shell of a copter without FC)
-o	Gazebo takes care of all the physics simulation involving copter movement in air in response to rotor speed.
+- (1) Sim world (Gazebo) that includes
+  - Sim external world (air, sun, land, objects)
+  - Sim copter “model” (shell of a copter without FC)
+  - Gazebo takes care of all the physics simulation involving copter movement in air in response to rotor speed.
 
-●	(2) Sim FC running “Ardupilot” software (started using the SITL command).  
+(2) Sim FC running “Ardupilot” software (started using the SITL command).  
 Connects to Sim copter (1) Gazebo Ardupilot plugin on 9003/9004 (PWM output, Mavlink sensor input).
 Sim FC receives simple mavlink commands (from Mavproxy) and sensor input (9004),
 and from that computes output PWM (9003) to 4 copter rotors to actually fly the copter
