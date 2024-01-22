@@ -1,10 +1,10 @@
 [Home](Home)
 
+[Documentation](Documentation)
+
 [Goals and progress](Goals-and-progress)
 
 [Drone build process](Drone-build-process)
-
-[Documentation](Documentation)
 
 **[PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))**
 
