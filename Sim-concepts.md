@@ -8,11 +8,10 @@ Below is a good diagram from Intelligent Quads. Some college developer put that 
   - Sim external world (air, sun, land, objects). Gazebo takes care of all the physics simulation involving copter movement in air in response to rotor speed (for copter flight, this is not so important, so I avoid Gazebo for simpler options when possible).
   - Sim copter “model” (shell of a copter without FC).
 
-- (2) Sim FC running “Ardupilot” software (started using the SITL command).  
-  - Connects to Sim copter (1) Gazebo Ardupilot plugin on 9003/9004 (PWM output, Mavlink sensor input).
-  - Sim FC receives simple mavlink commands (from Mavproxy) and sensor input (9004),
-  - and from that computes output PWM (9003) to 4 copter rotors to actually fly the copter
-  - (if no commands, the Sim FC keeps the totally human-unflyable copter steady in air using GPS and other sensors).
+- (2) Sim FC (SITL) running “Ardupilot” software.  
+  - Connects to the (1) sim copter in Gazebo.
+  - Receives mavlink commands (where to fly) and sensor input (position, speed, orientation).
+  - Computes the requires outputs to the 4 copter rotors to fly the copter.
 
 - (3) Sim CC for simulation has 2 main functions:
   - Platform for ROS server (started using ros launch). ROS server implements ROS messaging between add-on components like cameras, lidar  (the messaging between FC and low level copter components is via more primitive Mavlink protocol, which is not able to handle the kind of messaging from more newer advanced components like cameras and lidar).
