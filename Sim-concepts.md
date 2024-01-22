@@ -11,12 +11,13 @@ Below is a good diagram from Intelligent Quads. Some college developer put that 
 - (2) Sim FC (SITL) running “Ardupilot” software.  
   - Connects to the (1) sim copter in Gazebo.
   - Receives mavlink commands (where to fly) and sensor input (position, speed, orientation).
-  - Computes the requires outputs to the 4 copter rotors to fly the copter.
+  - Computes the required outputs to the 4 copter rotors to fly the copter.
 
 - (3) Sim CC for simulation has 2 main functions:
-  - Platform for ROS server (started using ros launch). ROS server implements ROS messaging between add-on components like cameras, lidar  (the messaging between FC and low level copter components is via more primitive Mavlink protocol, which is not able to handle the kind of messaging from more newer advanced components like cameras and lidar).
-  - Platform that runs the C++/Python programs that receive sensor input and send flight commands to the FC
-(for autonmous flight where the CC acts as an autopilot).
+  - Platform that runs the C++/Python programs that receive sensor (camera) input and sends the required flight commands to the FC
+(for autonomous flight where the CC acts as an autopilot**).
+  - Platform for the ROS server that implements messaging between add-on components like cameras, lidar (a simpler protocol than MavLink, but its yet another component that requires install and configuration).
 
 - GC (ground control) SW (runs on PC) that is used to create a flight plan. The flight plan sends the series of Mavlink commands required to complete the flight plan. (But I think, unlike the C++/Python autopilot programs, does not take into account input from the sim world?).
 
+** Note that the flight controller software is called "Ardupilot".
