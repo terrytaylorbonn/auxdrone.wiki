@@ -6,7 +6,7 @@ The diagram below sums up the AI drone build process.
 
   - **1_sim_all** highlights all of the simulated components described [1 Sim all](1-Sim-all). *This chapter will be split up into a few chapters in the future.*
 
-- [PART B Sim partial](PART-B-Sim-partial)**
+- **[PART B Sim partial](PART-B-Sim-partial)**
 
   - **2_AI (object_recognition)** highlights the CC (Nvidia Jetson Nano or PI4) that performs object recognition on the camera output in [2 Real AI CC + camera](2-Real-AI-CC-Sim-FC).
 
