@@ -13,13 +13,13 @@ The diagram below sums up the AI drone build process.
   - **3_flight_commands** encircles CC Python (Pymavlink, maybe MavSDK in future) program that sends MAVlink flight commands to the sim FC. See 
 [3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC).
 
-  - **4_flight_plan** highlights the ground control software and components use to fly the drone manually or with a flight plan (see [4 Flight plan -> Sim FC](4-Flight-plan-Sim-FC)).
+  - **4_flight_plan** highlights the ground control software and components use to fly the drone manually or with a flight plan (see [4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC)).
 
 - **[PART C Real drone](PART-C-Real-drone)**
 
   - **5_drone_build** highlights the components of the basic drone to be built in February 2024 from a Holybro kit (see [5 Drone build](5-Drone-build)).
 
-  - **6_autonomous** highlights AI-controlled flight for a real copter (FC). See [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC). 
+  - **6_autonomous** highlights AI-controlled flight for a real copter (FC). See [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-&-real-FC). 
 
 - **[PART D Further study](PART-D-Further-study)**
 
