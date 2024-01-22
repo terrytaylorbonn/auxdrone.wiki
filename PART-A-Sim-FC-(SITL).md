@@ -10,6 +10,6 @@ The solution: Simulate. Part A describes the following:
 
 - [Sim concepts](Sim-concepts). 
 
-- [1 Sim all](1-Sim-all). Simulate all components of a sim world with a sim copter, sim camera, and sim CC. The sim copter has a sim flight controller (FC, often referred to as SITL (software in the loop)). This chapter describes the not so simple installation and configuration of a sim system on Ubuntu.
+- [1 Sim all](1-Sim-all). (this page will be split up into several sections later) Simulate all components of a sim world with a sim copter, sim camera, and sim CC. The sim copter has a sim flight controller (FC, often referred to as SITL (software in the loop)). This chapter describes the not so simple installation and configuration of a sim system on Ubuntu.
 
 
