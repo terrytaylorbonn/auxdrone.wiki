@@ -18,6 +18,6 @@ Below is a good diagram from Intelligent Quads. A college student put that great
   - Sends the required flight commands to the FC (thus autonomous flight where the CC acts as an autopilot**).
   - Platform for the ROS server that implements messaging between add-on components like cameras, lidar (a simpler protocol than MavLink, but its yet another component that requires install and configuration).
 
-- (4) GC (ground control) software (runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
+- (4) GCS (ground control software that runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
 
-** The FC firmware program that actually flies the copter only by changing rotor speed (a complex task) is "Ardupilot". 
+** The FC firmware program (an autopilot) that actually flies the copter only by changing rotor speed (a complex task) is "Ardupilot". Note that the GCS (creates the flight plan that the FC implements) and the CC (sends flight commands to the FC) are also "autopilots". 
