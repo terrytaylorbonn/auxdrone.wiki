@@ -4,7 +4,7 @@ The diagram below sums up the AI drone build process.
 
 - **[PART A Sim all](PART-A-Sim-all)** 
 
-  - **1_sim_all** highlights all of the simulated components described [1 Sim all](1-Sim-all). *This chapter will be split up into a few chapters in the future.*
+  - **1_sim_all** (in the above diagram) highlights all of the simulated components described [1 Sim all](1-Sim-all). *This chapter will be split up into a few chapters in the future.*
 
 - **[PART B Sim partial](PART-B-Sim-partial)**
 
