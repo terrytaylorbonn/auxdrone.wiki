@@ -4,7 +4,7 @@
 
 [Goals and progress](Goals-and-progress)
 
-[Drone build process](Drone-build-process)
+[AI drone build process](Ai-drone-build-process)
 
 **[PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))**
 
