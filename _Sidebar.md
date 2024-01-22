@@ -2,9 +2,9 @@
 
 [Documentation](Documentation)
 
-[Goals and progress](Goals-and-progress)
-
 [AI drone build process](Ai-drone-build-process)
+
+[Progress](Progress)
 
 **[PART A Sim all](PART-A-Sim-all)**
 
