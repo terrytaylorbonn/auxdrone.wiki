@@ -8,9 +8,11 @@
 
 **[PART A Sim FC (SITL)](PART-A-Sim-FC-(SITL))**
 
-[Sim concepts](Sim-concepts)
+[Sim all concepts](Sim-concepts)
 
 [1 Sim all](1-Sim-all)
+
+[Partial sim concepts](Partial-sim-concepts)
 
 [2 Real AI CC + camera](2-Real-AI-CC-&-camera)
 
