@@ -8,7 +8,7 @@ The diagram below sums up the AI drone build process.
 
 - **[PART B Sim partial](PART-B-Sim-partial)**
 
-  - **2_AI (object_recognition)** highlights the CC (Nvidia Jetson Nano or PI4) that performs object recognition on the camera output in [2 Real AI CC + camera](2-Real-AI-CC-Sim-FC).
+  - **2_AI (object_recognition)** highlights the CC (Nvidia Jetson Nano or PI4) that performs object recognition on the camera output in [2 Real AI CC + camera](2-Real-AI-CC-&-camera).
 
   - **3_flight_commands** encircles CC Python (Pymavlink, maybe MavSDK in future) program that sends MAVlink flight commands to the sim FC. See 
 [3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-Sim-FC).
