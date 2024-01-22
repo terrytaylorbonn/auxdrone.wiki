@@ -39,5 +39,4 @@ The following shows a test on 24.0111 where the real Nano and the sim world conn
 - Small blue square: Sim FC with Mav proxy.
 - Blue circle: Mav proxy console. This shows enough sim info to verify without needing gazebo (Gazebo and ROS are quite big and complex to install).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cb133119-5854-4877-aedf-0600363aa4c7)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/497572bd-1ec9-41cb-a487-a02f9ca5ffad)
