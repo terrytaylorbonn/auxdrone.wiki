@@ -2,11 +2,11 @@ The diagram below sums up the AI drone build process.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)
 
-- PART A Sim all 
+- **[PART A Sim all](PART-A-Sim-all)** 
 
   - **1_sim_all** highlights all of the simulated components described [1 Sim all](1-Sim-all). *This chapter will be split up into a few chapters in the future.*
 
-- PART B Sim partial
+- [PART B Sim partial](PART-B-Sim-partial)**
 
   - **2_AI (object_recognition)** highlights the CC (Nvidia Jetson Nano or PI4) that performs object recognition on the camera output in [2 Real AI CC + camera](2-Real-AI-CC-Sim-FC).
 
@@ -15,13 +15,13 @@ The diagram below sums up the AI drone build process.
 
   - **4_flight_plan** highlights the ground control software and components use to fly the drone manually or with a flight plan (see [4 Flight plan -> Sim FC](4-Flight-plan-Sim-FC)).
 
-- PART C Real drone
+- **[PART C Real drone](PART-C-Real-drone)**
 
   - **5_drone_build** highlights the components of the basic drone to be built in February 2024 from a Holybro kit (see [5 Drone build](5-Drone-build)).
 
   - **6_autonomous** highlights AI-controlled flight for a real copter (FC). See [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC). 
 
-- PART D Further study
+- **[PART D Further study](PART-D-Further-study)**
 
   - **7_ROS** highlights the ROS and lidar (see [7 ROS](7-ROS)). This was originally to be a part of the first goal, but I discovered that (I think) I dont need it. Will do afte the first goal reached. 
 
