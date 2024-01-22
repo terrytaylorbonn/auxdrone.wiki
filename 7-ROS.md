@@ -7,7 +7,7 @@ The CC would be the ROS master that is the central hub for messaging.
 
 This is a very important topic, but one I avoided early because 
 - Was not required to get the job done. 
-- Complex installation and configuration. ROS2 is a complete rewrite of ROS1!
+- Complex installation and configuration. ROS2 is a complete rewrite of ROS1! What could go wrong?
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3cf4a06f-77d8-4c5b-9e13-2a7a3e48ba5b)
 
