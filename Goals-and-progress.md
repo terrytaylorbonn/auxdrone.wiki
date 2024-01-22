@@ -18,6 +18,7 @@ Goal #3: Build ([5 Drone build](5-Drone-build)) and "fly-by-AI" ([6 Real CC flig
 
 ## Progress (newest first)
 
+- 24.0121 facemesh / mediapipe / pi4 / Logi920s (see 2c_ai-pi4-raspbian_sim-fc_.docx).
 - 24.0121 tflite with PI4 / Logi920s (see 2c_ai-pi4-raspbian_sim-fc_.docx).
 - 24.0120 Implementation of [Part A](PART-A-Sim-FC-(SITL)) that implements basic simulated autonomous flight using Sim FC (SITL), PI4, openCV Haarcascades, Logitech 920s camera (see 2c_ai-pi4-raspbian_sim-fc_.docx).
 - 24.0119 Completed [2 Real AI CC + camera](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Real-AI-CC-Sim-FC) with PI4 running openCV, Logi 920s camera.
