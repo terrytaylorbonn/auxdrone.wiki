@@ -13,7 +13,7 @@ Note: I am using the Nvidia Jetson Nano (devkit $160) and the PI4 ($30) as the C
 
 Based on the AI output, send flight commands ([3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC)) to a sim drone following a flight plan in a sim world ([4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC)).
 
-**[PART C Real drone](PART-C-Real-drone)**. Build ([5 Drone build](5-Drone-build)) and "fly-by-AI" ([6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-Real-FC)) real drone (Holybro X500).
+**[PART C Real drone](PART-C-Real-drone)**. Build ([5 Drone build](5-Drone-build)) and "fly-by-AI" ([6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-&-real-FC)) real drone (Holybro X500).
 
 **[PART D Further study](PART-D-Further-study)**. ROS, more AI algorithms, etc.
 
