@@ -12,6 +12,8 @@
 
 [1 Sim all](1-Sim-all)
 
+**[PART B Sim partial](PART-B-Sim-partial)**
+
 [Sim partial concepts](Sim-partial-concepts)
 
 [2 Real AI CC + camera](2-Real-AI-CC-&-camera)
