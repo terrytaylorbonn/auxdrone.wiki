@@ -22,7 +22,7 @@
 
 [4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC)
 
-**[PART B Real FC](PART-B-Real-FC)**
+**[PART C Real drone](PART-C-Real-drone)**
 
 [5 Drone build](5-Drone-build)
 
