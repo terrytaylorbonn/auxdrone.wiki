@@ -29,3 +29,15 @@ sends a command to the sim FC (lower left) to land the sim copter (in the sim wo
 This is a very simple test of the basic functionality.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1e3ad59-1e0b-4007-b4e4-f10a63a2cafd)
+
+The following shows a test on 24.0111 where the real Nano and the sim world connected via UDP/TCP. 
+- Green circle: Jetson nano dev kit (companion computer).
+- Orange square: Nano screen, upper left code, right run, lower UDP sensor info previously from sim (SITL).
+- Pink square: Shows gazebo sim running on SITL ubuntu pc (right). 
+- Pink circle: Sim drone. this did not work because requires ROS, and I did not set it up (intentionally to see if required).
+- Big blue square: Sim computer.
+- Small blue square: Sim FC with Mav proxy.
+- Blue circle: Mav proxy console. This shows enough sim info to verify without needing gazebo (Gazebo and ROS are quite big and complex to install).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cb133119-5854-4877-aedf-0600363aa4c7)
+
