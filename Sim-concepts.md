@@ -20,4 +20,4 @@ Below is a good diagram from Intelligent Quads. A college student put that great
 
 - (4) GCS (ground control software that runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
 
-** The FC firmware program (an autopilot) that actually flies the copter only by changing rotor speed (a complex task) is "Ardupilot". Note that the GCS (creates the flight plan that the FC implements) and the CC (sends flight commands to the FC) are also "autopilots". 
+** The FC firmware program (an autopilot) that actually flies the copter only by changing rotor speed (a complex task) is called "Ardupilot" ("Ardu" = Arduino, the platform that ran the initial versions of the autopilot). Note that the GCS (creates the flight plan that the FC implements) and the CC (sends flight commands to the FC) are also "autopilots", but they never referred to as such in any Ardupilot docs (and the distinction is never made). 
