@@ -1,6 +1,6 @@
 The Gdrive document 0_concepts_.docx (draft) explains the concepts (as I understand them) for the AI drone project. 
 
-Below is a good diagram from Intelligent Quads. Some college developer put that great site together. Far from perfect, but far better than anything else I could find. I added the red lines.
+Below is a good diagram from Intelligent Quads. A college student put that great site together. The best overall presentation of the drone ecosystem that  I could find. I added the red lines.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aeba9d4b-51f5-4360-9c67-d98bfb9d2d26)
 
