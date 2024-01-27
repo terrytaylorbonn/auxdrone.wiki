@@ -19,7 +19,7 @@ Based on the AI output, send flight commands ([3 Real CC flight commands -> Sim 
 
 ## Latest updates
 
-Note: The docs below are basically my testing notes. Later after I have put all the puzzle pieces together I will create good documentation that contains the "distilled" and concise info from these docs. 
+Note: The list below describes where the latest core updates to the docs are. But these docs are basically test docs (with a lot of extra info). Later after I have put all the puzzle pieces together I will create good documentation that contains the "distilled" and concise info from these docs. 
 
 - 24.0127 3b_pymavlink_sim-fc_v21_24.0127 chapter "*24.0127-1 mavwp (WORKS!!)" shows pymavlink program that imports mission then runs a mission, making stops, land, continue, etc. Took me several days to figure out the details (Ardupilot incomplete docs, skittish controller behavior)
 - 24.0121b facemesh / mediapipe / pi4 / Logi920s (see 2c_ai-pi4-raspbian_sim-fc_.docx).
