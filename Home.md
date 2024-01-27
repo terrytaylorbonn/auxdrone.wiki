@@ -2,8 +2,7 @@ I am building an AI drone. This is the wiki (a work in progress) that
 - Provides an overview of the AI drone building process 
 - References the .docx (MS Word) docs on my Gdrive (URL in the footer below) that provide the detailed instructions (and tech notes)
 
-Note: See the bottom of page [Progress](Progress) for progress history. The latest entry is:
-- 24.0127 3b_pymavlink_sim-fc_v21_24.0127 chapter "*24.0127-1 mavwp (WORKS!!)" shows pymavlink program that imports mission then runs a mission, making stops, land, continue, etc. 
+Note: See the bottom of page [Progress](Progress) for the latest project/doc updates. The latest entry is from 24.0127 about a pymavlink program that imports a mission and then runs a mission (stop, land, continue, etc). 
 
 "AI" drone means that the drone has a CC (companion computer) that performs AI (mainly object recognition) in flight on the camera output and issues  flight commands depending on the AI output. The following is a schematic of the Holybro drone that I plan to build and a screenshot from my simulation testing.
 
