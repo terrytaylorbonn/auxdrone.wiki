@@ -1,4 +1,4 @@
-The diagram below sums up the AI drone build process.
+The diagram below sums up the AI drone build process for my project. Note that the core focus of my project will be on the AI (object recognition), not the drone. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)
 
