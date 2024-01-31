@@ -1,7 +1,7 @@
 
 **[PART B Sim partial](PART-B-Sim-partial)**. For almost 2 months I have been working toward the goal of creating a proof-of-concept demo of a simulated AI drone with an onboard companion computer (CC) (and camera) that performs AI and takes over drone control mission control in the event of object recognition (in this example a human face). On 24.0131 I finally got the basic demo working. For (draft) details see 
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
-- Document 3a_pymavlink_v23_24.0131_(haar_only).docx 
+- Document **3a_pymavlink_v23_24.0131_(haar_only).docx** 
 
 **PS: Why do this?** A quadcopter (drone with 4 rotors) can only be flown with the help of a flight controller (FC) that controls the drone flight with (amazingly) only control of rotor speeds. The pilot (RC, ground control station, etc.) only sends "simple" protocol commands (Mavlink) to the FC. Therefore, to test the flight commands the CC AI script sends to the FC (to ensure nothing crazy will happen in real flight), simulation is totally sufficient. The only real thing you need is the camera (the CC should also be real, but (for reasons explained in the docs) for now I am using an Ubuntu PC).
 
