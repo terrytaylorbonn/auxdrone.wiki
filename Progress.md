@@ -1,6 +1,6 @@
 **[PART A Sim all](PART-A-Sim-all)**. Completed in Dec 2023.
 
-**[PART B Sim partial](PART-B-Sim-partial)**. Current focus. Run various AI algorithms on a real Nvidia Jetson Nano or PI4 ([2 Real AI CC + camera](2-Real-AI-CC-&-camera)). This is my primary goal because I believe that 
+**[PART B Sim partial](PART-B-Sim-partial)**. On 24.0131 I got my proof onCurrent focus. Run various AI algorithms on a real Nvidia Jetson Nano or PI4 ([2 Real AI CC + camera](2-Real-AI-CC-&-camera)). This is my primary goal because I believe that 
 - The focus in the future will be on (semi-) autonomous drones that are primarily a carrier for intelligence (like the big-time military drones). 
 - The level of autonomy will increase rapidly (the Elbit Lanius is a lethal example https://www.youtube.com/watch?v=G7yIzY1BxuI), but the same trend will apply to non-lethal drones).
 - Small AI packages (that can fit on a small drone) will rapidly gain capability while requiring less power.
