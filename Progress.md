@@ -8,7 +8,7 @@
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1bbab987-8987-4d71-ba59-a530c3718e4e)
 
 
-**PS: Why am I doing this?** Because I could never find a simple demo that shows how to. And I spent a lot of time looking. Its possible that this has limited value, because the camera is not moving with the simulated drone and landscape. But I think it has value because you can test the real CC/camera early on. Note that **[PART A Sim all](PART-A-Sim-all)** shows a demo using a sim camera on the sim drone, but I would think that this method has some big limitations. In any case, this exercise is a good way to learn Mavlink, the low level communication protocol with the FC (the FC does not do ROS). 
+**PS: Why am I doing this?** Because I could never find a simple demo that shows how to. And I spent a lot of time looking. Its possible that this has limited value, because the camera is not moving with the simulated drone and landscape. But I think it has value because you can test the real CC/camera early on. Note that **[PART A Sim all](PART-A-Sim-all)** shows a demo using a sim camera on the sim drone, but I would think that this method has some big limitations (not least of which would be the sim camera/CC, which are crude approximations to the real camera/CC). In any case, this exercise is a good way to learn Mavlink, the low level communication protocol with the FC (the FC does not do ROS). 
 
 The following shows my home office setup *(note how the tea cup is usually strategically positioned where it can do maximum damage in the event of a spill).*
 
