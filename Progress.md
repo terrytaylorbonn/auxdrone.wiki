@@ -8,7 +8,7 @@
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1bbab987-8987-4d71-ba59-a530c3718e4e)
 
 
-The following shows the home setup *(note how the tea cup is usually strategically positioned where it can do maximum damage in the envent of a spill).*
+The following shows the home setup *(note how the tea cup is usually strategically positioned where it can do maximum damage in the event of a spill).*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b99780c8-bf0a-46f0-a281-a1e56db63370)
 
