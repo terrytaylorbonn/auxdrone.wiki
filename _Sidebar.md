@@ -1,10 +1,10 @@
 [Home](Home)
 
-[Documentation](Documentation)
+[Progress](Progress)
 
 [AI drone build process](Ai-drone-build-process)
 
-[Progress](Progress)
+[Documentation](Documentation)
 
 **[PART A Sim all](PART-A-Sim-all)**
 
