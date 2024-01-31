@@ -5,6 +5,8 @@
 
 **PS: Why do this?** A quadcopter (drone with 4 rotors) can only be flown with the help of a flight controller (FC) that controls drone flight by  (amazingly) only modifying rotor speeds. The pilot (RC, ground control station, etc.) only sends "simple" protocol commands (Mavlink) to the FC. Therefore, to test the flight commands the CC AI script sends to the FC (to ensure nothing crazy will happen in real flight), simulation is totally sufficient. The only real thing you need is the camera (the CC should also be real, but (for reasons explained in the docs) for now I am using an Ubuntu PC).
 
+**PS: Why am I doing this?** Because I could never find a simple demo that shows how to. And I spent a lot of time looking. 
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1bbab987-8987-4d71-ba59-a530c3718e4e)
 
 
