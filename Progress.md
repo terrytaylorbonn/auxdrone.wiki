@@ -3,8 +3,8 @@
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 - Document 3a_pymavlink_v23_24.0131_(haar_only).docx 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/263c57af-db3a-444d-bca3-fc4ae8ff1122)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1bbab987-8987-4d71-ba59-a530c3718e4e)
+ 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b99780c8-bf0a-46f0-a281-a1e56db63370)
 
