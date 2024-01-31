@@ -1,8 +1,7 @@
 
 **[PART B Sim partial](PART-B-Sim-partial)**. On 24.0131 I got my proof of concept working for an AI drone that does object recognition and takes over control of a (simulated) mission. I have been working on this for almost 2 months. For (very very draft) details see 
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
-- document 3a_pymavlink_v23_24.0131.docx 
-- first chapter "*24.0131-3 haar v6" 
+- document 3a_pymavlink_v23_24.0131_(haar_only).docx 
 
 **[PART A Sim all](PART-A-Sim-all)**. Completed in Dec 2023.
 
