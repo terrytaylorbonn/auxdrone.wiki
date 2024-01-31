@@ -2,7 +2,7 @@ I am building an AI drone. This is the wiki (a work in progress) that
 - Provides an overview of the AI drone building process 
 - References the .docx (MS Word) docs on my Gdrive (URL in the footer below) that provide the detailed instructions (and tech notes)
 
-**Note: See the page [Progress](Progress) for the latest project/doc updates.** 
+**Note: See page [Progress](Progress) for the latest project/doc updates.** 
 
 "AI" drone means that the drone has a CC (companion computer) that performs AI (mainly object recognition) in flight on the camera output and issues  flight commands depending on the AI output. The following is a schematic of the Holybro drone that I plan to build and a screenshot from my simulation testing.
 
