@@ -4,4 +4,4 @@ I created several demos for key stages of my drone project.
 
 2 **[Partial sim + real CC/cam (no Gaz)](Progress) (Jan 2024).** I repeated the first half of the original demo, but this time used a real companion computer (CC) and camera. I used Haarcascades for object recognition (AI).
 
-3 **[Partial sim + real CC/cam + Gaz](Progress-Gazebo-simulation) (Feb 2 2024).** I repeated the simulation with the CC/camera but this time added Gazebo (world sim tool). 
+3 **[Partial sim + real CC/cam + Gaz](Progress-Gazebo-simulation) (Feb 2024).** I repeated the simulation with the CC/camera but this time added Gazebo (world sim tool). 
