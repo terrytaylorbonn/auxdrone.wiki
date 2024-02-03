@@ -5,7 +5,7 @@
 
 Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums what I would like to do with an AI drone. 
 
-https://www.youtube.com/watch?v=L0LLey8mILc&t=602s 
+https://www.youtube.com/watch?v=L0LLey8mILc 
 
 During the first 5 mins he focuses on drones in Ukraine. The following screenshot shows how mines give off heat at night more than earth (the FLIR image bright spots are mines).
 
