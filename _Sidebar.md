@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Progress Gazebo sim](Progress-Gazebo-simulation)
+
 [Progress](Progress)
 
 [AI drone build process](Ai-drone-build-process)
