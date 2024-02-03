@@ -1,11 +1,12 @@
 [Home](Home)
-[Progress Gazebo sim](Progress-Gazebo-simulation)
 
-[Progress](Progress)
+  [Progress Gazebo sim](Progress-Gazebo-simulation)
+
+  [Progress](Progress)
 
 [AI drone build process](Ai-drone-build-process)
 
-[Documentation](Documentation)
+  [Documentation](Documentation)
 
 **[PART A Sim all](PART-A-Sim-all)**
 
