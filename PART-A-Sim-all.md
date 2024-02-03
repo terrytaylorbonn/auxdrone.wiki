@@ -4,7 +4,7 @@ In this part all components are simulated (including the world).
 
 
 
-*Above: The PixHawk flight controller (FC) (left) and the simulated FC (SITL)*
+*Above: The PixHawk flight controller (FC) (left) and the simulated FC (SITL) (right)*
 
 The flight controller (FC) is a small computer that is the brains that keeps a quad copter in the air. The only control surfaces a copter has are the 4 rotors. A human can not fly such a complex aircraft. That's the job of the FC. 
 
