@@ -10,4 +10,4 @@ For (draft) details see the first chapter in
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e1b2a4f7-8219-48b3-8aee-22d63b284a25)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0757a548-c42d-4944-b94f-64419406a6ff)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fe76efcf-abc0-4030-b0bc-394c0ba34ebc)
