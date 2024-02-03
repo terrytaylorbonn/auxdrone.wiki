@@ -1,4 +1,4 @@
-I created several demos for key stages of my drone project. 
+The following are demos for key stages of my drone project I have completed so far (the latest is #3). 
 
 1 **[All sim](All-simulation) (Dec 2023).** I did the examples from a Youtube demo series (https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6) that was the only start-to-finish step-by-step demo I could find. 
 
