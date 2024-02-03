@@ -1,4 +1,10 @@
-The robot operating system (ROS, ROS2) is a messaging system that allows components on the drone to communicate via standard messages.
+The robot operating system (ROS, ROS2) is a messaging system that allows components on the drone to communicate via standard messages. 
+
+I've done a few demos, but would be a good idea to master the basics sometime.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dda5441f-e921-46ed-bfcd-128174080175)
+
+
 
 The CC would be the ROS master that is the central hub for messaging.
 
