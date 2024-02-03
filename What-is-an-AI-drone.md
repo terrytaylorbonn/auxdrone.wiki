@@ -17,5 +17,11 @@ In screenshot below note the red square. This is the mission map from the missio
 
 There is no actual AI in the above, but it shows half of what I am working on. The other half would be the AI part, such as a visual spectrum AI camera that recognizes people or objects and then "commandeers" the drone for specific action. 
 
+PS: URLs of interest:
+- https://draganfly.com/#
+- https://www.adorama.com/fliskrdrr80d.html#main-product-tabs
+- https://www.edmundoptics.com/f/point-grey-chameleon3-usb-30-cameras/15023/#
+- https://www.youtube.com/watch?v=NDKlHrgk56s
+- https://www.parrot.com/us/drones/anafi-usa
 
 
