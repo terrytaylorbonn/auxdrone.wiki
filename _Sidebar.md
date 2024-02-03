@@ -1,8 +1,8 @@
 [Overview](Home)
 - [Demos](Demos)
-  - 1 [All sim (1a+1b)](All simulation) 
-  - 2 [Partial sim (1a + real AI CC/camera), no Gazebo](Progress)
-  - 3 [Partial sim + Gazebo](Progress-Gazebo-simulation)
+  - 1 [All sim](All simulation) 
+  - 2 [Partial sim + real CC/camera (no Gaz)](Progress)
+  - 3 [Partial sim + Gaz](Progress-Gazebo-simulation)
 - [AI drone build process](Ai-drone-build-process)
 - [Documentation](Documentation)
 
