@@ -4,7 +4,7 @@
 
 For (draft) details see the first chapter in 
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
-- Document **3a_pymavlink_vxx_24.xxxx_(haar_only).docx** first chapter 
+- Document **3a_pymavlink_vxx_24.xxxx_(haar_only).docx** first chapter section "4 Load and run mission (CC/AI_script control) (MP not required)"
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8c1c8e74-0172-41d0-9c4c-280c6d1c6a26)
 
