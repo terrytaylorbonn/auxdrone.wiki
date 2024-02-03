@@ -2,7 +2,7 @@
 - [Demos](Demos)
   - 1 [All sim](All-simulation) 
   - 2 [Partial sim + real CC/cam (no Gaz)](Partial-sim-no-Gaz)
-  - 3 [Partial sim + real CC/cam + Gaz](Partial-sim-Gaz)
+  - 3 [Partial sim + real CC/cam + Gaz](Partial-sim-with-Gaz)
 - [AI drone build process](Ai-drone-build-process)
 - [Documentation](Documentation)
 
