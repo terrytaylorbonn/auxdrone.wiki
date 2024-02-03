@@ -6,3 +6,9 @@ For (draft) details see the first chapter in
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 - Document **3a_pymavlink_vxx_24.xxxx_(haar_only).docx** first chapter 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/49ee9f1f-441e-4a52-8c73-82e835ce6f5c)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/94f87ca2-d9d1-4ff3-95e9-c6c3ab5cd4fe)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0757a548-c42d-4944-b94f-64419406a6ff)
