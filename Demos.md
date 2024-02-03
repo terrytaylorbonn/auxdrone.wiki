@@ -8,4 +8,6 @@ It took me a few weeks, but somehow got it running. My doc is still a big rough,
 
 2 **[Partial sim + real CC/cam (no Gaz)](Progress).**
 
-3 **[Partial sim + real CC/cam + Gaz](Progress-Gazebo-simulation).**
+I repeated the first half of the original demo, but this time used a real companion computer (CC) and camera. I used Haarcascades for object recognition (AI).
+
+3 **[Partial sim + real CC/cam + Gaz](Progress-Gazebo-simulation).**  
