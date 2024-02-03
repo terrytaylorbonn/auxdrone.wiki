@@ -1,8 +1,7 @@
 In this all components are simulated (including the world). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4253f80-e237-4ec4-9edf-174bcb9dda8d)  
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ea7f91d8-85eb-4d5d-84e8-3405b08a6350)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dde05acb-6228-4387-ab1f-219e3968dea4)
 
 
 
