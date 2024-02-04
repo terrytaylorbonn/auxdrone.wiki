@@ -1,10 +1,10 @@
+*This wiki is a work in progress (WIP, an acronym you will see often). My eventual goal is a wiki (or some other publishing format) that describes the main AI drone concepts and provides step-by-step instructions on how to build an AI drone.*
+
 I am building an AI drone. This is the wiki (a work in progress) that 
 - Provides an overview of the AI drone building process 
 - References the .docx (MS Word) docs on my Gdrive (see the URL in the footer below) that provide the detailed instructions (and tech notes)
 
 **For current progress see [Demos](Demos).** 
-
-*This is a work in progress (WIP, an acronym you will see often). My eventual goal is a Wiki (or some other publishing format) that describes the main AI drone concepts and provides step-by-step instructions on how to build an AI drone.*
 
 The organization and structure of this wiki and the docs are my own. I learned how to build (simulated) AI drones by doing Youtube examples. 
 
