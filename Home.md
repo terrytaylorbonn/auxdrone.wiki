@@ -4,6 +4,8 @@ I am building an AI drone. This is the wiki (a work in progress) that
 
 **For current progress see [Demos](Demos).** 
 
+*This is a work in progress (WIP, an acronym you will see often). My eventual goal is a Wiki (or some other publishing format) that describes the main AI drone concepts and provides step-by-step instructions on how to build an AI drone.*
+
 The organization and structure of this wiki and the docs are my own. I learned how to build (simulated) AI drones by doing Youtube examples. 
 
 Why "Aux"? In November 2023 I started talking with Auxiliumua.org (an American NGO) about the possibility of working on Auxilium drone projects in Ukraine. The company and the drone projects really intrigued me. Such a project would also be a good way to improve Linux, Python and C++ skills.
