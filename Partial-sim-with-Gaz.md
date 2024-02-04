@@ -2,7 +2,7 @@
 
 **[PART B Sim partial](PART-B-Sim-partial)**.  I ran a simulation with Gazebo (simulation of world and copter), real camera + AI (python script), and python script to load mission plan (created in Mission Planner) and run the mission (using mavlink commands to the sim copter). I restarted everything before starting, and everything up no problem. 
 
-*Note: There was one problem I have no figured out yet. The simulation camera does not work (I don't need it anyway). This is probably because I had a previous different version of ROS installed. I got some error messages about this during ROS installation. ROS is difficult to uninstall (I normally reinstall the OS before installing a new version of ROS).*
+*Note: The simulation camera does not work (I don't need it anyway). This is probably because I had a previous different version of ROS installed. I got some error messages about this during ROS installation. ROS is difficult to uninstall (I normally reinstall the OS before installing a new version of ROS).*
 
 For (draft) details see the first chapter in 
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
