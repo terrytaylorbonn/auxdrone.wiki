@@ -6,7 +6,7 @@ In script I modified for this example the above screenshot does not show the tra
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/781af8e5-9c25-434b-bbde-6bac8d5b4dc1)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5640921e-8cf3-4bc7-baf6-ad6ef9bbb23d)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ffd849b-6a70-4ccc-b261-e0c949266f23)
 
 
 For (draft) details see the first chapter in 
