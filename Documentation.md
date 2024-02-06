@@ -17,3 +17,5 @@ Gdrive is simple and gets the job done. And its easy to access while on Windows,
 Git wiki is simple, reliable, and gets the job done. There are other tools, but you end up spending a lot of time on installation, formatting and maintenance (assuming they work reliably). My original plan was to use Gitbook, but the 5-10 sec delay when opening/saving pages was not acceptable (Git wiki < 1 sec). 
 
 Note that if I change one letter on a wiki page, then Git does a commit and creates a new revision. There is no simple versioning system (Git is designed for code, not docs).
+
+Update: I had actually started using Gitbook for this wiki, but ran into some issues with Gitsync (it simple stopped syncing). The following recent webpage from Git sums it up well (https://www.gitbook.com/blog/new-in-gitbook-ai-writing): *We’ve been working on boosting GitBook’s performance across the board recently, and with this release we’ve made some big improvements to GitHub and GitLab Sync. We’ll be diving into this in more detail with a follow-up post soon, but for now you should notice some nice increases in both speed and reliability when you sync.* 
