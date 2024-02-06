@@ -14,10 +14,10 @@ For (draft) details see the first chapter in
 
 FYI: There are many mediapipe variations to use. These are also interesting. 
 
-Drawing with the finger.
+Drawing with the finger (left) or (right) using full body gestures (this would best for controlling a copter outside, but these mediapipe examples (that I found) do not contain the recognition part, only the tracing)... maybe do this in the near future).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8056b0ff-fdbc-4332-b977-9851c07b3e22)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8056b0ff-fdbc-4332-b977-9851c07b3e22)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/391d5269-2f03-40f8-8d03-3330d974e46b)
 
-Using full body gestures (this would best for controlling a copter outside, but these mediapipe examples (that I found) do not contain the recognition part, only the tracing)... maybe do this in the near future).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/391d5269-2f03-40f8-8d03-3330d974e46b)
+
+
