@@ -4,7 +4,7 @@
 
 In script I modified for this example the above screenshot does not show the tracing. Below are examples from the unmodified script that show the tracing.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b650ffaa-f97d-4254-90e9-e232446b53c0)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/781af8e5-9c25-434b-bbde-6bac8d5b4dc1)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5640921e-8cf3-4bc7-baf6-ad6ef9bbb23d)
 
