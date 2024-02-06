@@ -1,7 +1,6 @@
 (6 Feb 2024). Uses mediapipe AI to recognize hand gestures (open, closed right hand) to control the simulated copter flight. In this example holding up an open right hand (in front of usb camera) causes the sim copter to pause the mission (the CC could then take over control). A close right hand (fist) continues the mission.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b69e1203-08f3-4c11-9a72-4f3b9afc7e7c)  
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/10c35391-f724-402f-b36d-6bba0a427578)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b69e1203-08f3-4c11-9a72-4f3b9afc7e7c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/10c35391-f724-402f-b36d-6bba0a427578)
 
 
 In script I modified for this example the above screenshot does not show the tracing. Below are examples from the unmodified script that show the tracing.
