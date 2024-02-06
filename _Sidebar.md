@@ -4,7 +4,7 @@
   - 1 [All sim](All-simulation) 
   - 2 [Partial sim + real CC/cam (no Gaz)](Partial-sim-no-Gaz)
   - 3 [Partial sim + real CC/cam + Gaz](Partial-sim-with-Gaz)
-  - 4 [Gesture flight control (WIP)](Partial-sim-with-gesture-control)
+  - 4 [Gesture flight control](Partial-sim-with-gesture-control)
 
 - [AI drone build process](Ai-drone-build-process)
 - [Documentation](Documentation)
