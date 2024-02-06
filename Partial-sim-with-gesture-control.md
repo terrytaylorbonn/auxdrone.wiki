@@ -21,4 +21,4 @@ Drawing with the finger.
 
 Using full body gestures (this would best for controlling a copter outside, but these mediapipe examples (that I found) do not contain the recognition part, only the tracing)... maybe do this in the near future).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b40c1e7b-f6bb-4704-acca-d5a354f9aa59)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/391d5269-2f03-40f8-8d03-3330d974e46b)
