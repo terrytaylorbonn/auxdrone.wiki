@@ -2,6 +2,12 @@
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b69e1203-08f3-4c11-9a72-4f3b9afc7e7c)
 
+In script I modified for this example the above screenshot does not show the tracing. Below are examples from the unmodified script that show the tracing.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b650ffaa-f97d-4254-90e9-e232446b53c0)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5640921e-8cf3-4bc7-baf6-ad6ef9bbb23d)
+
 
 For (draft) details see the first chapter in 
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
