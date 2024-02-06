@@ -18,6 +18,6 @@ Drawing with the finger (left) or (right) using full body gestures (this would b
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8056b0ff-fdbc-4332-b977-9851c07b3e22)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/391d5269-2f03-40f8-8d03-3330d974e46b)
 
+Note that gestures are not exactly a part of my eventual goal. But I thought it would be interesting to be able to control a copter with gestures. Note that mediapipe has a full suite of AI tools.
 
-
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e9af616f-3119-4bc1-992a-cb811d380a18)
