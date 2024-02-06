@@ -7,3 +7,6 @@ For (draft) details see the first chapter in
 - Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 - Document **3a-1_pymavlink_mediapipe_vxx_24.xxxx.docx** first chapter section "24.0206-1 guesture control (works)"
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4fe91a32-211c-4c35-9386-2ea1ccb7607f)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b40c1e7b-f6bb-4704-acca-d5a354f9aa59)
