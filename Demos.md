@@ -5,3 +5,5 @@ The following are demos for key stages of my drone project I have completed so f
 2 **[Partial sim + real CC/cam (no Gaz)](Partial-sim-no-Gaz) (Jan 2024).** I repeated the first half of the original demo, but this time used a real companion computer (CC) and camera. I used Haarcascades for object recognition (AI).
 
 3 **[Partial sim + real CC/cam + Gaz](Partial-sim-with-Gaz) (Feb 2024).** I repeated the simulation with the CC/camera but this time added Gazebo (world sim tool). 
+
+4 **[Gesture flight control](Partial-sim-with-gesture-control) (6 Feb 2024).** Uses mediapipe AI to recognize hand gestures (open, closed right hand) to control the simulated copter flight. In this example holding up an open right hand (in front of usb camera) causes the sim copter to pause the mission (the CC could then take over control). A close right hand (fist) continues the mission. 
