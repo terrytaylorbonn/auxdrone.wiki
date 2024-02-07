@@ -3,7 +3,7 @@
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b69e1203-08f3-4c11-9a72-4f3b9afc7e7c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/10c35391-f724-402f-b36d-6bba0a427578)
 
 
-In script I modified for this example the above screenshot does not show the tracing. Below are examples from the unmodified script that show the tracing.
+In script I modified for this example the above screenshot does not show the tracing (actually it does, but not long enough for you to see it). Below are examples from the unmodified script that show the tracing.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/781af8e5-9c25-434b-bbde-6bac8d5b4dc1)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ffd849b-6a70-4ccc-b261-e0c949266f23)
 
