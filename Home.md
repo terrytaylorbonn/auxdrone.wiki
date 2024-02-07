@@ -1,6 +1,6 @@
 I am building an AI drone. This wiki 
 - Provides high level info and concepts
-- References the .docx (MS Word) docs on my Gdrive (see the URL in the footer below) that provide the detailed instructions (and tech notes)
+- References the .docx (MS Word) docs on my Gdrive (URL in the footer below) that provide detailed instructions and tech notes
 
 Main chapters:
 - [Overview](Overview) (see especially **[Demos](Demos)**).
