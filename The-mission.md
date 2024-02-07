@@ -10,11 +10,11 @@ This new AI tech has made it possible for hobbyists (which I will be for the for
 
 **3 Getting started**
 
-The challenge was getting started. I could not find any decent start-to-finish examples or good system level explanations. I then a start-to-finish example "[Intelligent Drone System Overview](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6)" that provide what I was looking for (except it was 4 years old and missing some key details... took weeks to get everything working). The author was part of group in Texas. I was doing this on my own, so I need accurate docs.
+The challenge has been getting started. After weeks of searching, I found a start-to-finish example "[Intelligent Drone System Overview](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6)" that basically provide what I was looking for (except it was 4 years old and missing some key details). The author was part of group in Texas, but I was doing this on my own. The missing details in the docs made it quite a challenge.
 
 **4 My docs**
 
-So I started creating [my own docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). That also provided a systematic view of the whole process.
+So I created [my own docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) that also provided a systematic view of the whole process.
 
 **5 AI**
 
