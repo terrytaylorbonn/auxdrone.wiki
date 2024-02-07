@@ -1,4 +1,8 @@
+ 
 
+**1 AI**
+
+In fall of 2023 I started doing AI hands-on examples ([8a/b](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q)).
 
 
 
