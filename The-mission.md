@@ -4,6 +4,8 @@
 
 In fall of 2023 I started doing AI hands-on examples ([8a/b](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q)). AI can't (safely) drive cars, and has no real intelligence. But the current algorithms can do amazing things and are extremely useful (just like Google search, speecht to text, translate, etc). Especially for aerial platforms (which are much easier for AI than ground based). 
 
+AI is the key. Object detection, recognition, autonomous missions. With AI a drone can remain operational even if the link has been jammed.
+
 **2 The rapid advancement in hobbyist drones**
 
 This new AI tech has made it possible for hobbyists (which I will be for the forseeable future) to create drones with capabilities that a few years ago were only for the military or industry. The drone war in Ukraine perhaps accelerated this trend. 
@@ -16,11 +18,7 @@ The challenge has been getting started. After weeks of searching, I found a star
 
 So I created [my own docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) that also provided a systematic view of the whole process.
 
-**5 AI**
-
-AI is the key. Object detection, recognition, autonomous missions. With AI a drone can remain operational even if the link has been jammed.
-
-**6 Mission strategy**
+**5 Mission strategy**
 
 My mission strategy in order to succesfully make progress while working alone is:
 - Stay focused on the current key technologies. Ukrainians drone builders have learned the importance of this.
