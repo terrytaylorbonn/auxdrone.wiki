@@ -23,7 +23,7 @@ So I created [my own docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PI
 My mission strategy in order to succesfully make progress while working alone is:
 - Stay focused on the current key technologies. Ukrainians drone builders have learned the importance of this.
 - Remain practical. Quickly build new versions with the cheapest, simplest implementation that gets the job done (learn from the Ukrainians).
-- Explore various technologies (ROS, Matlab, cameras, etc), focus on the key ones
+- Explore various technologies (ROS, Matlab, cameras, etc), thus being read to quickly come up to speed for new requirements
 - Simulate then build
 - Avoid hitting the wall (getting lost in tech rabbit holes)
 - Document 
