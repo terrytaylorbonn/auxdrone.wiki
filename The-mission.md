@@ -6,7 +6,7 @@ In fall of 2023 I started doing AI hands-on examples ([8a/b](https://drive.googl
 
 **2 The rapid advancement in hobbyist drones**
 
-This new AI tech has made it possible for hobbyists (which I will be for the forseeable future) to create drones with capabilities that were only for the military or industry. The drone war in Ukraine perhaps accelerated this trend. 
+This new AI tech has made it possible for hobbyists (which I will be for the forseeable future) to create drones with capabilities that a few years ago were only for the military or industry. The drone war in Ukraine perhaps accelerated this trend. 
 
 **3 Getting started**
 
