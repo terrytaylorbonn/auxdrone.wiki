@@ -2,7 +2,7 @@
 
 **1 AI**
 
-In fall of 2023 I started doing AI hands-on examples ([8a/b](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q)). AI can't (safely) drive cars, and has no real intelligence. But the current algorithms can do amazing things and are extremely useful (just like Google search, speecht to text, translate, etc). Especially for aerial platforms. 
+In fall of 2023 I started doing AI hands-on examples ([8a/b](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q)). AI can't (safely) drive cars, and has no real intelligence. But the current algorithms can do amazing things and are extremely useful (just like Google search, speecht to text, translate, etc). Especially for aerial platforms (which are much easier for AI than ground based). 
 
 **2 The rapid advancement in hobbyist drones**
 
