@@ -23,6 +23,17 @@ So I started creating [my own docs](https://drive.google.com/drive/folders/1HrzL
 
 **5 AI**
 
+AI is the key. Object detection, recognition, autonomous missions. With AI a drone can remain operational even if the link has been jammed.
+
+**6 Mission strategy**
+
+The key approaches:
+- Manuever in the center of the action. What I mean is focusing on the moving center of technology focus. Ukrainians drone builders have learned the importance of this.
+- Remain practical. The cheapest, simplest implementation that gets the job done.
+- Explore various technologies (ROS, Matlab, cameras, etc)
+- Simulate then build
+- Avoid hitting the wall (geting lost in tech rabbit holes). 
+- Documentation
 
 
 
