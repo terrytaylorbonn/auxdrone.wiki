@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Overview](Overview)
+[Intro](Overview)
 - [Demos](Demos)
 - [The mission](The-mission)
 - [What is an AI drone?](What-is-an-AI-drone)
