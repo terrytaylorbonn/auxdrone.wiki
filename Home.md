@@ -1,15 +1,15 @@
-*This wiki is a work in progress (WIP, an acronym you will see often). My eventual goal is a wiki (or some other publishing format) that describes the main AI drone concepts and provides step-by-step instructions on how to build an AI drone.*
-
 I am building an AI drone. This wiki 
-- Provides an overview of the AI drone building process 
+- Provides high level info and concepts
 - References the .docx (MS Word) docs on my Gdrive (see the URL in the footer below) that provide the detailed instructions (and tech notes)
 
-**For current progress see [Demos](Demos).** 
+Main chapters:
+- [Overview](Overview) (see especially **[Demos](Demos)**).
+- [PART A Sim all](PART-A-Sim-all)
+- [PART B Sim partial](PART-B-Sim-partial)
+- [PART C Real drone](PART-C-Real-drone)
+- [PART D Further study](PART-D-Further-study)
 
-The organization and structure of this wiki and the docs are my own. I learned how to build (simulated) AI drones by doing Youtube examples. 
-
-Why "Aux"? In November 2023 I started talking with Auxiliumua.org (an American NGO) about the possibility of working on Auxilium drone projects in Ukraine. The company and the drone projects really intrigued me. Such a project would also be a good way to improve Linux, Python and C++ skills.
+**Why "Aux"?** In November 2023 I started talking with Auxiliumua.org (an American NGO) about the possibility of working on Auxilium drone projects in Ukraine. The company and the drone projects really intrigued me. Such a project would also be a good way to improve Linux, Python and C++ skills.
   
-So I started to research and hack away. I had already started doing AI examples (openCV, TensorFlow, Pytorch, etc.) in September 2023. My notes (docs 7a/b, 8, 9) are available on my Google Drive @ [https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q). I had no previous drone experience, and I was working alone with only search engines, Youtube and StackOverflow for assistance. Detailed documentation is critical in such a situation. 
 
 
