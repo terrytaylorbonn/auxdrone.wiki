@@ -6,12 +6,7 @@ In fall of 2023 I started doing AI hands-on examples ([8a/b](https://drive.googl
 
 **2 The 2 drone worlds**
 
-This new AI tech was making it possible to combine 2 worlds:
-
-- Hobbyists, with open source (very sophisticated hobbyists).
-- Military 
-
-The drone war in Ukraine perhaps accelerated this trend. 
+This new AI tech has made it possible for non-military (hobbyists) to create drones with capabilities that were only for the military. The drone war in Ukraine perhaps accelerated this trend. 
 
 **3 Getting started**
 
