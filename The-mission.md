@@ -22,13 +22,13 @@ AI is the key. Object detection, recognition, autonomous missions. With AI a dro
 
 **6 Mission strategy**
 
-The key approaches:
-- Manuever in the center of the action. What I mean is focusing on the moving center of technology focus. Ukrainians drone builders have learned the importance of this.
-- Remain practical. The cheapest, simplest implementation that gets the job done.
-- Explore various technologies (ROS, Matlab, cameras, etc)
+My mission strategy in order to succesfully make progress while working alone is:
+- Stay focused on the current key technologies. Ukrainians drone builders have learned the importance of this.
+- Remain practical. The cheapest, simplest implementation that gets the job done (learn from the Ukrainians).
+- Explore various technologies (ROS, Matlab, cameras, etc), focus on the key ones
 - Simulate then build
-- Avoid hitting the wall (geting lost in tech rabbit holes). 
-- Documentation
+- Avoid hitting the wall (getting lost in tech rabbit holes)
+- Document 
 
 
 
