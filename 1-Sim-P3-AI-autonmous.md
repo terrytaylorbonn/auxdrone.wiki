@@ -5,4 +5,4 @@ In 3a run darknet yolo for object recognition from camera image.
 
 In 3b use lidar to avoid hitting objects.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/18533201-6d4a-4aff-a4d0-0798de1f5752)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/108c2c14-a6e1-4eae-8061-ac57461255d4)
