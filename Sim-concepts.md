@@ -29,6 +29,8 @@ Below is a good diagram from Intelligent Quads. A college student put that great
 
 ** The FC firmware program (an autopilot) that actually flies the copter only by changing rotor speed (a complex task) is called "Ardupilot" ("Ardu" = Arduino, the platform that ran the initial versions of the autopilot). Note that the GCS (creates the flight plan that the FC implements) and the CC (sends flight commands to the FC) are also "autopilots", but they never referred to as such in any Ardupilot docs. I [personally found this to be very confusing.
 
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e31b5a4-3ab4-4e0d-9ff0-30fc0bf72317)
 https://ardupilot.org/dev/docs/mavlink-basics.html (mission planner on left)
 
