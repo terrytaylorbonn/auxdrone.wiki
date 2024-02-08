@@ -1,6 +1,15 @@
-The Gdrive document 1_sim_all_P1_basic_setup_.docx (draft) shows how to set up the basic core Gazebo world/drone simulation in Linux.
+The Gdrive document 1_sim_all_P1_core_.docx (draft) shows how to set up the basic core Gazebo world/drone simulation in Linux.
+
+In the diagram below:
+- Vidoe 02: Install SITL (includes Mavproxy)
+- Video 03: Install QGC.
+- Video 04: Install Gazebo (includes APM (ArduPilot MavROS? plugin ==) and Camera. ROS Plugin installed later???
+- Video 05: Install ROS (included MavROS).
+
+I will add the port numbers later.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/45af97a3-4280-4a67-b759-d177d267e4e6)  
 
 
+== https://github.com/mavlink/mavros/blob/ros2/mavros/launch/apm.launch
 
