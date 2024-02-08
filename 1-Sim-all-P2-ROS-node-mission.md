@@ -5,10 +5,10 @@ In the diagram below:
 - Video 08: Create .cpp code that runs a mission.
 
 Startup sequence
-  1 Roslaunch runway.launch (starts GAZ and the non-existent ROS master)
-  2 SITL
-  3 MavROS (Roslaunch APM)
-  4 Rosrun .cpp
+  - 1 Roslaunch runway.launch (starts GAZ and the non-existent ROS master)
+  - 2 SITL
+  - 3 MavROS (Roslaunch APM)
+  - 4 Rosrun .cpp
 
 I will add the port numbers later.
 
