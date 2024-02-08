@@ -34,4 +34,9 @@ https://ardupilot.org/dev/docs/mavlink-basics.html (mission planner on left)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/43b70bfe-3c1f-4247-9a0b-8465ff911960)
 
+The flight controller (FC) is a small computer that is the brains that keeps a quad copter in the air. The only control surfaces a copter has are the 4 rotors. A human can not fly such a complex aircraft. That's the job of the FC. 
+
+You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  
+
+But you may not have any components when you first start. You have no idea what you want to do. The solution: Simulate all the components. Include the world the sim copter flies in.
 
