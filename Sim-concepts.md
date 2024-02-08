@@ -1,6 +1,9 @@
 The Gdrive document 0_concepts_.docx (draft) explains the concepts (as I understand them) for the AI drone project. 
 
 
+
+
+
 I started with an outdated 4-year-old Youtube demo series that was missing a few critical details, and after a few weeks had it all up and running and documented in detail (I could not find a better example of the entired simulation process). My steps are very reproducible (you can do this no problem if you follow the 100+ numbered steps in the .docx carefully).
 
 
@@ -25,3 +28,10 @@ Below is a good diagram from Intelligent Quads. A college student put that great
 - (4) GCS (ground control software that runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
 
 ** The FC firmware program (an autopilot) that actually flies the copter only by changing rotor speed (a complex task) is called "Ardupilot" ("Ardu" = Arduino, the platform that ran the initial versions of the autopilot). Note that the GCS (creates the flight plan that the FC implements) and the CC (sends flight commands to the FC) are also "autopilots", but they never referred to as such in any Ardupilot docs. I [personally found this to be very confusing.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e31b5a4-3ab4-4e0d-9ff0-30fc0bf72317)
+https://ardupilot.org/dev/docs/mavlink-basics.html (mission planner on left)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/43b70bfe-3c1f-4247-9a0b-8465ff911960)
+
+
