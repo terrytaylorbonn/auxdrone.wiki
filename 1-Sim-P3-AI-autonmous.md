@@ -1,8 +1,9 @@
-In 3a run darknet yolo for object recognition from camera image.
+In P3a run darknet yolo for object recognition from camera image.
+sub.cpp gets callback from yolo with recognized frames.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cc4a0ade-1661-446b-9933-0411ab2c31a6)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0bb359f3-7c31-4d5b-a678-3ccacfc8b1db)
 
 
-In 3b use lidar to avoid hitting objects.
+In P3b use lidar to avoid hitting objects.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/108c2c14-a6e1-4eae-8061-ac57461255d4)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/eb6d6853-e78f-437f-9828-5b39093bba5f)
