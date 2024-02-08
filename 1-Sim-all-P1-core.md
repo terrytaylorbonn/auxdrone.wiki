@@ -2,9 +2,9 @@ The Gdrive document 1_sim_all_P1_core_.docx (draft) shows how to set up the basi
 
 In the diagram below:
 - Vidoe 02: Install SITL (includes Mavproxy)
-- Video 03: Install QGC.
+- Video 03: Install QGC (QGroundControl, used to display flight path (no Gazebo installed yet). This is not really needed? 
 - Video 04: Install Gazebo (includes APM (ArduPilot MavROS? plugin ==) and Camera. ROS Plugin installed later???
-- Video 05: Install ROS (included MavROS).
+- Video 05: Install ROS (includes MavROS)
 
 I will add the port numbers later.
 
