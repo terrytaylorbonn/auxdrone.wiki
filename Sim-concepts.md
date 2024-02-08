@@ -1,5 +1,9 @@
 The Gdrive document 0_concepts_.docx (draft) explains the concepts (as I understand them) for the AI drone project. 
 
+
+I started with an outdated 4-year-old Youtube demo series that was missing a few critical details, and after a few weeks had it all up and running and documented in detail (I could not find a better example of the entired simulation process). My steps are very reproducible (you can do this no problem if you follow the 100+ numbered steps in the .docx carefully).
+
+
 Below is a good diagram from Intelligent Quads. A college student put that great site together. The best overall presentation of the drone ecosystem that  I could find. I added the red lines.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aeba9d4b-51f5-4360-9c67-d98bfb9d2d26)
