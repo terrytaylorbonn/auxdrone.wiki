@@ -1,4 +1,4 @@
-The following are demos for key stages of the AI drone project (the latest is #4). 
+The following are demos for of some of the things I got running (the latest is #4). 
 
 1 **[All sim](All-simulation) (Dec 2023).** I did the examples from a Youtube demo series (https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6) that was the only start-to-finish step-by-step demo I could find. 
 
