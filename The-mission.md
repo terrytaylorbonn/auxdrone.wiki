@@ -1,4 +1,4 @@
- 
+ The following describes the evolution of my mission to build an AI drone.
 
 **1 AI**
 
