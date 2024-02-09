@@ -1,10 +1,10 @@
 The Gdrive document 1_sim_all_P1_core_.docx (draft) shows how to set up the basic core Gazebo world/drone simulation in Linux.
 
 In the diagram below:
-- **Vidoe 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
-- Video 03: Install QGC (QGroundControl, used to display flight path (no Gazebo installed yet). This is not really needed? 
-- Video 04: Install Gazebo (includes APM (ArduPilot MavROS? plugin ==) and Camera. ROS Plugin installed later???
-- Video 05: Install ROS (includes MavROS)
+- **Vidoe 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 install future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
+- **Video 03: Install QGC** (QGroundControl, used to display flight path (no Gazebo installed yet). This is not really needed? @110 download, chmod and run. 
+- **Video 04: Install Gazebo** (includes APM (ArduPilot MavROS? plugin ==) and Camera. ROS Plugin installed later???
+- **Video 05: Install ROS** (includes MavROS)
 
 I will add the port numbers later.
 
