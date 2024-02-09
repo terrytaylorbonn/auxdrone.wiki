@@ -7,3 +7,5 @@ The following are demos for of some of the things I got running (the latest is #
 3 **[Partial sim + real CC/cam + Gaz](Partial-sim-with-Gaz) (Feb 2024).** I repeated the simulation with the CC/camera but this time added Gazebo (world sim tool). 
 
 4 **[Gesture flight control](Partial-sim-with-gesture-control) (6 Feb 2024).** Uses mediapipe AI to recognize hand gestures (open, closed right hand) to control the simulated copter flight. In this example holding up an open right hand (in front of usb camera) causes the sim copter to pause the mission (the CC could then take over control). A close right hand (fist) continues the mission. 
+
+5 **[1 Sim all P1 core](1-Sim-all-P1-core)**. Did fresh install on new unbuntu (tt16 = 16th ubuntu version; required because only 1 ROS version on OS, and difficult to uninstall cleanly), ran thru P1 core, working, had some errors. Every installation a new experience. Doc 1_sim-all_P1_core_tt16_v44_.docx.
