@@ -1,5 +1,34 @@
+
+
+
 In P3a run darknet yolo for object recognition from camera image.
 sub.cpp gets callback from yolo with recognized frames.
+
+
+
+
+The Gdrive document 1_sim-all_P3_ai_auton_.docx (draft) shows how to create ROS programs for the Camera and Lidar.
+
+
+
+For the camera in the diagram below:
+- Vidoe 11: Install Darknet_ROS
+- Vidoe 12: Write sub.cpp
+- Vidoe 13: Run. Darket node get camera shots, sub.cpp gets Darknet boxes.
+
+Startup sequence 1
+.....
+
+Startup sequence 2 ??
+
+I will add the port numbers later.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/23400a66-4103-4e3d-961d-91ec81d22a47)
+
+
+
+
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0bb359f3-7c31-4d5b-a678-3ccacfc8b1db)
 
