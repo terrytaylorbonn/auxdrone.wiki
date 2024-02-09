@@ -9,8 +9,7 @@ In the diagram below:
 - **Video 09: Mavproxy commands**. @000 mode guided, arm throttle, takeoff 3. pos 30 0 0 (ned). @200 params. WPNAV_. speed, accel. param show WPNAV_SPEED (cm/sec). param set WPNAV_SPEED 100. pos 30 0 0. @345 setyaw 50 10 1 (degrees, per/sec, relative). @500 RTL_ params. mode rtl. @700 list of commands.
 - **Video 10: Gazebo modelling**.  @30 mercurial. clone gazebo models from osrf. add path to bashrc,source. @140 create hills.world. @250 create hills.launch. @310 roslaunch iq_sim hills.launch. #335 add models to world (hills, drone, standing person, truck). 
 
-
-I will add the port numbers later.
+I will add the port numbers and clean up diagram later.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/45af97a3-4280-4a67-b759-d177d267e4e6)  
 
