@@ -7,9 +7,9 @@ In the diagram below:
 - **Video 05: Install ROS** (includes MavROS, mavlink). @030 install ros (sources, keys, install). desktop full. @200 init rosdep, env update. build packages dependencies. @320 install catkin. dir. dependencies. Install mavros, mavlink (wstool, catkin build, etc). bashrc. @540 clone iq_sim ROS package.  @610 again catkin build.
 - **Video 06: Ros intro**. @100 install ros plugins (already in desktop). @150 roslaunch iq_sim runway.launch. @230 startsitl.sh. @345 rostopic list. rostopic echo. @520 takeoff, see rostopics. @850 launch mavros (roslaunch iq_sim apm.launch). rostopic list (has mavros topics, from fc). rostopic echo. rostopic list -v. rosmsg show (structure).
 - **Video 09: Mavproxy commands**. @000 mode guided, arm throttle, takeoff 3. pos 30 0 0 (ned). @200 params. WPNAV_. speed, accel. param show WPNAV_SPEED (cm/sec). param set WPNAV_SPEED 100. pos 30 0 0. @345 setyaw 50 10 1 (degrees, per/sec, relative). @500 RTL_ params. mode rtl. @700 list of commands.
-- **Video 10: Gazebo modelling**.  @30 mercurial. clone gazebo models from osrf. add path to bashrc,source. @140 create hills.world. @250 create hills.launch. @310 roslaunch iq_sim hills.launch. #335 add models to world (hills, drone, standing person, truck). 
+- **Video 10: Gazebo modelling**.  @30 mercurial. clone gazebo models from osrf. add path to bashrc,source. @140 create hills.world. @250 create hills.launch. @310 roslaunch iq_sim hills.launch. #335 add models to world (hills, drone, standing person, truck). save.
 
-I will add the port numbers and clean up diagram later.
+I will add the port numbers and clean up the diagram later.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/45af97a3-4280-4a67-b759-d177d267e4e6)  
 
