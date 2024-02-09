@@ -1,3 +1,5 @@
+THIS IS OUTDATED... WILL UPDATE LATER....
+
 The Gdrive document 0_concepts_.docx (draft) explains the concepts (as I understand them) for the AI drone project. 
 
 
