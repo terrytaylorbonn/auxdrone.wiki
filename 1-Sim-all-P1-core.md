@@ -4,7 +4,8 @@ In the diagram below:
 - **Vidoe 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 install future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
 - **Video 03: Install QGC** (QGroundControl, used to display flight path (no Gazebo installed yet). *Not really needed here.. use console map* @110 download, chmod and run. @300 start SITL. autoconnected. add waypoint. upload and fly. 
 - **Video 04: Install Gazebo** (includes APM (ArduPilot MavROS? plugin ==) and Camera. ROS Plugin installed later??? @100 get gazebo keys, download, install. @215 clone gazebo plugin (to AP). make, install. @420 bashrc. @450 run gazebo. @510 run sitl. @600 mavproxy takeoff. 
-- **Video 05: Install ROS** (includes MavROS, mavlink). @030 install ros (sources, keys, install). desktop full. @200 init rosdep, env update. build packages dependencies. @320 install catkin. dir. dependencies. Install mavros, mavlink (wstool, catkin build, etc). bashrc. @540 clon iq_sim ROS package.  @610 again catkin build.
+- **Video 05: Install ROS** (includes MavROS, mavlink). @030 install ros (sources, keys, install). desktop full. @200 init rosdep, env update. build packages dependencies. @320 install catkin. dir. dependencies. Install mavros, mavlink (wstool, catkin build, etc). bashrc. @540 clone iq_sim ROS package.  @610 again catkin build.
+- **Video 06: Ros intro**. @100 install ros plugins (already in desktop). @150 roslaunch iq_sim runway.launch. @230 startsitl.sh. @345 rostopic list. rostopic echo. @520 takeoff, see topics.   
 
 I will add the port numbers later.
 
