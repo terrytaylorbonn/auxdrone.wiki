@@ -31,6 +31,15 @@ Below is a good diagram from Intelligent Quads. A college student put that great
 
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4253f80-e237-4ec4-9edf-174bcb9dda8d)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ffc316c-828b-4135-93e6-1d3e5b19c167)
+
+
+
+*Above: The PixHawk flight controller (FC) (left) and the simulated FC (SITL) (center in purple, right in black)*
+
+
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e31b5a4-3ab4-4e0d-9ff0-30fc0bf72317)
 https://ardupilot.org/dev/docs/mavlink-basics.html (mission planner on left)
 
