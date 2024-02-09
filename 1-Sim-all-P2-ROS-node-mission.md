@@ -6,6 +6,7 @@ In the diagram below:
   - 2 startsitl.sh
   - 3 roslaunch iq_sim apm.launch (MavROS)
   - 4 rosrun iq_gnc square.cpp
+
 @1135 takeoff. 
 
 - **Video 08: Create ROS node mission code.** .cpp code that runs a mission.
