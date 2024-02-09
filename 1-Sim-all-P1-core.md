@@ -3,7 +3,7 @@ The Gdrive document 1_sim_all_P1_core_.docx (draft) shows how to set up the basi
 In the diagram below:
 - **Vidoe 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 install future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
 - **Video 03: Install QGC** (QGroundControl, used to display flight path (no Gazebo installed yet). *Not really needed here.. use console map* @110 download, chmod and run. @300 start SITL. autoconnected. add waypoint. upload and fly. 
-- **Video 04: Install Gazebo** (includes APM (ArduPilot MavROS? plugin ==) and Camera. ROS Plugin installed later???
+- **Video 04: Install Gazebo** (includes APM (ArduPilot MavROS? plugin ==) and Camera. ROS Plugin installed later??? @100 get gazebo keys, download, install. @215 clone gazebo plugin (to AP). make, install. @420 bashrc. @450 run gazebo. @510 run sitl. @600 mavproxy takeoff. 
 - **Video 05: Install ROS** (includes MavROS)
 
 I will add the port numbers later.
