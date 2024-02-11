@@ -3,12 +3,9 @@
 [Intro](Intro)
 
 - [Future AI quadcopter missions](The-mission)
-- [What is an AI drone?](What-is-an-AI-drone)
-
-
-- [AI drone build process](Ai-drone-build-process)
+- [An example mission](What-is-an-AI-drone)
+- [How this wiki is organized](Ai-drone-build-process)
 - [Documentation](Documentation)
-
 - [Demos](Demos)
 
 **[PART A Total simulation](PART-A-Sim-all)**
