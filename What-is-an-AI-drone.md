@@ -6,7 +6,8 @@ This page shows 2 examples.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 
-### 
+### Detecting land mines 
+
 Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums what I would like to do with an AI drone. 
 
 https://www.youtube.com/watch?v=L0LLey8mILc 
