@@ -8,6 +8,7 @@ Wiki content
 - [PART B Mission computer + peripherals](PART-B-Sim-partial) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) )
 - [PART C Complete mission platform](PART-C-Real-drone) (mission platforms that have been / will be flown)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 
   
 
