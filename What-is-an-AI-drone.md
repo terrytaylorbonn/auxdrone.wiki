@@ -20,8 +20,5 @@ In screenshot below note the red square. This is the mission map from the missio
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d96ad39-6838-42bd-a79e-11adbde492d9)
 
-There is no actual AI in the above, but it shows half of what I am working on (for example [Partial sim withGaz](Partial-sim-with-Gaz)). The other half would be the AI part, such as a visual spectrum AI camera that recognizes people or objects and then "commandeers" the drone for specific action. 
-
-
 
 
