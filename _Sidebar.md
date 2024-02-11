@@ -10,10 +10,10 @@
 
 **[PART A Total simulation](PART-A-Sim-all)**
 - [Sim all concepts](Sim-concepts)
-- [1 Sim all P1 core](1-Sim-all-P1-core)
-- [1 Sim all P2 ROS node mission](1-Sim-all-P2-ROS-node-mission)
-- [1 Sim all P3 AI autonomous](1-Sim-P3-AI-autonmous)
-- [1 Sim all P4 swarms](1-Sim-all-P4-other)
+- [P1 core](1-Sim-all-P1-core)
+- [P2 ROS node mission](1-Sim-all-P2-ROS-node-mission)
+- [P3 AI autonomous](1-Sim-P3-AI-autonmous)
+- [P4 swarms](1-Sim-all-P4-other)
 
 **[PART B Mission computer + peripherals](PART-B-Sim-partial)**
 - [Sim partial concepts](Sim-partial-concepts)
