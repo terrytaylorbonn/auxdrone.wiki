@@ -1,11 +1,15 @@
 [Home](Home)
 
 [Intro](Intro)
-- [Demos](Demos)
-- [The mission](The-mission)
+
+- [Future AI quadcopter missions](The-mission)
 - [What is an AI drone?](What-is-an-AI-drone)
+
+
 - [AI drone build process](Ai-drone-build-process)
 - [Documentation](Documentation)
+
+- [Demos](Demos)
 
 **[PART A Total simulation](PART-A-Sim-all)**
 - [Sim all concepts](Sim-concepts)
