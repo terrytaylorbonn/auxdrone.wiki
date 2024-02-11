@@ -1,8 +1,8 @@
-This is a wiki (a work in progress) 
+This wiki (a work in progress) 
 - Provides a complete overview of how to AI quadcopter drones. 
 - References the .docx (MS Word) docs on my Gdrive (URL in the footer below) that provide detailed instructions and tech notes
 
-Main chapters:
+Wiki content
 - [Intro](Intro) (see especially **[Demos](Demos)**).
 - [PART A Total simulation](PART-A-Sim-all) (total simulation of the world and copter)
 - [PART B Sim partial](PART-B-Sim-partial) (using a real companion computer with the sim copter)
