@@ -3,8 +3,8 @@
 **[Intro](Intro)**
 
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
-- [An example mission](Example-missions)
-- [An example platform](Example-platforms) 
+- [Example mission](Example-missions)
+- [Example platform](Example-platforms) 
 - [How this wiki is organized](Wiki-organization)
 - [Documentation](Documentation)
 - [Demos](Demos)
