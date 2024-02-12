@@ -2,26 +2,27 @@
 
 **[Intro](Intro)**
 
-- [Future AI quadcopter missions](The-mission)
-- [An example mission](What-is-an-AI-drone)
-- [An example platform](An-example-platform) 
-- [How this wiki is organized](Ai-drone-build-process)
+- [Future AI quadcopter missions](Future-AI-quadcopter-missions)
+- [An example mission](Example-missions)
+- [An example platform](Example-platforms) 
+- [How this wiki is organized](Wiki-organization)
 - [Documentation](Documentation)
 - [Demos](Demos)
 
 **[PART A Total simulation](PART-A-Sim-all)**
-- [Total sim concepts](Sim-concepts)
-- [P1 core](1-Sim-all-P1-core)
-- [P2 ROS node mission](1-Sim-all-P2-ROS-node-mission)
-- [P3 AI autonomous](1-Sim-P3-AI-autonmous)
-- [P4 swarms](1-Sim-all-P4-other)
+- [Total sim concepts](Total-sim-concepts)
+- [P1 core]Total-sim-P1-core)
+- [P2 ROS node mission](Total-sim-P2-ROS)
+- [P3 AI autonomous](Total-sim-P3-AI-autonomous)
+- [P4 swarms](Total-sim-P4-swarms)
+- [P5 Flight planners](Total-sim-P5-flight-planners)
 
 **[PART B Mission computer + peripherals](PART-B-Sim-partial)**
 - [Partial sim concepts](Sim-partial-concepts)
-- [2 Real AI CC + camera](2-Real-AI-CC-&-camera)
-- [3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC)
-- [4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC)
+- [CC1 Ubuntu](CC1-Ubuntu)
+- [CC2 PI4](CC2-PI4)
+- [CC3 Nvidia](CC2-Nvidia)
 
 **[PART C Complete mission platform](PART-C-Real-drone)**
-- [5 Holybro X500 Pixhawk6x PI4 ObjRecog](5-Drone-build)
+- [5 Holybro X500 Pixhawk6x PI4 ObjRecog](DB1-Holybro-X500)
 
