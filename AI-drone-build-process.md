@@ -1,4 +1,4 @@
-(how this wiki is organized)
+("how this wiki is organized")
 
 The diagram below sums up the long-term start-to-finish AI drone build process. The core focus is on the AI (object recognition), not the drone. 
 
