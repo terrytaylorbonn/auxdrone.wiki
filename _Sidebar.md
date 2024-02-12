@@ -24,5 +24,5 @@
 - [CC3 Nvidia](CC3-Nvidia)
 
 **[PART C Complete mission platform](PART-C-Complete-mission-platforms)**
-- [5 Holybro X500 Pixhawk6x PI4 ObjRecog](DB1-Holybro-X500)
+- [DB1 Holybro X500](DB1-Holybro-X500)
 
