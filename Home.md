@@ -1,5 +1,5 @@
 This wiki (a work in progress) 
-- Provides a complete overview of how to build AI quadcopter drones. 
+- Provides (will provide) a complete overview of how to build AI quadcopter drones. 
 - References the .docx (MS Word) docs on my Gdrive (URL in the footer below) that provide detailed instructions and tech notes
 
 Wiki content
