@@ -24,7 +24,7 @@
 **[PART C Complete mission platform](PART-C-Real-drone)**
 - [5 Drone build](5-Drone-build)
 
-**[----](PART-D-Further-study)**
+**[xxxx](PART-D-Further-study)**
 - [7 ROS](7-ROS)
 - [8 AI algorithms](8-AI-algorithms)
 
