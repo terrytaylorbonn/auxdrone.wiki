@@ -3,10 +3,12 @@
 The Gdrive document 0_concepts_.docx (draft) explains the concepts for the AI drone project. 
 
 Basic
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
-
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7f733a7f-a91b-4e9b-931c-f3b6fde6d2fd)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
+
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b57d64ea-a7c2-426d-bd97-8603895636be)
