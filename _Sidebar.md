@@ -1,6 +1,6 @@
-[Home](Home)
+**[Home](Home)**
 
-[Intro](Intro)
+**[Intro](Intro)**
 
 - [Future AI quadcopter missions](The-mission)
 - [An example mission](What-is-an-AI-drone)
