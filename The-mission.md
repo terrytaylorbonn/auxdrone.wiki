@@ -1,3 +1,5 @@
+("Future AI quadcopter missions")
+
 The future AI drone mission is changing.  In from lessons learned in Ukraine.  
 
 - Simple cheap quadcopters are a force be reckoned with.
