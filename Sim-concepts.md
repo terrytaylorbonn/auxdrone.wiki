@@ -1,11 +1,8 @@
-("Total simulation concepts")
+("Total simulation concepts") (this is very draft)
 
+The Gdrive document 0_concepts_.docx (draft) explains the concepts for the AI drone project. 
 
-## THIS IS OUTDATED... WILL UPDATE LATER....
-
-The Gdrive document 0_concepts_.docx (draft) explains the concepts (as I understand them) for the AI drone project. 
-
-
+Basic
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
 
 
