@@ -22,7 +22,7 @@
 - [4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC)
 
 **[PART C Complete mission platform](PART-C-Real-drone)**
-- [5 Holybro X500 Pixhawk6x PI4 Drone](5-Drone-build)
+- [5 Holybro X500 Pixhawk6x PI4 ObjRecog](5-Drone-build)
 
 **[xxxx](PART-D-Further-study)**
 - [7 ROS](7-ROS)
