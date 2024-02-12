@@ -17,7 +17,7 @@
 - [P4 swarms](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
 
-**[PART B Mission computer + peripherals](PART-B-Sim-partial)**
+**[PART B Companion computer + peripherals](PART-B-Sim-partial)**
 - [Partial sim concepts](Sim-partial-concepts)
 - [CC1 Ubuntu](CC1-Ubuntu)
 - [CC2 PI4](CC2-PI4)
