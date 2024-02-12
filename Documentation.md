@@ -6,17 +6,22 @@ Documentation is a critical part of this project.
 
 The above simple method avoids confusion and mistakes.
 
-**Don't use Git for examples** 
+**Why I do not use Git/Youtube** 
 
-IQ's docs include
+When you use Git/Youtube, mistakes happen (Github/Youtube are OK for general stuff, but not for step-by-step source of truth).
+
+For example, IQ's docs include
 - youtube videos
 - github pages
 - github code
 
-There's a few problems with doing things this way (sorry, I know everyone does it this way, Git does everything perfectly...).  For example: When I first went through this tutorial, I hit a roadblock halfway through. What happened? IQ used Git to store sample code (rather than just pasting in a word file like I do). Problem is, toward the end of the tutorial series changes were made to that code (a big config file for Gazebo). And stored in Git. So for anyone doing the tutorial, you clone for the first example and... "boom" it does not work.
+There's a few problems with doing things this way (sorry, I know everyone does it this way, Git does everything perfectly...).  
 
-My word files are numbered. Numbering things just makes sense.
+For example: 
+- When I first went through this tutorial, I hit a roadblock halfway through. What happened? IQ used Git to store sample code (rather than just pasting in a word file like I do). Problem is, toward the end of the tutorial series changes were made to that code (a big config file for Gazebo). And stored in Git. So for anyone doing the tutorial, you clone for the first example and... "boom" it does not work.
 
-My source of truth are my word files. I update them constantly. I use them to redo examples. Git is too complex of a tool to use. 
+- My word files steps are numbered. Numbering things just makes sense. IQ does not number steps (why?!? ... because the author is already overloaded working with Git while doing examples). Result: You miss critical steps.
 
-Youtube videos are great.. but they, like Git, get outdated. Too much trouble to redo, to update. 
+- My source of truth are my word files. I update them constantly. I use them to redo examples. Git is too complex of a tool to use. 
+
+- Youtube videos are great.. but they, like Git, get outdated. Too much trouble to redo, to update. 
