@@ -8,7 +8,7 @@ This page shows 2 examples.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 
-### Detecting land mines 
+### Detecting/neutralizing land mines mission
 
 Got a big mine field to clear? Even while the enemy is nearby? Send in a drone (at night) to survey, detect, and (now or later) neutralize the mines (drop a small explosive on them, one by one). And take very precise notes about all mission activity and results. 
 
