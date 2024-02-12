@@ -1,8 +1,8 @@
+("Part C complete mission platform")
+
 Build a real drone (with real CC, camera, and world), flight test, and test with flight planners.
 
 - [5 Drone build](5-Drone-build)
-
-- [6 Real CC flight commands -> Real FC (autonomous flight)](6-Real-CC-flight-commands-&-real-FC)
 
 I am not sure exactly what the final AI application will be, but maybe something like this. 
 
