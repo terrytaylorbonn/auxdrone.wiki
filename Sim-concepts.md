@@ -32,17 +32,7 @@ The following 2 images attempt to show how all the sim components communicate (p
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d040a29-e368-4514-8b20-35ee888bd8c8)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a897d3f4-f198-4aaa-a22d-9ac102c199ba)
 
 
-
-
-
-
-
 I started with an outdated 4-year-old Youtube demo series that was missing a few critical details, and after a few weeks had it all up and running and documented in detail (I could not find a better example of the entired simulation process). My steps are very reproducible (you can do this no problem if you follow the 100+ numbered steps in the .docx carefully).
-
-
-Below is a good diagram from Intelligent Quads. A college student put that great site together. The best overall presentation of the drone ecosystem that  I could find. I added the red lines.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aeba9d4b-51f5-4360-9c67-d98bfb9d2d26)
 
 - (1) Sim world (Gazebo) that includes
   - Sim external world (air, sun, land, objects). Gazebo takes care of all the physics simulation involving copter movement in air in response to rotor speed (for copter flight, this is not so important, so I avoid Gazebo for simpler options when possible).
