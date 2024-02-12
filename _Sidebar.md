@@ -9,14 +9,14 @@
 - [Demos](Demos)
 
 **[PART A Total simulation](PART-A-Sim-all)**
-- [Concepts](Sim-concepts)
+- [Total sim concepts](Sim-concepts)
 - [P1 core](1-Sim-all-P1-core)
 - [P2 ROS node mission](1-Sim-all-P2-ROS-node-mission)
 - [P3 AI autonomous](1-Sim-P3-AI-autonmous)
 - [P4 swarms](1-Sim-all-P4-other)
 
 **[PART B Mission computer + peripherals](PART-B-Sim-partial)**
-- [Sim partial concepts](Sim-partial-concepts)
+- [Partial sim concepts](Sim-partial-concepts)
 - [2 Real AI CC + camera](2-Real-AI-CC-&-camera)
 - [3 Real CC flight commands -> Sim FC](3-Real-CC-flight-commands-&-sim-FC)
 - [4 Flight plan -> Sim FC](4-Flight-plan-&-sim-FC)
