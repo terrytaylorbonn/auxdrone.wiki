@@ -9,7 +9,7 @@
 - [Demos](Demos)
 
 **[PART A Total simulation](PART-A-Sim-all)**
-- [Sim all concepts](Sim-concepts)
+- [Total simulation concepts](Sim-concepts)
 - [P1 core](1-Sim-all-P1-core)
 - [P2 ROS node mission](1-Sim-all-P2-ROS-node-mission)
 - [P3 AI autonomous](1-Sim-P3-AI-autonmous)
