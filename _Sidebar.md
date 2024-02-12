@@ -21,7 +21,7 @@
 - [Partial sim concepts](Sim-partial-concepts)
 - [CC1 Ubuntu](CC1-Ubuntu)
 - [CC2 PI4](CC2-PI4)
-- [CC3 Nvidia](CC2-Nvidia)
+- [CC3 Nvidia](CC3-Nvidia)
 
 **[PART C Complete mission platform](PART-C-Real-drone)**
 - [5 Holybro X500 Pixhawk6x PI4 ObjRecog](DB1-Holybro-X500)
