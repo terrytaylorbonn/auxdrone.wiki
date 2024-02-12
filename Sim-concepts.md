@@ -15,14 +15,26 @@ The copter can have a lot of components.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
 
 You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC.
+The flight controller (FC) is a small computer that is the brains that keeps a quad copter in the air. The only control surfaces a copter has are the 4 rotors. A human can not fly such a complex aircraft. That's the job of the FC. 
+
+You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  This is great when you have no idea what you want to build, or want to test without flying. 
+
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
 
-
-
-
+This diagram shows all the components of the first drop I simulated (and described in this part).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b57d64ea-a7c2-426d-bd97-8603895636be)
+
+The following 2 images attempt to show how all the sim components communicate (ports).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/46c04433-04e8-4d82-8114-4278db664837)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a897d3f4-f198-4aaa-a22d-9ac102c199ba)
+
+
+
+
+
 
 
 I started with an outdated 4-year-old Youtube demo series that was missing a few critical details, and after a few weeks had it all up and running and documented in detail (I could not find a better example of the entired simulation process). My steps are very reproducible (you can do this no problem if you follow the 100+ numbered steps in the .docx carefully).
@@ -49,26 +61,3 @@ Below is a good diagram from Intelligent Quads. A college student put that great
 - (4) GCS (ground control software that runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
 
 ** The FC firmware program (an autopilot) that actually flies the copter only by changing rotor speed (a complex task) is called "Ardupilot" ("Ardu" = Arduino, the platform that ran the initial versions of the autopilot). Note that the GCS (creates the flight plan that the FC implements) and the CC (sends flight commands to the FC) are also "autopilots", but they never referred to as such in any Ardupilot docs. I [personally found this to be very confusing.
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4253f80-e237-4ec4-9edf-174bcb9dda8d)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ffc316c-828b-4135-93e6-1d3e5b19c167)
-
-
-
-*Above: The PixHawk flight controller (FC) (left) and the simulated FC (SITL) (center in purple, right in black)*
-
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e31b5a4-3ab4-4e0d-9ff0-30fc0bf72317)
-https://ardupilot.org/dev/docs/mavlink-basics.html (mission planner on left)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/43b70bfe-3c1f-4247-9a0b-8465ff911960)
-
-The flight controller (FC) is a small computer that is the brains that keeps a quad copter in the air. The only control surfaces a copter has are the 4 rotors. A human can not fly such a complex aircraft. That's the job of the FC. 
-
-You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  
-
-But you may not have any components when you first start. You have no idea what you want to do. The solution: Simulate all the components. Include the world the sim copter flies in.
-
