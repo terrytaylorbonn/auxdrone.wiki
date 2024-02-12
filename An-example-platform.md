@@ -1,3 +1,6 @@
+Describe the components....
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/091891b9-db60-4b0b-bf89-768fbeecbca9)
 
 
 
