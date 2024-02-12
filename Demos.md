@@ -1,4 +1,4 @@
-The following are demos for of some of the things I got running. 
+The following are a few demos/samples for of some of the things I got running. 
 
 1 **[All sim](All-simulation) (Dec 2023, 09-12 Feb 24).** Dec 23 I did the examples from a Youtube demo series (https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6) that was the only start-to-finish step-by-step demo I could find. 9-12 Feb went thr the whole process again, updating, correcting errors.
 
