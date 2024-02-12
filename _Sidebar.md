@@ -5,7 +5,7 @@
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
 - [Example missions](Example-missions)
 - [Example platforms](Example-platforms) 
-- [How this wiki is organized](Wiki-organization)
+- [Wiki organization](Wiki-organization)
 - [Documentation](Documentation)
 - [Demos](Demos)
 
