@@ -1,4 +1,6 @@
-("PART B Partial simulation / Real Mission computer + peripherals")
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c0e9221-b610-40be-944a-eae17bf0c60c)
+
 
 This Part B shows how to do partial simulation using a real camera and CC:
 
