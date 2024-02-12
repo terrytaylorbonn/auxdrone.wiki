@@ -1,13 +1,24 @@
 ("Total simulation concepts") (this is very draft)
 
-The Gdrive document 0_concepts_.docx (draft) explains the concepts for the AI drone project. 
+The Gdrive document 0_concepts_.docx (draft) explains the concepts for the AI drone project in more detail. 
 
-Basic
+Basically you have a drone that remain stable and move around in the air by only changing rotor speeds (that's quite an accomplishment if you think about it).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7f733a7f-a91b-4e9b-931c-f3b6fde6d2fd)
 
+But doing that is quite complicated, and performed by flight controller (FC).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8535d72-494e-4978-8c54-1ec0492fefa2)
+
+The copter can have a lot of components. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
+
+You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
+
+
 
 
 
