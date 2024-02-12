@@ -3,7 +3,7 @@ This wiki (a work in progress)
 - References the .docx (MS Word) docs on my Gdrive (URL in the footer below) that provide detailed instructions and tech notes
 
 Wiki content
-- [Intro](Intro) (see especially [Demos](Demos)).
+- [Intro](Intro)
 - [PART A Total simulation](PART-A-Sim-all) (total simulation of the world and copter)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
