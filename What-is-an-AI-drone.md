@@ -10,6 +10,8 @@ This page shows 2 examples.
 
 ### Detecting land mines 
 
+Got a big mine field to clear? Even while the enemy is nearby? Send in a drone (at night) to survey, detect, and (now or later) neutralize the mines (drop a small explosive on them, one by one). And take very precise notes about all mission activity and results. 
+
 Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums what I would like to do with an AI drone. 
 
 https://www.youtube.com/watch?v=L0LLey8mILc 
