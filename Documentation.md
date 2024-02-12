@@ -24,4 +24,4 @@ There's a few problems with doing things this way (sorry, I know everyone does i
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/97db1c8b-983b-4cd6-98ab-afb8dfef7648)
 
-When I do document tutorials my way, I dont run into problems. It makes life a lot simpler.
+When I do document tutorials my primitive way, I don't obey the status quo, but I also run into far fewer problems, and my docs are very useful.
