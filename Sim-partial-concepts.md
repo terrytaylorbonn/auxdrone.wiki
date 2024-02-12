@@ -1,3 +1,5 @@
+("Partial simulation concepts")
+
 Previously we ran simulation of everything. A sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue). All this in a sim world.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/614442e2-64d1-46b3-822a-e2a28c1041ac)
