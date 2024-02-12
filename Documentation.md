@@ -21,5 +21,6 @@ There's a few problems with doing things this way (sorry, I know everyone does i
 - Youtube videos are great.. but they, like Git, get outdated. Too much trouble to redo, to update. 
 - FINALLY.. this is important. I try to put full code examples / terminal outputs inline in the word docs. And I keep dated old versions (24.0211 = 2024 feb 11, 1214 = (2023) dec 14) of test documentation. Sometimes you need to backtrack and check some details, and in such a word file you have complete record. If a code section is super long, then JUST USE THE NAVIGATION on the left. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/97db1c8b-983b-4cd6-98ab-afb8dfef7648)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/97db1c8b-983b-4cd6-98ab-afb8dfef7648)
 
+Trust me, do things this way for this kind of tutorial documentation, and it makes life a lot simpler.
