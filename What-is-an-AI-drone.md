@@ -1,3 +1,5 @@
+("An example mission")
+
 This page shows 2 examples.
 
 ### AI object recognition
