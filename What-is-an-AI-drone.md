@@ -6,8 +6,7 @@ This page shows 2 examples.
 
 "AI" drone means that the drone has a CC (companion computer) that performs AI (mainly object recognition) in flight on the camera output and issues  flight commands depending on the AI output. Below (right) a screenshot from my simulation testing and (left) the Holybro drone I plan to build to perform the mission (exact CC and camera not yet known). The mission: Finding a person and dropping a package for that person (purpose could be humanitarian or "other").
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)   
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/eb776821-a6f5-447d-8e9c-22820b7653f5)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/eb776821-a6f5-447d-8e9c-22820b7653f5)
 
 
 ### Detecting/neutralizing land mines mission
