@@ -1,6 +1,7 @@
-("Part C complete mission platform")
+("Part C complete mission platforms")
 
-Build a real drone (with real CC, camera, and world), flight test, and test with flight planners.
+General idea for this Part C is an entry for each Mission copter configuration built/tested
+(right now only planning one, with X500, etc.)
 
 - [5 Drone build](5-Drone-build)
 
