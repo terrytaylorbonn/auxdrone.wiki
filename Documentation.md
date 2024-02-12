@@ -8,7 +8,7 @@ The above simple method avoids confusion and mistakes.
 
 **How not to do things (Git/Youtube)** 
 
-When you use Git/Youtube, mistakes happen (Github/Youtube are OK for general stuff, but not for step-by-step source of truth). For example, IQ's docs include
+When you use Git/Youtube, mistakes happen (Github/Youtube are OK for general stuff, but not for step-by-step source of truth). For example, the IQ content is simply amazing. But the content is delivered using
 - youtube videos
 - github pages
 - github code
