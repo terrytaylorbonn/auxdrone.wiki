@@ -1,6 +1,8 @@
 The diagram below sums up the long-term start-to-finish AI drone build process. The core focus is on the AI (object recognition), not the drone. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3363fb64-57b7-4f84-a6f5-43068298fb00)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cbccb633-5705-43dc-9d95-2ba3116b1b04)
+
 
 - **[PART A Sim all](PART-A-Sim-all)** 
 
