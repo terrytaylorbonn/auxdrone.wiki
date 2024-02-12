@@ -2,7 +2,7 @@
 
 This page shows 2 examples.
 
-### AI object recognition
+### AI object recognition mission
 
 "AI" drone means that the drone has a CC (companion computer) that performs AI (mainly object recognition) in flight on the camera output and issues  flight commands depending on the AI output. The following is a schematic of the Holybro drone that I plan to build and a screenshot from my simulation testing.
 
