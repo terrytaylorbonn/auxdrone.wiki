@@ -23,6 +23,6 @@
 - [CC2 PI4](CC2-PI4)
 - [CC3 Nvidia](CC3-Nvidia)
 
-**[PART C Complete mission platform](PART-C-Real-drone)**
+**[PART C Complete mission platform](PART-C-Complete_mission-platforms)**
 - [5 Holybro X500 Pixhawk6x PI4 ObjRecog](DB1-Holybro-X500)
 
