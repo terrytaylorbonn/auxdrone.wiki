@@ -9,6 +9,12 @@ The Gdrive document 0_concepts_.docx (draft) explains the concepts (as I underst
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7f733a7f-a91b-4e9b-931c-f3b6fde6d2fd)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b57d64ea-a7c2-426d-bd97-8603895636be)
+
+
 I started with an outdated 4-year-old Youtube demo series that was missing a few critical details, and after a few weeks had it all up and running and documented in detail (I could not find a better example of the entired simulation process). My steps are very reproducible (you can do this no problem if you follow the 100+ numbered steps in the .docx carefully).
 
 
