@@ -3,7 +3,7 @@
 This wiki has 3 main sections that correspond to the 3 main AI drone build processes 
 - **[PART A Total simulation](PART-A-Sim-all)**. In part A all components (in grey and green box below) are simulated.
 - **[PART B Partial simi / Real mission computer + peripherals](PART-B-Sim-partial)**. Only those components (in green box above) are simulated. When start dealing with AI, the CC HW, OS, version and the peripherals (cameras, resolution, etc) are all important, cant really simulate accurately. 
-- **[PART C Complete mission platform](PART-C-Real-drone)**. No simulated. Specific compenents, airframe, RC, sensors, etc. for specific mission.
+- **[PART C Complete mission platform](PART-C-Complete-mission-platforms)**. No simulated. Specific compenents, airframe, RC, sensors, etc. for specific mission.
 
 
 The core focus is on the AI (object recognition), not the drone. 
