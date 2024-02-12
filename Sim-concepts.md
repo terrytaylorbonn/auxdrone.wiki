@@ -29,7 +29,7 @@ This diagram shows all the components of the first drop I simulated (and describ
 
 The following 2 images attempt to show how all the sim components communicate (ports).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/46c04433-04e8-4d82-8114-4278db664837)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a897d3f4-f198-4aaa-a22d-9ac102c199ba)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d040a29-e368-4514-8b20-35ee888bd8c8)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a897d3f4-f198-4aaa-a22d-9ac102c199ba)
 
 
 
