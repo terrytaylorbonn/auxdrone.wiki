@@ -1,9 +1,9 @@
 The Gdrive document 1_sim-all_P3_ai_auton_.docx (draft) shows how to create ROS programs for the object recog Camera and avoidance Lidar.
 
 For the camera in the diagram below:
-- Vidoe 11: Install Darknet_ROS
-- Vidoe 12: Write sub.cpp
-- Vidoe 13: Run. Darket node get camera shots, sub.cpp gets Darknet boxes (recognized objects).
+- Video 11: Install Darknet_ROS
+- Video 12: Write sub.cpp
+- Video 13: Run. Darket node get camera shots, sub.cpp gets Darknet boxes (recognized objects).
 
 Startup sequence 1
 .....
@@ -16,9 +16,9 @@ I will add the port numbers later.
 
 
 For the lidar in the diagram below:
-- Vidoe 14: Add lidar to Gazebo
-- Vidoe 15: Write avoidance.cpp
-- Vidoe 16: Run. Avoidance gets lidar ROS messages, send ROS messages to FC (to avoid hitting something)
+- Video 14: Add lidar to Gazebo
+- Video 15: Write avoidance.cpp
+- Video 16: Run. Avoidance gets lidar ROS messages, send ROS messages to FC (to avoid hitting something)
 
 Startup sequence 1
 - 1 roslanch iq_sim lidar.launch (starts ROS)
