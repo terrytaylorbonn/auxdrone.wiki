@@ -18,7 +18,7 @@ For example, IQ's docs include
 There's a few problems with doing things this way (sorry, I know everyone does it this way, Git does everything perfectly...).  
 
 For example: 
-- When I first went through this tutorial, I hit a roadblock halfway through. What happened? IQ used Git to store sample code (rather than just pasting in a word file like I do). Problem is, toward the end of the tutorial series changes were made to that code (a big config file for Gazebo). And stored in Git. So for anyone doing the tutorial, you clone for the first example and... "boom" it does not work.
+- When I first went through this tutorial, I hit a roadblock halfway through. What happened? IQ used Git to store sample code (rather than just pasting in a word file like I do). Problem is, toward the end of the tutorial series changes were made to that code (a big config file for Gazebo). And stored in Git. So for anyone doing the tutorial, you clone for the first example and... "boom" it does not work. Cost me several days of work. 
 
 - My word files steps are numbered. Numbering things just makes sense. IQ does not number steps (why?!? ... because the author is already overloaded working with Git while doing examples). Result: You miss critical steps.
 
