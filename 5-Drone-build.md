@@ -1,4 +1,12 @@
-Build the real drone (probably a kit from Holybro for about $600). For me the drone is simply the platform for the AI (the goal is not to become an expert drone builder). Configure the drone with Mission Planner (right below; there are a lot of configuration/calibration steps). Then test flight with joystick or RC.
+("5a Holybro X500 Pixhawk6x PI4 ObjRecog")
+
+The idea for this section is a list of copter configs for different missions.
+Mix and match components, frames, FCs, software, CCs, CC flight software, etc.
+
+
+Build the real drone.
+Configure the drone with Mission Planner (right below; there are a lot of configuration/calibration steps). 
+Then test flight with joystick or RC.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f9dd5ed3-717a-49d8-8b70-570ca621b766)![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d9a6c1b5-4433-45f5-a014-41e2c62e4efb)
 
