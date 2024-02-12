@@ -1,3 +1,5 @@
+("PART B Partial simulation / Real Mission computer + peripherals")
+
 This Part B shows how to do partial simulation using a real camera and CC:
 
 - [2 Real AI CC + camera](2-Real-AI-CC-&-camera).  A sim FC is good enough to simulate drone behavior, but the sim CC/camera are not. This chapter describes how to program AI object recognition on a real CC (Nvidia Jetson Nano or Raspberry PI4). 
