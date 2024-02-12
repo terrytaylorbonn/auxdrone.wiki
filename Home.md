@@ -8,6 +8,9 @@ Wiki content
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 - [PART B Mission computer + peripherals](PART-B-Sim-partial) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) )
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
+
 - [PART C Complete mission platform](PART-C-Real-drone) (a specific frame and Ardupilot FC that carries a specific part B (CC/peripherals) configuration for a mission)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) 
