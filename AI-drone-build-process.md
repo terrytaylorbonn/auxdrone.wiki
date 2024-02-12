@@ -1,6 +1,6 @@
 ("how this wiki is organized")
 
-The diagram below sums up the long-term start-to-finish AI drone build process. The core focus is on the AI (object recognition), not the drone. 
+The diagram below sums up the 3 main AI drone build process (A simulate everthing, B test the real AI hardware, C build/test the complete drone). The core focus is on the AI (object recognition), not the drone. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/35a6d180-e7c0-4aa0-a237-24e55bf671f2)
 
