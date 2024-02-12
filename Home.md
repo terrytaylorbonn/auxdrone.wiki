@@ -7,7 +7,7 @@ Wiki content
 - [PART A Total simulation](PART-A-Sim-all) (total simulation of the world and copter)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
-- [PART B Partial simulation / mission computer + peripherals](PART-B-Sim-partial) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) )
+- [PART B Partial simulation (real mission computer + peripherals)](PART-B-Sim-partial) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) )
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
