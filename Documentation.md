@@ -18,7 +18,7 @@ There's a few problems with doing things this way (sorry, I know everyone does i
 - IQ says to do a Git pull to get the latest code example for lesson 22. Such a pull destroys the code you created in previous examples. You are not even sure what all the changes might be. This is not how you do tutorials. 
 - I ran into mistakes in the IQ docs several times, showstoppers, but no one in the youtube channel made a comment about the error. Did anyone, a single person, do the entire series like I did (probably not)?
 - My word files steps are numbered. Numbering things just makes sense. IQ does not number steps (why!! probably because the author is already overloaded working with Git while doing examples). Result: You miss critical steps.
-- My source of truth are my word files. I update them constantly. I use them to redo examples. Git is too complex of a tool to use. 
+- My source of truth are my word files. I update them constantly. I use them to redo examples. Authors that use Github inevitably get overloaded with the complexity, and their docs get outdated.  
 - Youtube videos are great.. but they, like Git, get outdated. Too much trouble to redo, to update. 
 - FINALLY.. this is important. I try to put full code examples / terminal outputs inline in the word docs. And I keep dated old versions (24.0211 = 2024 feb 11, 1214 = (2023) dec 14) of test documentation. Sometimes you need to backtrack and check some details, and in such a word file you have complete record. If a code section is super long, then JUST USE THE NAVIGATION on the left. 
 
