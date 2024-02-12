@@ -5,6 +5,7 @@ This wiki (a work in progress)
 Wiki content
 - [Intro](Intro) (see especially [Demos](Demos)).
 - [PART A Total simulation](PART-A-Sim-all) (total simulation of the world and copter)
+
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 - [PART B Mission computer + peripherals](PART-B-Sim-partial) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) )
 - [PART C Complete mission platform](PART-C-Real-drone) (mission platforms that have been / will be flown)
