@@ -11,7 +11,7 @@ Wiki content
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
-- [PART C Complete mission platform](PART-C-Real-drone) (build with specific frame and Ardupilot FC that carries a specific part B (CC/peripherals) configuration for a specific mission... physical build, ordering parts, config flight params, flight testing, mission testing, etc)
+- [PART C Complete mission platform](PART-C-Complete-mission-platforms) (build with specific frame and Ardupilot FC that carries a specific part B (CC/peripherals) configuration for a specific mission... physical build, ordering parts, config flight params, flight testing, mission testing, etc)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) 
 
