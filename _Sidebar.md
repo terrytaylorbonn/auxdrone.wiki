@@ -24,8 +24,3 @@
 **[PART C Complete mission platform](PART-C-Real-drone)**
 - [5 Holybro X500 Pixhawk6x PI4 ObjRecog](5-Drone-build)
 
-**[xxxx](PART-D-Further-study)**
-- [7 ROS](7-ROS)
-- [8 AI algorithms](8-AI-algorithms)
-
-
