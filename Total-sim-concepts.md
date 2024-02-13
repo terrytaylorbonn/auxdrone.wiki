@@ -1,6 +1,6 @@
 The Gdrive document [_concepts.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (draft) explains the concepts for the AI drone project in more detail. 
 
-Basically you have a drone that remain stable and move around in the air by only changing rotor speeds (that's quite an accomplishment if you think about it).
+The drone flight controller (FC) controls flight only changing rotor speeds (those are the only control surfaces). MavLink commands are sent to the FC that specify the required flight action (speed, fly to a location, land, etc).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7f733a7f-a91b-4e9b-931c-f3b6fde6d2fd)
 
