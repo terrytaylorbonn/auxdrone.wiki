@@ -1,5 +1,8 @@
 The Gdrive document [A1_sim-all_P1_core_v47_24.0213.docx (v47 24.0213)](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) shows how to set up the basic core Gazebo world/drone simulation in Linux.
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f56768d7-e21c-4483-9977-5950cc246cb2)
+
+
 The numbers in the diagram below refer to the doc chapter (youtube video) numbers:
 - **Video 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 install future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
 - **Video 03: Install QGC** (QGroundControl, used to display flight path (no Gazebo installed yet). *Not really needed here.. use console map* @110 download, chmod and run. @300 start SITL. autoconnected. add waypoint. upload and fly. 
