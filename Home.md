@@ -3,7 +3,7 @@ This wiki (a work in progress)
 - References the .docx (MS Word) docs on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (URL in the footer below) that provide detailed instructions and tech notes.
 - Focuses on accurate, complete info for building a complex AI drone, not on pretty webpages / docs.
 
-Wiki content
+Wiki sections
 - [Intro](Intro)
 
 - [PART A Total simulation](PART-A-Sim-all) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) (total simulation of the world and copter). This is the first step. A lot can be accomplished by simulating the entire system before building. 
