@@ -37,6 +37,7 @@ The components above include:
 
 - (4) GCS (ground control software that runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
 
+### Simulation protocols / ports
 
 The following 2 images attempt to show how all the sim components communicate (ports). I still need to update this diagram.
  
