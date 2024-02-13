@@ -14,4 +14,4 @@ The above simple method avoids confusion and mistakes.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/97db1c8b-983b-4cd6-98ab-afb8dfef7648)
 
-When I do document tutorials as described above, my docs remain updated and useful. Once they are mature and stable, I could, if required, move the content to a "pretty" looking platform. 
+When I do document tutorials as described above, my docs remain updated and useful. This site is about building drones, not making pretty websites. Once they are mature and stable, I could, if required, move the content to a pretty platform. 
