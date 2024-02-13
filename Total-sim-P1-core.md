@@ -1,4 +1,4 @@
-The Gdrive document [A1_sim-all_P1_core_v47_24.0213.docx](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) shows how to set up the basic core Gazebo world/drone simulation in Linux.
+The Gdrive document [A1_sim-all_P1_core_v47_24.0213.docx (v47 24.0213)](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) shows how to set up the basic core Gazebo world/drone simulation in Linux.
 
 The numbers in the diagram below refer to the doc chapter (youtube video) numbers:
 - **Video 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 install future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
