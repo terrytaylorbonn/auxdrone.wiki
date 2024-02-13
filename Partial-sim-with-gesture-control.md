@@ -9,8 +9,8 @@ In script I modified for this example the above screenshot does not show the tra
 
 
 For (draft) details see the first chapter in 
-- Gdrive (https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
-- Document **3a-1_pymavlink_mediapipe_vxx_24.xxxx.docx** first chapter section "24.0206-1 guesture control (works)"
+- [Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
+- Document **B1-3a-1_pymavlink_mediapipe_vxx_24.xxxx.docx** first chapter section "24.0206-1 guesture control (works)"
 
 FYI: There are many mediapipe variations to use. These are also interesting. 
 
