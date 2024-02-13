@@ -4,7 +4,7 @@ The drone flight controller (FC) (below right) controls flight only changing rot
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7f733a7f-a91b-4e9b-931c-f3b6fde6d2fd) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8535d72-494e-4978-8c54-1ec0492fefa2)
 
-The copter can have a lot of components. 
+An AI copter can have a lot of components ("flight board" = FC) (diagram from Intelligent Quads). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
 
