@@ -1,6 +1,6 @@
 The Gdrive document [_concepts.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (draft) explains the concepts for the AI drone project in more detail. 
 
-### Flight controller
+### Copter components
 
 The drone flight controller (FC) (below right) controls flight only changing rotor speeds (those are the only control surfaces). MavLink commands are sent to the FC that specify the required flight action (speed, fly to a location, land, etc).
 
@@ -9,6 +9,8 @@ The drone flight controller (FC) (below right) controls flight only changing rot
 An AI copter can have a lot of components ("flight board" = FC) (diagram from Intelligent Quads). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
+
+### Simulation components
 
 You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC. You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  
 
