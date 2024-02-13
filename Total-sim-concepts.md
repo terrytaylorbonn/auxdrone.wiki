@@ -1,4 +1,4 @@
-The Gdrive document _concepts_.docx (draft) explains the concepts for the AI drone project in more detail. 
+The Gdrive document _concepts.docx (draft) explains the concepts for the AI drone project in more detail. 
 
 Basically you have a drone that remain stable and move around in the air by only changing rotor speeds (that's quite an accomplishment if you think about it).
 
