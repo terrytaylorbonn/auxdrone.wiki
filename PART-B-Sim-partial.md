@@ -3,7 +3,7 @@
 
 
 
-This Part B shows how to do partial simulation using a real camera and CC:
+This Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) shows how to do partial simulation using a real camera and CC:
 
 - [Partial sim concepts](Sim-partial-concepts)
 - [CC1 Ubuntu](CC1-Ubuntu)
