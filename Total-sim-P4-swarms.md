@@ -1,4 +1,4 @@
-The Gdrive document [A1_sim-all_P1_core_v47_24.0213.docx (v47 24.0213)](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) shows how to set up the basic core Gazebo world/drone simulation in Linux. Below left shows the flying sim copter with sim camera, and below right is the camera view (the brown box is a book shelf).
+The Gdrive document [A1_sim-all_P4_swarm_v43_24.0211.docx](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) shows how to configure drone swarms in the total simulation environment. 
 
 MavProxy console, SITL, and Gazebo
 
