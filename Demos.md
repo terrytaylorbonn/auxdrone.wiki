@@ -7,5 +7,5 @@ The following are a few demos/samples for of some of the things I got running.
 
 3 **[Partial sim + real CC/cam + Gaz](Partial-sim-with-Gaz) (Feb 2024).** I repeated the simulation with the CC/camera but this time added Gazebo (world sim tool). 
 
-4 **[Gesture flight control](Partial-sim-with-gesture-control) (6 Feb 2024).** Uses mediapipe AI to recognize hand gestures (open, closed right hand) to control the simulated copter flight. In this example holding up an open right hand (in front of usb camera) causes the sim copter to pause the mission (the CC could then take over control). A close right hand (fist) continues the mission. 
+4 **[Gesture control (B1.3_ubuntu_mediapipe_pymavlink_.docx)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) (6 Feb 2024).** Uses mediapipe AI to recognize hand gestures (open, closed right hand) to control the simulated copter flight. In this example holding up an open right hand (in front of usb camera) causes the sim copter to pause the mission (the CC could then take over control). A close right hand (fist) continues the mission. 
 
