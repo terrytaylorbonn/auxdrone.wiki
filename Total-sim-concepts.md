@@ -8,12 +8,7 @@ An AI copter can have a lot of components ("flight board" = FC) (diagram from In
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
 
-You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC.
-The flight controller (FC) is a small computer that is the brains that keeps a quad copter in the air. The only control surfaces a copter has are the 4 rotors. A human can not fly such a complex aircraft. That's the job of the FC. 
-
-You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  This is great when you have no idea what you want to build, or want to test without flying. 
-
-
+You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC. You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
 
