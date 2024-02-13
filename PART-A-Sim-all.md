@@ -5,7 +5,7 @@ In this part all components are simulated (including the world). This kind of si
 - Ground control stations (QGC, MP) are computer based anyway.
 - The CC (mission, companion computer) runs several protocols (ROS, MAVROS, MAVLINK, MAVPROXY) that can be simulated accurately.
 
-Part A describes the following:
+Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) describes the following:
 
 - [Total sim concepts](Total-sim-concepts)
 - [P1 core](Total-sim-P1-core)
