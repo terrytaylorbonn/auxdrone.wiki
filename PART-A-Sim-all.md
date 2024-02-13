@@ -5,7 +5,6 @@ In this part all components are simulated (including the world). This kind of si
 
 Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) describes the following:
 
-- [Total sim concepts](Total-sim-concepts)
 - [P1 core](Total-sim-P1-core)
 - [P2 ROS node mission](Total-sim-P2-ROS)
 - [P3 AI autonomous](Total-sim-P3-AI-autonomous)
