@@ -11,7 +11,7 @@ This page shows 2 examples.
 
 Got a big mine field to clear? Even while the enemy is nearby? Send in a drone (at night) to survey, detect, and (now or later) neutralize the mines (drop a small explosive on them, one by one). And take very precise notes about all mission activity and results. 
 
-Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums what I would like to do with an AI drone. 
+Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I want to learn to do with an AI drone. Nothing fancy, just good deeds, done dirt cheap. 
 
 https://www.youtube.com/watch?v=L0LLey8mILc 
 
