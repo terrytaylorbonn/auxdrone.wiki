@@ -1,4 +1,4 @@
-The [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) document **A1_sim-all_P1_core_v47_24.0213.docx** shows how to set up the basic core Gazebo world/drone simulation in Linux. Below left shows the flying sim copter with sim camera, and below right is the camera view (the brown box is a book shelf).
+The [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) document **A1_sim-all_P1_core_v47_24.0213.docx** shows how to set up the basic core Gazebo world/drone simulation in Linux. Below left shows the flying sim copter with sim camera, and below right is the camera view (the brown box is a book shelf). *All screenshots in P1-P4 are from my PC.*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f56768d7-e21c-4483-9977-5950cc246cb2)
 
