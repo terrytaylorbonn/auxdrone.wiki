@@ -1,18 +1,15 @@
 The Gdrive document [_concepts.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (draft, need extensive work) explains the concepts for the AI drone project in more detail. 
 
 This pages discusses
-- 2 Simulation components
+- 1 Simulation components
+- 2 FC simulation
 - 3 Simulation protocols
 - 4 Total simulation
 - 5 Partial simulation
 
-### 2 Simulation components
+### 1 Simulation components
 
-You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC. You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
-
-This diagram (all Lucid chart diagrams are mine)shows all the components of the drone I simulated.
+This diagram (all Lucid chart diagrams are mine own) shows all the components of the drone I simulated.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b57d64ea-a7c2-426d-bd97-8603895636be)
 
@@ -32,6 +29,13 @@ The components above include:
   - Platform for the ROS server that implements messaging between add-on components like cameras, lidar (a simpler protocol than MavLink, but its yet another component that requires install and configuration).
 
 - (4) GCS (ground control software that runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
+
+
+### 2 FC simulation
+
+You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC. You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
 
 ### 3 Simulation protocols / ports
 
