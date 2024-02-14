@@ -51,13 +51,12 @@ You can simulate all components. A sim camera on a sim copter recognizes a sim p
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/614442e2-64d1-46b3-822a-e2a28c1041ac)
 
-Such sim all is vital because it can verify the control SW on the sim companion computer (CC) that runs the mission. Note that although the sim copter is not an accurate representation of the real copter I plan to use, that (strangely enough) is not a problem.  Quadcopters are impossible for a human to fly (the only control surfaces are the blades of the 4 motors), so the FC (flight controller) does all the work. To fly the copter just requires simple Mavlink protocol commands (“go forward 5m”).  The copter maintains position using GPS/INS. You just send the commands, and the FC does the rest. So, any real-world copter is going to behave almost exactly as the sim copter. 
+
+### 5 Partial simulation
 
 But sim all has a big shortcoming. The sim camera and the sim CC that does the sim object recognition are probably not accurate representations of the actual CC (below left shows my Nano) and camera (PI camera below right).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6eb552b7-31b9-4ab6-874a-89732ef55fff)
-
-### 5 Partial simulation
 
 The solution is “partial” simulation shown in the diagram below:
   1 A real PI camera sends video to the real Nano.
