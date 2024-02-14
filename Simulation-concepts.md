@@ -14,10 +14,10 @@ This diagram (all Lucid chart diagrams are mine own) shows all the components of
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
 
 The components above include:
-- (1) Sim world (Gazebo) (basically the green box "B. Partial sim" *except for FC*) that includes
-  - Sim external world (air, sun, land, objects). Gazebo takes care of all the physics simulation involving copter movement in air in response to rotor speed (for copter flight, this is not so important, so I avoid Gazebo for simpler options when possible).
-  - Sim copter “model” (shell of a copter without FC).
-
+- (1) Sim world (Gazebo, in blue boxes). These run on Gazebo for total/partial simulation. Includes
+  - Sim copter frame (without the FC), camera and lidar (the Gazebo “model”).
+  - Sim external world (air, sun, land, objects, not shown above). Gazebo takes care of all the physics simulation.
+  
 - (2) Sim FC (SITL) (the green box "B. Partial sim" *FC only*) running “Ardupilot” software.  
   - Connects to the (1) sim copter in Gazebo.
   - Receives mavlink commands (where to fly) and sensor input (position, speed, orientation).
