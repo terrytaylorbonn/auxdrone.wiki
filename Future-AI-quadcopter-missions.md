@@ -1,4 +1,4 @@
-The future AI drone mission is changing.  In from lessons learned in Ukraine.  
+The future AI drone mission is changing.  In part from lessons learned in Ukraine.  
 
 - Simple cheap quadcopters are a force be reckoned with.
 - Requirements change rapidly. flexible and fast reaction to tech changes. Practical components, minimal complexity. Cheap.
