@@ -18,7 +18,7 @@ The components above include:
   - Sim external world (air, sun, land, objects). Gazebo takes care of all the physics simulation involving copter movement in air in response to rotor speed (for copter flight, this is not so important, so I avoid Gazebo for simpler options when possible).
   - Sim copter “model” (shell of a copter without FC).
 
-- (2) Sim FC (SITL) running “Ardupilot” software.  
+- (2) Sim FC (SITL) (the green box "B. Partial sim" *FC only*) running “Ardupilot” software.  
   - Connects to the (1) sim copter in Gazebo.
   - Receives mavlink commands (where to fly) and sensor input (position, speed, orientation).
   - Computes the required outputs to the 4 copter rotors to fly the copter.
