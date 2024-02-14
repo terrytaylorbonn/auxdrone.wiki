@@ -3,6 +3,8 @@ This wiki (a work in progress)
 - References the .docx (MS Word) docs on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (URL in the footer below) that provide detailed instructions and tech notes.
 - Focuses on accurate, complete info (not on pretty webpages / docs) for "quickly" getting up to speed (the stage I am in) for building a complex AI drone.
 
+*The "Aux" in "Auxdrone" comes from Auxiliumua.com, an NGO in Ukraine that really piqued my interest in AI drones.* 
+
 Wiki sections
 - [Intro](Intro)
 
