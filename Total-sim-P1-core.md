@@ -4,7 +4,7 @@ The [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuo
 
 The following diagram shows the components (I will add port numbers later).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/45af97a3-4280-4a67-b759-d177d267e4e6)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0f3abef1-49e4-4419-810a-ca7624c41935)
 
 The numbers in the diagram above refer to the youtube video numbers:
 - **Video 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 install future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
