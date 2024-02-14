@@ -35,6 +35,8 @@ The components above include:
 
 What makes FC simulation so effective is that the FC (1) controls the control surfaces to control flight, (2) runs typically on very tested and standardized software versions, (3) receives text messages that specify the required end result (where to go, how high, fast, takeoff/land, etc), (4) knows where it is (via INS, GPS, etc). Couple that with a good simulated environment with good physics package and the result is realistic (performance; realistic visuals are not that great). Thus you can test accurately (a) manual flight or (b) flight plans. Before first flight. Very valuable.  
 
+*The purple box below is the terminal for SITL ("software in the (control) loop") that simulates the FC* 
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
 
 ### 3 Simulation protocols / ports
