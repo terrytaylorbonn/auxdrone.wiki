@@ -68,9 +68,8 @@ The solution is “partial” simulation shown in the diagram below:
 
 
 This setup verifies that the mission program (Pymavlink) correctly (and safely) operates the drone before doing an actual flight.
-I have never read anything about doing this kind of “hybrid” sim, so I’m not sure it will work.
 
-Below is my planned implementation of the above sim setup.
+Below is another view of partial sim. 
 The sim drone flies in an empty sim world (upper left) with no sim person (crossed out). 
 A real toy person (or just a picture) is placed in front of the real PI camera (right).
 The real CC Nano (middle red circle) recognizes the real person and 
@@ -79,14 +78,14 @@ This is a very simple test of the basic functionality.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1e3ad59-1e0b-4007-b4e4-f10a63a2cafd)
 
-The following shows a test on 24.0111 where the real Nano and the sim world connected via UDP/TCP. 
+The following shows a test on 24.0111 where the real CC Nano and the sim world connected via UDP/TCP. 
 - Green circle: Jetson nano dev kit (companion computer).
 - Orange square: Nano screen, upper left code, right run, lower UDP sensor info previously from sim (SITL).
 - Pink square: Shows gazebo sim running on SITL ubuntu pc (right). 
 - Pink circle: Sim drone. this did not work because requires ROS, and I did not set it up (intentionally to see if required).
 - Big blue square: Sim computer.
 - Small blue square: Sim FC with Mav proxy.
-- Blue circle: Mav proxy console. This shows enough sim info to verify without needing gazebo (Gazebo and ROS are quite big and complex to install).
+- Blue circle: Mav proxy console. This shows enough sim info to verify without needing gazebo and ROS.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/497572bd-1ec9-41cb-a487-a02f9ca5ffad)
 
