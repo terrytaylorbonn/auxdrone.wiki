@@ -3,7 +3,7 @@ The future AI drone mission is changing.  In part from lessons learned in Ukrain
 - Simple cheap quadcopters are a force be reckoned with.
 - Requirements change rapidly. You need flexiblity and fast reaction to new tech. Practical components (zip ties), minimal complexity. Cheap.
 - Think custom mission platforms. 
-- Cheap mainstream (dont have to be a genius to use it) AI is the key. The copter is just transport for the brains. Object detection, recognition. navigation without GPS. Autonomous missions, the radio link is a "nice-to-have". 
+- Cheap mainstream (dont have to be a genius to use it) AI is the key. The copter is just transport for the brains. Object detection, recognition. navigation without GPS. The companion computers (CC) is the brains, can fly autonomous missions. The radio link is a "nice-to-have". So is GPS.
 - Simulate to the max. The B21 was ready to fly the moment it was born. The general idea applies to quadcopters.
 
 *The image below is not an AI copter, probably just an FPV (first person view) copter. But **zip ties point the way to the future** (fast, flexible, mission orientied).*
