@@ -1,21 +1,10 @@
 The Gdrive document [_concepts.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (draft) explains the concepts for the AI drone project in more detail. 
 
 This pages discusses
-- 1 Copter components
 - 2 Simulation components
 - 3 Simulation protocols
 - 4 Total simulation
 - 5 Partial simulation
-
-### 1 Copter components
-
-The drone flight controller (FC) (below right) controls flight only changing rotor speeds (those are the only control surfaces). MavLink commands are sent to the FC that specify the required flight action (speed, fly to a location, land, etc).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7f733a7f-a91b-4e9b-931c-f3b6fde6d2fd) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8535d72-494e-4978-8c54-1ec0492fefa2)
-
-An AI copter can have a lot of components ("flight board" = FC) (diagram from Intelligent Quads). 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/251c3960-2114-4b78-9d63-c2bd5de1c9c9)
 
 ### 2 Simulation components
 
