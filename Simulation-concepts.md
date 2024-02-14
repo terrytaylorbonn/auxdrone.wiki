@@ -11,7 +11,7 @@ This pages discusses
 
 This diagram (all Lucid chart diagrams are mine own) shows all the components of the drone I simulated.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/31caa3c7-ce2f-47bc-9638-e71aa8010f9b)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d9d1378-17ba-4743-9d38-95a01cbfa97e)
 
 The components above include:
 - (1) Sim world (Gazebo) (basically the green box "B. Partial sim" *except for FC*) that includes
