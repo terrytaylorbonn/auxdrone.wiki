@@ -23,17 +23,17 @@ The components above include:
   - Receives mavlink commands (where to fly) and sensor input (position, speed, orientation).
   - Computes the required outputs to the 4 copter rotors to fly the copter.
 
-- (3) Sim CC has 2 main functions:
-  - Platform that runs the C++/Python programs that receive sensor (camera) input and perform AI
+- (3) Sim CC (companion computer) has 2 main functions:
+  - Platform that runs the C++/Python programs that receive sensor (camera) input and perform AI.
   - Sends the required flight commands to the FC (thus autonomous flight where the CC acts as an autopilot**).
   - Platform for the ROS server that implements messaging between add-on components like cameras, lidar (a simpler protocol than MavLink, but its yet another component that requires install and configuration).
 
-- (4) GCS (ground control software that runs on PC) creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise.
+- (4) GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
 
 ### 2 FC simulation
 
-You can simulate (to a certain degree of accuracy) all of the components. Below shows the program that simulates the FC. You can create flight plans that contain simple text commands that tell the FC where to fly the drone.  That's convenient, but also dangerous if your plan has mistakes. The solution: Simulate the copter.  
+What makes FC simulation so effective is that the FC (1) controls the control surfaces to control flight, (2) runs typically on very tested and standardized software versions, (3) receives text messages that specify the required end result (where to go, how high, fast, takeoff/land, etc), (4) knows where it is (via INS, GPS, etc). Couple that with a good simulated environment with good physics package and the result is realistic (performance; realistic visuals are not that great). Thus you can test accurately (a) manual flight or (b) flight plans. Before first flight. Very valuable.  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
 
