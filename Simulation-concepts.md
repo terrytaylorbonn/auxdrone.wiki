@@ -14,7 +14,7 @@ This diagram (all Lucid chart diagrams are mine own) shows all the components of
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b57d64ea-a7c2-426d-bd97-8603895636be)
 
 The components above include:
-- (1) Sim world (Gazebo) that includes
+- (1) Sim world (Gazebo) (basically the green box "B. Partial sim" *except for FC*) that includes
   - Sim external world (air, sun, land, objects). Gazebo takes care of all the physics simulation involving copter movement in air in response to rotor speed (for copter flight, this is not so important, so I avoid Gazebo for simpler options when possible).
   - Sim copter “model” (shell of a copter without FC).
 
