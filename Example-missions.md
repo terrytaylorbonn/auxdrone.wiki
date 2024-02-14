@@ -19,7 +19,7 @@ During the first 5 mins he focuses on drones in Ukraine. The following screensho
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9d87f34-cecf-4889-a101-e14d2df32d15)
 
-In screenshot below note the red square. This is the mission map from the mission planner the soldier is using. This shows the flight path the drone will take.  
+In the screenshot below note the red square. This is the mission map from the mission planner the soldier is using. This shows the flight path the drone will take.  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d96ad39-6838-42bd-a79e-11adbde492d9)
 
