@@ -16,17 +16,18 @@ This diagram (all Lucid chart diagrams are mine own) shows all the components of
 The components above include:
 - (1) Sim world (Gazebo, in blue boxes). These run on Gazebo for total/partial simulation. Includes
   - Sim copter frame (without the FC), camera and lidar (the Gazebo “model”).
-  - Sim external world (air, sun, land, objects, not shown above). Gazebo takes care of all the physics simulation.
+  - Sim external world (air, sun, land, objects; not shown above). Gazebo takes care of all the physics simulation.
   
-- (2) Sim FC (SITL) (the green box "B. Partial sim" *FC only*) running “Ardupilot” software.  
-  - Connects to the (1) sim copter in Gazebo.
-  - Receives mavlink commands (where to fly) and sensor input (position, speed, orientation).
-  - Computes the required outputs to the 4 copter rotors to fly the copter.
+- (2) Sim FC (SITL) running “Ardupilot” software.  
+  - Belongs to the sim copter frame modelled in Gazebo.
+  - Receives drone flight state info from Gazebo(sensor input (position, speed, orientation, etc)).
+  - Receives mavlink commands (where to fly).
+  - Computes the required input to the 4 copter rotors (to correct the flight path as necessary).
 
-- (3) Sim CC (companion computer) has 2 main functions:
-  - Platform that runs the C++/Python programs that receive sensor (camera) input and perform AI.
-  - Sends the required flight commands to the FC (thus autonomous flight where the CC acts as an autopilot**).
-  - Platform for the ROS server that implements messaging between add-on components like cameras, lidar (a simpler protocol than MavLink, but its yet another component that requires install and configuration).
+- (3) Sim CC (companion computer).
+  - Runs the C++/Python programs that receive sensor (camera) input and perform AI.
+  - Sends the required Mavlink protocol flight commands to the FC for autonomous flight.
+  - Platform for the ROS server that implements messaging between components (ROS is complex to setup, but the messages are simpler to manage than Mavlink).
 
 - (4) GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
