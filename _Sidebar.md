@@ -5,10 +5,11 @@
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
 - [Example missions](Example-missions)
 - [Example platforms](Example-platforms) 
-- [Simulation concepts](Simulation-concepts) (24.0214)
 - [Wiki organization](Wiki-organization)
 - [Documentation](Documentation)
 - [Demos](Demos)
+
+**[Simulation concepts](Simulation-concepts) (24.0214)**
 
 **[PART A Total simulation](PART-A-Sim-all)**
 
