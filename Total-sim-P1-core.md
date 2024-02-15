@@ -4,7 +4,10 @@ The [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuo
 
 The following diagram shows the components (left) and the insanely complicated Gazebo configuration file chain (left). These are described in more detail in the docx (24.0214).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0f3abef1-49e4-4419-810a-ca7624c41935) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d438df-023c-4415-b2ee-a19b7c2c901c)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0f3abef1-49e4-4419-810a-ca7624c41935)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4aabbf6a-2f95-49fb-af01-a171a23267d2)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d438df-023c-4415-b2ee-a19b7c2c901c)
 
 The numbers in the diagram above refer to the youtube video numbers:
 - **Video 02: SITL, Mavproxy.** @300 Clone SITL, dependencies, @530 install future, pymavlink, Mavproxy (GCS). bashrc. @700 build arducopter. @800 run sitl.
