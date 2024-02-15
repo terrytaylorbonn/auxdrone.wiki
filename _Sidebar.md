@@ -9,11 +9,11 @@
 - [Documentation](Documentation)
 - [Demos](Demos)
 
-**[Simulation concepts](Simulation-concepts) (24.0214)**
+**[Simulation concepts](Simulation-concepts) (24.0215)**
 
 **[PART A Total simulation](PART-A-Sim-all)**
 
-- [P1 core](Total-sim-P1-core) (24.0214)
+- [P1 core](Total-sim-P1-core) (24.0215)
 - [P2 ROS node mission](Total-sim-P2-ROS)
 - [P3 AI autonomous](Total-sim-P3-AI-autonomous)
 - [P4 swarms](Total-sim-P4-swarms)
