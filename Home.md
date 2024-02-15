@@ -8,7 +8,7 @@ This wiki (a work in progress)
 Wiki sections
 - [Intro](Intro)
 
-- [Simulation concepts](Simulation-concepts). A detailed explanation of how it all works under the hood, an enigma wrapped in chaotic Ardupilot documentation (the closest thing to a general intro tutorial I could find anywhere is a [4 year old youtube playlist from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6)). I am slowly putting the puzzle pieces together, decoding and documenting it all (its a WIP, work in progress).   
+- [Simulation concepts](Simulation-concepts). A detailed explanation (WIP, work in progress) of how it all works under the hood, an enigma wrapped in chaotic Ardupilot documentation (the closest thing to a general intro tutorial I could find anywhere is a [4 year old youtube playlist from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6)). I am slowly putting the puzzle pieces together, decoding and documenting it all.   
 
 - [PART A Total simulation](PART-A-Sim-all) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) (total simulation of the world and copter). This is the first step. A lot can be accomplished by simulating the entire system before building. 
 
