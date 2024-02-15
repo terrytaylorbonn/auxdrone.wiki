@@ -14,7 +14,7 @@
 **[PART A Total simulation](PART-A-Sim-all)**
 
 - [P1 core](Total-sim-P1-core) (24.0215)
-- [P2 ROS node mission](Total-sim-P2-ROS)
+- [P2 ROS node mission](Total-sim-P2-ROS) (24.0215)
 - [P3 AI autonomous](Total-sim-P3-AI-autonomous)
 - [P4 swarms](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
