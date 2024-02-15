@@ -8,6 +8,8 @@ This wiki (a work in progress)
 Wiki sections
 - [Intro](Intro)
 
+- [Simulation concepts](Simulation-concepts). Provides (WIP) a basic explanation of how it all works (something that I could not find anywhere, not in Youtube or in the Ardupilot website documentation).
+
 - [PART A Total simulation](PART-A-Sim-all) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) (total simulation of the world and copter). This is the first step. A lot can be accomplished by simulating the entire system before building. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
