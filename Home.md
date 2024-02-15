@@ -1,7 +1,7 @@
 This wiki (a work in progress) 
 - Provides (will provide) a complete overview of how to build AI "[zip tie](Future-AI-quadcopter-missions)" quadcopter drones. 
 - References the .docx (MS Word) docs on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (URL in the footer below) that provide detailed instructions and tech notes.
-- Focuses on accurate, complete info (not on pretty webpages / docs) for "quickly" getting up to speed (the stage I am in) for building a complex AI drone.
+- Focuses on accurate, complete info for "quickly" getting up to speed (the stage I am in) for building a complex AI drone.
 
 *The "Aux" in "Auxdrone" comes from Auxiliumua.com, an NGO in Ukraine that really piqued my interest in AI drones.* 
 
