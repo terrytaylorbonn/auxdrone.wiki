@@ -5,10 +5,9 @@ Documentation is a critical part of this project.
 - Code is stored in Git. But for now the code segments are short, nothing fancy, just put the code in the word docs (don't reference GIT). So you just need .docx.
 
 The above simple method (wiki + gdrive + .docx) keeps things simple and up-to-date:
-- Steps are auto-numbered in docx's. Numbering critical steps is just common sense. 
+- Steps are auto-numbered in docx's.  
 - Source of truth are the docx's. I use/update them constantly. Good search functions, pasting screenshots is easy, etc (better than Github). Youtube videos, like Git, get outdated. Too much trouble to redo, to update. 
 - Long terminal outputs in the docx are really helpful sometimes. Word has the great navigation pane, which you can use to "scroll" past a big text section.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/97db1c8b-983b-4cd6-98ab-afb8dfef7648)
 
-Doing docs this way, my docs remain updated and useful. This site is about building drones, not making pretty websites (maybe in the future). 
