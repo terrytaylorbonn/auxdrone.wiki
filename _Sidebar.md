@@ -6,7 +6,7 @@
 
 **[Quadcopter/AI concepts](Intro)**
 
-- [What is an AI quadcopter](What-is-a-quadcopter)
+- [What is an (AI) quadcopter](What-is-a-quadcopter)
 - [What is AI](What-is-AI)
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
 - [Example missions](Example-missions)
