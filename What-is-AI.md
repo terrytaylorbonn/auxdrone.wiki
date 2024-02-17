@@ -7,3 +7,5 @@ The thoughts below are my own.
   - It works at light speed (electronics signals travel ~30 milion times faster than biochemical nerve signals) and 
   - Current microtech makes it possible to build very powerful AI circuits customized for specified functions with **low power**
   - Software tools are making AI accessible to non-experts
+
+That last point above is the key, what I call "ziptie" AI.
