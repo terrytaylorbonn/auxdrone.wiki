@@ -8,4 +8,4 @@ The thoughts below are my own.
   - Current microtech makes it possible to build very powerful AI circuits customized for specified functions with **low power**
   - Software tools are making AI accessible to non-experts
 
-That last point above is the key, what I call "ziptie" AI.
+That last point above is the key, what I call "[zip tie](https://github.com/terrytaylorbonn/auxdrone/wiki/Future-AI-quadcopter-missions)" AI. This wiki is about building yourself customized "[zip tie](https://github.com/terrytaylorbonn/auxdrone/wiki/Future-AI-quadcopter-missions)" drones.
