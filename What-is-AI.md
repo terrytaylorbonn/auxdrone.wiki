@@ -1,7 +1,7 @@
 The thoughts below are mostly my own.
 
 - Current AI tech has no intelligence. 0. Just dumb binary machines. Once you start using AI routines you realize the truth behind the hype. AI scientists push a lot of hype for the same reason "the sky is falling" climate change prophets push their wares. For $. 
-- AI basically **simulates** (does not create an "artificial" version of) a lot of (low level) functionality in the animal kingdom. But its simulation, not an artifical (made by man) equivalent.
+- AI basically **simulates** (does not create an "artificial" man-made version of) a lot of (low level) functionality in the animal kingdom.
 - But AI is incredibly useful. For example, Google search, Github Copilot, object recognition, AI vision.
 - AI is such a battlefield game changer because 
   - It works at light speed (electronic signals travel ~30 milion times faster than biochemical nerve signals) and 
