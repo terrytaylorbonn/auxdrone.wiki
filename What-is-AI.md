@@ -9,3 +9,13 @@ The thoughts below are mostly my own.
   - Software tools are making AI accessible to non-experts (like me)
 
 That last point above is the key, what I call "[zip tie](Future-AI-quadcopter-missions)" AI. This wiki is about building customized "[zip tie](Future-AI-quadcopter-missions)" drones.
+
+### Quadcopter AI
+
+But the focus of this site is not on building copters (especially from low level components), but using a copter as a platform to carry AI components to perform AI missions (the mission computer in the red square below).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1ab00d8-4f72-4445-a64d-fbaf6f3c64f9)
+
+The following image from intelligent quads shows the components. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7d3169c1-1ccb-40cc-9591-5681fd45652c)
