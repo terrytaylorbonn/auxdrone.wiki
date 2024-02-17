@@ -1,10 +1,13 @@
-The future AI drone mission is changing.  In part from lessons learned in Ukraine.  
+There is a very interesting niche market for "zip tie" drones. Zip ties are what Ukrainian soldiers are using on the front lines to create mission specific platforms. This meets the mission requirements:
 
-- Simple cheap quadcopters are a force be reckoned with.
-- Requirements change rapidly. You need flexiblity and fast reaction to new tech. Practical components (zip ties), minimal complexity. Cheap.
-- Think custom mission platforms. 
-- Cheap mainstream (dont have to be a genius to use it) AI is the key. The copter is just transport for the brains. Object detection, recognition. navigation without GPS. The companion computers (CC) is the brains, can fly autonomous missions. The radio link is a "nice-to-have". So is GPS.
-- Simulate to the max. The B21 was ready to fly the moment it was born. The general idea applies to quadcopters.
+- Simple and cheap. 
+- The operator builds platforms to meet his specific requirements. Practical components (zip ties), minimal complexity. Cheap.
+
+The future will also include "ziptie" AI
+- AI is becoming easy to use (dont have to be a genius to set it up). 
+- An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission.
+- Lost GPS? No problem, use a different method to navigate.
+- Low power (the battery can handle the extra load). 
 
 *The image below shows FPV (first person view) mission copters. Note the **zip ties** (fast, flexible, mission orientied).*
 
