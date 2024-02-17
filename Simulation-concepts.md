@@ -17,6 +17,7 @@ The components above include:
 - Sim world (Gazebo, in blue boxes).   
 - Sim FC (SITL) running Ardupilot firmware.  
 - Sim CC (companion computer).
+- Communication tools such as ROS, MavROS (Mavlink protocol to ROS), Pymavlink (Python library for Mavlink), and MavProxy.
 - GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
 
