@@ -3,7 +3,6 @@ The [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RAN
 This pages discusses
 - 1 Simulation components
 - 2 FC simulation
-- 3 Simulation protocols
 - 4 Total simulation
 - 5 Partial simulation
 
@@ -14,37 +13,15 @@ This diagram (all Lucid chart diagrams are mine own) shows all the components of
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
 
 The components above include:
-- (1) Sim world (Gazebo, in blue boxes). These run on Gazebo for total/partial simulation. Includes
-  - Sim copter frame (without the FC), camera and lidar (the Gazebo “model”).
-  - Sim external world (air, sun, land, objects; not shown above). Gazebo takes care of all the physics simulation.
-  
+- (1) Sim world (Gazebo, in blue boxes). These run on Gazebo for total/partial simulation.   
 - (2) Sim FC (SITL) running “Ardupilot” software.  
-  - Belongs to the sim copter frame modelled in Gazebo.
-  - Receives drone flight state info from Gazebo(sensor input (position, speed, orientation, etc)).
-  - Receives mavlink commands (where to fly).
-  - Computes the required input to the 4 copter rotors (to correct the flight path as necessary).
-
 - (3) Sim CC (companion computer).
-  - Runs the C++/Python programs that receive sensor (camera) input and perform AI.
-  - Sends the required Mavlink protocol flight commands to the FC for autonomous flight.
-  - Platform for the ROS server that implements messaging between components (ROS is complex to setup, but the messages are simpler to manage than Mavlink).
-
 - (4) GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
 
 ### 2 FC simulation
 
 What makes FC simulation so effective is that the FC (1) controls the control surfaces to control flight, (2) runs typically on very tested and standardized software versions, (3) receives text messages that specify the required end result (where to go, how high, fast, takeoff/land, etc), (4) knows where it is (via INS, GPS, etc). Couple that with a good simulated environment with good physics package and the result is realistic (performance; realistic visuals are not that great). Thus you can test accurately (a) manual flight or (b) flight plans. Before first flight. Very valuable.  
-
-*The purple box below is the terminal for SITL ("software in the (control) loop") that simulates the FC* 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61bc70c-ea03-48eb-95bf-23a32a96eb34)
-
-### 3 Simulation protocols / ports
-
-The following 2 images attempt to show how all the sim components communicate (ports). I still need to update this diagram.
- 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d040a29-e368-4514-8b20-35ee888bd8c8)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a897d3f4-f198-4aaa-a22d-9ac102c199ba)
 
 ### 4 Total simulation
 
@@ -57,8 +34,6 @@ You can simulate all components. A sim camera on a sim copter recognizes a sim p
 
 But sim all has a big shortcoming. The sim camera and the sim CC that does the sim object recognition are probably not accurate representations of the actual CC (below left shows my Nano) and camera (PI camera below right).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6eb552b7-31b9-4ab6-874a-89732ef55fff)
-
 The solution is “partial” simulation shown in the diagram below:
   1 A real PI camera sends video to the real Nano.
   2 The real Nano (or PI4) performs object recognition.
@@ -66,28 +41,5 @@ The solution is “partial” simulation shown in the diagram below:
   4 The mission program running on the Nano sends flight control commands (TCP) to the sim drone.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/782d0ced-59a9-491b-8e22-466ecb2b3fb1)
-
-
-This setup verifies that the mission program (Pymavlink) correctly (and safely) operates the drone before doing an actual flight.
-
-Below is another view of partial sim. 
-The sim drone flies in an empty sim world (upper left) with no sim person (crossed out). 
-A real toy person (or just a picture) is placed in front of the real PI camera (right).
-The real CC Nano (middle red circle) recognizes the real person and 
-sends a command to the sim FC (lower left) to land the sim copter (in the sim world).
-This is a very simple test of the basic functionality.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1e3ad59-1e0b-4007-b4e4-f10a63a2cafd)
-
-The following shows a test on 24.0111 where the real CC Nano and the sim world connected via UDP/TCP. 
-- Green circle: Jetson nano dev kit (companion computer).
-- Orange square: Nano screen, upper left code, right run, lower UDP sensor info previously from sim (SITL).
-- Pink square: Shows gazebo sim running on SITL ubuntu pc (right). 
-- Pink circle: Sim drone. this did not work because requires ROS, and I did not set it up (intentionally to see if required).
-- Big blue square: Sim computer.
-- Small blue square: Sim FC with Mav proxy.
-- Blue circle: Mav proxy console. This shows enough sim info to verify without needing gazebo and ROS.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/497572bd-1ec9-41cb-a487-a02f9ca5ffad)
 
 
