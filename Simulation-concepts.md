@@ -14,8 +14,8 @@ This diagram shows all the components of the simulated drone.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
 
 The components above include:
-- Sim world (Gazebo, in blue boxes). These run on Gazebo for total/partial simulation.   
-- Sim FC (SITL) running “Ardupilot” software.  
+- Sim world (Gazebo, in blue boxes).   
+- Sim FC (SITL) running Ardupilot firmware.  
 - Sim CC (companion computer).
 - GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
