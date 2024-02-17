@@ -1,7 +1,6 @@
 This intro discusses (the ideas are mostly my own, so reader beware)
 
-- [What is a quadcopter](What-is-a-quadcopter)
-- [What is AI](What-is-AI)
-- [Future AI quadcopter missions](Future-AI-quadcopter-missions)
-- [Example missions](Example-missions)
-- [Example platforms](Example-platforms) 
+- [Quadcopter](What-is-a-quadcopter)
+- [Quadcopter AI](What-is-AI)
+- [Missions / platforms](Example-missions)
+- [Simulation (total/partial)](Simulation-concepts)
