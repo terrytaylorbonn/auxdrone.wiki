@@ -1,4 +1,4 @@
-I am working alone without (human) assistance, so accurate, useful documentation is a critical part of this project for me. 
+I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me. 
 - This Git wiki provides a simple overview. 
 - Google drive (link below) contains all microsoft word docs (docx).
 - The .docx files contain detailed instructions (details are everything for this project).
