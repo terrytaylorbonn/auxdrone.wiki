@@ -8,7 +8,15 @@ The thoughts below are mostly my own.
   - Current microtech makes it possible to build very powerful AI circuits customized for specified functions with **low power**
   - Software tools are making AI accessible to non-experts (like me)
 
+
+### The future will also include "ziptie" AI
+
 That last point above is the key, what I call "[zip tie](Future-AI-quadcopter-missions)" AI. This wiki is about building customized "[zip tie](Future-AI-quadcopter-missions)" drones.
+
+- AI is becoming easy to use (dont have to be a genius to set it up). 
+- An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission.
+- Lost GPS? No problem, use a different method to navigate.
+- Low power (the battery can handle the extra load). 
 
 ### Quadcopter AI
 
