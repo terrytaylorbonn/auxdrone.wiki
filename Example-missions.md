@@ -1,4 +1,4 @@
-This page shows 2 examples.
+This page shows 2 examples (these are not very good... I'll find some good examples and paste here soon).
 
 ### AI object recognition mission
 
