@@ -1,7 +1,7 @@
 
 Wiki sections
 
-- [Intro](Intro)
+- [Intro](Intro) (this page, documentation and demos)
 
 - [Concepts](Simulation-concepts). What is a copter, copter AI, missions/platforms, and (most importantly) total/partial simulation.   
 
