@@ -9,7 +9,7 @@
 - [Quadcopter](What-is-a-quadcopter)
 - [Quadcopter AI](What-is-AI)
 - [Missions / platforms](Example-missions)
-- [Simulation](Simulation-concepts)**
+- [Simulation (total/partial)](Simulation-concepts)
 
 **[PART A Total simulation](PART-A-Sim-all)**
 
