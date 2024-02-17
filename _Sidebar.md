@@ -2,14 +2,14 @@
 
 - [Wiki organization](Wiki-organization)
 - [Documentation](Documentation)
+- [Demos](Demos)
 
-**[Quadcopter/AI intro](Intro)**
+**[Quadcopter/AI concepts](Intro)**
 
 - [What is a quadcopter](What-is-a-quadcopter)
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
 - [Example missions](Example-missions)
 - [Example platforms](Example-platforms) 
-- [Demos](Demos)
 
 **[Simulation concepts](Simulation-concepts) (24.0215)**
 
