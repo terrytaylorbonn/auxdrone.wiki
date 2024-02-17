@@ -3,7 +3,7 @@ Wiki sections
 
 - [Intro](Intro)
 
-- [Concepts](Simulation-concepts). A detailed explanation (WIP, work in progress) of how it all works under the hood (the closest thing to a general intro tutorial I could find anywhere is a [4 year old youtube playlist from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6)). I am slowly putting the puzzle pieces together, decoding and documenting it all (I am working alone, with no assistance).   
+- [Concepts](Simulation-concepts). What is a copter, copter AI, missions/platforms, and (most importantly) total/partial simulation.   
 
 - [PART A Total simulation](PART-A-Sim-all) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) (total simulation of the world and copter). This is the first step. A lot can be accomplished by simulating the entire system before building. 
 
