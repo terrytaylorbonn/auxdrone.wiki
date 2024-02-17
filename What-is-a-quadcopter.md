@@ -3,9 +3,10 @@
 But the focus of this site is not on building copters (especially from low level components), but using a copter as a platform to carry AI components to perform AI missions.
 
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/091891b9-db60-4b0b-bf89-768fbeecbca9)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1ab00d8-4f72-4445-a64d-fbaf6f3c64f9)
 
 (following image from intelligent quads)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1a5299c1-27a3-46d1-b7eb-d0cc78119720)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/45f1c047-ed4e-4a91-92c5-3481d5f27c16)
