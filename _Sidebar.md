@@ -1,13 +1,13 @@
 **[Home](Home)**
 
 - [Wiki organization](Wiki-organization)
+- [Documentation](Documentation)
 
 **[Intro](Intro)**
 
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
 - [Example missions](Example-missions)
 - [Example platforms](Example-platforms) 
-- [Documentation](Documentation)
 - [Demos](Demos)
 
 **[Simulation concepts](Simulation-concepts) (24.0215)**
