@@ -3,7 +3,7 @@
 - [Wiki organization](Wiki-organization)
 - [Documentation](Documentation)
 
-**[Intro](Intro)**
+**[Quadcopter intro](Intro)**
 
 - [What is a quadcopter](What-is-a-quadcopter)
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
