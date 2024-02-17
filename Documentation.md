@@ -1,4 +1,4 @@
-Documentation is a critical part of this project. 
+I am working alone without (human) assistance, so documentation is a critical part of this project for me. 
 - This Git wiki provides a simple overview. 
 - Google drive (link below) contains all microsoft word docs (docx).
 - The .docx files contain detailed instructions (details are everything for this project).
