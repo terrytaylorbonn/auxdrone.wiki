@@ -1,4 +1,6 @@
-Describe the components....
+(what I will put here are some good "home brew" AI copter drones, especially battlefiled examples... what you see here right now is not that good)
+
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/091891b9-db60-4b0b-bf89-768fbeecbca9)
 
