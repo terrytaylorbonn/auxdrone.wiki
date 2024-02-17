@@ -2,21 +2,22 @@ The [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RAN
 
 This pages discusses
 - 1 Simulation components
+- 2 World simulation
 - 2 FC simulation
 - 4 Total simulation
 - 5 Partial simulation
 
 ### 1 Simulation components
 
-This diagram (all Lucid chart diagrams are mine own) shows all the components of the simulated drone.
+This diagram shows all the components of the simulated drone.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
 
 The components above include:
-- (1) Sim world (Gazebo, in blue boxes). These run on Gazebo for total/partial simulation.   
-- (2) Sim FC (SITL) running “Ardupilot” software.  
-- (3) Sim CC (companion computer).
-- (4) GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
+- Sim world (Gazebo, in blue boxes). These run on Gazebo for total/partial simulation.   
+- Sim FC (SITL) running “Ardupilot” software.  
+- Sim CC (companion computer).
+- GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
 
 ### 2 World simulation
