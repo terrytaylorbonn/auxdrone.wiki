@@ -4,15 +4,13 @@
 - [Documentation](Documentation)
 - [Demos](Demos)
 
-**[Quadcopter/AI concepts](Intro)**
+**[Concepts](Intro)**
 
-- [What is an (AI) quadcopter](What-is-a-quadcopter)
-- [What is AI](What-is-AI)
+- [Quadcopter](What-is-a-quadcopter)
+- [Quadcopter AI](What-is-AI)
 - [Future AI quadcopter missions](Future-AI-quadcopter-missions)
-- [Example missions](Example-missions)
-- [Example platforms](Example-platforms) 
-
-**[Simulation concepts](Simulation-concepts)**
+- [Example missions / platforms](Example-missions)
+- [Simulation concepts](Simulation-concepts)**
 
 **[PART A Total simulation](PART-A-Sim-all)**
 
