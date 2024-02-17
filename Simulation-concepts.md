@@ -19,7 +19,13 @@ The components above include:
 - (4) GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
 
-### 2 FC simulation
+### 2 World simulation
+
+Following shows a sim world with sim person and camera. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/614442e2-64d1-46b3-822a-e2a28c1041ac)
+
+### 3 FC simulation
 
 What makes FC simulation so effective is that the FC (1) controls the control surfaces to control flight, (2) runs typically on very tested and standardized software versions, (3) receives text messages that specify the required end result (where to go, how high, fast, takeoff/land, etc), (4) knows where it is (via INS, GPS, etc). Couple that with a good simulated environment with good physics package and the result is realistic (performance; realistic visuals are not that great). Thus you can test accurately (a) manual flight or (b) flight plans. Before first flight. Very valuable.  
 
@@ -28,7 +34,6 @@ What makes FC simulation so effective is that the FC (1) controls the control su
 You can simulate all components. A sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue). All this in a sim world.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/614442e2-64d1-46b3-822a-e2a28c1041ac)
-
 
 ### 5 Partial simulation
 
