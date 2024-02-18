@@ -13,10 +13,10 @@
 
 **[PART A Total simulation](PART-A-Sim-all)**
 
-- [P1 core](Total-sim-P1-core)
+- [P1 Core](Total-sim-P1-core)
 - [P2 ROS node mission](Total-sim-P2-ROS)
 - [P3 AI autonomous](Total-sim-P3-AI-autonomous)
-- [P4 swarms](Total-sim-P4-swarms)
+- [P4 Swarms](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
 
 **[PART B Partial simulation](PART-B-Sim-partial)**
