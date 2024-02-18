@@ -18,6 +18,5 @@ For the camera in the diagram below:
 - Video 13: Write sr.cpp (search and rescue). Catkin build. roslaunch apm.launch (mavros). roslaunch darknet_ros.launch. move person (copter already in air). Darket node gets camera shots, sub.cpp gets darknet boxes and if person recognized gives land command. 
 
     
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1c18865e-6667-4c52-b229-182950b50059)  
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3eb45524-3fdb-4a2e-83fe-3a46b7bcb1f1)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1170eb79-0a4c-4742-9cba-4f72d01d5b90)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3eb45524-3fdb-4a2e-83fe-3a46b7bcb1f1)
 
