@@ -10,23 +10,18 @@ You can simulate all components. A sim camera on a sim copter recognizes a sim p
 
 ### 5 Partial simulation
 
-But sim all has a big shortcoming. The sim camera and the sim CC that does the sim object recognition are probably not accurate representations of the actual CC (below left shows my Nano) and camera (PI camera below right).
-
-The solution is “partial” simulation shown in the diagram below:
+testing the AI requires real camera and and CC. 
   1 A real PI camera sends video to the real Nano.
   2 The real Nano (or PI4) performs object recognition.
   3 The sim drone (SITL running on Ubuntu PC) sends sim sensor data (UDP) to the mission software program (on the Nano). 
-  4 The mission program running on the Nano sends flight control commands (TCP) to the sim drone.
-
-
+  4 The mission program running on the Nano sends flight control commands (TCP) to the sim drone. 
+basically you test your AI autonomous program safely on sim drone.
 
 ### 2 World simulation
 
 Sim world (Gazebo, in blue boxes).
 
 Following shows a sim world with sim person and camera. 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/614442e2-64d1-46b3-822a-e2a28c1041ac)
 
 ### 3 FC simulation
 
