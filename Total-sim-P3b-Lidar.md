@@ -6,7 +6,6 @@ For the lidar in the diagram below:
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c21a5e7c-aeec-4e4c-9644-09e988e6742a)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0a502aec-1d93-4459-8d4c-4f2a28c6fef2)
 
 Startup sequence: (1) roslanch iq_sim lidar.launch (starts ROS), (2) SITL, (3) roslaunch APM, (4) rosun avoidance.cpp
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0a502aec-1d93-4459-8d4c-4f2a28c6fef2)
