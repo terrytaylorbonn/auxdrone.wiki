@@ -10,7 +10,9 @@ For the camera in the diagram below:
 - Video 12: Write sub.cpp. catkin build. rosrun sub (no manual takeoff; sub.cpp is ROS subscriber). Add table. 
 
 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/33cbec18-d5fc-407a-a17f-6651fe505008)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/33cbec18-d5fc-407a-a17f-6651fe505008)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2e93e02a-27cd-4ff3-8b6d-8a1857919604)
+
 
 
 - Video 13: Write sr.cpp (search and rescue). Catkin build. roslaunch apm.launch (mavros). roslaunch darknet_ros.launch. move person (copter already in air). Darket node gets camera shots, sub.cpp gets darknet boxes and if person recognized gives land command. 
