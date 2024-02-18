@@ -16,6 +16,7 @@
 - [P1 Core](Total-sim-P1-core)
 - [P2 ROS node mission](Total-sim-P2-ROS)
 - [P3 AI autonomous](Total-sim-P3-AI-autonomous)
+- [P3b Lidar](Total-sim-P3b-Lidar)
 - [P4 Swarms](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
 
