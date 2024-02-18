@@ -1,4 +1,4 @@
-This intro discusses
+The core concept include 
 
 - [Quadcopter](What-is-a-quadcopter)
 - [Quadcopter AI](Quadcopter-AI)
