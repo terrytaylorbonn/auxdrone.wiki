@@ -5,10 +5,10 @@ In this part all components are simulated (including the world). This kind of si
 
 Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) describes the following:
 
-- [P1 core](Total-sim-P1-core)
+- [P1 Core](Total-sim-P1-core)
 - [P2 ROS node mission](Total-sim-P2-ROS)
 - [P3 AI autonomous](Total-sim-P3-AI-autonomous)
-- [P4 swarms](Total-sim-P4-swarms)
+- [P4 Swarms](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
 
 For now, this follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). It was quite a challenge following his videos/documents, but I can't imagine how I could have made such fast progress without his series. My plan is to gradually replace his old steps (including C++) with updated material (and Python).
