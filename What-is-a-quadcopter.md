@@ -1,9 +1,9 @@
 [This video](https://www.youtube.com/watch?v=N_XneaFmOmU) provides an excellent intro of what a quadcopter is. 
 
-There is a very interesting niche market for "zip tie" drones. Zip ties are what Ukrainian soldiers are using on the front lines to create mission specific platforms. This meets the mission requirements:
+There is a very interesting niche market for "zip tie" drones. Zip ties meet the frontline requirements of Ukrainian soldiers:
 
 - Simple and cheap. 
-- The operator builds platforms to meet his specific requirements. Practical components (zip ties), minimal complexity. Cheap.
+- The drone operator builds platforms to meet his specific requirements in the field.
 
 *The image below shows FPV (first person view) mission copters. Note the **zip ties** (fast, flexible, mission orientied).*
 
