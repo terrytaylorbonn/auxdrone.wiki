@@ -10,7 +10,7 @@ MavProxy console, SITL, and Gazebo
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/15835803-35f2-42eb-85b5-14269be6e8e1)
 
 
-- **Video 21: Swarm with AP and QGC.** xxxx.
+- **Video 21: Swarm with AP and QGC.** Add vehicleinfo.py entries. Set gazebo-drone1/2.parm file SYSID_THISMAV=1/2. Add QGC comm links 1/2. Roslaunch runway.launch. sim_vehicle.py -f gazebo-drone1/2 --console-I0/1. QGC connect and takeoff for 1/2.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6273a7ed-ebd1-4d0c-8c29-d5fbe692d4d7)
  
