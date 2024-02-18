@@ -10,11 +10,13 @@ The solution? Ziptie AI. Solutions that are quick and can be modified at or near
 
 Got a big mine field to clear? Even while the enemy is nearby? Send in a drone (at night) to survey, detect, and (now or later) neutralize the mines (drop a small explosive on them, one by one). And take very precise notes about all mission activity and results. 
 
-Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I want to learn to do with an AI drone. Nothing fancy, just good deeds, done dirt cheap. 
+Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I want to learn to do with an AI drone. **Nothing fancy, just good deeds, done dirt cheap.** 
 
 https://www.youtube.com/watch?v=L0LLey8mILc 
 
-During the first 5 mins he focuses on drones in Ukraine. The following screenshot shows how mines give off heat at night more than earth (the FLIR image bright spots are mines).
+During the first 5 mins he focuses on drones in Ukraine. The following screenshot shows how mines give off heat at night more than earth (the FLIR image bright spots are mines). **The key requirements for this mission** are 
+  - CC and camera (FLIR) that have the best price/performance 
+  - AI algorithm that provides best detection for this specific scenario (my need to try several at the field) 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9d87f34-cecf-4889-a101-e14d2df32d15)
 
