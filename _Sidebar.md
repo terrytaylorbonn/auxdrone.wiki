@@ -13,7 +13,7 @@
 
 **[PART A Total simulation](PART-A-Sim-all)**
 
-- [P1 Core](Total-sim-P1-core)
+- [P1 Core (SITL, Gazebo, ROS](Total-sim-P1-core)
 - [P2 C++ mission as ROS node](Total-sim-P2-ROS)
 - [P3 AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
 - [P3b Lidar](Total-sim-P3b-Lidar)
