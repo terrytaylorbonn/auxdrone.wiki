@@ -17,7 +17,7 @@ basically you test your AI autonomous program safely on sim drone.
 
 - FC simulation. Sim FC (SITL) running Ardupilot firmware. 
 
-- CC simulation. Simulate the CC CC (companion computer).
+- CC simulation. Simulate the CC (companion computer).
 
 The diagram above also shows
 
