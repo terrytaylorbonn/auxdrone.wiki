@@ -11,7 +11,14 @@ MavProxy console, SITL, and Gazebo
 
 
 - **Video 21: Swarm with AP and QGC.** xxxx.
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6273a7ed-ebd1-4d0c-8c29-d5fbe692d4d7)
+ 
+
 - **Video 22: Swarm with AP and MavROS.** xxxx.
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0d12bb4a-09a7-4d5e-bc85-46e293123c37)
+
 
 
 
