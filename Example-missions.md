@@ -6,6 +6,9 @@ Now that's how someone (like me) would search for mines. The problem is, I am no
 
 **The solution? Ziptie AI.** Solutions that are quick and can be modified at or near the front. 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3ffeb9bc-3951-4bc6-946e-cec3d2f5cf74)
+
+
 ### For example... 
 
 Got a big mine field to clear? Even while the enemy is nearby? Send in a drone (at night) to survey, detect, and (now or later) neutralize the mines (drop a small explosive on them, one by one). And take very precise notes about all mission activity and results. 
