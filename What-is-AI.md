@@ -2,10 +2,7 @@ The copter AI for this project focuses mainly on object recognition. The CC (com
 - Is the ROS messaging host (master).
 - Receives input from the camera via ROS messages or a direct connection to the camera.
 - Runs an AI routine to detect or recognize object. 
-
-
-- But AI is incredibly useful. For example, Google search, Github Copilot, object recognition, AI vision.
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e8bb1a0d-a40c-4443-85f1-3c83634354f4)
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e8bb1a0d-a40c-4443-85f1-3c83634354f4)
 
 
 ### The future will also include "ziptie" AI
