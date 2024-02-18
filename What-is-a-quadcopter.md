@@ -9,5 +9,5 @@ This wiki focuses on "ziptie" drones because
 
 *The image below shows FPV (first person view) mission copter with zip ties (fast, flexible, mission orientied).*
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2ef8adc1-a94b-42e9-995c-c8f5bcbad7c2)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2dc60d25-b8bb-4af7-9637-d2960caf15ed)
 
