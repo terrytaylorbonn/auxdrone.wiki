@@ -4,10 +4,14 @@ For the camera in the diagram below:
 - Video 11: Install Darknet_ROS. Nvidia toolkit (I did not). Clone darknet. Build/source. Update ros.yaml (messages). Run sim (roslaunch hills.launch, startsitl.sh, view topics). roslaunch darknet_ros.launch. roslaunch iq_sim apm.launch. takeoff and put person in view (recognized).
 
 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8ca5c47-5ea0-4e8e-bb88-92f09d95e138)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7a3bb3ec-b08e-401a-855d-6990bb753042)
+
+- Video 12: Write sub.cpp. catkin build (required?). rosrun sub. Add table. 
 
 
-- Video 12: Write sub.cpp
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/33cbec18-d5fc-407a-a17f-6651fe505008)
+
+
 - Video 13: Run. Darket node get camera shots, sub.cpp gets Darknet boxes (recognized objects).
 
 Startup sequence 1
