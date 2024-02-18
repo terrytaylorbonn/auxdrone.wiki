@@ -5,7 +5,7 @@ MavProxy console, SITL, and Gazebo
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fadb621a-0ede-4657-974d-74c304a81f8b)
 
 
-- **Video 20: Basic drone swarm sim.** xxxx.
+- **Video 20: Basic drone swarm sim.** Config model.config, model.sdf for each drone. @520 replace the runway.world drone models (why?). Roslaunch runway.launch. Takeoff both copters. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/15835803-35f2-42eb-85b5-14269be6e8e1)
 
