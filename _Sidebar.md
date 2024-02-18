@@ -15,7 +15,7 @@
 
 - [P1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
 - [P2 C++ mission as ROS node](Total-sim-P2-ROS)
-- [P3 AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
+- [P3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
 - [P3b Lidar object avoidance](Total-sim-P3b-Lidar)
 - [P4 Drone swarm](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
