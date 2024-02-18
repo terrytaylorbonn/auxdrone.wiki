@@ -1,4 +1,4 @@
-The Gdrive document 1_sim-all_P3_ai_auton_.docx (draft) shows how to create ROS programs for the object recog Camera and avoidance Lidar.
+The Gdrive document 1_sim-all_P3_ai_auton_.docx (first part "a" ) shows how to implement Yolo3 object recognition.
 
 For the camera in the diagram below:
 - Video 11: Install Darknet_ROS. Nvidia toolkit (I did not). Clone darknet. Build/source. Update ros.yaml (messages). Run sim (roslaunch hills.launch, startsitl.sh, view topics). roslaunch darknet_ros.launch. roslaunch iq_sim apm.launch. takeoff and put person in view (recognized).
