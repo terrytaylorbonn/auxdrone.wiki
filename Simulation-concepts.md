@@ -35,8 +35,6 @@ What makes FC simulation so effective is that the FC (1) controls the control su
 
 You can simulate all components. A sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue). All this in a sim world.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/614442e2-64d1-46b3-822a-e2a28c1041ac)
-
 ### 5 Partial simulation
 
 But sim all has a big shortcoming. The sim camera and the sim CC that does the sim object recognition are probably not accurate representations of the actual CC (below left shows my Nano) and camera (PI camera below right).
@@ -46,7 +44,5 @@ The solution is “partial” simulation shown in the diagram below:
   2 The real Nano (or PI4) performs object recognition.
   3 The sim drone (SITL running on Ubuntu PC) sends sim sensor data (UDP) to the mission software program (on the Nano). 
   4 The mission program running on the Nano sends flight control commands (TCP) to the sim drone.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/782d0ced-59a9-491b-8e22-466ecb2b3fb1)
 
 
