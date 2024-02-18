@@ -6,7 +6,7 @@ Now that's how someone (like me) would search for drones. The problem is, I am n
 
 **The solution? Ziptie AI.** Solutions that are quick and can be modified at or near the front. Becuase then you can implement solutions like the following.
 
---------------------------------
+### For example... 
 
 Got a big mine field to clear? Even while the enemy is nearby? Send in a drone (at night) to survey, detect, and (now or later) neutralize the mines (drop a small explosive on them, one by one). And take very precise notes about all mission activity and results. 
 
