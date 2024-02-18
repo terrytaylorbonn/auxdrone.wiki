@@ -18,13 +18,6 @@ For the camera in the diagram below:
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1c18865e-6667-4c52-b229-182950b50059)
 
 
-
-
-Startup sequence 1
-.....
-
-Startup sequence 2 ??
-
 I will add the port numbers later.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/23400a66-4103-4e3d-961d-91ec81d22a47)
