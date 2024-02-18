@@ -2,7 +2,8 @@ The [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuo
 
 MavProxy console, SITL, and Gazebo
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/33c192a1-77c7-4225-9aa1-c9255df5cad2)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fadb621a-0ede-4657-974d-74c304a81f8b)
+
 
 
 QGC
