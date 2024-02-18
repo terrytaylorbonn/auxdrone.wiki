@@ -1,4 +1,4 @@
-[This video](https://www.youtube.com/watch?v=N_XneaFmOmU) provides an excellent intro of what a quadcopter is (its much more complex than you might think). 
+[This video](https://www.youtube.com/watch?v=N_XneaFmOmU) provides an excellent intro of what a quadcopter is. 
 
 There is a very interesting niche market for "zip tie" drones. Zip ties are what Ukrainian soldiers are using on the front lines to create mission specific platforms. This meets the mission requirements:
 
