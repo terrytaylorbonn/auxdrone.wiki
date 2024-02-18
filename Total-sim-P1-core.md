@@ -4,6 +4,8 @@ The [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuo
 
 The following diagram shows the components (left) and the insanely complicated Gazebo configuration file chain (left). These are described in more detail in the docx (24.0214).
 
+(need to kind of combine these 2 diagrams)
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0f3abef1-49e4-4419-810a-ca7624c41935)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4aabbf6a-2f95-49fb-af01-a171a23267d2)
 
 
