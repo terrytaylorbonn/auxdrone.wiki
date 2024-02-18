@@ -2,7 +2,7 @@
 
 This diagram shows all the components of the simulated drone.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/89b256e7-fa7a-4d29-849a-50ff67cf3219)
 
 ### 1 Total simulation
 
