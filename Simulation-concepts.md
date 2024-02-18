@@ -1,14 +1,5 @@
 The [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) document **_concepts.docx** (draft) explains the concepts for the AI drone project in more technical detail. 
 
-This pages discusses
-- 1 Simulation components
-- 2 World simulation
-- 3 FC simulation
-- 4 Total simulation
-- 5 Partial simulation
-
-### 1 Simulation components
-
 This diagram shows all the components of the simulated drone.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
@@ -19,6 +10,9 @@ The components above include:
 - Sim CC (companion computer).
 - Communication tools such as ROS, MavROS (Mavlink protocol to ROS), Pymavlink (Python library for Mavlink), and MavProxy.
 - GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
+
+
+
 
 
 ### 1 Total / partial
