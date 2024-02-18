@@ -21,6 +21,8 @@ The components above include:
 - GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
 
 
+### 1 Total / partial
+
 ### 2 World simulation
 
 Following shows a sim world with sim person and camera. 
