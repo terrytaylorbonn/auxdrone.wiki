@@ -2,8 +2,9 @@ The Gdrive document 1_sim-all_P3_ai_auton_.docx (draft) shows how to create ROS 
 
 For the camera in the diagram below:
 - Video 11: Install Darknet_ROS. Nvidia toolkit (I did not). Clone darknet. Build/source. Update ros.yaml (messages). Run sim (roslaunch hills.launch, startsitl.sh, view topics). roslaunch darknet_ros.launch. roslaunch iq_sim apm.launch. takeoff and put person in view (recognized).
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d8e41cc8-e97b-43e0-a194-f0f13b8aacd2)
 
+
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8ca5c47-5ea0-4e8e-bb88-92f09d95e138)
 
 
 - Video 12: Write sub.cpp
