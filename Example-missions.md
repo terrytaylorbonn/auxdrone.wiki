@@ -15,8 +15,8 @@ At night? Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "M
 https://www.youtube.com/watch?v=L0LLey8mILc 
 
 During the first 5 mins he focuses on drones in Ukraine. The following screenshot shows how mines give off heat at night more than earth (the FLIR image bright spots are mines). **The key requirements for this mission** are 
-  - CC and camera (FLIR) that have the best price/performance 
-  - AI algorithm that provides best detection for this specific scenario (my need to try several at the field) 
+  - CC and camera (FLIR) that have the best price/performance (power usage needs to be within the limits of the drone/battery)
+  - AI algorithm that provides best detection for this specific scenario with the limitations of the CC/camera (my need to try several at the field) 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9d87f34-cecf-4889-a101-e14d2df32d15)
 
