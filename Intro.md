@@ -1,7 +1,7 @@
 This intro discusses
 
 - [Quadcopter](What-is-a-quadcopter)
-- [Quadcopter AI](What-is-AI)
+- [Quadcopter AI](Quadcopter-AI)
 - [Missions / platforms](Example-missions)
 - [Simulation (total/partial)](Simulation-concepts)
 
