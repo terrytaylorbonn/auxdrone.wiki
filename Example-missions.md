@@ -4,7 +4,7 @@ I am not sure exactly how they plan to do it. I guess it would be to fly a drone
 
 Now that's how someone (like me) would search for mines. The problem is, I am not on the front lines. The soldiers there know the situation on the ground. *Or, in this case, it might be a few cm's under the ground.* The mines might be covered with dirt. And my way does not work.  So if I had spent months putting together the perfect AI for detecting nice clean drones sitting on the ground, the result might be worthlesss.  
 
-**The solution? Ziptie AI.** Solutions that are quick and can be modified at or near the front. Becuase then you can implement solutions like the following.
+**The solution? Ziptie AI.** Solutions that are quick and can be modified at or near the front. Because then you can implement solutions like the following.
 
 ### For example... 
 
