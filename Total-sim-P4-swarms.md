@@ -15,7 +15,7 @@ MavProxy console, SITL, and Gazebo
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6273a7ed-ebd1-4d0c-8c29-d5fbe692d4d7)
  
 
-- **Video 22: Swarm with AP and MavROS.** Write square.cpp, multi-square.launch. Roslaunch multi_drone.launch (Gazebo + ROS). sim_vehicle.py -f gazebo-drone1/2 --console -I0/1 (SITL 1/2).  Roslaunch multi-apm.launch (MavROS). Roslaunch iq_gnc multi_square.launch (SITL's go into mode guided and takeoff). 
+- **Video 22: Swarm with AP and MavROS.** Write square.cpp, multi-square.launch. (1) Roslaunch multi_drone.launch (Gazebo + ROS). (2) sim_vehicle.py -f gazebo-drone1/2 --console -I0/1 (SITL+MavProxy 1/2).  (3) Roslaunch multi-apm.launch (MavROS). (4) Roslaunch iq_gnc multi_square.launch (SITL's go into mode guided and takeoff). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0d12bb4a-09a7-4d5e-bc85-46e293123c37)
 
