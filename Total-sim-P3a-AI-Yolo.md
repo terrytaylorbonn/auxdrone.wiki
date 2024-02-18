@@ -10,7 +10,9 @@ For the camera in the diagram below:
 - Video 12: Write sub.cpp. catkin build. rosrun sub (no manual takeoff; sub.cpp is ROS subscriber). Add table. 
 
 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e62f3970-5d48-4ab7-a307-e3889b14d295)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e62f3970-5d48-4ab7-a307-e3889b14d295)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/feaf6420-265c-4182-ad73-2fafac23483f)
+
 
 
 
