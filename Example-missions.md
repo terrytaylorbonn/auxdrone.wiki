@@ -1,23 +1,6 @@
 (these are not very good... I'll find some good examples and paste here soon).
 
 
-### AI platform.. general
-
-But the focus of this site is not on building copters (especially from low level components), but using a copter as a platform to carry AI components to perform AI missions (the mission computer in the red square below).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1ab00d8-4f72-4445-a64d-fbaf6f3c64f9)
-
-The following image from intelligent quads shows the components. 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7d3169c1-1ccb-40cc-9591-5681fd45652c)
-
-### Liberating your country
-
-Efficient and cost effective.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/48cd2840-9be3-4994-aea6-f20ea67e16a0)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2ef8adc1-a94b-42e9-995c-c8f5bcbad7c2)
-
-
 
 ### AI object recognition mission
 
