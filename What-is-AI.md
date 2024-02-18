@@ -14,6 +14,9 @@ The thoughts below are mostly my own.
 
 That last point above is the key, what I call "[zip tie](Future-AI-quadcopter-missions)" AI. This wiki is about building customized "[zip tie](Future-AI-quadcopter-missions)" drones.
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/57e95d02-21bb-4d38-8017-e83c337748c6)
+
+
 - AI is becoming easy to use (dont have to be a genius to set it up). 
 - An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission.
 - Lost GPS? No problem, use a different method to navigate.
