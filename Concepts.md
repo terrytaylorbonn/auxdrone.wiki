@@ -5,4 +5,4 @@ The core concept include
 - [Missions / platforms](Example-missions)
 - [Simulation (total/partial)](Simulation-concepts)
 
-See also _concepts_.docx on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
+See also _concepts.docx on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
