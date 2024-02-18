@@ -4,20 +4,13 @@ This diagram shows all the components of the simulated drone.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
 
-The components above include:
-- Sim world (Gazebo, in blue boxes).   
-- Sim FC (SITL) running Ardupilot firmware.  
-- Sim CC (companion computer).
-- Communication tools such as ROS, MavROS (Mavlink protocol to ROS), Pymavlink (Python library for Mavlink), and MavProxy.
-- GCS (ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
-
-
-
 
 
 ### 1 Total / partial
 
 ### 2 World simulation
+
+Sim world (Gazebo, in blue boxes).
 
 Following shows a sim world with sim person and camera. 
 
@@ -25,11 +18,13 @@ Following shows a sim world with sim person and camera.
 
 ### 3 FC simulation
 
+Sim FC (SITL) running Ardupilot firmware.
+
 What makes FC simulation so effective is that the FC (1) controls the control surfaces to control flight, (2) runs typically on very tested and standardized software versions, (3) receives text messages that specify the required end result (where to go, how high, fast, takeoff/land, etc), (4) knows where it is (via INS, GPS, etc). Couple that with a good simulated environment with good physics package and the result is realistic (performance; realistic visuals are not that great). Thus you can test accurately (a) manual flight or (b) flight plans. Before first flight. Very valuable.  
 
 ### 3b CC simulation
 
-xxxxx
+Sim CC (companion computer).
 
 ### 4 Total simulation
 
@@ -45,4 +40,11 @@ The solution is “partial” simulation shown in the diagram below:
   3 The sim drone (SITL running on Ubuntu PC) sends sim sensor data (UDP) to the mission software program (on the Nano). 
   4 The mission program running on the Nano sends flight control commands (TCP) to the sim drone.
 
+### GCS 
+
+(ground control software that runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
+
+### Communication tools 
+
+such as ROS, MavROS (Mavlink protocol to ROS), Pymavlink (Python library for Mavlink), and MavProxy.
 
