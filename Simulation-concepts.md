@@ -4,9 +4,21 @@ This diagram shows all the components of the simulated drone.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c86f471-ad64-4f0b-8a17-fb764e2c0663)
 
+### 4 Total simulation
+
+You can simulate all components. A sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue). All this in a sim world.
+
+### 5 Partial simulation
+
+But sim all has a big shortcoming. The sim camera and the sim CC that does the sim object recognition are probably not accurate representations of the actual CC (below left shows my Nano) and camera (PI camera below right).
+
+The solution is “partial” simulation shown in the diagram below:
+  1 A real PI camera sends video to the real Nano.
+  2 The real Nano (or PI4) performs object recognition.
+  3 The sim drone (SITL running on Ubuntu PC) sends sim sensor data (UDP) to the mission software program (on the Nano). 
+  4 The mission program running on the Nano sends flight control commands (TCP) to the sim drone.
 
 
-### 1 Total / partial
 
 ### 2 World simulation
 
@@ -25,20 +37,6 @@ What makes FC simulation so effective is that the FC (1) controls the control su
 ### 3b CC simulation
 
 Sim CC (companion computer).
-
-### 4 Total simulation
-
-You can simulate all components. A sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue). All this in a sim world.
-
-### 5 Partial simulation
-
-But sim all has a big shortcoming. The sim camera and the sim CC that does the sim object recognition are probably not accurate representations of the actual CC (below left shows my Nano) and camera (PI camera below right).
-
-The solution is “partial” simulation shown in the diagram below:
-  1 A real PI camera sends video to the real Nano.
-  2 The real Nano (or PI4) performs object recognition.
-  3 The sim drone (SITL running on Ubuntu PC) sends sim sensor data (UDP) to the mission software program (on the Nano). 
-  4 The mission program running on the Nano sends flight control commands (TCP) to the sim drone.
 
 ### GCS 
 
