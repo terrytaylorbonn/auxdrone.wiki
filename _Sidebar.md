@@ -7,7 +7,7 @@
 **[Concepts](Intro)**
 
 - [Quadcopter](What-is-a-quadcopter)
-- [Quadcopter AI](What-is-AI)
+- [Quadcopter AI](Quadcopter-AI)
 - [Platforms/missions](Example-missions)
 - [Simulation](Simulation-concepts)
 
