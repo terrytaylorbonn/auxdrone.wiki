@@ -1,4 +1,4 @@
-The Gdrive document 1_sim-all_P3_ai_auton_.docx (draft) shows how to create ROS programs for the object recog Camera and avoidance Lidar.
+The Gdrive document 1_sim-all_P3_ai_auton_.docx (second part "b" ) shows how to implement object avoidance with Lidar.
 
 For the lidar in the diagram below:
 - Video 14: Add lidar to Gazebo
