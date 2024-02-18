@@ -9,3 +9,5 @@ In the diagram below:
 I will add the port numbers later.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3b216017-b5b2-42ff-8643-582ae65ee122)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b0cb83b-61c1-48d4-a39a-af96401902ed)
