@@ -1,12 +1,13 @@
 The following are a few demos/samples for of some of the things I got running. 
 
-1 **[PART A Total simulation](PART-A-Sim-all) (Feb 2024).** I got my start with drones by doing a big [start-to-finish youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6) in Dec 2023 (was the only start-to-finish step-by-step demo I could find). I went through the whole series again Feb 9-12, 2024. There are 4 docx files, for details see wiki pages [P1 core](Total-sim-P1-core), 
+1 **[PART X PX4 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/PART-X-Sim-all-PX4).** PX4 is impressive. I was able to get the basics up and running within a day.
+
+2 **[PART A Total simulation](PART-A-Sim-all) (Feb 2024).** I got my start with drones by doing a big [start-to-finish youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6) in Dec 2023 (was the only start-to-finish step-by-step demo I could find). I went through the whole series again Feb 9-12, 2024. There are 4 docx files, for details see wiki pages [P1 core](Total-sim-P1-core), 
 [P2 ROS node mission](Total-sim-P2-ROS), [P3 AI autonomous](Total-sim-P3-AI-autonomous), [P4 swarms](Total-sim-P4-swarms).
 
-2 **[Partial sim + real CC/cam (no Gaz) (B1.2_ubuntu_haar_pymavlink_v26_24.0213.docx)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) (Jan 2024).** I repeated the first half of the original demo, but this time used a real companion computer (CC) and camera. I used Haarcascades for object recognition (AI). Search for chapter "24.0131-3 Run mission".
+3 **[Partial sim + real CC/cam (no Gaz) (B1.2_ubuntu_haar_pymavlink_v26_24.0213.docx)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) (Jan 2024).** I repeated the first half of the original demo, but this time used a real companion computer (CC) and camera. I used Haarcascades for object recognition (AI). Search for chapter "24.0131-3 Run mission".
 
+4 **[Partial sim + real CC/cam + Gaz (B1.2_ubuntu_haar_pymavlink_v26_24.0213.docx)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) (Feb 2024).** I repeated the simulation with the CC/camera but this time added Gazebo (world sim tool).  Search for section "4 Load and run mission (CC/AI_script control) (MP not required)".
 
-3 **[Partial sim + real CC/cam + Gaz (B1.2_ubuntu_haar_pymavlink_v26_24.0213.docx)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) (Feb 2024).** I repeated the simulation with the CC/camera but this time added Gazebo (world sim tool).  Search for section "4 Load and run mission (CC/AI_script control) (MP not required)".
-
-4 **[Gesture control (B1.3_ubuntu_mediapipe_pymavlink_.docx)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) (6 Feb 2024).** Uses mediapipe AI to recognize hand gestures (open, closed right hand) to control the simulated copter flight. In this example holding up an open right hand (in front of usb camera) causes the sim copter to pause the mission (the CC could then take over control). A close right hand (fist) continues the mission. 
+5 **[Gesture control (B1.3_ubuntu_mediapipe_pymavlink_.docx)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) (6 Feb 2024).** Uses mediapipe AI to recognize hand gestures (open, closed right hand) to control the simulated copter flight. In this example holding up an open right hand (in front of usb camera) causes the sim copter to pause the mission (the CC could then take over control). A close right hand (fist) continues the mission. 
 
