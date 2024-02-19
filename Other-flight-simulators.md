@@ -1,7 +1,7 @@
 https://www.flightgear.org/  
 
 
-
+-------------------------------------------------------
 
 https://www.youtube.com/watch?v=FFat_MJ2z-U
 
@@ -15,3 +15,10 @@ Uncrashed: [https://store.steampowered.com/app/16...](https://www.youtube.com/re
 Liftoff: [https://store.steampowered.com/app/41...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbWRSWUJRVlRmYzZINmRmMHBuejh3d2ItWklwZ3xBQ3Jtc0tsV3BxVVpUQlB5V19admE2MDA4clBBbF9lWF9KbGFHZk9NalV3Q0FHTF9kekktdHRvbHpFR3Z1LWMxYU9fOGFBNmVGbDUyR3hPZG9EeGVTRW9DNlcwT0hhNzVjc3JRQnJPZEh1YmdSY3BLVjJFaTNDUQ&q=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F410340%2FLiftoff_FPV_Drone_Racing%2F&v=FFat_MJ2z-U)
 
 Velocidrone: [https://www.velocidrone.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbExCQ0pNbTdWYWM5Uk41MEVvSnFFbUtCMDl0UXxBQ3Jtc0tuNUpKQ3pybDZ4V2VuRnFjM1pkMHVaVlJfNFBFWEFJbXhnNkJtQzhGZVpqb0h6S2RiMVRKUUd0UnBRQ0I2RWp1ejFoUnRmVVFiS0dhMlpiUktBZWh1TV9xMk5YSU9mTU1tMFFINDBWZENyUU1Cc3AwOA&q=https%3A%2F%2Fwww.velocidrone.com%2F&v=FFat_MJ2z-U)
+
+--------------------------------------------------
+
+
+Як обрати FPV пульт? Важливі характеристики та порівняння популярних моделей контролерів
+
+https://www.youtube.com/watch?v=qiWAyCWUw50
