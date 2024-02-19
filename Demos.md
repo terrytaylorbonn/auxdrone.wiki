@@ -1,6 +1,6 @@
 The following are a few demos/samples for of some of the things I got running. 
 
-1 **[PART X PX4 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/PART-X-Sim-all-PX4).** PX4 is impressive. I was able to get the basics up and running within a day.
+1 **[PART X PX4 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/PART-X-Sim-all-PX4) (24.0219).** PX4 is impressive. I was able to get the basics up and running within a day.
 
 2 **[PART A Total simulation](PART-A-Sim-all) (Feb 2024).** I got my start with drones by doing a big [start-to-finish youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6) in Dec 2023 (was the only start-to-finish step-by-step demo I could find). I went through the whole series again Feb 9-12, 2024. There are 4 docx files, for details see wiki pages [P1 core](Total-sim-P1-core), 
 [P2 ROS node mission](Total-sim-P2-ROS), [P3 AI autonomous](Total-sim-P3-AI-autonomous), [P4 swarms](Total-sim-P4-swarms).
