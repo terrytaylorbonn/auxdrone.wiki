@@ -19,6 +19,7 @@
 - [P3b Lidar object avoidance](Total-sim-P3b-Lidar)
 - [P4 Drone swarm](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
+- [Other flight simulators](Other-flight-simulators)
 
 **[PART B Partial simulation](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
