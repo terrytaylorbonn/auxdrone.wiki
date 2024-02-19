@@ -14,11 +14,11 @@ Wiki sections
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
 
-- [PART B Partial simulation](PART-B-Sim-partial) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) ). The CC and peripherals that perform the AI are very HW dependent. 
+- [PART B Partial simulation](PART-B-Sim-partial) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) ). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
-- [PART C Complete mission platform](PART-C-Complete-mission-platforms) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. This step is actually not my focus (my focus is simulation and AI), so not in a hurry to build a platform (and its cold outside).
+- [PART C Complete mission platform](PART-C-Complete-mission-platforms) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) 
 
