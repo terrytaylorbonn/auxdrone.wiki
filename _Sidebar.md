@@ -11,9 +11,9 @@
 - [Platforms/missions](Platforms-and-missions)
 - [Simulation](Simulation-concepts)
 
-**[PART X PX4 Total simulation](PART-A-Sim-all)**
+**[PART X PX4 Total simulation](PART-X-Sim-all-PX4)** 24.0219
 
-- [X1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core) 24.0219
+- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 
 **[PART A ARDUPILOT Total simulation ](PART-A-Sim-all)**
 
