@@ -1,4 +1,5 @@
 [Total sim PX4 core](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)
+File X1_px4_dev_linux_gs_v05_24.0219.docx
 
 took me months to get the ardupilot stuff up and running, 
 but i got the basics (simulation, see chapter (5) ) up and running, including OS setup, ros, in 10 hours.
