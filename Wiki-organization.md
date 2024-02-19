@@ -5,7 +5,7 @@ Wiki sections
 
 - [Concepts](Simulation-concepts). What is a copter, copter AI, missions/platforms, and (most importantly) total/partial simulation.   
 
-- [PART X PX4 Total simulation](PART-X-Sim-all-PX4). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) Total simulation of the world and copter. 
+- [PART X PX4 Total simulation](PART-X-Sim-all-PX4). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) Total simulation of the world and copter in PX4.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/144b18cc-f129-436e-a88b-da89e8cc416a)
 
