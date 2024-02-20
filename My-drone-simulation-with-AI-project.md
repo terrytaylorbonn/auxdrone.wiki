@@ -1,5 +1,7 @@
 ### This wiki
 
+This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public). 
+
 This wiki (a work in progress) details how to simulate Ardupilot/PX4 drones (quadcopters). The simulation is connected to an Nvidia Jetson Nano or Raspberry PI4 companion (onboard) computer (CC) and a camera. The primary focus is on  
 - Flight simulation (Gazebo)
 - CC mission programming (autonomous drone flight)
@@ -14,13 +16,8 @@ I started this project in November 2023. I had no previous drone / AI experience
 
 ### Documentation
 
-  - All technical documents are on my ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
+  - All (draft) technical documents are on my ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
   - In the future I will publish the content to a custom website URL (using something like [readme](https://readme.com/) or [Read the Docs](https://about.readthedocs.com/)).
-
-
-### Why this wiki
-
-This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  
 
 ### My previous technical writing assignments
 
@@ -36,12 +33,9 @@ This was how I successfully completed those assignments:
 1. I focused on frequent udpated deliverables and long-term goals. 
 1. At the end of the assignment, I facilitated a smooth handover of all deliverables.
 
-**The documentation on this wiki is currently draft (basically steps 1-3 above).** 
-
-
 ### I am looking for a job
 
-This AI drone is my long term personal project. **I am actively looking for a job (contract or full-time).** 
+This AI drone project is primarily a hobby for improving my tech skills. **I am actively looking for a job (contract or full-time).** 
 
 
 terrytaylorbonn@gmail.com
