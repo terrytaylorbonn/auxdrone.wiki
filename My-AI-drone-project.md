@@ -1,11 +1,10 @@
-### My previous tech writing jobs requirements
+### How I complete technical writing assignments
 
-Most of the tech writer jobs I have had started out like this:
-  - I was working alone (or with a non-technical colleague).
-  - The existing documentation needed to satisfy new target audience requirements (in particular for new users).
-  - The developers, product managers, and product owners were very busy. 
+Most of my technical writing assignments had these major requirements:
+  - The product documentation needed to satisfy new target audience requirements.
+  - The writer needed to work independently with minimal assistance. 
 
-This was how I got the job done:
+This was how I very successfully completed those assignments:
 1. I took ownership of the documents and defined the documentation requirements. I went to work quickly, collecting existing documentation and learning existing documentation processes. I **used the product**, studied competitor products, and documented in detail all my activities.  
 1. **I kept the documentation processes as simple and effective as possible.** Eventually someone else would have to take over my work.  
 1. I published my plans and draft docs for the internal target audience (dev and product management), making sure that stakeholders could easily see what direction the documentation was going.
