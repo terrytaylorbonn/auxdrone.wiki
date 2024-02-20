@@ -1,27 +1,23 @@
 ### This wiki
 
-This wiki (a work in progress!) is my personal project that I started in November 2023. Its 100% my work and 100% public (unlike the projects I have worked on the past 9 years). It shows how in detail to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition (and to a lesser extent some other algorithms).
+This wiki (a work in progress!) is my personal project that I started in November 2023. Its 100% public (unlike the projects I have worked on the past 9 years). It shows how in detail to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition (and to a lesser extent some other algorithms). I am working alone with no assistance. 
 
-
-I am working alone with no assistance. I am creating the kind of documentation that would allow anyone with minimal skills to start building an AI drone ASAP. 
-
-
-My tasks in this project are basically the same as in all my previous project and include:
-  - Collect and study existing docs (especially quick starts, user guides).
-  - Learn hands-on the product/tech, document step-by-step directions (draft docs on my Gdrive), repeat the process a few times, then extract the basic conceptual framework. 
-  - Make the draft content very visible and easily accessible (in this case a wiki). Encourage feedback.
+My tasks in this project are basically the same as in all my previous projects and include:
+  - Study existing docs (quick starts, user guides).
+  - Learn hands-on the product tech, write step-by-step directions (docs on my Gdrive), repeat the process several times, and build the basic conceptual framework. 
+  - Make content very visible and easily accessible. Encourage feedback.
   - Make the content flow naturally from start to finish.
-  - Find the publishing tool (test if new) that provides the right combination of ease-of-use, formatting, content management, user access, and version control. 
-  - Create final content that is clear and concise and fits the style guideline. And appears to have come from one voice.
+  - Find the publishing tool (test if new) that provides ease-of-use, formatting, content management, user access, and version control. 
+  - Create clear and concise content that fits the style guide.
 
 ### Why drones and AI?
 
-I have always wanted to learn drones. And AI tech (that has come a long way in capability, low cost and ease of use). And best of all this project requires a lot of   
+I have always been interested in drones and AI. And this project requires a lot of   
   - Linux (Ubuntu)
   - Python
   - C++, C
 
-### The following are references from my last project 
+### The following are recent references 
 
 **Kalen Granfeldt**. Professional Recruiter @ Insight Global (my employer). kalen.granfeldt@insightglobal.com, (706) 910-4281.
 
