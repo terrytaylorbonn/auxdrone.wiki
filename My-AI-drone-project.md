@@ -10,7 +10,7 @@ Most of the (very technical) tech writer jobs I have had went like this:
 1. **I kept the doc processes and the docs as simple and effective as possible. Eventually someone else would have to take over my work.**
 1. I implemented effective and safe document versioning and backup. 
 1. I published my plans and draft docs for my internal target audience (dev and product management).
-1. I focused on deliverables. Getting documents that meet the requirements ASAP. Making sure that stakeholders could easily see what direction the documentation was going, so that we were always going the right direction.
+1. **I focused on deliverables. Getting documents that meet the requirements ASAP.** Making sure that stakeholders could easily see what direction the documentation was going, so that we were always going the right direction.
 
 ### This wiki
 
@@ -27,9 +27,6 @@ This wiki (a work in progress!) shows in detail how to simulate and build AI dro
 
 The biggest challenge for this project is getting the required info from existing documentation.
 
-1. xxx
-2. yyyy
-
 My tasks in this project include:
   - Study existing docs (quick starts, user guides).
   - Learn hands-on the product technology, write step-by-step directions (see my [Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)), and build the basic conceptual framework. 
@@ -40,13 +37,15 @@ My tasks in this project include:
 
 ### Why drones and AI?
 
-I have always been interested in drones and AI. And this project requires  
+- AI will become more accessible and valuable in products in the future.
+- Drones are a great platform for AI.
+- This project is a great refresher course on 
   - Linux (Ubuntu)
   - Python
   - C++, C
 
 ### I am looking for a job
 
-As much as I like this project, I also like getting paid. I am currently looking for a job, contract or full-time.
+This is a long term project. My hobby. But I'd like to start making money again. I am currently looking for a job, contract or full-time. Let me put my experience and drive to work for you.
 
 terrytaylorbonn@gmail.com
