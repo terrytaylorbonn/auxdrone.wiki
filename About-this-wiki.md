@@ -17,17 +17,6 @@ I have always been interested in drones and AI. And this project requires
   - Python
   - C++, C
 
-### Professional references 
+As much as I like this project, I also like getting paid. I am currently looking for a job, contract or full-time.
 
-**Kalen Granfeldt**. Professional Recruiter @ Insight Global (my employer). kalen.granfeldt@insightglobal.com, (706) 910-4281.
-
-**Jon Martin**. Senior Technical Product Manager @ Mythical Games (the customer). linkedin.com/in/jon-martin-0b739316, (650) 627-6352.
-
-**Raoul Ellias**. Senior developer @ Mythical Games. raoul.ellias@mythical.games, (816) 694-2171.
-
-**Mike Ross**. VP, Technical Operations @ Mythical Games. mike.ross@mythical.games, linkedin.com/in/michael-d-ross.
-
-**Dustin Hudson**. Director, TechOps - DevEx & Launch Readiness @ Mythical Games. linkedin.com/in/dustinhudsonkc.
-
-**Eric Baldwin**. Engineering Manager Game Services @ Mythical Games. eric.baldwin@mythical.games, linkedin.com/in/eric-baldwin-72b49689. 
-
+terrytaylorbonn@gmail.com
