@@ -19,6 +19,10 @@ This wiki (a work in progress) shows in detail how to simulate Ardupilot/PX4 dro
 - CC mission programming (autonomous drone flight)
 - CC AI (object recognition) 
 
+The OS and languages used are 
+  - Linux (Ubuntu)
+  - Python
+  - C++, C
 
 This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. **The documentation at this stage is draft (basically steps 1-3 above).** 
 
@@ -30,15 +34,6 @@ This wiki is a 100% public example of my technical documentation project ownersh
   - Create clear and concise content that flows from start to finish.
   - Make content visible and accessible (this wiki and Word documents).
   - (future) Publish with a tool that provides ease-of-use, formatting, content management, user access, and version control. 
-
-### Why drones and AI?
-
-- AI is becoming accessible to more market segments.
-- Drones are a great AI platform.
-- An AI drone project is a great refresher course for
-  - Linux (Ubuntu)
-  - Python
-  - C++, C
 
 ### I am looking for a job
 
