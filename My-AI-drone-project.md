@@ -1,4 +1,4 @@
-### How I complete technical writing assignments
+### My previous technical writing assignments
 
 Most of my technical writing assignments have had these major requirements:
   - The product documentation needed a lot of technical and conceptual updates.
