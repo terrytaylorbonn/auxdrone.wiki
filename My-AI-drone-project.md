@@ -10,7 +10,7 @@ This is how I did the job:
 1. I took ownership of the documents and defined the doc requirements. I went to work quickly, collecting existing docs, mastering the existing doc processes, **started using the product ASAP**, learning any required tech, doing background research, studying competitor products, and documenting in detail everything I did.  
 1. **I kept the doc processes and the docs as simple and effective as possible. Eventually someone else would have to take over my work.** I implemented effective and safe document versioning and backup. 
 1. I published my plans and draft docs for my internal target audience (dev and product management). Making sure that stakeholders could easily see what direction the documentation was going, so that we were always going the right direction.
-1. **I focused on early deliverable and long-term goals.** 
+1. **I focused on early and frequent deliverables and long-term goals.** 
 
 ### This wiki
 
