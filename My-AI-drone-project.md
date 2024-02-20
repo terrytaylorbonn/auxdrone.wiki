@@ -1,6 +1,6 @@
 ### My previous technical writing assignments
 
-Most of my technical writing assignments have had these main requirements:
+The main requirements for my previous technical writing assignments were the following:
   - Major documentation updates (technical and conceptual)
   - New documentation tools and workflows
   - Minimal assistance from the development and management teams 
