@@ -1,6 +1,6 @@
 ### This wiki
 
-This wiki (a work in progress) shows in detail how to simulate Ardupilot/PX4 drones (quadcopters). The simulation is connected to an Nvidia Jetson Nano or Raspberry PI4 companion (onboard) computer (CC) and a camera. The primary focus is on  
+This wiki (a work in progress) details how to simulate Ardupilot/PX4 drones (quadcopters). The simulation is connected to an Nvidia Jetson Nano or Raspberry PI4 companion (onboard) computer (CC) and a camera. The primary focus is on  
 - Flight simulation (Gazebo)
 - CC mission programming (autonomous drone flight)
 - CC AI (object recognition) 
@@ -15,7 +15,7 @@ I started this project in November 2023. I had no previous drone / AI experience
 ### Documentation
 
   - All technical documents are on my ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
-  - In the future I will publish with a tool that provides ease-of-use, formatting, content management, user access, and version control. 
+  - In the future I will publish the content to a weswith a tool that provides ease-of-use, formatting, content management, user access, and version control. 
 
 ### Why this wiki
 
