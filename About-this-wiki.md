@@ -7,13 +7,12 @@ And I am working alone with no assistance, with doc resources that are a real ch
 
 
 My tasks in this project are basically the same as in all my previous project and include:
-1 Collect and study existing docs (especially quick starts, user guides).
-2 Learn hands-on the product/tech, document step-by-step directions (draft docs on my Gdrive), repeat the process a few times, 
-   then extract the basic conceptual framework. 
-3 Make the draft content very visible and easily accessible (in this case a wiki). Encourage feedback.
-5 Make the content flow naturally from start to finish.
-6 Find the publishing tool (test if new) that provides the right combination of ease-of-use, formatting, content management, user access, and version control. 
-7 Create final content that is clear and concise and fits the style guideline. And appears to have come from one voice.
+  - Collect and study existing docs (especially quick starts, user guides).
+  - Learn hands-on the product/tech, document step-by-step directions (draft docs on my Gdrive), repeat the process a few times, then extract the basic conceptual framework. 
+  - Make the draft content very visible and easily accessible (in this case a wiki). Encourage feedback.
+  - Make the content flow naturally from start to finish.
+  - Find the publishing tool (test if new) that provides the right combination of ease-of-use, formatting, content management, user access, and version control. 
+  - Create final content that is clear and concise and fits the style guideline. And appears to have come from one voice.
 
 ### Why drones and AI?
 
@@ -22,10 +21,9 @@ This tech is new for me.
 I have always wanted to learn drones. 
 And AI tech has come a long way.
 Also AI drones you use the following
-- Linux (Ubuntu)
-- Python
-- C++, C
-
+  - Linux (Ubuntu)
+  - Python
+  - C++, C
 
 ### The following are references from my last project 
 
