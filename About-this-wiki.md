@@ -13,8 +13,8 @@ My tasks in this project are basically the same as in all my previous project an
 7 Create final content that is clear and concise and fits the style guideline. And appears to have come from one voice.
 
 ### Why drones and AI?
-I have always wanted to work and drones. 
-And AI, as I discovered a few months ago, has come a long way.
+I have always wanted to learn drones. 
+And AI tech has come a long way.
 Also AI drones you use the following
 - Linux (Ubuntu)
 - Python
