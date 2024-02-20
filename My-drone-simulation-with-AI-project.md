@@ -1,6 +1,6 @@
 ### This wiki
 
-This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public). 
+This wiki is a 100% public example of my technical research and documentation skills. The deliverables of the projects I have worked on for the past 9 years were not public. 
 
 This wiki (a work in progress) details how to simulate Ardupilot/PX4 drones (quadcopters). The simulation is connected to an Nvidia Jetson Nano or Raspberry PI4 companion (onboard) computer (CC) and a camera. The primary focus is on  
 - Flight simulation (Gazebo)
@@ -12,7 +12,7 @@ The OS and languages used are primarily
   - Python
   - C++, C
 
-I started this project in November 2023. I had no previous drone / AI experience. I am working alone with no assistance. 
+I started this project in November 2023. I had no previous drone or AI experience. I am working alone with no assistance. 
 
 ### Documentation
 
