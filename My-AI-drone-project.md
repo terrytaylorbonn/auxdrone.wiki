@@ -36,7 +36,7 @@ This wiki (a work in progress) shows in detail how to simulate and build AI dron
 
 ### I am looking for a job
 
-This is a long term project. My hobby. But I'd like to start making money again. I am currently looking for a job, contract or full-time. Let me put my experience and drive to work for you.
+This is a long term project. My hobby. **But I actively looking for a job (contract or full-time).** 
 
 terrytaylorbonn@gmail.com
 24.0220 
