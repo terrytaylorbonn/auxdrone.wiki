@@ -19,6 +19,12 @@ The OS and languages used are
   - Make content visible and accessible (this wiki and Word documents).
   - (future) Publish with a tool that provides ease-of-use, formatting, content management, user access, and version control. 
 
+### Why this wiki
+
+This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. 
+
+
+
 ### My previous technical writing assignments
 
 The main requirements for my previous technical writing assignments were the following:
@@ -33,7 +39,8 @@ This was how I successfully completed those assignments:
 1. I focused on frequent udpated deliverables and long-term goals. 
 1. At the end of the assignment, I facilitated a smooth handover of all deliverables.
 
-This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. **The documentation at this stage is draft (basically steps 1-3 above).** 
+**The documentation on this wiki is currently draft (basically steps 1-3 above).** 
+
 
 ### I am looking for a job
 
