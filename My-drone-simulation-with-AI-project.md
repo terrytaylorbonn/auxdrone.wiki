@@ -15,7 +15,8 @@ I started this project in November 2023. I had no previous drone / AI experience
 ### Documentation
 
   - All technical documents are on my ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
-  - In the future I will publish the content to a weswith a tool that provides ease-of-use, formatting, content management, user access, and version control. 
+  - In the future I will publish the content to a custom website URL (using something like [readme](https://readme.com/) or [Read the Docs](https://about.readthedocs.com/)).
+
 
 ### Why this wiki
 
