@@ -1,14 +1,15 @@
 
 ### My previous tech writing jobs requirements
 
-Most of the (very technical) tech writer jobs I have had went like this:
+Most of the (very technical) tech writer jobs I have had started out like this:
 1. I was working alone (or with a non-technical colleague).
-1. The existing documentation had limited practical usefulness. The previous writer(s) did not understand or use the product. No quickstarts or getting started that gave the key info required.
-1. The developers had little or no time to help. The product managers or owners were also busy.
-1. The documentation requirements were sometimes not clear. If so, I defined requirements.
-1. I took ownership of the documents. I went to work quickly, collecting existing docs, mastering the existing doc processes, **started using the product ASAP**, learning any required tech, doing background research, studying competitor products, and documenting in detail everything I did.  
-1. **I kept the doc processes and the docs as simple and effective as possible. Eventually someone else would have to take over my work.**
-1. I implemented effective and safe document versioning and backup. 
+1. The existing documentation did not satisfy the target audience requirements (in particular new users).
+1. The developers, product managers, and product owners had little or no time to help. 
+1. The documentation requirements were not clear.
+
+My activities:
+1. I took ownership of the documents and defined the doc requirements. I went to work quickly, collecting existing docs, mastering the existing doc processes, **started using the product ASAP**, learning any required tech, doing background research, studying competitor products, and documenting in detail everything I did.  
+1. **I kept the doc processes and the docs as simple and effective as possible. Eventually someone else would have to take over my work.** I implemented effective and safe document versioning and backup. 
 1. I published my plans and draft docs for my internal target audience (dev and product management).
 1. **I focused on deliverables. Getting documents that meet the requirements ASAP.** Making sure that stakeholders could easily see what direction the documentation was going, so that we were always going the right direction.
 
