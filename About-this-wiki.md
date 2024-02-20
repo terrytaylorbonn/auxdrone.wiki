@@ -3,7 +3,7 @@
 This wiki (a work in progress!) is my personal project that I started in November 2023. Its 100% my work and 100% public (unlike the projects I have worked on the past 9 years). It shows how in detail to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition (and to a lesser extent some other algorithms).
 
 
-And I am working alone with no assistance, with doc resources that are a real challenge to understand. I am creating the kind of documentation that would allow anyone with minimal skills to start building an AI drone ASAP. 
+I am working alone with no assistance. I am creating the kind of documentation that would allow anyone with minimal skills to start building an AI drone ASAP. 
 
 
 My tasks in this project are basically the same as in all my previous project and include:
