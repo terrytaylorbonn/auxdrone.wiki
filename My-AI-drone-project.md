@@ -2,15 +2,15 @@
 ### My previous tech writing jobs requirements
 
 Most of the (very technical) tech writer jobs I have had went like this:
-1 I was working alone (or with a non-technical colleague).
-2 The existing documentation had limited practical usefulness. The previous writer(s) did not understand or use the product. No quickstarts or getting started that gave the key info required.
-3 The developers had little or no time to help. The product managers or owners were also busy.
-4 The documentation requirements were sometimes not clear. If so, I defined requirements.
-5 I took ownership of the documents. I went to work quickly, collecting existing docs, mastering the existing doc processes, **started using the product ASAP**, learning any required tech, doing background research, studying competitor products, and documenting in detail everything I did.  
-6 **I kept the doc processes and the docs as simple and effective as possible. Eventually someone else would have to take over my work.**
-7 I implemented effective and safe document versioning and backup. 
-8 I published my plans and draft docs for my internal target audience (dev and product management).
-9 I focused on deliverables. Getting documents that meet the requirements ASAP. Making sure that stakeholders could easily see what direction the documentation was going, so that we were always going the right direction.
+- 1 I was working alone (or with a non-technical colleague).
+- 2 The existing documentation had limited practical usefulness. The previous writer(s) did not understand or use the product. No quickstarts or getting started that gave the key info required.
+- 3 The developers had little or no time to help. The product managers or owners were also busy.
+- 4 The documentation requirements were sometimes not clear. If so, I defined requirements.
+- 5 I took ownership of the documents. I went to work quickly, collecting existing docs, mastering the existing doc processes, **started using the product ASAP**, learning any required tech, doing background research, studying competitor products, and documenting in detail everything I did.  
+- 6 **I kept the doc processes and the docs as simple and effective as possible. Eventually someone else would have to take over my work.**
+- 7 I implemented effective and safe document versioning and backup. 
+- 8 I published my plans and draft docs for my internal target audience (dev and product management).
+- 9 I focused on deliverables. Getting documents that meet the requirements ASAP. Making sure that stakeholders could easily see what direction the documentation was going, so that we were always going the right direction.
 
 ### This wiki
 
