@@ -17,7 +17,7 @@ I have always been interested in drones and AI. And this project requires a lot 
   - Python
   - C++, C
 
-### The following are recent references 
+### Professional references 
 
 **Kalen Granfeldt**. Professional Recruiter @ Insight Global (my employer). kalen.granfeldt@insightglobal.com, (706) 910-4281.
 
