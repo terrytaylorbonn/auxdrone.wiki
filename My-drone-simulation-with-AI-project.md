@@ -24,7 +24,7 @@ I started this project in November 2023. I had no previous drone or AI experienc
 The main requirements for my previous technical writing assignments were the following:
   - Major documentation updates (technical and conceptual)
   - New documentation tools and workflows
-  - Minimal assistance from the development and management teams 
+  - Work independently (minimal assistance from the development and management teams) 
 
 This was how I successfully completed those assignments:
 1. I took ownership of the documents. I went to work quickly, collecting existing documentation and learning existing documentation processes. I used the product, studied competitor products, and documented in detail all my activities.  
