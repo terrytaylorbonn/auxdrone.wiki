@@ -14,7 +14,7 @@ This is I completed the job:
 
 ### This wiki
 
-This wiki (a work in progress) shows in detail how to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition.  It an 100% public example of my tech doc project ownership/management skills (the results of the projects I have worked on for the past 9 years were not made public).  I started on this in November 2023, and I am working with no assistance. **The docs are draft, basically steps 1-8 above.** 
+This wiki (a work in progress) shows in detail how to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition.  It an 100% public example of my tech doc project ownership/management skills (the results of the projects I have worked on for the past 9 years were not made public).  I started on this in November 2023, and I am working with no assistance. **The docs are draft, basically steps 1-3 above.** 
 
 ### My drone project activities
 
