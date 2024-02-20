@@ -16,7 +16,7 @@ My tasks in this project are basically the same as in all my previous project an
 
 ### Why drones and AI?
 
-I have always wanted to learn drones. And AI tech (that has come a long way in capability, low cost and ease of use). And best of all with AI drones i am using  
+I have always wanted to learn drones. And AI tech (that has come a long way in capability, low cost and ease of use). And best of all this project requires a lot of   
   - Linux (Ubuntu)
   - Python
   - C++, C
