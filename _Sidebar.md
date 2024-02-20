@@ -11,10 +11,6 @@
 - [Platforms/missions](Platforms-and-missions)
 - [Simulation](Simulation-concepts)
 
-**[PART X PX4 Total simulation](PART-X-Sim-all-PX4)** 24.0219
-
-- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
-
 **[PART A ARDUPILOT Total simulation ](PART-A-Sim-all)**
 
 - [P1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
@@ -24,6 +20,10 @@
 - [P4 Drone swarm](Total-sim-P4-swarms)
 - [P5 Flight planners](Total-sim-P5-flight-planners)
 - [Other flight simulators](Other-flight-simulators)
+
+**[PART X PX4 Total simulation](PART-X-Sim-all-PX4)** 24.0219
+
+- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 
 **[PART B Partial simulation](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
