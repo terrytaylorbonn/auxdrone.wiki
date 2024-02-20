@@ -1,18 +1,18 @@
 ### This wiki
 
-This wiki (a work in progress!) is my personal project that I started in November 2023. Unlike the project I have worked on the past few years, its 100% public. It shows how in detail to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition (and to a lesser extent some other algorithms). I am working alone with no assistance. 
+This wiki (a work in progress!) is for my personal AI drone project that I started in November 2023. Unlike the projects I have worked on the past few years, this project 100% public. It shows in detail how to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition. I am working alone. 
 
-My tasks in this project are basically the same as in all my previous projects and include:
+My tasks in this project include:
   - Study existing docs (quick starts, user guides).
-  - Learn hands-on the product tech, write step-by-step directions (docs on my Gdrive), repeat the process several times, and build the basic conceptual framework. 
-  - Make content very visible and easily accessible. Encourage feedback.
+  - Learn hands-on the product technology, write step-by-step directions (see my [Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)), and build the basic conceptual framework. 
+  - Make content very visible and accessible. Encourage feedback.
   - Make the content flow naturally from start to finish.
-  - Find the publishing tool (test if new) that provides ease-of-use, formatting, content management, user access, and version control. 
+  - Publish using the tool that provides ease-of-use, formatting, content management, user access, and version control. 
   - Create clear and concise content that fits the style guide.
 
 ### Why drones and AI?
 
-I have always been interested in drones and AI. And this project requires a lot of   
+I have always been interested in drones and AI. And this project requires  
   - Linux (Ubuntu)
   - Python
   - C++, C
