@@ -10,8 +10,6 @@ The OS and languages used are
   - Python
   - C++, C
 
-This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. **The documentation at this stage is draft (basically steps 1-3 above).** 
-
 ### My drone project activities
 
   - Study existing documentation (primarily Ardupilot/PX4 documentation and Youtube channels). 
@@ -39,6 +37,7 @@ This was how I successfully completed those assignments:
 1. I focused on frequent udpated deliverables and long-term goals. 
 1. At the end of the assignment, I facilitated a smooth handover of all deliverables.
 
+This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. **The documentation at this stage is draft (basically steps 1-3 above).** 
 
 
 terrytaylorbonn@gmail.com
