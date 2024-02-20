@@ -1,10 +1,11 @@
 ### My previous technical writing assignments
 
 Most of my technical writing assignments have had these main requirements:
-  - The product documentation needed a lot of technical and conceptual updates.
-  - The writer needed to work independently with minimal assistance. 
+  - Major documentation updates (technical and conceptual)
+  - New documentation tools and workflows
+  - Minimal assistance from the development and management teams 
 
-This was how I very successfully completed those assignments:
+This was how I successfully completed those assignments:
 1. I took ownership of the documents. I went to work quickly, collecting existing documentation and learning existing documentation processes. I **used the product**, studied competitor products, and documented in detail all my activities.  
 1. **I kept the documentation processes as simple and effective as possible.** Eventually someone else would have to take over my work.  
 1. I published my plans and draft docs for the internal target audience (dev and product management), making sure that stakeholders could easily see what direction the documentation was going.
