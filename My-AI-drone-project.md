@@ -1,10 +1,10 @@
 ### My previous tech writing jobs requirements
 
 Most of the tech writer jobs I have had started out like this:
-1. I was working alone (or with a non-technical colleague).
-1. The existing documentation did not satisfy the target audience requirements (in particular new users).
-1. The developers, product managers, and product owners had little or no time to help. 
-1. The documentation requirements were not clear.
+  - I was working alone (or with a non-technical colleague).
+  - The existing documentation did not satisfy the target audience requirements (in particular new users).
+  - The developers, product managers, and product owners had little or no time to help. 
+  - The documentation requirements were not clear.
 
 This is I completed the job:
 1. I took ownership of the documents and defined the doc requirements. I went to work quickly, collecting existing docs, mastering the existing doc processes, **started using the product ASAP**, learning any required tech, doing background research, studying competitor products, and documenting in detail everything I did.  
