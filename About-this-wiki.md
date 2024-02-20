@@ -12,36 +12,26 @@ My tasks in this project are basically the same as in all my previous project an
 6 Find the publishing tool (test if new) that provides the right combination of ease-of-use, formatting, content management, user access, and version control. 
 7 Create final content that is clear and concise and fits the style guideline. And appears to have come from one voice.
 
+### Why drones and AI?
 I have always wanted to work and drones. 
-The main OS and programming languages are  
--	Linux (Ubuntu)
--	Python
--	C++, C
+And AI, as I discovered a few months ago, has come a long way.
+Also AI drones you use the following
+- Linux (Ubuntu)
+- Python
+- C++, C
 
 
 ### The following are references from my last project 
 
-#### Kalen Granfeldt
-Professional Recruiter @ Insight Global (my employer)
-kalen.granfeldt@insightglobal.com, (706) 910-4281
+**Kalen Granfeldt**. Professional Recruiter @ Insight Global (my employer). kalen.granfeldt@insightglobal.com, (706) 910-4281.
 
-Jon Martin
-Senior Technical Product Manager @ Mythical Games (the customer)
-linkedin.com/in/jon-martin-0b739316, (650) 627-6352
+**Jon Martin**. Senior Technical Product Manager @ Mythical Games (the customer). linkedin.com/in/jon-martin-0b739316, (650) 627-6352.
 
-Raoul Ellias 
-Senior developer @ Mythical Games
-raoul.ellias@mythical.games, (816) 694-2171
+**Raoul Ellias**. Senior developer @ Mythical Games. raoul.ellias@mythical.games, (816) 694-2171.
 
-Mike Ross 
-VP, Technical Operations @ Mythical Games
-mike.ross@mythical.games, linkedin.com/in/michael-d-ross
+**Mike Ross**. VP, Technical Operations @ Mythical Games. mike.ross@mythical.games, linkedin.com/in/michael-d-ross.
 
-Dustin Hudson
-Director, TechOps - DevEx & Launch Readiness @ Mythical Games
-linkedin.com/in/dustinhudsonkc
+**Dustin Hudson**. Director, TechOps - DevEx & Launch Readiness @ Mythical Games. linkedin.com/in/dustinhudsonkc.
 
-Eric Baldwin
-Engineering Manager Game Services @ Mythical Games
-eric.baldwin@mythical.games, linkedin.com/in/eric-baldwin-72b49689 
+**Eric Baldwin**. Engineering Manager Game Services @ Mythical Games. eric.baldwin@mythical.games, linkedin.com/in/eric-baldwin-72b49689. 
 
