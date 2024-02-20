@@ -2,14 +2,13 @@
 
 Most of the tech writer jobs I have had started out like this:
   - I was working alone (or with a non-technical colleague).
-  - The existing documentation did not satisfy the target audience requirements (in particular new users).
-  - The developers, product managers, and product owners had little or no time to help. 
-  - The documentation requirements were not clear.
+  - The existing documentation needed to satisfy new target audience requirements (in particular for new users).
+  - The developers, product managers, and product owners were very busy. 
 
-This is how I did the job:
-1. I took ownership of the documents and defined the doc requirements. I went to work quickly, collecting existing docs, mastering the existing doc processes, **started using the product ASAP**, learning any required tech, doing background research, studying competitor products, and documenting in detail everything I did.  
-1. **I kept the doc processes and the docs as simple and effective as possible. Eventually someone else would have to take over my work.** I implemented effective and safe document versioning and backup. 
-1. I published my plans and draft docs for my internal target audience (dev and product management). Making sure that stakeholders could easily see what direction the documentation was going, so that we were always going the right direction.
+This was how I got the job done:
+1. I took ownership of the documents and defined the documentation requirements. I went to work quickly, collecting existing documentation and learning existing documentation processes. I **used the product**, studied competitor products, and documented in detail all my activities.  
+1. **I kept the documentation processes as simple and effective as possible.** Eventually someone else would have to take over my work.  
+1. I published my plans and draft docs for the internal target audience (dev and product management), making sure that stakeholders could easily see what direction the documentation was going.
 1. **I focused on frequent udpated deliverables and long-term goals.** 
 
 ### This wiki
