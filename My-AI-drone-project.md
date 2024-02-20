@@ -1,7 +1,7 @@
 
 ### My previous tech writing jobs requirements
 
-Most of the (very technical) tech writer jobs I have had started out like this:
+Most of the tech writer jobs I have had started out like this:
 1. I was working alone (or with a non-technical colleague).
 1. The existing documentation did not satisfy the target audience requirements (in particular new users).
 1. The developers, product managers, and product owners had little or no time to help. 
