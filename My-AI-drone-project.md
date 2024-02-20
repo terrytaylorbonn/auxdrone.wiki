@@ -37,6 +37,6 @@ This wiki (a work in progress) shows in detail how to simulate and build AI dron
 
 This AI drone is my long term personal project. **I am actively looking for a job (contract or full-time).** 
 
-<p>terrytaylorbonn@gmail.com</p>
-<p>24.0220</p> 
-<p>github.com/terrytaylorbonn/auxdrone/wiki/My-AI-drone-project</p>
+terrytaylorbonn@gmail.com
+24.0220 
+github.com/terrytaylorbonn/auxdrone/wiki/My-AI-drone-project
