@@ -14,19 +14,21 @@ Most of the (very technical) tech writer jobs I have had went like this:
 
 ### This wiki
 
-This wiki (a work in progress!) is an example of my working style described above. Unlike the projects I have worked on the past 9 years, this project 100% public.  I started on this in November 2023, and I am working with no assistance. So the docs are draft, basically steps 1-8 above. This project is technically quite complicated. Its quite a challenge to get the required info from existing documentation.
-
-It shows in detail how to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition.  
+This wiki (a work in progress!) shows in detail how to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition.  It an 100% public example my tech doc project ownership/management skills (the results of the projects I have worked on for the past 9 years were not made public).  I started on this in November 2023, and I am working with no assistance. So the docs are draft, basically steps 1-8 above. 
 
 
 
-For the past 9 years all of the jobs I worked on.. the result was not public. I could show for some jobs some documents during a video interview, but I can not make public or send files.
 
 
 
 
 
 ### My drone project activities
+
+The biggest challenge for this project is getting the required info from existing documentation.
+
+1. xxx
+2. yyyy
 
 My tasks in this project include:
   - Study existing docs (quick starts, user guides).
