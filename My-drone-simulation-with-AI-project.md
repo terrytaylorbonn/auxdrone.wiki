@@ -5,7 +5,7 @@ This wiki (a work in progress) shows in detail how to simulate Ardupilot/PX4 dro
 - CC mission programming (autonomous drone flight)
 - CC AI (object recognition) 
 
-The OS and languages used are 
+The OS and languages used are primarily
   - Linux (Ubuntu)
   - Python
   - C++, C
