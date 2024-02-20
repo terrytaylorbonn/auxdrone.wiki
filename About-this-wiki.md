@@ -13,15 +13,15 @@ My tasks in this project are basically the same as in all my previous project an
 7 Create final content that is clear and concise and fits the style guideline. And appears to have come from one voice.
 
 I have always wanted to work and drones. 
-And one of the benefits of this project is working with 
+The main OS and programming languages are  
 -	Linux (Ubuntu)
 -	Python
 -	C++, C
 
 
-References from my last project 
+### The following are references from my last project 
 
-Kalen Granfeldt
+#### Kalen Granfeldt
 Professional Recruiter @ Insight Global (my employer)
 kalen.granfeldt@insightglobal.com, (706) 910-4281
 
