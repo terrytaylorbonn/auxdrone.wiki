@@ -14,7 +14,13 @@ This was how I successfully completed those assignments:
 
 ### This wiki
 
-This wiki (a work in progress) shows in detail how to simulate Ardupilot/PX4 drones (quadcopters). The simulation is connected to an Nvidia Jetson Nano or Raspberry PI4 onboard computer (for mission flight control and AI object recognition) and a camera.  This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. **The documentation at this stage is draft (basically steps 1-3 above).** 
+This wiki (a work in progress) shows in detail how to simulate Ardupilot/PX4 drones (quadcopters). The simulation is connected to an Nvidia Jetson Nano or Raspberry PI4 companion (onboard) computer (CC) and a camera. The primary focus is on  
+- Flight simulation (Gazebo)
+- CC mission programming (autonomous drone flight)
+- CC AI (object recognition) 
+
+
+This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. **The documentation at this stage is draft (basically steps 1-3 above).** 
 
 ### My drone project activities
 
