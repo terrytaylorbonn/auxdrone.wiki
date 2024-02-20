@@ -35,7 +35,7 @@ This was how I successfully completed those assignments:
 
 ### I am looking for a job
 
-My AI drone project and wiki are primarily a hobby for improving my tech skills and demonstrating my documentation skills. **I am actively looking for a job (contract or full-time).** 
+This AI drone project and wiki are primarily a way to improve my tech skills and demonstrate my documentation skills. **I am actively looking for a job (contract or full-time).** 
 
 
 terrytaylorbonn@gmail.com
