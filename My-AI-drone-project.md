@@ -13,29 +13,29 @@ This was how I very successfully completed those assignments:
 
 ### This wiki
 
-This wiki (a work in progress) shows in detail how to simulate and build AI drones that have an onboard computer and camera primarily for AI object recognition.  It an 100% public example of my tech doc project ownership/management skills (the results of the projects I have worked on for the past 9 years were not made public).  I started on this in November 2023, and I am working with no assistance. **The docs are draft, basically steps 1-3 above.** 
+This wiki (a work in progress) shows in detail how to simulate and build AI drones that have an onboard computer and camera (primarily for AI object recognition).  This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. **The documentation at this stage is draft (basically steps 1-3 above).** 
 
 ### My drone project activities
 
-  - Study existing docs (quick starts, user guides). 
-  - Learn hands-on the product technology, write step-by-step directions (see my [Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)). **The biggest challenge for this project has been getting the required info from existing documentation.**
-  - Build the basic conceptual framework. 
+  - Study existing documentation (primarily Ardupilot/PX4 documentation and Youtube channels). 
+  - Learn hands-on and write step-by-step directions ([Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
+  - Build a basic conceptual framework. 
   - Create clear and concise content that flows from start to finish.
-  - Make content very visible and accessible.
-  - (future; for now just Git wiki) Publish using a tool that provides ease-of-use, formatting, content management, user access, and version control. 
+  - Make content visible and accessible (this wiki and Word documents).
+  - (future) Publish with a tool that provides ease-of-use, formatting, content management, user access, and version control. 
 
 ### Why drones and AI?
 
-- AI will become more accessible and valuable in products in the future.
-- Drones are a great platform for AI.
-- This project is a great refresher course on 
+- AI is becoming accessible to more market segments.
+- Drones are a great AI platform.
+- An AI drone project is a great refresher course for
   - Linux (Ubuntu)
   - Python
   - C++, C
 
 ### I am looking for a job
 
-This is a long term project. My hobby. **But I actively looking for a job (contract or full-time).** 
+This AI drone is my long term personal project. **I am actively looking for a job (contract or full-time).** 
 
 terrytaylorbonn@gmail.com
 
