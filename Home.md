@@ -8,3 +8,6 @@ That's why I put together this Wiki. I myself got my start with drones/AI in Nov
 - [Demos](Demos). A few interesting examples and demos.
 
 *The "Aux" in "Auxdrone" comes from Auxiliumua.com, an NGO in Ukraine that really piqued my interest in AI drones (I got acquainted with the company during a chance meeting in Kyiv with one of their British consultants).* 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5c9fe64a-bbc1-46b5-9c4a-76573266497d)
+
