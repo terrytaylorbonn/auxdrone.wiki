@@ -17,6 +17,8 @@ I have always been interested in drones and AI. And this project requires
   - Python
   - C++, C
 
+### I am looking for a job
+
 As much as I like this project, I also like getting paid. I am currently looking for a job, contract or full-time.
 
 terrytaylorbonn@gmail.com
