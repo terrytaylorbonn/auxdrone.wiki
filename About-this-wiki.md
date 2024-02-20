@@ -1,7 +1,10 @@
+### This wiki
 
 This wiki (a work in progress!) is 100% my work and 100% public (unlike the projects I have worked on the past 9 years). It shows how (in detail) to simulate and build AI drones. The drone has an onboard computer and camera for AI object recognition. I am testing different AI algorithms.
 
-This tech is new for me. And I am working alone with no assistance, with doc resources that are a real challenge to understand. I am creating the kind of documentation that would allow anyone with minimal skills to start building an AI drone ASAP. 
+
+And I am working alone with no assistance, with doc resources that are a real challenge to understand. I am creating the kind of documentation that would allow anyone with minimal skills to start building an AI drone ASAP. 
+
 
 My tasks in this project are basically the same as in all my previous project and include:
 1 Collect and study existing docs (especially quick starts, user guides).
@@ -13,6 +16,9 @@ My tasks in this project are basically the same as in all my previous project an
 7 Create final content that is clear and concise and fits the style guideline. And appears to have come from one voice.
 
 ### Why drones and AI?
+
+This tech is new for me. 
+
 I have always wanted to learn drones. 
 And AI tech has come a long way.
 Also AI drones you use the following
