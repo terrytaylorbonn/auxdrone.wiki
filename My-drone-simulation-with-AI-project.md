@@ -10,20 +10,16 @@ The OS and languages used are
   - Python
   - C++, C
 
-### My drone project activities
+I started this project in November 2023. I had no previous drone / AI experience. I am working alone with no assistance. 
 
-  - Study existing documentation (primarily Ardupilot/PX4 documentation and Youtube channels). 
-  - Learn hands-on and write step-by-step directions ([Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
-  - Build a basic conceptual framework. 
-  - Create clear and concise content that flows from start to finish.
-  - Make content visible and accessible (this wiki and Word documents).
-  - (future) Publish with a tool that provides ease-of-use, formatting, content management, user access, and version control. 
+### Documentation
+
+  - All documents are on my ([Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
+  - In the future I will publish with a tool that provides ease-of-use, formatting, content management, user access, and version control. 
 
 ### Why this wiki
 
-This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  I started on this AI drone project in November 2023, and I am working with no assistance. 
-
-
+This wiki is a 100% public example of my technical documentation project ownership/management skills (the deliverables of the projects I have worked on for the past 9 years were not public).  
 
 ### My previous technical writing assignments
 
