@@ -5,10 +5,11 @@ Most of my technical writing assignments had these major requirements:
   - The writer needed to work independently with minimal assistance. 
 
 This was how I very successfully completed those assignments:
-1. I took ownership of the documents and defined the documentation requirements. I went to work quickly, collecting existing documentation and learning existing documentation processes. I **used the product**, studied competitor products, and documented in detail all my activities.  
+1. I took ownership of the documents. I went to work quickly, collecting existing documentation and learning existing documentation processes. I **used the product**, studied competitor products, and documented in detail all my activities.  
 1. **I kept the documentation processes as simple and effective as possible.** Eventually someone else would have to take over my work.  
 1. I published my plans and draft docs for the internal target audience (dev and product management), making sure that stakeholders could easily see what direction the documentation was going.
 1. **I focused on frequent udpated deliverables and long-term goals.** 
+1. At the end of the assignment, I facilitated a smooth handover of all deliverables.
 
 ### This wiki
 
