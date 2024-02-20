@@ -1,6 +1,6 @@
 ### How I complete technical writing assignments
 
-Most of my technical writing assignments had these major requirements:
+Most of my technical writing assignments have had these major requirements:
   - The product documentation needed to satisfy new target audience requirements.
   - The writer needed to work independently with minimal assistance. 
 
