@@ -24,6 +24,7 @@
 **[PART X PX4 Total simulation](PART-X-Sim-all-PX4)** 24.0219
 
 - [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
+- [X9 Other (SITL, HITL, etc, notes)](X9_notes)
 
 **[PART B Partial simulation](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
