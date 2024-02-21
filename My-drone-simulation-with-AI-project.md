@@ -1,3 +1,5 @@
+("drone simulation with AI" = simulated drone with AI running on real PI4/Nano) 
+
 ### This wiki
 
 This wiki (a work in progress) is a public example of my technical research and documentation skills (the deliverables of the documentation projects I have worked on for the past 9 years were not public). 
