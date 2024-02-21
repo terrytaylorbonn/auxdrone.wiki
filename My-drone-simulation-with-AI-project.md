@@ -1,4 +1,4 @@
-("drone simulation with AI" = the drone is simulated, but the AI runs on actual PI4/Nano hardware with real camera) 
+("drone simulation with AI" = the drone is simulated, but the AI runs on actual PI4/Nano hardware with a real camera) 
 
 ### This wiki
 
