@@ -13,7 +13,7 @@ Wiki sections
 
 - [PART X PX4 Total simulation](PART-X-Sim-all-PX4). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) Total simulation of the world and copter in PX4.
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/144b18cc-f129-436e-a88b-da89e8cc416a)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/41200395-57bf-46ef-ad93-8098a2af1b36)
 
 
 - [PART B Partial simulation](PART-B-Sim-partial) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) ). 
