@@ -5,7 +5,7 @@ That's why I put together this Wiki. I myself got my start with drones/AI in Nov
 - [Documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). MS Word docs on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (URL in the footer below) that provide detailed instructions and tech notes.
 - [Demos](Demos). A few interesting examples and demos.
 
-*The "Aux" in "Auxdrone" comes from Auxiliumua.com, an NGO in Ukraine that really piqued my interest in AI drones (I got acquainted with the company during a chance meeting in Kyiv with one of their British consultants). This wiki will eventually be published to ziptieai.com (url reserved already).* 
+*The "Aux" in "Auxdrone" comes from Auxiliumua.com, an NGO in Ukraine that really piqued my interest in AI drones (I got acquainted with the company during a chance meeting in Kyiv with one of their British consultants). This wiki will eventually be published to **ziptieai.com** (url reserved already).* 
 
 *The screenshots below: (left) Simulation and (right) the real (FPV) thing (if jammed, the FPV drone becomes uncontrolled; with AI it becomes autonomous)*
 
