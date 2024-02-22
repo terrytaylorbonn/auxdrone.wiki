@@ -2,6 +2,8 @@
 
 ### Ziptie drones
 
+*(this wiki will eventually be published to ziptieai.com)*
+
 This wiki focuses on "ziptie" drones because
 - This is the tech level a beginner can easily use. 
 - You can get hands-on experience with various components. 
