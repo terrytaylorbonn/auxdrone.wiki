@@ -27,7 +27,7 @@
 - [X2 Matlab autonoumous UAV](Matlab-autonoumous-UAV) 24.0222
 - [X9 Other (SITL, HITL, etc, notes)](X9_notes)
 
-**[PART B Partial simulation](PART-B-Sim-partial)**
+**[PART B Partial simulation (AI H/W)](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
 - [CC2 PI4](CC2-PI4)
 - [CC3 Nvidia](CC3-Nvidia)
