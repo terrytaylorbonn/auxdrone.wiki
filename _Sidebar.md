@@ -25,6 +25,7 @@
 
 - [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 - [X2 Matlab autonoumous UAV](Matlab-autonoumous-UAV) 24.0222
+- [X3 Matlab AI sim](Matlab-AI-sim) (todo)
 - [X9 Other (SITL, HITL, etc, notes)](X9_notes)
 
 **[PART B Partial simulation (AI H/W)](PART-B-Sim-partial)**
