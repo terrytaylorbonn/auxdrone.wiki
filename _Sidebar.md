@@ -13,12 +13,12 @@
 
 **[1 (A) AP (Ardupilot) / PX4 Total simulation ](PART-A-Sim-all)**
 
-- [P1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
-- [P2 C++ mission as ROS node](Total-sim-P2-ROS)
-- [P3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
-- [P3b Lidar object avoidance](Total-sim-P3b-Lidar)
-- [P4 Drone swarm](Total-sim-P4-swarms)
-- [P5 Flight planners](Total-sim-P5-flight-planners)
+- [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
+- [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
+- [AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
+- [AP3b Lidar object avoidance](Total-sim-P3b-Lidar)
+- [AP4 Drone swarm](Total-sim-P4-swarms)
+- [AP5 Flight planners](Total-sim-P5-flight-planners)
 - [Other flight simulators](Other-flight-simulators)
 
 **[2 (B) Partial simulation (AI H/W)](PART-B-Sim-partial)**
