@@ -11,7 +11,7 @@
 - [Platforms/missions](Platforms-and-missions)
 - [Simulation](Simulation-concepts)
 
-**[1 (A) AP (Ardupilot) / PX4 Total simulation ](PART-A-Sim-all)**
+**[1 (A) AP (Ardupilot) / PX(4) Total simulation ](PART-A-Sim-all)**
 
 - [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
 - [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
@@ -20,6 +20,7 @@
 - [AP4 Drone swarm](Total-sim-P4-swarms)
 - [AP5 Flight planners](Total-sim-P5-flight-planners)
 - [Other flight simulators](Other-flight-simulators)
+- [PX1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 
 **[2 (B) Partial simulation (AI H/W)](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
@@ -28,7 +29,6 @@
 
 **[PART X PX4 Total simulation](PART-X-Sim-all-PX4)** 24.0219
 
-- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 - [X2 Matlab autonoumous UAV](Matlab-autonoumous-UAV) 24.0222
 - [X3 Matlab AI sim](Matlab-AI-sim) (todo)
 - [X9 Other (SITL, HITL, etc, notes)](X9_notes)
