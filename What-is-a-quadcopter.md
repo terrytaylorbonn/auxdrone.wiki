@@ -1,5 +1,7 @@
 [This video](https://www.youtube.com/watch?v=N_XneaFmOmU) explains quite clearly what a quadcopter is. 
 
+[Good tech talk about copter control system from Matlab](https://www.youtube.com/playlist?list=PLn8PRpmsu08oOLBVYYIwwN_nvuyUqEjrj)
+
 ### Ziptie drones
 
 *(this wiki will eventually be published to ziptieai.com)*
