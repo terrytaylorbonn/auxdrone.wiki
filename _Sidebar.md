@@ -21,17 +21,17 @@
 - [P5 Flight planners](Total-sim-P5-flight-planners)
 - [Other flight simulators](Other-flight-simulators)
 
+**[PART B Partial simulation (AI H/W)](PART-B-Sim-partial)**
+- [CC1 Ubuntu](CC1-Ubuntu)
+- [CC2 PI4](CC2-PI4)
+- [CC3 Nvidia](CC3-Nvidia)
+
 **[PART X PX4 Total simulation](PART-X-Sim-all-PX4)** 24.0219
 
 - [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 - [X2 Matlab autonoumous UAV](Matlab-autonoumous-UAV) 24.0222
 - [X3 Matlab AI sim](Matlab-AI-sim) (todo)
 - [X9 Other (SITL, HITL, etc, notes)](X9_notes)
-
-**[PART B Partial simulation (AI H/W)](PART-B-Sim-partial)**
-- [CC1 Ubuntu](CC1-Ubuntu)
-- [CC2 PI4](CC2-PI4)
-- [CC3 Nvidia](CC3-Nvidia)
 
 **[PART C Complete mission platform](PART-C-Complete-mission-platforms)**
 - [DB1 Holybro X500](DB1-Holybro-X500)
