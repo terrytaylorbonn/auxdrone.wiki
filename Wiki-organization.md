@@ -13,7 +13,7 @@ Wiki sections (slightly reorganized 24.0223)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
-- [3 HITL](PART-X-Sim-all-PX4). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) HITL (real Pixhawk (AP/PX4) with sim world / sensor inputs).
+- [3 HITL](PART-X-Sim-all-PX4). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) HITL (real Pixhawk (AP/PX4) with sim world / sensor inputs). *(take from 8d end)*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/eeb6518c-9df8-4c65-a814-70452c6a7c47)
 
