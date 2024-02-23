@@ -11,7 +11,7 @@
 - [Platforms/missions](Platforms-and-missions)
 - [Simulation](Simulation-concepts)
 
-**[PART A AP (ARDUPILOT) / PX4 Total simulation ](PART-A-Sim-all)**
+**[1 (A) AP (ARDUPILOT) / PX4 Total simulation ](PART-A-Sim-all)**
 
 - [P1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
 - [P2 C++ mission as ROS node](Total-sim-P2-ROS)
@@ -21,7 +21,7 @@
 - [P5 Flight planners](Total-sim-P5-flight-planners)
 - [Other flight simulators](Other-flight-simulators)
 
-**[PART B Partial simulation (AI H/W)](PART-B-Sim-partial)**
+**[2 (B) Partial simulation (AI H/W)](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
 - [CC2 PI4](CC2-PI4)
 - [CC3 Nvidia](CC3-Nvidia)
@@ -33,5 +33,5 @@
 - [X3 Matlab AI sim](Matlab-AI-sim) (todo)
 - [X9 Other (SITL, HITL, etc, notes)](X9_notes)
 
-**[PART C Complete mission platform](PART-C-Complete-mission-platforms)**
+**[3 (C) Complete mission platform](PART-C-Complete-mission-platforms)**
 - [DB1 Holybro X500](DB1-Holybro-X500)
