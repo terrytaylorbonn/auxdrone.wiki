@@ -6,9 +6,9 @@
 
 **[Concepts](Concepts)**
 
-- [Quadcopter](What-is-a-quadcopter)
-- [Quadcopter AI](Quadcopter-AI)
 - [Platforms/missions](Platforms-and-missions)
+- [Quadcopter AI](Quadcopter-AI)
+- [Quadcopter](What-is-a-quadcopter)
 - [Simulation](Simulation-concepts)
 
 **[1 (A) AP (Ardupilot) / PX(4) Total simulation ](PART-A-Sim-all)**
