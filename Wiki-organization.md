@@ -5,6 +5,8 @@ Wiki sections (slightly reorganized 24.0223)
 
 - [Concepts](Simulation-concepts). What is a copter, copter AI, missions/platforms, and (most importantly) total/partial simulation.   
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/22b9d752-1427-449e-9cd6-ffcc3b657765)
+
 - [1 (A) Total simulation](PART-A-Sim-all) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) (total simulation of the world and copter).  
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)
