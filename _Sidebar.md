@@ -29,8 +29,8 @@
 - [X2 Matlab autonoumous UAV](Matlab-autonoumous-UAV) 24.0222
 - [X3 Matlab AI sim](Matlab-AI-sim) (todo)
 
-**[3 HITL](PART-X-Sim-all-PX4)
+**[3 HITL](PART-X-Sim-all-PX4)**
 - [X9 HITL](X9_notes)
 
-**[3 (C) Complete mission platform](PART-C-Complete-mission-platforms)**
+**[4 (C) Complete mission platform](PART-C-Complete-mission-platforms)**
 - [DB1 Holybro X500](DB1-Holybro-X500)
