@@ -9,7 +9,7 @@ This wiki (a work in progress) provides complete step-by-step instructions on ho
 
 *The "Aux" in "Auxdrone" comes from Auxiliumua.com, an NGO in Ukraine that really piqued my interest in AI drones (I got acquainted with the company during a chance meeting in Kyiv with one of their British consultants).* 
 
-*The screenshots below: (left) Simulation (Matlab Simulink) and (right) the real (FPV) thing (if jammed, the FPV drone becomes uncontrolled; with AI it becomes autonomous).*
+*The screenshots below: (left) QGroundControl, (middle) Matlab Simulink and (right) the real (FPV) thing (if jammed, the FPV drone becomes uncontrolled; with AI it becomes autonomous).*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d72f191f-f475-4e76-a8cb-6f6b1be61ec3)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d3d88ae9-0c8b-4dde-9189-d3a3b0ae805d)
 
