@@ -17,14 +17,7 @@ Wiki sections
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/41200395-57bf-46ef-ad93-8098a2af1b36)
 
-- [PART X PX4 Total simulation](PART-X-Sim-all-PX4). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) Total simulation of the world and copter in PX4.
-
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/41200395-57bf-46ef-ad93-8098a2af1b36)
-
-
-
-
-- [PART C Complete mission platform](PART-C-Complete-mission-platforms) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
+- [4 (C) Complete mission platform](PART-C-Complete-mission-platforms) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) 
 
