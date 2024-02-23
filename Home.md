@@ -11,6 +11,6 @@ This wiki (a work in progress) provides complete step-by-step instructions on ho
 
 *The screenshots below: (left) Simulation (Matlab Simulink) and (right) the real (FPV) thing (if jammed, the FPV drone becomes uncontrolled; with AI it becomes autonomous).*
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f806b058-a958-4aab-9ad5-f1cf8f8a96de)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5c9fe64a-bbc1-46b5-9c4a-76573266497d)    
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ef1ea86e-6284-45b3-b92c-9b297d2fca37)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5c9fe64a-bbc1-46b5-9c4a-76573266497d)    
 
 
