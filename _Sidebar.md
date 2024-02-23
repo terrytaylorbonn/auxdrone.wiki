@@ -27,11 +27,10 @@
 - [CC2 PI4](CC2-PI4)
 - [CC3 Nvidia](CC3-Nvidia)
 - [X2 Matlab autonoumous UAV](Matlab-autonoumous-UAV) 24.0222
-
-**[PART X PX4 Total simulation](PART-X-Sim-all-PX4)** 24.0219
-
 - [X3 Matlab AI sim](Matlab-AI-sim) (todo)
-- [X9 Other (SITL, HITL, etc, notes)](X9_notes)
+
+**[3 HITL](PART-X-Sim-all-PX4)
+- [X9 HITL](X9_notes)
 
 **[3 (C) Complete mission platform](PART-C-Complete-mission-platforms)**
 - [DB1 Holybro X500](DB1-Holybro-X500)
