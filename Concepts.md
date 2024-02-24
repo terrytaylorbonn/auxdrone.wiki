@@ -6,7 +6,7 @@ This section describes the core concepts for
 - [Mission](Mission-concepts)
 - [AI](AI-concepts)
 - [Platform](Platform-concepts)
-- [Dev](Dev-concepts)
+- [Dev](Dev-concepts) (especially simulation)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1acab015-2808-41d4-bf55-3ccf9d0de5b4)
 
