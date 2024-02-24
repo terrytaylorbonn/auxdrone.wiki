@@ -4,7 +4,7 @@
 
 ### Overview of drone used for examples
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/89b256e7-fa7a-4d29-849a-50ff67cf3219)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a1f3acf-685b-46fe-831e-d78aec2f2a29)
 
 ### Ziptie drones
 
