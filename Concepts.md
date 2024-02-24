@@ -3,10 +3,12 @@
 
 The core concepts include 
 
-- [Platforms/missions](Platforms-and-missions)
-- [Quadcopter AI](Quadcopter-AI)
-- [Quadcopter](What-is-a-quadcopter)
-- [Simulation (total/partial)](Simulation-concepts)
+
+
+- [Mission concepts](Mission-concepts)
+- [AI concepts](AI-concepts)
+- [Platform concepts](Platform-concepts)
+- [Dev concepts](Dev-concepts)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1acab015-2808-41d4-bf55-3ccf9d0de5b4)
 
