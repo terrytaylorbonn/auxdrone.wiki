@@ -1,10 +1,10 @@
 (take simulink concepts from this doc [HAS_HITL_CONCEPTS_ML_8c_ML_Matlab_v24_24.0222.docx](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7))
 
-- **Part 1 Total simulation**. Simulate everything in sim world (Gazebo) on a Linux PC. Run a sim mission (for example, a sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue)). 
+- **[Part 1 (A) Total simulation ](Part-1-Total-simulation)**. Simulate everything in sim world (Gazebo) on a Linux PC. Run a sim mission (for example, a sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue)). 
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4cbdf80f-0569-4975-8891-d1394b8db867)
 
-- **Part 2 Real AI HW**. Testing AI requires a real camera and and CC. 
+- **[Part 2 (B) Real AI HW](Part-2-Real-AI-HW)**. Testing AI requires a real camera and and CC. 
   - A real PI camera sends video to the real Nano.
   - The real Nano (or PI4) performs object recognition.
   - The sim drone (SITL running on Ubuntu PC) sends sim sensor data (UDP) to the mission software program (on the Nano). 
@@ -14,12 +14,12 @@ basically you test your AI autonomous program safely on sim drone.
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/02695182-28eb-456e-833c-84b6af9b7233)
 
 
-- **Part 3 Real FC (HITL)**. (real FC, but simulated frame, sensors and world). 
+- **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**. (real FC, but simulated frame, sensors and world). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fda7ad17-34c9-4b2c-a303-7df72cb2a604)
 
 
-- **Part 4 Flight ready platform**.  (test fly the copter and verify the AI/autonomous modes).
+- **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**.  (test fly the copter and verify the AI/autonomous modes).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61b7399-b9e2-4195-bdd7-e9e9e61a6a03)
 
