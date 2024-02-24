@@ -8,7 +8,7 @@
 
 - [Missions](Platforms-and-missions)
 - [AI, autonomous](Quadcopter-AI)
-- [Platform (copter)](What-is-a-quadcopter)
+- [Platform](What-is-a-quadcopter)
 - [Simulation](Simulation-concepts)
 
 **[1 (A) AP (Ardupilot) / PX(4) Total simulation ](PART-A-Sim-all)**
