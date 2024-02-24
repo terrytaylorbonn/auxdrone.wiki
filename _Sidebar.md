@@ -20,14 +20,13 @@
 - [AP4 Drone swarm](Total-sim-P4-swarms)
 - [AP5 Flight planners](Total-sim-P5-flight-planners)
 - [Other flight simulators](Other-flight-simulators)
-- [PX1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
-- [PX2 Matlab UAV toolbox](Matlab-autonoumous-UAV) 24.0222
+- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
+- [X2 Matlab UAV toolbox](Matlab-autonoumous-UAV) 24.0222
 
 **[2 (B) Partial simulation (AI, autonomous)](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
 - [CC2 PI4](CC2-PI4)
 - [CC3 Nvidia](CC3-Nvidia)
-
 - [X3 Matlab AI sim](Matlab-AI-sim) (todo)
 
 **[3 HITL](PART-X-Sim-all-PX4)**
