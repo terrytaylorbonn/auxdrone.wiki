@@ -1,8 +1,6 @@
 The following are a few demos/samples for of some of the things I got running. 
 
-6 [X2 Total sim PX4 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222. My test on Windows (the Microsoft sim on right only works in windows; half of the examples are Win11, other half Ubuntu 20.04). Various bugs, a bit chaotic.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/32361a39-9b14-4cb1-8b15-7b13ef6d0df5)
+6 **[X2 Total sim PX4 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV)** 24.0222. My test on Windows (the Microsoft sim on right only works in windows; half of the examples are Win11, other half Ubuntu 20.04). Various bugs, a bit chaotic.
    
 5 **[X1 Core simulation](Total-sim-PX4-core) (24.0219).** PX4 is impressive. I was able to get the basics (simulation, flight waypoints) up and running within a day. When I started exploring drones, all that I read said that Ardupilot was easier to use than PX4. Wrong. Granted, I learned a lot of basics during the 2 months I spent with Ardupilot, but my initial impression is that PX4 is much better of a choice. I still need to work with PX4 more.
 
