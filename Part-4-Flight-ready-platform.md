@@ -2,4 +2,4 @@
 
 Part C ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) will contain docs for each mission copter configuration built/tested (right now only planning one, with X500, etc.)
 
-- [5 Holybro X500 Pixhawk6x PI4 ObjRecog](DB1-Holybro-X500)
+- [FRP1 Holybro X500](FRP1-Holybro-X500)
