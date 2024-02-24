@@ -1,7 +1,6 @@
-The primary AI mission for this wiki is object detection ("thats a person") or recognition ("thats John Doe"). But the following describes an interesting mission that Auxiliumua.org talked to me about. Clearing mine fields. I am not sure exactly how they plan to do it. I guess it would be to fly a drone over the territory that has a regular camera that looks down and uses the typical AI object recognition to find drones visually. 
+(list here examples of mission types)
 
-
-### Possible solution
+### Clearning minefiled using infrared
 
 Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I want to learn to do with an AI drone. 
 
