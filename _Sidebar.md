@@ -18,7 +18,6 @@
 - [AP3b Lidar object avoidance](Total-sim-P3b-Lidar)
 - [AP4 Drone swarm](Total-sim-P4-swarms)
 - [AP5 Flight planners](Total-sim-P5-flight-planners)
-- [^^^Other flight simulators](Other-flight-simulators)
 - [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 - [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
 - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) (todo)
