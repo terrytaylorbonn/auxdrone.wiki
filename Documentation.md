@@ -1,7 +1,6 @@
 I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me. 
 - This Git wiki provides a simple overview. 
-- [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) contains all microsoft word docs (docx).
-- The .docx files contain detailed instructions (details are everything for this project).
+- [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) contains all microsoft word docs (docx). The .docx files contain detailed instructions (details are everything for this project).
 - Code is stored in Git. But for now the code segments are short, nothing fancy, just put the code in the word docs (don't reference GIT). So you just need .docx.
 
 The above simple method (wiki + gdrive + .docx) keeps things simple and up-to-date:
