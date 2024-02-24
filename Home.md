@@ -1,4 +1,4 @@
-You can now buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development in either field. I got started with no assistance, but it was not easy. And it was thanks to a few good tutorials (and stackoverflow) that were not easy to use.
+You can now buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development in either field. I got started with no assistance, but it was not easy. And it was thanks to a few good tutorials (that were not easy to use) and stackoverflow.
 
 This wiki (a work in progress) provides complete step-by-step instructions on how to **simulate** then build an AI "[zip tie](What-is-a-quadcopter)" quadcopter drone. 
 - [Wiki organization](Wiki-organization)
