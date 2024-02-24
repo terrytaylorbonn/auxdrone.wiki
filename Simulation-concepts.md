@@ -17,6 +17,8 @@ basically you test your AI autonomous program safely on sim drone.
 
 - 3 Simulate frame, sensors and world (simulate the copter's physical reaction in a sim world (Gazebo, in blue boxes)).
 
+- 4 Simulate nothing (test fly the copter and verify the AI/autonomous modes).
+
 The diagram above also shows
 
 - GCS. Ground control software (runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
