@@ -2,7 +2,7 @@
 
 - 1 Total simulation. Simulate everything in sim world (Gazebo) on a Linux PC. Run a sim mission (for example, a sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue)). 
 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/96978906-a398-43c2-9ee7-7326c29d34db)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d7bf9d87-8019-4ff5-8eff-f1426cdc5355)
 
 - 2 Partial simulation. Testing AI requires a real camera and and CC. 
   - A real PI camera sends video to the real Nano.
