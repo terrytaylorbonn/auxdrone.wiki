@@ -2,7 +2,7 @@
 
 
    
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c3a8e2d-67de-4244-bf67-bca5de848697)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a661e7de-a3c3-49c4-8fd1-f5f45ac3ac54)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/222d4c54-cf9d-4c11-aeeb-ccb30c24cda5)
 
