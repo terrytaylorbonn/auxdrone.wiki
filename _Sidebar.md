@@ -29,7 +29,7 @@
 - [CC2 PI4](CC2-PI4)
 - [CC3 Nvidia](CC3-Nvidia)
 
-**[3 HITL](PART-X-Sim-all-PX4)**
+**[3 HITL (real FC)](PART-X-Sim-all-PX4)**
 - [X9 Matlab HITL](X9_notes)
 
 **[4 (C) Complete mission platform](PART-C-Complete-mission-platforms)**
