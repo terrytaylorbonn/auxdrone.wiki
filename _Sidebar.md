@@ -6,7 +6,7 @@
 
 **[Concepts](Concepts)**
 
-- [Missions](Platforms-and-missions)
+- [Mission](Platforms-and-missions)
 - [AI, autonomous](Quadcopter-AI)
 - [Platform](What-is-a-quadcopter)
 - [Simulation](Simulation-concepts)
