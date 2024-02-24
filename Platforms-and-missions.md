@@ -1,6 +1,6 @@
 (list here examples of mission types)
 
-### Clearning minefiled using infrared
+### Clearning minefield using infrared
 
 Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I want to learn to do with an AI drone. 
 
