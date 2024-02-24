@@ -2,6 +2,8 @@
 
 [Good tech talk about copter control system from Matlab](https://www.youtube.com/playlist?list=PLn8PRpmsu08oOLBVYYIwwN_nvuyUqEjrj)
 
+### Overview of drone used for examples
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/89b256e7-fa7a-4d29-849a-50ff67cf3219)
 
 ### Ziptie drones
