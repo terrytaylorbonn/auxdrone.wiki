@@ -11,7 +11,7 @@
 - [Platform](What-is-a-quadcopter)
 - [Simulation](Simulation-concepts)
 
-**[1 (A) AP (Ardupilot) / PX(4) Total simulation ](PART-A-Sim-all)**
+**[1 (A) AP/PX4 Total simulation ](PART-A-Sim-all)**
 
 - [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
 - [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
