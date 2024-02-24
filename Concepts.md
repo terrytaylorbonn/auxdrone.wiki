@@ -8,7 +8,7 @@ This section describes the core concepts for
 - [Platform](Platform-concepts)
 - [Dev](Dev-concepts) (especially simulation)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/54c4145e-33ab-496b-94c8-dc9efa6f9b71)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9689dcfb-fd05-4a6c-ad47-85ef6cae2c3f)
 
 
 
