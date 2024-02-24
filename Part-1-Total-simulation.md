@@ -5,6 +5,7 @@ In this part all components are simulated (including the world). This kind of si
 
 Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) describes the following:
 
+**For Ardupilot**
 
 - [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
 - [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
@@ -12,12 +13,15 @@ Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58
 - [AP3b Lidar object avoidance](Total-sim-P3b-Lidar)
 - [AP4 Drone swarm](Total-sim-P4-swarms)
 - [AP5 Flight planners](Total-sim-P5-flight-planners)
+
+**For PX4**
+
 - [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 - [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
 - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) (todo)
 
 
-For now, this follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). It was quite a challenge following the directions in his videos/documents (my docx's make things much clearer), but I can't imagine how I could have made such fast progress without his series. My plan is to gradually replace add updated material.
+For now, the Ardupilot part follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). It was quite a challenge following the directions in his videos/documents (my docx's make things much clearer), but I can't imagine how I could have made such fast progress without his series. My plan is to gradually replace add updated material.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b74d59e-0916-4d7f-82c7-e5a98e572014)
 
