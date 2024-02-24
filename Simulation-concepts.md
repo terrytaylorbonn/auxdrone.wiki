@@ -14,7 +14,7 @@ basically you test your AI autonomous program safely on sim drone.
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4f18c9bf-f680-49b1-ab95-d46f57f8cac4)
 
 
-- 3 Simulate frame, sensors and world (simulate the copter's physical reaction in a sim world (Gazebo, in blue boxes)).
+- 3 HITL testing (real FC, but simulate frame, sensors and world). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f481d2d9-854c-48a1-a41c-a60b10ae0e52)
 
