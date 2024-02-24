@@ -1,6 +1,6 @@
 You can now buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development in either field. I got started with no assistance, but it was not easy. And it was thanks to a few good tutorials (that were not easy to use) and stackoverflow.
 
-This wiki (a work in progress) provides complete step-by-step instructions on how to **simulate** then build an AI "[zip tie](Platform-concepts)" quadcopter drone. 
+This wiki (a work in progress) provides complete step-by-step instructions on how to **simulate** then build an AI "[zip tie](Platform-concepts#ziptie-drones)" quadcopter drone. 
 - [Wiki organization](Wiki-organization)
 - [Documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). MS Word docs on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (URL in the footer below) that provide detailed instructions and tech notes.
 - [Demos](Demos). A few interesting examples and demos.
