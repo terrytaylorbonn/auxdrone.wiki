@@ -1,14 +1,12 @@
 *The [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) document **_concepts.docx** (draft) explains the concepts for the AI drone project in more detail.*
 
 
-The core concepts include 
+This section describes the core concepts for
 
-
-
-- [Mission concepts](Mission-concepts)
-- [AI concepts](AI-concepts)
-- [Platform concepts](Platform-concepts)
-- [Dev concepts](Dev-concepts)
+- [Mission](Mission-concepts)
+- [AI](AI-concepts)
+- [Platform](Platform-concepts)
+- [Dev](Dev-concepts)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1acab015-2808-41d4-bf55-3ccf9d0de5b4)
 
