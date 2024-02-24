@@ -5,12 +5,17 @@ In this part all components are simulated (including the world). This kind of si
 
 Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) describes the following:
 
-- [P1 Core](Total-sim-P1-core)
-- [P2 ROS node mission](Total-sim-P2-ROS)
-- [P3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
-- [P3b Lidar](Total-sim-P3b-Lidar)
-- [P4 Swarms](Total-sim-P4-swarms)
-- [P5 Flight planners](Total-sim-P5-flight-planners)
+
+[AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
+[AP2 C++ mission as ROS node](Total-sim-P2-ROS)
+[AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
+[AP3b Lidar object avoidance](Total-sim-P3b-Lidar)
+[AP4 Drone swarm](Total-sim-P4-swarms)
+[AP5 Flight planners](Total-sim-P5-flight-planners)
+[X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
+[X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
+[X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) (todo)
+
 
 For now, this follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). It was quite a challenge following the directions in his videos/documents (my docx's make things much clearer), but I can't imagine how I could have made such fast progress without his series. My plan is to gradually replace add updated material.
 
