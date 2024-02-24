@@ -24,12 +24,12 @@
 - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) (todo)
 
 **[2 (B) Real AI CC](Part-2-Real-AI-HW)**
-- [CC1 Ubuntu](AI-HW-1-Ubuntu)
-- [CC2 PI4](AI-HW-2-PI4)
-- [CC3 Nvidia](AI-HW-3-Nvidia)
+- [CC1 Ubuntu](AIHW1-Ubuntu)
+- [CC2 PI4](AIHW2-PI4)
+- [CC3 Nvidia](AIHW3-Nvidia)
 
 **[3 HITL (real FC)](Part-3-Real-FC-HITL)**
-- [X9 Matlab HITL](HITL-1-Matlab)
+- [X9 Matlab HITL](HITL1-Matlab)
 
 **[4 (C) Complete mission platform](Part-4-Flight-ready-platform)**
-- [DB1 Holybro X500](FRP-1-Holybro-X500)
+- [DB1 Holybro X500](FRP1-Holybro-X500)
