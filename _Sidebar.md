@@ -6,12 +6,12 @@
 
 **[Concepts](Concepts)**
 
-- [Mission](Mission-concepts)
-- [AI](AI-concepts)
-- [Platform](Platform-concepts)
-- [Dev](Dev-concepts)
+- [Mission concepts](Mission-concepts)
+- [AI concepts](AI-concepts)
+- [Platform concepts](Platform-concepts)
+- [Dev concepts](Dev-concepts)
 
-**[1 (A) AP/PX4 total simulation ](Part-1-Total-simulation)**
+**[Part 1 (A) Total simulation ](Part-1-Total-simulation)**
 - [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
 - [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
 - [AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
@@ -23,13 +23,13 @@
 - [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
 - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) (todo)
 
-**[2 (B) Real AI CC](Part-2-Real-AI-HW)**
-- [CC1 Ubuntu](AIHW1-Ubuntu)
-- [CC2 PI4](AIHW2-PI4)
-- [CC3 Nvidia](AIHW3-Nvidia)
+**[Part 2 (B) Real AI HW](Part-2-Real-AI-HW)**
+- [AIHW1 Ubuntu](AIHW1-Ubuntu)
+- [AIHW2 PI4](AIHW2-PI4)
+- [AIHW3 Nvidia](AIHW3-Nvidia)
 
-**[3 HITL (real FC)](Part-3-Real-FC-HITL)**
-- [X9 Matlab HITL](HITL1-Matlab)
+**[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**
+- [HITL1 Matlab](HITL1-Matlab)
 
-**[4 (C) Complete mission platform](Part-4-Flight-ready-platform)**
-- [DB1 Holybro X500](FRP1-Holybro-X500)
+**[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
+- [FRP1 Holybro X500](FRP1-Holybro-X500)
