@@ -24,7 +24,7 @@
 - [X2 Matlab UAV toolbox](Matlab-autonoumous-UAV) 24.0222
 - [X3 Matlab AI sim](Matlab-AI-sim) (todo)
 
-**[2 (B) Partial simulation (AI, autonomous)](PART-B-Sim-partial)**
+**[2 (B) Real AI CC](PART-B-Sim-partial)**
 - [CC1 Ubuntu](CC1-Ubuntu)
 - [CC2 PI4](CC2-PI4)
 - [CC3 Nvidia](CC3-Nvidia)
