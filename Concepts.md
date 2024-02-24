@@ -8,7 +8,7 @@ The core concepts include
 - [Quadcopter](What-is-a-quadcopter)
 - [Simulation (total/partial)](Simulation-concepts)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/19999889-5a4f-4322-8e62-fc42b84c3a2d)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1acab015-2808-41d4-bf55-3ccf9d0de5b4)
 
 
 
