@@ -11,7 +11,7 @@
 - [Platform](Platform-concepts)
 - [Dev](Dev-concepts)
 
-**[1 (A) AP/PX4 total simulation ](Part-1-Total-sim)**
+**[1 (A) AP/PX4 total simulation ](Part-1-Total-simulation)**
 - [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
 - [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
 - [AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
