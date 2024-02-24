@@ -21,7 +21,7 @@ basically you test your AI autonomous program safely on sim drone.
 
 - 4 Simulate nothing (test fly the copter and verify the AI/autonomous modes).
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/57858e06-1942-4e4e-92fc-2fd30fc36aee)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61b7399-b9e2-4195-bdd7-e9e9e61a6a03)
 
 
 
