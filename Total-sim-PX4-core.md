@@ -1,4 +1,4 @@
-See the [Gdrive](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7) doc X1_px4_dev_linux_gs_v05_24.0219.docx.
+See the [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) doc X1_px4_dev_linux_gs_v05_24.0219.docx.
 
 It took me more than a month to get the Ardupilot simulation running. But I got the basics (simulation, see chapter (5) of the word doc) up and running, including OS setup and ROS, in 10 hours.
 
