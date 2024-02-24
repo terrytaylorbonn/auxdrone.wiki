@@ -2,7 +2,7 @@
 
 - 1 Total simulation. Simulate everything in sim world (Gazebo) on a Linux PC. Run a sim mission (for example, a sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue)). 
 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b42b6fa5-a6a1-4207-b724-4511e6b66f9c)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/01788494-bef7-4509-9755-3e711ead46c2)
 
 - 2 AI-autonomous. Testing AI requires a real camera and and CC. 
   - A real PI camera sends video to the real Nano.
