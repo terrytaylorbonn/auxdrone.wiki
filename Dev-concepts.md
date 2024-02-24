@@ -11,7 +11,7 @@
   - The mission program running on the Nano sends flight control commands (TCP) to the sim drone. 
 basically you test your AI autonomous program safely on sim drone.
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4f18c9bf-f680-49b1-ab95-d46f57f8cac4)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/791163e8-4fef-4dd2-83b2-977825bfa653)
 
 
 - 3 HITL testing (real FC, but simulate frame, sensors and world). 
