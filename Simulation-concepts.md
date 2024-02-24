@@ -2,7 +2,10 @@
 
 This diagram shows all the components of the simulated drone.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/89b256e7-fa7a-4d29-849a-50ff67cf3219)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c08e25d-415e-44ad-bb4f-04c7009f0a37)
+
+
+
 
 - Total simulation. Simulate everything in sim world (Gazebo) on a Linux PC. Run a sim mission (for example, a sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue)). 
 
