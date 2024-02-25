@@ -16,7 +16,7 @@ Wiki sections (slightly reorganized 24.0223)
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7b8865c-92ee-4ae4-8be0-63aa5f9a60db) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
-- [3 Real FC (HITL)](Part-3-Real-FC-HITL). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) HITL (real Pixhawk (AP/PX4) with sim world / sensor inputs). *(take from 8d end)*
+- [3 Real FC (HITL)](Part-3-Real-FC-HITL). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) HITL (real Pixhawk (AP/PX4) with sim world / sensor inputs). 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/30273726-9cb9-4ea7-9d2d-924267068f98)
