@@ -6,6 +6,10 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 ### To add =================================
 
+#### ***[Arducopter/Pixhawk for beginners Series (2023)](https://www.youtube.com/playlist?list=PLYsWjANuAm4rXSCRfiZkpuBmUP0u-lLby)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1cd5bd66-18db-4544-93e7-430d604db7b8)
+
+
 #### 2021.01 $490 Getting Started with the NXPHoverGames Drone Kit 
 [PX4 Autopilot - Open Source Flight Control](https://www.youtube.com/@PX4Autopilot)
 https://www.youtube.com/watch?v=doM0upLSGgo&list=PLYy2pGCdhu7xEaNN8krzAKxv74L1mD4OV&index=8
