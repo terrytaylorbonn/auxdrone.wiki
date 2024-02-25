@@ -4,6 +4,16 @@ This section describe total simulation for PX4 firmware (similiar to Ardupilot).
 
 ### add these...
 
+#### Building PX4 And Uploading to Pixhawk
+
+[PX4 Autopilot - Open Source Flight Control.](https://www.youtube.com/@PX4Autopilot)
+
+https://www.youtube.com/watch?v=unONnXr3Tr8&list=PLYy2pGCdhu7xEaNN8krzAKxv74L1mD4OV&index=19
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d66bee2f-d8d1-466d-b675-65e7736c75a2)
+
+
+
 #### **PX4 Hardware in the Loop (HITL) Simulation with AirSim Custom Environment in Unreal Engine
 
 [Dennis Baldwin](https://www.youtube.com/@dennisbaldwin)
