@@ -4,6 +4,13 @@
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4cbdf80f-0569-4975-8891-d1394b8db867)
 
+The diagram above also shows
+
+- GCS. Ground control software (runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
+
+- RC. Joystick.
+
+
 - **[Part 2 (B) Real AI HW](Part-2-Real-AI-HW)**. Testing AI requires a real camera and and CC. 
   - A real PI camera sends video to the real Nano.
   - The real Nano (or PI4) performs object recognition.
@@ -25,9 +32,5 @@ basically you test your AI autonomous program safely on sim drone.
 
 
 
-The diagram above also shows
 
-- GCS. Ground control software (runs on PC) that creates the flight plan that is uploaded to the FC (the copter follows this flight plan unless instructed (for example, by the CC) to do otherwise. Also could include RC.
-
-- RC. Joystick.
 
