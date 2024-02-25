@@ -2,7 +2,7 @@ You can buy the latest drone or some AI-enabled product easily. But its still qu
 
 I took a lot of good notes along the way. In early 2024 I decided to create from my (extensive notes) what is basically a "Getting Started with AI drones" program consisting of 2 components (*works in progress*):
   - A high level overview (see [Wiki organization](Wiki-organization))
-  - Step-by-step detailed MS Word files in my public [Google drive](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation).
+  - Step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation) in my public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
 *The screenshots below: (left) QGroundControl, (middle) Matlab Simulink and (right) the real (FPV) thing (if jammed, the FPV drone becomes uncontrolled; with AI it becomes autonomous).*
 
