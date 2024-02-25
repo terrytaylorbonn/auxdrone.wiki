@@ -16,6 +16,8 @@ https://www.youtube.com/watch?v=bw0RSQRKC5Q
 #### 16.07 (!!) Connecting Raspberry Pi w/ Pixhawk and Communicating via MAVLink Protocol // Dennis Baldwin
 https://www.youtube.com/watch?v=DGAB34fJQFc
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2f0b4c37-2827-45f4-b7ae-3aaaf450f92d)
+
 
 #### ModalAI Flight Core PX4 Hardware in the Loop (HITL) Tutorial // [ModalAI](https://www.youtube.com/@ModalAI)
 https://www.youtube.com/watch?v=-uoIxAkiYtk
