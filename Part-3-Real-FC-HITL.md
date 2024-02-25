@@ -4,15 +4,23 @@ This section describe total simulation for PX4 firmware (similiar to Ardupilot).
 
 ### add these...
 
+#### **PX4 Hardware in the Loop (HITL) Simulation with AirSim Custom Environment in Unreal Engine
 
-16.07 (!!) Connecting Raspberry Pi w/ Pixhawk and Communicating via MAVLink Protocol // Dennis Baldwin
+[Dennis Baldwin](https://www.youtube.com/@dennisbaldwin)
+https://www.youtube.com/watch?v=bw0RSQRKC5Q
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aa4aeefa-3393-4994-8ed2-1e511fcef18f)
+
+
+
+#### 16.07 (!!) Connecting Raspberry Pi w/ Pixhawk and Communicating via MAVLink Protocol // Dennis Baldwin
 https://www.youtube.com/watch?v=DGAB34fJQFc
 
 
-ModalAI Flight Core PX4 Hardware in the Loop (HITL) Tutorial // [ModalAI](https://www.youtube.com/@ModalAI)
+#### ModalAI Flight Core PX4 Hardware in the Loop (HITL) Tutorial // [ModalAI](https://www.youtube.com/@ModalAI)
 https://www.youtube.com/watch?v=-uoIxAkiYtk
 
-Pixhawk Software-In-The-Loop (SIL) Connector for Simulink 
+#### Pixhawk Software-In-The-Loop (SIL) Connector for Simulink 
 [Aviumtechnologies](https://www.youtube.com/@aviumtechnologies)
 https://www.youtube.com/watch?v=b7P1-UgXS7Q
 
