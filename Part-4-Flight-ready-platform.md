@@ -13,8 +13,7 @@ https://firmware.ardupilot.org/Copter/stable/
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/402c6193-2c4a-49eb-99c9-4fb292e418e3)
 
 https://ardupilot.org/copter/docs/common-autopilots.html#closed-hardware
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/92d7c8e6-90ce-48aa-9a6e-31aa7934c311)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/78126c28-d8a8-4847-913a-c03e95df8d48)
 
 
 #### 2021.01 $490 Getting Started with the NXPHoverGames Drone Kit -------------------------
