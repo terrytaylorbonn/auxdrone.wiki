@@ -10,7 +10,7 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1cd5bd66-18db-4544-93e7-430d604db7b8)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2ac7d4ba-55f1-4ce9-aaf1-c9ef0ec969f0) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/229c0e35-ab8e-4803-8e43-bd1f2df5596c) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2cd21cb9-a2db-42c6-b42d-9579d9340313)
 
 
-https://holybro.com/products/pixhawk-6c  
+$290 https://holybro.com/products/pixhawk-6c  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d8f0d47e-293c-4368-b80e-6838382e6f88)
 
