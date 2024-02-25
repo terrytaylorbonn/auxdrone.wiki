@@ -14,4 +14,4 @@ NXP HoverGames virtual coding and hardware challenge invites drone developers fr
 
 Learn more about the NXP HoverGames challenge at [https://www.hovergames.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUp6MHZHY2xQcGxaY2lsWktsT1huMVFsRTZaQXxBQ3Jtc0tsTzZ4MVNnYXFLNlRySmYta3ZVeVc2UDJqdTF6cm1zbUNPTkhlcFJCWGNxTV9CeEttdGFGU0oxZVhlWlF0QUVLQ3JXQTRVNzRpTExHZVE3cDVNVXg4ejVIY1NiaEhmSkNLSFRrdlRXZEdNU2FyOV82Yw&q=https%3A%2F%2Fwww.hovergames.com%2F&v=doM0upLSGgo)
 
-Get the kit here: [https://www.nxp.com/kit-hgdronek66](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqazdXTnVmanBjZ0IzUFB5eG9sLUttcUZ1NWtPQXxBQ3Jtc0tsSGZGZmMySThhWERTVW9Yb3RaRDhsb2RiUVNNVlBGS3RxZ0tRMjZSZUdoY3loRmVNOXNBY2t3ZzhNand5dHVFcUo4cFRFS2xkY2MyY1NoYjY3VjFBdlBaZlFKV0E4RE13Q09qd0ZENmZsd2Z2eDN6Yw&q=https%3A%2F%2Fwww.nxp.com%2Fkit-hgdronek66&v=doM0upLSGgo)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f5cc5d67-42d7-4547-a367-6a3288ed0386)
