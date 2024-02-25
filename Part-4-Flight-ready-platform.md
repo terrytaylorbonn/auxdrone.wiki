@@ -26,7 +26,7 @@ https://holybro.com/products/x500-v2-kits
 
 https://firmware.ardupilot.org/Copter/stable/
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/402c6193-2c4a-49eb-99c9-4fb292e418e3)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b91c03e-8a38-4edc-91e5-32542fb151f1)
 
 https://ardupilot.org/copter/docs/common-autopilots.html#closed-hardware
 
