@@ -2,10 +2,11 @@ You can buy the latest drone or some AI-enabled product easily. But its still qu
 
 I took a lot of good notes along the way. In early 2024 I decided to create from my (extensive notes) an entire "Getting Started with AI drones" program consisting of 2 components:
   - A high level overview (this wiki)
-  - Step-by-step detailed MS Word files in my public [Google drive](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation)
+  - Step-by-step detailed MS Word files in my public [Google drive](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation).
+
 *Both are works in progress!* 
 
-See 
+For details see 
 - [Wiki organization](Wiki-organization)
 - [Documentation](Documentation)
 - [Demos](Demos)
