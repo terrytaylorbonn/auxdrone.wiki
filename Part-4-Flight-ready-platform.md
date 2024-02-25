@@ -41,7 +41,8 @@ $60 https://holybro.com/products/sik-telemetry-radio-v3
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f7d99c0c-1253-4492-ba03-32951ce0ab04)
 
-#### X500 v1
+
+#### 22.03 X500 v1 
 
 https://www.youtube.com/watch?v=AQnHpV6k9hg
 
