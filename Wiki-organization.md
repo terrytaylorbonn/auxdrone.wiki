@@ -20,7 +20,7 @@ Wiki sections (slightly reorganized 24.0223)
 - [3 HITL](PART-X-Sim-all-PX4). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) HITL (real Pixhawk (AP/PX4) with sim world / sensor inputs). *(take from 8d end)*
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/740728a5-d90c-420f-a883-6b860c3a8925)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/30273726-9cb9-4ea7-9d2d-924267068f98)
 
 - [4 (C) Complete mission platform](PART-C-Complete-mission-platforms) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
