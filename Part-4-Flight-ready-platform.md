@@ -12,6 +12,10 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 https://firmware.ardupilot.org/Copter/stable/
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/402c6193-2c4a-49eb-99c9-4fb292e418e3)
 
+https://ardupilot.org/copter/docs/common-autopilots.html#closed-hardware
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/92d7c8e6-90ce-48aa-9a6e-31aa7934c311)
+
+
 
 #### 2021.01 $490 Getting Started with the NXPHoverGames Drone Kit -------------------------
 [PX4 Autopilot - Open Source Flight Control](https://www.youtube.com/@PX4Autopilot)
