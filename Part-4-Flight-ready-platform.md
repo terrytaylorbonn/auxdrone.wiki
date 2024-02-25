@@ -44,9 +44,12 @@ $60 https://holybro.com/products/sik-telemetry-radio-v3
 
 #### **2023.05 Build Your Own Drone [Electronic Design](https://www.youtube.com/@ElectronicDesign-EBM)
 
+https://www.youtube.com/watch?v=PFN3OYnHwVY
+
 Jetson Xavier ??
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/88382047-bca9-4bae-a79d-e83aaa0affd9)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/88382047-bca9-4bae-a79d-e83aaa0affd9)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fc3eecf-66af-4455-8cbb-7bd6dcbc6b86)
+
 
 
 
