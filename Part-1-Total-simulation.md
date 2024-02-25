@@ -26,3 +26,12 @@ For now, the Ardupilot part follows a [video series put together by Eric from In
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b74d59e-0916-4d7f-82c7-e5a98e572014)
 
 
+
+### add these ??
+
+#### 2017 Quadcopter Simulation and Control Made Easy - MATLAB and Simulink Video (TT: solidworks)
+
+https://www.youtube.com/watch?v=fpJZSQmqDVk
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/be8190cf-0744-44c4-bc35-88d7e6f56d69)
+
