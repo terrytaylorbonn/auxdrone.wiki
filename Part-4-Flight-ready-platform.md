@@ -6,7 +6,7 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 ### To add =================================
 
-#### ***[Arducopter/Pixhawk for beginners Series (2023)](https://www.youtube.com/playlist?list=PLYsWjANuAm4rXSCRfiZkpuBmUP0u-lLby)
+#### *** 2023.09 [Arducopter/Pixhawk for beginners Series (2023)](https://www.youtube.com/playlist?list=PLYsWjANuAm4rXSCRfiZkpuBmUP0u-lLby)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1cd5bd66-18db-4544-93e7-430d604db7b8)
 
 
