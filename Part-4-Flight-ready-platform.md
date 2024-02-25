@@ -53,6 +53,8 @@ Jetson Xavier ??
 
 #### 2023.01 Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit [Mads Tech](https://www.youtube.com/@MadRC)
 
+https://www.youtube.com/watch?v=27rbxCeCq4Y
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ba975a60-4deb-4a64-91c4-9656fb481091)
 
 
