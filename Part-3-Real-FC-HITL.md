@@ -4,9 +4,11 @@ This section describe total simulation for PX4 firmware (similiar to Ardupilot).
 
 ### add these...
 
-#### Building PX4 And Uploading to Pixhawk
+#### 2023.07 Building PX4 And Uploading to Pixhawk
 
 [PX4 Autopilot - Open Source Flight Control.](https://www.youtube.com/@PX4Autopilot)
+
+Learn how to flash a custom PX4 firmware build onto your Pixhawk in this step-by-step guide produced by Dronecode. In this video, Ramón Roche will walk you through the process from setting up the developer environment and setting targets on the right hardware to verifying the build and flashing it to the hardware.
 
 https://www.youtube.com/watch?v=unONnXr3Tr8&list=PLYy2pGCdhu7xEaNN8krzAKxv74L1mD4OV&index=19
 
