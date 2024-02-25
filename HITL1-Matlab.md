@@ -7,6 +7,11 @@ take from this doc
 
 
 
+16.07 (!!) Connecting Raspberry Pi w/ Pixhawk and Communicating via MAVLink Protocol // Dennis Baldwin
+https://www.youtube.com/watch?v=DGAB34fJQFc
+
+
+
 
 
 
