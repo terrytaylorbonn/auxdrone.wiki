@@ -26,7 +26,7 @@ Wiki sections (slightly reorganized 24.0223)
 - [4 (C) Complete mission platform](PART-C-Complete-mission-platforms) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  [image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) 
 
   
 
