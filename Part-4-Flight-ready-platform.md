@@ -11,20 +11,24 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 
 https://holybro.com/products/pixhawk-6c  
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d8f0d47e-293c-4368-b80e-6838382e6f88)
 https://ardupilot.org/copter/docs/common-holybro-pixhawk6C.html
 
 
 
 https://holybro.com/products/x500-v2-kits
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d8e2bcc0-e5f1-4080-8ad3-093a6fb1af1e)
 
 
 
 https://firmware.ardupilot.org/Copter/stable/
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/402c6193-2c4a-49eb-99c9-4fb292e418e3)
 
 https://ardupilot.org/copter/docs/common-autopilots.html#closed-hardware
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/78126c28-d8a8-4847-913a-c03e95df8d48)
 
 
