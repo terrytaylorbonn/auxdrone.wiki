@@ -1,7 +1,7 @@
 You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development of AI or drones. I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use) and stackoverflow.
 
 I took a lot of good notes along the way. In early 2024 I decided to create from my (extensive) notes what is basically a "Getting Started with AI drones" program consisting of 2 components (*works in progress*):
-  - A high level overview ([this Wiki](Wiki-organization)). Note that *this Wiki provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere).* I have probably made some mistakes, but with time I will get everything right.
+  - [A high level overview](Wiki-organization). Note that *this Wiki provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere).* I have probably made some mistakes, but with time I will get everything right.
   - Step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation) on my public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
 I still have lot to learn (and document along the way). This project should last at least until June 2024. 
