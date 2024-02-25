@@ -1,9 +1,8 @@
 
 Wiki sections (slightly reorganized 24.0223)
 
-- [Intro](Intro) (this page, documentation and demos)
 
-- [Concepts](Simulation-concepts). Concepts for mission, AI, copter platform, and development (especially simulation).   
+- [Concepts](Concepts). Concepts for mission, AI, copter platform, and development (especially simulation).   
 
 
 
