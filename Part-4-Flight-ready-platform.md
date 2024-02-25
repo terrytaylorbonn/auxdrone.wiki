@@ -6,12 +6,19 @@ Part C ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_Ex
 
 ### To add =================================
 
-#### 2021.01 Getting Started with the NXPHoverGames Drone Kit 
+#### 2021.01 $490 Getting Started with the NXPHoverGames Drone Kit 
 [PX4 Autopilot - Open Source Flight Control](https://www.youtube.com/@PX4Autopilot)
 https://www.youtube.com/watch?v=doM0upLSGgo&list=PLYy2pGCdhu7xEaNN8krzAKxv74L1mD4OV&index=8
 This tutorial video will show you step-by-step how to set up the PX4 enabled NXP “HoverGames” drone development platform. 
 NXP HoverGames virtual coding and hardware challenge invites drone developers from around the world to build prototype autonomous solutions addressing some of the biggest challenges facing society: disaster management, health crises, environmental protection and wildlife conservation to name a few. Participants use the NXP HoverGames drone development kit to develop their hardware and software solutions. 
 
 Learn more about the NXP HoverGames challenge at [https://www.hovergames.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUp6MHZHY2xQcGxaY2lsWktsT1huMVFsRTZaQXxBQ3Jtc0tsTzZ4MVNnYXFLNlRySmYta3ZVeVc2UDJqdTF6cm1zbUNPTkhlcFJCWGNxTV9CeEttdGFGU0oxZVhlWlF0QUVLQ3JXQTRVNzRpTExHZVE3cDVNVXg4ejVIY1NiaEhmSkNLSFRrdlRXZEdNU2FyOV82Yw&q=https%3A%2F%2Fwww.hovergames.com%2F&v=doM0upLSGgo)
+
+NXP HoverGames drone kit including RDDRONE-FMUK66 and peripherals.
+https://www.nxp.com/design/design-center/designs/nxp-hovergames-drone-kit-including-rddrone-fmuk66-and-peripherals:KIT-HGDRONEK66?tid=vanKIT-HGDRONEK66
+
+https://nxp.gitbook.io/hovergames/
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d3012c8c-4fdf-4a63-93de-61a00333702f)
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f5cc5d67-42d7-4547-a367-6a3288ed0386)
