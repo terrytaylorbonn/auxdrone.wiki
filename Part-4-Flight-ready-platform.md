@@ -14,7 +14,7 @@ NXP HoverGames virtual coding and hardware challenge invites drone developers fr
 
 Learn more about the NXP HoverGames challenge at [https://www.hovergames.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUp6MHZHY2xQcGxaY2lsWktsT1huMVFsRTZaQXxBQ3Jtc0tsTzZ4MVNnYXFLNlRySmYta3ZVeVc2UDJqdTF6cm1zbUNPTkhlcFJCWGNxTV9CeEttdGFGU0oxZVhlWlF0QUVLQ3JXQTRVNzRpTExHZVE3cDVNVXg4ejVIY1NiaEhmSkNLSFRrdlRXZEdNU2FyOV82Yw&q=https%3A%2F%2Fwww.hovergames.com%2F&v=doM0upLSGgo)
 
-NXP HoverGames drone kit including RDDRONE-FMUK66 and peripherals.
+NXP HoverGames drone kit including **RDDRONE-FMUK66** and peripherals.
 https://www.nxp.com/design/design-center/designs/nxp-hovergames-drone-kit-including-rddrone-fmuk66-and-peripherals:KIT-HGDRONEK66?tid=vanKIT-HGDRONEK66
 
 https://nxp.gitbook.io/hovergames/
