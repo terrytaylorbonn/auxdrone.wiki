@@ -9,7 +9,9 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 #### *** 2023.09 [Arducopter/Pixhawk for beginners Series (2023) (USES 6C)](https://www.youtube.com/playlist?list=PLYsWjANuAm4rXSCRfiZkpuBmUP0u-lLby) --------------------
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1cd5bd66-18db-4544-93e7-430d604db7b8)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3b295829-268d-469f-9f83-f817a0ac7679) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/229c0e35-ab8e-4803-8e43-bd1f2df5596c)
 
-https://holybro.com/products/pixhawk-6c
+https://holybro.com/products/pixhawk-6c  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d8f0d47e-293c-4368-b80e-6838382e6f88)
+
 
 https://firmware.ardupilot.org/Copter/stable/
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/402c6193-2c4a-49eb-99c9-4fb292e418e3)
