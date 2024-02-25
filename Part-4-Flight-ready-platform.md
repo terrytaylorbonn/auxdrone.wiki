@@ -32,6 +32,10 @@ https://ardupilot.org/copter/docs/common-autopilots.html#closed-hardware
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/78126c28-d8a8-4847-913a-c03e95df8d48)
 
+$210 https://holybro.com/products/radiomaster-tx16s
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a1df449-a87c-4bbc-aa03-da0e51823884)
+
+
 
 #### 2021.01 $490 Getting Started with the NXPHoverGames Drone Kit -------------------------
 [PX4 Autopilot - Open Source Flight Control](https://www.youtube.com/@PX4Autopilot)
