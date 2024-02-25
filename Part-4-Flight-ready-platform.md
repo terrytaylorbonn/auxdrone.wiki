@@ -51,6 +51,9 @@ Jetson Xavier ??
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/88382047-bca9-4bae-a79d-e83aaa0affd9)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fc3eecf-66af-4455-8cbb-7bd6dcbc6b86)
 
 
+#### 2023.01 Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit [Mads Tech](https://www.youtube.com/@MadRC)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ba975a60-4deb-4a64-91c4-9656fb481091)
 
 
 
