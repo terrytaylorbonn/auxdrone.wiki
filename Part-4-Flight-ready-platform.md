@@ -7,7 +7,8 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 ### To add =================================
 
 #### *** 2023.09 [Arducopter/Pixhawk for beginners Series (2023)](https://www.youtube.com/playlist?list=PLYsWjANuAm4rXSCRfiZkpuBmUP0u-lLby)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1cd5bd66-18db-4544-93e7-430d604db7b8)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1cd5bd66-18db-4544-93e7-430d604db7b8)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3b295829-268d-469f-9f83-f817a0ac7679)
+
 
 
 #### 2021.01 $490 Getting Started with the NXPHoverGames Drone Kit 
