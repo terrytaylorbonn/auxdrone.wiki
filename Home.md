@@ -1,9 +1,14 @@
-You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development in either field. I got started with no assistance, but it was not easy. And it was thanks to a few good tutorials (that were not easy to use) and stackoverflow.
+You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development in AI or drones. I got started with no assistance, but it was not easy. And it was thanks to a few good tutorials (that were not easy to use) and stackoverflow.
 
-This wiki (a work in progress) provides complete step-by-step instructions on how to **simulate** then build an AI "[zip tie](Platform-concepts#ziptie-drones)" quadcopter drone. 
+I took a lot of good notes along the way. In early 2024 I decided to create from my (extensive notes) an entire "Getting Started with AI drones" program consisting of 2 components:
+  - A high level overview (this wiki)
+  - Step-by-step detailed MS Word files in my public [Google drive](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation)
+*Both are works in progress!* 
+
+See 
 - [Wiki organization](Wiki-organization)
-- [Documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). MS Word docs on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (URL in the footer below) that provide detailed instructions and tech notes.
-- [Demos](Demos). A few interesting examples and demos.
+- [Documentation](Documentation)
+- [Demos](Demos)
 
 *The screenshots below: (left) QGroundControl, (middle) Matlab Simulink and (right) the real (FPV) thing (if jammed, the FPV drone becomes uncontrolled; with AI it becomes autonomous).*
 
