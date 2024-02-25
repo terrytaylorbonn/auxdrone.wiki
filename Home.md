@@ -4,7 +4,7 @@ I took a lot of good notes along the way. In early 2024 I decided to create from
   - [This wiki](Wiki-organization) that provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
   - Step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation) on my public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
-I still have lot to learn (and document along the way). This project should last at least until June 2024. 
+I still have lot to learn (and document along the way). Things are just getting started! 
 
 *The screenshots below: (left) QGroundControl, (middle) Matlab Simulink and (right) the real (FPV) thing (if jammed, the FPV drone becomes uncontrolled; with AI it becomes autonomous).*
 
