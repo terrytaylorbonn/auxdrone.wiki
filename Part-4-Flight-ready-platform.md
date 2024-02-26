@@ -6,7 +6,7 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 ### To add =================================
 
-#### **** 2022.05 [autonomous-quadrotor-control](https://github.com/nhinke/autonomous-quadrotor-control)
+#### **** 2022.05 X500+JETSON !!! [autonomous-quadrotor-control](https://github.com/nhinke/autonomous-quadrotor-control)
 
 [Nicholas Hinke](https://www.youtube.com/@nicholashinke8771)
 
