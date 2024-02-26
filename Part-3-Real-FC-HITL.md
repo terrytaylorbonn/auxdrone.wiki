@@ -33,3 +33,10 @@ https://www.youtube.com/watch?v=-uoIxAkiYtk
 [Aviumtechnologies](https://www.youtube.com/@aviumtechnologies)
 https://www.youtube.com/watch?v=b7P1-UgXS7Q
 
+#### Intro to Flight with QGroundControl
+he goes into some setup with qgc for new drone
+[iVue Robotics](https://www.youtube.com/@ivuerobotics)
+https://www.youtube.com/watch?v=z0a_rQZTbBg
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34f24d73-75fb-4092-9bc4-7f6c96a07492)
+
