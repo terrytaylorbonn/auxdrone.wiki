@@ -1,5 +1,5 @@
 
-Wiki sections (*for an explanation of diagrams see [Dev concepts](Dev-concepts)*)
+Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*)
 
 
 - [Concepts](Concepts). Concepts for mission, AI, copter platform, and development (especially simulation).   
