@@ -6,6 +6,36 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 ### To add =================================
 
+#### **** 2022.05 [autonomous-quadrotor-control](https://github.com/nhinke/autonomous-quadrotor-control)
+
+[Nicholas Hinke](https://www.youtube.com/@nicholashinke8771)
+
+[AQC Demo on x500 Quadrotor](https://www.youtube.com/watch?v=2gCSITocHEE)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/82924443-ed5a-4e82-a0f3-12e4373cf248)
+
+
+
+[x500 Quadrotor Hardware Setup](https://www.youtube.com/watch?v=1UGx2_VTam8)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0f17458d-90ee-40cb-b0e1-ed25220957b9)
+
+Brief tour of quadcopter vehicle setup used when deploying AQC project ([https://github.com/nhinke/autonomous-...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbmdxREFmU1BEWldjNkxhT3BEYjlyTUFNVDZXd3xBQ3Jtc0tuNGNWcUNpci16S1YyLWlQVGJKRlZqZlF2bk9KUmZzWU5KUWhLckdOMFRxR2wxcFNjbGwtaHBaR2Q1T3BPZUZsZk5EQVVLanpaOHJrWWhQZm1BMjRDZmc5YVcxejl5NWFqX2wxdU8zQXVZQkg0SUJqVQ&q=https%3A%2F%2Fgithub.com%2Fnhinke%2Fautonomous-quadrotor-control&v=1UGx2_VTam8)
+) on physical hardware, complete with:
+
+    -  Holybro x500 v2 frame with ESCs and BLDC motors
+    -  Pixhawk 5x flight controller with M9N GPS and integrated sensors
+    -  NVIDIA Jetson Nano (2gb) companion computer with 802.11ac wifi adapter
+    -  mRobotics 915 Mhz telemetry radios
+    -  FlySky 6Ch RC transmitter and receiver
+    -  2600mAh LiPo and corresponding power distribution board for vehicle
+    -  USB-C power bank for Jetson
+    -  USB-to-TTL convert for UART communication between Jetson and Pixhawk
+
+Flight demo video:   
+
+ • AQC Demo on x500 Quadrotor
+
+
 #### *** 2023.09 [Arducopter/Pixhawk for beginners Series (2023) (USES 6C)](https://www.youtube.com/playlist?list=PLYsWjANuAm4rXSCRfiZkpuBmUP0u-lLby) --------------------
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1cd5bd66-18db-4544-93e7-430d604db7b8)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2ac7d4ba-55f1-4ce9-aaf1-c9ef0ec969f0) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/229c0e35-ab8e-4803-8e43-bd1f2df5596c) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2cd21cb9-a2db-42c6-b42d-9579d9340313)
 
