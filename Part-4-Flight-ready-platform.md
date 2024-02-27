@@ -8,6 +8,7 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 #### Holybro QAV250 Kits
 https://holybro.com/collections/multicopter-kit/products/qav250-kit?variant=42541266567357
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3a7e56e0-eced-4887-a889-910b6524fa6c)
 
 
