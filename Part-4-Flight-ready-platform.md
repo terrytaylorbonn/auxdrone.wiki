@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=Ui83VYG4eIw
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dc4e38ff-128b-4914-b1b2-c8e0ec051500)
 
 
-#### Holybro QAV250 Kits
+#### Holybro QAV250 Kits $480
 https://holybro.com/collections/multicopter-kit/products/qav250-kit?variant=42541266567357
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3a7e56e0-eced-4887-a889-910b6524fa6c)
