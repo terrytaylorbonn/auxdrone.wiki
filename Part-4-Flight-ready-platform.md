@@ -32,7 +32,7 @@ https://www.youtube.com/watch?v=2YqYLbysQko
 
 videos 2-10
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/67cf6765-29f9-4184-8c38-e43c1439206e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/05ec3c53-a75b-4176-a1aa-5ce0ca6a7b5a)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/67cf6765-29f9-4184-8c38-e43c1439206e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/224d3552-c63d-4dc3-a678-58946d86b14a)
 
 
 
