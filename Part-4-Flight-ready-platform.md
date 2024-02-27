@@ -17,7 +17,7 @@ https://youtu.be/LKpMfl6EHOQ?t=2152
 
 
 
-#### Andy Piper 
+#### Andy Piper (HONEST, NO BS series) 
 https://www.youtube.com/@andypiper5285/videos
 
 Holybro X500v2 Build Video 1 - Unboxing
