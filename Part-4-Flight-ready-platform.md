@@ -6,6 +6,15 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 ### To add =================================
 
+
+#### Holybro QAV-250 built and flying in an hour?
+
+[Andy Piper](https://www.youtube.com/@andypiper5285)
+https://www.youtube.com/watch?v=Ui83VYG4eIw
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dc4e38ff-128b-4914-b1b2-c8e0ec051500)
+
+
 #### Holybro QAV250 Kits
 https://holybro.com/collections/multicopter-kit/products/qav250-kit?variant=42541266567357
 
