@@ -24,6 +24,7 @@ Holybro X500v2 Build Video 1 - Unboxing
 https://www.youtube.com/watch?v=2YqYLbysQko 
 
 videos 2-10
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/67cf6765-29f9-4184-8c38-e43c1439206e)
 
 
