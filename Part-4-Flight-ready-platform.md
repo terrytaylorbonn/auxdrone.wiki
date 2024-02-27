@@ -6,6 +6,32 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 ### To add =================================
 
+#### Jack Saunders Short of his x500 build
+https://www.youtube.com/@jacksaunders6576/videos
+
+
+#### Bardwell
+https://youtu.be/LKpMfl6EHOQ?t=2152
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6a0cf16b-e6f5-4dda-9647-4ecef5645554)
+
+
+
+#### Andy Piper 
+https://www.youtube.com/@andypiper5285/videos
+
+Holybro X500v2 Build Video 1 - Unboxing
+https://www.youtube.com/watch?v=2YqYLbysQko 
+
+videos 2-10
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/67cf6765-29f9-4184-8c38-e43c1439206e)
+
+
+
+
+
+
+
 #### **** 2022.05 X500+JETSON !!! [autonomous-quadrotor-control](https://github.com/nhinke/autonomous-quadrotor-control)
 
 [Nicholas Hinke](https://www.youtube.com/@nicholashinke8771)
