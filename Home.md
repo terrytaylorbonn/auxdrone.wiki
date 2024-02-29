@@ -1,6 +1,4 @@
-*24.0226 UPDATE: Ordered yesterday from getfpv.com a Pixhawk 6c with GPS. Should get it within a week. After I get it do HITL testing (part 3). Then order the frame and RC+battery.  Meanwhile, working on Linux certification.*
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ef3b333c-6a04-4cd9-b37c-cbcd042261db)
+*24.0229 Bare bones skeleton version of a few pages of this wiki available at **[docs.ziptieai.com](https://docs.ziptieai.com/en/latest)**.*
 
 
 You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development of AI or drones. I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use) and stackoverflow.
