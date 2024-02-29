@@ -1,4 +1,4 @@
-*24.0229 Bare bones skeleton version of a few pages of this wiki available at **[docs.ziptieai.com](https://docs.ziptieai.com/en/latest)**.*
+*24.0229 **[docs.ziptieai.com](https://docs.ziptieai.com/en/latest)** is available (just a few pages of this wiki are there).*
 
 
 You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development of AI or drones. I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use) and stackoverflow.
