@@ -1,1 +1,1 @@
-2024.0227 https://github.com/terrytaylorbonn/auxdrone/wiki (Gdrive @ https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+2024.0229 https://github.com/terrytaylorbonn/auxdrone/wiki (Gdrive @ https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) [docs.ziptieai.com](https://docs.ziptieai.com/en/latest)
