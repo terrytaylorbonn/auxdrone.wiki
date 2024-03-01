@@ -3,6 +3,7 @@
 - [Wiki organization](Wiki-organization)
 - [Documentation](Documentation)
 - [Demos](Demos)
+- [Notes](Notes)
 
 **[Concepts](Concepts)**
 
