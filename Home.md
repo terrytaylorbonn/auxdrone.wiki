@@ -1,4 +1,6 @@
-*24.0302 **[Mkdocs example](https://terrytaylorbonn.github.io/mkdocs-material-youtube-tutorial/)** (will reroute this to ziptieai.com soon)*
+*24.0302 **[Mkdocs example githubpages](https://terrytaylorbonn.github.io/mkdocs-material-youtube-tutorial/)** (will reroute this to ziptieai.com soon)*
+
+*24.0302 **[docs2.ziptieai.com](https://docs2.ziptieai.com)** (xxx)*
 
 *24.0229 **[docs.ziptieai.com](https://docs.ziptieai.com/en/latest)** is available (just a few pages of this wiki are there).*
 
