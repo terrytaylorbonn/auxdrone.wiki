@@ -12,6 +12,7 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 - Steps are auto-numbered in docx's.  
 - Source of truth are the docx's. I use/update them constantly. Good search functions, pasting screenshots is easy, etc (better than Github). Youtube videos, like Git, get outdated. Too much trouble to redo, to update. 
 - Long terminal outputs in the docx are really helpful sometimes. Word has the great navigation pane, which you can use to "scroll" past a big text section.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e41394d-e1c6-46f7-b35d-67d5f5e1b364)
 
 
