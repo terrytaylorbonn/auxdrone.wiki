@@ -2,7 +2,25 @@ This section describe total simulation for PX4 firmware (similiar to Ardupilot).
 
 - [HITL1 Matlab](HITL1-Matlab)
 
-### add these...
+### add these ?? ===========================================================
+
+
+#### [ArduPilot and PX4 Simulation Series](https://www.youtube.com/playlist?list=PLVZvZdBQdm_7D79Bf29ivguNYd1h3lH8F)
+[Alireza Ghaderi](https://www.youtube.com/@alirezaghaderi)
+3 / 15
+https://www.youtube.com/watch?v=YJ1RAldoBCY&list=PLVZvZdBQdm_7D79Bf29ivguNYd1h3lH8F&index=5 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/14b523ae-864e-42f5-bac7-61878c8a1921)
+
+
+
+
+#### Simulation-In-Hardware (SIH)
+
+https://docs.px4.io/main/en/sim_sih/
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/665413cc-e09b-4ab5-98ac-1c8e2d778b9e)
+
 
 #### 2023.07 Building PX4 And Uploading to Pixhawk
 
