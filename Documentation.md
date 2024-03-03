@@ -1,4 +1,8 @@
 The following describes various documentation available. 
+  - **A. Main content**. 
+  - **B. Code/API docs**. 
+  - **C. Code/API sources** (Git, Postman and Swagger). 
+  - **Notes** 
 
 
 ### A. Main content 
@@ -10,7 +14,7 @@ Provides a very organized big-picture conceptual intro to AI drones (something t
 #### 2b [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8fbb4bb-99ea-4868-b876-636227464f7b)
 
-#### 3 My public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+#### 3 [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 Contains step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me.  The .docx files contain detailed instructions (details are everything for this project).
 - Steps are auto-numbered in docx's.  
 - Source of truth are the docx's. I use/update them constantly. Good search functions, pasting screenshots is easy, etc (better than Github). Youtube videos, like Git, get outdated. Too much trouble to redo, to update. 
