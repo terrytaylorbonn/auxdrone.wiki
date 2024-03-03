@@ -4,7 +4,6 @@
 - [Documentation](Documentation)
 - [Demos](Demos)
 - [Wiki organization](Wiki-organization)
-- [Notes](Notes)
 
 **[Concepts](Concepts)**
 
@@ -34,3 +33,5 @@
 
 **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
 - [FRP1 Holybro X500](FRP1-Holybro-X500)
+
+[Notes](Notes)
