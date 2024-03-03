@@ -43,6 +43,8 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 #### 7 [Git](https://github.com/terrytaylorbonn/ai) (future: Add Persson)
 Mostly AI examples. For now drone code code segments are short, nothing fancy, just put in the word docs.
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8491f9c-e065-4374-9071-7538fb784925)
+
 #### 8 Postman (future)
 
 #### 9 Swagger (future)
