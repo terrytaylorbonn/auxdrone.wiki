@@ -1,9 +1,9 @@
 The following describes the documentation I am creating (most is very draft). 
   - **A. Main content**. This project focuses on very accurate and complete docs that are stored in a googledrive. The wiki provides the big picture overview, and a website will probably be the pretty face of the project.
-  - B. Code/API docs. Right I am exploring some old and new tools (ReadTheDocs, MkDocs, Gitbook,  
-  - C. Code/API sources (Git, Postman and Swagger). For now the Git is primarily example AI code. Postman and Swagger I will setup later.
+  - **B. Code/API docs**. Right I am exploring some old and new tools (ReadTheDocs, MkDocs, Gitbook,  
+  - **C. Code/API sources** (Git, Postman and Swagger). For now the Git is primarily example AI code. Postman and Swagger I will setup later.
 
-Documentation is a work in progress (WIP). Right now I am exploring new tools. The documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only. In every project I spend a bit of time exploring any new tools, creating demo sites for review and to spark discussions, etc. This being my personal project I can publish everything.
+*Since this is my personal project, I can publish everything.* The documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only. In every project I spend a bit of time exploring any new tools, creating demo sites for review and to spark discussions, etc. 
 
 ### A. Main content 
 #### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, near future, probably Wordpress) Main webpage, project overview, etc.
