@@ -39,11 +39,19 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 #### 7 [Git](https://github.com/terrytaylorbonn/ai) (future: Add Persson)
 Mostly AI examples. For now drone code code segments are short, nothing fancy, just put in the word docs.
+
 #### 8 Postman (future)
+
 #### 9 Swagger (future)
 
+https://github.com/squidfunk/mkdocs-material/discussions/3909
 
+https://github.com/blueswen/mkdocs-swagger-ui-tag
 
+https://blueswen.github.io/mkdocs-swagger-ui-tag/pet-store/#markdown
 
+https://docs.scarf.sh/api-v2/
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/50f6d22a-9178-432e-b12f-2211b6e346bc)
 
 
