@@ -19,8 +19,7 @@ https://www.youtube.com/watch?v=YJ1RAldoBCY&list=PLVZvZdBQdm_7D79Bf29ivguNYd1h3l
 
 https://docs.px4.io/main/en/sim_sih/
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/665413cc-e09b-4ab5-98ac-1c8e2d778b9e)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b47b6aa0-3ba7-40b3-ae2c-06fc1d1159c2)
 
 #### 2023.07 Building PX4 And Uploading to Pixhawk
 
