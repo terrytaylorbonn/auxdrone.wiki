@@ -1,5 +1,32 @@
 24.0303
 
+
+https://vichargrave.github.io/programming/read-the-docs-made-simple-2/
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ff0a7a97-9f54-4b65-a7fb-0e3c2db1fada)
+
+---------------------------------------------
+
+https://sphinx-tutorial.readthedocs.io/start/
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ff8322e1-48f6-4769-9273-edbc87c53c18)
+
+
+---------------------------------------------
+
+https://sphinx-rtd-theme.readthedocs.io/en/stable/demo/structure.html
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3dde9c55-ea23-4a50-9ee6-2a15489838a7)
+
+
+---------------------------------------------
+
+https://docs.readthedocs.io/en/stable/server-side-search/api.html
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/255f367b-bb18-45cb-8105-52e5f4ab1970)
+
+---------------------------------------------
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/22dc6545-88a5-4274-9289-2f86569fd1bb) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/897a241b-3d65-44a0-ab5e-8167f1013e16)
 
 
