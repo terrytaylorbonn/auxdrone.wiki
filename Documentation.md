@@ -6,6 +6,7 @@ The following describes various documentation available.
 #### 2 [This wiki](Wiki-organization) 
 Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
 #### 2b? [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8fbb4bb-99ea-4868-b876-636227464f7b)
 
 #### 3 My public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 Contains step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me.  The .docx files contain detailed instructions (details are everything for this project).
