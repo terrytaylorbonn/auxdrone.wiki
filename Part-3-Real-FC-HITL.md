@@ -4,6 +4,10 @@ This section describe total simulation for PX4 firmware (similiar to Ardupilot).
 
 ### add these ?? ===========================================================
 
+#### https://www.youtube.com/results?search_query=PX4+hitl
+
+good list of interesting stuff
+
 
 #### PX4-SITL with Gazebo simulator and QGroundControl | PX4 Challenge
 [Deepak Khatri](https://www.youtube.com/@lorforlinux)
