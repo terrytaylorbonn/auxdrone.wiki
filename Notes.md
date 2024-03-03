@@ -1,5 +1,16 @@
 24.0303
 
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+WORDPRESS
+
+https://wordpress.com/support/domains/connect-a-domain-alternative-method/
+Connect a Domain (Alternative Method)
+
+https://wordpress.org/themes/one-business-blocks/
+
+
 --------------------------------------------
 
 custom domains
