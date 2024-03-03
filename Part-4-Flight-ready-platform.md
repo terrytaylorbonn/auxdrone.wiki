@@ -52,8 +52,14 @@ videos 2-10
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/67cf6765-29f9-4184-8c38-e43c1439206e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/224d3552-c63d-4dc3-a678-58946d86b14a)
 
+video 10 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ae8b087-a853-4ee6-bca8-7b6183ebb0e1)
 
 
+Holybro X500v2 Build Video 11 - Final Setup
+[Andy Piper](https://www.youtube.com/@andypiper5285)
+https://www.youtube.com/watch?v=GZ-y5ZSI_04
 
 
 
