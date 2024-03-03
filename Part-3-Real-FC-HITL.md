@@ -4,6 +4,15 @@ This section describe total simulation for PX4 firmware (similiar to Ardupilot).
 
 ### add these ?? ===========================================================
 
+
+#### PX4-SITL with Gazebo simulator and QGroundControl | PX4 Challenge
+[Deepak Khatri](https://www.youtube.com/@lorforlinux)
+https://www.youtube.com/watch?v=u4LM1R8SLbA
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e97ea5d9-f9d0-494b-bcd6-3ce58ed23fe8)
+
+
+
+
 #### The Simulator-In-Hardware (SIH), a low cost and hard real time HITL | PX4 Developer Summit 2020
 
 PX4 Autopilot - Open Source 
