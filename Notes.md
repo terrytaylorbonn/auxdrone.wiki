@@ -20,6 +20,20 @@ https://github.com/LayZeeDK/github-pages-docusaurus
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/26a33143-be95-4f45-8091-1d5d0bdb04df)
 
+=================================================
+
+Wordpress vs coding - why devs SHOULD learn Wordpress
+[SuperSimpleDev](https://www.youtube.com/@SuperSimpleDev)
+https://www.youtube.com/watch?v=zxXXC-vqWng
+
+Intro to WordPress for Developers (Coding Custom Themes)
+[Noble Desktop](https://www.youtube.com/@NobleDesktop)
+https://www.youtube.com/watch?v=P9Bep4kZY4M
+
+How To Create A Personal Web Developer Website On WordPress
+[WPDeveloper](https://www.youtube.com/@WPDeveloper)
+https://www.youtube.com/watch?v=r4TO7hPCErM
+
 
 ---------------------------------------------
 
