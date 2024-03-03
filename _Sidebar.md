@@ -1,8 +1,8 @@
 **[Home](Home)**
 
 - [The project](Zip-tie-AI-drone-project)
-- [Documentation](Documentation)
-- [Demos](Demos)
+- [Project documentation](Documentation)
+- [Project demos](Demos)
 - [Wiki organization](Wiki-organization)
 
 **[Concepts](Concepts)**
