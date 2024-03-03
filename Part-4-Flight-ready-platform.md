@@ -7,6 +7,15 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 ### To add =================================
 
 
+
+
+#### HolyBro X500 v2 development kit with pix hawk 6c flight controller
+[ALL FLIGHT](https://www.youtube.com/@allflight4166)
+https://www.youtube.com/watch?v=_kU2Y4K-22I
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b30887b4-8ed2-4b88-ae26-82537cc2fe3b)
+
+
 #### Holybro QAV-250 built and flying in an hour?
 
 [Andy Piper](https://www.youtube.com/@andypiper5285)
