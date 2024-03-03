@@ -33,8 +33,8 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 ### C. Code/API sources (Git, Postman and Swagger)
 
-#### 7 Git
-Code is stored in Git. But for now the code segments are short, nothing fancy, just put the code in the word docs (don't reference GIT). So you just need .docx.
+#### 7 [Git](https://github.com/terrytaylorbonn/ai)
+Mostly AI examples. For now drone code code segments are short, nothing fancy, just put in the word docs.
 #### 8 Postman (future)
 #### 9 Swagger (future)
 
