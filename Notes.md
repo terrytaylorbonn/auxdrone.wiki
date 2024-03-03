@@ -1,5 +1,24 @@
 24.0303
 
+---------------------------------------------
+
+RST converter
+
+https://cloudconvert.com/
+
+---------------------------------------------
+
+
+---------------------------------------------
+
+https://www.sphinx-doc.org/en/master/tutorial/automatic-doc-generation.html
+seems a bit complex, not well documented... no output example?
+
+https://discordpy.readthedocs.io/en/stable/api.html#discord.Client.application_flags
+
+https://www.sphinx-doc.org/en/master/man/sphinx-apidoc.html
+
+---------------------------------------------
 
 https://vichargrave.github.io/programming/read-the-docs-made-simple-2/
 
