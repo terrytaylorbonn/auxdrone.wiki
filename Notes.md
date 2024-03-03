@@ -1,5 +1,12 @@
 24.0303
 
+https://pegasusaero.net/ 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/02a0e5d2-bab1-4632-84b4-51c6920721b9)
+
+
+https://auterion.com/product/skynode-x/
+
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
