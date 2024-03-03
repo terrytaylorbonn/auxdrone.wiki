@@ -24,8 +24,14 @@ https://github.com/LayZeeDK/github-pages-docusaurus
 ---------------------------------------------
 
 old jekyll pages
+
 https://terrytaylorbiz.github.io/
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/06105358-80ff-48b1-9c1d-f8c40113d5f8)
+
+minimal mistakes
+
+https://github.com/terrytaylorbiz/terrytaylorbiz.github.io
 
 
 ---------------------------------------------
@@ -74,3 +80,13 @@ https://docs.readthedocs.io/en/stable/server-side-search/api.html
 https://www.youtube.com/watch?v=3zRCIsq_MCE
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e5ce32e7-a907-4c2b-8ea8-da35a04bb9fc)
+
+#### certifications
+
+https://home.pearsonvue.com/lpi
+
+https://www.lpi.org/our-certifications/linux-essentials-overview/?gad_source=1&gclid=CjwKCAiAloavBhBOEiwAbtAJO4WQpZsj-4EyHiKyokq-4KTZzzmoTzKBYKNtrj54JALDEOreECqwLRoCFXUQAvD_BwE
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0053407f-ffe4-4105-8db6-b598d7289e36)
+
+
