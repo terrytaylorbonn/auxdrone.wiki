@@ -1,6 +1,6 @@
 The following describes the documentation I am creating (many are draft test docs/websites). 
   - **A. Main content**. This project focuses on very accurate and complete docs that are stored in a googledrive. The wiki provides the big picture overview, and a website will probably be the pretty face of the project.
-  - **B. Code/API docs**. Right I am exploring some old and new tools (ReadTheDocs, MkDocs, Gitbook,  
+  - **B. Code/API docs**.  (just skeleton docs for now) I am exploring some old and new tools (ReadTheDocs, MkDocs, Gitbook, etc). 
   - **C. Code/API sources** (Git, Postman and Swagger). For now the Git is primarily example AI code. Postman and Swagger I will setup later.
 
 *Since this is my personal project, I can publish everything* (the documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only). My focus is always on technical accuracy and usability. I prefer tools that are simple to use and simply work. In every project I spend a bit of time exploring any new tools, creating demo sites for review and to spark discussions, etc. 
@@ -26,7 +26,7 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e41394d-e1c6-46f7-b35d-67d5f5e1b364)
 
 
-### B. Code/API docs 
+### B. Code/API docs (just skeleton docs for now)
 
 #### 4 [docs.ziptieai.com](https://docs.ziptieai.com) (ReadTheDocs/Sphinx) is available (just a few pages of this wiki are there)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e56486ee-0970-495b-9d7c-9ad985fa8ae9)
