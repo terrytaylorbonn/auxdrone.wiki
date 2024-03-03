@@ -29,6 +29,16 @@ For now, the Ardupilot part follows a [video series put together by Eric from In
 
 ### add these ??
 
+
+#### Using SITL with X-Plane 10/11
+
+https://ardupilot.org/dev/docs/sitl-with-xplane.html
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6d3e9b42-023b-49df-a35e-f9b3d49286bc)
+
+
+
 #### 2017 Quadcopter Simulation and Control Made Easy - MATLAB and Simulink Video (TT: solidworks)
 
 https://www.youtube.com/watch?v=fpJZSQmqDVk
