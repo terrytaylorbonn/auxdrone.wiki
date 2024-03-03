@@ -17,6 +17,8 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 #### 4 [docs.ziptieai.com](https://docs.ziptieai.com) (ReadTheDocs/Sphinx) is available (just a few pages of this wiki are there)
 #### 5 [Mkdocs example githubpages](https://terrytaylorbonn.github.io/mkdocs-material-youtube-tutorial/) (xxx)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c089096-fed1-4bfb-8eab-ce64927f25fc)
+
 ####  [Demo API documentation (temp disabled)](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7aa9e06-bb09-49ed-8b0c-b52770d22810)
 
