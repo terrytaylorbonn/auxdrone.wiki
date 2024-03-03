@@ -1,6 +1,8 @@
+The following describes various documentation available. 
+
 
 ### A. Main content 
-#### 1 Blurb website (wordpress)
+#### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, near future, probably Wordpress) Main webpage, project overview, etc.
 #### 2 [This wiki](Wiki-organization) 
 Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
 #### 3 Step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation) on my public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
