@@ -20,7 +20,6 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c9a40c5f-9f35-45ac-97d9-4f908d65eb02)
 
 ####  [Demo API documentation (temp disabled)](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7aa9e06-bb09-49ed-8b0c-b52770d22810)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c07e4f3a-884b-4498-b67d-676aaccdf190)
 
 
