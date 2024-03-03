@@ -17,7 +17,7 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 #### 4 [docs.ziptieai.com](https://docs.ziptieai.com) (ReadTheDocs/Sphinx) is available (just a few pages of this wiki are there)
 #### 5 [Mkdocs example githubpages](https://terrytaylorbonn.github.io/mkdocs-material-youtube-tutorial/) (xxx)
-####  [Demo API documentation (temp disabled)](https://terrytaylorbonn.gitbook.io/demo-api-documentation/
+####  [Demo API documentation (temp disabled)](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 
 ### C. Code/API sources (Git, Postman and Swagger)
 
