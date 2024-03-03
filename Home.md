@@ -4,7 +4,6 @@ This is the Git wiki for the zip tie AI drone project.
 - [Documentation](Documentation)
 - [Demos](Demos)
 - [Wiki organization](Wiki-organization)
-- [Notes](Notes)
 
 From "The Economist" magazine: Zip tie drone engineering. Now if you just add a bit of AI....
 
