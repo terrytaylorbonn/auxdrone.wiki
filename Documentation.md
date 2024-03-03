@@ -3,6 +3,8 @@ The following describes various documentation available.
 
 ### A. Main content 
 #### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, near future, probably Wordpress) Main webpage, project overview, etc.
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/08d34b1f-74b2-4e58-99fd-62910f8549d9)
+
 #### 2 [This wiki](Wiki-organization) 
 Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
 #### 2b [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
