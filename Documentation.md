@@ -1,9 +1,9 @@
 The following describes various documentation available. 
-  - **A. Main content**. 
-  - **B. Code/API docs**. 
-  - **C. Code/API sources** (Git, Postman and Swagger). 
-  - **Notes** 
+  - A. Main content. Main websites, wiki, googledrive word docs.
+  - B. Code/API docs. 
+  - C. Code/API sources (Git, Postman and Swagger). 
 
+Documentation is a work in progress (WIP). Right now I am exploring new tools. The documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only. In every project I spend a bit of time exploring any new tools, creating demo sites for review, etc. This being my personal project I can publish everything.
 
 ### A. Main content 
 #### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, near future, probably Wordpress) Main webpage, project overview, etc.
