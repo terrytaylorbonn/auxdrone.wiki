@@ -1,9 +1,11 @@
 
 
-
-  - [This wiki](Wiki-organization) that provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
-  - Step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation) on my public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me.  The .docx files contain detailed instructions (details are everything for this project).
-- Code is stored in Git. But for now the code segments are short, nothing fancy, just put the code in the word docs (don't reference GIT). So you just need .docx.
+#### 1 [This wiki](Wiki-organization) 
+Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
+#### Step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation) on my public [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
+I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me.  The .docx files contain detailed instructions (details are everything for this project).
+#### Git
+Code is stored in Git. But for now the code segments are short, nothing fancy, just put the code in the word docs (don't reference GIT). So you just need .docx.
 
 
 
