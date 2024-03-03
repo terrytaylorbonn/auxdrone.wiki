@@ -4,6 +4,14 @@ This section describe total simulation for PX4 firmware (similiar to Ardupilot).
 
 ### add these ?? ===========================================================
 
+#### The Simulator-In-Hardware (SIH), a low cost and hard real time HITL | PX4 Developer Summit 2020
+
+PX4 Autopilot - Open Source 
+https://www.youtube.com/watch?v=Icfl4GqfsmI
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/51ae01ee-e0fb-4e3d-ac0e-876cfecfcf97)
+
+
 
 #### [ArduPilot and PX4 Simulation Series](https://www.youtube.com/playlist?list=PLVZvZdBQdm_7D79Bf29ivguNYd1h3lH8F)
 [Alireza Ghaderi](https://www.youtube.com/@alirezaghaderi)
