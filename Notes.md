@@ -1,5 +1,13 @@
 24.0303
 
+--------------------------------------------
+
+custom domains
+
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#dns-records-for-your-custom-domain
+
 ---------------------------------------------
 
 RST converter
@@ -7,6 +15,17 @@ RST converter
 https://cloudconvert.com/
 
 ---------------------------------------------
+
+https://github.com/LayZeeDK/github-pages-docusaurus
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/26a33143-be95-4f45-8091-1d5d0bdb04df)
+
+
+---------------------------------------------
+
+old jekyll pages
+https://terrytaylorbiz.github.io/
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/06105358-80ff-48b1-9c1d-f8c40113d5f8)
 
 
 ---------------------------------------------
