@@ -9,7 +9,7 @@ I am working alone without (human) assistance (AI like google search, StackOverf
 - Long terminal outputs in the docx are really helpful sometimes. Word has the great navigation pane, which you can use to "scroll" past a big text section.
 
 
-### Git, Postman and Swagger
+### C. Code/API (Git, Postman and Swagger)
 
 #### 3 Git
 Code is stored in Git. But for now the code segments are short, nothing fancy, just put the code in the word docs (don't reference GIT). So you just need .docx.
