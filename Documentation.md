@@ -31,9 +31,9 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c07e4f3a-884b-4498-b67d-676aaccdf190)
 
 
-### C. Code/API sources (Git, Postman and Swagger)
+### C. Code/API sources (Git, Postman and Swagger) 
 
-#### 7 [Git](https://github.com/terrytaylorbonn/ai)
+#### 7 [Git](https://github.com/terrytaylorbonn/ai) (future: Add Persson)
 Mostly AI examples. For now drone code code segments are short, nothing fancy, just put in the word docs.
 #### 8 Postman (future)
 #### 9 Swagger (future)
