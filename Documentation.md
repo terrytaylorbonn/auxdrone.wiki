@@ -40,7 +40,8 @@ https://squidfunk.github.io/mkdocs-material/getting-started/
 
 #### 5b Docusaurus (tried to run on terrytaylorbiz github 24.0304 ... some unresolved problem... this is just localhost)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/abb886b9-8beb-4d18-af4c-077aa756e8c3)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09275067-e62b-49d8-805a-0fed0efb4299)
+
 
 #### 6 [Demo API documentation (temporarily disabled)](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c07e4f3a-884b-4498-b67d-676aaccdf190)
