@@ -73,7 +73,7 @@ https://github.com/blueswen/mkdocs-swagger-ui-tag
 
 https://blueswen.github.io/mkdocs-swagger-ui-tag/pet-store/#markdown
 
-https://docs.scarf.sh/api-v2/
+https://docs.scarf.sh/api-v2/ (screenshot below is copied from that URL)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c5c3bfea-cf18-4e23-b755-6d6570cf087a)
 
