@@ -12,6 +12,13 @@ The following describes the documentation I am creating (many are draft test doc
 #### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, near future, probably Wordpress) Main webpage, project overview, etc.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/91659fb7-e01c-4c39-80e7-cb5707f0b96c)
 
+24.0304 17:00 This doesnt look like much, but its the barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. I will route this soon to ziptieai.org and then use a full theme.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f24741fb-aca1-44d1-8a76-9738a67310df)
+
+
+
+
 #### 2 [This wiki](Wiki-organization) 
 Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
 #### 2b [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
