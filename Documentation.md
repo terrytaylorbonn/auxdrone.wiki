@@ -1,3 +1,5 @@
+*Note: Right now I am getting re-acquainted with the latest versions of tools I have used before (and a few new ones). Its a good idea before any project to set up such demos to see what works best.*
+
 The following describes the documentation I am creating (many are draft test docs/websites). 
   - **A. Main content**. This project focuses on very accurate and complete docs that are stored in a googledrive. The wiki provides the big picture overview, and a website will probably be the pretty face of the project.
   - **B. Code/API docs** (just skeleton docs for now). I am exploring some old and new tools (ReadTheDocs, MkDocs, Gitbook, etc). 
