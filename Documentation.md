@@ -9,7 +9,7 @@ The following describes the documentation I am creating (many are draft test doc
 
 
 ### A. Main content 
-#### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, near future, probably Wordpress) Main webpage, project overview, etc.
+#### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, will be Jekyll based (Wordpress required $100/year subscription to reroute URL to them)) Main webpage, project overview, etc.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/91659fb7-e01c-4c39-80e7-cb5707f0b96c)
 
 24.0304 17:00 This doesnt look like much, but its the barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. I will route this soon to ziptieai.org and then use a full theme.
