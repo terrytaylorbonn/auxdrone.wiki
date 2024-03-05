@@ -15,6 +15,8 @@ The following describes the documentation I am creating (many are draft test doc
 
 24.0305 11:00 This doesnt look like much, but its the barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. 
 
+11:45 Url works on Ubuntu chrome/firefox, on my phones, but still not on win11 (Github's DNS check says all ok.. maybe just need time?)
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7186348f-fa97-4a23-9d57-8ff331ba45ca)
 
 
