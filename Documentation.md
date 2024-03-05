@@ -53,7 +53,7 @@ https://squidfunk.github.io/mkdocs-material/getting-started/
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09275067-e62b-49d8-805a-0fed0efb4299)
 
 
-#### 6 [Demo API documentation (temporarily disabled)](sss)
+#### 6 [Demo API documentation (future)](sss)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c07e4f3a-884b-4498-b67d-676aaccdf190)
 
 
