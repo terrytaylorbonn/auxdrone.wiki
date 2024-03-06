@@ -48,7 +48,6 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 https://squidfunk.github.io/mkdocs-material/getting-started/
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ead8ee58-a529-435e-830a-8a03a076ba09)
 
 #### Docusaurus (tried to run on terrytaylorbiz github 24.0304 ... some unresolved problem... this is just localhost)
 
