@@ -1,4 +1,4 @@
-*24.0306 HITL worked on my new Pixhawk 6C !! See [Project demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Demos).*
+*HITL sim works on new Pixhawk 6c. See [modalAI_script_v05_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).*
 
 This is the Git wiki for the zip tie AI drone project. 
 
