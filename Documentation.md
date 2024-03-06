@@ -16,8 +16,7 @@ The following describes the documentation I am creating (many are draft test doc
 
 #### 1a [ziptieai.com](https://ziptieai.com). Just a simple index.html for now.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55dfdfc7-e93a-403e-b20e-e0875e008c7c)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/91c51c77-d401-4e1e-ba6f-c678a82b4aac)
 
 #### 1b [ziptieai.org](https://ziptieai.org). For now just a barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. 
 
