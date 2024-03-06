@@ -29,7 +29,9 @@
 - [AIHW3 Nvidia](AIHW3-Nvidia)
 
 **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**
-- [HITL1 Matlab](HITL1-Matlab)
+- [HITL1 PX4](HITL1-PX4)
+- [HITL2 Ardupilot](HITL2-Ardupilot)
+- [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
 - [FRP1 Holybro X500](FRP1-Holybro-X500)
