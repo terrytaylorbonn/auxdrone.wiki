@@ -1,6 +1,6 @@
 This page describes the doc tools I am trying out. At the start of any project, I try to make demo doc sites before choosing the tools. They change quickly. Most of the documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only, so this site is good chance to make something public.  My notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
 
-### A. Main content 
+### 1. Main content 
 
 #### [This wiki](Wiki-organization) 
 Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
@@ -13,7 +13,7 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e41394d-e1c6-46f7-b35d-67d5f5e1b364)
 
-### B. ziptieai.com/org 
+### 2. ziptieai.com/org 
 
 #### [ziptieai.com](https://ziptieai.com). Just a simple index.html for now.
 
@@ -23,7 +23,7 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7186348f-fa97-4a23-9d57-8ff331ba45ca)
 
-### C. Gitbook
+### 3. Gitbook
 
 #### [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8fbb4bb-99ea-4868-b876-636227464f7b)
@@ -31,38 +31,33 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 #### [Demo API documentation](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c07e4f3a-884b-4498-b67d-676aaccdf190)
 
+### 4. Code/API docs (just skeleton docs for now)
 
-
-
-### xxxxxxx. Code/API docs (just skeleton docs for now)
-
-#### 4 [docs.ziptieai.com](https://docs.ziptieai.com) (ReadTheDocs/Sphinx) is available (just a few pages of this wiki are there)
+#### [docs.ziptieai.com](https://docs.ziptieai.com) (ReadTheDocs/Sphinx) is available (just a few pages of this wiki are there)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e56486ee-0970-495b-9d7c-9ad985fa8ae9)
 
-#### 5 [Mkdocs example githubpages](https://terrytaylorbonn.github.io/mkdocs-material-youtube-tutorial/) (xxx)
+#### [Mkdocs example githubpages](https://terrytaylorbonn.github.io/mkdocs-material-youtube-tutorial/) (xxx)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c9a40c5f-9f35-45ac-97d9-4f908d65eb02)
 
 https://squidfunk.github.io/mkdocs-material/getting-started/
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ead8ee58-a529-435e-830a-8a03a076ba09)
 
-#### 5b Docusaurus (tried to run on terrytaylorbiz github 24.0304 ... some unresolved problem... this is just localhost)
+#### Docusaurus (tried to run on terrytaylorbiz github 24.0304 ... some unresolved problem... this is just localhost)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09275067-e62b-49d8-805a-0fed0efb4299)
 
 
+### 5. Code/API sources (Git, Postman and Swagger) 
 
-
-### C. Code/API sources (Git, Postman and Swagger) 
-
-#### 7 [Git](https://github.com/terrytaylorbonn/ai) (future: Add Persson)
+#### [Git](https://github.com/terrytaylorbonn/ai) (future: Add Persson)
 Mostly AI examples. For now drone code code segments are short, nothing fancy, just put in the word docs.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8491f9c-e065-4374-9071-7538fb784925)
 
-#### 8 Postman (future)
+#### Postman (future)
 
-#### 9 Swagger (future)
+#### Swagger (future)
 
 https://github.com/squidfunk/mkdocs-material/discussions/3909
 
