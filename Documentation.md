@@ -14,6 +14,28 @@ The following describes the documentation I am creating (many are draft test doc
 
 ### A. Main content 
 
+
+#### 2 [This wiki](Wiki-organization) 
+Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
+
+#### 3 [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+Contains step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me.  The .docx files contain detailed instructions (details are everything for this project).
+- Steps are auto-numbered in docx's.  
+- Source of truth are the docx's. I use/update them constantly. Good search functions, pasting screenshots is easy, etc (better than Github). Youtube videos, like Git, get outdated. Too much trouble to redo, to update. 
+- Long terminal outputs in the docx are really helpful sometimes. Word has the great navigation pane, which you can use to "scroll" past a big text section.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e41394d-e1c6-46f7-b35d-67d5f5e1b364)
+
+
+
+
+
+### xxxxxxxxxxxxxx
+
+
+
+
+
 #### 1a [ziptieai.com](https://ziptieai.com). Just a simple index.html for now.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/91c51c77-d401-4e1e-ba6f-c678a82b4aac)
@@ -23,18 +45,8 @@ The following describes the documentation I am creating (many are draft test doc
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7186348f-fa97-4a23-9d57-8ff331ba45ca)
 
 
-#### 2 [This wiki](Wiki-organization) 
-Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
 #### 2b [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8fbb4bb-99ea-4868-b876-636227464f7b)
-
-#### 3 [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
-Contains step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me.  The .docx files contain detailed instructions (details are everything for this project).
-- Steps are auto-numbered in docx's.  
-- Source of truth are the docx's. I use/update them constantly. Good search functions, pasting screenshots is easy, etc (better than Github). Youtube videos, like Git, get outdated. Too much trouble to redo, to update. 
-- Long terminal outputs in the docx are really helpful sometimes. Word has the great navigation pane, which you can use to "scroll" past a big text section.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e41394d-e1c6-46f7-b35d-67d5f5e1b364)
 
 
 ### B. Code/API docs (just skeleton docs for now)
