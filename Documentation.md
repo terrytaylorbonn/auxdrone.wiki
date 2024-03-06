@@ -4,7 +4,7 @@ Content:
   1. Main docs
   1. ziptieai.com/org 
   1. Gitbook
-  1. Code/API docs (just skeleton docs for now)
+  1. Code/API docs
   1. Code/API sources (Git, Postman and Swagger) 
 
 ### 1. Main docs
