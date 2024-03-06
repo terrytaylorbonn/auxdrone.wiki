@@ -44,9 +44,10 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e56486ee-0970-495b-9d7c-9ad985fa8ae9)
 
 #### [Mkdocs example githubpages](https://terrytaylorbonn.github.io/mkdocs-material-youtube-tutorial/) (xxx)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c9a40c5f-9f35-45ac-97d9-4f908d65eb02)
 
-https://squidfunk.github.io/mkdocs-material/getting-started/
+*(see https://squidfunk.github.io/mkdocs-material/getting-started/)*
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c9a40c5f-9f35-45ac-97d9-4f908d65eb02)
 
 
 #### Docusaurus (tried to run on terrytaylorbiz github 24.0304 ... some unresolved problem... this is just localhost)
