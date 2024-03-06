@@ -66,6 +66,9 @@ Mostly AI examples. For now drone code code segments are short, nothing fancy, j
 
 #### Swagger (future)
 
+
+### notes ===============================
+
 https://github.com/squidfunk/mkdocs-material/discussions/3909
 
 https://github.com/blueswen/mkdocs-swagger-ui-tag
