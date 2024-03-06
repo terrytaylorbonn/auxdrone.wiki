@@ -1,24 +1,16 @@
 This page describes the doc tools I am trying out. At the start of any project, I try to make demo doc sites before choosing the tools. They change quickly. Most of the documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only, so this site is good chance to make something public. 
 
-I have 2 domains that I am using for testing:
-  - ziptieai.com
-  - ziptieai.org
-All of my test notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
+My notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
 
 The following describes the documentation I am creating (many are draft test docs/websites). 
-  - **A. Main content**. This project focuses on very accurate and complete docs that are stored in a googledrive. The wiki provides the big picture overview, and a website will probably be the pretty face of the project.
-  - **B. Code/API docs** (just skeleton docs for now). I am exploring some old and new tools (ReadTheDocs, MkDocs, Gitbook, etc). 
-  - **C. Code/API sources** (Git, Postman and Swagger). For now the Git is primarily example AI code. Postman and Swagger I will setup later.
-
-
+- xxx
 
 ### A. Main content 
 
-
-#### 2 [This wiki](Wiki-organization) 
+#### [This wiki](Wiki-organization) 
 Provides a very organized big-picture conceptual intro to AI drones (something that I have not seen elsewhere). I have probably made some mistakes, but with time I will get everything right.
 
-#### 3 [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+#### [Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 Contains step-by-step detailed [documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation). I am working alone without (human) assistance (AI like google search, StackOverflow, and Youtube make working alone possible), so accurate, useful documentation is a critical part of this project for me.  The .docx files contain detailed instructions (details are everything for this project).
 - Steps are auto-numbered in docx's.  
 - Source of truth are the docx's. I use/update them constantly. Good search functions, pasting screenshots is easy, etc (better than Github). Youtube videos, like Git, get outdated. Too much trouble to redo, to update. 
@@ -26,23 +18,17 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e41394d-e1c6-46f7-b35d-67d5f5e1b364)
 
+### B. ziptieai.com/org 
 
-
-
-
-### xxxxxxxxxxxxxx
-
-
-
-
-
-#### 1a [ziptieai.com](https://ziptieai.com). Just a simple index.html for now.
+#### [ziptieai.com](https://ziptieai.com). Just a simple index.html for now.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/91c51c77-d401-4e1e-ba6f-c678a82b4aac)
 
-#### 1b [ziptieai.org](https://ziptieai.org). For now just a barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. 
+#### [ziptieai.org](https://ziptieai.org). For now just a barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7186348f-fa97-4a23-9d57-8ff331ba45ca)
+
+### C. xxxxxxxxxxxxxxxx
 
 
 #### 2b [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
