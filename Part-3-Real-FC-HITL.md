@@ -4,6 +4,10 @@ This section describes HITL (hardware in the loop; a real FC) simulation.
 - [HITL2 Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL2-Ardupilot)
 - [HITL3 Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL3-Matlab)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fdadcb67-b657-440b-998d-6d518b98aef8)
+
+
+
 ### NOTES ===========================================================
 
 #### https://www.youtube.com/results?search_query=PX4+hitl
