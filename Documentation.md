@@ -1,7 +1,5 @@
 This page describes the doc tools I am trying out. At the start of any project, I try to make demo doc sites before choosing the tools. They change quickly. Most of the documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only, so this site is good chance to make something public. 
 
-*Since this is my personal project, I can publish everything* (the documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only). My focus is always on technical accuracy and usability. I prefer tools that are simple to use and simply work. In every project I spend a bit of time exploring any new tools, creating demo sites for review and to spark discussions, etc. 
-
 I have 2 domains that I am using for testing:
   - ziptieai.com
   - ziptieai.org
