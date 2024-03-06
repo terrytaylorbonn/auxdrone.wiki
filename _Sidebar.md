@@ -29,7 +29,7 @@
 - [AIHW3 Nvidia](AIHW3-Nvidia)
 
 **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**
-- [HITL1 PX4](HITL1-PX4)
+- [HITL1 PX4](HITL1-PX4) 24.0306
 - [HITL2 Ardupilot](HITL2-Ardupilot)
 - [HITL3 Matlab](HITL3-Matlab)
 
