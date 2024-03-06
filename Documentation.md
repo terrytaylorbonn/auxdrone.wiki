@@ -17,7 +17,7 @@ The following describes the documentation I am creating (many are draft test doc
 
 ### A. Main content 
 
-#### 1a [www.ziptieai.com](https://www.ziptieai.com).
+#### 1a [www.ziptieai.com](https://ziptieai.com).
 
 
 
