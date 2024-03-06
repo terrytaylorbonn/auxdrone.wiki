@@ -1,4 +1,4 @@
-*24.0306 HITL sim works on my new Pixhawk 6c! See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4).*
+*24.0306 HITL sim works on my new Pixhawk 6c! See [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).*
 
 This is the Git wiki for the zip tie AI drone project. 
 
