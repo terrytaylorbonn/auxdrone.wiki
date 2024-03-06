@@ -19,7 +19,7 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
 - [3 Real FC (HITL)](Part-3-Real-FC-HITL). ([Gdrive folder](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)) HITL (real Pixhawk (AP/PX4) with sim world / sensor inputs). 
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/30273726-9cb9-4ea7-9d2d-924267068f98)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df889313-948e-4f17-9ef6-15e7d998c507)
 
 - [4 (C) Flight ready platform](Part-4-Flight-ready-platform) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
