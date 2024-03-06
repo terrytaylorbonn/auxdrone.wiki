@@ -1,8 +1,10 @@
-This section describe total simulation for PX4 firmware (similiar to Ardupilot). I started working on PX4 on 24.0219.
+This section describes HITL (hardware in the loop; a real FC) simulation.
 
-- [HITL1 Matlab](HITL1-Matlab)
+- [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4)
+- [HITL2 Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL2-Ardupilot)
+- [HITL3 Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL3-Matlab)
 
-### add these ?? ===========================================================
+### NOTES ===========================================================
 
 #### https://www.youtube.com/results?search_query=PX4+hitl
 
