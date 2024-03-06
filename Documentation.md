@@ -23,14 +23,18 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7186348f-fa97-4a23-9d57-8ff331ba45ca)
 
-### C. xxxxxxxxxxxxxxxx
+### C. Gitbook
 
-
-#### 2b [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
+#### [Auxdrone Gitbook](https://auxdrone.gitbook.io/building-the-auxdrone/) (old version, basically mirror of wiki) 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c8fbb4bb-99ea-4868-b876-636227464f7b)
 
+#### [Demo API documentation](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c07e4f3a-884b-4498-b67d-676aaccdf190)
 
-### B. Code/API docs (just skeleton docs for now)
+
+
+
+### xxxxxxx. Code/API docs (just skeleton docs for now)
 
 #### 4 [docs.ziptieai.com](https://docs.ziptieai.com) (ReadTheDocs/Sphinx) is available (just a few pages of this wiki are there)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e56486ee-0970-495b-9d7c-9ad985fa8ae9)
@@ -47,8 +51,6 @@ https://squidfunk.github.io/mkdocs-material/getting-started/
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09275067-e62b-49d8-805a-0fed0efb4299)
 
 
-#### 6 [Demo API documentation](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c07e4f3a-884b-4498-b67d-676aaccdf190)
 
 
 ### C. Code/API sources (Git, Postman and Swagger) 
