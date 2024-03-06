@@ -6,7 +6,7 @@ I chose the name "Zip tie AI" for the following reasons:
 
 *Below (left) a ziptie drone and (right) AI object recognition.*
 
- ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d3d88ae9-0c8b-4dde-9189-d3a3b0ae805d) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d80953-1269-4323-a92a-ca0c182f19e0)
+ ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d3d88ae9-0c8b-4dde-9189-d3a3b0ae805d) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/88673061-7217-4c55-8f94-13de23110606)
 
 
 
