@@ -1,9 +1,4 @@
-This page describes the doc tools I am trying out. At the start of any project, I try to make demo doc sites before choosing the tools. They change quickly. Most of the documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only, so this site is good chance to make something public. 
-
-My notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
-
-The following describes the documentation I am creating (many are draft test docs/websites). 
-- xxx
+This page describes the doc tools I am trying out. At the start of any project, I try to make demo doc sites before choosing the tools. They change quickly. Most of the documentation for projects I have worked on the past 8 years have all been confidential and/or for internal use only, so this site is good chance to make something public.  My notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
 
 ### A. Main content 
 
