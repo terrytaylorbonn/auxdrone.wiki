@@ -1,7 +1,7 @@
 **[Home](Home)**
 
 - [The project](Zip-tie-AI-drone-project)
-- [Project documentation](Documentation) 24.0305
+- [Project documentation](Documentation) 24.0306
 - [Project demos](Demos)
 - [Wiki organization](Wiki-organization)
 
