@@ -1,5 +1,7 @@
 The following are a few demos/samples for of some of the things I got running. 
 
+7 **HITL sim on new Pixhawk 6c.** See [modalAI_script_v05_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
+   
 6 **[X2 Total sim PX4 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV)** 24.0222. My test on Windows (the Microsoft sim on right only works in windows; half of the examples are Win11, other half Ubuntu 20.04). Various bugs, a bit chaotic.
    
 5 **[X1 Core simulation](Total-sim-PX4-core) (24.0219).** PX4 is impressive. I was able to get the basics (simulation, flight waypoints) up and running within a day. When I started exploring drones, all that I read said that Ardupilot was easier to use than PX4. Wrong. Granted, I learned a lot of basics during the 2 months I spent with Ardupilot, but my initial impression is that PX4 is much better of a choice. I still need to work with PX4 more.
