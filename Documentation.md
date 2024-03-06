@@ -3,9 +3,9 @@ This page describes the doc tools I am trying out. At the start of any project, 
 TOC
   1. Main content 
   1. ziptieai.com/org 
-  - 3. Gitbook
-  - 4. Code/API docs (just skeleton docs for now)
-  - 5. Code/API sources (Git, Postman and Swagger) 
+  1. Gitbook
+  1. Code/API docs (just skeleton docs for now)
+  1. Code/API sources (Git, Postman and Swagger) 
 
 ### 1. Main content 
 
