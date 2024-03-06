@@ -1,4 +1,8 @@
-*Note: Right now I am getting re-acquainted with the latest versions of tools I have used before (and a few new ones). Its a good idea before any project to set up such demos to see what works best.*
+I have 2 domains:
+  - ziptieai.com
+  - ziptieai.org
+
+
 
 All my notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
 
