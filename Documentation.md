@@ -16,11 +16,12 @@ The following describes the documentation I am creating (many are draft test doc
 
 
 ### A. Main content 
-#### 1 [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, will be Jekyll based (Wordpress required $100/year subscription to reroute URL to them)) Main webpage, project overview, etc.
 
-24.0305 11:00 This doesnt look like much, but its the barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. 
+#### 1a [www.ziptieai.com](https://www.ziptieai.com).
 
-11:45 Url works on Ubuntu chrome/firefox, on my phones, but still not on win11 (Github's DNS check says all ok.. maybe just need time?)
+
+
+#### 1b [www.ziptieai.org](https://www.ziptieai.org) (domain reserved, will be Jekyll based (Wordpress required $100/year subscription to reroute URL to them)) Main webpage, project overview, etc. For now just a barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7186348f-fa97-4a23-9d57-8ff331ba45ca)
 
