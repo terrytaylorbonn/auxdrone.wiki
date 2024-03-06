@@ -1,3 +1,5 @@
+*24.0306 HITL worked on my new Pixhawk 6C !! See [Project demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Demos).*
+
 This is the Git wiki for the zip tie AI drone project. 
 
 - [The project](Zip-tie-AI-drone-project)
