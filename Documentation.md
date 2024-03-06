@@ -1,10 +1,10 @@
-I have 2 domains:
+This page describes the doc tools I am trying out. At the start of any project, I try to make demo doc sites before choosing the tools. They change quickly.
+
+I have 2 domains that I am using for testing:
   - ziptieai.com
   - ziptieai.org
 
-
-
-All my notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
+All of my test notes are in **rtd_v07_24.0305.docx** in [Gdrive](https://drive.google.com/drive/folders/1h17xHDkGVeH9TF8YxUkBFIxQkJAkO1Dv).
 
 The following describes the documentation I am creating (many are draft test docs/websites). 
   - **A. Main content**. This project focuses on very accurate and complete docs that are stored in a googledrive. The wiki provides the big picture overview, and a website will probably be the pretty face of the project.
