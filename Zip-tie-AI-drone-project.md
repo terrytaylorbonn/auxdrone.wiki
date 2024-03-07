@@ -4,7 +4,7 @@ I never did find any site that explained clearly the entire pixhawk/px4/ardupilo
 
 I chose the name "Zip tie AI" for the following reasons:
   - Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
-  - AI is key. Lost connection to operator? Carry on without him. Want to swarm the target? No problem, send an intelligent group of drones to do the job. Etc.
+  - AI is the key, the real eventual focus. Lost connection to the operator? Carry on without him. Want to swarm the target? No problem, send an intelligent group of drones to do the job. Etc.
 
 *Below (left) a ziptie drone and (right) AI object recognition.*
 
