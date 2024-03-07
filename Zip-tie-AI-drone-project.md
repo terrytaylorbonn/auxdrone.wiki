@@ -1,4 +1,4 @@
-You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development of AI or drones. I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use) and stackoverflow. I took a lot of good notes along the way. 
+You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development of AI or drones. I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use), Youtube and StackOverflow. I took a lot of good notes along the way. 
 
 I never did find any site that explained clearly the entire pixhawk/px4/ardupilot ecosystem and concepts. So in early 2024 I decided to create from my (extensive) notes what is basically a "Getting Started with AI drones". Detailed step-by-step instructions ([Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs) with a clear conceptual frameworks (this wiki). BOTH ARE WORKS IN PROGRESS. Right now most of the focus is on drones, but the long-term focus will be on AI.
 
