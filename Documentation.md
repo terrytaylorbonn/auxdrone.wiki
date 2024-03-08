@@ -24,9 +24,9 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 ### 2. ziptieai.com/org 
 
-#### [ziptieai.com](https://ziptieai.com). Just a simple index.html for now.
+#### [ziptieai.com](https://ziptieai.com). Just a simple blog for now.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/91c51c77-d401-4e1e-ba6f-c678a82b4aac)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d7e8ca3a-3496-4096-b566-4125c3c744ac)
 
 #### [ziptieai.org](https://ziptieai.org). For now just a barebones Jekyll setup (chapters 1 and 10 only from https://jekyllrb.com/docs/step-by-step/01-setup/) with Ruby on Windows. 
 
