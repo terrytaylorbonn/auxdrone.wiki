@@ -1,6 +1,5 @@
-*24.0308 New website (just a blog for now) is up! See [ZiptieAI.com](https://ziptieai.com).*
-
-*24.0306 HITL sim works on my new Pixhawk 6c! See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4).*
+- *24.0308 New website (just a blog for now) is up! See [ZiptieAI.com](https://ziptieai.com).*
+- *24.0306 HITL sim works on my new Pixhawk 6c! See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4).*
 
 This is the Git wiki for the zip tie AI drone project. 
 
