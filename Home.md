@@ -9,8 +9,7 @@ This is the Git wiki for the zip tie AI drone project.
 
 Below (left) from "The Economist" magazine and (right) from [Youtube](https://www.youtube.com/watch?v=XU1iy5P3rwA&t=76s). Now if you just add a bit of AI....
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/65efab06-9a3a-45d8-8a03-a05097af9f4a) 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3a7ba4ef-8525-468b-8956-277762becf7d)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/65efab06-9a3a-45d8-8a03-a05097af9f4a) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c6cfae2-9b8e-49cc-9e4d-777494f8c003)
 
 
 
