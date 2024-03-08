@@ -24,7 +24,7 @@ Contains step-by-step detailed [documentation](https://github.com/terrytaylorbon
 
 ### 2. ziptieai.com/org 
 
-#### [ziptieai.com](https://ziptieai.com). Just a simple blog for now.
+#### [ziptieai.com](https://ziptieai.com). Just a simple blog for now. Uses a modified Jekyll theme hosted on Github pages.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5c767023-acc7-4cb0-a240-37eb83ac1443)
 
