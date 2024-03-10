@@ -3,6 +3,7 @@
 
 This Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) shows how to do partial simulation (partial real) using a real camera and CC:
 
+- [AI Core](AI-Core). This section includes mainly the hands-on demos I did when I first started out studying AI.
 - [AIHW1 Ubuntu](AIHW1-Ubuntu)
 - [AIHW2 PI4](AIHW2-PI4)
 - [AIHW3 Nvidia](AIHW3-Nvidia)
