@@ -8,6 +8,5 @@ I never did find any site that explained clearly the entire Pixhawk/PX4/Ardupilo
 
 *A simulated drone with a simulated camera in a simulated world.*
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfea9b73-1fa9-4772-a16b-6a7096953d9f)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8b8a1b27-b9c2-404f-abeb-da166d3d9d03)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/05190550-6572-468f-96de-1b2ad15de92e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8f834167-be42-4ad7-8a3c-393243b1b6a9)
 
