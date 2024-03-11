@@ -1,4 +1,4 @@
-This project first started to take form in late 2023. I spent a couple of months [researching AI](AI-research) by doing examples.  
+This project first started to take form in late 2023 when I spent a couple of months [researching AI](AI-research) by doing examples.  
 
 While visiting Kyiv in November I started to take an interest in drones, especially intelligent drones.  I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use), Youtube and StackOverflow. I took a lot of good notes along the way.
 
