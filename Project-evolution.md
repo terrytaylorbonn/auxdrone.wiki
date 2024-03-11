@@ -5,3 +5,9 @@ I never did find any site that explained clearly the entire Pixhawk/PX4/Ardupilo
 - **[This wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)**. A conceptual overview.  
 - **[Documentation website (WIP)](https://docs.ziptieai.com/)**. This might become a mini version of the PX4.io/Ardupilot.org websites. 
 - **[Blog (WIP)](https://ziptieai.com/)**.
+
+*A simulated drone with a simulated camera in a simulated world.*
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfea9b73-1fa9-4772-a16b-6a7096953d9f)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8b8a1b27-b9c2-404f-abeb-da166d3d9d03)
+
+
