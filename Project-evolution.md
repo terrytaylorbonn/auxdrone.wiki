@@ -1,6 +1,6 @@
 This project first started to take form in late 2023 when I spent a couple of months [researching AI](AI-research) by doing examples.  
 
-While visiting Kyiv in November I started to take an interest in drones, especially intelligent drones.  I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use), Youtube and StackOverflow. I took a lot of good notes along the way.
+Then, while visiting Kyiv in November, I started to take an interest in drones, especially intelligent drones.  I got started with no assistance (it was not easy) thanks to a few good tutorials (that were not easy to use), Youtube and StackOverflow. I took a lot of good notes along the way.
 
 I never did find any site that explained clearly the entire Pixhawk/PX4/Ardupilot ecosystem and concepts. So in early 2024 I decided to create from my (extensive) notes what is basically a "Getting Started with AI drones" that consists of the following:
 - **[Gdrive documents](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. The core step-by-step documents that provide the hard info required to get started without hitting the wall (many configurations are quite complicated and difficult to debug if you are missing any critical info). These are draft docs that focus on **technical accuracy**. 
