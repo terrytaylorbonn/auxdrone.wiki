@@ -11,16 +11,3 @@
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a1f3acf-685b-46fe-831e-d78aec2f2a29)
 
-### Ziptie drones
-
-*(this wiki will eventually be published to ziptieai.com)*
-
-This wiki focuses on "ziptie" drones because
-- This is the tech level a beginner can easily use. 
-- You can get hands-on experience with various components. 
-- Its a real world requirement. Ukrainiani soldiers use a lot of "zip tie" FPV drones because they can be quickly modified on the front lines. 
-
-*The image below shows FPV (first person view) mission copter with zip ties (fast, flexible, mission orientied).*
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2dc60d25-b8bb-4af7-9637-d2960caf15ed)
-
