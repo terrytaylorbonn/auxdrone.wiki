@@ -1,11 +1,16 @@
+In this part 3 ([Gdrive folder](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)) a real Pixhawk (AP/PX4) (below right in red) is used (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are all simulated). 
+
+   
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
+
+
 This section describes HITL (hardware in the loop; a real FC) simulation.
 
 - [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4)
 - [HITL2 Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL2-Ardupilot)
 - [HITL3 Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL3-Matlab)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fdadcb67-b657-440b-998d-6d518b98aef8)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/17f8932c-f6dd-45cf-9f9d-b00fd4723de6)
 
 
 ### NOTES ===========================================================
