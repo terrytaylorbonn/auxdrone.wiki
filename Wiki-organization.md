@@ -9,7 +9,7 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
 - [1 (A) Total simulation](Part-1-Total-simulation) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. 
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/205e3bd7-c1d7-436b-a29f-e5703b35203e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cb4f3bd5-a8c7-4a04-8a96-5791931f4f12) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9bd9350d-f1d3-4416-8c47-fd778a0d70fb)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/205e3bd7-c1d7-436b-a29f-e5703b35203e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/379ed1b0-1cb0-49e6-be0f-be9686606628)
 
 
 
