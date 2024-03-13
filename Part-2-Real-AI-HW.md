@@ -1,6 +1,4 @@
-I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use a modified version of 18.04).
-
-My main concern at this time (24.0312) is to have just some kind of object recognition AI running on the PI4/Nano so that I can test it on 
+I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use a modified version of 18.04). My main concern at this time (24.0312) is to have just some kind of object recognition AI running on the PI4/Nano so that I can test it on 
 - [HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL). 
 - [Flight ready platform](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Flight-ready-platform)
 
