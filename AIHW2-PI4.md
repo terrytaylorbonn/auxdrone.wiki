@@ -8,8 +8,13 @@ The following are my main testing notes ([Gdrive folder](https://drive.google.co
   - TF lite (0121)
   - Face mesh mediapipe (0121b)
  
+<br/>
+<br/>
+<br/>
+<br/>
 
-### Add content =====================================
+
+### NOTES =====================================
 
 #### 2016.07 (!!) Connecting Raspberry Pi w/ Pixhawk and Communicating via MAVLink Protocol // Dennis Baldwin
 https://www.youtube.com/watch?v=DGAB34fJQFc
