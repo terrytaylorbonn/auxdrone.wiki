@@ -20,7 +20,7 @@ I started this project in November 2023. I had no previous drone or AI experienc
 
   - This wiki
   - All (draft) technical documents are on my ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
-  - [Doc website (WIP)](https://docs.ziptieai.com/), 
+  - [Doc website (WIP)](https://docs.ziptieai.com/)
   - [Blog (WIP)](https://ziptieai.com/)
 
 
@@ -40,7 +40,7 @@ This was how I successfully completed those assignments:
 
 ### I am looking for a job
 
-This AI drone project and wiki are primarily a way to improve my tech skills and demonstrate my documentation skills. **I am actively looking for a job (contract or full-time).** 
+**I am actively looking for a job (contract or full-time).** 
 
 
 terrytaylorbonn@gmail.com
