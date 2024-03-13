@@ -1,11 +1,14 @@
+The following are my main testing notes:
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/63c31742-05fa-4cab-b033-a4faf602199a)
 
+- **2_B2_2b_ai-pi4-raspbian_v21_24.0121.docx**. Describes tests with
+  - Haarcascades (0119)
+  - TF lite (0121)
+  - Face mesh mediapipe (0121b)
+  - 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dab9fd15-680e-4560-ad2d-3575522a4c89)
-
-
-### add these....
+### Add content =====================================
 
 #### 2016.07 (!!) Connecting Raspberry Pi w/ Pixhawk and Communicating via MAVLink Protocol // Dennis Baldwin
 https://www.youtube.com/watch?v=DGAB34fJQFc
