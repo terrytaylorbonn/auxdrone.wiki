@@ -22,4 +22,4 @@ The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/dr
 
 The last section covers:
 
-- [AI research](AI-research). This section includes mainly the hands-on demos I did when I first started out studying AI. My goal was to find any material that showed me how to get working demos.
+- [AI research](AI-research). This section includes mainly the hands-on demos I did when I first started out studying AI. 
