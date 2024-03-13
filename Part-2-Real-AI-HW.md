@@ -4,8 +4,13 @@
 The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how to do partial simulation (partial real) using a real camera and CC:
 
 - [AIHW1 Ubuntu](AIHW1-Ubuntu)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ed63dd9f-33aa-426f-a916-555be88cba0f)
 - [AIHW2 PI4](AIHW2-PI4)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5eeba85e-9e5d-415d-ab90-8e28d49ecbca)
 - [AIHW3 Nvidia](AIHW3-Nvidia)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0073f2d-cf60-4f04-83f4-5534c6a27913)
+
+
 
 The last section covers:
 
