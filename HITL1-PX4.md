@@ -6,3 +6,34 @@
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2e46a82c-61a5-4f26-932f-711eceb3a54e)
+
+<br/>
+<br/>
+
+#### PX4 =====================================
+
+**https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html**
+
+https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html
+
+https://docs.px4.io/main/en/airframes/airframe_reference.html
+
+#### Ardupilot =====================================
+
+https://ardupilot.org/copter/docs/advanced-pixhawk-quadcopter-wiring-chart.html
+
+#### Holybro =====================================
+
+https://holybro.com/products/pixhawk-6c
+
+https://docs.holybro.com/autopilot/pixhawk-6c
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0328323-340a-43de-a215-258780f667a4)
+
+**https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram**
+
+https://docs.holybro.com/autopilot/pixhawk-6c/download (Pixhawk 6C CAD 3D File)
+
+--------------------------------------------
+
+https://www.reddit.com/r/diydrones/comments/11e11um/how_do_i_connect_the_receiver_airspeed_sensor_and/
