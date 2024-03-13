@@ -5,7 +5,7 @@ In part 4 ([Gdrive](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ2
 
 
 
-This section will show how to build, config, and test fly platforms. ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) will contain docs for each mission copter configuration built/tested (right now only planning one, with X500, etc.)
+Component source, building, configuration, and test flight are described for the following platforms (WIP):
 
 - [FRP1 Holybro X500](FRP1-Holybro-X500)
 
