@@ -6,7 +6,7 @@ The following are my main testing notes:
   - Haarcascades (0119)
   - TF lite (0121)
   - Face mesh mediapipe (0121b)
-  - 
+ 
 
 ### Add content =====================================
 
