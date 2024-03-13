@@ -3,11 +3,8 @@ The following are my main testing notes ([Gdrive folder](https://drive.google.co
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/89497197-40b1-4d5b-a229-766e4e127ad2)
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d3eda0f6-1a70-428e-a194-c03c32c80acf)
 
-
-
-### Add these..............
+### Add these =============================================
 
 #### 2022.02 PX4 VIO Setup with Jetson Nano and Intel T265 - Auterion VIO Fork [Dennis Baldwin](https://www.youtube.com/@dennisbaldwin)
 
