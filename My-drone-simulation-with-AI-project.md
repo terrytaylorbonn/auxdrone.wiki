@@ -18,8 +18,11 @@ I started this project in November 2023. I had no previous drone or AI experienc
 
 ### Documentation
 
+  - This wiki
   - All (draft) technical documents are on my ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
-  - In the future I will publish the content to a custom website URL (using something like [readme](https://readme.com/) or [Read the Docs](https://about.readthedocs.com/)).
+  - [Doc website (WIP)](https://docs.ziptieai.com/), 
+  - [Blog (WIP)](https://ziptieai.com/)
+
 
 ### My previous technical writing assignments
 
