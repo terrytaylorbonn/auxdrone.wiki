@@ -25,7 +25,7 @@ For now, the Ardupilot part follows a [video series put together by Eric from In
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b74d59e-0916-4d7f-82c7-e5a98e572014)
 
-
+<br/><br/>
 
 ### add these ?? =======================================
 
