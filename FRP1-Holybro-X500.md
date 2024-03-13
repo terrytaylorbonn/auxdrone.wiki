@@ -15,4 +15,8 @@ The drone will have either PI4 (left) or Nano dev kit board (right) mounted some
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a5d6667-b910-4363-8387-fe128dbba6a3)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/44d84564-bd0f-4ab3-80eb-fcd8d8b218e7)
 
+#### Wiring diagrams
+
+
+
 
