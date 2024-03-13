@@ -8,9 +8,8 @@ This section describes HITL (hardware in the loop; a real FC) simulation.
 
 - [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4)
 - [HITL2 Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL2-Ardupilot)
-- [HITL3 Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL3-Matlab)
+- [HITL3 Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL3-Matlab). Matlab is used to simulate the world (sensor inputs, flight dynamics, etc). 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/17f8932c-f6dd-45cf-9f9d-b00fd4723de6)
 
 
 ### NOTES ===========================================================
