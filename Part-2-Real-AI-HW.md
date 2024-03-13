@@ -1,4 +1,4 @@
-In this part B [(Gdrive)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) a real companion computer (PI4/Nano) is used (all other components and the world are simulated). 
+In this part B [(Gdrive)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) a real CC (companion computer, PI4/Nano) is used (all other components and the world are simulated). 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7b8865c-92ee-4ae4-8be0-63aa5f9a60db) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
@@ -6,10 +6,10 @@ In this part B [(Gdrive)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi
 
 The goals for the tests in this section include
 
-- (1) Fly sim FC,
-- (2) stand in front of the camera,
-- (3) the CC recognizes that I am human OR recognizes a guesture and
-- (4) in response sends a MAVlink flight command to the sim FC (in this example to land, which the sim FC did).
+- (1) Fly sim copter (with sim FC),
+- (2) stand in front of the (real) camera,
+- (3) the (real) CC recognizes that I am human OR recognizes a guesture and
+- (4) in response the (real) CC sends a MAVlink flight command to the sim FC (in this example to land the copter).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2025baa1-741f-4299-a0f3-5994403f855b)
 
