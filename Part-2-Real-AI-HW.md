@@ -4,7 +4,12 @@ I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/250c3b3e-d626-4092-b559-a59d193f5139)
 
-The goal is in response to AI output, the **real CC** Pymavlink Python program sends **flight control commands** (Mavlink) to the **sim FC**. The sim FC/copter response will be very similar to that of a real FC/copter (the objective is to test the Python program).  
+The goals for the tests in this section include
+
+(1) Fly sim FC,
+(2) stand in front of the camera,
+(3) the CC recognizes that I am human OR recognizes a guesture and
+(4) in response sends a MAVlink flight command to the sim FC (in this example to land, which the sim FC did).
 
 The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
 
