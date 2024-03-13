@@ -1,3 +1,11 @@
+
+
+[2 (B) Real AI HW](Part-2-Real-AI-HW) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as above, but with (below right) a real companion computer + camera. 
+
+   
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7b8865c-92ee-4ae4-8be0-63aa5f9a60db) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
+
+
 The goals for the tests in this section include
 
 - (1) Fly sim FC,
