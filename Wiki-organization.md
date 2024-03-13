@@ -28,12 +28,3 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
-
-<br/><br/><br/><br/>
-
-### other image ===========================
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7d8ec13-2be8-4a01-8b40-ba49d6324e1b) 
-
-  
-
