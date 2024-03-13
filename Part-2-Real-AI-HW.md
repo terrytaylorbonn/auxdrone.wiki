@@ -12,7 +12,6 @@ I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use 
 - [Part 3 Real FC (HITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
 - [Part 4 (C) Flight ready platform](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Flight-ready-platform)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/250c3b3e-d626-4092-b559-a59d193f5139)
 
 The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
 
