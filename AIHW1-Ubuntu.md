@@ -6,6 +6,8 @@ The goal for the tests in this section is:
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e969858-3f7e-493d-8e7a-327b53e30b24)
 
+The following are my main testing notes:
+
 - **2_B1.2_ubuntu_haar_pymavlink_v27_24.0218.docx**. 24.0131-0202 (11MB). Haarcasades with Pymavlink used to control sim drone flight. **2_B1.1_ubuntu_haar_pymavlink_v26_24.0218.docx** has a lot more content (much of it junk) (26MB). 
 
 
