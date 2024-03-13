@@ -21,7 +21,7 @@ I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use 
 
 The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
 
-- **[AIHW1 Ubuntu](AIHW1-Ubuntu)**. Haarcascades and mediapipe gestures running on the Jetson Nano (documents 2_B1.1,2,3, 23.0122-0131).
+- **[AIHW1 Ubuntu](AIHW1-Ubuntu)**. Haarcascades and mediapipe gestures running on the Ubuntu (documents 2_B1.1,2,3, 23.0122-0131). I started using Ubuntu as the first test platform (instead of PI4/Nano) to avoid issues (such as camera drivers; PI4/Nano used their custom version of 18.04 Ubuntu).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1edaafa5-a92e-43aa-bc46-3fa0f2887957)
 
