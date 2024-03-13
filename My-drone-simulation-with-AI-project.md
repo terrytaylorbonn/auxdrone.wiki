@@ -1,5 +1,11 @@
 ("drone simulation with AI" = the drone is simulated, but the AI runs on actual PI4/Nano hardware with a real camera) 
 
+### I am actively looking for a job (contract or full-time)
+
+
+terrytaylorbonn@gmail.com
+
+
 ### This wiki
 
 This wiki (a work in progress) is a public example of my technical research and documentation skills (the deliverables of the documentation projects I have worked on for the past 9 years were not public). 
@@ -38,7 +44,3 @@ This was how I successfully completed those assignments:
 1. I focused on frequent udpated deliverables and long-term goals. 
 1. At the end of the assignment, I facilitated a smooth handover of all deliverables.
 
-### I am actively looking for a job (contract or full-time)
-
-
-terrytaylorbonn@gmail.com
