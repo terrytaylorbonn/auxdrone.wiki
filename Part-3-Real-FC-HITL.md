@@ -1,4 +1,4 @@
-In this part 3 ([Gdrive folder](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)) a real Pixhawk (AP/PX4) (below right in red) is used (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are all simulated). 
+In this part 3 ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)) a real Pixhawk (AP/PX4) (below right in red) is used (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are all simulated). 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
