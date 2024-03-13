@@ -38,9 +38,7 @@ This was how I successfully completed those assignments:
 1. I focused on frequent udpated deliverables and long-term goals. 
 1. At the end of the assignment, I facilitated a smooth handover of all deliverables.
 
-### I am looking for a job
-
-**I am actively looking for a job (contract or full-time).** 
+### I am actively looking for a job (contract or full-time).
 
 
 terrytaylorbonn@gmail.com
