@@ -1,8 +1,4 @@
-The goal for the tests in this section is:
-- (1) Fly sim FC, 
-- (2) stand in front of the camera, 
-- (3) the CC recognizes that I am human OR recognizes a guesture and 
-- (4) in response sends a MAVlink flight command to the sim FC (in this example to land, which the sim FC did). 
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4e969858-3f7e-493d-8e7a-327b53e30b24)
 
