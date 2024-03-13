@@ -1,3 +1,4 @@
+The following are my main testing notes ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)):
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/89497197-40b1-4d5b-a229-766e4e127ad2)
 
