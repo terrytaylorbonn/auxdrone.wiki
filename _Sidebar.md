@@ -25,9 +25,9 @@
 - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) 24.0225
 
 **[Part 2 (B) Real AI HW](Part-2-Real-AI-HW)** 24.0312
-- [AIHW1 Ubuntu](AIHW1-Ubuntu)
-- [AIHW2 PI4](AIHW2-PI4)
-- [AIHW3 Nvidia](AIHW3-Nvidia)
+- [AIHW1 Ubuntu](AIHW1-Ubuntu) 24.0312
+- [AIHW2 PI4](AIHW2-PI4) 24.0312
+- [AIHW3 Nvidia](AIHW3-Nvidia) 24.0312
 - [AI research](AI-research) 24.0310
 
 **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**
