@@ -1,3 +1,9 @@
+In part 4 ([Gdrive](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) a complete flight ready platform is used (no simulation).
+
+   
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
+
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cb2ec0d8-94cd-4174-a895-31a3fd2dc6a3)
 
 This section will show how to build, config, and test fly platforms. ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) will contain docs for each mission copter configuration built/tested (right now only planning one, with X500, etc.)
