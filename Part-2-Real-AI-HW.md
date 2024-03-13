@@ -1,16 +1,16 @@
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/250c3b3e-d626-4092-b559-a59d193f5139)
 
-The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how to do partial simulation (partial real) using a real camera and CC on the following:
+The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
 
-- **[AIHW1 Ubuntu](AIHW1-Ubuntu)**. 
+- **[AIHW1 Ubuntu](AIHW1-Ubuntu)**. Haarcascades and mediapipe gestures running on the Jetson Nano (documents 2_B1.1,2,3, 23.0122-0131).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1edaafa5-a92e-43aa-bc46-3fa0f2887957)
 
-- [AIHW2 PI4](AIHW2-PI4)
+- **[AIHW2 PI4](AIHW2-PI4)**. Haarcascades, TF-lite, and mediapipe face meshes (document 2_B2, 23.0119-0121). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5eeba85e-9e5d-415d-ab90-8e28d49ecbca)
 
-- [AIHW3 Nvidia](AIHW3-Nvidia). 
+- **[AIHW3 Nvidia](AIHW3-Nvidia)**. OpenCV, haarcascades (documents 2_B3_2a-1, 2_B3_3a, 23.0110-0118; 2_B3_2a describes Nvidia tutorials, which I had trouble getting setup).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0073f2d-cf60-4f04-83f4-5534c6a27913)
 
