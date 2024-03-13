@@ -6,10 +6,10 @@ I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use 
 
 The goals for the tests in this section include
 
-(1) Fly sim FC,
-(2) stand in front of the camera,
-(3) the CC recognizes that I am human OR recognizes a guesture and
-(4) in response sends a MAVlink flight command to the sim FC (in this example to land, which the sim FC did).
+- (1) Fly sim FC,
+- (2) stand in front of the camera,
+- (3) the CC recognizes that I am human OR recognizes a guesture and
+- (4) in response sends a MAVlink flight command to the sim FC (in this example to land, which the sim FC did).
 
 The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
 
