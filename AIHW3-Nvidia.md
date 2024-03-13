@@ -2,7 +2,14 @@ The following are my main testing notes ([Gdrive folder](https://drive.google.co
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/89497197-40b1-4d5b-a229-766e4e127ad2)
 
+2_B1.2_ubuntu_haar_pymavlink_v27_24.0218.docx. 24.0131-0202 (11MB). Haarcasades with Pymavlink used to control sim drone flight. 2_B1.1_ubuntu_haar_pymavlink_v26_24.0218.docx has a lot more content (much of it junk) (26MB).
 
+
+- **2_B3_2a_ai-nvidia_v09_24.0106_0122.docx**. 24.0122. Amazon list. Nvidia tutorials. No tests? 
+
+- **2_B3_2a-1_ai-nvidia_(wh)_v07_24.0110.docx**. 24.0110-0116. 920s working. Whorter AI (congress). Face, eyes, OpenCV.
+
+- **2_B3_3a-2_pymavlink_haar_NANO_v24_24.0212.docx**. Haarcascades Nano. Working examples. 24.0110-0118.
 
 ### Add these =============================================
 
