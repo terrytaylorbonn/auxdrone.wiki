@@ -31,4 +31,8 @@ https://docs.holybro.com/autopilot/pixhawk-6c/download (Pixhawk 6C CAD 3D File)
 
 https://docs.px4.io/main/en/airframes/airframe_reference.html
 
+--------------------------------------------------------
+
+https://ardupilot.org/copter/docs/advanced-pixhawk-quadcopter-wiring-chart.html
+
 https://www.reddit.com/r/diydrones/comments/11e11um/how_do_i_connect_the_receiver_airspeed_sensor_and/
