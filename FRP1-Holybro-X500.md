@@ -26,12 +26,9 @@ https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html
 
 https://docs.px4.io/main/en/airframes/airframe_reference.html
 
-
 #### Ardupilot =====================================
 
-
 https://ardupilot.org/copter/docs/advanced-pixhawk-quadcopter-wiring-chart.html
-
 
 #### Holybro =====================================
 
@@ -41,8 +38,7 @@ https://docs.holybro.com/autopilot/pixhawk-6c
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0328323-340a-43de-a215-258780f667a4)
 
-https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram
-
+**https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram**
 
 https://docs.holybro.com/autopilot/pixhawk-6c/download (Pixhawk 6C CAD 3D File)
 
