@@ -1,5 +1,5 @@
 I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use a modified version of 18.04). My main concern at this time (24.0312) is to have just some kind of object recognition AI running on the PI4/Nano so that I can test it on 
-- [Part 3 Real FC (HITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL). 
+- [Part 3 Real FC (HITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
 - [Part 4 (C) Flight ready platform](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Flight-ready-platform)
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/250c3b3e-d626-4092-b559-a59d193f5139)
