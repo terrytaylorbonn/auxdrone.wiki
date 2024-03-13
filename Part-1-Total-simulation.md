@@ -27,7 +27,7 @@ For now, the Ardupilot part follows a [video series put together by Eric from In
 
 <br/><br/><br/><br/>
 
-### add these ?? =======================================
+### NOTES =======================================
 
 
 #### Using SITL with X-Plane 10/11
