@@ -1,3 +1,4 @@
+(as of 24.0312, X500 is out of stock from my US supplier... waiting...)
 
 The idea for this section is a list of copter configs for different missions.
 Mix and match components, frames, FCs, software, CCs, CC flight software, etc.
