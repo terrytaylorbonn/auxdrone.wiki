@@ -18,9 +18,16 @@ The drone will have either PI4 (left) or Nano dev kit board (right) mounted some
 <br/>
 <br/>
 
-#### Docs =====================================
+#### PX4 =====================================
 
 **https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html**
+
+https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html
+
+https://docs.px4.io/main/en/airframes/airframe_reference.html
+
+
+#### Holybro =====================================
 
 https://holybro.com/products/pixhawk-6c
 
@@ -30,11 +37,8 @@ https://docs.holybro.com/autopilot/pixhawk-6c
 
 https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram
 
-https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html
 
 https://docs.holybro.com/autopilot/pixhawk-6c/download (Pixhawk 6C CAD 3D File)
-
-https://docs.px4.io/main/en/airframes/airframe_reference.html
 
 --------------------------------------------
 
