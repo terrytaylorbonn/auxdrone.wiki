@@ -1,18 +1,11 @@
-In this part all components are simulated (including the world). This kind of simulation is valuable because
+In this part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) all components are simulated (including the world). This kind of simulation is valuable because
 - The flight computer (FC) controls all surfaces (just the rotors). Simple Mavlink commands are sent to FC to fly the copter. Therefore copter reaction to flight commands can be simulated accurately.
 - Ground control stations (QGC, MP) are computer based anyway.
 - The CC (mission, companion computer) runs several protocols (ROS, MAVROS, MAVLINK, MAVPROXY) that can be simulated accurately.
 
-
-- [1 (A) Total simulation](Part-1-Total-simulation) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. 
-
-   
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/205e3bd7-c1d7-436b-a29f-e5703b35203e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f60bcd2d-174e-41a3-89cf-6bfe7cdb4a82) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
 
-
-Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) describes the following:
-
-- For Ardupilot
+For Ardupilot
 
   - [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
   - [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
@@ -21,7 +14,7 @@ Part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58
   - [AP4 Drone swarm](Total-sim-P4-swarms)
   - [AP5 Flight planners](Total-sim-P5-flight-planners)
 
-- For PX4
+For PX4
 
   - [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
   - [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
