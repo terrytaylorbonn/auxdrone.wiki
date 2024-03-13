@@ -9,7 +9,12 @@ The following are my main testing notes ([Gdrive folder](https://drive.google.co
 
 - **2_B3_3a-2_pymavlink_haar_NANO_v24_24.0212.docx**. Haarcascades Nano. Working examples. 24.0110-0118.
 
-### Add these =============================================
+<br/>
+<br/>
+<br/>
+<br/>
+
+### NOTES =============================================
 
 #### 2022.02 PX4 VIO Setup with Jetson Nano and Intel T265 - Auterion VIO Fork [Dennis Baldwin](https://www.youtube.com/@dennisbaldwin)
 
