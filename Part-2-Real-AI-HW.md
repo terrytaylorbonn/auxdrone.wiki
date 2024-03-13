@@ -1,4 +1,4 @@
-In this part B [(Gdrive)](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) a real CC (companion computer, PI4/Nano) is used (all other components and the world are simulated). 
+In this part 2 ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) a real CC (companion computer, PI4/Nano) is used (all other components and the world are simulated). 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7b8865c-92ee-4ae4-8be0-63aa5f9a60db) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
