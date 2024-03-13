@@ -1,4 +1,4 @@
-In this part A ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) all components are simulated (including the world). This kind of simulation is valuable because
+In this part 1 ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) all components are simulated (including the world). This kind of simulation is valuable because
 - The flight computer (FC) controls all surfaces (just the rotors). Simple Mavlink commands are sent to FC to fly the copter. Therefore copter reaction to flight commands can be simulated accurately.
 - Ground control stations (QGC, MP) are computer based anyway.
 - The CC (mission, companion computer) runs several protocols (ROS, MAVROS, MAVLINK, MAVPROXY) that can be simulated accurately.
