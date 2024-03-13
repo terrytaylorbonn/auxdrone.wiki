@@ -13,9 +13,6 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
 
 
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c31dafd-18ea-453c-85c3-c204379a1cec)  
-
 - [2 (B) Real AI HW](Part-2-Real-AI-HW) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) (using a real companion computer + peripherals with simulated copter frame / flight computer (FC) ). 
 
    
