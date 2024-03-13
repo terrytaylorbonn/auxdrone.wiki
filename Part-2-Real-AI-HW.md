@@ -1,5 +1,11 @@
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/250c3b3e-d626-4092-b559-a59d193f5139)
 
+I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use a modified version of 18.04).
+
+My main concern at this time (24.0312) is to have just some kind of object recognition AI running on the PI4/Nano so that I can test it on 
+- [HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL). 
+- [Flight ready platform](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Flight-ready-platform)
+
 The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
 
 - **[AIHW1 Ubuntu](AIHW1-Ubuntu)**. Haarcascades and mediapipe gestures running on the Jetson Nano (documents 2_B1.1,2,3, 23.0122-0131).
@@ -10,7 +16,7 @@ The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/dr
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5eeba85e-9e5d-415d-ab90-8e28d49ecbca)
 
-- **[AIHW3 Nvidia](AIHW3-Nvidia)**. OpenCV, haarcascades (documents 2_B3_2a-1, 2_B3_3a, 23.0110-0118; 2_B3_2a describes Nvidia tutorials, which I had trouble getting setup).
+- **[AIHW3 Nvidia](AIHW3-Nvidia)**. OpenCV, haarcascades (documents 2_B3_2a-1, 2_B3_3a, 23.0110-0118; 2_B3_2a describes Nvidia tutorials, for which I had trouble getting the camera other drivers setup).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0073f2d-cf60-4f04-83f4-5534c6a27913)
 
