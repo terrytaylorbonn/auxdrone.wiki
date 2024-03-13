@@ -15,8 +15,20 @@ The drone will have either PI4 (left) or Nano dev kit board (right) mounted some
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a5d6667-b910-4363-8387-fe128dbba6a3)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/44d84564-bd0f-4ab3-80eb-fcd8d8b218e7)
 
-#### Wiring diagrams
+#### Docs
 
+https://holybro.com/products/pixhawk-6c
 
+https://docs.holybro.com/autopilot/pixhawk-6c
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0328323-340a-43de-a215-258780f667a4)
 
+https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram
+
+https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html
+
+https://docs.holybro.com/autopilot/pixhawk-6c/download (Pixhawk 6C CAD 3D File)
+
+https://docs.px4.io/main/en/airframes/airframe_reference.html
+
+https://www.reddit.com/r/diydrones/comments/11e11um/how_do_i_connect_the_receiver_airspeed_sensor_and/
