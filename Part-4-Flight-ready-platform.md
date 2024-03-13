@@ -9,7 +9,7 @@ This section will show how to build, config, and test fly platforms. ([Gdrive fo
 
 - [FRP1 Holybro X500](FRP1-Holybro-X500)
 
-
+<br/><br/>
 
 ### To add =================================
 
