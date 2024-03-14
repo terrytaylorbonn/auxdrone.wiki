@@ -1,5 +1,10 @@
 The following are a few demos/samples for of some of the things I got running. 
 
+7 **HITL sim works on new Pixhawk 6c with connection to NANO.** 24.0313. See [3.1_hitl1_px4_NEW_v13_24.0313.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t). I hacked around for a while and found how to connect the NANO to the Pixhawk 6C while running a JSim simulation. A pymavlink program on the Nano commanded the 6c to land, and it did (in the simulator). :) 
+   
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1e4229d9-8ca1-4a78-bfaf-bb5a06b17ce9)
+
+
 7 **HITL sim works on new Pixhawk 6c.** 24.0306. See [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
    
 6 **[X2 Total sim PX4 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV)** 24.0222. My test on Windows (the Microsoft sim on right only works in windows; half of the examples are Win11, other half Ubuntu 20.04). Various bugs, a bit chaotic.
