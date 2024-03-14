@@ -1,1 +1,1 @@
-2024.0313 [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm),  [doc website (WIP)](https://docs.ziptieai.com/), [blog (WIP)](https://ziptieai.com) 
+2024.0314 [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm),  [doc website (WIP)](https://docs.ziptieai.com/), [blog (WIP)](https://ziptieai.com) 
