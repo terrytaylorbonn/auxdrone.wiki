@@ -1,3 +1,4 @@
+- *24.0313 HITL sim works on new Pixhawk 6c with connection to NANO.*. See [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Demos).
 - *24.0308 New website (just a blog for now) is up! See [ZiptieAI.com](https://ziptieai.com).*
 - *24.0306 HITL sim works on my new Pixhawk 6c! See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4).*
 
