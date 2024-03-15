@@ -1,4 +1,4 @@
-### 24.0314 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
+### 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
 
 For details and notes see [3.1_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
