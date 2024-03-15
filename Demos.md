@@ -6,7 +6,7 @@ The following are a few demos/samples for of some of the things I got running.
    
 6 **[X2 Total sim PX4 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV)** 24.0222. My test on Windows (the Microsoft sim on right only works in windows; half of the examples are Win11, other half Ubuntu 20.04). Various bugs, a bit chaotic.
    
-5 **[X1 Core simulation](Total-sim-PX4-core) (24.0219).** PX4 is impressive. I was able to get the basics (simulation, flight waypoints) up and running within a day. When I started exploring drones, all that I read said that Ardupilot was easier to use than PX4. Wrong. Granted, I learned a lot of basics during the 2 months I spent with Ardupilot, but my initial impression is that PX4 is much better of a choice. I still need to work with PX4 more.
+5 **[X1 Core simulation](Total-sim-PX4-core) (24.0219).** PX4 is impressive. I was able to get the basics (simulation, flight waypoints) up and running within a day. 
 
 4 **[Part 1 (A) Total simulation](Part-1-Total-simulation) (Feb 2024).** I got my start with drones by doing a big [start-to-finish youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6) in Dec 2023 (was the only start-to-finish step-by-step demo I could find). I went through the whole series again Feb 9-12, 2024. There are 4 docx files, for details see wiki pages [P1 core](Total-sim-P1-core), 
 [P2 ROS node mission](Total-sim-P2-ROS), [AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo), [AP3b Lidar object avoidance](Total-sim-P3b-Lidar), [P4 swarms](Total-sim-P4-swarms).
