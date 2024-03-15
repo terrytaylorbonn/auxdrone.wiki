@@ -6,6 +6,8 @@ For details and notes see [3.1_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/29f2aca5-f4bd-4241-bc24-e96b02fa949c)
+
+<br/>
 <br/>
 
 ### 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)
