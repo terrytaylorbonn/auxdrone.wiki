@@ -8,8 +8,7 @@ This demo is close to that goal. It misses that goal in the following ways
    
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dd73c307-58d6-4c4a-b383-e411b4af5d95) 
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1ca7a0f1-206c-48b5-8f8b-ab5bf4798213)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/caa88839-bc34-4cc2-be8d-4911f6fe95ac)
 
 
 
