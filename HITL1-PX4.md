@@ -7,6 +7,9 @@ For details and notes see [3.1_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/29f2aca5-f4bd-4241-bc24-e96b02fa949c)
 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/abaca8ae-bcb7-4871-bf46-784b75a26dc4)
+
 <br/>
 
 
