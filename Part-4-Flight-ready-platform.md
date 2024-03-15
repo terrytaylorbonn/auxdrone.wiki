@@ -18,6 +18,9 @@ Component source, building, configuration, and test flight are described for the
 
 ### NOTES =================================
 
+#### [HolyBro X500 v2 development kit with pix hawk 6c flight controller](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2/download)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6897af0e-9063-4cef-b789-8733c564e83d)
 
 
 
