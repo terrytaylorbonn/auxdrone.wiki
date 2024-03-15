@@ -17,8 +17,9 @@ HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v0
 <br/>
 <br/>
 
-#### NOTES ===================================
-##### PX4 ----------------------------------
+### NOTES ===================================
+
+#### PX4 
 
 **https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html**
 
@@ -34,7 +35,7 @@ https://ardupilot.org/copter/docs/common-telemetry-port-setup.html
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d66129e5-16af-4c4e-8544-7e98b24a4501)
 
-#### Holybro -----------------------------------
+#### Holybro 
 
 https://holybro.com/products/pixhawk-6c
 
