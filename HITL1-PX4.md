@@ -4,7 +4,7 @@ For details and notes see [3.1_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](
 
 My long term goal is an intelligent AI drone. The drone follows a flight plan or is flown manually. The drone has a companion computer (Nano) and camera. When the drone recognizes an object, it takes specific action (maybe asking the operator first, as in this demo). This demo is close to that goal. It misses that goal in the following ways
 
-- It has a real FC (flight controller), but the world and the copter frame/motors are simulated (jmavsim).
+- It has a real FC (flight controller), but the world and the copter frame/motors are simulated (jMAVsim).
 - The connection Nano <> FC (the nano sends flight commands to the FC in response to recognized object) is via wifi/router/eth-cable/qgc. Got my wiring kit (and RC) from Amazon yesterday, so will wire the Nano to the FC soon. 
 
 Near term future plans:
