@@ -1,13 +1,6 @@
 The following are a few demos/samples for of some of the things I got running. 
 
-8 **HITL sim works on new Pixhawk 6c with Jetson Nano object recognition (920s camera).** 24.0315. See [3.1_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t). My long term goal is an intelligent AI drone. The drone follows a flight plan or is flown manually. The drone has a companion computer (Nano) and camera. When the drone recognizes an object, it takes specific (maybe asking the operator first, as in this demo). This demo is close to that goal. It misses that goal in the following ways
-- It has a real FC (flight controller), but the world and the copter frame/motors are simulated (jmavsim).
-- The connection Nano <> FC (the nano sends flight commands to the FC in response to recognized object) is via wifi/router/eth-cable/qgc 
-   
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dd73c307-58d6-4c4a-b383-e411b4af5d95) 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/caa88839-bc34-4cc2-be8d-4911f6fe95ac)
-
+8 **HITL sim works on new Pixhawk 6c with Jetson Nano object recognition (920s camera).** 24.0315. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4). 
 
 7 **HITL sim works on new Pixhawk 6c.** 24.0306. See [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
    
