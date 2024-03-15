@@ -17,7 +17,7 @@ I planned to do this on PI4/5 (not the Nano). But my PI4 is too slow, and the PI
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8c0ae669-b399-461b-bae5-e2fb1d82603e)
 
-Setup.
+Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/29f2aca5-f4bd-4241-bc24-e96b02fa949c)
 
