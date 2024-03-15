@@ -13,7 +13,7 @@ Near term future plans:
 - More AI algorithm study/testing (lot of work).
 - Build that first copter (the long awaited goal). Problem is that is just after Chinese New Year, and the frame I wanted to buy is sold out (waiting...).
 
-I planned to do this on PI4/5 (not the Nano). But my PI4 is too slow, and the PI5 is not ready for prime time (no sound, does not work with cameras, etc etc.. a disappointment).
+I planned to do this on PI4/5 (not the Nano). But my PI4 is too slow, and the PI5 is not ready for prime time (no sound, does not work with cameras, etc).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8c0ae669-b399-461b-bae5-e2fb1d82603e)
 
