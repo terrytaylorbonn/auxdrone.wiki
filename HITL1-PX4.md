@@ -21,7 +21,7 @@ I planned to do this on PI4/5 (not the Nano). But my PI4 is too slow, and the PI
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/29f2aca5-f4bd-4241-bc24-e96b02fa949c)
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/abaca8ae-bcb7-4871-bf46-784b75a26dc4)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1f55ac52-3973-46a5-8953-30b2f799a98c)
 
 <br/>
 
