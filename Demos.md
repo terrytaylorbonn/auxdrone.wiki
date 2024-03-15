@@ -1,8 +1,8 @@
 The following are a few demos/samples for of some of the things I got running. 
 
-8 **HITL sim works on new Pixhawk 6c with Jetson Nano object recognition (920s camera).** 24.0315. See [HITL1 PX4].(https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4). 
+8 **HITL sim works on new Pixhawk 6c with Jetson Nano object recognition (920s camera).** 24.0315. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4). 
 
-7 **HITL sim works on new Pixhawk 6c.** 24.0306. See [HITL1 PX4].
+7 **HITL sim works on new Pixhawk 6c.** 24.0306. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4).
    
 6 **[X2 Total sim PX4 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV)** 24.0222. My test on Windows (the Microsoft sim on right only works in windows; half of the examples are Win11, other half Ubuntu 20.04). Various bugs, a bit chaotic.
    
