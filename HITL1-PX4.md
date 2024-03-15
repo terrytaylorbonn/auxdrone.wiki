@@ -8,7 +8,7 @@ My long term goal is an intelligent AI drone. The drone follows a flight plan or
 - The connection Nano <> FC (the nano sends flight commands to the FC in response to recognized object) is via wifi/router/eth-cable/qgc. Got my wiring kit (and RC) from Amazon yesterday, so will wire the Nano to the FC soon. 
 
 Near term future plans:
-- Tinker with this setup (*this was a complicated setup... tinkering is not easy*).
+- Tinker with this setup (*this simple demo was a proof-of-concept, and a complicated setup... tinkering is not easy*).
 - Hard wire Nano to FC.
 - More AI algorithm study/testing (lot of work).
 - Build that first copter (the long awaited goal). Problem is that is just after Chinese New Year, and the frame I wanted to buy is sold out (waiting...).
