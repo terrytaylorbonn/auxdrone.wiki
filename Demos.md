@@ -1,8 +1,16 @@
 The following are a few demos/samples for of some of the things I got running. 
 
-8 **HITL sim works on new Pixhawk 6c with connection to NANO.** 24.0313. See [3.1_hitl1_px4_NEW_v13_24.0313.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t). I hacked around for a while and found how to connect the NANO to the Pixhawk 6C **via wifi** while running a JSim simulation. A pymavlink program on the Nano commanded the 6c to land, and it did (in the simulator). :)  Yellow diagram is from https://docs.px4.io/main/en/simulation/hitl.html (generalized, unclear), in white is my specific example that worked. I should get what I need from Amazon today to connected the Nano directly (by wire) to the 6c (which is how you want it to connect on the real copter), but this demo shows that with any connection the pymavlink works in HITL. Details are everything, stepbystep, which PX4 docs dont provide. I do. :) (note: QGC runs on ubuntu.. need to add to diagram)
+8 **HITL sim works on new Pixhawk 6c with Jetson Nano object recognition (920s camera).** 24.0315. See [3.1_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t). My long term goal is an intelligent AI drone. The drone follows a flight plan or is flown manually. The drone has a companion computer (Nano) and camera. When the drone recognizes an object, it takes specific (maybe asking the operator first, as in this demo). 
+
+This demo is close to that goal. It misses that goal in the following ways
+- It has a real FC (flight controller), but the world and the copter frame/motors are simulated (jmavsim).
+- The connection Nano <> FC (the nano sends flight commands to the FC in response to recognized object) is via wifi/router/eth-cable/qgc 
    
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1e4229d9-8ca1-4a78-bfaf-bb5a06b17ce9)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dd73c307-58d6-4c4a-b383-e411b4af5d95) 
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1ca7a0f1-206c-48b5-8f8b-ab5bf4798213)
+
 
 
 7 **HITL sim works on new Pixhawk 6c.** 24.0306. See [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
