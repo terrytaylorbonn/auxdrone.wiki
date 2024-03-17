@@ -9,6 +9,10 @@ The following are my main testing notes ([Gdrive folder](https://drive.google.co
 
 - **2_B3_3a-2_pymavlink_haar_NANO_v24_24.0212.docx**. Haarcascades Nano. Working examples. 24.0110-0118.
 
+- (future) **2_B4_ai_orin_nano_v01_24.0316.docx**.  $500 Orin Nano. Move up to this after getting first copter in the air with Jetson Nano AI.
+
+
+
 <br/>
 <br/>
 <br/>
