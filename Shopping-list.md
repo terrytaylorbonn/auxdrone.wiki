@@ -1,5 +1,6 @@
-24.0316
-_SHOPPING_LIST_v01_24.0316.docx
+24.0317
 
-For now put in the ["further study" Gdrive folder](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q).
+_SHOPPING_LIST_v03_24.0317 (2).docx [(Gdrive folder)](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q) is a good exmample of how complex it can get figuring out what components to buy (when you are new to the game). I have to laugh at all those expert bloggers who says it is so simple.
+
+Like the Germans say "die Qual der Wahl".
 
