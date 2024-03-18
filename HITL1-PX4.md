@@ -10,6 +10,8 @@ This page has 3 sections:
 
 Goal is Nano_J41_or_USB <> 6c_TELEM2_or_USB-TTL. But *I want to avoid 6c_J41_or_USB <> 6c_USB-C because I want to use the 6c_USB-C for the Ubuntu<>6c HITL connection.*  
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/964e89d4-76d9-4cb9-8963-0c67876a4404)
+
 This is a problem I ran into and how I am trying to solve it (not sure I am doing this right):
 - For #1 the 6c<>Ubuntu connection was USB (a standard USB-C on side of 6c). 
 - For #2 the Nano joined used Nano<Wifi>Ubuntu_QGC. Works, but cant do this on a real copter. 
