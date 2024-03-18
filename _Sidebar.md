@@ -4,6 +4,7 @@
 - [Project evolution](Project-evolution) 24.0310
 - [Project documentation](Documentation) 24.0306
 - [Project demos](Demos)
+- [Project hardware (shopping list)](Shopping-list)
 - [Wiki organization](Wiki-organization)
 
 **[Concepts](Concepts)**
@@ -38,5 +39,4 @@
 **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
 - [FRP1 Holybro X500](FRP1-Holybro-X500)
 
-[Shopping list](Shopping-list) 24.0317 <br/>
 [Notes](Notes)
