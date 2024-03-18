@@ -6,12 +6,12 @@ Below is an awesome [diagram](https://holybro.com/products/pixhawk-6c ) that sho
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c954482-5e91-4c7f-911a-36eebfde2245)
 
-The problem is, you need a more specific example that describes
-- Specific components.
-- Where they were bought (at the time of publishing).
+The problem is, you need a specific example for each components (with its immediate neighbors) that describes
+- Exact type of component used. 
+- Vendor (where bought). Payment types, delivery, etc. A lot components can be ordered from mainland China, and it was a big concern of mine give these companies access to my credit card info (in the end I only ordered from US resellers).
 - What aspects were critical for choosing these components.
 
-For example, the following shows the PM02 power module.
+For example, the following shows the PM02 power module (at the bottom of the diagram above).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ed2ef241-ccd0-4c5d-b8d6-a00cbc96af57)
 
