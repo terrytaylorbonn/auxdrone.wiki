@@ -24,7 +24,7 @@ There are several very important aspects about this part:
 - PDB connector (what PDB boards it can be used with).
 - The cable to the 6c's POWER1 TTL connector.
 
-The following diagram (another cutout of parts of the original diagram) shows all the parts in the original diagram that I don't plan to use.
+The following diagram (another cutout of parts of the original diagram) shows all the parts in the original diagram that I don't plan to use (except for the USB in the red box; I will use that if I can figure out the wiring/protocol setup).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f4d5e7fd-f3e2-41e6-a83f-cbab581c8cc7)
 
