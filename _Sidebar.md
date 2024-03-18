@@ -9,7 +9,7 @@
 
 **[Concepts](Concepts)**
 
-- [Mission concepts](Mission-concepts) (WIP)
+- [Mission concepts](Mission-concepts) (outdated)
 - [AI concepts](AI-concepts)
 - [Platform concepts](Platform-concepts)
 - [Dev concepts](Dev-concepts)
