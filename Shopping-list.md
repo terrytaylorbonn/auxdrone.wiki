@@ -24,8 +24,10 @@ There are several very important aspects about this part:
 - PBD connector (what PDB boards it can be used with).
 - The cable to the 6c's POWER1 connector.
 
+The following (another cutout of parts of the original diagram) shows all the parts in the original diagram that I don't plan to use.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f4d5e7fd-f3e2-41e6-a83f-cbab581c8cc7)
 
 If you know the details and concerns I had, then you have a good idea of what you my need and the problems you run into the first time you order stuff.
 
-Anyway, as of 24.0317, I still need to get about 6 items to be flight ready. I made one big mistake: I did not order the x-500 frame (with motors, etc) before the Chinese holiday (Feb). Its still out of stock for US suppliers. I should have been aware of this (I lived in China for years, speak and read the language quite well), but I just never thought of it (its something I will be sure to remind you about in the future document).
+Anyway, as of 24.0317, I still need to get about 6 items to be flight ready. I made one big mistake: I did not order the x-500 frame (with motors, etc) before the Chinese holiday (Feb). Its still out of stock for US suppliers. I should have been aware of this (I lived in China for years, speak and read the language quite well), but I've been out of China for so long (Covid) that I forgot about thijust never thought of it (its something I will be sure to remind you about in the future document).
