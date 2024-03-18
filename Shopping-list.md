@@ -18,7 +18,7 @@ For example, the following shows the PM02 power module (at the bottom of the dia
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ed2ef241-ccd0-4c5d-b8d6-a00cbc96af57)
 
 There are several very important aspects about this part:
-- Source (it came with the [6c](https://holybro.com/products/pixhawk-6c).
+- Source (it came with the [6c](https://holybro.com/products/pixhawk-6c)).
 - Cost, shipping, payment method, etc.
 - Size of the battery connector. What batteries can be used with it.
 - PBD connector (what PDB boards it can be used with).
