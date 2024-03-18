@@ -4,7 +4,7 @@
 - [Project evolution](Project-evolution) 24.0310
 - [Project documentation](Documentation) 24.0306
 - [Project demos](Demos)
-- [Project hardware (shopping list)](Shopping-list)
+- [Project HW (shopping list)](Shopping-list) 24.0317
 - [Wiki organization](Wiki-organization)
 
 **[Concepts](Concepts)**
