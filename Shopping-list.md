@@ -21,7 +21,7 @@ There are several very important aspects about this part:
 - Source (it came with the [6c](https://holybro.com/products/pixhawk-6c)).
 - Cost, shipping, payment method, etc.
 - Size of the battery connector. What batteries can be used with it.
-- PBD connector (what PDB boards it can be used with).
+- PDB connector (what PDB boards it can be used with).
 - The cable to the 6c's POWER1 connector.
 
 The following diagram (another cutout of parts of the original diagram) shows all the parts in the original diagram that I don't plan to use.
