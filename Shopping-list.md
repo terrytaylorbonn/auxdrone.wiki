@@ -1,6 +1,6 @@
 24.0317 
 
-In the future, this page will be titled "Project HW" or "Project components". It will list the specific components used in each stage of building the AI drone. And provide a link to a .docx that provides all the nitty gritty detail.
+In the future, this page will be titled "Project HW" or "Project components". It will list the specific components I used in each stage of building my particular AI drone (with a link to a .docx that provides all the nitty gritty detail).
 
 But for now the .docx is called [_SHOPPING_LIST_vxx_24.03xx.docx](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q). Like much of  the project documentation, its a rough draft, a work in progress (WIP). I am still learning the hard way how to do things (the only way when you are working alone and new to the game). 
 
