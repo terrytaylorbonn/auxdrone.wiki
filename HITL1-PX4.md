@@ -2,9 +2,9 @@
 
 This page has 3 sections:
 
-- **#3 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)**.
+- **#3 24.0318 Nano connection (wiring) to other components**. 
 - **#2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**.
-- **#1 24.0318 Nano connection (wiring) to other components**.
+- **#1 24.0306 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
 
 ### #3 24.0318 Nano connection (wiring) to other components
 
@@ -46,7 +46,7 @@ Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
 <br/>
 
 
-### #1 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)
+### #124.0306 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC
 
 HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
