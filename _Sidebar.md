@@ -32,7 +32,7 @@
 - [AI research](AI-research) 24.0310
 
 **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**
-- [HITL1 PX4](HITL1-PX4) 24.0315**
+- [HITL1 PX4](HITL1-PX4) 24.0318**
 - [HITL2 Ardupilot](HITL2-Ardupilot)
 - [HITL3 Matlab](HITL3-Matlab)
 
