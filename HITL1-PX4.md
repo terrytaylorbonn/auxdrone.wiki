@@ -8,6 +8,12 @@ This page has 3 sections:
 
 ### #3 24.0318 Nano connection (wiring) to other components
 
+I ran into a problem. 
+- For #1 the 6c<>Ubuntu connection was USB (a standard USB-C on side of 6c). 
+- For #2 the Nano joined used Nano<Wifi>Ubuntu_QGC. Works, but cant do this on a real copter. 
+- For #3 I am trying to make a direct Nano<>6c connection. 
+  -  
+
 All about establishing comm links between
 - 6c
 - Nano
