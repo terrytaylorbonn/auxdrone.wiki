@@ -18,16 +18,6 @@ This is a problem I ran into and how I am trying to solve it (not sure I am doin
   - Try-2 (WORKS): Win11 <> Nano J41. Shows that J41 works. "The J41 UART is a 3.3V TTL signal. An easy way to communicate with the UART from another computer is via a TTL to USB Serial Cable. In the video, we use an Adafruit USB to TTL Serial Cable – Debug / Console Cable [954] available from Amazon. Most computers have a USB port, just plug the cable into the USB port."  https://jetsonhacks.com/2019/10/10/jetson-nano-uart
   - Try-3 (TODO): Nano J41 <> 
 
-
-
-
-All about establishing comm links between
-- 6c
-- Nano
-- Win11
-- Ubuntu
-- (pi4) 
-
 For details and notes see [3.1-3_hitl1_px4_nano_6c_wiring_v10_(deleted_shopping)_WIN11_24.0318.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
 ### #2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
