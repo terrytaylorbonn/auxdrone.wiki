@@ -2,11 +2,11 @@
 
 This page has 3 sections:
 
-- 1 24.0318 Nano connection (wiring) to other components
-- 2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
-- 3 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)
+- #3 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)
+- #2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
+- #1 24.0318 Nano connection (wiring) to other components
 
-### 3 24.0318 Nano connection (wiring) to other components
+### #3 24.0318 Nano connection (wiring) to other components
 
 All about establishing comm links between
 - 6c
@@ -17,7 +17,7 @@ All about establishing comm links between
 
 For details and notes see [3.1-3_hitl1_px4_nano_6c_wiring_v10_(deleted_shopping)_WIN11_24.0318.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
-### 2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
+### #2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
 
 For details and notes see [3.1-2_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
@@ -46,7 +46,7 @@ Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
 <br/>
 
 
-### 1 224.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)
+### #1 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)
 
 HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
