@@ -4,29 +4,28 @@ In the future, this page will be titled "Project HW" or "Project components". It
 
 But for now the .docx is called [_SHOPPING_LIST_vxx_24.03xx.docx](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q). Like much of  the project documentation, its a rough draft, a work in progress (WIP). I am still learning the hard way how to do things (the only way when you are working alone and new to the game). 
 
-Below is an awesome diagram [(source)](https://holybro.com/products/pixhawk-6c ) that shows all the components you can use with the Pixhawk 6c (the FC I am using).  
+Below is an awesome diagram [(source)](https://holybro.com/products/pixhawk-6c) that shows all the components you can use with the Pixhawk 6c (the FC I am using).  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c954482-5e91-4c7f-911a-36eebfde2245)
 
-The problem is, you need a specific example for each components (with its immediate neighbors) that describes
+But newcomers need more info. Specific examples for various components that describe
 - Exact type of component used. 
 - Vendor (where bought). Payment types, delivery, etc. A lot components can be ordered from mainland China, and it was a big concern of mine give these companies access to my credit card info (in the end I only ordered from US resellers).
-- What aspects were critical for choosing these components.
+- What aspects were critical for choosing these components (often depends on the neighboring components).
 
 For example, the following shows the PM02 power module (at the bottom of the diagram above).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ed2ef241-ccd0-4c5d-b8d6-a00cbc96af57)
 
 There are several very important aspects about this part:
-- Where exactly did I get it. $? 
-- The connector to the battery (size). What batteries can be used with it.
+- Source (it came with the [6c](https://holybro.com/products/pixhawk-6c).
+- Cost, shipping, payment method, etc.
+- Size of the battery connector. What batteries can be used with it.
 - PBD connector (what PDB boards it can be used with).
 - The cable to the 6c's POWER1 connector.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f4d5e7fd-f3e2-41e6-a83f-cbab581c8cc7)
 
+If you know the details and concerns I had, then you have a good idea of what you my need and the problems you run into the first time you order stuff.
 
-
-Like the Germans say "die Qual der Wahl".
-
-I still need to get ~ 6 items to be flight ready. I did make one big mistake though... I did not order the x-500 frame (with motors, etc) before the Chinese holiday (Feb). Its still out of stock for US suppliers. Still waiting...
+Anyway, as of 24.0317, I still need to get about 6 items to be flight ready. I made one big mistake: I did not order the x-500 frame (with motors, etc) before the Chinese holiday (Feb). Its still out of stock for US suppliers. I should have been aware of this (I lived in China for years, speak and read the language quite well), but I just never thought of it (its something I will be sure to remind you about in the future document).
