@@ -2,9 +2,9 @@
 
 This page has 3 sections:
 
-- #3 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)
-- #2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
-- #1 24.0318 Nano connection (wiring) to other components
+- **#3 24.0306 PX4 (firmware) on Pixhawk 6C (hardware) HITL (using jMavSim + QGC)**.
+- **#2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**.
+- **#1 24.0318 Nano connection (wiring) to other components**.
 
 ### #3 24.0318 Nano connection (wiring) to other components
 
