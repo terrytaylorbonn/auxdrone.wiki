@@ -60,6 +60,24 @@ HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v0
 
 ### NOTES ===================================
 
+
+
+
+https://discuss.ardupilot.org/t/pixhawk-led-definitions/1139/3 
+
+The LEDs are
+
+FMU PWR = Flight management Unit Power
+FMU B/E = FMU Processor in Bootloader mode (flashing) or Error (Steady)
+
+I/O PWR = Input/ Output Power
+I/O B/E = I/O processor in Bootloader mode (flashing) or Error (Steady)
+
+ACT = Activity (a flashing heartbeat) indicating everything is ok
+
+I’ll get that added to the documentation
+
+
 #### PX4 
 
 **https://docs.px4.io/main/en/assembly/quick_start_pixhawk6c.html**
