@@ -4,7 +4,7 @@ In the future, this page will be titled "Project HW" or "Project components". It
 
 But for now the .docx is called [_SHOPPING_LIST_vxx_24.03xx.docx](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q). Like much of  the project documentation, its a rough draft, a work in progress (WIP). I am still learning the hard way how to do things (the only way when you are working alone and new to the game). 
 
-Below is an awesome [diagram](https://holybro.com/products/pixhawk-6c ) that shows all the components you can use with the Pixhawk 6c (the FC I am using).  
+Below is an awesome diagram [(source)](https://holybro.com/products/pixhawk-6c ) that shows all the components you can use with the Pixhawk 6c (the FC I am using).  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c954482-5e91-4c7f-911a-36eebfde2245)
 
