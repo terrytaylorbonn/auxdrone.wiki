@@ -12,7 +12,7 @@ I ran into a problem.
 - For #1 the 6c<>Ubuntu connection was USB (a standard USB-C on side of 6c). 
 - For #2 the Nano joined used Nano<Wifi>Ubuntu_QGC. Works, but cant do this on a real copter. 
 - For #3 I am trying to make a direct Nano<>6c connection. 
-  -  
+  -  xxxxxxx
 
 All about establishing comm links between
 - 6c
