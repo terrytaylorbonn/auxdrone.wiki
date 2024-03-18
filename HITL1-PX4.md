@@ -15,10 +15,10 @@ Goal is Nano_J41_or_USB <> 6c_TELEM2_or_USB-TTL. But *I want to avoid 6c_J41_or_
 My attempted solutions (this is all new to me):
 - For #1 the 6c<>Ubuntu connection was USB (a standard USB-C on side of 6c). 
 - For #2 the Nano joined used Nano<Wifi>Ubuntu_QGC. Works, but cant do this on a real copter. 
-- For #3 I am trying to make a direct Nano<>6c connection. 
-  - Try-1 (FAILS): Nano (devkit) J41 <> 6c TELEM2 TTL. Could not get it to work. 
-  - Try-2 (WORKS): Win11 <> Nano J41. Shows that J41 works. "The J41 UART is a 3.3V TTL signal. An easy way to communicate with the UART from another computer is via a TTL to USB Serial Cable. In the video, we use an Adafruit USB to TTL Serial Cable – Debug / Console Cable [954] available from Amazon. Most computers have a USB port, just plug the cable into the USB port."  https://jetsonhacks.com/2019/10/10/jetson-nano-uart
-  - Try-3 (TODO): Nano J41 <> 
+- For #3 I am trying to make a direct **Nano(devkit)<>6c** connection. 
+  - Try-1 (FAILS): **NanoDK J41 <> 6c TELEM2 TTL**. Could not get it to work. 
+  - Try-2 (WORKS): **Win11 <> Nano J41**. Shows that J41 works. "The J41 UART is a 3.3V TTL signal. An easy way to communicate with the UART from another computer is via a TTL to USB Serial Cable. In the video, we use an Adafruit USB to TTL Serial Cable – Debug / Console Cable [954] available from Amazon. Most computers have a USB port, just plug the cable into the USB port."  https://jetsonhacks.com/2019/10/10/jetson-nano-uart
+  - Try-3 (TODO): **Nano J41 <> xx** 
 
 ### #2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
 
