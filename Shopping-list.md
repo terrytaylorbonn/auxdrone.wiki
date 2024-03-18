@@ -4,7 +4,7 @@ Future: This page will describe the required "project hw" or "project components
 
 Below is an awesome [diagram](https://holybro.com/products/pixhawk-6c ) that shows all the components you can use with the Pixhawk 6c (the FC I am using).  
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/202e2606-ccb0-4120-9ecf-28511a922d79)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c954482-5e91-4c7f-911a-36eebfde2245)
 
 The problem is, you need a more specific example that describes
 - Specific components.
@@ -13,8 +13,7 @@ The problem is, you need a more specific example that describes
 
 For example, the following shows the PM02 power module.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c2e6b24e-45e7-4787-a7f4-4676130180e8)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ed2ef241-ccd0-4c5d-b8d6-a00cbc96af57)
 
 
 _SHOPPING_LIST_v03_24.0317 (2).docx [(Gdrive folder)](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q) is a good exmample of how complex it can get figuring out what components to buy (when you are new to the game). I have to laugh at all those expert bloggers who says it is so simple.
