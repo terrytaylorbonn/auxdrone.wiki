@@ -14,7 +14,6 @@ I ran into a problem.
 - For #3 I am trying to make a direct Nano<>6c connection. 
   - Try-1 (FAILs): Nano (devkit) J41 <> 6c TELEM2 TTL. Could not get it to work. 
   - Try-2 (WORKS): Win11 <> Nano J41. "The J41 UART is a 3.3V TTL signal. An easy way to communicate with the UART from another computer is via a TTL to USB Serial Cable. In the video, we use an Adafruit USB to TTL Serial Cable – Debug / Console Cable [954] available from Amazon. Most computers have a USB port, just plug the cable into the USB port."  https://jetsonhacks.com/2019/10/10/jetson-nano-uart
-
   - Try-2: Nano J41 <> 
 
 
