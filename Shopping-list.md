@@ -15,6 +15,15 @@ For example, the following shows the PM02 power module (at the bottom of the dia
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ed2ef241-ccd0-4c5d-b8d6-a00cbc96af57)
 
+There are several very important aspects about this part:
+- Where exactly did I get it. $? 
+- The connector to the battery (size). What batteries can be used with it.
+- PBD connector (what PDB boards it can be used with).
+- The cable to the 6c's POWER1 connector.
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f4d5e7fd-f3e2-41e6-a83f-cbab581c8cc7)
+
 
 _SHOPPING_LIST_v03_24.0317 (2).docx [(Gdrive folder)](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q) is a good exmample of how complex it can get figuring out what components to buy (when you are new to the game). I have to laugh at all those expert bloggers who says it is so simple.
 
