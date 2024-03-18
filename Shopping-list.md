@@ -1,6 +1,6 @@
 24.0317 
 
-In the future, this page will be titled "Project HW" or "Project components". It will list the specific components I used in each stage of building my particular AI drone (with a link to a .docx that provides all the nitty gritty detail).
+In the future, this page will be titled "Project HW" or "Project components". It will list the specific components I used in each stage of building my specific AI drone (with a link to a .docx that provides all the nitty gritty detail).
 
 But for now the .docx is called [_SHOPPING_LIST_vxx_24.03xx.docx](https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q). Like much of  the project documentation, its a rough draft, a work in progress (WIP). I am still learning the hard way how to do things (the only way when you are working alone and new to the game). 
 
@@ -8,7 +8,7 @@ Below is an awesome diagram [(source)](https://holybro.com/products/pixhawk-6c) 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9c954482-5e91-4c7f-911a-36eebfde2245)
 
-But newcomers need more info. Specific examples for various components that describe
+A nice diagram, but newcomers need more info. Specific examples for various components that describe
 - Exact type of component used. 
 - Vendor (where bought). Payment types, delivery, etc. A lot components can be ordered from mainland China, and it was a big concern of mine give these companies access to my credit card info (in the end I only ordered from US resellers).
 - What aspects were critical for choosing these components (often depends on the neighboring components).
