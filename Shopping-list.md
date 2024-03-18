@@ -4,7 +4,7 @@ Future: This page will describe the required "project hw" or "project components
 
 Below is an awesome [diagram](https://holybro.com/products/pixhawk-6c ) that shows all the components you can use with the Pixhawk 6c (the FC I am using).  
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a48a23bf-f1e5-4750-8c15-2d9e3841053d)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/202e2606-ccb0-4120-9ecf-28511a922d79)
 
 The problem is, you need a more specific example that describes
 - Specific components.
