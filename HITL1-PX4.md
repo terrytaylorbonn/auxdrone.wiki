@@ -8,7 +8,7 @@ This is section is HITL for PX4 firmware (I am using Pixhawk 6c hardware). The f
 
 This page summarizes main test stages:
 
-- **#3b Final sim test**. Sim test with 
+- **#3b Final HITL test** with 
   - max HW
   - max realistic HW connections
 - **#3a Flight ready wiring**. Finding working way to flight-ready connect HW (also explore Win11, Ubuntu test connections). I am new to this, so its messy learning experience :) .
