@@ -1,4 +1,6 @@
-24.0319 TERRY: The diagram below summarizes the components and connections for HITL. 
+24.0320 TERRY: This page is WIP and will be shortened greatly soon.
+
+The diagram below summarizes the components and connections for HITL. 
 - Core components are 
   - FC (Pixhawk with PX4 firmware)
   - Nano (CC, the AI computer with its AI camera)
@@ -18,11 +20,16 @@
 
 This page has 3 sections:
 
-- **#3 24.0318 Nano <> 6c connection (wiring)**. Exploring the various options to connect Nano and 6c (also explore Win11, Ubuntu connections). I am new to this, so its messy learning experience :) .
-- **#2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
-- **#1 24.0306 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
+- **#4 "HITL final testing**. .
+- **#3 Nano <> 6c connection (wiring)**. Exploring the various options to connect Nano and 6c (also explore Win11, Ubuntu connections). I am new to this, so its messy learning experience :) .
+- **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
+- **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
 
-### #3 24.0318 Nano <> 6c connection (wiring) 
+### #4 "HITL final testing.  
+
+xxxx
+
+### #3 Nano <> 6c connection (wiring) (24.0318 )
 
 Goal is Nano_J41_or_USB <> 6c_TELEM2_or_USB-TTL. But *I want to avoid 6c_J41_or_USB <> 6c_USB-C because I want to use the 6c_USB-C for the Ubuntu<>6c HITL connection.* Description of attempted solutions below. For details and notes see [3.1-3_hitl1_px4_nano_6c_wiring_v10_(deleted_shopping)_WIN11_24.0318.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
@@ -36,7 +43,7 @@ My attempted solutions (this is all new to me):
   - Try-2 (WORKS): **Win11 <> Nano J41**. Shows that J41 works. "The J41 UART is a 3.3V TTL signal. An easy way to communicate with the UART from another computer is via a TTL to USB Serial Cable. In the video, we use an Adafruit USB to TTL Serial Cable – Debug / Console Cable [954] available from Amazon. Most computers have a USB port, just plug the cable into the USB port."  https://jetsonhacks.com/2019/10/10/jetson-nano-uart
   - Try-3 (TODO): **Nano J41 <> xx** 
 
-### #2 24.0315 Jetson Nano Object recognition sends land command to Pixhawk 6c FC
+### #2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC (24.0315)
 
 For details and notes see [3.1-2_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
@@ -65,7 +72,7 @@ Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
 <br/>
 
 
-### #124.0306 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC
+### #1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC (24.0306)
 
 HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
