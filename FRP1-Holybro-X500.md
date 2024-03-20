@@ -1,9 +1,11 @@
 After HITL, its time to 
 - Complete assemly of drone
-- Initial power-on test with no takeoff (could do this at home).
+- Initial power-on test with no takeoff (could do this at home)
+
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dc775068-9e47-4700-8f1f-8238f5f67a71)
 
 - Field flight test
+
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d05793d3-1227-4640-a0b2-5723030fbfe0)
 
 
