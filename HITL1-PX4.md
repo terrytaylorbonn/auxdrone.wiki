@@ -10,7 +10,7 @@ This page summarizes main test stages (latest first):
   - Real HW
   - Flight ready wiring
 - **#3 Flight ready wiring**. Finding how to flight-ready conect HW components (also explore Win11, Ubuntu test connections). I am new to this, so its messy learning experience :) .
-- **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
+- **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recognizes a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
 - **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB. Shown in the following diagram.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c630a93-9cec-4e7f-bd62-4a784d264c00)
