@@ -5,9 +5,10 @@
 - All components are
   - Real (not simulated) or
   - Simulated
-- The connections will be those that I got to work. Note that 
+- The connections 
   - In part 1 everthing was simulated (connections were TDP, UDP, USB, etc). 
   - In part 2 the focus was on AI algorithms (camera was connected via USB).
+  - In this part 3 the real flyready platform connections need to be made (not always simple).
 
 
 
