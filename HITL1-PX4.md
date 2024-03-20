@@ -31,18 +31,20 @@ This page sections:
 
 ### #3b Final sim test
 
-The #3b goal is power-on testing of a completely wired and ready to fly system (the next step is flight testing). At this point (24.0320), much of this is a guess. But I think 
+The #3b goal is sim flight testing on battery power and using the power distribution (PD) module (**part of the copter frame kit**). At this point (24.0320), much of this is a guess. But I think something like following diagram
 - Assemble the complete drone. 
 - Complete HW2 and HW3 wiring. 
 - Power on with battery.
 - No flight sim (for one thing, inertial and GPS would give false data). 
+
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dbaaa0ec-c61e-4d4b-81f2-1aaa4a1f88bd)
 
 
 
 
-### #3a Flight ready wiring (24.0318 )
+### #3a Flight ready wiring for HW1 (24.0318 )
 
 Determine actual flight wiring that works. And test.
 
