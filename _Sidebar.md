@@ -37,6 +37,6 @@
 - [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
-- [FRP1 Holybro X500](FRP1-Holybro-X500)
+- [FRP1 Holybro X500](FRP1-Holybro-X500) **24.0320**
 
 [Notes](Notes)
