@@ -1,4 +1,4 @@
-- *24.0320 HITL 3-1 for PX4 page updated. My progress so far and best guess at how to proceed. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc).*
+- *24.0320 HITL1 for PX4 page updated. My progress so far and best guess at how to proceed. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc).*
 - *24.0310 [ZiptieAI.com](https://ziptieai.com) updated.*
 
 This is the Git wiki for the zip tie AI drone project. 
