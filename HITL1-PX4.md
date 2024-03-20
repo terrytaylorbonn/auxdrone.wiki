@@ -1,4 +1,4 @@
-24.0320 TERRY: This page is WIP and will be shortened greatly soon.
+24.0320 
 
 Previously
   - In part 1 everything was simulated (connections were TDP, UDP, USB, etc). 
@@ -9,12 +9,12 @@ In this part 3 the focus is only HITL testing, with
 while gradually (from #1-3) increasing 
 - Max amount of real HW (without actual building the copter; that is Part 4)
 
-This page sections:
+This page summarizes main test stages:
 
 - **#3b Final sim test**. Sim test with 
   - max HW
   - max realistic HW connections
-- **#3a Flight ready wiring**. (was "Nano <> 6c connection (wiring)"). Exploring the various options to connect Nano and 6c (also explore Win11, Ubuntu connections). I am new to this, so its messy learning experience :) .
+- **#3a Flight ready wiring**. Finding working way to flight-ready connect HW (also explore Win11, Ubuntu test connections). I am new to this, so its messy learning experience :) .
 - **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
 - **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
 
