@@ -1,5 +1,14 @@
 24.0319 
 
+TERRY: Diagram below summarizes the components and connections for what I got to work (and plan to get working) for HITL. 
+- Core components are 
+  - FC (Pixhawk with PX4 firmware)
+  - Nano (CC, the AI computer with its AI camera)
+- All components are
+  - Real (not simulated) or
+  - Simulated
+- The connections will all be described as implemented
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bfdf1d65-7201-4652-bb85-f9556029f22c)
 
