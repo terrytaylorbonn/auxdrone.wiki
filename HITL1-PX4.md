@@ -8,10 +8,10 @@ This is section **HITL for PX4 firmware** (I am using Pixhawk 6c hardware). The 
 
 This page summarizes main test stages (latest first):
 
-- **#3b Final HITL test** with 
+- **#4 Final HITL test** with 
   - max HW
   - max realistic HW connections
-- **#3a Flight ready wiring**. Finding working way to flight-ready connect HW (also explore Win11, Ubuntu test connections). I am new to this, so its messy learning experience :) .
+- **#3 Flight ready wiring**. Finding working way to flight-ready connect HW (also explore Win11, Ubuntu test connections). I am new to this, so its messy learning experience :) .
 - **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
 - **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
 
@@ -20,16 +20,16 @@ This page summarizes main test stages (latest first):
 
 
 
-### #3b Final sim test
+### #4 Final sim test
 
-The #3b goal is sim flight testing using HW2 (the battery + power distribution (PD) module (**part of the copter frame kit**)). At this point (24.0320), much of this is a guess. But I think something like following diagram.
+The #4 (3b) goal is sim flight testing using HW2 (the battery + power distribution (PD) module (**part of the copter frame kit**)). At this point (24.0320), much of this is a guess. But I think something like following diagram.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dbaaa0ec-c61e-4d4b-81f2-1aaa4a1f88bd)
 
 
 
 
-### #3a Flight ready wiring for HW1 (24.0318 )
+### #3 (3a) Flight ready wiring for HW1 (24.0318)
 
 Determine actual flight wiring that works. And test.
 
