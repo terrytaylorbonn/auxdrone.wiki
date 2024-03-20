@@ -47,33 +47,9 @@ Determine actual flight wiring that works. And test. This is turning out to be m
 
 Verify that Nano/camera object recognition and Pymavlink flight commands (Mavlink) work.
 
+For details and notes see [3.1-2_hitl1_px4_nano+camera+objrecog_vxx_24.xxxx.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8091adba-829b-4057-9098-f5741d8d242f)
-
-For details and notes see [3.1-2_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
-
-My long term goal is an intelligent AI drone. The drone follows a flight plan or is flown manually. The drone has a companion computer (Nano) and camera. When the drone recognizes an object, it takes specific action (maybe asking the operator first, as in this demo). This demo is close to that goal. It misses that goal in the following ways
-
-- It has a real FC (flight controller), but the world and the copter frame/motors are simulated (jMAVsim).
-- The connection Nano <> FC (the nano sends flight commands to the FC in response to recognized object) is via wifi/router/eth-cable/qgc. Got my wiring kit (and RC) from Amazon yesterday, so will wire the Nano to the FC soon. 
-
-Near term future plans:
-- Tinker with this setup (*this simple demo was a proof-of-concept, and a complicated setup... tinkering is not easy; I was getting ~20 FPS on Nano, but took 2 mins to get the object recog running*).
-- Hard wire Nano to FC.
-- More AI algorithm study/testing (lot of work).
-- Build that first copter (the long awaited goal). Problem is that is just after Chinese New Year, and the frame I wanted to buy is sold out (waiting...).
-
-I planned to do this on PI4/5 (not the Nano). But my PI4 is too slow, and the PI5 is not ready for prime time (no sound, does not work with cameras, etc).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8c0ae669-b399-461b-bae5-e2fb1d82603e)
-
-Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/29f2aca5-f4bd-4241-bc24-e96b02fa949c)
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1f55ac52-3973-46a5-8953-30b2f799a98c)
-
-<br/>
 
 
 
@@ -81,13 +57,9 @@ Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
 
 ### #1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC (24.0306)
 
-Test that jMAVsim works with the FC.
+HITL + jMAVsim work on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b98d7520-0fb7-4821-8e43-531afca382c6)
-
-HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2e46a82c-61a5-4f26-932f-711eceb3a54e)
 
 <br/>
 <br/>
