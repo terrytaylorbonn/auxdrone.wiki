@@ -3,9 +3,9 @@ After HITL, its time to
 - Initial power-on test with no takeoff (could do this at home).
 - Field flight test
 
+The [Gdrive] contains a few old docs about creating an FRP (flight ready platform) X500.
+
 The diagram below summarizes the components and connections for the flight ready copter. 
-
-
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/735b4b56-c352-47b0-b171-b9e31c180124)
 
