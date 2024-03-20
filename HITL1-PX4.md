@@ -29,9 +29,11 @@ The #4 (3b) goal is sim flight testing using HW2 (the battery + power distributi
 
 
 
+
+
 ### #3 (3a) Flight ready wiring for HW1 (24.0318)
 
-Determine actual flight wiring that works. And test.
+Determine actual flight wiring that works. And test. This is turning out to be more difficult than I thought. All I have gotten working so far between the Nano and 6c is [ Nano dev kit USB <> 6c USB TTL port (on front of device) ]. See "7.4b nano usb <> 6c usb ttl W/ Generic USB (WORKS!!) 24.0318" in [3.1-3_hitl1_px4_nano-6c_connection_v15_24.0320.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aa6dc0c6-db9e-48ab-93f7-c301f8dde748)
 
