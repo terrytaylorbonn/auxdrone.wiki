@@ -3,7 +3,7 @@
 The idea for this section is a list of copter configs for different missions.
 Mix and match components, frames, FCs, software, CCs, CC flight software, etc.
 
-
+=================================================
 
 
 
@@ -17,7 +17,7 @@ The #4 goal is power-on testing of a completely wired and ready to fly system (t
 
 xxxx
 
-
+========================================
 
 
 Build the real drone.
