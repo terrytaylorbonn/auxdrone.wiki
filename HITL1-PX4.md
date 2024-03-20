@@ -1,5 +1,18 @@
 24.0320 TERRY: This page is WIP and will be shortened greatly soon.
 
+
+Previously
+  - In part 1 everything was simulated (connections were TDP, UDP, USB, etc). 
+  - In part 2 the focus was on AI algorithms (camera was connected via USB).
+
+In this part 3 the focus is only flight sim testing 
+- Max amount of real HW (without actual building the copter; that is Part 4)
+- jMAVsim flight testing (and emulation of the missing copter HW)
+
+
+
+
+
 The diagram below summarizes the components and connections for HITL. 
 - Core components are 
   - FC (Pixhawk with PX4 firmware)
@@ -8,10 +21,6 @@ The diagram below summarizes the components and connections for HITL.
   - Those not in the simulation box can be tested real for flight simulation.
   - The real frame (with PD, ESCs, motors, and battery) and real sensors (GSP, inertial) could be non-flight tested (power up, etc; tie the frame down to avoid takeoff).
   - The real battery and PD (power distribution) could be tested for real during flight simulation (TERRY: PUT THESE IN OWN BOX).
-- The connections 
-  - In part 1 everthing was simulated (connections were TDP, UDP, USB, etc). 
-  - In part 2 the focus was on AI algorithms (camera was connected via USB).
-  - In this part 3 the real flyready platform connections need to be made (not always simple).
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b809f00a-d601-4aa9-9661-88193283ec42)
