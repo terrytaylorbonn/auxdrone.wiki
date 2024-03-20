@@ -19,12 +19,12 @@ The diagram below summarizes the components and connections for HITL.
 
 This page sections:
 
-- **#4 "HITL final testing**.
-- **#3 Nano <> 6c connection (wiring)**. Exploring the various options to connect Nano and 6c (also explore Win11, Ubuntu connections). I am new to this, so its messy learning experience :) .
+- **#3b Final sim test**. 
+- **#3a Flight ready wiring**. (was "Nano <> 6c connection (wiring)"). Exploring the various options to connect Nano and 6c (also explore Win11, Ubuntu connections). I am new to this, so its messy learning experience :) .
 - **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
 - **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
 
-### #4 HITL final testing (sim ground test; no sim flight)
+### #3b Final sim test
 
 The #4 goal is power-on testing of a completely wired and ready to fly system (the next step is flight testing). At this point (24.0320), much of this is a guess. But I think 
 - Assemble the complete drone. 
@@ -36,7 +36,7 @@ The #4 goal is power-on testing of a completely wired and ready to fly system (t
 
 xxxx
 
-### #3 Real Nano <> 6c wiring (+ sim flight test) (24.0318 )
+### #3a Flight ready wiring (24.0318 )
 
 Determine actual flight wiring that works. And test.
 
