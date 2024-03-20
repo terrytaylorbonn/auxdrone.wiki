@@ -1,7 +1,5 @@
-- *24.0317 My greatest accomplishment so far... creating a shopping list for components :) [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).*
-- *24.0315 HITL simulation: Jetson Nano performs object recognition and in response sends land command to Pixhawk 6c FC. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc).*
-- *24.0308 New website (just a blog for now) is up! See [ZiptieAI.com](https://ziptieai.com).*
-- *24.0306 HITL sim works on my new Pixhawk 6c! See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4).*
+- *24.0320 HITL 3-1 for PX4 page updated. My progress so far and best guess at how to proceed. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc).*
+- *24.0310 [ZiptieAI.com](https://ziptieai.com) updated.*
 
 This is the Git wiki for the zip tie AI drone project. 
 
