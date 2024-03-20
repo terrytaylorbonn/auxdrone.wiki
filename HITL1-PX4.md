@@ -17,7 +17,7 @@ The diagram below summarizes the components and connections for HITL.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b809f00a-d601-4aa9-9661-88193283ec42)
 
 
-This page has 3 sections:
+This page sections:
 
 - **#4 "HITL final testing**.
 - **#3 Nano <> 6c connection (wiring)**. Exploring the various options to connect Nano and 6c (also explore Win11, Ubuntu connections). I am new to this, so its messy learning experience :) .
@@ -26,9 +26,14 @@ This page has 3 sections:
 
 ### #4 HITL final testing 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/735b4b56-c352-47b0-b171-b9e31c180124)
+
 xxxx
 
 ### #3 Nano <> 6c connection (wiring) (24.0318 )
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21b889b7-3b49-4a58-a7e2-d3061b30436a)
+
 
 Goal is Nano_J41_or_USB <> 6c_TELEM2_or_USB-TTL. But *I want to avoid 6c_J41_or_USB <> 6c_USB-C because I want to use the 6c_USB-C for the Ubuntu<>6c HITL connection.* Description of attempted solutions below. For details and notes see [3.1-3_hitl1_px4_nano_6c_wiring_v10_(deleted_shopping)_WIN11_24.0318.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
