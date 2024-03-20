@@ -1,4 +1,8 @@
-24.0318  
+24.0319 
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bfdf1d65-7201-4652-bb85-f9556029f22c)
+
 
 This page has 3 sections:
 
