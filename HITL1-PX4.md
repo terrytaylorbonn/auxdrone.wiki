@@ -32,6 +32,8 @@ xxxx
 
 ### #3 Nano <> 6c connection (wiring) (24.0318 )
 
+Determine actual flight wiring that works. And test.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21b889b7-3b49-4a58-a7e2-d3061b30436a)
 
 
@@ -49,9 +51,9 @@ My attempted solutions (this is all new to me):
 
 ### #2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC (24.0315)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/35610b59-8cb7-4ae0-9191-c1e2953aacfe)
+Verify that Nano/camera object recognition and Pymavlink flight commands (Mavlink) work.
 
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8091adba-829b-4057-9098-f5741d8d242f)
 
 For details and notes see [3.1-2_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
@@ -82,7 +84,9 @@ Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
 
 ### #1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC (24.0306)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/60b207de-655a-4287-9058-0158fe2c27e2)
+Test that jMAVsim works with the FC.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b98d7520-0fb7-4821-8e43-531afca382c6)
 
 HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v06_24.0306.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
