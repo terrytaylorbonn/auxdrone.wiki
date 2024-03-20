@@ -20,7 +20,7 @@ This page summarizes main test stages (latest first):
 
 
 
-### #4 Final sim test
+### #4 Final sim test (only a 1 page draft doc for now)
 
 The #4 goal is sim flight testing using HW2 (the battery + power distribution (PD) module (**part of the copter frame kit**)). At this point (24.0320), much of this is a guess. But I think something like following diagram. See doc [3.1-4_hitl1_px4_nano-6c_final_testing_v01_24.0320.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
