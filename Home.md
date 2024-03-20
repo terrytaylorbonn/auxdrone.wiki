@@ -1,4 +1,4 @@
-- *24.0320 [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc) describes my recent progress and general approach to HITL testing. [FRP1 Holybro X500](https://github.com/terrytaylorbonn/auxdrone/wiki/FRP1-Holybro-X500) will document how I finally (after months of dithering around) got something real into the air :).*
+- *24.0320 [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc) describes my recent progress and general approach to HITL testing. [FRP1 Holybro X500](https://github.com/terrytaylorbonn/auxdrone/wiki/FRP1-Holybro-X500) will document how I finally (after months of dithering around with AI and simulation) got something real into the air :).*
 - *24.0319 [ZiptieAI.com](https://ziptieai.com) updated.*
 
 This is the Git wiki for the zip tie AI drone project. 
