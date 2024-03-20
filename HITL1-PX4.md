@@ -3,8 +3,8 @@
   - FC (Pixhawk with PX4 firmware)
   - Nano (CC, the AI computer with its AI camera)
 - Almost all real components are used (the goal is to test real components and connections without flight as much as possible):
-  - Only real are those not in the simulation box
-  - The frame (with PD, ESCs, motors, and battery) and sensors (GSP, inertial) could be non-flight tested (power up, etc; tie the frame down to avoid takeoff)
+  - Those not in the simulation box can be tested real for flight simulation.
+  - The frame (with PD, ESCs, motors, and battery) and sensors (GSP, inertial) could be non-flight tested (power up, etc; tie the frame down to avoid takeoff).
   - The real battery and PD (power distribution) could be tested for real during flight simulation.
 - The connections 
   - In part 1 everthing was simulated (connections were TDP, UDP, USB, etc). 
