@@ -24,9 +24,14 @@ This page sections:
 - **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
 - **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
 
+
+
+
+
+
 ### #3b Final sim test
 
-The #4 goal is power-on testing of a completely wired and ready to fly system (the next step is flight testing). At this point (24.0320), much of this is a guess. But I think 
+The #3b goal is power-on testing of a completely wired and ready to fly system (the next step is flight testing). At this point (24.0320), much of this is a guess. But I think 
 - Assemble the complete drone. 
 - Complete HW2 and HW3 wiring. 
 - Power on with battery.
@@ -36,9 +41,6 @@ The #4 goal is power-on testing of a completely wired and ready to fly system (t
 
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/735b4b56-c352-47b0-b171-b9e31c180124)
-
-xxxx
 
 ### #3a Flight ready wiring (24.0318 )
 
@@ -57,6 +59,10 @@ My attempted solutions (this is all new to me):
   - Try-1 (FAILS): **NanoDK J41 <> 6c TELEM2 TTL**. Could not get it to work. 
   - Try-2 (WORKS): **Win11 <> Nano J41**. Shows that J41 works. "The J41 UART is a 3.3V TTL signal. An easy way to communicate with the UART from another computer is via a TTL to USB Serial Cable. In the video, we use an Adafruit USB to TTL Serial Cable – Debug / Console Cable [954] available from Amazon. Most computers have a USB port, just plug the cable into the USB port."  https://jetsonhacks.com/2019/10/10/jetson-nano-uart
   - Try-3 (TODO): **Nano J41 <> xx** 
+
+
+
+
 
 ### #2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC (24.0315)
 
@@ -91,6 +97,9 @@ Setup (1 green camera, 2 grey Nano, 4 yellow QGC on Ubuntu, red Pixhauw 6c FC).
 <br/>
 
 
+
+
+
 ### #1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC (24.0306)
 
 Test that jMAVsim works with the FC.
@@ -104,10 +113,12 @@ HITL sim works on my new Pixhawk 6c! For details and notes see [3.1_hitl1_px4_v0
 <br/>
 <br/>
 
+
+
+
+
+
 ### NOTES ===================================
-
-
-
 
 https://discuss.ardupilot.org/t/pixhawk-led-definitions/1139/3 
 
