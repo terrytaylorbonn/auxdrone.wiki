@@ -14,8 +14,7 @@ The diagram below summarizes the components and connections for HITL.
   - In this part 3 the real flyready platform connections need to be made (not always simple).
 
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bfdf1d65-7201-4652-bb85-f9556029f22c)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b809f00a-d601-4aa9-9661-88193283ec42)
 
 
 This page has 3 sections:
