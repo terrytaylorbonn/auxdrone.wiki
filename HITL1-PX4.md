@@ -1,16 +1,15 @@
-24.0319 TERRY: 
-- In part 1 everthing was simulated (connections were TDP, UDP, USB, etc). 
-- In part 2 the focus was on AI algorithms (camera was connected via USB).
-- In this part 3 the real connections need to be made. And its not simple.
-
-Diagram below summarizes the components and connections for what I got to work (and plan to get working) for HITL. 
+24.0319 TERRY: Diagram below summarizes the components and connections for what I got to work (and plan to get working) for HITL. 
 - Core components are 
   - FC (Pixhawk with PX4 firmware)
   - Nano (CC, the AI computer with its AI camera)
 - All components are
   - Real (not simulated) or
   - Simulated
-- The connections will all be described as implemented
+- The connections will all be described as implemented. 
+  - In part 1 everthing was simulated (connections were TDP, UDP, USB, etc). 
+  - In part 2 the focus was on AI algorithms (camera was connected via USB).
+  - In this part 3 the real connections need to be made. And its not simple.
+
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bfdf1d65-7201-4652-bb85-f9556029f22c)
