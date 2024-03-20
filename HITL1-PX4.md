@@ -6,8 +6,6 @@ This is section **3-1 HITL for PX4 firmware** (I am using Pixhawk 6c hardware). 
 - jMAVsim flight testing (emulation of the missing copter HW)
 - while (from #1-4) increasing the amount of real HW (without actual building the copter (that's part 4)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c630a93-9cec-4e7f-bd62-4a784d264c00)
-
 This page summarizes main test stages (latest first):
 
 - **#4 Final HITL test** with 
@@ -15,7 +13,9 @@ This page summarizes main test stages (latest first):
   - max realistic HW connections
 - **#3 Flight ready wiring**. Finding working way to flight-ready connect HW (also explore Win11, Ubuntu test connections). I am new to this, so its messy learning experience :) .
 - **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
-- **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
+- **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB. Shown in the following diagram.
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c630a93-9cec-4e7f-bd62-4a784d264c00)
 
 
 
