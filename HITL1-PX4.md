@@ -6,7 +6,7 @@ This is section **HITL for PX4 firmware** (I am using Pixhawk 6c hardware). The 
 - jMAVsim flight testing (emulation of the missing copter HW)
 - while (from #1-3b) increasing the amount of real HW (without actual building the copter (that's part 4)
 
-This page summarizes main test stages:
+This page summarizes main test stages (latest first):
 
 - **#3b Final HITL test** with 
   - max HW
