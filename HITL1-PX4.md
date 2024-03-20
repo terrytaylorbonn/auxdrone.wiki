@@ -24,13 +24,19 @@ This page sections:
 - **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
 - **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
 
-### #4 HITL final testing 
+### #4 HITL final testing (sim ground test; no sim flight)
+
+The #4 goal is power-on testing of a completely wired and ready to fly system (the next step is flight testing). At this point (24.0320), much of this is a guess. But I think 
+- Assemble the complete drone. 
+- Complete HW2 and HW3 wiring. 
+- Power on with battery.
+- No flight sim (for one thing, inertial and GPS would give false data). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/735b4b56-c352-47b0-b171-b9e31c180124)
 
 xxxx
 
-### #3 Nano <> 6c connection (wiring) (24.0318 )
+### #3 Real Nano <> 6c wiring (+ sim flight test) (24.0318 )
 
 Determine actual flight wiring that works. And test.
 
