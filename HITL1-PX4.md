@@ -44,6 +44,10 @@ My attempted solutions (this is all new to me):
 
 ### #2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC (24.0315)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/35610b59-8cb7-4ae0-9191-c1e2953aacfe)
+
+
+
 For details and notes see [3.1-2_hitl1_px4_nano+camera+objrecog_v16_24.0315.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
 My long term goal is an intelligent AI drone. The drone follows a flight plan or is flown manually. The drone has a companion computer (Nano) and camera. When the drone recognizes an object, it takes specific action (maybe asking the operator first, as in this demo). This demo is close to that goal. It misses that goal in the following ways
