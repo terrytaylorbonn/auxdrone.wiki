@@ -24,21 +24,18 @@ This page summarizes main test stages (latest first):
 
 ### #4 Final sim test
 
-The #4 (3b) goal is sim flight testing using HW2 (the battery + power distribution (PD) module (**part of the copter frame kit**)). At this point (24.0320), much of this is a guess. But I think something like following diagram.
+The #4 goal is sim flight testing using HW2 (the battery + power distribution (PD) module (**part of the copter frame kit**)). At this point (24.0320), much of this is a guess. But I think something like following diagram.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dbaaa0ec-c61e-4d4b-81f2-1aaa4a1f88bd)
-
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4c4e1035-2881-4702-b2d6-3c9b19fadf62)
 
 
 
 
-### #3 (3a) Flight ready wiring for HW1 (24.0318)
+### #3 Flight ready wiring for HW1 (24.0318)
 
 Determine actual flight wiring that works. And test. This is turning out to be more difficult than I thought. All I have gotten working so far between the Nano and 6c is [ Nano dev kit USB <> 6c USB TTL port (on front of device) ]. See section *"7.4b nano usb <> 6c usb ttl W/ Generic USB (WORKS!!) 24.0318"* in doc [3.1-3_hitl1_px4_nano-6c_connection_v15_24.0320.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aa6dc0c6-db9e-48ab-93f7-c301f8dde748)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4d0d726c-97e4-4aee-8207-7a3f24a24f91)
 
 
 
