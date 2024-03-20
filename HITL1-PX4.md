@@ -1,34 +1,19 @@
 24.0320 TERRY: This page is WIP and will be shortened greatly soon.
 
-
 Previously
   - In part 1 everything was simulated (connections were TDP, UDP, USB, etc). 
   - In part 2 the focus was on AI algorithms (camera was connected via USB).
 
-In this part 3 the focus is only flight sim testing 
+In this part 3 the focus is only HITL testing, with 
+- jMAVsim flight testing (emulation of the missing copter HW)
+while gradually (from #1-3) increasing 
 - Max amount of real HW (without actual building the copter; that is Part 4)
-- jMAVsim flight testing (and emulation of the missing copter HW)
-
-
-
-
-
-The diagram below summarizes the components and connections for HITL. 
-- Core components are 
-  - FC (Pixhawk with PX4 firmware)
-  - Nano (CC, the AI computer with its AI camera)
-- Almost all real components are used (the goal is to test real components and connections without flight as much as possible):
-  - Those not in the simulation box can be tested real for flight simulation.
-  - The real frame (with PD, ESCs, motors, and battery) and real sensors (GSP, inertial) could be non-flight tested (power up, etc; tie the frame down to avoid takeoff).
-  - The real battery and PD (power distribution) could be tested for real during flight simulation (TERRY: PUT THESE IN OWN BOX).
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b809f00a-d601-4aa9-9661-88193283ec42)
-
 
 This page sections:
 
-- **#3b Final sim test**. 
+- **#3b Final sim test**. Sim test with 
+  - max HW
+  - max realistic HW connections
 - **#3a Flight ready wiring**. (was "Nano <> 6c connection (wiring)"). Exploring the various options to connect Nano and 6c (also explore Win11, Ubuntu connections). I am new to this, so its messy learning experience :) .
 - **#2 Jetson Nano Object recognition sends land command to Pixhawk 6c FC**. To #1 add Nano + camera. Nano object_recog's a person (me), then (via UDP) using Pymavlink sends Mavlink command to force land the copter.
 - **#1 HITL on PX4 (firmware) / Pixhawk 6C (hardware) using jMavSim + QGC**. Ubuntu runs copter frame + world sim with real 6c (FC). Ubuntu connected to 6c via USB.
