@@ -1,3 +1,5 @@
+20.0320 (just a wild guess at how to get the copter finally into the air)
+
 After HITL, its time to 
 - Complete assemly of drone
 - Initial power-on test with no takeoff (could do this at home)
