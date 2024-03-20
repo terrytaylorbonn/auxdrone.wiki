@@ -1,6 +1,8 @@
 24.0320 
 
-In part 1 everything was simulated (connections were TDP, UDP, USB, etc). In part 2 the focus was on AI algorithms (camera was connected via USB). In this part 3 the focus is HITL testing, with 
+Part 1 was total sim (connections were TDP, UDP, USB, etc). Part 2 was AI algorithms. 
+
+This part 3 is HITL testing, with 
 - jMAVsim flight testing (emulation of the missing copter HW)
 - while gradually (from #1-3) increasing Max amount of real HW (without actual building the copter; that is Part 4)
 
