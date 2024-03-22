@@ -1,10 +1,10 @@
 Part 3 is **HITL (hardware in the loop) simulation** (part 1 was total sim (connections were TDP, UDP, USB, etc) and part 2 was AI algorithms). 
 
-This is HITL section **3-1 for PX4 firmware** (I am using Pixhawk 6c). The focus is on
+This Part 3 section **3-1 for PX4 firmware** (I am using Pixhawk 6c). The focus is on
 - jMAVsim flight testing (emulation of the missing copter HW)
 - while (from #1-4) increasing the amount of real HW (without actual building the copter (that's part 4)
 
-This page summarizes main test stages (latest first):
+This page summarizes main test stages (latest first) (this is my own conceptual approach... I could very well be mistaken in my assumptions):
 
 - **#4 Final HITL test** using the max possible of 
   - Real HW
