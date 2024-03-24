@@ -10,6 +10,17 @@ The reason for this is quite simple: The key hobbyist drone software is **open s
 - A few (really great) **developers do the core work for free**. But they have limited motivation to make it easier for newbies to get involved (after all, they spent a great deal of time hacking their way into the business). The result is a lot of things are missing or outdated. 
 - Drone expert hobbyists (often Youtube bloggers) create **documentation (docs, Youtube, demos, etc) for their fellow hobbyist-experts** (not newbies). They may claim its for the newbies, but they leave out key details or gloss over problems (you don't notice the missing core info until you try to do something). They are also **very concerned about maintaining good relationships with manufacturers** that send them free stuff to praise on their blogs.
 
+A good example is when I recently for the first time connected (wirelessly) an RC (what you hold in your hands while manually flying a drone, often called a "transmitter", "TX") to the "receiver" (the small device on the drone, sometimes referred to as "RX"). Note that both devices transmit and receiver :) . the  that receives/ 
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/eba3105f-54fa-4921-9512-595a90349493)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9e11ff36-9143-441e-9694-33cd3a7b21ee)
+
+
+
+
+
+
 An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (no just know how to operate the latest toys).
 
 And the affordable proprietary solutions are all **from mainland China**. This also brings big concerns about
