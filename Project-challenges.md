@@ -7,7 +7,7 @@ There have been some unexpected, rather challenging aspects of this project:
 
 The reason for this is quite simple: The key hobbyist drone software is **open source**. 
 
-- You are really dependent on a few (really great) developers who are doing a lot of core work for free. But they have limited motivation to make it easier for newbies to get involved (after all, they spent a great deal of time hacking their way into the business). The result is a lot of things are missing or outdated. 
+- A few (really great) **developers do the core work for free**. But they have limited motivation to make it easier for newbies to get involved (after all, they spent a great deal of time hacking their way into the business). The result is a lot of things are missing or outdated. 
 - Drone expert hobbyists (often Youtube bloggers) create **documentation (docs, Youtube, demos, etc) for their fellow hobbyist-experts** (not newbies). They may claim its for the newbies, but they leave out key details or gloss over problems (you don't notice the missing core info until you try to do something). They are also **very concerned about maintaining good relationships with manufacturers** that send them free stuff to praise on their blogs.
 
 xxxxxxxxxxxxxxxx
