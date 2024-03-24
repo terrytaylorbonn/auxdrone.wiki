@@ -1,3 +1,5 @@
+This wiki page is longer than most, but I highly recommend that any "newbie" (newcomers to this hobby/profession) read this to understand what you are getting into before investing your time. 
+
 #### The unexpected challenges
 
 There have been some unexpected, rather challenging aspects of this project:
@@ -16,9 +18,11 @@ I recently for the first time connected (wirelessly) an RC (*below left*, what y
  
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/22e78e75-c6c6-40b8-beaa-9b432ffc29d3)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9e11ff36-9143-441e-9694-33cd3a7b21ee)
 
-The configuration for this was insanely complicated (many steps), chaotic (errors), and confusing (terminology, no docs) (the dreaded 3 C's). For details see **chapter "RC<>RP1 setup" in [3.1-4_hitl1_px4_final_testing_.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)**. The best source of info was from the wild, straight-talking, irreverant "drain man" Youtuber (link in the doc). I spent 2+ days on this. I had to install a different Python version. I have to first install an old version on the RX before installing the latest version. **Nowhere did I find a basic simple explanation of (1) what we were trying to do and (2) the steps to do it** (for just one example configuration; my docx is a WIP that will explain this). I really appreciated the responses I got to my posted question in a forum, but nothing helped ("everything you need to know is in the docs", no, the details are NOT there). 
+The configuration for this was insanely complicated (many steps), chaotic (errors), and confusing (terminology, no docs) (the dreaded 3 C's). For details on how I accomplished it for my setup (2 days of effort) see **chapter "RC<>RP1 setup" in [3.1-4_hitl1_px4_final_testing_.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)**. The best source of info was from the wild, straight-talking, irreverant "drain man" Youtuber (link in the doc). 
 
+I spent 2+ days on this. I had to install a different Python version. I have to first install an old version on the RX before installing the latest version. **Nowhere did I find a basic simple explanation of (1) what we were trying to do and (2) the steps to do it** (for just one example configuration; my docx is a WIP that will explain this). I really appreciated the responses I got to my posted question in a forum, but nothing helped ("everything you need to know is in the docs", no, the details are NOT there). 
 
+#### Switch to proprietary systems?
 
 
 An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (no just know how to operate the latest toys).
