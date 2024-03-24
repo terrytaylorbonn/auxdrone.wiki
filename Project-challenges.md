@@ -42,6 +42,19 @@ Note that affordable proprietary solutions are all **from mainland China**, whic
 
 ### 4 The Elon Musk school of drone dev 
 
+My goal is to hack my way through the complete process of building an AI drone. Its important to test often and to have options. If one thing doesn't work, then have another way. It would be nice if I had an expert to guide me through the process, but there are advantages of doing it alone.
+
+For example, for now I have given up on using the RC to do the first flight of my near-future flyable drone (amazingly, I have spent months on this project and have yet to fly an actual drone; I have been focusing on simulation and AI). I can't figure how to connect it to the Pixhawk 6c flight controller (FC) (I connected it wirelessly to the "receiver", but I dont think the receiver is connected to the FC). And I have not been able to figure out how to connect my RC to QGC (QGroundControl).  
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0870091-34bd-45c6-b768-f546c93c4e0c)
+
+
+
+"1a Mad’s: Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit" [4_C1_5_drone-build_v06_24.0103_0323.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)
+
+
+Won't be perfect, but I will learn a lot along the way. And then go back and refine, rework, rehack. And finally end
+
 
 
 
