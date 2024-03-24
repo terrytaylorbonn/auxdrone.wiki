@@ -1,4 +1,4 @@
-This wiki page is longer than most, but I highly recommend that any "lone wolf" (working by yourself) "newbie" (newcomers to the drone hobby/profession) read this to understand what you are getting into before investing your time. Contents:
+This wiki page is much longer than most, but I highly recommend that any "lone wolf" (working by yourself) "newbie" (newcomers to the drone hobby/profession) read this to understand what you are getting into before investing your time. Contents:
 
 - 1 The unexpected challenges
 - 2 A recent example (24.0324)
@@ -48,12 +48,14 @@ For example, for now I have given up on using the RC to do the first flight of m
 
 The chapter "1a Mad’s: Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit" in document [4_C1_5_drone-build_v06_24.0103_0323.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) is a great Youtube from an expert. He builds the drone kit that I will order (very soon) and build. Its a great video, that leaves out lots of details. 
 
+For example, @ 18:00 in the [video](https://www.youtube.com/watch?v=27rbxCeCq4Y) he shows the wired FC. Fantastic. But he never talks about the all of the details of the wiring and config! 
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/85b887f9-0fa7-46ef-8f5f-c489547fa97e)
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0870091-34bd-45c6-b768-f546c93c4e0c)
 
-
+ 
 
 
 Won't be perfect, but I will learn a lot along the way. And then go back and refine, rework, rehack. And finally end
