@@ -5,6 +5,7 @@ There have been some unexpected, rather challenging aspects of this project:
 - Much of the drone software is **open source** (you get what you pay for).
 - You are really dependent on a few (really great) people who are doing a lot of core work for free. The problem is that often the **documentation (docs, Youtube, demos, etc) is created for experts** (not newbies). There isn't a lot of drive to make things accessible to newcomers (you don't notice the missing core info until you try to do something). Critical details are often glossed over or not mentioned. **This is a major reason why I created ZiptieAI.com.**
 
+xxxxxxxxxxxxxxxx
 
 - **The experts focus on unimportant (for newbies) details**. 
 - **Documentation is outdated**. Many 
