@@ -12,9 +12,8 @@ The reason for this is quite simple: The key hobbyist drone software is **open s
 
 A good example is when I recently for the first time connected (wirelessly) an RC (what you hold in your hands while manually flying a drone, often called a "transmitter", "TX") to the "receiver" (the small device on the drone, sometimes referred to as "RX"). Note that both devices transmit and receiver :) . the  that receives/ 
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/eba3105f-54fa-4921-9512-595a90349493)  
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9e11ff36-9143-441e-9694-33cd3a7b21ee)
+ 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/22e78e75-c6c6-40b8-beaa-9b432ffc29d3)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9e11ff36-9143-441e-9694-33cd3a7b21ee)
 
 
 
