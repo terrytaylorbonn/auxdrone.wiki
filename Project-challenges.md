@@ -58,6 +58,4 @@ But the big part I was waiting for was how he got the RC connected to the FC, an
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0870091-34bd-45c6-b768-f546c93c4e0c)
 
-Anyway, I need to get a copter into the air, try to fly it with a simple mission (flight plan), control it with QGC, and if necessary keep the drone on a "short leash". Get it in the air and test the AI (Jetson Nano computer and camera). The main thing is keep working toward the goal, ziptie together anything that works, and go back and fix things later.
-
-What I'd call the SpaceX approach. Just keep working at it until you get it right.
+Anyway, I need to get a copter into the air, try to fly it with a simple mission (flight plan), control it with QGC, and if necessary keep the drone on a "short leash". Get it in the air and test the AI (Jetson Nano computer and camera). The main thing is keep working toward the goal, ziptie together anything that works, and go back and fix things later. **The SpaceX, ZiptieAI approach. Just keep working at it until you get it right**.
