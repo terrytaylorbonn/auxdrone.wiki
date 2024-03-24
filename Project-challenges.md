@@ -3,7 +3,7 @@ This wiki page is much longer than most, but I highly recommend that any "lone w
 - 1 The unexpected challenges
 - 2 A recent example (24.0324)
 - 3 Switch to proprietary systems?
-- 4 The Elon Musk school of drone dev 
+- 4 The SpaceX school of drone dev 
 
 
 
@@ -40,7 +40,7 @@ Note that affordable proprietary solutions are all **from mainland China**, whic
 - **Delivery**.
 - **Installation of drivers and software from China** *(I will address these issues in the future)*. 
 
-### 4 The Elon Musk school of drone dev 
+### 4 The SpaceX school of drone dev 
 
 My goal is to hack my way through the complete process of building an AI drone. Its important to test often and to have options. If one thing doesn't work, then have another way. It would be nice if I had an expert to guide me through the process, but there are advantages of doing it alone.
 
@@ -56,12 +56,6 @@ But the big part I was waiting for was how he got the RC connected to the FC, an
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0870091-34bd-45c6-b768-f546c93c4e0c)
 
- 
+Anyway, I need to get a copter into the air, try to fly it with a simple mission (flight plan), control it with QGC, and if necessary keep the drone on a "short leash". Get it in the air and test the AI (Jetson Nano computer and camera). The main thing is keep working toward the goal, ziptie together anything that works, and go back and fix things later.
 
-
-Won't be perfect, but I will learn a lot along the way. And then go back and refine, rework, rehack. And finally end
-
-
-
-
-
+What I'd call the SpaceX approach. Just keep working at it until you get it right.
