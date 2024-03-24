@@ -16,7 +16,7 @@ I recently for the first time connected (wirelessly) an RC (*below left*, what y
  
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/22e78e75-c6c6-40b8-beaa-9b432ffc29d3)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9e11ff36-9143-441e-9694-33cd3a7b21ee)
 
-The configuration for this was insanely complicated, chaotic, and confusing (the 3 C's). For details chapter "RC<>RP1 setup" in [3.1-4_hitl1_px4_final_testing_.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t). 
+The configuration for this was insanely complicated, chaotic, and confusing (the 3 C's). For details see **chapter "RC<>RP1 setup" in [3.1-4_hitl1_px4_final_testing_.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)**. 
 
 
 
