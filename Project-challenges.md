@@ -7,7 +7,7 @@ This wiki page is longer than most, but I highly recommend that any "lone wolf" 
 
 
 
-#### 1 The unexpected challenges
+### 1 The unexpected challenges
 
 There have been some unexpected, rather challenging aspects of this project:
 
@@ -19,7 +19,7 @@ The reason for this is quite simple: The key hobbyist drone software is **open s
 - A few (really great) **developers do the core work for free**. But they have limited motivation to make it easier for newbies to get involved (after all, they spent a great deal of time hacking their way into the business). The result is a lot of things are missing or outdated. 
 - Drone expert hobbyists (often Youtube bloggers) create **documentation (docs, Youtube, demos, etc) for their fellow hobbyist-experts** (not newbies). They may claim its for the newbies, but they leave out key details or gloss over problems (you don't notice the missing core info until you try to do something). They are also **very concerned about maintaining good relationships with manufacturers** that send them free stuff to praise on their blogs.
 
-#### 2 A recent example (24.0324)
+### 2 A recent example (24.0324)
 
 I recently for the first time connected (wirelessly) an RC (*below left*, what you hold in your hands while manually flying a drone, often called a "transmitter", "TX") to the "receiver" (*below right in the red square*, the small device on the drone, sometimes referred to as "RX"). Note that both devices transmit and receive :) (something never explained). 
  
@@ -29,7 +29,7 @@ The configuration for this was insanely complicated (many steps), chaotic (error
 
 I spent 2+ days on this. I had to downgrade (to 3.11) Python on my PC. I had to first install an old version on the RX before installing the latest version. **Nowhere did I find a basic simple explanation of (1) what we were trying to do and (2) the steps to do it** (for just one example configuration; my docx is a WIP that will explain this). I really appreciated the responses I got to my posted question in a forum, but nothing helped ("everything you need to know is in the docs", no, the details are NOT there). 
 
-#### 3 Switch to proprietary systems?
+### 3 Switch to proprietary systems?
 
 An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (not just know how to operate the latest toys). And this kind of knowledge just might be your ticket to a new drone dev job.
 
@@ -40,7 +40,7 @@ Note that affordable proprietary solutions are all **from mainland China**, whic
 - **Delivery**.
 - **Installation of drivers and software from China** *(I will address these issues in the future)*. 
 
-#### 4 The Elon Musk school of drone dev 
+### 4 The Elon Musk school of drone dev 
 
 
 
