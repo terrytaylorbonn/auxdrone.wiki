@@ -1,4 +1,4 @@
-This wiki page is longer than most, but I highly recommend that any "newbie" (newcomers to this hobby/profession) read this to understand what you are getting into before investing your time. 
+This wiki page is longer than most, but I highly recommend that any "lone wolf" (working by yourself) "newbie" (newcomers to the drone hobby/profession) read this to understand what you are getting into before investing your time. 
 
 #### The unexpected challenges
 
@@ -24,13 +24,12 @@ I spent 2+ days on this. I had to install a different Python version. I have to 
 
 #### Switch to proprietary systems?
 
+An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (not just know how to operate the latest toys). And this kind of knowledge just might be your ticket to a new drone dev job.
 
-An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (no just know how to operate the latest toys).
+Note that affordable proprietary solutions are all **from mainland China**, which causes concerns about 
 
-And the affordable proprietary solutions are all **from mainland China**. This also brings big concerns about
-
-- **Payment methods** (giving your credit card info to a mainland entity).
+- **Payment methods** (sharing your credit card info).
 - **Quality issues (returns), documentation, etc.**
 - **Delivery**.
-- **Installing drivers and software from China** *(I will address these issues in the future)*. 
+- **Installation of drivers and software from China** *(I will address these issues in the future)*. 
 
