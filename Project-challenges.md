@@ -46,12 +46,13 @@ My goal is to hack my way through the complete process of building an AI drone. 
 
 For example, for now I have given up on using the RC to do the first flight of my near-future flyable drone (amazingly, I have spent months on this project and have yet to fly an actual drone; I have been focusing on simulation and AI). I can't figure how to connect it to the Pixhawk 6c flight controller (FC) (I connected it wirelessly to the "receiver", but I dont think the receiver is connected to the FC). And I have not been able to figure out how to connect my RC to QGC (QGroundControl).  
 
-The chapter "1a Mad’s: Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit" in document [4_C1_5_drone-build_v06_24.0103_0323.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) is a great Youtube from an expert. He builds the drone kit that I will order (very soon) and build. Its a great video, that leaves out lots of details. 
+The chapter "1a Mad’s: Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit" in document [4_C1_5_drone-build_v06_24.0103_0323.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) is a great Youtube from an expert. He builds the drone kit that I will order (very soon) and build. Its a great video, that unfortunately leaves out lots of details (that typical buyers of this kit need). 
 
 For example, @ 18:00 in the [video](https://www.youtube.com/watch?v=27rbxCeCq4Y) he shows the wired FC. Fantastic. But he never talks about the all of the details of the wiring and config! 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/85b887f9-0fa7-46ef-8f5f-c489547fa97e)
 
+But the big part I was waiting for was how he got the RC connected to the FC, and then calibrated in QGC @21:45. I have no idea how to do this, never seen the details anywhere (I talked about my problems with the RC above in section "2 A recent example"). Its probably not rocket science, but why can't anyone simply give the details?
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0870091-34bd-45c6-b768-f546c93c4e0c)
 
