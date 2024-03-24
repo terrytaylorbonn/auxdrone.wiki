@@ -12,8 +12,10 @@ The reason for this is quite simple: The key hobbyist drone software is **open s
 
 An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (no just know how to operate the latest toys).
 
-This also brings up a few other project challenges and concerns:
+And the affordable proprietary solutions are all **from mainland China**. This also brings big concerns about the safety of
 
-- Much of **core tech is made in China**. None of the experts talk about the concerns of newbies about buying from China (after all, the expert bloggers are getting free stuff from the Chinese manufacturers). Is it safe to pay with credit cards, delivery, etc etc. Quality issues, documentation, etc.
-- You inevitably need to install drivers and software from China. A real security concern *(I will address these issues in the future)*. 
+- **Payment methods** (giving your credit card info to a Chinese entity).
+- **Quality issues (returns), documentation, etc.**
+- **Delivery**.
+- **Installing drivers and software from China**. A real security concern *(I will address these issues in the future)*. 
 
