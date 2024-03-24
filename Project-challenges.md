@@ -1,4 +1,4 @@
-(First version 24.0324)
+#### The unexpected challenges
 
 There have been some unexpected, rather challenging aspects of this project:
 
