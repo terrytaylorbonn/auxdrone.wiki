@@ -33,3 +33,9 @@ Note that affordable proprietary solutions are all **from mainland China**, whic
 - **Delivery**.
 - **Installation of drivers and software from China** *(I will address these issues in the future)*. 
 
+#### The Elon Musk school of drone dev 
+
+
+
+
+
