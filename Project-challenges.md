@@ -2,8 +2,8 @@
 
 There have been some unexpected, rather challenging aspects of this project:
 
-- **Few examples with (complete) details**. This is THE big challenge. Usually you can figure out what to do for your particular configuration if you have just one well documented step-by-step example. For example, the **[Intelligent Quads Youtube series (AP1-5)](Part-1-Total-simulation)** gave me my start with drones. The series is almost 5 years old and outdated, but its the ONLY such example with step-by-step instructions.
-- **No organized conceptual overview**. The Quads example was one of the *very few* examples that really focused on the conceptual overview (as I do). 
+- **Few examples with (complete) details**. This is THE big challenge. Usually you can figure out what to do for your particular configuration if you have just one well documented step-by-step example. For example, the **[Intelligent Quads Youtube series (AP1-5)](Part-1-Total-simulation)** gave me my start with drones. The series is almost 5 years old and outdated, but it has step-by-step instructions (which would have been much much easier to use if it was (1) updated constantly and (2) steps were numbered, as is the norm for ZiptieAI). 
+- **No organized conceptual overview**. The Quads example was one of the *very few* examples that really focused on the conceptual overview. 
 
 The reason for this is quite simple: Much of the drone software is **open source**. 
 
