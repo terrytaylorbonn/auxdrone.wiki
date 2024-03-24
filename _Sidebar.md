@@ -1,7 +1,7 @@
 **[Home](Home)**
 
 - [The project](Zip-tie-AI-drone-project)
-- [Project hurdles](Project-hurdles)
+- [Project challenges](Project-challenges)
 - [Project evolution](Project-evolution) 24.0310
 - [Project documentation](Documentation) 24.0306
 - [Project demos](Demos)
