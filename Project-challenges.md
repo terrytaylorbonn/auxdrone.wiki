@@ -12,7 +12,7 @@ The reason for this is quite simple: The key hobbyist drone software is **open s
 
 An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (no just know how to operate the latest toys).
 
-And the affordable proprietary solutions are all **from mainland China**. This also brings big concerns about the safety of
+And the affordable proprietary solutions are all **from mainland China**. This also brings big concerns about
 
 - **Payment methods** (giving your credit card info to a mainland entity).
 - **Quality issues (returns), documentation, etc.**
