@@ -12,7 +12,7 @@ The reason for this is quite simple: The key hobbyist drone software is **open s
 - A few (really great) **developers do the core work for free**. But they have limited motivation to make it easier for newbies to get involved (after all, they spent a great deal of time hacking their way into the business). The result is a lot of things are missing or outdated. 
 - Drone expert hobbyists (often Youtube bloggers) create **documentation (docs, Youtube, demos, etc) for their fellow hobbyist-experts** (not newbies). They may claim its for the newbies, but they leave out key details or gloss over problems (you don't notice the missing core info until you try to do something). They are also **very concerned about maintaining good relationships with manufacturers** that send them free stuff to praise on their blogs.
 
-#### For example
+#### A recent example (24.0324)
 
 I recently for the first time connected (wirelessly) an RC (*below left*, what you hold in your hands while manually flying a drone, often called a "transmitter", "TX") to the "receiver" (*below right in the red square*, the small device on the drone, sometimes referred to as "RX"). Note that both devices transmit and receive :) (something never explained). 
  
