@@ -14,8 +14,8 @@ An option would be to switch to DJI or other proprietary systems. But then you r
 
 And the affordable proprietary solutions are all **from mainland China**. This also brings big concerns about the safety of
 
-- **Payment methods** (giving your credit card info to a Chinese entity).
+- **Payment methods** (giving your credit card info to a mainland entity).
 - **Quality issues (returns), documentation, etc.**
 - **Delivery**.
-- **Installing drivers and software from China**. A real security concern *(I will address these issues in the future)*. 
+- **Installing drivers and software from China** *(I will address these issues in the future)*. 
 
