@@ -54,7 +54,7 @@ For example, @ 18:00 in the [video](https://www.youtube.com/watch?v=27rbxCeCq4Y)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/85b887f9-0fa7-46ef-8f5f-c489547fa97e)
 
-But the big part I was waiting for was how he got the RC connected to the FC, and then calibrated in QGC @21:45. I have no idea how to do this, never seen the details anywhere (I talked about my problems with the RC above in section "2 A recent example"). Its probably not rocket science, but why can't anyone simply give the details?
+But the big part I was waiting for was how he got the RC connected to the FC, and then calibrated in QGC @21:45. I have never seen the details anywhere (I talked about my problems with the RC above in section "2 A recent example"). I tried several ways, but some little detail is not right. Its probably not rocket science, but why can't anyone simply give the details?
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0870091-34bd-45c6-b768-f546c93c4e0c)
 
