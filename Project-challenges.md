@@ -1,4 +1,4 @@
-This wiki page is longer than most, but I highly recommend that any "lone wolf" (working by yourself) "newbie" (newcomers to the drone hobby/profession) read this to understand what you are getting into before investing your time. 
+This wiki page is longer than most, but I highly recommend that any "lone wolf" (working by yourself) "newbie" (newcomers to the drone hobby/profession) read this to understand what you are getting into before investing your time. Contents:
 
 - 1 The unexpected challenges
 - 2 A recent example (24.0324)
