@@ -2,8 +2,9 @@ This wiki page is much longer than most, but I highly recommend that any "lone w
 
 - 1 The unexpected challenges
 - 2 A recent example (24.0324)
-- 3 Switch to proprietary systems?
-- 4 The SpaceX school of drone dev 
+- 3 Ordering from mainland China (or "US-based" reps)
+- 4 Switch to proprietary systems?
+- 5 The SpaceX school of drone dev 
 
 
 
@@ -29,18 +30,23 @@ The configuration for this was insanely complicated (many steps), chaotic (error
 
 I spent 2+ days on this. I had to downgrade (to 3.11) Python on my PC. I had to first install an old version on the RX before installing the latest version. **Nowhere did I find a basic simple explanation of (1) what we were trying to do and (2) the steps to do it** (for just one example configuration; my docx is a WIP that will explain this). I really appreciated the responses I got to my posted question in a forum, but nothing helped ("everything you need to know is in the docs", no, the details are NOT there). 
 
-### 3 Switch to proprietary systems?
+### 3 Ordering from mainland China (or "US-based" reps)
 
-An option would be to switch to DJI or other proprietary systems. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (not just know how to operate the latest toys). And this kind of knowledge just might be your ticket to a new drone dev job.
-
-Note that affordable proprietary solutions are all **from mainland China**, which causes concerns about 
+Most of the components are **from mainland China**, which causes concerns about 
 
 - **Payment methods** (sharing your credit card info).
 - **Quality issues (returns), documentation, etc.**
 - **Delivery**.
 - **Installation of drivers and software from China** *(I will address these issues in the future)*. 
 
-### 4 The SpaceX school of drone dev 
+Note that even if a company is ostensibly US-based, its still run like a mainland based company (I lived in the mainland for years, recognize certain habits).
+
+
+### 4 Switch to proprietary systems?
+
+An option would be to switch to DJI or other proprietary systems. DJI is maybe made in China, but their Western rep offices really are western companies. But then you really are just a consumer, and have very limited options to learn the inner core of how things work (a possibility with open source). ZiptieAI is about learning the ropes, self-education, so that you can ziptie together great custom solutions to specific requirmements ASAP (not just know how to operate the latest toys). And this kind of knowledge just might be your ticket to a new drone dev job.
+
+### 5 The SpaceX school of drone dev 
 
 My goal is to hack my way through the complete process of building an AI drone. Its important to test often and to have options. If one thing doesn't work, then have another way. It would be nice if I had an expert to guide me through the process, but there are advantages of doing it alone.
 
