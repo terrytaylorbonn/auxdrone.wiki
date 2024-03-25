@@ -48,13 +48,11 @@ An option would be to switch to DJI or other proprietary systems. DJI is maybe m
 
 ### 5 The SpaceX school of drone dev 
 
-My goal is to hack my way through the complete process of building an AI drone. Its important to test often and to have options. If one thing doesn't work, then have another way. It would be nice if I had an expert to guide me through the process, but there are advantages of doing it alone.
+The solution to all these challenges is the "SpaceX school of drone dev". Rather than trying to get everything perfect for that first liftout, you just start ziptieing together whatever you can get working ASAP and test. If one thing doesn't work, then try another option. If you hit the wall, go around it. 
 
 For example, for now I have given up on using the RC to do the first flight of my near-future flyable drone (amazingly, I have spent months on this project and have yet to fly an actual drone; I have been focusing on simulation and AI). I can't figure how to connect it to the Pixhawk 6c flight controller (FC) (I connected it wirelessly to the "receiver", and the receiver (RP1) is wired to 6c TELEM2, but I dont think the RP1<>6c connection is working). 
 
-And I have not been able to figure out how to connect my RC to QGC (QGroundControl).  
-
-The chapter "1a Mad’s: Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit" in document [4_C1_5_drone-build_v06_24.0103_0323.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) is a great Youtube from an expert. He builds the drone kit that I will order (very soon) and build. Its a great video, that unfortunately leaves out lots of details (that typical buyers of this kit need). 
+I thought I had found the info in a youtube expert video (see chapter "1a Mad’s: Holybro X500 V2 PX4 Drone - Pixhawk PX4 Development Kit" in document [4_C1_5_drone-build_v06_24.0103_0323.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)). He builds the drone kit that I will order (very soon) and build. But after learning hands-on more about how things work, I realize that he left out (glossed over) some rather important details (that typical buyers of this kit need). 
 
 For example, @ 18:00 in the [video](https://www.youtube.com/watch?v=27rbxCeCq4Y) he shows the wired FC. Fantastic. But he never talks about the all of the details of the wiring and config! 
 
