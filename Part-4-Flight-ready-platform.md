@@ -1,13 +1,18 @@
 In part 4 ([Gdrive](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) a complete flight ready platform is used (no simulation).
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
-
 
 
 Component source, building, configuration, and test flight are described for the following platforms (WIP):
 
 - [FRP1 Holybro X500](FRP1-Holybro-X500)
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
+
+- [FRP2 Homebrew FPV](Homebrew-FPV) 24.0328
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/83462ed6-696d-432d-a202-a3f0f529dbda)
+
 
 <br/><br/><br/><br/>
 
