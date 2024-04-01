@@ -1,4 +1,4 @@
-I am building a FPV drone.
+I am building a FPV drone (working on a new project). I am new to FPV's, so having to research quite a lot. 
 
 A few of the [docs](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) as of 24.0401.
 
