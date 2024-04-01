@@ -1,7 +1,7 @@
 **[Home](Home)**
 
 - [The project](Zip-tie-AI-drone-project)
-- **[Project challenges](Project-challenges) 24.0324**
+- **[Project challenges](Project-challenges)
 - [Project evolution](Project-evolution) 24.0310
 - [Project documentation](Documentation) 24.0306
 - [Project demos](Demos)
@@ -38,7 +38,7 @@
 - [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
-- [FRP1 Holybro X500](FRP1-Holybro-X500) **24.0320**
+- [FRP1 Holybro X500](FRP1-Holybro-X500) 
 - [FRP2 Homebrew FPV](Homebrew-FPV) **24.0401**
 
 [Notes](Notes)
