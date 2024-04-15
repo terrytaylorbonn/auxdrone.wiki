@@ -1,4 +1,9 @@
-I am building a FPV drone (working on a new project). I am new to FPV's, so having to research quite a lot. A bit chaotic right now.
+I recently designed and built at home (with no assistance) my first drone (shown below in flight at home on my workbench... don't try this at home :) ).
+
+NOTE: This drone is meant to be a test platform. My focus is on configuring various components (comm links), not on making FPV drone videos. The plywood frame gives me the elbow room I need and allows me to add and move around components in the future as required. I will add a PI5. I might add an FPV cam and VTX in the future.
+
+![20240414_213526](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0330c591-202c-4b09-b068-662716bac798)
+
 
 A few of the [docs](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) as of 24.0401 (do not contain any project confidential info, just my general research notes).
 
