@@ -1,4 +1,4 @@
-- *24.0401 New docs @ [FRP2 (flight ready platform #2) Homebrew FPV](Homebrew-FPV). I am taking a slight detour for a while to build an FPV drone.*
+- *24.0415 Successful flight test of my very first [Homebrew FPV](Homebrew-FPV)... in my kitchen!  24.0414
 - *24.0320 [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc) describes my recent progress and general approach to HITL testing. [FRP1 Holybro X500](https://github.com/terrytaylorbonn/auxdrone/wiki/FRP1-Holybro-X500) will document how I finally (after months of dithering around with AI and simulation) got something real into the air :).*
 - *24.0319 [ZiptieAI.com](https://ziptieai.com) updated.*
 
