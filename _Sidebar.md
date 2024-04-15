@@ -39,6 +39,6 @@
 
 **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
 - [FRP1 Holybro X500](FRP1-Holybro-X500) 
-- [FRP2 Homebrew FPV](Homebrew-FPV) **24.0401**
+- [FRP2 Homebrew FPV](Homebrew-FPV) **24.0415**
 
 [Notes](Notes)
