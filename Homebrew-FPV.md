@@ -4,6 +4,7 @@ NOTE: This drone is meant to be a test platform. My focus is on configuring vari
 
 ![20240414_213526](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0330c591-202c-4b09-b068-662716bac798)
 
+For details see [FRP2_2_fpv_quad_build_v07_24.0414.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-).
 
 A few of the [docs](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) as of 24.0401 (do not contain any project confidential info, just my general research notes).
 
