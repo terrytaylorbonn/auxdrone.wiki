@@ -9,7 +9,12 @@ Component source, building, configuration, and test flight are described for the
 
 - [FRP1 Holybro X500](FRP1-Holybro-X500) 
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/880b4b2a-0458-4dec-ac26-b36fbb13605d)
+
+
+
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14) 
 
 - [FRP2 Homebrew FPV](Homebrew-FPV)
 
