@@ -1,9 +1,12 @@
-In part 4 ([Gdrive](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) a complete flight ready platform is used (no simulation).
+In part 4 ([Gdrive](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY)) a complete flight ready platform is used (no simulation).
 
    
-
-
 Component source, building, configuration, and test flight are described for the following platforms (WIP):
+
+- [FRP0 Firmware management](FRP0-Firmware-management)
+
+   Describes firmware installation details (includs STM32 tools).
+
 
 - [FRP1 Holybro X500](FRP1-Holybro-X500)
 
