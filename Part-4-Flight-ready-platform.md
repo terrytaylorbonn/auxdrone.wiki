@@ -8,14 +8,13 @@ Component source, building, configuration, and test flight are described for the
    Describes firmware installation details (includs STM32 tools).
 
 
-- [FRP1 Holybro X500](FRP1-Holybro-X500)
+- [FRP1 Holybro X500](FRP1-Holybro-X500) 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
 
-- [FRP2 Homebrew FPV](Homebrew-FPV) 24.0328
+- [FRP2 Homebrew FPV](Homebrew-FPV)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/83462ed6-696d-432d-a202-a3f0f529dbda)
-
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3da46ac3-6ccf-46a2-8460-57429dbf31cd)
 
 <br/><br/><br/><br/>
 
