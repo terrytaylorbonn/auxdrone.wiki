@@ -18,5 +18,3 @@ Previously, the docs for this project were [here](https://drive.google.com/drive
 - **FRP2_2b_RC-TX_RP1-RX_v22_24.0401.docx**. The RC-TX to receiver connection is an EXTREMELY complex process that is laughably poorly defined in ALL youtube videos and docs I have wasted days on. I will try to really document the process.
 - **FRP2_3_pi_cameras_v02_24.0331.docx**. Short camera demos. Timing.
 - **FRP2_3_tx12_win11_mp_fly_ubuntu_sitl_6c_v03_24.0401**. Win11 MP + RC TX-12 (Joystick mode) + Ubuntu SITL. Tests.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8881dfe2-6979-48b8-ba7c-3fbb986c371c)
