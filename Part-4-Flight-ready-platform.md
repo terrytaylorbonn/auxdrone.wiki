@@ -9,6 +9,8 @@ Component source, building, configuration, and test flight are described for the
 
 - [FRP1 Holybro X500](FRP1-Holybro-X500) 
 
+(I am building this at first for kitchen flight testing :) ).
+
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/880b4b2a-0458-4dec-ac26-b36fbb13605d)
 
 
