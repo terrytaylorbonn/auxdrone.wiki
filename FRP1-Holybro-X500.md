@@ -1,8 +1,15 @@
 For details see the following docs on my Gdrive [8_eth_drone](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY) (these docs became part of a new project 8_eth_drone).
 
-I started assembly of the main components on 24.0423.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c4d9559f-1497-4594-886c-c92bdcd8df12)
+
+I started assembly of the main components on 24.0423.
+
+(I am building this at first for kitchen flight testing :) ).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fb04f7e3-7c8b-40ec-8847-84b3fb91adda)
+
+
 
 =======================================================================
 
