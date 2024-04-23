@@ -1,4 +1,12 @@
-20.0320 (just a wild guess at how to get the copter finally into the air)
+For details see the following docs on my Gdrive [8_eth_drone](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY) (these docs became part of a new project 8_eth_drone).
+
+I started assembly of the main components on 24.0423.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c4d9559f-1497-4594-886c-c92bdcd8df12)
+
+=======================================================================
+
+Previously, the docs for this project were [here](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-).
 
 After HITL, its time to 
 - Complete assemly of drone
