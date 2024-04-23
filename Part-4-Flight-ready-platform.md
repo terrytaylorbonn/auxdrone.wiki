@@ -1,4 +1,4 @@
-In part 4 ([Gdrive](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY)) a complete flight ready platform is used (no simulation).
+In part 4 (on the [8_eth_drone Gdrive](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY)) a complete flight ready platform is used (no simulation).
 
    
 Component source, building, configuration, and test flight are described for the following platforms (WIP):
