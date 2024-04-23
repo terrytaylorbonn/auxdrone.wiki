@@ -4,9 +4,13 @@ NOTE: This drone is meant to be a test platform. My focus is on configuring vari
 
 ![20240414_213526](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0330c591-202c-4b09-b068-662716bac798)
 
-For details see [FRP2_2_fpv_quad_build_v07_24.0414.docx](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-).
+For details see the following docs on my Gdrive [8_eth_drone](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY) *(these docs became part of a new project 8_eth_drone)*.
 
-A few of the [docs](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-) as of 24.0401 (do not contain any project confidential info, just my general research notes).
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b3762cc9-948b-43f9-9184-bb4a373c939e)
+
+============================================================================
+
+Previously, the docs for this project were [here](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-).
 
 - **FRP2_1_fpv_3_nucleo_v03_24.0401.docx**. Tried to use BetaFlight to configure a dev board (NUCLEO-F446RE), but could not get it to enter boot mode. In any, this doc provides a great overview of the STM32 dev tools.
 - **FRP2_2_kiwi_quad_build_v03_24.0401.docx**. I should get my SpeedyBee FC/ESC stack on 24.0402. Will then try to configure in BetaFlight. This document is my summary of the best youtube do-it-yourself video for FPV drones that I have seen.
