@@ -38,7 +38,8 @@
 - [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 (C) Flight ready platform](Part-4-Flight-ready-platform)**
-- [FRP1 Holybro X500](FRP1-Holybro-X500) 
-- [FRP2 Homebrew FPV](Homebrew-FPV) **24.0423**
+- [FRP0 Firmware management](FRP0-Firmware-management) 24.0423
+- [FRP1 Holybro X500](FRP1-Holybro-X500) **24.0423** 
+- [FRP2 Homebrew FPV](Homebrew-FPV) 24.0423
 
 [Notes](Notes)
