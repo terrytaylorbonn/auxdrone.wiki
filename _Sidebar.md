@@ -47,4 +47,5 @@
 - [Wired](Stealth-drone) 
 - [STM32](STM32)  
 - [Drone industry](Drone-industry-overview) 
-- [Notes](Notes)
+
+[Notes](Notes)
