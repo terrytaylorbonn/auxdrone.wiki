@@ -33,7 +33,7 @@ The first 3 sections of this Part B ([Gdrive folder](https://drive.google.com/dr
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0073f2d-cf60-4f04-83f4-5534c6a27913)
 
-
+- **[AIHW4 STM](https://github.com/terrytaylorbonn/auxdrone/wiki/AIHW4-STM)**. Covers AI implmentations on STM hardware.
 
 The last section covers:
 
