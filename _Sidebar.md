@@ -43,6 +43,12 @@
 - [FRP1 Holybro X500](FRP1-Holybro-X500) **24.0423** 
 - [FRP2 Homebrew FPV](Homebrew-FPV) 24.0423
 
+**[Part 4 Platform build](Part-4-Platform-build)** 24.0430
+- [Firmware build](PB1-Firmware-build) 
+- [Peripherals config](PB2-Peripherals-config) 
+- [F405v3 FC config](PB3-SpeedyBee-F405v3-config) 
+- [Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
+
 **[Part 5 Other](Part-5-Other)** 24.0430
 - [Wired](Stealth-drone) 
 - [STM32](STM32)  
