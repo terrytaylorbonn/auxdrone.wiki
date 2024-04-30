@@ -1,4 +1,4 @@
-- *24.0423 New [eth drone project](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Flight-ready-platform)*.
+- *24.0430 Added various sections (from the eth drone project)*.
 - *24.0415 Successful flight test of my very first [Homebrew FPV](Homebrew-FPV)... in my kitchen!*
 - *24.0320 [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc) describes my recent progress and general approach to HITL testing.*
 
