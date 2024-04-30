@@ -24,17 +24,14 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
-- [4 (C) Flight ready platform](Part-4-Flight-ready-platform) ([Gdrive folder](https://drive.google.com/drive/folders/1Xd_DuLefBJ383_ExNJQ241Bwuj7UqYn-)) 
-
-
 - [Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build) 24.0430
 
-(build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
+   (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
 
 
-[Part 5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Other) 24.0430
+- [Part 5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Other) 24.0430
 
 
