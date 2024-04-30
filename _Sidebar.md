@@ -30,6 +30,7 @@
 - [AIHW1 Ubuntu](AIHW1-Ubuntu) 24.0312
 - [AIHW2 PI4](AIHW2-PI4) 24.0312
 - [AIHW3 Nvidia](AIHW3-Nvidia) 24.0312
+- [AIHW4 STM](AIHW4-STM) 24.0430
 - [AI research](AI-research) 24.0310
 
 **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**
