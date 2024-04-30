@@ -43,4 +43,8 @@
 - [FRP1 Holybro X500](FRP1-Holybro-X500) **24.0423** 
 - [FRP2 Homebrew FPV](Homebrew-FPV) 24.0423
 
-[Notes](Notes)
+**[Part 5 Other](Part-5-Other)** 24.0430
+- [Wired](Stealth-drone) 
+- [STM32](STM32)  
+- [Drone industry](Drone-industry-overview) 
+- [Notes](Notes)
