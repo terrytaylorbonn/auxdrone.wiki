@@ -1,3 +1,6 @@
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14) 
+
+
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
 - [Firmware build](PB1-Firmware-build). Describes firmware installation details (includs STM32 tools). 
@@ -16,8 +19,7 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/880b4b2a-0458-4dec-ac26-b36fbb13605d)
 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14) 
-
+ 
 
 =====================================================
 
