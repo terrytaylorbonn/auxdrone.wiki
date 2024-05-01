@@ -10,4 +10,6 @@ Docs:
 
 TODO
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dcc09978-d3db-4150-9192-74d8da08daeb)
+Below: The x500 was a kit, with everything, no soldering. So the flight rig is already ready!
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d98fc724-e99d-4ea0-8208-dd098d11fe75)
