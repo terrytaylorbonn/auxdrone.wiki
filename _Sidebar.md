@@ -38,11 +38,13 @@
 - [HITL2 Ardupilot](HITL2-Ardupilot)
 - [HITL3 Matlab](HITL3-Matlab)
 
-**[Part 4 Platform build](Part-4-Platform-build)** 24.0430
-- [Firmware build](PB1-Firmware-build) 
-- [Peripherals config](PB2-Peripherals-config) 
-- [F405v3 FC config](PB3-SpeedyBee-F405v3-config) 
-- [Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
+**[Part 4 Platform build](Part-4-Platform-build)** 24.0501
+- [PB1 Build rig](PB0-Build-rig) 
+- [PB2 Firmware build](PB1-Firmware-build) 
+- [PB3 Peripherals config](PB2-Peripherals-config) 
+- [PB4 F405v3 FC config](PB3-SpeedyBee-F405v3-config) 
+- [PB5 Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
+- [PB6 Flight rig](PB6-Flight-rig) 
 
 **[Part 5 Other](Part-5-Other)** 24.0430
 - [Wired](Stealth-drone) 
