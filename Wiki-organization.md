@@ -32,6 +32,7 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
 
 
-- [Part 5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Other) 24.0430
+- [Part 5 Etc](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Etc) 24.0501
 
+   STM32, wired (stealth), ROS, drone industry overview.
 
