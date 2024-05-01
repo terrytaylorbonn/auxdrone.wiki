@@ -34,5 +34,5 @@ Wiki sections:
 
 - [Part 5 Etc](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Etc) 24.0501
 
-   STM32, wired (stealth), ROS, drone industry overview.
+   Shopping lists, STM32, wired (stealth), ROS, drone industry overview.
 
