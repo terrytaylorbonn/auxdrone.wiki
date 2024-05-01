@@ -1,8 +1,6 @@
-(list here examples of mission types)
+The best explanation of a dronen AI mission is a simple example. 
 
-### Clearning minefield using infrared
-
-Recently (2 Feb 2024) one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I want to learn to do with an AI drone. 
+Feb 2024 one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I wanted to learn to do with an AI drone. 
 
 https://www.youtube.com/watch?v=L0LLey8mILc 
 
