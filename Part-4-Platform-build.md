@@ -3,11 +3,14 @@
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
-- [Firmware build](PB1-Firmware-build). Describes firmware installation details (includs STM32 tools). 
+- [PB1 Shopping list](PB1-Shopping-list) 
+- [PB2 Test rig](PB2-Test-rig) 
+- [PB3 Firmware build](PB3-Firmware-build). Describes firmware installation details (includs STM32 tools).  
+- [PB4 Peripherals config](PB4-Peripherals-config). Tx-Rx, battery, etc.
+- [PB5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
+- [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
+- [PB6 Flight rig](PB6-Flight-rig) 
 
-- [Peripherals config](PB2-Peripherals-config). Tx-Rx, battery, etc.
-
-- [F405v3 FC config](PB3-SpeedyBee-F405v3-config) 
 
 
 
