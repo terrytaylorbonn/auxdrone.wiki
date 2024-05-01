@@ -1,4 +1,4 @@
-This wiki (and associated sites) provides a clear path to mastering the basics of AI and drones.
+This wiki (and associated [sites](Project-sites)) provides a clear path to mastering the basics of AI (object detection and recognition) and drones (Pixhawk and FPV).
 
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
