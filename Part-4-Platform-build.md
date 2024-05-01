@@ -1,5 +1,3 @@
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14) 
-
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
@@ -11,11 +9,10 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 - [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [PB6 Flight rig](PB6-Flight-rig) 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14) 
 
 
 
-
-- [Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
 
 <br><br><br>
 
