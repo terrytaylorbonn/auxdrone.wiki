@@ -1,4 +1,4 @@
-You can buy the latest drone or some AI-enabled product easily. But its still quite a challenge to get started in development of AI or drones. This site provides the detailed step-by-step instructions ([Google drive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs) with a clear conceptual framework (this wiki). 
+This wiki (and associated sites) provides a clear path to mastering the basics of AI and drones.
 
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
