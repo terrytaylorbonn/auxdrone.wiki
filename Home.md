@@ -1,4 +1,4 @@
-- *24.0501 Wiki pages reorganized (simplified).
+- *24.0501 Wiki pages reorganized (simplified).*
 - *24.0415 Successful flight test of my very first [Homebrew FPV](Homebrew-FPV)... in my kitchen!*
 
 This is the Git wiki for the zip tie AI drone project. 
