@@ -1,7 +1,7 @@
 **[Home](Home)**
 
 - [The project](Zip-tie-AI-drone-project)
-- [Project evolution](Project-evolution) 24.0310
+- [Project sites](Project-sites)
 - [Project demos](Demos)
 - [Wiki organization](Wiki-organization)
 
