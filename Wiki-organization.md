@@ -29,7 +29,7 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
    (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
 
 
 - [Part 5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Other) 24.0430
