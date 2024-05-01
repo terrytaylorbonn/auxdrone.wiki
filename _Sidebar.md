@@ -52,7 +52,10 @@
 - [ETC4 Drone industry](ETC4-Drone-industry) 
 
 [6 Incoming](6-Incoming)
+
 [Project challenges](Project-challenges)
+
 [Project documentation](Documentation) 24.0306
+
 [Project HW (shopping list)](Shopping-list) 24.0318
 
