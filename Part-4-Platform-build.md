@@ -1,7 +1,6 @@
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
-- [PB1 Shopping list](PB1-Shopping-list) 
 - [PB2 Test rig](PB2-Test-rig) (TODO)
 - [PB3 Firmware build](PB3-Firmware-build). Describes firmware installation details (includs STM32 tools).  
 - [PB4 Peripherals config](PB4-Peripherals-config). Tx-Rx, battery, etc.
