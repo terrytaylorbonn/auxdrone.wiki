@@ -1,6 +1,6 @@
 [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
 
-I spent 3 days to get my TX-12 connected to my RP1.
+I spent 3 days getting my TX-12 connected to my RP1.
 ELRS is chaos.
 
 Goal of this section: 
