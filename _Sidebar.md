@@ -37,7 +37,6 @@
 - [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 Platform build](Part-4-Platform-build)** 24.0501
-- [PB1 Shopping list](PB1-Shopping-list) 
 - [PB2 Test rig](PB2-Test-rig) 
 - [PB3 Firmware build](PB3-Firmware-build) 
 - [PB4 Peripherals config](PB4-Peripherals-config) 
@@ -45,8 +44,8 @@
 - [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [PB6 Flight rig](PB6-Flight-rig) 
 
-
 **[Part 5 Etc](Part-5-Etc)** 24.0501
+- [PB1 Shopping list](PB1-Shopping-list) 
 - [ETC1 STM32](ETC1-STM32)  
 - [ETC2 Wired](ETC2-Wired) 
 - [ETC3 ROS](ETC3-ROS)  
