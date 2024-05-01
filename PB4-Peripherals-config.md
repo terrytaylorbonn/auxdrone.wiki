@@ -6,7 +6,7 @@ ELRS is chaos.
 Goal of this section: 
 Describe the exact process for various TX/RX combinations.
 
-- 42a__TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx
+- 4a__TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx
 - 4b__TxRx_AP_tx12-rp1_v01_24.0417.docx
 
 
