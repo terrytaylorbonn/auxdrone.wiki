@@ -2,7 +2,7 @@
 Wiki sections:
 
 
-- [Concepts](Concepts). Concepts for mission, AI, copter platform, and development (especially simulation).   
+- [Concepts](Concepts).    
 
 
 
