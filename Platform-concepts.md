@@ -10,7 +10,7 @@
 
 [Good tech talk about copter control system from Matlab](https://www.youtube.com/playlist?list=PLn8PRpmsu08oOLBVYYIwwN_nvuyUqEjrj)
 
-For ZiptieAI, the drone platform is the tool that supports the AI equipment.
+For ZiptieAI, the drone platform is the tool that supports the AI equipment (in the following diagram, the AI routines running on the CC along with camera and sensor inputs).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a1f3acf-685b-46fe-831e-d78aec2f2a29)
 
