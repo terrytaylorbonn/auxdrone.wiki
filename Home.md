@@ -1,4 +1,4 @@
-- *24.0430 Added various sections (from the eth drone project). Search for "24.0430" on the right.*.
+- *24.0430,0501 Reorg'd, added various sections. Search for "24.0430", "24.0501" in the right sidebar.*
 - *24.0415 Successful flight test of my very first [Homebrew FPV](Homebrew-FPV)... in my kitchen!*
 - *24.0320 [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4#240315-jetson-nano-object-recognition-sends-land-command-to-pixhawk-6c-fc) describes my recent progress and general approach to HITL testing.*
 
