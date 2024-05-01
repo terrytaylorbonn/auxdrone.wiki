@@ -39,12 +39,13 @@
 - [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 Platform build](Part-4-Platform-build)** 24.0501
-- [PB1 Build rig](PB0-Build-rig) 
-- [PB2 Firmware build](PB1-Firmware-build) 
-- [PB3 Peripherals config](PB2-Peripherals-config) 
-- [PB4 F405v3 FC config](PB3-SpeedyBee-F405v3-config) 
-- [PB5 Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
-- [PB6 Flight rig](PB6-Flight-rig) 
+- [PB1 Shopping list](PB0-Shopping-list) 
+- [PB2 Build rig](PB0-Build-rig) 
+- [PB3 Firmware build](PB1-Firmware-build) 
+- [PB4 Peripherals config](PB2-Peripherals-config) 
+- [PB5 F405v3 FC config](PB3-SpeedyBee-F405v3-config) 
+- [PB6 Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
+- [PB7 Flight rig](PB6-Flight-rig) 
 
 **[Part 5 Etc](Part-5-Other)** 24.0501
 - [ETC1 STM32](STM32)  
