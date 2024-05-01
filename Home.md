@@ -4,7 +4,7 @@
 This is the Git wiki for the zip tie AI drone project. 
 
 - [The project](Zip-tie-AI-drone-project)
-- [Project evolution](Project-evolution)
+- [Project sites](Project-sites)
 - [Project demos](Demos)
 - [Wiki organization](Wiki-organization)
 
