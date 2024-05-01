@@ -51,6 +51,5 @@
 - [ETC2 Wired](Stealth-drone) 
 - [ETC3 ROS](ROS)  
 - [ETC4 Drone industry](Drone-industry-overview) 
-- [ETC5 Further study](Further-study) 
 
 [Incoming](Notes)
