@@ -1,3 +1,5 @@
+(outdated... need to update)
+
 The following are a few demos/samples for of some of the things I got running. 
 
 8 **HITL sim works on new Pixhawk 6c with Jetson Nano object recognition (920s camera).** 24.0315. See [HITL1 PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/HITL1-PX4). 
