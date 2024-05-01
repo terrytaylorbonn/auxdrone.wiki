@@ -6,7 +6,7 @@ Wiki sections:
 
 
 
-- [1 (A) Total simulation](Part-1-Total-simulation) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. 
+- [1 Total simulation](Part-1-Total-simulation) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
@@ -14,7 +14,7 @@ Wiki sections:
 
 
 
-- [2 (B) Real AI HW](Part-2-Real-AI-HW) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as above, but with (below right) a real companion computer + camera. 
+- [2 Real AI HW](Part-2-Real-AI-HW) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as above, but with (below right) a real companion computer + camera. 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
@@ -24,7 +24,7 @@ Wiki sections:
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
-- [Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build) 24.0430
+- [Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build). [Gdrive folder](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B). 
 
    (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
