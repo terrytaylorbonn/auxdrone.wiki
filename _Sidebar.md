@@ -47,10 +47,10 @@
 - [PB6 Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
 - [PB7 Flight rig](PB6-Flight-rig) 
 
-**[Part 5 Etc](Part-5-Other)** 24.0501
-- [ETC1 STM32](STM32)  
-- [ETC2 Wired](Stealth-drone) 
-- [ETC3 ROS](ROS)  
-- [ETC4 Drone industry](Drone-industry-overview) 
+**[Part 5 Etc](Part-5-Etc)** 24.0501
+- [ETC1 STM32](ETC1-STM32)  
+- [ETC2 Wired](ETC2-Wired) 
+- [ETC3 ROS](ETC3-ROS)  
+- [ETC4 Drone industry](ETC4-Drone-industry) 
 
 [6 Incoming](Notes)
