@@ -9,16 +9,12 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 - [F405v3 FC config](PB3-SpeedyBee-F405v3-config) 
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3da46ac3-6ccf-46a2-8460-57429dbf31cd)
 
 
 
 - [Pixhawk 6c FC config](PB4-Pixhawk-6c-config) 
 
-    (I am building this at first for kitchen flight testing :) ).
-
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/880b4b2a-0458-4dec-ac26-b36fbb13605d)
-
+<br><br><br>
 
 
 ### NOTES =================================
