@@ -1,4 +1,4 @@
-(note: take simulink concepts from this doc [HAS_HITL_CONCEPTS_ML_8c_ML_Matlab_v24_24.0222.docx](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7))
+*(take simulink concepts from this doc [HAS_HITL_CONCEPTS_ML_8c_ML_Matlab_v24_24.0222.docx](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7))*
 
 This project defines 4 development stages:
 
@@ -13,7 +13,7 @@ This project defines 4 development stages:
     - RC. Joystick.
 
 
-- **[Part 2 Real AI HW](Part-2-Real-AI-HW)**. Testing AI requires a real camera and and CC. 
+- **[Part 2 Real AI HW](Part-2-Real-AI-HW)**. Running AI algorithms on the real HW (HW specifies is quite important for AI). 
   - A real PI camera sends video to the real Nano.
   - The real Nano (or PI4) performs object recognition.
   - The sim drone (SITL running on Ubuntu PC) sends sim sensor data (UDP) to the mission software program (on the Nano). 
@@ -23,7 +23,7 @@ basically you test your AI autonomous program safely on sim drone.
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/02695182-28eb-456e-833c-84b6af9b7233)
 
 
-- **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**. (real FC, but simulated frame, sensors and world). 
+- **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**. Adding a real FC (with simulated frame, sensors and world). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fda7ad17-34c9-4b2c-a303-7df72cb2a604)
 
