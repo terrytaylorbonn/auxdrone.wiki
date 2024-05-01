@@ -10,7 +10,7 @@
 
 [Good tech talk about copter control system from Matlab](https://www.youtube.com/playlist?list=PLn8PRpmsu08oOLBVYYIwwN_nvuyUqEjrj)
 
-### Drone used for examples
+For ZiptieAI, the drone platform is the tool that supports the AI equipment.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a1f3acf-685b-46fe-831e-d78aec2f2a29)
 
