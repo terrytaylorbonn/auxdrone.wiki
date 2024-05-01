@@ -1,6 +1,6 @@
-### [6 Incoming](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)
+### 6 Incoming
 
-This gdrive has documents I still need to reorg / process. 
+This [gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq) has documents I still need to reorg / process. 
 
 D1_px4_dev_linux_gs_v04_24.0219.docx
 
