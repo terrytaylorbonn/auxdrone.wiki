@@ -9,7 +9,7 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
 - [1 (A) Total simulation](Part-1-Total-simulation) ([Gdrive folder](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. 
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/205e3bd7-c1d7-436b-a29f-e5703b35203e)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f60bcd2d-174e-41a3-89cf-6bfe7cdb4a82) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
 
 
 
@@ -22,7 +22,7 @@ Wiki sections (*the diagrams are explained in [Dev concepts](Dev-concepts)*):
 - [3 Real FC (HITL)](Part-3-Real-FC-HITL). ([Gdrive folder](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as above, but with (below right in red) a real Pixhawk (AP/PX4) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are all simulated). 
 
    
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09688610-1ce5-411c-8414-a84baa25c2e3) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 - [Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build) 24.0430
 
