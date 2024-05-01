@@ -14,5 +14,9 @@ In the screenshot below note the red square. This is the mission map from the mi
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d96ad39-6838-42bd-a79e-11adbde492d9)
 
-
+An AI drone would
+  - Detect warms objects (object detection) 
+  - Recognize which objects are mines (object recognition)
+  - Take any required action (autonomously) 
+   
 
