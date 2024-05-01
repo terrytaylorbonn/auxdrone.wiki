@@ -1,4 +1,4 @@
-The best explanation of a dronen AI mission is a simple example. 
+Mission concepts are quite complex, and I don't have much experience. But the best way to understand is a simple example. 
 
 Feb 2024 one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I wanted to learn to do with an AI drone. 
 
