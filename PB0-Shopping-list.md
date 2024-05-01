@@ -4,4 +4,4 @@ This is a really complex aspect of building a copter that the vast majority of e
 How to buy, reliable sources, etc.
 This is for the USA (getfpv.com, amazon.com, etc), in Ukraine it would be AliExpress.
 
-- 0_SHOPPING_LIST_v06_24.0323.docx
+- 1_SHOPPING_LIST_v06_24.0323.docx
