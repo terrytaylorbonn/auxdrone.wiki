@@ -2,9 +2,8 @@
 
 This gdrive has documents I still need to reorg / process. 
 
-
-
-
+D1_px4_dev_linux_gs_v04_24.0219.docx
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d4d80a3-254c-42a6-9fb6-be77884f0a55)
 
     
      
