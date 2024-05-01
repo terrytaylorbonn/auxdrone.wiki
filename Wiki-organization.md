@@ -19,12 +19,12 @@ Wiki sections:
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
-- [3 Real FC (HITL)](Part-3-Real-FC-HITL). ([Gdrive folder](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as above, but with (below right in red) a real Pixhawk (AP/PX4) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are all simulated). 
+- [3 Real FC (HITL)](Part-3-Real-FC-HITL) ([Gdrive folder](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as above, but with (below right in red) a real Pixhawk (AP/PX4) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are all simulated). 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
-- [Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build). [Gdrive folder](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B). 
+- [Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build) ([Gdrive folder](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
 
    (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
 
