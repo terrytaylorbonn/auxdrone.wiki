@@ -1,12 +1,10 @@
 **[Home](Home)**
 
 - [The project](Zip-tie-AI-drone-project)
-- **[Project challenges](Project-challenges)
 - [Project evolution](Project-evolution) 24.0310
-- [Project documentation](Documentation) 24.0306
 - [Project demos](Demos)
-- [Project HW (shopping list)](Shopping-list) 24.0318
 - [Wiki organization](Wiki-organization)
+
 
 **[Concepts](Concepts)**
 
@@ -55,3 +53,7 @@
 - [ETC4 Drone industry](ETC4-Drone-industry) 
 
 [6 Incoming](6-Incoming)
+- **[Project challenges](Project-challenges)
+- [Project documentation](Documentation) 24.0306
+- [Project HW (shopping list)](Shopping-list) 24.0318
+
