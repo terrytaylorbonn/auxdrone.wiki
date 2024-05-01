@@ -1,4 +1,4 @@
-- *24.0430,0501 Reorg'd, added various sections. Search for "24.0430", "24.0501" in the right sidebar.*
+- *24.0501 Wiki pages reorganized (simplified).
 - *24.0415 Successful flight test of my very first [Homebrew FPV](Homebrew-FPV)... in my kitchen!*
 
 This is the Git wiki for the zip tie AI drone project. 
