@@ -2,12 +2,12 @@
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
 - [PB1 Shopping list](PB1-Shopping-list) 
-- [PB2 Test rig](PB2-Test-rig) 
+- [PB2 Test rig](PB2-Test-rig) (TODO)
 - [PB3 Firmware build](PB3-Firmware-build). Describes firmware installation details (includs STM32 tools).  
 - [PB4 Peripherals config](PB4-Peripherals-config). Tx-Rx, battery, etc.
 - [PB5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
 - [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
-- [PB6 Flight rig](PB6-Flight-rig) 
+- [PB6 Flight rig](PB6-Flight-rig) (TODO)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14) 
 
