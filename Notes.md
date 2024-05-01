@@ -1,3 +1,14 @@
+### [6 Incoming](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)
+
+This gdrive has documents I still need to reorg / process. 
+
+
+
+
+
+
+### NOTES ====================================================
+
 24.0303
 
 
