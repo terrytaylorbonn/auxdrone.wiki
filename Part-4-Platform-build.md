@@ -4,9 +4,10 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 - [PB2 Test rig](PB2-Test-rig) (TODO). I build my own "test rig" as my copter frame (for the FPV build). This gave me lots of space for my first build. I highly recommend this.
 - [PB3 Firmware build](PB3-Firmware-build). Describes firmware installation details (includs STM32 tools).  
 - [PB4 Peripherals config](PB4-Peripherals-config). Tx-Rx, battery, etc.
-- [PB5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
-- [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
-- [PB6 Flight rig](PB6-Flight-rig) (TODO)
+- Next is the really complicated part (the complexity stems mainly from less than user friendly tools and a lack of well-defined workflows.
+   - [PB5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) (for the FPV drone). 
+   - [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) (for x500).
+- [PB6 Flight rig](PB6-Flight-rig) (TODO). You could move your build to a manufactured frame (for the FPV), or simply improve the test rig.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c0d41c0f-9ad6-4fbe-840a-0da8f38d7b14) 
 
