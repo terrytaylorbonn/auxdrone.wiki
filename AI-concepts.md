@@ -1,4 +1,4 @@
-The AI for this project focuses mainly on object detection and recognition. The CC (companion computer)
+The AI for this project focuses mainly on object detection and recognition. The CC (companion computer or mission computer)
   - Receives input from the camera via ROS messages (or a direct connection to the camera without ROS).
   - Runs an AI routine to detect or recognize object. 
   - Sends messages to the ground station or to the FC (to modify the flight plan)
