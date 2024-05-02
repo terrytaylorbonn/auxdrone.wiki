@@ -8,7 +8,7 @@
 
 
 
-This is a [great tech talk](https://www.youtube.com/playlist?list=PLn8PRpmsu08oOLBVYYIwwN_nvuyUqEjrj) about copter control system from Matlab.
+This is a [great tech talk](https://www.youtube.com/playlist?list=PLn8PRpmsu08oOLBVYYIwwN_nvuyUqEjrj) about copter control systems from Matlab.
 
 For ZiptieAI, the drone platform is the tool that supports the AI equipment (in the following diagram, the AI routines running on the CC along with camera and sensor inputs).
 
