@@ -1,7 +1,7 @@
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
-- [PB2 Test rig](PB2-Test-rig) (TODO)
+- [PB2 Test rig](PB2-Test-rig) (TODO). I build my own "test rig" as my copter frame (for the FPV build). This gave me lots of space for my first build. I highly recommend this.
 - [PB3 Firmware build](PB3-Firmware-build). Describes firmware installation details (includs STM32 tools).  
 - [PB4 Peripherals config](PB4-Peripherals-config). Tx-Rx, battery, etc.
 - [PB5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
