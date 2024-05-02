@@ -5,7 +5,6 @@
 - [Project demos](Demos)
 - [Wiki organization](Wiki-organization)
 
-
 **[Concepts](Concepts)**
 
 - [Mission concepts](Mission-concepts) (outdated)
@@ -23,6 +22,8 @@
 - [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
 - [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
 - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) 24.0225
+
+[Shopping list](PB1-Shopping-list) 
 
 **[Part 2 Real AI HW](Part-2-Real-AI-HW)** 
 - [AIHW1 Ubuntu](AIHW1-Ubuntu) 
@@ -45,7 +46,6 @@
 - [PB6 Flight rig](PB6-Flight-rig) 
 
 **[Part 5 Etc](Part-5-Etc)** 24.0501
-- [PB1 Shopping list](PB1-Shopping-list) 
 - [ETC1 STM32](ETC1-STM32)  
 - [ETC2 Wired](ETC2-Wired) 
 - [ETC3 ROS](ETC3-ROS)  
