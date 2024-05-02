@@ -21,7 +21,7 @@ For PX4
   - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) (todo)
 
 
-For now, the Ardupilot part follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). It was quite a challenge following the directions in his videos/documents (my docx's make things much clearer), but I can't imagine how I could have made such fast progress without his series. My plan is to gradually replace add updated material.
+The Ardupilot part follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). My docx's make things easier to follow (and I verified each step many times), but I could not have made such fast progress without his series. His is the only (genuinely) step-by-step intro to the drone world that I have found.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b74d59e-0916-4d7f-82c7-e5a98e572014)
 
