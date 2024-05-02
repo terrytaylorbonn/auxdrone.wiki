@@ -12,7 +12,7 @@ Wiki sections:
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
 
 
-
+- [Shopping list](PB1-Shopping-list). The first time you put together an AI drone, one of the most challenging tasks is simply know where and how to buy what you need. 
 
 - [2 Real AI HW](Part-2-Real-AI-HW) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as above, but with (below right) a real companion computer + camera. 
 
