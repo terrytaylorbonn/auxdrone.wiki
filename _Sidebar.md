@@ -38,10 +38,10 @@
 - [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 Platform build](Part-4-Platform-build)** 24.0501
-- [PB2 Test rig](PB2-Test-rig) 
-- [PB3 Firmware build](PB3-Firmware-build) 
-- [PB4 Peripherals config](PB4-Peripherals-config) 
 - [xxx] BATTERIES??
+- [PB2 Test rig](PB2-Test-rig) 
+- [PB4 Peripherals config](PB4-Peripherals-config) 
+- [PB3 Firmware build](PB3-Firmware-build) 
 - [PB5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
 - [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [PB6 Flight rig](PB6-Flight-rig) 
