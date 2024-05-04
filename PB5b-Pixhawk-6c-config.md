@@ -3,7 +3,7 @@
 Finally, the really big job.
 
 - connecting all the peripherals to the FC.
-- configuring the FC params (using MP or QGC, the 2 tools for this job that are quite difficult to use)
+- configuring the FC params (using MP or QGC)
 
 Docs:
 
