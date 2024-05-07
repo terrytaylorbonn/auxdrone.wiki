@@ -38,7 +38,7 @@
 - [HITL3 Matlab](HITL3-Matlab)
 
 **[Part 4 Platform build](Part-4-Platform-build)** 24.0501
-- [xxx] BATTERIES??
+- [BATTERIES](BATTERIES)
 - [PB2 Test rig](PB2-Test-rig) 
 - [PB4 Peripherals config](PB4-Peripherals-config) 
 - [PB3 Firmware build](PB3-Firmware-build) 
