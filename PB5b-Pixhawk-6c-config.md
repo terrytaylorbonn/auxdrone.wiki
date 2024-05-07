@@ -11,5 +11,4 @@ Docs:
 - 5b2_CONFIG_FC_AP_x500_bardwell_qgc_(joystick)_v03_24.0428.docx
 - 5b3_CONFIG_FC_PIPER_x500_v01_24.0504.docx
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/22552a7f-ae4a-414c-a094-3b86d56035dc)
-
+![success_flight_x500](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6a9104d2-b1ba-4d15-b0b3-fd3c3f0bcd8b)
