@@ -56,6 +56,8 @@
 
 [6 Incoming](6-Incoming)
 
+- [SonicModell Baby AR](SonicModell-Baby-AR) 
+
 
 <!--
 - [Project challenges](Project-challenges)
