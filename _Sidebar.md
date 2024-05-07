@@ -47,8 +47,8 @@
 - [PB6 Flight rig](PB6-Flight-rig) 
 
 **[Part 5 Etc](Part-5-Etc)** 24.0506
-- [ETCx FC firmware APIs](ETCx FC firmware APIs)  
-- [ETCy Firmware coding](ETCy Firmware coding)  
+- [ETCx FC firmware APIs](ETCx-FC-firmware-APIs)  
+- [ETCy Firmware coding](ETCy-Firmware-coding)  
 - [ETC3 ROS](ETC3-ROS)  
 - [ETC1 STM32](ETC1-STM32)  
 - [ETC2 Wired](ETC2-Wired) 
