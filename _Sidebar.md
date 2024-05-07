@@ -46,10 +46,12 @@
 - [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [PB6 Flight rig](PB6-Flight-rig) 
 
-**[Part 5 Etc](Part-5-Etc)** 24.0501
+**[Part 5 Etc](Part-5-Etc)** 24.0506
+- [ETCx FC firmware APIs](ETCx FC firmware APIs)  
+- [ETCy Firmware coding](ETCy Firmware coding)  
+- [ETC3 ROS](ETC3-ROS)  
 - [ETC1 STM32](ETC1-STM32)  
 - [ETC2 Wired](ETC2-Wired) 
-- [ETC3 ROS](ETC3-ROS)  
 - [ETC4 Drone industry](ETC4-Drone-industry) 
 
 [6 Incoming](6-Incoming)
