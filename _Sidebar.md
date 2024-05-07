@@ -55,7 +55,7 @@
 - [ETC4 Drone industry](ETC4-Drone-industry) 
 
 [6 Incoming](6-Incoming)
-- [INAV](INAV) 
+
 
 <!--
 - [Project challenges](Project-challenges)
