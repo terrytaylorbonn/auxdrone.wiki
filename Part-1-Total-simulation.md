@@ -7,19 +7,22 @@ In this part 1 ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T5
 
 For Ardupilot
 
-  - [SIMAP1 Core (SITL, Gazebo, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP1-Core)
-  - [SIMAP2 C++ mission as ROS node](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP2-CPP-mission-as-ROS-node)
-  - [SIMAP3a AI Yolo object recognition](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP3a-Yolo-obj-recog)
-  - [SIMAP3b Lidar object avoidance](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP3b-Lidar-obj-avoid)
-  - [SIMAP4 Drone swarm](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP4-Drone-swarm)
-  - [SIMAP5 Flight planners](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP5-Flight-planners)
 
+
+
+  - [1.1 Sim AP Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP1-Core)
+  - [1.2 Sim AP C++ mission as ROS node](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP2-CPP-mission-as-ROS-node)
+  - [1.3a Sim AP AI Yolo obj recog](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP3a-Yolo-obj-recog)
+  - [1.3b Sim AP Lidar obj avoid](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP3b-Lidar-obj-avoid)
+  - [1.4 Sim AP Drone swarm](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP4-Drone-swarm)
+  - [1.5 Sim AP Flight planners](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP5-Flight-planners)
 
 For PX4
 
-  - [SIMX1 Core (SITL, Gazebo, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX1-Core) 24.0219
-  - [SIMX2 Matlab UAV toolbox](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX2-Matlab-UAV-toolbox) 24.0222
-  - [SIMX3 Matlab AI sim](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX3-Matlab-AI-sim) 24.0225
+  - [1.6 Sim PX4 Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX1-Core) 24.0219
+  - [1.7 Sim PX4 Matlab UAV toolbox](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX2-Matlab-UAV-toolbox) 24.0222
+  - [1.8 Sim PX4 Matlab AI sim](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX3-Matlab-AI-sim) 24.0225
+
 
 
 
