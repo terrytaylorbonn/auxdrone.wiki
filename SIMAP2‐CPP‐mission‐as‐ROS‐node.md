@@ -1,3 +1,6 @@
+(24.0508 was "Total sim P2 ROS")
+
+
 The Gdrive document 1_sim-all_P2_ros_node_mission_.docx (draft) shows how to write program C++ that becomes a ROS node and sends mission commands to FC via MavROS.
 
 In the diagram below:
