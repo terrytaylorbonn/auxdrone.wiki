@@ -60,6 +60,8 @@
 - [Other flight simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-flight-simulators)
 - [Further study 2](https://github.com/terrytaylorbonn/auxdrone/wiki/Further-study-2)
 - [Project challenges](Project-challenges)
+- [Sim partial concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Sim-partial-concepts)
+
 
 <!--
 - [Project documentation](Documentation) 24.0306
