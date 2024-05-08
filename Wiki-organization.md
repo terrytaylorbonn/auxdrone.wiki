@@ -36,6 +36,6 @@ Wiki sections:
    STM32 tools, FW (firmware) dev/APIs, ROS, wired (stealth).
 
 
-- [Part 6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
+- [Part 6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
 
    (future) Describe how to build specific types of intelligent drones for various missions.
