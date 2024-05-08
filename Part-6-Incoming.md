@@ -1,4 +1,16 @@
 
+- [SonicModell Baby AR](https://github.com/terrytaylorbonn/auxdrone/wiki/SonicModell-Baby-AR)
+- [Industry overview](https://github.com/terrytaylorbonn/auxdrone/wiki/Industry-overview)
+- [Other flight simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-flight-simulators)
+- [Project challenges](https://github.com/terrytaylorbonn/auxdrone/wiki/Project-challenges)
+- [Sim partial concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Sim-partial-concepts)
+- [Documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation)
+- [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
+- [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
+- [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
+
+
+
 
 This [gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq) has documents I still need to reorg / process. 
 
