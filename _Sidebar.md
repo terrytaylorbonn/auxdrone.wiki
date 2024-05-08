@@ -19,7 +19,7 @@
 - [SIMAP3b Lidar object avoidance](SIMAP3b-Lidar-obj-avoid)
 - [SIMAP4 Drone swarm](SIMAP4-Drone-swarm)
 - [SIMAP5 Flight planners](SIMAP5-Flight-planners)
-- [SIMX1 Core (SITL, Gazebo, ROS)](SIMX1-Core) 24.0219
+- [SIMX1 Core (SITL, Gaz, ROS)](SIMX1-Core) 24.0219
 - [SIMX2 Matlab UAV toolbox](SIMX2-Matlab-UAV-toolbox) 24.0222
 - [SIMX3 Matlab AI sim](SIMX3-Matlab-AI-sim) 24.0225
 
