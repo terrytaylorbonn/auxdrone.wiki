@@ -42,8 +42,8 @@ Wiki sections:
 - [8 AI algorithms](https://github.com/terrytaylorbonn/auxdrone/wiki/8-AI-algorithms)
 - [All simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/All-simulation)
 - [Documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation)
-- 
-- 
+- xxx [ETC3 ROS](https://github.com/terrytaylorbonn/auxdrone/wiki/ETC3-ROS)
+- xxx[Example platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-platforms)
 - 
 - 
 - 
