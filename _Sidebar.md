@@ -23,7 +23,7 @@
 - [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
 - [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) 24.0225
 
-**[Shopping list](PB1-Shopping-list)** 
+**[Shopping list](Shopping-list)** 
 
 **[Part 2 Real AI HW](Part-2-Real-AI-HW)** 
 - [AIHW1 Ubuntu](AIHW1-Ubuntu) 
