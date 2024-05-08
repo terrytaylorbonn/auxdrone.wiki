@@ -1,3 +1,19 @@
+
+24.0508 TERRY this from PB1-Shopping-list
+
+
+[Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
+
+This is a really complex aspect of building a copter that the vast majority of experts don't touch up. How to buy, reliable sources, etc. This is for the USA (getfpv.com, amazon.com, etc), in Ukraine it would be AliExpress.
+
+1_SHOPPING_LIST_v06_24.0323.docx
+
+
+
+
+
+=============================================
+
 24.0317 
 
 In the future, this page will be titled "Project HW" or "Project components". It will list the specific components I used in each stage of building my specific AI drone (with a link to a .docx that provides all the nitty gritty detail).
