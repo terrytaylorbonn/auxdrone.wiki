@@ -12,7 +12,7 @@
 - [Platform concepts](Platform-concepts)
 - [Dev concepts](Dev-concepts)
 
-**[Part 1 Total simulation ](Part-1-Total-simulation)**
+**[1 Total simulation ](Part-1-Total-simulation)**
 - [1.1 Sim AP Core (SITL, Gaz, ROS)](SIMAP1-Core)
 - [1.2 Sim AP C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
 - [1.3a Sim AP AI Yolo obj recog](SIMAP3a-Yolo-obj-recog)
@@ -25,19 +25,19 @@
 
 **[Shopping list](Shopping-list)** 
 
-**[Part 2 Real AI HW](Part-2-Real-AI-HW)** 
+**[2 Real AI HW](Part-2-Real-AI-HW)** 
 - [2.1 AI Ubuntu](AIHW1-Ubuntu) 
 - [2.2 AI PI4](AIHW2-PI4) 
 - [2.3 AI Jetson Nano](AIHW3-Nvidia) 
 - [2.4 AI STM](AIHW4-STM) 24.0430
 - [2.5 AI study](AIHW5-AI-research) 
 
-**[Part 3 Real FC HITL](Part-3-Real-FC-HITL)**
+**[3 Real FC HITL](Part-3-Real-FC-HITL)**
 - [3.1 HITL PX4](HITL1-PX4) **24.0320**
 - [3.2 HITL Ardupilot](HITL2-Ardupilot)
 - [3.3 HITL Matlab](HITL3-Matlab)
 
-**[Part 4 Platform build](Part-4-Platform-build)** 24.0501
+**[4 Platform build](Part-4-Platform-build)** 24.0501
 - [4.1 Batteries](PB1-Batteries)
 - [4.2 Test rig](PB2-Test-rig) 
 - [4.3 Peripherals config](PB3-Peripherals-config) 
@@ -46,14 +46,14 @@
 - [4.5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [4.6 Flight rig](PB6-Flight-rig) 
 
-**[Part 5 Platform advanced](Part-5-Platform-advanced)** 24.0508
+**[5 Platform advanced](Part-5-Platform-advanced)** 24.0508
 - [5.1 STM32 tools](PA1-STM32-tools)  
 - [5.2 FC FW dev](PA2-FC-FW-dev)  
 - [5.3 FC FW APIs](PA3-FC-FW-APIs)  
 - [5.4 ROS](PA4-ROS)  
 - [5.5 Wired](PA5-Wired) 
 
-[Part 6 Incoming](Part-6-Incoming)
+[6 Incoming](Part-6-Incoming)
 
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
 - [Industry overview](Industry-overview) 
