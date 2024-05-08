@@ -10,7 +10,7 @@ This is the Git wiki for the zip tie AI drone project.
 - [Project demos](Project-demos)
 - [Wiki organization](Wiki-organization)
 
-Below: My 2 test platforms shown during kitchen worktable flight tests. 
+*Below: My 2 test platforms shown during kitchen worktable flight tests.*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35d0f9f-c220-46c7-8e5a-20e1110b0b43) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34bbb60a-5639-4405-984f-9637b58f861e)
 
