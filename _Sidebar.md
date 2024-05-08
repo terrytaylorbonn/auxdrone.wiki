@@ -15,8 +15,8 @@
 **[Part 1 Total simulation ](Part-1-Total-simulation)**
 - [SIMAP1 Core (SITL, Gaz, ROS)](SIMAP1-Core)
 - [SIMAP2 C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
-- [SIMAP3a AI Yolo object recognition](SIMAP3a-Yolo-obj-recog)
-- [SIMAP3b Lidar object avoidance](SIMAP3b-Lidar-obj-avoid)
+- [SIMAP3a AI Yolo obj recog](SIMAP3a-Yolo-obj-recog)
+- [SIMAP3b Lidar obj avoid](SIMAP3b-Lidar-obj-avoid)
 - [SIMAP4 Drone swarm](SIMAP4-Drone-swarm)
 - [SIMAP5 Flight planners](SIMAP5-Flight-planners)
 - [SIMX1 Core (SITL, Gaz, ROS)](SIMX1-Core) 24.0219
