@@ -13,15 +13,15 @@
 - [Dev concepts](Dev-concepts)
 
 **[Part 1 Total simulation ](Part-1-Total-simulation)**
-- [AP1 Core (SITL, Gazebo, ROS)](SIMAP1-Core)
-- [AP2 C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
-- [AP3a AI Yolo object recognition](SIMAP3a-Yolo-obj-recog)
-- [AP3b Lidar object avoidance](SIMAP3b-Lidar-obj-avoid)
-- [AP4 Drone swarm](SIMAP4-Drone-swarm)
-- [AP5 Flight planners](SIMAP5-Flight-planners)
-- [X1 Core (SITL, Gazebo, ROS)](SIMX1-Core) 24.0219
-- [X2 Matlab UAV toolbox](SIMX2-Matlab-UAV-toolbox) 24.0222
-- [X3 Matlab AI sim](SIMX3-Matlab-AI-sim) 24.0225
+- [SIMAP1 Core (SITL, Gazebo, ROS)](SIMAP1-Core)
+- [SIMAP2 C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
+- [SIMAP3a AI Yolo object recognition](SIMAP3a-Yolo-obj-recog)
+- [SIMAP3b Lidar object avoidance](SIMAP3b-Lidar-obj-avoid)
+- [SIMAP4 Drone swarm](SIMAP4-Drone-swarm)
+- [SIMAP5 Flight planners](SIMAP5-Flight-planners)
+- [SIMX1 Core (SITL, Gazebo, ROS)](SIMX1-Core) 24.0219
+- [SIMX2 Matlab UAV toolbox](SIMX2-Matlab-UAV-toolbox) 24.0222
+- [SIMX3 Matlab AI sim](SIMX3-Matlab-AI-sim) 24.0225
 
 **[Shopping list](Shopping-list)** 
 
