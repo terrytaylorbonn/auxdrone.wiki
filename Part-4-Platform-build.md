@@ -1,12 +1,13 @@
 24.0508 NEW
 
-- [PB1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/PB1-Batteries)
-- [PB2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/PB2-Test-rig)
-- [PB3 Peripherals config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB3-Peripherals-config)
-- [PB4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/PB4-Firmware-build)
-- [PB5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5a-SpeedyBee-F405v3-config)
-- [PB5b Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5b-Pixhawk-6c-config)
-- [PB6 Flight rig](https://github.com/terrytaylorbonn/auxdrone/wiki/PB6-Flight-rig)
+
+- [4.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/PB1-Batteries)
+- [4.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/PB2-Test-rig)
+- [4.3 Peripherals config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB3-Peripherals-config)
+- [4.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/PB4-Firmware-build)
+- [4.5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5a-SpeedyBee-F405v3-config)
+- [4.5b Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5b-Pixhawk-6c-config)
+- [4.6 Flight rig](https://github.com/terrytaylorbonn/auxdrone/wiki/PB6-Flight-rig)
 
 
 
