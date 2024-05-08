@@ -13,7 +13,7 @@
 - [Dev concepts](Dev-concepts)
 
 **[Part 1 Total simulation ](Part-1-Total-simulation)**
-- [SIMAP1 Core (SITL, Gazebo, ROS)](SIMAP1-Core)
+- [SIMAP1 Core (SITL, Gaz, ROS)](SIMAP1-Core)
 - [SIMAP2 C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
 - [SIMAP3a AI Yolo object recognition](SIMAP3a-Yolo-obj-recog)
 - [SIMAP3b Lidar object avoidance](SIMAP3b-Lidar-obj-avoid)
