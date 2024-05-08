@@ -9,7 +9,7 @@
 - [Mission platforms](Mission-platforms)
 - [The "Ziptie" part](Platform-concepts)
 - [The "AI" part](AI-concepts)
-- [Dev concepts](Dev-concepts)
+- [Development process](Dev-concepts)
 
 **[1 Total simulation ](Part-1-Total-simulation)**
 - [1.1 Sim AP Core (SITL, Gaz, ROS)](SIMAP1-Core)
