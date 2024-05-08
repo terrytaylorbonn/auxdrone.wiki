@@ -64,15 +64,15 @@ maybe delete these:
 - xxx [Progress (old)](https://github.com/terrytaylorbonn/auxdrone/wiki/Progress-(old))
 
 PART 1 total sim renames
-- [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core    >> SIMAP1-Core)
-- [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
-- [AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
-- [AP3b Lidar object avoidance](Total-sim-P3b-Lidar)
-- [AP4 Drone swarm](Total-sim-P4-swarms)
-- [AP5 Flight planners](Total-sim-P5-flight-planners)
-- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
-- [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
-- [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) 24.0225 
+- [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core          >> SIMAP1-Core)
+- [AP2 C++ mission as ROS node](Total-sim-P2-ROS            >> SIMAP2-CPP-mission-as-ROS-node)
+- [AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo   >> SIMAP3a-Yolo-obj-recog)
+- [AP3b Lidar object avoidance](Total-sim-P3b-Lidar         >> SIMAP3b-Lidar-obj-avoid)
+- [AP4 Drone swarm](Total-sim-P4-swarms                     >> SIMAP4-Drone-swarm)
+- [AP5 Flight planners](Total-sim-P5-flight-planners        >> SIMAP5-Flight-planners)
+- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core          >> SIMX1-Core) 24.0219
+- [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV          >> SIMX2-Matlab-UAV-toolbox) 24.0222
+- [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI                >> SIMX3-Matlab-AI-sim) 24.0225
 
 
 
