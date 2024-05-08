@@ -2,7 +2,6 @@
 
 - [The project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
-- [Project demos](Project-demos)
 - [Wiki organization](Wiki-organization)
 
 **[Concepts](Concepts)**
@@ -60,6 +59,7 @@
 
 [7 Incoming](Part-7-Incoming)
 
+- [Project demos](Project-demos)
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
 - [Industry overview](Industry-overview) 
 - [Other flight simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-flight-simulators)
