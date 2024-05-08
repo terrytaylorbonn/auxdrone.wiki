@@ -2,7 +2,7 @@
 
 - [The project](Zip-tie-AI-drone-project)
 - [Project sites](Project-sites)
-- [Project demos](Demos)
+- [Project demos](Project-demos)
 - [Wiki organization](Wiki-organization)
 
 **[Concepts](Concepts)**
