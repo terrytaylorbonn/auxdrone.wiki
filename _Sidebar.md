@@ -37,7 +37,7 @@
 - [3.2 HITL Ardupilot](HITL2-Ardupilot)
 - [3.3 HITL Matlab](HITL3-Matlab)
 
-**[4 Platform build](Part-4-Platform-build)** 24.0501
+**[4 Basic platform build](Part-4-Platform-build)**
 - [4.1 Batteries](PB1-Batteries)
 - [4.2 Test rig](PB2-Test-rig) 
 - [4.3 Peripherals config](PB3-Peripherals-config) 
