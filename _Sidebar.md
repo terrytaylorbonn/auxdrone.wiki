@@ -60,7 +60,7 @@
 - [Other flight simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-flight-simulators)
 - [Project challenges](Project-challenges)
 - [Sim partial concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Sim-partial-concepts)
-- [Documentation)](Documentation) 24.0306
+- [Documentation](Documentation)
 - [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
 - [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
 - [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
