@@ -6,7 +6,7 @@
 
 **[Concepts](Concepts)**
 
-- [Mission concepts](Mission-concepts)
+- [Mission platforms](Mission-platforms)
 - [The "Ziptie" part](Platform-concepts)
 - [The "AI" part](AI-concepts)
 - [Dev concepts](Dev-concepts)
