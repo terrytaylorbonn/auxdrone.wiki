@@ -60,10 +60,10 @@ maybe delete these:
 - [Homebrew FPV](https://github.com/terrytaylorbonn/auxdrone/wiki/Homebrew-FPV)
 - xxx [Part 4 Flight ready platform](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Flight-ready-platform)
 - [Further study 2](https://github.com/terrytaylorbonn/auxdrone/wiki/Further-study-2)
-- 
-- 
-- 
-- 
+- xxx (combined) [PB1 Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/PB1-Shopping-list)
+- xxx [Progress (old)](https://github.com/terrytaylorbonn/auxdrone/wiki/Progress-(old))
+- xxx [Total sim P1 core](https://github.com/terrytaylorbonn/auxdrone/wiki/Total-sim-P1-core)
+- xxx (combined) [Total sim P2 ROS](https://github.com/terrytaylorbonn/auxdrone/wiki/Total-sim-P2-ROS)
 - 
 - 
 - 
