@@ -13,24 +13,24 @@
 - [Dev concepts](Dev-concepts)
 
 **[Part 1 Total simulation ](Part-1-Total-simulation)**
-- [1.1 SIM AP Core (SITL, Gaz, ROS)](SIMAP1-Core)
-- [1.2 SIM AP C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
-- [SIMAP3a AI Yolo obj recog](SIMAP3a-Yolo-obj-recog)
-- [SIMAP3b Lidar obj avoid](SIMAP3b-Lidar-obj-avoid)
-- [SIMAP4 Drone swarm](SIMAP4-Drone-swarm)
-- [SIMAP5 Flight planners](SIMAP5-Flight-planners)
-- [SIMX1 Core (SITL, Gaz, ROS)](SIMX1-Core) 24.0219
-- [SIMX2 Matlab UAV toolbox](SIMX2-Matlab-UAV-toolbox) 24.0222
-- [SIMX3 Matlab AI sim](SIMX3-Matlab-AI-sim) 24.0225
+- [1.1 Sim AP Core (SITL, Gaz, ROS)](SIMAP1-Core)
+- [1.2 Sim AP C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
+- [1.3a Sim AP AI Yolo obj recog](SIMAP3a-Yolo-obj-recog)
+- [1.3b Sim AP Lidar obj avoid](SIMAP3b-Lidar-obj-avoid)
+- [1.4 Sim AP Drone swarm](SIMAP4-Drone-swarm)
+- [1.5 Sim AP Flight planners](SIMAP5-Flight-planners)
+- [1.6 Sim PX4 Core (SITL, Gaz, ROS)](SIMX1-Core) 24.0219
+- [1.7 Sim PX4 Matlab UAV toolbox](SIMX2-Matlab-UAV-toolbox) 24.0222
+- [1.8 Sim PX4 Matlab AI sim](SIMX3-Matlab-AI-sim) 24.0225
 
 **[Shopping list](Shopping-list)** 
 
 **[Part 2 Real AI HW](Part-2-Real-AI-HW)** 
-- [AIHW1 Ubuntu](AIHW1-Ubuntu) 
-- [AIHW2 PI4](AIHW2-PI4) 
-- [AIHW3 Nvidia](AIHW3-Nvidia) 
-- [AIHW4 STM](AIHW4-STM) 24.0430
-- [AIHW5 AI research](AIHW5-AI-research) 
+- [2.1 AI Ubuntu](AIHW1-Ubuntu) 
+- [2.2 AI PI4](AIHW2-PI4) 
+- [2.3 AI Jetson Nano](AIHW3-Nvidia) 
+- [2.4 AI STM](AIHW4-STM) 24.0430
+- [2.5 AI study](AIHW5-AI-research) 
 
 **[Part 3 Real FC HITL](Part-3-Real-FC-HITL)**
 - [HITL1 PX4](HITL1-PX4) **24.0320**
