@@ -50,7 +50,18 @@ Wiki sections:
 === NOTES =========================
 
 
-24.0508
+24.0508 #2
+
+after reorg:
+- 1 hidden
+- 52 in right column 
+- Pages 63 
+- 8 z
+- 2 ??
+
+
+24.0508 #1
+
 ~20 pages not in right column
 
 make sure this content is somewhere else (or just keep it for now)
