@@ -7,13 +7,6 @@ In this part 1 ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T5
 
 For Ardupilot
 
-  - [xxxAP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core)
-  - [xxAP2 C++ mission as ROS node](Total-sim-P2-ROS)
-  - [xxxAP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
-  - [xxxAP3b Lidar object avoidance](Total-sim-P3b-Lidar)
-  - [xxxAP4 Drone swarm](Total-sim-P4-swarms)
-  - [xxxAP5 Flight planners](Total-sim-P5-flight-planners)
-
   - [SIMAP1 Core (SITL, Gazebo, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP1-Core)
   - [SIMAP2 C++ mission as ROS node](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP2-CPP-mission-as-ROS-node)
   - [SIMAP3a AI Yolo object recognition](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMAP3a-Yolo-obj-recog)
@@ -23,10 +16,6 @@ For Ardupilot
 
 
 For PX4
-
-  - [xxxxxX1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
-  - [xxxxxX2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
-  - [xxxxxxX3 Matlab AI sim](Total-sim-PX4-Matlab-AI) (todo)
 
   - [SIMX1 Core (SITL, Gazebo, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX1-Core) 24.0219
   - [SIMX2 Matlab UAV toolbox](https://github.com/terrytaylorbonn/auxdrone/wiki/SIMX2-Matlab-UAV-toolbox) 24.0222
