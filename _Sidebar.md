@@ -62,8 +62,7 @@
 - [Project challenges](Project-challenges)
 - [Sim partial concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Sim-partial-concepts)
 - [Documentation (websites, etc)](Documentation) 24.0306
+- [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
+- [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
+- [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
 
-
-<!--
-- [Project HW (shopping list)](Shopping-list) 24.0318
--->
