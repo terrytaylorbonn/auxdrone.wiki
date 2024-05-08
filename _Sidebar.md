@@ -30,7 +30,7 @@
 - [AIHW2 PI4](AIHW2-PI4) 
 - [AIHW3 Nvidia](AIHW3-Nvidia) 
 - [AIHW4 STM](AIHW4-STM) 24.0430
-- [AI research](AI-research) 
+- [AIHW5 AI research](AIHW5-AI-research) 
 
 **[Part 3 Real FC (HITL)](Part-3-Real-FC-HITL)**
 - [HITL1 PX4](HITL1-PX4) **24.0320**
