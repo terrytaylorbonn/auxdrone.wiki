@@ -1,3 +1,5 @@
+(24.0508 was "Total sim P3b Lidar")
+
 The Gdrive document 1_sim-all_P3_ai_auton_.docx (second part "b" ) shows how to implement object avoidance with Lidar.
 
 For the lidar in the diagram below:
