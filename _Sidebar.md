@@ -61,7 +61,7 @@
 - [Further study 2](https://github.com/terrytaylorbonn/auxdrone/wiki/Further-study-2)
 - [Project challenges](Project-challenges)
 - [Sim partial concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Sim-partial-concepts)
-- [Documentation (websites, etc)](Documentation) 24.0306
+- [Documentation)](Documentation) 24.0306
 - [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
 - [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
 - [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
