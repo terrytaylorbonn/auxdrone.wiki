@@ -37,4 +37,4 @@ The first 4 sections of this Part B ([Gdrive folder](https://drive.google.com/dr
 
 The last section covers:
 
-- [AI research](AI-research). This section includes mainly the hands-on demos I did when I first started out studying AI. 
+- [AIHW5 AI research](https://github.com/terrytaylorbonn/auxdrone/wiki/AIHW5-AI-research). This section includes mainly the hands-on demos I did when I first started out studying AI. 
