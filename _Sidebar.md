@@ -57,7 +57,7 @@
 
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
 - [Industry overview](ETC4-Drone-industry) 
-
+- [Other flight simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-flight-simulators)
 
 <!--
 - [Project challenges](Project-challenges)
