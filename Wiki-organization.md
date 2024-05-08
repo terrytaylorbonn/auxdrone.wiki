@@ -62,13 +62,17 @@ maybe delete these:
 - [Further study 2](https://github.com/terrytaylorbonn/auxdrone/wiki/Further-study-2)
 - xxx (combined) [PB1 Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/PB1-Shopping-list)
 - xxx [Progress (old)](https://github.com/terrytaylorbonn/auxdrone/wiki/Progress-(old))
-- xxx [Total sim P1 core](https://github.com/terrytaylorbonn/auxdrone/wiki/Total-sim-P1-core)
-- xxx (combined) [Total sim P2 ROS](https://github.com/terrytaylorbonn/auxdrone/wiki/Total-sim-P2-ROS)
-- 
-- 
-- 
-- 
-- 
+
+PART 1 total sim renames
+- [AP1 Core (SITL, Gazebo, ROS)](Total-sim-P1-core    >> SIMAP1-Core)
+- [AP2 C++ mission as ROS node](Total-sim-P2-ROS)
+- [AP3a AI Yolo object recognition](Total-sim-P3a-AI-Yolo)
+- [AP3b Lidar object avoidance](Total-sim-P3b-Lidar)
+- [AP4 Drone swarm](Total-sim-P4-swarms)
+- [AP5 Flight planners](Total-sim-P5-flight-planners)
+- [X1 Core (SITL, Gazebo, ROS)](Total-sim-PX4-core) 24.0219
+- [X2 Matlab UAV toolbox](Total-sim-PX4-Matlab-UAV) 24.0222
+- [X3 Matlab AI sim](Total-sim-PX4-Matlab-AI) 24.0225 
 
 
 
