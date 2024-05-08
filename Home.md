@@ -7,7 +7,6 @@ This is the Git wiki for the zip tie AI drone project.
 
 - [The project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
-- [Project demos](Project-demos)
 - [Wiki organization](Wiki-organization)
 
 *Below: My 2 test platforms shown during kitchen worktable flight tests.*
