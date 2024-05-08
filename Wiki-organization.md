@@ -31,8 +31,7 @@ Wiki sections:
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
 
+- [Part 5 Platform advanced](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
 
-- [Part 5 Etc](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Etc) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
-
-   STM32, wired (stealth), ROS, drone industry overview.
+   STM32 tools, FW (firmware) dev/APIs, ROS, wired (stealth).
 
