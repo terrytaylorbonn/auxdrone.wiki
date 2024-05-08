@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-- [The project](The-ZiptieAI-project)
+- [The ZiptieAI project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 
