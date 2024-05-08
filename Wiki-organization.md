@@ -40,18 +40,18 @@ Wiki sections:
 24.0508
 ~20 pages not in right column
 
-make sure this content is somewhere 
+make sure this content is somewhere else (or just keep it for now)
 
 - [My drone simulation with AI project](https://github.com/terrytaylorbonn/auxdrone/wiki/My-drone-simulation-with-AI-project)
 - [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
 - [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
 - [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
+- [Documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation)
 
 maybe delete these:
 
 - [8 AI algorithms](https://github.com/terrytaylorbonn/auxdrone/wiki/8-AI-algorithms)
 - [All simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/All-simulation)
-- [Documentation](https://github.com/terrytaylorbonn/auxdrone/wiki/Documentation)
 - xxx [ETC3 ROS](https://github.com/terrytaylorbonn/auxdrone/wiki/ETC3-ROS)
 - xxx [Example platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-platforms)
 - xxx [FRP1 Holybro X500](https://github.com/terrytaylorbonn/auxdrone/wiki/FRP1-Holybro-X500)
