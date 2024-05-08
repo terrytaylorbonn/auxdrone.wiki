@@ -1,5 +1,5 @@
 
-This project defines 5 development stages:
+This project defines 6 development stages:
 
 - **[Part 1 Total simulation ](Part-1-Total-simulation)**. Simulate everything in sim world (Gazebo) on a Linux PC. Run a sim mission (for example, a sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue)). 
 
@@ -34,7 +34,9 @@ basically you test your AI autonomous program safely on sim drone.
 
 
 
-- **[Part 5 Platform advanced](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced)**. STM32 tools, FC firmware dev and APIs, ROS, and wired comms.
+- **[Part 5 Mission platform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced)**. STM32 tools, FC firmware dev and APIs, ROS, and wired comms.
+
+- **[6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms)**. Building specific mission platforms, such as for mine clearance of target lockon.
 
 
 
