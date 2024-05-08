@@ -1,3 +1,5 @@
+(24.0508 was "Total sim P5 flight planners")
+
 The [Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT) documents **A2-A5** show how to use GCS / mission planners in total simulation.
 
 Use a GCS (ground control station) to run realistic **flight plans** on a *sim FC*. There are quite a few settings on a flight planner, and not all documented.
