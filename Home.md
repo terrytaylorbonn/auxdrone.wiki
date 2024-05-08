@@ -10,10 +10,9 @@ This is the Git wiki for the zip tie AI drone project.
 - [Project demos](Project-demos)
 - [Wiki organization](Wiki-organization)
 
-Below: Zip tie drones from (left) [The Economist](https://www.economist.com/leaders/2024/02/08/killer-drones-pioneered-in-ukraine-are-the-weapons-of-the-future) and (right) [Youtube](https://www.youtube.com/watch?v=XU1iy5P3rwA&t=76s) (a drone with a ziptie frame?). Both are extreme examples of the ziptie drone philosophy. Now if you just add a bit of AI....
+Below: My 2 test platforms shown during kitchen worktable flight tests. 
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34bbb60a-5639-4405-984f-9637b58f861e)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35d0f9f-c220-46c7-8e5a-20e1110b0b43) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34bbb60a-5639-4405-984f-9637b58f861e)
 
 
 
