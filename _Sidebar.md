@@ -53,7 +53,7 @@
 - [PA4 ROS](PA4-ROS)  
 - [PA5 Wired](PA5-Wired) 
 
-[6 Incoming](6-Incoming)
+[Part 6 Incoming](Part-6-Incoming)
 
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
 - [Industry overview](Industry-overview) 
