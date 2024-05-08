@@ -1,3 +1,5 @@
+(24.0508 was "Total sim P3a AI Yolo")
+
 The Gdrive document 1_sim-all_P3_ai_auton_.docx (first part "a" ) shows how to implement Yolo3 object recognition.
 
 For the camera in the diagram below:
