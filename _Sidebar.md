@@ -46,14 +46,19 @@
 - [4.5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [4.6 Flight rig](PB6-Flight-rig) 
 
-**[5 Platform advanced](Part-5-Platform-advanced)** 24.0508
+**[5 Mission platform tech](Part-5-Platform-advanced)** 24.0508
 - [5.1 STM32 tools](PA1-STM32-tools)  
 - [5.2 FC FW dev](PA2-FC-FW-dev)  
 - [5.3 FC FW APIs](PA3-FC-FW-APIs)  
 - [5.4 ROS](PA4-ROS)  
 - [5.5 Wired](PA5-Wired) 
 
-[6 Incoming](Part-6-Incoming)
+**[6 Mission platforms](Part-6-Mission-platforms)** 24.0508
+- [6.1 Mine clearance](6.1-Mine-clearance)  
+- [6.2 Target lockon](6.2-Target-lockon)  
+
+
+[7 Incoming](Part-7-Incoming)
 
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
 - [Industry overview](Industry-overview) 
