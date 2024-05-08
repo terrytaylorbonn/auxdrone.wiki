@@ -59,9 +59,9 @@
 - [Industry overview](ETC4-Drone-industry) 
 - [Other flight simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-flight-simulators)
 - [Further study 2](https://github.com/terrytaylorbonn/auxdrone/wiki/Further-study-2)
+- [Project challenges](Project-challenges)
 
 <!--
-- [Project challenges](Project-challenges)
 - [Project documentation](Documentation) 24.0306
 - [Project HW (shopping list)](Shopping-list) 24.0318
 -->
