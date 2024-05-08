@@ -33,25 +33,25 @@
 - [2.5 AI study](AIHW5-AI-research) 
 
 **[Part 3 Real FC HITL](Part-3-Real-FC-HITL)**
-- [HITL1 PX4](HITL1-PX4) **24.0320**
-- [HITL2 Ardupilot](HITL2-Ardupilot)
-- [HITL3 Matlab](HITL3-Matlab)
+- [3.1 HITL PX4](HITL1-PX4) **24.0320**
+- [3.2 HITL Ardupilot](HITL2-Ardupilot)
+- [3.3 HITL Matlab](HITL3-Matlab)
 
 **[Part 4 Platform build](Part-4-Platform-build)** 24.0501
-- [PB1 Batteries](PB1-Batteries)
-- [PB2 Test rig](PB2-Test-rig) 
-- [PB3 Peripherals config](PB3-Peripherals-config) 
-- [PB4 Firmware build](PB4-Firmware-build) 
-- [PB5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
-- [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
-- [PB6 Flight rig](PB6-Flight-rig) 
+- [4.1 Batteries](PB1-Batteries)
+- [4.2 Test rig](PB2-Test-rig) 
+- [4.3 Peripherals config](PB3-Peripherals-config) 
+- [4.4 Firmware build](PB4-Firmware-build) 
+- [4.5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
+- [4.5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
+- [4.6 Flight rig](PB6-Flight-rig) 
 
 **[Part 5 Platform advanced](Part-5-Platform-advanced)** 24.0508
-- [PA1 STM32 tools](PA1-STM32-tools)  
-- [PA2 FC FW dev](PA2-FC-FW-dev)  
-- [PA3 FC FW APIs](PA3-FC-FW-APIs)  
-- [PA4 ROS](PA4-ROS)  
-- [PA5 Wired](PA5-Wired) 
+- [5.1 STM32 tools](PA1-STM32-tools)  
+- [5.2 FC FW dev](PA2-FC-FW-dev)  
+- [5.3 FC FW APIs](PA3-FC-FW-APIs)  
+- [5.4 ROS](PA4-ROS)  
+- [5.5 Wired](PA5-Wired) 
 
 [Part 6 Incoming](Part-6-Incoming)
 
