@@ -1,4 +1,4 @@
-Ziptie Ai provides a clear path to mastering the basics of AI (object detection and recognition) and drones (Pixhawk and FPV), with the eventual goal of building specific mission platforms (in part **[6 Mission platforms](Part-6-Mission-platforms)**).
+Ziptie Ai provides a clear path to mastering the basics of AI (object detection and recognition) (*[2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)*)and drones (Pixhawk and FPV), with the eventual goal of building specific mission platforms (in part **[6 Mission platforms](Part-6-Mission-platforms)**).
 
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
