@@ -2,7 +2,7 @@
 24.0508 TERRY this from PB1-Shopping-list
 
 
-[Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
+[Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
 This is a really complex aspect of building a copter that the vast majority of experts don't touch up. How to buy, reliable sources, etc. This is for the USA (getfpv.com, amazon.com, etc), in Ukraine it would be AliExpress.
 
