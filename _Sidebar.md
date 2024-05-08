@@ -46,17 +46,17 @@
 - [PB5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [PB6 Flight rig](PB6-Flight-rig) 
 
-**[Part 5 Etc](Part-5-Etc)** 24.0506
-- [ETCx FC firmware APIs](ETCx-FC-firmware-APIs)  
-- [ETCy Firmware coding](ETCy-Firmware-coding)  
-- [ETC3 ROS](ETC3-ROS)  
-- [ETC1 STM32](ETC1-STM32)  
-- [ETC2 Wired](ETC2-Wired) 
-- [ETC4 Drone industry](ETC4-Drone-industry) 
+**[Part 5 Platform advanced](Part-5-Platform-advanced)** 24.0508
+- [PA1 STM32 tools](PA1-STM32-tools)  
+- [PA2 FC FW dev](PA2-FC-FW-dev)  
+- [PA3 FC FW APIs](PA3-FC-FW-APIs)  
+- [PA4 ROS](PA4-ROS)  
+- [PA5 Wired](PA5-Wired) 
 
 [6 Incoming](6-Incoming)
 
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
+- [Industry overview](ETC4-Drone-industry) 
 
 
 <!--
