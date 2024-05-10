@@ -7,8 +7,8 @@
 **[Concepts](Concepts)**
 
 - [Mission platforms](Mission-platforms)
-- [The "Ziptie" part](Platform-concepts)
-- [The "AI" part](AI-concepts)
+- [The "Ziptie" part](The-Ziptie-part)
+- [The "AI" part](The-AI-part)
 - [Development process](Development-process)
 
 **[1 Total simulation ](Part-1-Total-simulation)**
