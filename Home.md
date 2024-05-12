@@ -10,10 +10,8 @@ Recent progress (I am trying to build/modify/understand the "chain of command" f
 - *24.0511 built edgtx (rc firmware). See [PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-RxTx-dev)*.
 - *24.0507 Installed INAV on SpeedyBee F405 and completed "kitchen table flight test". See [4.5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5a-SpeedyBee-F405v3-config).*
 
-*Below: My 2 test platforms shown during kitchen worktable flight tests.*
-
+24.04 built and kitchen flight tested my 2 test platforms:
 - *24.0422 Installed PX4 on Pixhawk 6c and completed "kitchen table flight test". See [4.5b Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5b-Pixhawk-6c-config).*
-- *24.0501-0508 Wiki pages reorganized (simplified, cleaned up, new part 6 added).*
 - *24.0415 Successful flight test of my very first [Homebrew FPV](Homebrew-FPV) (Betaflight) in my kitchen!*
 
 
