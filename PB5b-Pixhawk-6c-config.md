@@ -7,9 +7,9 @@ Finally, the really big job.
 
 Docs:
 
-- 5b1_CONFIG_FC_AP_p360_mp_v09_24.0423.docx
-- 5b2_CONFIG_FC_AP_x500_bardwell_qgc_(joystick)_v03_24.0428.docx
-- 5b3_CONFIG_FC_PIPER_x500_v01_24.0504.docx
+- (4.5b) 5b1_CONFIG_FC_AP_p360_mp_v09_24.0423.docx
+- (4.5b) 5b2_CONFIG_FC_AP_x500_bardwell_qgc_(joystick)_v03_24.0428.docx
+- (4.5b) 5b3_CONFIG_FC_PIPER_x500_v01_24.0504.docx
 
 First successfull kitchen workbench flight test 24.0505.
 
