@@ -8,10 +8,11 @@ This will be done for the SB F405v3 for possibly 3 different firmwares:
 
 
 - BF (betaflight)
-  - **4.5a-01_CONFIG_SBEE_BF_brodie_v07_24.0414**
+  - **4.5a-01_CONFIG_SBEE_BF_brodie_v07_24.0414.docx**
 
 - INAV (24.0507) 
-  - 5a3_CONFIG_SBEE_INAV_v01_24.0507.docx
+  - **4.5a-21_CONFIG_SBEE_INAV_v01_24.0507.docx**
+
 - AP (ardupilot; could not get motors to turn)
   - 5a1_CONFIG_SBEE_AP_hindi_mine_v02_24.0423.doc
   - 5a2_CONFIG_SBEE_AP_dima_hindi_03_24.0429.docx
