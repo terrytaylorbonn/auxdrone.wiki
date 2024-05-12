@@ -50,7 +50,7 @@
 - [5.2 FC FW dev](PA2-FC-FW-dev)  
 - [5.3 FC FW APIs](PA3-FC-FW-APIs)  
 - [5.4 ROS (message bus)](PA4-ROS)
-- [5.5 RxTx dev](PA5-RxTx-dev)  
+- [5.5 RxTx dev](PA5-RxTx-dev) **24.0512**
 - [5.6 Stealth (wired comms)](PA5-Wired) 
 
 **[6 Mission platforms](Part-6-Mission-platforms)** 24.0508
