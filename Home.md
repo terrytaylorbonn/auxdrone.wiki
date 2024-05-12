@@ -1,5 +1,5 @@
 
-- *24.0511 built PX4 (firmware). See [PB4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/PB4-Firmware-build)*.
+- *24.0511 built PX4 (firmware). Tested on Pixhawk 6c. See [PB4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/PB4-Firmware-build)*.
 - *24.0511 built edgtx (rc firmware). See [PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-RxTx-dev)*.
 - *24.0507 Installed INAV on SpeedyBee F405 and completed "kitchen table flight test". See [4.5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5a-SpeedyBee-F405v3-config).*
 - *24.0422 Installed PX4 on Pixhawk 6c and completed "kitchen table flight test". See [4.5b Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/PB5b-Pixhawk-6c-config).*
