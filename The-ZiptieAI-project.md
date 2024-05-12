@@ -6,7 +6,7 @@ What is Ziptie AI?
 
 Why ZiptieAI?
 - I needed to organize my lab notes and research.
-- I could never find a good all-encompassing overview of how drones work and how to get started (I was really surprised by this).
+- I could never find a good all-encompassing overview of how drones work and how to get started (I was really surprised by this). So ZiptieAI morphed slowly into a much bigger project that initially expected.
 
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
