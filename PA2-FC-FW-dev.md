@@ -2,6 +2,9 @@
 
 ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP))
 
+5.2 
+- 5.2-1_MODIFY_PX4_UBU_(mine-works_v04_24.0512.docx
+
 
 
 
