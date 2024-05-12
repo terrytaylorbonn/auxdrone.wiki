@@ -1,5 +1,8 @@
 Ziptie Ai provides a clear path to mastering the basics of AI (object detection and recognition) (*[2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)*) and drones (Pixhawk and FPV) (*[4 Basic platform build](Part-4-Platform-build)*), with the eventual goal of building specific mission platforms (*[6 Mission platforms](Part-6-Mission-platforms)*).
 
+Why ZiptieAI?
+- I could never find a good all-encompassing overview of how drones work and how to get started (I was really surprised by this). So I created ZiptieAI.
+
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
   - **AI**: Lost connection to the operator? Carry on without him. Want to swarm the target? No problem, send an intelligent group of drones to do the job.
