@@ -5,7 +5,7 @@ What is Ziptie AI?
   - the eventual goal of building specific mission platforms (*[6 Mission platforms](Part-6-Mission-platforms)*).
 
 Why ZiptieAI?
-- I needed to organize my lab notes and research.
+- I needed to organize my lab notes and research. So I created a wiki and gdrive.
 - I could never find a good all-encompassing overview of how drones work and how to get started (I was really surprised by this). So ZiptieAI morphed slowly into a much bigger project that initially expected.
 
 Why the name "Zip tie AI"?
