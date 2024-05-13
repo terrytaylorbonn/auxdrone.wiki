@@ -1,9 +1,13 @@
 24.0508 TERRY: here focus on modifying PX4 firmware. 
 
 24.0505 got my first px4 (px4 = copter firmware) custom module working 
+
 nsh> px4_simple_app
+
 INFO  [px4_simple_app] Hello Sky!
+
 INFO  [px4_simple_app] Accelerometer:     0.1899          0.1453         -9.8184
+
 ........
 
 see
