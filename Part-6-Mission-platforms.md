@@ -1,7 +1,4 @@
-In this part describe the construction of specific mission build platform.
-
-([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
-
+In this part describe the construction of specific mission build platforms ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
 
 This would use the tech intro'd in
 
