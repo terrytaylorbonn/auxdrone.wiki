@@ -2,7 +2,7 @@
 
 24.0505 got my first px4 (px4 = copter firmware) custom module working 
 
-nsh> px4_simple_app
+<p>   nsh> px4_simple_app</p>
 
 INFO  [px4_simple_app] Hello Sky!
 
