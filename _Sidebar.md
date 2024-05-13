@@ -37,13 +37,13 @@
 - [3.3 HITL Matlab](HITL3-Matlab)
 
 **[4 Basic platform build](Part-4-Platform-build)**
-- [4.1 Batteries](PB1-Batteries)
-- [4.2 Test rig](PB2-Test-rig) 
-- [4.3 Peripherals config](PB3-Peripherals-config) 
-- [4.4 Firmware build](PB4-Firmware-build) 
-- [4.5a SpeedyBee F405v3 config](PB5a-SpeedyBee-F405v3-config) 
-- [4.5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
-- [4.6 Flight rig](PB6-Flight-rig) 
+- [4.1 Batteries](4.1-Batteries)
+- [4.2 Test rig](4.2-Test-rig) 
+- [4.3 Peripherals config](4.3-Peripherals-config) 
+- [4.4 Firmware build](4.4-Firmware-build) 
+- [4.5a SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 
+- [4.5b Pixhawk 6c config](4.5b-Pixhawk-6c-config) 
+- [4.6 Flight rig](4.6-Flight-rig) 
 
 **[5 Mission platform dev](Part-5-Platform-advanced)** 
 - [5.1 STM32 tools](5.1-STM32-tools)  
