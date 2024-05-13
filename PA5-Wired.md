@@ -1,3 +1,12 @@
+
+
+Народний FPV — це добре, але де ДРОНИ ВІД ДЕРЖАВИ? | Берлінська, Чендеков
+[ProUA](https://www.youtube.com/@ProUA)
+https://youtu.be/OWrkBHWd3gs?t=1908
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7afcff8-4c6c-4ff9-a725-0657fb9bb122)
+
+
+
 The following are my main testing notes for wired (stealth) connections on a drone. ([Gdrive folder](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)):
 
 - **2-1_WIRED_pi5_cam_v14_24.0415.docx**. 
