@@ -12,15 +12,15 @@
 - [Development process](Development-process)
 
 **[1 Total simulation ](Part-1-Total-simulation)**
-- [1.1 Sim AP Core (SITL, Gaz, ROS)](SIMAP1-Core)
-- [1.2 Sim AP C++ mission as ROS node](SIMAP2-CPP-mission-as-ROS-node)
-- [1.3a Sim AP AI Yolo obj recog](SIMAP3a-Yolo-obj-recog)
-- [1.3b Sim AP Lidar obj avoid](SIMAP3b-Lidar-obj-avoid)
-- [1.4 Sim AP Drone swarm](SIMAP4-Drone-swarm)
-- [1.5 Sim AP Flight planners](SIMAP5-Flight-planners)
-- [1.6 Sim PX4 Core (SITL, Gaz, ROS)](SIMX1-Core) 24.0219
-- [1.7 Sim PX4 Matlab UAV toolbox](SIMX2-Matlab-UAV-toolbox) 24.0222
-- [1.8 Sim PX4 Matlab AI sim](SIMX3-Matlab-AI-sim) 24.0225
+- [1.1 Sim AP Core (SITL, Gaz, ROS)](1.1-Sim-AP-core)
+- [1.2 Sim AP C++ mission as ROS node](1.2-Sim-AP-cpp-mission-as-ROS-node)
+- [1.3a Sim AP AI Yolo obj recog](1.3a-Sim-AP-AI-yolo-obj-recog)
+- [1.3b Sim AP Lidar obj avoid](1.3b-Sim-AP-lidar-obj-avoid)
+- [1.4 Sim AP Drone swarm](1.4-Sim-AP-swarm)
+- [1.5 Sim AP Flight planners](1.5-Sim-AP-flight-planners)
+- [1.6 Sim PX4 Core (SITL, Gaz, ROS)](1.6-Sim-PX4-core) 24.0219
+- [1.7 Sim PX4 Matlab UAV toolbox](1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
+- [1.8 Sim PX4 Matlab AI sim](1.8-Sim-Matlab-AI) 24.0225
 
 **[Shopping list](Shopping-list)** 
 
