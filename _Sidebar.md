@@ -32,9 +32,9 @@
 - [2.5 AI study](AIHW5-AI-research) 
 
 **[3 Real FC HITL](Part-3-Real-FC-HITL)**
-- [3.1 HITL PX4](HITL1-PX4) **24.0320**
-- [3.2 HITL Ardupilot](HITL2-Ardupilot)
-- [3.3 HITL Matlab](HITL3-Matlab)
+- [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
+- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
+- [3.3 HITL Matlab](3.3-HITL-Matlab)
 
 **[4 Basic platform build](Part-4-Platform-build)**
 - [4.1 Batteries](4.1-Batteries)
