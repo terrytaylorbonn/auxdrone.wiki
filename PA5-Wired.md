@@ -2,7 +2,6 @@
 
 Народний FPV — це добре, але де ДРОНИ ВІД ДЕРЖАВИ? | Берлінська, Чендеков
 
-[ProUA](https://www.youtube.com/@ProUA)
 
 https://youtu.be/OWrkBHWd3gs?t=1908
 
