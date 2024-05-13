@@ -4,7 +4,7 @@ This is the Git wiki for the zip tie AI drone project.
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 
-24.05 Started to build/modify/understand the "chain of command" for PX4 drone (goal is, among other things, "stealth" drone (all comms over wire, no wireless xmissions... see [5.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-Wired))):
+24.05 Started to build/modify/understand the messaging chain for PX4 drone (goal is, among other things, "stealth" drone (all comms over wire, no wireless xmissions... see [5.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-Wired))):
 - *24.0511 Built edgtx (rc firmware). Goal is to understand how RC comms with FC (via Rx). See [(5.5) PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-RxTx-dev)*.
 - *24.0505 Ran my first px4 mod. Tested on Pixhawk 6c. See [5.2 FC FW dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA2-FC-FW-dev).*
 - *24.05 Built PX4 (firmware). Tested on Pixhawk 6c. See [(4.4) PB4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/PB4-Firmware-build)*.
