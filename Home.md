@@ -5,10 +5,9 @@ This is the Git wiki for the zip tie AI drone project.
 - [Wiki organization](Wiki-organization)
 
 24.05 trying to build/modify/understand the "chain of command" for PX4 drone... a bit chaotic, still doing demos, then reorganizing:
-- *24.0512 modified PX4 (firmware). (for now this is just "hello sky" demo). Tested on Pixhawk 6c. See [(5.2) PA2 FC FW dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA2-FC-FW-dev)*.
 - *24.0511 built PX4 (firmware). Tested on Pixhawk 6c. See [(4.4) PB4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/PB4-Firmware-build)*.
 - *24.0511 built edgtx (rc firmware). See [(5.5) PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-RxTx-dev)*.
-- *24.0505 ran my first px4 mod. See [5.2 FC FW dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA2-FC-FW-dev)*.
+- *24.0505 ran my first px4 mod. See [5.2 FC FW dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA2-FC-FW-dev*. (for now this is just "hello sky" demo). Tested on Pixhawk 6c.*
 
 
 24.04-05 built and kitchen flight tested my 2 test platforms:
