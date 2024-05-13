@@ -1,8 +1,10 @@
 24.0508 TERRY: here focus on modifying PX4 firmware. 
 
+<br>
+
 24.0505 got my first px4 (px4 = copter firmware) custom module working 
 
-<p>   nsh> px4_simple_app</p>
+<p><sp/>   nsh> px4_simple_app</p>
 
 INFO  [px4_simple_app] Hello Sky!
 
