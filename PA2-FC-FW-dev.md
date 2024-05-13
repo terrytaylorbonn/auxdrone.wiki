@@ -4,13 +4,7 @@
 
 24.0505 got my first px4 (px4 = copter firmware) custom module working 
 
-nsh> px4_simple_app
-
-INFO  [px4_simple_app] Hello Sky!
-
-INFO  [px4_simple_app] Accelerometer:     0.1899          0.1453         -9.8184
-
-........
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b6f129fa-d2da-48f9-87ae-d073227965f2)
 
 see
 - ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)) 
