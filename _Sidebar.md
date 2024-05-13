@@ -45,13 +45,13 @@
 - [4.5b Pixhawk 6c config](PB5b-Pixhawk-6c-config) 
 - [4.6 Flight rig](PB6-Flight-rig) 
 
-**[5 Mission platform dev](Part-5-Platform-advanced)** 24.0508
-- [5.1 STM32 tools](PA1-STM32-tools)  
-- [5.2 FC FW dev](PA2-FC-FW-dev) **24.0512** 
-- [5.3 FC FW APIs](PA3-FC-FW-APIs)  
-- [5.4 ROS (message bus)](PA4-ROS)
-- [5.5 RxTx dev](PA5-RxTx-dev) **24.0512**
-- [5.6 Stealth (wired comms)](PA5-Wired) 
+**[5 Mission platform dev](Part-5-Platform-advanced)** 
+- [5.1 STM32 tools](5.1-STM32-tools)  
+- [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
+- [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
+- [5.4 ROS](5.4-ROS)
+- [5.5 TxRx dev](5.6-TxRx-dev) **24.0512**
+- [5.6 Stealth (wired)](5.6-Stealth) 
 
 **[6 Mission platforms](Part-6-Mission-platforms)** 24.0508
 - [6.1 Mine clearance](6.1-Mine-clearance)  
