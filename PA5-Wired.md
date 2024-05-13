@@ -1,7 +1,9 @@
 
+This video talks about the importance in the future of operating drones under constant EW (electronic warfare) measures (jamming). The "wired" or "stealth" drone is all about avoiding wireless xmissions to
+- avoid detection
+- avoid jamming
 
 Народний FPV — це добре, але де ДРОНИ ВІД ДЕРЖАВИ? | Берлінська, Чендеков
-
 
 https://youtu.be/OWrkBHWd3gs?t=1908
 
