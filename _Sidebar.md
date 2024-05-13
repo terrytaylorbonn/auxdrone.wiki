@@ -50,7 +50,7 @@
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 - [5.4 ROS](5.4-ROS)
-- [5.5 TxRx dev](5.6-TxRx-dev) **24.0512**
+- [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
 - [5.6 Stealth (wired)](5.6-Stealth) 
 
 **[6 Mission platforms](Part-6-Mission-platforms)** 24.0508
