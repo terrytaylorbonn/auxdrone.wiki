@@ -9,7 +9,7 @@ https://youtu.be/OWrkBHWd3gs?t=1908
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7afcff8-4c6c-4ff9-a725-0657fb9bb122)
 
-
+<br> <br>
 
 The following are my main testing notes for wired (stealth) connections on a drone. ([Gdrive folder](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)):
 
