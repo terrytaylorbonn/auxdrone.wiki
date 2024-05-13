@@ -25,11 +25,11 @@
 **[Shopping list](Shopping-list)** 
 
 **[2 Real AI HW](Part-2-Real-AI-HW)** 
-- [2.1 AI Ubuntu](AIHW1-Ubuntu) 
-- [2.2 AI PI4](AIHW2-PI4) 
-- [2.3 AI Jetson Nano](AIHW3-Nvidia) 
-- [2.4 AI STM](AIHW4-STM) 24.0430
-- [2.5 AI study](AIHW5-AI-research) 
+- [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
+- [2.2 AI PI4](2.2-AI-PI4) 
+- [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
+- [2.4 AI STM](2.4-AI-STM) 24.0430
+- [2.5 AI study](2.5-AI-study) 
 
 **[3 Real FC HITL](Part-3-Real-FC-HITL)**
 - [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
