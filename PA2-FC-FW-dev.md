@@ -1,9 +1,25 @@
-24.0508 TERRY: here focus on modifying PX4 firmware.
+24.0508 TERRY: here focus on modifying PX4 firmware. 
 
-([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP))
+24.0505 got my first px4 (px4 = copter firmware) custom module working 
+nsh> px4_simple_app
+INFO  [px4_simple_app] Hello Sky!
+INFO  [px4_simple_app] Accelerometer:     0.1899          0.1453         -9.8184
+........
 
-5.2 
-- 5.2-1_MODIFY_PX4_UBU_(mine-works_v04_24.0512.docx (added hello sky)
+see
+- ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)) 
+5.2-1_MODIFY_PX4_UBU_(mine-works_v04_24.0512.docx (added hello sky)
+
+my goal in new few months is to
+- make more px4 mods (small ones) to understand how it works. 
+- focus on understanding mavlink/mavsdk, uart interfaces, etc
+- goal is (among other things) stealth mode (control drone over a wire, no wireless xmissions)
+
+
+ 
+
+
+
 
 <br>
 <br>
