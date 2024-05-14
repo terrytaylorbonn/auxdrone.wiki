@@ -1,8 +1,10 @@
-This is the Git wiki for the zip tie AI drone project. 
+This is the ZiptieAI wiki. 
 
 - [The project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
+
+### Progress
 
 24.05 Started to build/modify/understand the messaging chain for PX4 drone (goal is, among other things, "stealth" drone (all comms over wire, no wireless xmissions... see [5.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-Wired))):
 - *24.0511 Built edgtx (rc firmware). Goal is to understand how RC comms with FC (via Rx). See [(5.5) PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/PA5-RxTx-dev)*.
