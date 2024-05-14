@@ -27,14 +27,14 @@ Wiki parts:
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
-- [4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
+- [4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
 
    The entired build process from charging batteries to outdoor flight testing. 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
 
-- [5 Mission platform dev](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
+- [5 Mission platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
 
    STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
