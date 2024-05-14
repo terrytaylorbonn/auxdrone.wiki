@@ -12,7 +12,7 @@ What is (small cheap drone) AI?
 - AI is only a part of the "intelligence" of the modern quadcopter.
 -->
 
-AI routines run on the companion computer (CC) (diagram from from Intelligent Quads).
+AI routines typically run on a companion computer (CC).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1ab00d8-4f72-4445-a64d-fbaf6f3c64f9)
 
