@@ -39,6 +39,11 @@ Wiki parts:
    STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
 
-- [Part 6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
+- [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
 
    (future) Describe how to build specific types of intelligent drones for various missions.
+
+
+- [7 Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)).
+
+   Incoming topics to add to parts 1-6.
