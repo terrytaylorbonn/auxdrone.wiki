@@ -17,8 +17,9 @@ AI routines typically run on a companion computer (CC).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f1d0deca-caba-46e6-a78a-cfd3303cebcf)
 
+<!--
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/99561035-1089-49f8-804a-e73ed75e2069)
-
+-->
 
 There are 5 main aspects to ziptie drone AI (pilot assistance and autonomous flight). 
 
