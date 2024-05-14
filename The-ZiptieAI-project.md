@@ -6,11 +6,11 @@ What is Ziptie AI?
 
 Why ZiptieAI?
 - I needed to organize my lab notes and research. So I created a wiki and gdrive.
-- I could never find a good all-encompassing overview of how drones work and how to get started (I was really surprised by this). So ZiptieAI morphed slowly into a much bigger project that initially expected.
+- I never found a complete all-encompassing overview of how drones work and how to get started (I was really surprised by this). ZiptieAI will fill this void in the future.
 
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
-  - **AI**: Lost connection to the operator? Carry on without him. Want to swarm the target? No problem, send an intelligent group of drones to do the job.
+  - **AI**: Lost connection to the drone pilot? Carry on without him. Want to swarm the target? No problem, send an intelligent group of drones to do the job.
 
 Below: Zip tie drones from (left) [The Economist](https://www.economist.com/leaders/2024/02/08/killer-drones-pioneered-in-ukraine-are-the-weapons-of-the-future) and (right) [Youtube](https://www.youtube.com/watch?v=XU1iy5P3rwA&t=76s) (a drone with a ziptie frame?). Both are extreme examples of the ziptie drone philosophy. Now if you just add a bit of AI....
 
