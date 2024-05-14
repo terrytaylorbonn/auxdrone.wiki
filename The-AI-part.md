@@ -41,7 +41,7 @@ Just as in a modern fighter jet, the quadcopter pilot does not control the fligh
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/234b08b3-9256-490a-8817-806cbca45873)
 
 
-#### 3 Object detection / recognition (real AI)
+#### 3 Object detection / recognition
 
 low power, low cost, low weight, simpler apis
 
