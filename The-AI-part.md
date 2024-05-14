@@ -2,10 +2,7 @@
 
 AI (object detect / recog) started out as the core focus of my ZiptieAI project (the drone was just the AI carrier). And it still is.
 
-What is (small cheap drone) AI? 
-- Fly by wire (similar to modern jets).
-- Pilot assistance (similar to driver assistance in modern cars).
-- Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
+
 <!--
 - AI is not artificial intelligence. Its simulated / fake intelligence.
 - AI functionality (such as object detect / recog) is very valuable for small drones.
@@ -20,6 +17,17 @@ AI routines typically run on a companion computer (CC).
 <!--
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/99561035-1089-49f8-804a-e73ed75e2069)
 -->
+
+What is (small cheap drone) AI? 
+- Performed by FC (flight controller):
+  - 1 Fly by wire (similar to modern jets).
+  - 2 Mission automation 
+- Performed by CC (companion computer):
+  - 3 Object detection / recognition
+  - 4 Pilot assistance (similar to driver assistance in modern cars).
+  - 5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
+
+
 
 There are 5 main aspects to ziptie drone AI (pilot assistance and autonomous flight). 
 
