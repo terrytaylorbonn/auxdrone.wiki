@@ -8,7 +8,9 @@ AI (object detect / recog) started out as the core focus of my ZiptieAI project 
 - AI is only a part of the "intelligence" of the modern quadcopter.
 -->
 
-AI routines typically run on a companion computer (CC).
+AI typically runs on the
+- FC (flight controller)
+- CC (companion computer)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f1d0deca-caba-46e6-a78a-cfd3303cebcf)
 
@@ -17,10 +19,10 @@ AI routines typically run on a companion computer (CC).
 -->
 
 What is (small cheap drone) AI? **
-- Performed by FC (flight controller):
+- Performed by FC:
   - 1 Fly by wire (similar to modern jets).
   - 2 Mission automation 
-- Performed by CC (companion computer):
+- Performed by CC:
   - 3 Object detection / recognition
   - 4 Pilot assistance (similar to driver assistance in modern cars).
   - 5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
