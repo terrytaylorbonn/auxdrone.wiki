@@ -36,7 +36,7 @@ Just as in a modern fighter jet, the quadcopter pilot does not control the fligh
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9ae9f3e3-5cbc-40b6-a2be-3be2c25260fe)
 
 
-#### 2 Missions, automation
+#### 2 Mission automation
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/234b08b3-9256-490a-8817-806cbca45873)
 
