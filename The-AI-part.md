@@ -8,7 +8,7 @@ AI (object detect / recog) started out as the core focus of my ZiptieAI project 
 - AI is only a part of the "intelligence" of the modern quadcopter.
 -->
 
-AI typically runs on the
+AI on a quadcopter typically runs on the
 - FC (flight controller)
 - CC (companion computer)
 
