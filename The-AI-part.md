@@ -1,9 +1,16 @@
-
+started out as AI with core, ziptie drone is jsut the carrier.
+and still is the plan.
 
 #### 1 Autonomous, "intelligent"
 
 AI is becoming easy to use (dont have to be a genius to set it up). An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission. Lost GPS? No problem, use a different method to navigate. Low power (the battery can handle the extra load). The image below shows FPV (first person view) mission copters. Note the zip ties (fast, flexible, mission orientied).
 
+
+#### low power, low cost, low weight, simpler apis
+
+#### greater performance, better algorithms
+
+#### 2 Object detection / recognition
 
 #### 2 Object detection / recognition
 
