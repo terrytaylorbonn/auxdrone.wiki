@@ -43,9 +43,17 @@ The following diagrams shows where the CC fits in the drone physically and funct
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7d3169c1-1ccb-40cc-9591-5681fd45652c)
 
-#### 3 Pilot assistance
+#### 4 Pilot assistance
 
-#### 4 Autonomous drone (not "intelligent")
+Object detection could be used to alert a pilot of some detected object. This could be really useful when a pilot is flying in a complex environment.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/81ea4f2e-e0b0-4bf0-93ed-605524e9bb5b)
+
+AI algorithms can now do a better job of detection than humans. 
+
+
+
+#### 5 Autonomous drone (not "intelligent")
 
 
 
