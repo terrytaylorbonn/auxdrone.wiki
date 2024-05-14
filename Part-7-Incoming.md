@@ -1,4 +1,4 @@
-(this part include my personal notes)
+(this part includes my personal notes)
 
 
 - [SonicModell Baby AR](https://github.com/terrytaylorbonn/auxdrone/wiki/SonicModell-Baby-AR)
