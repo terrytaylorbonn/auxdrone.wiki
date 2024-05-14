@@ -23,9 +23,9 @@ For PX4
 - [1.8 Sim PX4 Matlab AI sim](https://github.com/terrytaylorbonn/auxdrone/wiki/1.8-Sim-Matlab-AI) 24.0225
 For PX4
 
+*PS1: I include Matlab for one reason because I read that parts of the PX4 code were auto-generated from Matlab.* 
 
 
-
-The Ardupilot part follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). My docx's make things easier to follow (and I verified each step many times), but I could not have made such fast progress without his series. His is the only (genuinely) step-by-step intro to the drone world that I have found.
+PS2: The Ardupilot part follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). My docx's make things easier to follow (and I verified each step many times), but I could not have made such fast progress without his series. His is the only (genuinely) step-by-step intro to the drone world that I have found.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b74d59e-0916-4d7f-82c7-e5a98e572014)
