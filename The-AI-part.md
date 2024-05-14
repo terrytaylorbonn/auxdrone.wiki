@@ -1,6 +1,6 @@
 (this page still draft 24.0514)
 
-AI started out as the core focus of my ZiptieAI project (the drone is just the AI carrier). And it still is.
+AI started out as the core focus of my ZiptieAI project (the drone was just the AI carrier). And it still is.
 
 
 What is (small cheap drone) AI? 
