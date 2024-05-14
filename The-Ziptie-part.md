@@ -1,6 +1,6 @@
 You can buy a drone that has everything in a very compact package. But you can't take it apart. You can learn how to operate, but not how to build. You can't customize. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ea890d33-649e-402f-8b9a-0f944b0c1be5)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7faed07-0b8e-40b5-bcb3-3852b5e93b6b)
 
 ZiptieAI is about DIY to learn the tech. For that you need to build your own test drones that have been ziptied together, that give you the space to experiment and debug. Your first drone(s) should be test platforms.
 
