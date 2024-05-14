@@ -27,10 +27,6 @@ What is (small cheap drone) AI?
   - 4 Pilot assistance (similar to driver assistance in modern cars).
   - 5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
 
-
-
-There are 5 main aspects to ziptie drone AI (pilot assistance and autonomous flight). 
-
 #### 1 Fly by wire (FC)
 
 Just as in a modern fighter jet, the quadcopter pilot does not control the flight control surfaces (the 4 rotors). Instead, the pilot inputs flight commands using an RC. The flight controller (Pixhawk 6c for example) performs all of the complex flight control.
