@@ -13,6 +13,9 @@ For ZiptieAI drones, there are 5 apspects:
 
 #### 1 Fly by wire (FC)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9ae9f3e3-5cbc-40b6-a2be-3be2c25260fe)
+
+
 #### 2 Missions, automation
 
 #### 3 Object detection / recognition (real AI)
