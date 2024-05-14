@@ -29,24 +29,3 @@ For PX4
 The Ardupilot part follows a [video series put together by Eric from Intelligent Quads 4 years ago](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). My docx's make things easier to follow (and I verified each step many times), but I could not have made such fast progress without his series. His is the only (genuinely) step-by-step intro to the drone world that I have found.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b74d59e-0916-4d7f-82c7-e5a98e572014)
-
-<br/><br/><br/><br/>
-
-### NOTES =======================================
-
-
-#### Using SITL with X-Plane 10/11
-
-https://ardupilot.org/dev/docs/sitl-with-xplane.html
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6d3e9b42-023b-49df-a35e-f9b3d49286bc)
-
-
-
-#### 2017 Quadcopter Simulation and Control Made Easy - MATLAB and Simulink Video (TT: solidworks)
-
-https://www.youtube.com/watch?v=fpJZSQmqDVk
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/be8190cf-0744-44c4-bc35-88d7e6f56d69)
-
