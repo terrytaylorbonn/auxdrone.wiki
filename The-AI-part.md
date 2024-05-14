@@ -43,10 +43,10 @@ Just as in a modern fighter jet, the quadcopter pilot does not control the fligh
 
 #### 3 Object detection / recognition
 
+<!--
 low power, low cost, low weight, simpler apis
-
 greater performance, better algorithms
-
+-->
 
 The AI for this project focuses mainly on object detection and recognition. The CC (companion computer or mission computer)
   - Receives input from the camera via ROS messages (or a direct connection to the camera without ROS).
@@ -57,11 +57,11 @@ The AI for this project focuses mainly on object detection and recognition. The 
 
 #### 4 Pilot assistance
 
-Object detection could be used to alert a pilot of some detected object. This could be really useful when a pilot is flying in a complex environment. this is comparable to collision avoidance and driver alert in modern cars.
+Object detection could be used to alert a pilot of some detected object. This could be really useful when a pilot is flying in a complex environment. This is comparable to collision avoidance and driver alert in modern cars.
+
+Modern AI algorithms running on cheap HW can sometimes do a better job of detection than humans. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/81ea4f2e-e0b0-4bf0-93ed-605524e9bb5b)
-
-AI algorithms can now sometimes do a better job of detection than humans. 
 
 #### 5 Autonomous drone control (by CC)
 
