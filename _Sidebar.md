@@ -40,7 +40,7 @@
 - [4.2 Test rig](4.2-Test-rig) 
 - [4.3 Peripherals config](4.3-Peripherals-config) 
 - [4.4 Firmware build](4.4-Firmware-build) 
-- [4.5a SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 
+- [4.5a SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
 - [4.5b Pixhawk 6c config](4.5b-Pixhawk-6c-config) 
 - [4.6 Flight rig](4.6-Flight-rig) 
 
