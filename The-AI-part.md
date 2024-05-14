@@ -53,22 +53,11 @@ AI algorithms can now sometimes do a better job of detection than humans.
 
 #### 5 Autonomous drone (not "intelligent")
 
+An autonomous AI drone can
+- Fly if the connection with the operator is lost.
+- Can react to unexpected situations. For example, in the pic below, at X something occurs (maybe object recog) that causes the CC to take action and take control of the copter.
 
-
-
-
-
-
-AI is becoming easy to use (dont have to be a genius to set it up). An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission. Lost GPS? No problem, use a different method to navigate. Low power (the battery can handle the extra load). The image below shows FPV (first person view) mission copters. Note the zip ties (fast, flexible, mission orientied).
-
----------------------
-
-What is an "intelligent" AI drone?
-- AI (companion computer) is the core. 
-  - Object detect / recognition.
-  - Flight plan.
-- The drone (frame, motors, flight controller) is jsut the carrier.
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d6fcb077-6611-425b-b2aa-c0e9e0672ef2)
 
 
 
