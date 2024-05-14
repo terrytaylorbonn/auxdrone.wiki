@@ -66,8 +66,8 @@ Modern AI algorithms running on cheap HW can sometimes do a better job of detect
 #### 5 Autonomous drone control (by CC)
 
 An autonomous AI drone can
-- Fly if the connection with the operator is lost.
-- Can react to unexpected situations. For example, in the pic below, at X something occurs (maybe object recog) that causes the CC to take action and take control of the copter.
+- Fly the drone (continue the mission or return home) if the connection with the operator is lost.
+- React to unexpected situations. For example, in the pic below, at X something occurs (maybe object recog) that causes the CC to take action and take control of the copter.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d6fcb077-6611-425b-b2aa-c0e9e0672ef2)
 
