@@ -27,14 +27,14 @@ basically you test your AI autonomous program safely on sim drone.
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fda7ad17-34c9-4b2c-a303-7df72cb2a604)
 
 
-- **[Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build)**. Test flights and verification of AI/autonomous modes.
+- **[Part 4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)**. Test flights and verification of AI/autonomous modes.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b61b7399-b9e2-4195-bdd7-e9e9e61a6a03)
 
 
 
 
-- **[Part 5 Mission platform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced)**. STM32 tools, FC firmware dev and APIs, ROS, and wired comms.
+- **[Part 5 Mission platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)**. STM32 tools, FC firmware dev and APIs, ROS, and wired comms.
 
 - **[Part 6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms)**. Building specific mission platforms, such as for mine clearance of target lockon.
 
