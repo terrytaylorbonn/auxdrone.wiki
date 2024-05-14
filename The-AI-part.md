@@ -9,7 +9,7 @@ What is (small cheap drone) AI?
 - AI has recently become viable and practical for operation on small cheap drones.
 - AI is only a part of the "intelligence" of the modern quadcopter.
 
-For ZiptieAI drones, there are 5 apspects: 
+For ZiptieAI drones, there are 5 main aspects to AI: 
 
 #### 1 Fly by wire (FC)
 
