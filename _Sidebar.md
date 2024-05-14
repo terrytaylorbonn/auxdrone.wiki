@@ -35,7 +35,7 @@
 - [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
-**[4 Basic platform build](Part-4-Platform-build)**
+**[4 Basic platform build](Part-4-Basic-platform-build)**
 - [4.1 Batteries](4.1-Batteries)
 - [4.2 Test rig](4.2-Test-rig) 
 - [4.3 Peripherals config](4.3-Peripherals-config) 
@@ -44,7 +44,7 @@
 - [4.5b Pixhawk 6c config](4.5b-Pixhawk-6c-config) 
 - [4.6 Flight rig](4.6-Flight-rig) 
 
-**[5 Mission platform dev](Part-5-Platform-advanced)** 
+**[5 Mission platform build](Part-5-Mission-platform-build)** 
 - [5.1 STM32 tools](5.1-STM32-tools)  
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
