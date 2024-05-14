@@ -1,4 +1,7 @@
-24.0508 TERRY combine this from "Future AI quadcopter missions":
+For ZiptieAI, the drone platform is the tool that supports the AI equipment (in the following diagram, the AI routines running on the CC along with camera and sensor inputs).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8a1f3acf-685b-46fe-831e-d78aec2f2a29)
+
 
 There is a very interesting niche market for "zip tie" drones. Zip ties are what Ukrainian soldiers are using on the front lines to create mission specific platforms. This meets the mission requirements:
 
