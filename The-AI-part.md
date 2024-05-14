@@ -51,7 +51,7 @@ Object detection could be used to alert a pilot of some detected object. This co
 
 AI algorithms can now sometimes do a better job of detection than humans. 
 
-#### 5 Autonomous drone (not "intelligent")
+#### 5 Autonomous drone control (by CC)
 
 An autonomous AI drone can
 - Fly if the connection with the operator is lost.
