@@ -1,6 +1,11 @@
+
+
+#### 1 Autonomous, "intelligent"
+
 AI is becoming easy to use (dont have to be a genius to set it up). An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission. Lost GPS? No problem, use a different method to navigate. Low power (the battery can handle the extra load). The image below shows FPV (first person view) mission copters. Note the zip ties (fast, flexible, mission orientied).
 
------
+
+#### 2 Object detection / recognition
 
 
 The AI for this project focuses mainly on object detection and recognition. The CC (companion computer or mission computer)
