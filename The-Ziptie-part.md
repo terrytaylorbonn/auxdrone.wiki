@@ -9,5 +9,6 @@ ZiptieAI is about DIY to learn the tech. For that you need to build your own tes
 And your future drones should always be built designed for modifications. For example, the ziptie drone became famous on the Ukrainian battlefield. Usually military hardware goes through a rigorous long-term dev process, but small drones are different. You need to create mission specific platforms that meet the immediate requirements. 
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/84615938-84df-4f44-86c0-4ed21bcad54f) ![Uploading image.png…]()
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/84615938-84df-4f44-86c0-4ed21bcad54f) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d1389fab-6570-4d77-8ebb-0f61740a3bbe)
+
 
