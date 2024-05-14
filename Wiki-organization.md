@@ -27,9 +27,9 @@ Wiki parts:
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
-- [Part 4 Platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build) ([Gdrive folder](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
+- [4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
 
-   (build a complete AI copter). Ordering parts, building, config flight params, flight testing, mission testing, etc. 
+   The entired build process from how to charge batteries to outdoor flight testing. 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
