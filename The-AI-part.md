@@ -3,6 +3,7 @@
 AI (object detect / recog) started out as the core focus of my ZiptieAI project (the drone was just the AI carrier). And it still is.
 
 What is (small cheap drone) AI? 
+- Fly by wire (similar to modern jets).
 - Pilot assistance (similar to driver assistance in modern cars).
 - Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
 <!--
