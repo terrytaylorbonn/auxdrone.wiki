@@ -13,6 +13,8 @@ For ZiptieAI drones, there are 5 apspects:
 
 #### 1 Fly by wire (FC)
 
+Just as in a modern fighter jet, the quadcopter pilot does not control the flight control surfaces (the 4 rotors). Instead, the pilot inputs flight commands using an RC. The flight controller (Pixhawk 6c for example) performs all of the complex flight control.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9ae9f3e3-5cbc-40b6-a2be-3be2c25260fe)
 
 
