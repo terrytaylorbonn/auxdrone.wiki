@@ -1,3 +1,5 @@
+(this part include my personal notes)
+
 
 - [SonicModell Baby AR](https://github.com/terrytaylorbonn/auxdrone/wiki/SonicModell-Baby-AR)
 - [Industry overview](https://github.com/terrytaylorbonn/auxdrone/wiki/Industry-overview)
