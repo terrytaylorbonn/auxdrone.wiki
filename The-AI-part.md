@@ -1,3 +1,8 @@
+AI is becoming easy to use (dont have to be a genius to set it up). An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission. Lost GPS? No problem, use a different method to navigate. Low power (the battery can handle the extra load). The image below shows FPV (first person view) mission copters. Note the zip ties (fast, flexible, mission orientied).
+
+-----
+
+
 The AI for this project focuses mainly on object detection and recognition. The CC (companion computer or mission computer)
   - Receives input from the camera via ROS messages (or a direct connection to the camera without ROS).
   - Runs an AI routine to detect or recognize object. 
