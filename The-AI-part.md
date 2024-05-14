@@ -4,7 +4,7 @@ AI started out as the core focus of my ZiptieAI project (the drone was just the 
 
 
 What is (small cheap drone) AI? 
-- AI is not intelligence (real or artificial). Its simulated / fake intelligence.
+- AI is not artificial intelligence. Its simulated / fake intelligence.
 - AI functionality (such as object detect / recog) is very valuable for small drones.
 - AI has recently become viable and practical for operation on small cheap drones.
 - AI is only a part of the "intelligence" of the modern quadcopter.
