@@ -1,5 +1,5 @@
 
-Wiki sections:
+Wiki parts:
 
 
 - [Concepts](Concepts).    
@@ -17,7 +17,7 @@ Wiki sections:
 
 - [Shopping list](Shopping-list). Describes how to buy the required components.
 
-- [2 Real AI HW](Part-2-Real-AI-HW) ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as above, but with (below right) a real companion computer + camera. 
+- [2 Real AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part 1, but with (below right) a real companion computer and camera. 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
