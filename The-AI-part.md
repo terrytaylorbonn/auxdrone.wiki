@@ -1,8 +1,8 @@
 (this page still draft 24.0514)
 
-AI (companion computer) is the core.
-Object detect / recognition.
-The drone (frame, motors, flight controller) is jsut the carrier.
+AI (companion computer) is the core.<br>
+Object detect / recognition.<br>
+The drone (frame, motors, flight controller) is jsut the carrier.<br>
 
 disclaimers: 
 - AI is not intelligence, not artificial.. its simulated, fake.
