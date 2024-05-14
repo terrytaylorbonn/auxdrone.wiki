@@ -1,5 +1,5 @@
 
-This project defines 6 development stages ("development" here means primarily development of the skills required to create a final target mission platform):
+This project defines 6 development stages:
 
 - **[Part 1 Total simulation ](Part-1-Total-simulation)**. Simulate everything in sim world (Gazebo) on a Linux PC. Run a sim mission (for example, a sim camera on a sim copter recognizes a sim person and tells the copter to land near the person (search and rescue)). 
 
