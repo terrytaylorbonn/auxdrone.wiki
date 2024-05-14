@@ -1,18 +1,25 @@
-started out as AI with core, ziptie drone is jsut the carrier.
-and still is the plan.
+(this page still draft 24.0514)
 
-#### 1 Autonomous, "intelligent"
+AI (companion computer) is the core.
+Object detect / recognition.
+The drone (frame, motors, flight controller) is jsut the carrier.
 
-AI is becoming easy to use (dont have to be a genius to set it up). An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission. Lost GPS? No problem, use a different method to navigate. Low power (the battery can handle the extra load). The image below shows FPV (first person view) mission copters. Note the zip ties (fast, flexible, mission orientied).
+disclaimers: 
+- AI is not intelligence, not artificial.. its simulated, fake.
+- Its still incredibly valuable.
+- Its only a part of the "intelligence" of the modern quadcopter.
 
+For ZiptieAI drones, there are 5 apspects: 
 
-#### low power, low cost, low weight, simpler apis
+#### 1 Fly by wire (FC)
 
-#### greater performance, better algorithms
+#### 2 Missions, automation
 
-#### 2 Object detection / recognition
+#### 3 Object detection / recognition (real AI)
 
-#### 2 Object detection / recognition
+low power, low cost, low weight, simpler apis
+
+greater performance, better algorithms
 
 
 The AI for this project focuses mainly on object detection and recognition. The CC (companion computer or mission computer)
@@ -27,3 +34,14 @@ The following diagrams shows where the CC fits in the drone physically and funct
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1ab00d8-4f72-4445-a64d-fbaf6f3c64f9)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7d3169c1-1ccb-40cc-9591-5681fd45652c)
+
+#### 3 Pilot assistance
+
+#### 4 Autonomous drone (not "intelligent")
+
+
+
+
+AI is becoming easy to use (dont have to be a genius to set it up). An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission. Lost GPS? No problem, use a different method to navigate. Low power (the battery can handle the extra load). The image below shows FPV (first person view) mission copters. Note the zip ties (fast, flexible, mission orientied).
+
+
