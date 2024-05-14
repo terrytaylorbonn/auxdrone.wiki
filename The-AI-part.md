@@ -18,7 +18,7 @@ AI routines typically run on a companion computer (CC).
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/99561035-1089-49f8-804a-e73ed75e2069)
 -->
 
-What is (small cheap drone) AI? 
+What is (small cheap drone) AI? **
 - Performed by FC (flight controller):
   - 1 Fly by wire (similar to modern jets).
   - 2 Mission automation 
@@ -26,6 +26,8 @@ What is (small cheap drone) AI?
   - 3 Object detection / recognition
   - 4 Pilot assistance (similar to driver assistance in modern cars).
   - 5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
+
+** In reality, none of the above and AI in general has nothing to do with real intelligence. But I use the accepted AI terminology anyway.
 
 #### 1 Fly by wire (FC)
 
