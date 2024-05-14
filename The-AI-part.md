@@ -27,7 +27,7 @@ What is (small cheap drone) AI? **
   - 4 Pilot assistance (similar to driver assistance in modern cars).
   - 5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
 
-** In reality, all of the above (and AI in general) has nothing to do with real intelligence. But I use the accepted AI terminology anyway.
+** In reality, all of the above (including object recog and AI in general) has nothing to do with real intelligence. I use the blanket term "AI" for the sake of simplicity.
 
 #### 1 Fly by wire (FC)
 
