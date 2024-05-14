@@ -1,11 +1,10 @@
-**[Home](Home)**
+**[Home](Home) 24.0514** 
 
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 
-**[Concepts](Concepts)**
-
+**[Concepts](Concepts) 24.0514**
 - [Mission platforms](Mission-platforms)
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
