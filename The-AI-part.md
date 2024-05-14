@@ -1,5 +1,3 @@
-(this page still draft 24.0514)
-
 AI (object detect / recog) started out as the core focus of my ZiptieAI project (the drone was just the AI carrier). And it still is.
 
 
