@@ -8,10 +8,11 @@ Wiki sections:
 
 - [1 Total simulation](Part-1-Total-simulation) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. 
 
-<!--Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. -->
-
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
+
+<!--Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. -->
+
 
 
 - [Shopping list](Shopping-list). Describes how to buy the required components.
