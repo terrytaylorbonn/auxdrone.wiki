@@ -1,13 +1,13 @@
 (this page still draft 24.0514)
 
-AI (companion computer) is the core.<br>
-Object detect / recognition.<br>
-The drone (frame, motors, flight controller) is jsut the carrier.<br>
+AI started out as the core focus of my ZiptieAI project (the drone is just the AI carrier). And it still is.
 
-disclaimers: 
-- AI is not intelligence, not artificial.. its simulated, fake.
-- Its still incredibly valuable.
-- Its only a part of the "intelligence" of the modern quadcopter.
+
+What is (small cheap drone) AI? 
+- AI is not intelligence (real or artificial). Its simulated / fake intelligence.
+- AI functionality (such as object detect / recog) is very valuable for small drones.
+- AI has recently become viable and practical for operation on small cheap drones.
+- AI is only a part of the "intelligence" of the modern quadcopter.
 
 For ZiptieAI drones, there are 5 apspects: 
 
@@ -43,5 +43,15 @@ The following diagrams shows where the CC fits in the drone physically and funct
 
 
 AI is becoming easy to use (dont have to be a genius to set it up). An AI drone is autonomous. Lost the connection with the operator? No problem, continue the mission. Lost GPS? No problem, use a different method to navigate. Low power (the battery can handle the extra load). The image below shows FPV (first person view) mission copters. Note the zip ties (fast, flexible, mission orientied).
+
+---------------------
+
+What is an "intelligent" AI drone?
+- AI (companion computer) is the core. 
+  - Object detect / recognition.
+  - Flight plan.
+- The drone (frame, motors, flight controller) is jsut the carrier.
+
+
 
 
