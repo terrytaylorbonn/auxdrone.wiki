@@ -38,6 +38,8 @@ Just as in a modern fighter jet, the quadcopter pilot does not control the fligh
 
 #### 2 Mission automation
 
+Mission software (such as QGroundControl or Mission Planner) is used to create a flight plan that is uploaded to the FC.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/234b08b3-9256-490a-8817-806cbca45873)
 
 
