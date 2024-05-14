@@ -53,7 +53,7 @@ greater performance, better algorithms
 The AI for this project focuses mainly on object detection and recognition. The CC (companion computer or mission computer)
   - Receives input from the camera via ROS messages (or a direct connection to the camera without ROS).
   - Runs an AI routine to detect or recognize object. 
-  - Sends messages to the ground station or to the FC (to modify the flight plan)
+  - Sends messages to the ground station or to the FC (to modify the flight plan).
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e8bb1a0d-a40c-4443-85f1-3c83634354f4)
 
