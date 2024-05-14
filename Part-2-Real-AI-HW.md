@@ -34,3 +34,13 @@ The first 4 sections of this Part B ([Gdrive folder](https://drive.google.com/dr
 The last section covers:
 
 - [2.5 AI study](2.5-AI-study). This section includes mainly the hands-on demos I did when I first started out studying AI. 
+
+
+========================================
+
+
+The following diagrams shows where the CC fits in the drone physically and functionally ("flight board" = CC). The second diagram is from Intelligent Quads.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1ab00d8-4f72-4445-a64d-fbaf6f3c64f9)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7d3169c1-1ccb-40cc-9591-5681fd45652c)
