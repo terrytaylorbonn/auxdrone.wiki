@@ -1,13 +1,17 @@
-[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts)
+The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The documentation is usually quite bad. Just bad. The Youtubers make videos that simply avoid difficult subjects. Like RC setup (what is an RC? thats a long answer in the world of confusing drone terminology). No numbereed steps, missing details. And details are everything.
 
-[Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)
+To get a copter in the air ASAP, to feel confident you can do this, do the following:
 
-[4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
+- 1 Maybe do a quick read of [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts). 
 
-[4.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
-[4.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
-[4.3 Peripherals config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config)
-[4.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Firmware-build)
-[4.5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config) 24.0514
-[4.5b Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5b-Pixhawk-6c-config)
-[4.6 Flight rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig)
+- 2 Order components as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list). Right now (24.0515) this list is a bit chaotic, but in the near future I will add a chapter "First flight fast track parts". Its important to order the required components, all of them. 
+
+- [4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
+
+  - [4.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
+  - [4.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
+  - [4.3 Peripherals config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config)
+  - [4.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Firmware-build)
+  - [4.5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config) 24.0514
+  - [4.5b Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5b-Pixhawk-6c-config)
+  - [4.6 Flight rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig)
