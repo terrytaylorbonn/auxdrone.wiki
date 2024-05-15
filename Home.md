@@ -5,7 +5,7 @@ This is the ZiptieAI wiki.
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 
-#### Warnings
+#### Caution
 
 1.  Get a pair of safety glasses (for when working around rotors).
 
@@ -13,8 +13,7 @@ This is the ZiptieAI wiki.
 
 3. You will run into this a few times while installing various drone dev SW. You might want to use a special PC for some drone work.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55c56890-3aac-4376-9cc8-3fac7285952c)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
 
 #### Latest progress
