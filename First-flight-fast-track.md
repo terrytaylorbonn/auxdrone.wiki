@@ -1,5 +1,5 @@
 
-The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The documentation is usually quite bad. Just bad. The Youtubers make videos that simply avoid difficult subjects. Like RC setup (what is an RC? :) ... thats a long answer in the world of confusing drone terminology). No numbered steps, missing details. And details are everything. And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...".
+The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The existing docs dont provide all of the critical required info. The Youtubers make videos that avoid difficult subjects (like RC config). No numbered steps, missing details. And details are everything. And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...".
 
 My first flight fast track (FFFT) directions are 
 - Step-by-step, very few options
