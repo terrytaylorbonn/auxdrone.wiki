@@ -1,10 +1,11 @@
 (v01 24.0515)
 
-
+Surprisingly I have seen almost no focus on config files in the documentation and youtube vidoes I've seen. Understanding these files and keeping backups of successful configs (I would think) are very important.
 
 Goal of this part is to
-- explain what all the possible config files are
+- explain what all the possible config files are (my best guess is below)
 - store files regularly on the gdrive [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
+*It is not the goal of this part to explain how to down/upload, flash, etc these files.*
 
 Following is a list of all possible config files (see diagram below):
 - (1) RC (Tx)
