@@ -1,5 +1,6 @@
 This is the ZiptieAI wiki. 
 
+- [First flight fast track](First-flight-fast-track). Skip all the reading and get something into the air ASAP.
 - [The project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
