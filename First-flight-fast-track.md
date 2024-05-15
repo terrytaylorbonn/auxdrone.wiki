@@ -11,7 +11,7 @@ My first flight fast track (FFFT) directions are
 
 - (optional) Scan through [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts). 
 
-- **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list). *Right now (24.0515) this list is a bit chaotic, but in the near future I will add a chapter "First flight fast track parts". Its important to order the required components, all of them.* 
+- **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) **(search for "FFFT")**. *Right now (24.0515) this list is a bit chaotic, but in the near future I will add a chapter "First flight fast track parts". Its important to order the required components, all of them.* 
 
 - **2 Build and fly** your copter:
 
