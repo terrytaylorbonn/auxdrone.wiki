@@ -7,7 +7,7 @@ My first flight fast track (FFFT) directions are
   - 2 TX-12 RC + RP1 receiver 
   - 3 Homemade plywood frame (believe me, this is easier than dealing with those scrunched up carbon fiber frames; you can move your parts to such a frame later)
 
-**To get a copter in the air ASAP** (ASAP = within a month at best; tenacity and patience are the key to success), to feel confident you can do this, open each of the following wiki pages and follow the "FFFT" directions *(this is a future project, as of today 24.0515 there are no FFFT directions; if you really need this, send an email to ziptieai@gmail.com; I'd have more motivation to finish this if I knew someone actually views my website :) )*:
+**To get a copter in the air ASAP** (ASAP = within a month at best; tenacity and patience are the key to success), open each of the following wiki pages and follow the "FFFT" directions *(this is a future project, as of today 24.0515 there are no FFFT directions; if you really need this, send an email to ziptieai@gmail.com; I'd have more motivation to finish this if I knew someone actually views my website :) )*:
 
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 
