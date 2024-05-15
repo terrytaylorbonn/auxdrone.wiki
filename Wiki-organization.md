@@ -30,7 +30,7 @@ Wiki parts:
 
 - [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
 
-   The entired build process from charging batteries to outdoor flight testing. 
+   The entire build process from charging batteries to outdoor flight testing. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fbe23628-216a-4850-831c-38f3d264c2f4)
 
