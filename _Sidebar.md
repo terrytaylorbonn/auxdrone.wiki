@@ -61,8 +61,9 @@
 - [6.1 Mine clearance](6.1-Mine-clearance)  
 - [6.2 Target lockon](6.2-Target-lockon)  
 
+[7 Config files](Part-7-Config-files)
 
-[7 Incoming](Part-7-Incoming)
+[8 Incoming](Part-7-Incoming)
 
 - [Project demos](Project-demos)
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
