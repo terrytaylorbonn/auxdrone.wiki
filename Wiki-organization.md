@@ -54,6 +54,9 @@ Wiki parts:
   - collect files for SBEE F405 and Pixhawk 6c
   - store files regularly on the gdrive [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/127e9885-7d34-4594-937c-c859c23132f5)
+
+
 - [8 Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)).
 
    Incoming topics to add to parts 1-7.
