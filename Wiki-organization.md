@@ -27,9 +27,16 @@ Wiki parts:
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
-- [4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
+
+- [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
 
    The entired build process from charging batteries to outdoor flight testing. 
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fbe23628-216a-4850-831c-38f3d264c2f4)
+
+
+- [4b Basic platform build / Pixhawk 6c](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
+
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2d2ae516-4c33-44e2-b6e1-10e08c43b590)
