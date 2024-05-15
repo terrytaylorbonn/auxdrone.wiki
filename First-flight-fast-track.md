@@ -21,7 +21,5 @@ My first flight fast track (FFFT) directions are
   - [4a.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Firmware-build)
 . For FFFT, just downloaded the latest.
   - [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config). This also includes first "kitchen table" flight test.
-
   - [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config)
-.
   - [4a.7 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig). Move the components from the test rig to the carbon fiber frame (I did not do this; I prefer to stick with the test rig; I am mainly interested in testing configs, not flying).
