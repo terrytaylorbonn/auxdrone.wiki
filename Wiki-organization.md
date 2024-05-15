@@ -49,7 +49,11 @@ Wiki parts:
 
    (future) Describe how to build specific types of intelligent drones for various missions.
 
+- [7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files) ([Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)). (v01 24.0515) 
+  - explain what all the possible config files are
+  - collect files for SBEE F405 and Pixhawk 6c
+  - store files regularly on the gdrive [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
 
-- [7 Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)).
+- [8 Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)).
 
-   Incoming topics to add to parts 1-6.
+   Incoming topics to add to parts 1-7.
