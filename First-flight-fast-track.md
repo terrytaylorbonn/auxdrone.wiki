@@ -4,10 +4,7 @@ The quadcopter world is chaotic. Building your first quad with no assistance is 
 
 My first flight fast track (FFFT) directions are 
 - Step-by-step, very few options
-- For a very specific build (these parts are explained in detail in the shopping list docx)
-  - 1 SpeedyBee v405 flight controller
-  - 2 TX-12 RC + RP1 receiver 
-  - 3 Homemade plywood frame (believe me, this is easier than dealing with those scrunched up carbon fiber frames; you can move your parts to such a frame later)
+- For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
 
 **To get a copter in the air ASAP** (ASAP = within a month at best; tenacity and patience are the key to success), open each of the following wiki pages and follow the "FFFT" directions :
 
