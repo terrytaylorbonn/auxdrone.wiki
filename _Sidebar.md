@@ -42,8 +42,8 @@
 - [4a.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
 - [4a.4 Firmware build](4.4-Firmware-build) 
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
-- [4a.6 Flight rig](4.6-Flight-rig) 
-- [4a.7 Video/GPS config](4.7-Video-GPS-config) 
+- [4a.6 Video/GPS config](4.7-Video-GPS-config) 
+- [4a.7 Flight rig](4.6-Flight-rig) 
 
 **[4b Basic platform build / Pixhawk 6c](Part-4b-Basic-platform-build-6c)**
 - [4b.4 Firmware build](4b.4-Firmware-build-6c) 
