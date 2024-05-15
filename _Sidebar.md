@@ -45,9 +45,9 @@
 - [4a.6 Flight rig](4.6-Flight-rig) 
 - [4a.7 Video/GPS config](4.7-Video-GPS-config) 
 
-**[4b Basic platform build / Pixhawk 6c](Part-4-Basic-platform-build)**
-- [4b.4 Firmware build](4.4-Firmware-build) 
-- [4b.5 Pixhawk 6c config](4.5b-Pixhawk-6c-config) 
+**[4b Basic platform build / Pixhawk 6c](Part-4b-Basic-platform-build-6c)**
+- [4b.4 Firmware build](4b.4-Firmware-build-6c) 
+- [4b.5 Pixhawk 6c config](4b.5b-Pixhawk-6c-config) 
 
 **[5 Mission platform build](Part-5-Mission-platform-build)** 
 - [5.1 STM32 tools](5.1-STM32-tools)  
