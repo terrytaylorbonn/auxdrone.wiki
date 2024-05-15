@@ -15,7 +15,13 @@ My first flight fast track (FFFT) directions are
 
 - **2 Build and fly** your copter:
 
-  - [4.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
-  - [4.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
-  - [4.3 Peripherals config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) (getting the RC (the device with the 2 sticks and all the switches) config right is a big effort)
-  - [4.5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config) (and first flight on the test rig)
+  - [4a.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
+  - [4a.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
+  - [4a.3 RC config (Tx<>Rx)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config). Getting the RC (the device with the 2 sticks and all the switches) config right is a big effort.
+  - [4a.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Firmware-build)
+. For FFFT, just downloaded the latest.
+  - [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config). This also includes first "kitchen table" flight test.
+
+  - [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config)
+.
+  - [4a.7 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig). Move the components from the test rig to the carbon fiber frame (I did not do this; I prefer to stick with the test rig; I am mainly interested in testing configs, not flying).
