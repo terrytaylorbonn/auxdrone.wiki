@@ -29,9 +29,6 @@ Goal of this section:
 - (9) Video RX ??
   
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42347cce-709a-42f7-b250-328bba862b96)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1611d9f6-a9b7-4e7a-8745-2591c2e6c579)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d564972-f2ce-4dfe-b83a-15bb209d24f3)
 
 
