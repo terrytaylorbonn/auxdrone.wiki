@@ -13,7 +13,7 @@ This is the ZiptieAI wiki.
 
 3. You will run into this a few times while installing various drone dev SW. You might want to use a special PC for some drone work.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
 
 #### Latest progress
