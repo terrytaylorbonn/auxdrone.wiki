@@ -6,6 +6,7 @@ Goal of this part is to
 - explain what all the possible config files are
 - store files regularly on the gdrive [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
 
+Following is a list of all possible config files (see diagram below):
 - (1) RC (Tx)
   - backup (hex, bin)
   - lua
