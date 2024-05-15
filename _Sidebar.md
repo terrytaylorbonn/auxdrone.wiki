@@ -1,8 +1,8 @@
 **[Home](Home) 24.0514** 
 
+- **[First flight fast track](First-flight-fast-track)**
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project web sites](Project-sites)
-- **[First flight fast track](First-flight-fast-track)**
 - [Wiki organization](Wiki-organization)
 
 **[Concepts](Concepts) 24.0514**
