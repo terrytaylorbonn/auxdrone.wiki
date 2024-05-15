@@ -15,5 +15,5 @@ My first flight fast track (FFFT) directions are
 
   - [4.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
   - [4.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
-  - [4.3 Peripherals config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) (getting the RC (the device with all the 2 sticks and all the switches) config right is a big effort)
+  - [4.3 Peripherals config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) (getting the RC (the device with the 2 sticks and all the switches) config right is a big effort)
   - [4.5a SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config) (and first flight on the test rig)
