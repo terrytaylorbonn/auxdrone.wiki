@@ -1,4 +1,4 @@
-The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The documentation is usually quite bad. Just bad. The Youtubers make videos that simply avoid difficult subjects. Like RC setup (what is an RC? thats a long answer in the world of confusing drone terminology). No numbereed steps, missing details. And details are everything.
+The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The documentation is usually quite bad. Just bad. The Youtubers make videos that simply avoid difficult subjects. Like RC setup (what is an RC? :) ... thats a long answer in the world of confusing drone terminology). No numbereed steps, missing details. And details are everything.
 
 To get a copter in the air ASAP, to feel confident you can do this, do the following:
 
