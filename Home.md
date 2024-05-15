@@ -5,7 +5,13 @@ This is the ZiptieAI wiki.
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 
-### Latest progress
+#### Warning
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55c56890-3aac-4376-9cc8-3fac7285952c)
+
+
+
+#### Latest progress
 
 24.0515 Created new page [Part 7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Describes types of config files that will (maybe) be stored in the [gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05).
 
