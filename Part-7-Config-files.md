@@ -7,7 +7,9 @@ Goal of this part is to
 - collect files for SBEE F405 and Pixhawk 6c (diagram below does not include 6c)
 - store files regularly on the gdrive [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
 
+<!--
 *It is not the goal of this part to explain how to down/upload, flash, etc these files.*
+-->
 
 Following is a list of all possible config files (see diagram below):
 - (1) RC (Tx)
