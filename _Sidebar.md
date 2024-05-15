@@ -61,7 +61,7 @@
 - [6.1 Mine clearance](6.1-Mine-clearance)  
 - [6.2 Target lockon](6.2-Target-lockon)  
 
-[7 Config files](Part-7-Config-files)
+**[7 Config files](Part-7-Config-files) 24.0515**
 
 [8 Incoming](Part-7-Incoming)
 
