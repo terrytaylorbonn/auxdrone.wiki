@@ -1,6 +1,6 @@
 (v01 24.0515)
 
-Surprisingly I have seen almost no focus on config files in the documentation and youtube vidoes I've seen. Understanding these files and keeping backups of successful configs (I would think) are very important.
+Surprisingly I have seen almost no focus on config files in documentation and youtube videos. Understanding these files and keeping backups of successful configs (I would think) are very important.
 
 Goal of this part is to
 - explain what all the possible config files are (my best guess is below)
