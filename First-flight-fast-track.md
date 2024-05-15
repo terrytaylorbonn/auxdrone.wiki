@@ -1,3 +1,5 @@
+*(this is a future project, as of today 24.0515 there are no FFFT directions; if you really need this, send an email to ziptieai@gmail.com; I'd have more motivation to finish this if I knew someone actually views my website :) )*
+
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The documentation is usually quite bad. Just bad. The Youtubers make videos that simply avoid difficult subjects. Like RC setup (what is an RC? :) ... thats a long answer in the world of confusing drone terminology). No numbered steps, missing details. And details are everything. And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...".
 
 My first flight fast track (FFFT) directions are 
@@ -7,7 +9,7 @@ My first flight fast track (FFFT) directions are
   - 2 TX-12 RC + RP1 receiver 
   - 3 Homemade plywood frame (believe me, this is easier than dealing with those scrunched up carbon fiber frames; you can move your parts to such a frame later)
 
-**To get a copter in the air ASAP** (ASAP = within a month at best; tenacity and patience are the key to success), open each of the following wiki pages and follow the "FFFT" directions *(this is a future project, as of today 24.0515 there are no FFFT directions; if you really need this, send an email to ziptieai@gmail.com; I'd have more motivation to finish this if I knew someone actually views my website :) )*:
+**To get a copter in the air ASAP** (ASAP = within a month at best; tenacity and patience are the key to success), open each of the following wiki pages and follow the "FFFT" directions :
 
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 
