@@ -1,6 +1,6 @@
 [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
 
-Goal of this section: Describe the configuration of Tx/rx peripherals (see 2 pics below).
+Goal of this section:
 
 
 
@@ -29,12 +29,6 @@ Goal of this section: Describe the configuration of Tx/rx peripherals (see 2 pic
 - (9) Video RX ??
   
 
-
-(Video/GPS peripherals)
-- (6) GNSS
-- (7) VTX/antennas (video xmitter from camera to video receiver)
-- (8) FPV camera
-- (9) Video receiver (this is normally goggles)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42347cce-709a-42f7-b250-328bba862b96)
 
