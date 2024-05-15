@@ -10,7 +10,7 @@ This is the ZiptieAI wiki.
 24.0514 updated (cleaned up) a lot of pages. Updated [The AI part](https://github.com/terrytaylorbonn/auxdrone/wiki/The-AI-part) with a unique definition of AI for the the ZiptieAI project.
 
 24.05 Started to build/modify/understand the messaging chain for PX4 drone (goal is, among other things, "stealth" drone (all comms over wire, no wireless xmissions... see [5.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth))):
-- *24.0511 Built edgtx (rc firmware). Goal is to understand how RC comms with FC (via Rx). See [(5.5) PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.5-TxRx-dev)*.
+- *24.0511 Built edgtx (rc firmware). Goal is to understand how RC comms with FC (via Rx). See [5.5 PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.5-TxRx-dev)*.
 - *24.0505 Ran my first px4 mod. Tested on Pixhawk 6c. See [5.2 FC FW dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2-FC-firmware-dev).*
 - *24.05 Built PX4 (firmware). Tested on Pixhawk 6c. See [4b.4 PB4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.4-Firmware-build-6c)*.
 
