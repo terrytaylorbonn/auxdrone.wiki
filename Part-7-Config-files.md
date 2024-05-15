@@ -4,6 +4,7 @@ Surprisingly I have seen almost no focus on config files in the documentation an
 
 Goal of this part is to
 - explain what all the possible config files are (my best guess is below)
+- collect files for SBEE F405 and Pixhawk 6c (diagram below does not include 6c)
 - store files regularly on the gdrive [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
 
 *It is not the goal of this part to explain how to down/upload, flash, etc these files.*
