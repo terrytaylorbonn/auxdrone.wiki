@@ -36,14 +36,17 @@
 - [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
-**[4 Basic platform build](Part-4-Basic-platform-build)**
-- [4.1 Batteries](4.1-Batteries)
-- [4.2 Test rig](4.2-Test-rig) 
-- [4.3 Peripherals config](4.3-Peripherals-config) 24.0515
-- [4.4 Firmware build](4.4-Firmware-build) 
-- [4.5a SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
-- [4.5b Pixhawk 6c config](4.5b-Pixhawk-6c-config) 
-- [4.6 Flight rig](4.6-Flight-rig) 
+**[4a Basic platform build / SBee F405](Part-4-Basic-platform-build)**
+- [4a.1 Batteries](4.1-Batteries)
+- [4a.2 Test rig](4.2-Test-rig) 
+- [4a.3 Peripherals config](4.3-Peripherals-config) 24.0515
+- [4a.4 Firmware build](4.4-Firmware-build) 
+- [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
+- [4a.6 Flight rig](4.6-Flight-rig) 
+
+**[4b Basic platform build / Pixhawk 6c](Part-4-Basic-platform-build)**
+- [4b.4 Firmware build](4.4-Firmware-build) 
+- [4b.5 Pixhawk 6c config](4.5b-Pixhawk-6c-config) 
 
 **[5 Mission platform build](Part-5-Mission-platform-build)** 
 - [5.1 STM32 tools](5.1-STM32-tools)  
