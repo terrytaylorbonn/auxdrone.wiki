@@ -46,7 +46,6 @@ drones+ai.
 expected drones to be easy. simple. after all they made it sound so and its OPEN SOURCE.
 
 
-
 ### 1a focus on AI... need a carrier
 
 i thought
@@ -116,6 +115,10 @@ discovered slowly (found a youtube video) about other optoinos.
 ### Part 6 mission platofroms
 
 ### what i woudl hhave done then if i knew what i know now
+
+
+The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
+
 - would have followed the FFFT path.
 - dont want to reorg my site.. i still eventually wanted to focus on AI (and sim).
 - so created FFFT path.
@@ -140,16 +143,9 @@ enjoy (hope someone actually uses it, reads it )
 
 
 
-
-
-
-
-
-<br><br><br><br><br><br><br><br>
-=====================================
-
 add part 8 "project challenges"
 
+<!--
 
 from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops#add-a-collapsible-section
 
@@ -159,14 +155,12 @@ from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=
      * With some
      * Sub bullets
 
-The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca0d59bd-7d91-410e-a961-20f0c0b8bcae)
+
 
 </details>
 
 
-<!--
 
   - [4a.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
   - [4a.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
