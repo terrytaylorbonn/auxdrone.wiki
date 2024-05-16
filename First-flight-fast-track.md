@@ -1,7 +1,7 @@
 
-The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The existing docs dont provide all of the critical required info. The Youtubers make videos that avoid difficult subjects (like RC config). No numbered steps, missing details. And details are everything. And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...".
+The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...".
 
-My first flight fast track (FFFT) directions are 
+My **"first flight fast track" (FFFT) directions** are 
 - Step-by-step, very few options
 - For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
 
