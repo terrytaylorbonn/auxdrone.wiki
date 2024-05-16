@@ -27,7 +27,7 @@ I was working on contracts that got extended.
 But the jobs kept ending because 
 - Product failed (startups)
 - Personnel changes (good tech colleagues replaced with not-so-good colleagues)
-- I had a dream job with AI company, but was fired because of the DoD experimental mRNA injection mandate (5 weeks before Biden had his SOU in congress with no social distancing and no masks). I had natural "immunity" and was working 100% remote. 
+- I had a dream job with AI company, but was fired because of the DoD experimental mRNA injection mandate (5 weeks before Biden had his SOU in congress with no social distancing and no masks). I had natural "immunity" (whatever that means for a corona virus) and was working 100% remote. 
 
 I needed a change. A restart.
 A career in some stable field. 
