@@ -18,14 +18,10 @@ You will not find a better intro to the drone world than the FFFT. I know that b
   <summary><i>A short history of ZiptieAI (WIP)<i/></summary>
 <br>
 
+This section describes why I built ZiptieAI (and later realized I added FFFT). 
+Its basically a short history of my start (late 2023 to the present) with AI + drones.
 
-
-### 0 Why I built ZiptieAI
-
-then realized needed FFFT.
-a short history of my start with AI + drones (late 2023)
-
-#### the chaotic copter world
+### 1 the chaotic copter world
 
 was doing open source jobs.
 contracts, extended.
