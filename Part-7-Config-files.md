@@ -12,28 +12,32 @@ The goal of this part is to
 -->
 
 The following is a list of all possible config files (see diagram below):
-- (1) RC (Tx)
-  - backup (hex, bin)
-  - lua
-  - model (yaml)
+- 1 RC (Tx)
+  - 1.1 backup (hex, bin)
+  - 1.2 lua
+  - 1.3 model (yaml)
   - edgetx (custom build)
-    - fw
-    - companion
-    - simulation
-    - lib build       
-- (2) Rx ? (set bus type in RC?)
-- (3) STM32 FW (firmware)
-  - PX4
-  - Ardu
-  - BF
-  - INAV
-- (3) Params
-  - PX4
-  - Ardu
-  - BF
-  - INAV
-- (6) GNSS (GPS)
-- (7,8,9) Camera, VTX, VRX (video receiver) ??
+    - 1.4.1 fw
+    - 1.4.2 companion
+    - 1.4.3 simulation
+    - 1.4.4 lib build       
+- 2 Rx ? (set bus type in RC?)
+- 3 STM32 
+  - 3.1 FW (firmware)
+    - 3.1 PX4
+    - 3.2 Ardu
+    - 3.3 BF
+    - 3.4 INAV
+  - 3.2 Params
+    - 3.2.1 PX4
+    - 3.2.2 Ardu
+    - 3.2.3 BF
+    - 3.2.4 INAV
+- 6 GNSS (GPS) ??
+- Video 
+  - 7 Camera ??
+  - 8 VTX 
+  - 9 VRX (video receiver) ??
   
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d564972-f2ce-4dfe-b83a-15bb209d24f3)
