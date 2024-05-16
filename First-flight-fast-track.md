@@ -1,3 +1,5 @@
+<!-- add from part 8 / "project challenges" -->
+
 If you are new to the drone world, looking at the right column of this wiki is a bit intimidating (click "*A short history of ZiptieAI*" at the bottom of this page for an explanation of why I did things this way). As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP. So I came up with the idea of a **"first flight fast track" (FFFT)** that shows how to build and fly a drone ASAP.
  
 To get a copter in the air within 1-3 weeks all you need to do is
@@ -139,7 +141,7 @@ NOTE: FFFT is a WIP, started on 24.0515; it might take me a month or 2 before I 
 
 
 
->>>>>>add part 8 "project challenges"
+
 
 
 
