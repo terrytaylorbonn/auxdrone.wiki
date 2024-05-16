@@ -65,6 +65,7 @@
 
 [8 Incoming](Part-7-Incoming)
 
+<!--
 - [Project demos](Project-demos)
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
 - [Industry overview](Industry-overview) 
@@ -75,4 +76,4 @@
 - [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
 - [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
 - [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
-
+-->
