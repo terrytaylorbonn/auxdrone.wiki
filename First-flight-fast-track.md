@@ -18,21 +18,22 @@ You will not find a better intro to the drone world than the FFFT. I know that b
   <summary><i>A short history of ZiptieAI (WIP)<i/></summary>
 <br>
 
-This section describes why I built ZiptieAI (and later realized I added FFFT). 
+This section describes why I built ZiptieAI (and later added FFFT). 
 Its basically a short history of my start (late 2023 to the present) with AI + drones.
 
-### 1 the chaotic copter world
+### 1 How and why I got into the chaotic quadcopter world
 
-was doing open source jobs.
-contracts, extended.
-but 
-- product fail
-- personnal changes
-- had DoD AI job, kicked out 5 weeks before SOU
+I was working on contracts that got extended. 
+But the jobs kept ending because 
+- Product failed (startups)
+- Personnel changes (good tech colleagues replaced with not-so-good colleagues)
+- I had a dream job with AI company, but was fired because of the DoD experimental mRNA injection mandate (5 weeks before Biden had his SOU in congress with no social distancing and no masks). I had natural "immunity" and was working 100% remote. 
 
-need change, restart.
-wanted AI. spent a few months studying (link to part 7 gdrive)
+I needed a change. A restart.
+A career in some stable field. 
+I wandered around a few months doing various tech demos and finally decided on AI. Spent a few months studying (my notes are at [2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)).
 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 then drones. UKR.
 drones+ai.
 - get C, C++, python, linux.
