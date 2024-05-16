@@ -93,11 +93,14 @@ I started to realize that probably a rather large percentage of those that start
 
 ### 8 Switching gears
 
-I discovered slowly (found youtube videos) about other types of drone platforms and firmware.
+I discovered slowly some good youtube videos for getting started with other types of drone platforms and firmware.
 
-#### 8.1 NGO got me on BF
-- wow... professional quality tools and docs. not this disgusting ardupilot junk.
-- got FPV in the air quakly, but not have what i wanted (the functionality of ardu).
+#### 8.1 Betaflight (BF)
+I started working for an NGO active in Ukraine that wanted a FPV drone. I started using BF. 
+- Wow! Professional quality tools and docs. None of this Ardupilot "we are great because our "community" controls the source", but just good corporate teamwork and engineering.
+- I got the FPV "in the air" (on my kitchen flight test table) quickly.
+
+Great. Except that BF did not have some of the functionality of Ardupilot we really needed.
 
 #### 8.2 tried ardu on FPV ... installed, but the same motor problem
 - the ardu experts tell me to read some ridiculosu garbage docs.
