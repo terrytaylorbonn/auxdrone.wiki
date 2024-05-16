@@ -33,7 +33,7 @@ The following is a list of all possible config files (see diagram below):
   - BF
   - INAV
 - (6) GNSS (GPS)
-- (7,8,9) Cam, VTX, VRX ??
+- (7,8,9) Camera, VTX, VRX (video receiver) ??
   
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d564972-f2ce-4dfe-b83a-15bb209d24f3)
