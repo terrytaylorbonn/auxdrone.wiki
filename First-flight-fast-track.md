@@ -79,7 +79,7 @@ But enough of this nonsense. I need to get something flying. Something real.
     - The experts told me to read some crap docs that only confused me more.
     - Crap tools like the ridiculous Mission Planner.
 
-### 7 I was misled. I got suckered.
+### 7 I was misled (I got suckered)
 
 In particular I saw 2 videos in April 2024 that made a big impression on me.
 - I watched a video from an Ardupilot top expert. He noticed at some drone port that some people were having a "terrible time" getting their drone to fly. He talked them, understood the problem, and went home and programmed a fix. He then posted the (very high quality) step-by-step video in Youtube. I was able to replicate 100% what he did. The problem? He never posted anything in the docs (that I could find) about the existence of the video or about the steps involved. That's when I realized that Ardupilot's supposed open source availability to all users was a scam. In reality its like an old boys club, where only the insiders have the really critical info.
@@ -100,20 +100,29 @@ I started working for an NGO active in Ukraine that wanted a FPV drone. I starte
 
 Great. Except that BF did not have some of the functionality of Ardupilot we really needed.
 
-#### 8.2 tried ardu on FPV ... installed, but the same motor problem
-- the ardu experts tell me to read some ridiculosu garbage docs.
-- no param file anywhere.
+#### 8.2 Ardupilot on FPV (installed, but the same motor problem)
+After having the same motor problem with AP on the FPV
+- The Ardupilot experts tell me to read some ridiculosu garbage docs.
+- I can't get a param file anywhere. The ~1000 parameters are stored in the FPV FC (flight controller) and are the real core settings that are created using tools such as Mission Planner. I think that's where my problem, somewhere in those ~1000 parameters. But none of the Youtube demos and Ardupilot docs ever included example parameters files! I am missing something here?
 
-#### 8.3 switched to PX4... and the x500 works!
-- this is what i should have done from the start.
-- open source, but industry supported. why it split off from ardu.
-- ardu wanted no industry ownership. so no owners, no one maintains usabiliyt, and ardu gods think that makes accessible.
-- but still the chatoic pixhawk world.
+#### 8.3 Switched to PX4 and the x500 works!
+- I should have started with PX4. But I constantly read that Ardupilot has much better support and an active community. Sorry, but the best support is good design, good docs, and stuff that just works.
+- PX4 is open source, but industry supported. Thats the way to go.
+- Ardupilot (as I understand) wanted no industry ownership. No owners, noone maintains usability, and the Ardupilot gods think that makes Ardupilot accessible.
 
-#### 8.4 INAV. 
-- kind of like BF, but with some things that px4 (ardu) have.
+So much better. But still the chaotic Pixhawk world. If only we had the usability of BF with the functionality of PX4...
 
-### 9 slowly putting all of the pieces together
+#### 8.4 INAV
+I don't remember exactly how I found INAV, but seems like what I was looking for.
+- Its kind of like BF, but with some things that PX4 (and Ardupilot) have.
+
+### 9 Slowly putting all the pieces together
+
+So I started making some progress. 
+
+The solution to all these challenges is the "SpaceX school of drone dev". Rather than trying to get everything perfect for that first liftout, you just start ziptieing together whatever you can get working ASAP and test. If one thing doesn't work, then try another option. If you hit the wall, go around it.
+
+
 
 and having to do a big reorg of my wiki.
 
