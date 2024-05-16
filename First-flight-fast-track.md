@@ -136,7 +136,7 @@ For a real mission build, you need to understand the tools available. I collecte
 
 Part [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) will (hopefully) cover my realistic future ziptie builds for specific missions.
 
-### 12 SUMMARY: If I knew then what I know now
+### 12 If I knew then what I know now
 
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
 
