@@ -47,6 +47,51 @@ expected drones to be easy. simple. after all they made it sound so and its OPEN
 
 
 
+### 1a focus on AI... need a carrier
+
+i thought
+- simulate. focused on simualte becuase ONLY complete demo-big-picture. Iquads. was 5 years old. major effort to get running. NONE of the commentors actually did the demos.
+- get AI working
+- then buy a donre kit, plop the ai on.
+
+### 1a1 but first HITL. sim sim sim, i was told.
+
+problem: these sim tools were too complex. but good for verifying CC sending flight commands to FC.
+but enough of this nonsesne... need to get something flying. 
+
+### 1b finally drone. why kit?
+- need more control.
+- understand construction.
+- led to believe would be easy. 
+- part4b. i went with ardu on x500. x500 woudl only take 15 mins to assemble. minimal instructions. chinese. i gave up afte days ...
+
+### 1c i build the first parts ziptieai around this 
+while doing the ai. 
+
+### 1d. i was misled. or better said "conned"
+- ardu is utter chaos.
+x500 after week
+  - motors not turn.
+  - same on f405 
+  - experts? help? its open source!
+    - nowhere detailed accurate complete info (like for intelligent quads simulation)
+    - telling me to read docs... what docs? 
+    - crap tools like the ridiculous mission planner.
+- trij "they had a terrible" time. thats when i realized i had been scammed.
+- then bardwell video x500 .. "i am out of my comfort zone!" and in the end he skipped all kinds of stuff, pawned it off as a complete tutorial.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
