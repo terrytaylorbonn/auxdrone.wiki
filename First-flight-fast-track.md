@@ -4,7 +4,7 @@ If you are new to the drone world, looking at the right column of this wiki is a
  
 To get a copter in the air within 1-3 weeks all you need to do is
 - **1 Order components** as recommended in the [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
-- **2 Build and fly** your copter as described in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
+- **2 Build and fly** your copter as described in part [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
 In the wiki pages mentioned above (*and the docx's they reference that have the real low level directions*) you will see **"FFFT"** (WIP) directions for a quick drone build that are 
 - Step-by-step, with very few options
