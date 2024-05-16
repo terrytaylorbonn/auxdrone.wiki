@@ -8,7 +8,7 @@ In the wiki pages you will see **"FFFT** directions for a quick drone build that
 - Step-by-step, with very few options
 - For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
 
-You will not find a better intro to the drone world that my FFFT. I know that because I searched everywhere for such a demo, but never found it. 
+You will not find a better intro to the drone world than this FFFT. I know that because I searched everywhere for such a demo, but never found it. 
 
 *(this is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; send me an email at ziptieai@gmail.com if you'd really like to see this sooner)*
 
