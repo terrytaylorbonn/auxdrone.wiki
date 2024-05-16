@@ -12,10 +12,6 @@ In the wiki pages mentioned above (*and the docx's they reference that have the 
 
 You will not find a better intro to the drone world than the FFFT. I know that because I myself never found such a demo. I learned the hard way (continue reading below for the details). 
 
-
-
-
-
 <details>
   <summary><h2>A short history of ZiptieAI (WIP)<h2/></summary>
 <br>
