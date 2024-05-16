@@ -21,7 +21,7 @@ You will not find a better intro to the drone world than the FFFT. I know that b
 This section describes why I built ZiptieAI (and later added FFFT). 
 Its basically a short history of my start (late 2023 to the present) with AI + drones.
 
-### 1 How and why I got into the chaotic quadcopter world
+#### 1 How and why I got into the chaotic quadcopter world
 
 I was working on contracts that got extended. 
 But the jobs kept ending because 
