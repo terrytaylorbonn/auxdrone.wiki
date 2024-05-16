@@ -10,7 +10,6 @@ In the wiki pages mentioned above you will see **"FFFT" (WIP)** directions for a
 
 You will not find a better intro to the drone world than the FFFT. I know that because I myself never found such a demo (I learned the hard way). 
 
-*(FFFT is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; send me an email at ziptieai@gmail.com if you'd really like to see this sooner)*
 
 
 
@@ -124,28 +123,33 @@ The quadcopter world is chaotic. Building your first quad with no assistance is 
 - so created FFFT path.
 enjoy (hope someone actually uses it, reads it )
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+NOTE: FFFT is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; if you actually read this far, then send me an email at [ziptieai@gmail.com](mailto:ziptieai@gmail.com) if you'd really like to see the FFFT directions sooner.
 
 add part 8 "project challenges"
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!--
+########################################################################
+########################################################################
+
+
 
 from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops#add-a-collapsible-section
 
