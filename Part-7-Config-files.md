@@ -22,7 +22,7 @@ The following is a list of all possible config files (see diagram below):
     - simulation
     - lib build       
 - (2) Rx ? (set bus type in RC?)
-- (3) STM32 FW
+- (3) STM32 FW (firmware)
   - PX4
   - Ardu
   - BF
