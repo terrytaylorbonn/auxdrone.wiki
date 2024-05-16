@@ -21,7 +21,7 @@ You will not find a better intro to the drone world than the FFFT. I know that b
 This section describes why I built ZiptieAI (and later added FFFT). 
 Its basically a short history of my start (late 2023 to the present) with AI + drones.
 
-#### 1 How and why I got into the chaotic quadcopter world
+### 1 How and why I got into the chaotic quadcopter world
 
 I was working on contracts that got extended. 
 But the jobs kept ending because 
@@ -66,26 +66,26 @@ But it too complicated, and really only important for complex projects.
 
 But enough of this nonsense. I need to get something flying. Something real.
 
-### 5 finally drone. why kit?
-- need more control.
-- understand construction.
-- led to believe would be easy. 
-- part4b. i went with ardu on x500. x500 woudl only take 15 mins to assemble. minimal instructions. chinese. i gave up afte days ...
+### 5 First drone.. why build a kit?
+- I wanted more control.
+- I wanted to understand construction.
+- I was led to believe it would be easy (yea, right; I first went with the Holybro X-500 which Holybro said would only take 15 mins to assemble; minimal bare bones instructions)
 
-### 6 i build the first parts ziptieai around this 
-while doing the ai. 
+### 6 I planned ZiptieAI around the above misconceptions
 
-### 7 i was misled. or better said "conned"
-- ardu is utter chaos.
-x500 after week
-  - motors not turn.
-  - same on f405 
-  - experts? help? its open source!
-    - nowhere detailed accurate complete info (like for intelligent quads simulation)
-    - telling me to read docs... what docs? 
-    - crap tools like the ridiculous mission planner.
+I was conned, misled. 
+- Ardupilot (the much heralded open source firmware for the x500 drone) is utter open source chaos.
+- After working on the x500 for a week
+  - Motors would not start (I also tried Ardupilot on my FPV... same problem; I know the problem is a simple one, but in the rabbit-hole world of Ardupilot finding that problem could take a while).
+  - Experts? Help? I had always read that Ardupilot had a great helpful community.
+    - Nowhere could I find detailed accurate complete setup info (like for the Intelligent Quads simulation).
+    - The experts told me to read some crap docs that only confused me more.
+    - Crap tools like the ridiculous Mission Planner.
 - trij "they had a terrible" time. thats when i realized i had been scammed.
 - then bardwell video x500 .. "i am out of my comfort zone!" and in the end he skipped all kinds of stuff, pawned it off as a complete tutorial.
+
+I started to realize that probably a rather large percentage of those that start in this field give up. But you never hear from them. 
+
 
 ### 8 crap hw
 chinese components. 
