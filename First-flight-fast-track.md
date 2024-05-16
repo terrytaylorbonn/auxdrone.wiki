@@ -5,7 +5,7 @@ My **"first flight fast track" (FFFT) directions** are
 - Step-by-step, very few options
 - For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
 
-**To get a copter in the air ASAP** (ASAP = within a month at best; tenacity and patience are the key to success), open each of the following wiki pages and follow the "FFFT" directions** :
+To get a copter in the air within 1-3 weeks, follow the FFFT directions in the docx's referened on the following wiki pages:
 
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 - **2 Build and fly** your copter in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
