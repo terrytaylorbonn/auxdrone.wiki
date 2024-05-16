@@ -21,12 +21,39 @@ You will not find a better intro to the drone world than the FFFT. I know that b
 
 
 
+### 0 Why I built ZiptieAI
+
+then realized needed FFFT.
+a short history of my start with AI + drones (late 2023)
+
+#### the chaotic copter world
+
+was doing open source jobs.
+contracts, extended.
+but 
+- product fail
+- personnal changes
+- had DoD AI job, kicked out 5 weeks before SOU
+
+need change, restart.
+wanted AI. spent a few months studying (link to part 7 gdrive)
+
+then drones. UKR.
+drones+ai.
+- get C, C++, python, linux.
+- document
+- my own project long term.
+expected drones to be easy. simple. after all they made it sound so and its OPEN SOURCE.
+
+
 
 
 
 
 <br><br><br><br><br><br><br><br>
 =====================================
+
+add part 8 "project challenges"
 
 
 from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops#add-a-collapsible-section
