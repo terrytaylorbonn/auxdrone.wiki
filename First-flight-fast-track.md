@@ -32,14 +32,13 @@ But the jobs kept ending because
 I needed a change. A restart.
 A career in some stable field. 
 I wandered around a few months doing various tech demos and finally decided on AI. Spent a few months studying (my notes are at [2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)).
-
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-then drones. UKR.
-drones+ai.
-- get C, C++, python, linux.
-- document
-- my own project long term.
-expected drones to be easy. simple. after all they made it sound so and its OPEN SOURCE.
+Then somehow made my way to drones. More specifically drones and AI. 
+These seemed like an ideal way to brush up on 
+- C, C++, python, linux and 
+- Documentation tools
+And (most importantly) start my own long term project (career change).
+I expected drones to be easy. Simple. After all the experts all made it sound that way. 
+And it was OPEN SOURCE! :)
 
 
 ### 1a focus on AI... need a carrier
