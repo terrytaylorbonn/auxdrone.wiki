@@ -8,7 +8,7 @@ My **"first flight fast track" (FFFT) directions** are
 To get a copter in the air within 1-3 weeks:
 
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
-- **2 Build and fly** your copter in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
+- **2 Build and fly** your copter as described in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
 ** *(this is a future project, as of today 24.0515 there are no FFFT directions; if you really need this, send an email to ziptieai@gmail.com; I'd have more motivation to finish this if I knew someone actually views my website :) )*
 
