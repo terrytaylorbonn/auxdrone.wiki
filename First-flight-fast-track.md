@@ -1,14 +1,13 @@
+The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
 
-The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...".
-
-My **"first flight fast track" (FFFT) directions** are 
-- Step-by-step, very few options
-- For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
-
-To get a copter in the air within 1-3 weeks:
-
+To get a copter in the air within 1-3 weeks all you need to do is
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 - **2 Build and fly** your copter as described in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
+
+In these wiki pages wiki pages and linked docx's simply look for **"first flight fast track" (FFFT)** that are 
+- Step-by-step, with very few options
+- For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
+
 
 ** *(this is a future project, as of today 24.0515 there are no FFFT directions; if you really need this, send an email to ziptieai@gmail.com; I'd have more motivation to finish this if I knew someone actually views my website :) )*
 
