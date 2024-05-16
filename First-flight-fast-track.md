@@ -42,28 +42,40 @@ I expected drones to be easy. Simple. After all the experts all made it sound th
 And it was OPEN SOURCE! :)
 
 
-### 1a focus on AI... need a carrier
+### 2 Initial plan: Simulate everything on the drone first
 
-i thought
-- simulate. focused on simualte becuase ONLY complete demo-big-picture. Iquads. was 5 years old. major effort to get running. NONE of the commentors actually did the demos.
-- get AI working
-- then buy a donre kit, plop the ai on.
+I thought
+- Simulate ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I initially focused on simulation for one reason because the only big-picture step-by-step intro was from [Intelligent Quads](https://www.youtube.com/watch?v=AP1UC0DlIrE&t=16s). It was 5 years old and a major effort to get running. I also had the impression from the comments that noone was actually do the demo (I have done the entire series with a few exceptions at least 4 times; see my version of his original demo at [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) 1.1-1.4).
+- Get AI working in simulation.
+- Then buy a drone kit, spend a few days putting together, plop on the AI and off we go.
 
-### 1a1 but first HITL. sim sim sim, i was told.
+The problem: These sim tools were not only not easy to use, but not good at all for AI simulation. So....
 
-problem: these sim tools were too complex. but good for verifying CC sending flight commands to FC.
-but enough of this nonsesne... need to get something flying. 
+### 3 First test the AI on real HW
 
-### 1b finally drone. why kit?
+[2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW) sections 2.1-2.4.
+
+### 4 Then HITL (simulate, sim, sim I read)
+
+[3 Real FC HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
+
+HITL is good for verifying CC flight commands to FC.
+Which I read was important.
+And in a way it is.
+But it too complicated, and really only important for complex projects.
+
+But enough of this nonsense. I need to get something flying. Something real.
+
+### 5 finally drone. why kit?
 - need more control.
 - understand construction.
 - led to believe would be easy. 
 - part4b. i went with ardu on x500. x500 woudl only take 15 mins to assemble. minimal instructions. chinese. i gave up afte days ...
 
-### 1c i build the first parts ziptieai around this 
+### 6 i build the first parts ziptieai around this 
 while doing the ai. 
 
-### 1d. i was misled. or better said "conned"
+### 7 i was misled. or better said "conned"
 - ardu is utter chaos.
 x500 after week
   - motors not turn.
@@ -75,42 +87,42 @@ x500 after week
 - trij "they had a terrible" time. thats when i realized i had been scammed.
 - then bardwell video x500 .. "i am out of my comfort zone!" and in the end he skipped all kinds of stuff, pawned it off as a complete tutorial.
 
-### 3 crap hw
+### 8 crap hw
 chinese components. 
 - adding chaos. how to pay?
 - no docs.
 - poor quality.
 
-### 4 switching gears
+### 9 switching gears
 
 discovered slowly (found a youtube video) about other optoinos.
 
-#### 4a NGO got me on BF
+#### 10 NGO got me on BF
 - wow... professional quality tools and docs. not this disgusting ardupilot junk.
 - got FPV in the air quakly, but not have what i wanted (the functionality of ardu).
 
-#### 4a1 tried ardu on FPV ... installed, but the same motor problem
+#### 11 tried ardu on FPV ... installed, but the same motor problem
 - the ardu experts tell me to read some ridiculosu garbage docs.
 - no param file anywhere.
 
-#### 4b switched to PX4... and the x500 works!
+#### 12 switched to PX4... and the x500 works!
 - this is what i should have done from the start.
 - open source, but industry supported. why it split off from ardu.
 - ardu wanted no industry ownership. so no owners, no one maintains usabiliyt, and ardu gods think that makes accessible.
 - but still the chatoic pixhawk world.
 
-#### 4c INAV. 
+#### 13 INAV. 
 - kind of like BF, but with some things that px4 (ardu) have.
 
 #### ...was slowly putting all of the pieces together
 
-### Part 5 then discovered stm32 quality. (part 5.. lots of other tools)
+### 14 Part 5 then discovered stm32 quality. (part 5.. lots of other tools)
 - renewed my faith in this hobby/business.
 - its all stm32 based, but with chinese cheap manufacturing wrapped around it.
 
-### Part 6 mission platofroms
+### 15 Part 6 mission platofroms
 
-### what i woudl hhave done then if i knew what i know now
+### 17 SUMMARY: what i woudl hhave done then if i knew what i know now
 
 
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
@@ -122,7 +134,9 @@ enjoy (hope someone actually uses it, reads it )
 
 NOTE: FFFT is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; if you actually read this far, then send me an email at [ziptieai@gmail.com](mailto:ziptieai@gmail.com) if you'd really like to see the FFFT directions sooner.
 
-add part 8 "project challenges"
+
+
+>>>>>>add part 8 "project challenges"
 
 
 
