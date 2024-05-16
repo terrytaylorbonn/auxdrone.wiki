@@ -11,6 +11,19 @@ In these wiki pages wiki pages and linked docx's simply search for **"first flig
 *(this is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; send me an email at ziptieai@gmail.com if you'd really like to see this sooner)*
 
 
+
+# A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
+
+
 <!--
 
   - [4a.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
