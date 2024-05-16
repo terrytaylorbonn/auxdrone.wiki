@@ -1,12 +1,14 @@
-
-
+If you are new to the drone world, looking at the right column of this week its a big intimidating. A lot of steps. There is a historical reason for that (click "A short history of ZiptieAI" below for a long explanation). But if you are totally new to drones, you need to get hands-on experience, to get your own drone in the air. ASAP. So I came with the idea of a "first flight fast track" (FFFT).
+ 
 To get a copter in the air within 1-3 weeks all you need to do is
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 - **2 Build and fly** your copter as described in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
-In these wiki pages wiki pages and linked docx's simply search for **"first flight fast track" (FFFT)** directions that are 
+In the wiki pages above search for **"FFFT** for a directions for a quick drone build that are 
 - Step-by-step, with very few options
 - For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
+
+You will not find a better intro to the drone world that my FFFT. I know that because I searched everywhere for such a demo, but never found it. 
 
 *(this is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; send me an email at ziptieai@gmail.com if you'd really like to see this sooner)*
 
@@ -14,7 +16,7 @@ In these wiki pages wiki pages and linked docx's simply search for **"first flig
 
 
 <details>
-  <summary>(just a test)</summary>
+  <summary>A short history of ZiptieAI</summary>
 
 from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops#add-a-collapsible-section
 
