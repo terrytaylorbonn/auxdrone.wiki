@@ -2,7 +2,7 @@
 
 Surprisingly I have seen almost no focus on config files in documentation and youtube videos. Understanding these files and keeping backups of successful configs (I would think) are very important. Not sure yet... this is a WIP.
 
-Goal of this part is to
+The goal of this part is to
 - explain what all the possible config files are (my best guess is below)
 - collect files for SBEE F405 and Pixhawk 6c (diagram below does not include 6c)
 - store files regularly on the [gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) (these files may be referenced through the wiki docx's, but the idea is to store them centrally; mark them with the date/time)
@@ -11,7 +11,7 @@ Goal of this part is to
 *It is not the goal of this part to explain how to down/upload, flash, etc these files.*
 -->
 
-Following is a list of all possible config files (see diagram below):
+The following is a list of all possible config files (see diagram below):
 - (1) RC (Tx)
   - backup (hex, bin)
   - lua
