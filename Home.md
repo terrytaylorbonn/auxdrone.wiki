@@ -1,4 +1,4 @@
-This is the ZiptieAI wiki. 
+This is the ZiptieAI wiki. For a quick intro read: 
 
 - **[First flight fast track](First-flight-fast-track)**. Skip parts 1-3 (simulation, AI, HITL) and go straight to the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) and then part [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build). Get your drone into the air ASAP (maybe within 1 week).
 - [The project](The-ZiptieAI-project)
