@@ -73,7 +73,6 @@ But enough of this nonsense. I need to get something flying. Something real.
 
 ### 6 I planned ZiptieAI around the above misconceptions
 
-I was conned, misled. 
 - Ardupilot (the much heralded open source firmware for the x500 drone) is utter open source chaos.
 - After working on the x500 for a week
   - Motors would not start (I also tried Ardupilot on my FPV... same problem; I know the problem is a simple one, but in the rabbit-hole world of Ardupilot finding that problem could take a while).
@@ -81,48 +80,49 @@ I was conned, misled.
     - Nowhere could I find detailed accurate complete setup info (like for the Intelligent Quads simulation).
     - The experts told me to read some crap docs that only confused me more.
     - Crap tools like the ridiculous Mission Planner.
-- trij "they had a terrible" time. thats when i realized i had been scammed.
-- then bardwell video x500 .. "i am out of my comfort zone!" and in the end he skipped all kinds of stuff, pawned it off as a complete tutorial.
+
+### 7 I was misled. I got suckered.
+
+In particular I saw 2 videos in April 2024 that made a big impression on me.
+- I watched a video from an Ardupilot top expert. He noticed at some drone port that some people were having a "terrible time" getting their drone to fly. He talked them, understood the problem, and went home and programmed a fix. He then posted the (very high quality) step-by-step video in Youtube. I was able to replicate 100% what he did. The problem? He never posted anything in the docs (that I could find) about the existence of the video or about the steps involved. That's when I realized that Ardupilot's supposed open source availability to all users was a scam. In reality its like an old boys club, where only the insiders have info the really critical info.
+- Then I saw a Joshua Bardwell video about the x500 [FPV pilot tries Pixhawk for the first time // Introduction to Ardupilot](https://www.youtube.com/watch?v=LKpMfl6EHOQ&t=169s). He is one of the great experts, and he helped me immensely. But I found the video very interesting in 2 ways
+  - "I am out of my comfort zone!" when he ran into problems in the chaotic Ardupilot world. Wow, an honest video about these problems. 
+  - He left out some very critical details (then again, this video is about an FPV expert trying Pixhawk, not a step-by-step tutorial). Lets just say its quite probably he had a lot of help that he did not mention in the video (these drone videos are his day job).
 
 I started to realize that probably a rather large percentage of those that start in this field give up. But you never hear from them. 
 
+### 8 Switching gears
 
-### 8 crap hw
-chinese components. 
-- adding chaos. how to pay?
-- no docs.
-- poor quality.
+I discovered slowly (found youtube videos) about other types of drone platforms and firmware.
 
-### 9 switching gears
-
-discovered slowly (found a youtube video) about other optoinos.
-
-#### 10 NGO got me on BF
+#### 8.1 NGO got me on BF
 - wow... professional quality tools and docs. not this disgusting ardupilot junk.
 - got FPV in the air quakly, but not have what i wanted (the functionality of ardu).
 
-#### 11 tried ardu on FPV ... installed, but the same motor problem
+#### 8.2 tried ardu on FPV ... installed, but the same motor problem
 - the ardu experts tell me to read some ridiculosu garbage docs.
 - no param file anywhere.
 
-#### 12 switched to PX4... and the x500 works!
+#### 8.3 switched to PX4... and the x500 works!
 - this is what i should have done from the start.
 - open source, but industry supported. why it split off from ardu.
 - ardu wanted no industry ownership. so no owners, no one maintains usabiliyt, and ardu gods think that makes accessible.
 - but still the chatoic pixhawk world.
 
-#### 13 INAV. 
+#### 8.4 INAV. 
 - kind of like BF, but with some things that px4 (ardu) have.
 
-#### ...was slowly putting all of the pieces together
+### 9 slowly putting all of the pieces together
 
-### 14 Part 5 then discovered stm32 quality. (part 5.. lots of other tools)
+and having to do a big reorg of my wiki.
+
+### 10 Part 5 then discovered stm32 quality. (part 5.. lots of other tools)
 - renewed my faith in this hobby/business.
 - its all stm32 based, but with chinese cheap manufacturing wrapped around it.
 
-### 15 Part 6 mission platofroms
+### 11 Part 6 mission platofroms
 
-### 17 SUMMARY: what i woudl hhave done then if i knew what i know now
+### 12 SUMMARY: what i woudl hhave done then if i knew what i know now
 
 
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
