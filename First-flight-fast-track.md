@@ -15,7 +15,7 @@ You will not find a better intro to the drone world than the FFFT. I know that b
 
 
 <details>
-  <summary><h1>A short history of ZiptieAI (WIP)<h1/></summary>
+  <summary><h2>A short history of ZiptieAI (WIP)<h2/></summary>
 <br>
 
 This section describes why I built ZiptieAI (and later added FFFT). 
