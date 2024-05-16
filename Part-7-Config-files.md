@@ -14,7 +14,7 @@ The following is a list of all possible config files (see diagram below):
   - 1.1 backup (hex, bin)
   - 1.2 lua
   - 1.3 model (yaml)
-  - edgetx (custom build)
+  - 1.4 edgetx (custom build)
     - 1.4.1 fw
     - 1.4.2 companion
     - 1.4.3 simulation
