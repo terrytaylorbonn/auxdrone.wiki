@@ -1,5 +1,3 @@
-(v01 24.0515)
-
 Surprisingly I have seen almost no focus on config files in documentation and youtube videos. Understanding these files and keeping backups of successful configs (I would think) are very important. Not sure yet... this is a WIP.
 
 The goal of this part is to
@@ -43,3 +41,4 @@ The following is a list of all possible config files (see diagram below):
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d564972-f2ce-4dfe-b83a-15bb209d24f3)
 
 
+(v01 24.0515)
