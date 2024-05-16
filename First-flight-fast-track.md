@@ -1,4 +1,4 @@
-If you are new to the drone world, looking at the right column of this week its a bit intimidating. A lot of steps. There is a historical reason for that (click "*A short history of ZiptieAI*" at the bottom of this page for a long explanation). But if you are totally new to drones, you need to get hands-on experience, to get your own drone in the air. ASAP. So I came with the idea of a "first flight fast track" (FFFT).
+If you are new to the drone world, looking at the right column of this week its a bit intimidating. A lot of steps. There is a historical reason for that (click "*A short history of ZiptieAI*" at the bottom of this page for a long explanation). But if you are totally new to drones, you need to get hands-on experience, to get your own drone in the air. ASAP. So I came up with the idea of a "first flight fast track" (FFFT).
  
 To get a copter in the air within 1-3 weeks all you need to do is
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
