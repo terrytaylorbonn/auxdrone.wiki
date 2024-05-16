@@ -4,7 +4,7 @@ To get a copter in the air within 1-3 weeks all you need to do is
 - **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 - **2 Build and fly** your copter as described in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
-In these wiki pages wiki pages and linked docx's simply look for **"first flight fast track" (FFFT)** directions that are 
+In these wiki pages wiki pages and linked docx's simply search for **"first flight fast track" (FFFT)** directions that are 
 - Step-by-step, with very few options
 - For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
 
