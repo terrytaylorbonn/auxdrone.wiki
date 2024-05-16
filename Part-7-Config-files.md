@@ -27,7 +27,7 @@ The following is a list of all possible config files (see diagram below):
   - Ardu
   - BF
   - INAV
-- (3) STM32 params
+- (3) Params
   - PX4
   - Ardu
   - BF
