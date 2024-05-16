@@ -16,7 +16,7 @@ You will not find a better intro to the drone world that my FFFT. I know that be
 
 
 <details>
-  <summary>*A short history of ZiptieAI*</summary>
+  <summary><i>A short history of ZiptieAI<i/></summary>
 
 from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops#add-a-collapsible-section
 
