@@ -12,9 +12,11 @@ In these wiki pages wiki pages and linked docx's simply search for **"first flig
 
 
 
-# A collapsible section with markdown
+
 <details>
-  <summary>Click to expand!</summary>
+  <summary>(just a test)</summary>
+
+from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops#add-a-collapsible-section
 
   ## Heading
   1. A numbered
