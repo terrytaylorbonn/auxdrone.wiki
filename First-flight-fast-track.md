@@ -3,7 +3,7 @@
 If you are new to the drone world, looking at the right column of this wiki is a bit intimidating (click "*A short history of ZiptieAI*" at the bottom of this page for an explanation of why I did things this way). As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP. So I came up with the idea of a **"first flight fast track" (FFFT)** that shows (WIP) how to build and fly a drone ASAP.
  
 To get a copter in the air within 1-3 weeks all you need to do is
-- **1 Order components** as recommended in [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
+- **1 Order components** as recommended in the [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 - **2 Build and fly** your copter as described in [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
 In the wiki pages mentioned above (*and the docx's they reference that have the real low level directions*) you will see **"FFFT"** (WIP) directions for a quick drone build that are 
