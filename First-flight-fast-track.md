@@ -28,6 +28,7 @@ from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=
 
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca0d59bd-7d91-410e-a961-20f0c0b8bcae)
 
 </details>
 
