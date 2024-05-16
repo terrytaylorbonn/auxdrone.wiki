@@ -80,6 +80,56 @@ x500 after week
 - trij "they had a terrible" time. thats when i realized i had been scammed.
 - then bardwell video x500 .. "i am out of my comfort zone!" and in the end he skipped all kinds of stuff, pawned it off as a complete tutorial.
 
+### 3 crap hw
+chinese components. 
+- adding chaos. how to pay?
+- no docs.
+- poor quality.
+
+### 4 switching gears
+
+discovered slowly (found a youtube video) about other optoinos.
+
+#### 4a NGO got me on BF
+- wow... professional quality tools and docs. not this disgusting ardupilot junk.
+- got FPV in the air quakly, but not have what i wanted (the functionality of ardu).
+
+#### 4a1 tried ardu on FPV ... installed, but the same motor problem
+- the ardu experts tell me to read some ridiculosu garbage docs.
+- no param file anywhere.
+
+#### 4b switched to PX4... and the x500 works!
+- this is what i should have done from the start.
+- open source, but industry supported. why it split off from ardu.
+- ardu wanted no industry ownership. so no owners, no one maintains usabiliyt, and ardu gods think that makes accessible.
+- but still the chatoic pixhawk world.
+
+#### 4c INAV. 
+- kind of like BF, but with some things that px4 (ardu) have.
+
+#### ...was slowly putting all of the pieces together
+
+### Part 5 then discovered stm32 quality. (part 5.. lots of other tools)
+- renewed my faith in this hobby/business.
+- its all stm32 based, but with chinese cheap manufacturing wrapped around it.
+
+### Part 6 mission platofroms
+
+### what i woudl hhave done then if i knew what i know now
+- would have followed the FFFT path.
+- dont want to reorg my site.. i still eventually wanted to focus on AI (and sim).
+- so created FFFT path.
+enjoy (hope someone actually uses it, reads it )
+
+
+
+
+
+
+
+
+
+
 
 
 
