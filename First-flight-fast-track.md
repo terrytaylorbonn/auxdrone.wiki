@@ -118,31 +118,34 @@ I don't remember exactly how I found INAV, but seems like what I was looking for
 
 ### 9 Slowly putting all the pieces together
 
-So I started making some progress. 
+So I started making some progress. And I started to realize that part of the solution to all these challenges is the "SpaceX school of drone dev". Rather than trying to get everything perfect for that first liftoff, you just start ziptie'ing together whatever you can get working ASAP and test. If one thing doesn't work, then try another option. If you hit the wall, go around it. 
 
-The solution to all these challenges is the "SpaceX school of drone dev". Rather than trying to get everything perfect for that first liftout, you just start ziptieing together whatever you can get working ASAP and test. If one thing doesn't work, then try another option. If you hit the wall, go around it.
+Basically the same philosophy of ZiptieAI, applied not only to the peripherals and payload of the drone, but also the core drone components (the FC and the firmware).
 
+I had to reorganize the wiki yet again after understanding all of the above.
 
+### 10 Quality STM32 tools (for use with drones)
 
-and having to do a big reorg of my wiki.
+[5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools) renewed my faith in the hobby drone world. 
+- Quality products and documentation. And this is the core of the FC's (I used).
+- Using STM32 tools allows you to avoid open source or Chinese tools.
 
-### 10 Part 5 then discovered stm32 quality. (part 5.. lots of other tools)
-- renewed my faith in this hobby/business.
-- its all stm32 based, but with chinese cheap manufacturing wrapped around it.
+For a real mission build, you need to understand the tools available. I collected these together in part [5 Mission platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build).
 
-### 11 Part 6 mission platofroms
+### 11 Mission platforms (future)
 
-### 12 SUMMARY: what i woudl hhave done then if i knew what i know now
+Part [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) will (hopefully) cover my realistic future ziptie builds for specific missions.
 
+### 12 SUMMARY: If I knew then what I know now
 
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
 
-- would have followed the FFFT path.
-- dont want to reorg my site.. i still eventually wanted to focus on AI (and sim).
-- so created FFFT path.
-enjoy (hope someone actually uses it, reads it )
+How I would have done things differently:
+- Follow an FFFT path to get into the air ASAP (do the AI later).
+- But there arn't any FFFT paths (that I have found), so the best bet is joinning a local drone club to get help.
+- Don't expect to make quick drone progress. 
 
-NOTE: FFFT is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; if you actually read this far, then send me an email at [ziptieai@gmail.com](mailto:ziptieai@gmail.com) if you'd really like to see the FFFT directions sooner.
+But now there is ZiptieAI FFFT. I hope someone actually uses it! *NOTE: FFFT is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; if you actually read this far, then send me an email at [ziptieai@gmail.com](mailto:ziptieai@gmail.com) if you'd really like to see the FFFT directions sooner.*
 
 
 
