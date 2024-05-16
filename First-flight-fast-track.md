@@ -36,6 +36,7 @@ Then somehow made my way to drones. More specifically drones and AI.
 These seemed like an ideal way to brush up on 
 - C, C++, python, linux and 
 - Documentation tools
+
 And (most importantly) start my own long term project (career change).
 I expected drones to be easy. Simple. After all the experts all made it sound that way. 
 And it was OPEN SOURCE! :)
