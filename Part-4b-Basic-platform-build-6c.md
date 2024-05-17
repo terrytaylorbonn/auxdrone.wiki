@@ -1,5 +1,7 @@
 Part 4b ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes 6x x500 platform build:
 
+(4.1,4.3,4.4 files will be for both SBee and 6c.. batteries min differences, rc config basically same, firmware builds... you can put ardu on sbee, etd.. a bit of mix and match... so keep it all in one file.. simpler)
+
 - [4.1 Batteries](4.1-Batteries)
 - x[4b.2 6c Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
 - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
