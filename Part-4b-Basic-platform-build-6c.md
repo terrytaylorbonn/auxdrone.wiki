@@ -1,4 +1,17 @@
 Part 4b ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes 6x x500 platform build:
 
-- [4b.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.4-Firmware-build-6c)
-- [4b.5 Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
+- [4.1 Batteries](4.1-Batteries)
+- x[4b.2 6c Test rig](4.2b-Test-rig) TODO
+- [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
+- [4.4 Firmware build](4.4-Firmware-build) 
+- [4b.5 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
+- [4b.6 6c Video/GPS config](4b.7-Video-GPS-config) 
+- [4b.7 6c Flight rig](4b.6-Flight-rig) 
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+24.0517
+
+all builds (px4, BF, ardu, etc) all in one file now 4.4-1_build_fw_(all)_v02_24.0430_0517.docx
+ not in this - [4b.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.4-Firmware-build-6c)
+
+Hello sky, etc... new modules.. this is all in mission platform dev 5.2_ files.
