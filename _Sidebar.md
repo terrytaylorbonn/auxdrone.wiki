@@ -48,8 +48,8 @@
 **[4b Basic platform build / Pixhawk 6c](Part-4b-Basic-platform-build-6c)**
 - x[4b.2 6c Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
 - [4b.5 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
-- [4b.6 6c Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config)
-- [4b.7 6c Flight rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig)
+- [4b.6 6c Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config) TODO
+- [4b.7 6c Flight rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
 
 
 **[5 Mission platform build](Part-5-Mission-platform-build)** 
