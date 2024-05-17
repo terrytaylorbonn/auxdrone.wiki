@@ -40,7 +40,7 @@
 - [4.1 Batteries](4.1-Batteries)
 - [4a.2 Test rig](4.2-Test-rig) 
 - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
-- [4a.4 Firmware build](4.4-Firmware-build) 
+- [4.4 Firmware build](4.4-Firmware-build) 
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
 - [4a.6 Video/GPS config](4.7-Video-GPS-config) 
 - [4a.7 Flight rig](4.6-Flight-rig) 
