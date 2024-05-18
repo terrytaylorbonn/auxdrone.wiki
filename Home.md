@@ -10,7 +10,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 24.0518 FPV video working on SBee/INAV, GPS connected but something not quite right. See [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/20b9cca0-9cdf-4245-913a-cc89d8d31000)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c827c58a-3912-498f-8b54-422d1798f211)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/20b9cca0-9cdf-4245-913a-cc89d8d31000)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a741550c-1c8a-412a-a527-f6ca42c83562)
 
 
 
