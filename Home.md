@@ -5,16 +5,6 @@ This is the ZiptieAI wiki. For a quick intro read:
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 
-#### Caution
-
-1. Always wear safety glass when near a copter with rotors and a battery.
-
-2. Be careful with batteries. Don't leave a charging battery unattended.
-
-3. You will run into this a few times while installing various drone dev SW. You might not want to use your online banking PC for drone dev.
-
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
-
 
 #### Latest progress
 
