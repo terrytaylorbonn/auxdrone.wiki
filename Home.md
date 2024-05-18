@@ -35,8 +35,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 - *24.0422 Installed PX4 on Pixhawk 6c and completed "kitchen table flight test". See [4b.5 Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config).*
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34bbb60a-5639-4405-984f-9637b58f861e)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5edb83ca-52c7-4f23-99f4-18741ee2286c)
 
 
 
