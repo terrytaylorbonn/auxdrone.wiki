@@ -8,6 +8,11 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 #### Latest progress
 
+24.0518 FPV video working on SBee/INAV, GPS connected but something not quite right. See [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/20b9cca0-9cdf-4245-913a-cc89d8d31000)
+
+
 24.0515 Created new page [Part 7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Describes types of config files that will (maybe) be stored in the [gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05).
 
 24.0514 Updated [The AI part](https://github.com/terrytaylorbonn/auxdrone/wiki/The-AI-part) with a unique definition of AI for the the ZiptieAI project.
@@ -20,10 +25,16 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 24.04-05 Built and kitchen flight tested my 2 test platforms:
 - *24.0507 Installed INAV on SpeedyBee F405 and completed "kitchen table flight test". See [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config).*
-- *24.0422 Installed PX4 on Pixhawk 6c and completed "kitchen table flight test". See [4b.5 Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config).*
+
 - *24.0415 Installed Betaflight (BF) on SpeedyBee F405 and completed "kitchen table flight test" (my very first build). See [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config).*
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35d0f9f-c220-46c7-8e5a-20e1110b0b43) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34bbb60a-5639-4405-984f-9637b58f861e)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35d0f9f-c220-46c7-8e5a-20e1110b0b43) 
+
+- *24.0422 Installed PX4 on Pixhawk 6c and completed "kitchen table flight test". See [4b.5 Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config).*
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34bbb60a-5639-4405-984f-9637b58f861e)
 
 
 
