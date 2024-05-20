@@ -38,7 +38,7 @@ I had a fantastic full-time job with an AI company in the defense sector (the co
 After this I had several 6-month contract jobs (they were all extended). But none of these contracts turned into full-time jobs. The last one ended after the VC money dried up (the project failed). 
 
 I needed a change. A restart.
-A career in some stable field. 
+A career in some tech field. 
 I wandered around (the internet) a few months doing various tech demos and finally decided on AI. Spent a few months studying (my notes are at [2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)).
 Then somehow made my way to drones. More specifically drones and AI. 
 These seemed like an ideal way to brush up on 
