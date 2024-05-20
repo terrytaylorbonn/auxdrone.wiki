@@ -28,7 +28,7 @@ You will not find a better intro to the drone world than the FFFF (*after I fini
   <summary><h2>A short history of ZiptieAI (WIP)<h2/></summary>
 <br>
 
-This section describes why I built ZiptieAI (and later added FFFT). 
+This section describes why I built ZiptieAI (and later added FFFF). 
 Its basically a short history of my start (late 2023 to the present) with AI + drones.
 
 ### 1 How and why I got into the chaotic quadcopter world
@@ -151,11 +151,11 @@ Part [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
 
 How I would have done things differently:
-- Follow an FFFT path to get into the air ASAP (do the AI later).
-- But there arn't any FFFT paths (that I have found), so the best bet is joinning a local drone club to get help.
+- Follow an FFFF path to get into the air ASAP (do the AI later).
+- But there arn't any FFFF paths (that I have found), so the best bet is joinning a local drone club to get help.
 - Don't expect to make quick drone progress. 
 
-But now there is ZiptieAI FFFT. I hope someone actually uses it! *NOTE: FFFT is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; if you actually read this far, then send me an email at [ziptieai@gmail.com](mailto:ziptieai@gmail.com) if you'd really like to see the FFFT directions sooner.*
+But now there is ZiptieAI FFFF. I hope someone actually uses it! *NOTE: FFFF is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; if you actually read this far, then send me an email at [ziptieai@gmail.com](mailto:ziptieai@gmail.com) if you'd really like to see the FFFF directions sooner.*
 
 
 
@@ -204,7 +204,7 @@ from learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=
   - [4a.2 Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
   - [4a.3 RC config (Tx<>Rx)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config). Getting the RC (the device with the 2 sticks and all the switches) config right is a big effort.
   - [4a.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Firmware-build)
-. For FFFT, just downloaded the latest.
+. For FFFF, just downloaded the latest.
   - [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config). This also includes first "kitchen table" flight test.
   - [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config)
   - [4a.7 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig). Move the components from the test rig to the carbon fiber frame (I did not do this; I prefer to stick with the test rig; I am mainly interested in testing configs, not flying).
