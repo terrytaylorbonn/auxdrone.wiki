@@ -11,6 +11,7 @@ The goal of this part is to
 
 The following is a list of all possible config files (see diagram below; see _readme file in [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) for details):
 - 7.1 RC (Tx)
+  - 7.1.0 SCREENSHOTS (24.0520)
   - 7.1.1 backup (hex, bin)
   - 7.1.2 lua
   - 7.1.3 model (yaml)
