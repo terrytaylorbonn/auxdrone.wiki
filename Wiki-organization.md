@@ -28,19 +28,19 @@ Wiki parts:
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
-- [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
+- [4a Basic platform / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
 
    The entire build process from charging batteries to outdoor flight testing. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fbe23628-216a-4850-831c-38f3d264c2f4)
 
 
-- [4b Basic platform build / Pixhawk 6c](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
+- [4b Basic platform / Pixhawk 6c](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
 
-- [5 Mission platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
+- [5 Developent (was "Mission platform build")](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
 
    STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
