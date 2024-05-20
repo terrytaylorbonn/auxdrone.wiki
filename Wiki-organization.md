@@ -42,7 +42,7 @@ Wiki parts:
 
 - [5 Integrate (ziptie in) AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
 
-   Ziptie'ing in the AI to the platform copter requires a lot of tech. STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
+   Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/36cf95c8-b6c2-4de5-a753-cc03bb56008b)
 
