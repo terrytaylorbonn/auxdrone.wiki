@@ -9,9 +9,9 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
   - [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config). Describes firmware installation details (includs STM32 tools).This also includes first "kitchen table" flight test.
   - x[4a.x Flight 1 (in/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.x-Flights-1)
 - Flight 2
-  - [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config)
-  - y[4a.y Flights 2 (in/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.y-Flights-2) 24.0520
   - [4a.7 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig). Move the components from the test rig to the carbon fiber frame (I did not do this; I prefer to stick with the test rig; I am mainly interested in testing configs, not flying).
+  - [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config)
+  - y[4a.y Flight 2 (in/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.y-Flights-2) 24.0520
 
 Moved this to advanced (no one is going to build firmware for basic build)
 - [4a.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Firmware-build). For FFFT, just downloaded the latest.
