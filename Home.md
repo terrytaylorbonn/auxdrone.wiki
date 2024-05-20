@@ -1,8 +1,8 @@
 This is the ZiptieAI wiki. For a quick intro read: 
 
-- **[First flight fast forward (FFFF)](First-flight-fast-track)**. Focus on the absolute essentials to get a basic drone into the air within 1-3 weeks.
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
+- **[First flight fast forward (FFFF)](First-flight-fast-track)**. Focus on the absolute essentials to get a basic drone into the air within 1-3 weeks.
 - [Wiki organization](Wiki-organization)
 
 
