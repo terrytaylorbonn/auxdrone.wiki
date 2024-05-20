@@ -40,10 +40,13 @@
 - [4.1 Batteries](4.1-Batteries)
 - [4a.2 Test rig](4.2-Test-rig) 
 - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
-- [4.4 Firmware build](4.4-Firmware-build) 
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
-- [4a.6 Video/GPS config](4.7-Video-GPS-config) **24.0518**
+- x[4a.x Indoor / Outdoor first flights](4.5x-First-flights) 24.0520
 - [4a.7 Improved flight rig](4.6-Flight-rig) 
+----------------------------
+- [4a.6 Video/GPS config](4.7-Video-GPS-config) **24.0518**
+
+
 
 **[4b Basic platform / Pixhawk 6c](Part-4b-Basic-platform-build-6c)**
 - x[4b.2 6c Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
@@ -55,6 +58,7 @@
 **[5 Development](Part-5-Mission-platform-build)** 
 - [5.1 STM32 tools](5.1-STM32-tools)  
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
+- >>[4.4 Firmware build](4.4-Firmware-build) 
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 - [5.4 ROS](5.4-ROS)
 - [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
