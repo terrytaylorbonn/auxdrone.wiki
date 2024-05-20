@@ -42,11 +42,11 @@
   - [4a.2 Test frame](4.2-Test-rig) 
   - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
   - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
-  - **x[4a.x Flight 1 (in/outside)](4a.x-Flights-1)**
+  - **[4a.x Flight 1 (in/outside)](4a.x-Flights-1)**
 - Flight 2
   - [4a.7 Carbon fiber frame](4.6-Flight-rig) 
   - [4a.6 Video/GPS config](4.7-Video-GPS-config) **24.0518**
-  - y[4a.y Flight 2 (in/outside)](4a.y-Flights-2) 24.0520
+  - [4a.y Flight 2 (in/outside)](4a.y-Flights-2) 24.0520
 
 
 
