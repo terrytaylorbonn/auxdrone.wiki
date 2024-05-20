@@ -43,7 +43,7 @@
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
 - x[4a.x Indoor / Outdoor first flights](4.5x-First-flights) 24.0520
 - [4a.7 Improved flight rig](4.6-Flight-rig) 
-----------------------------
+- ----------------------------
 - [4a.6 Video/GPS config](4.7-Video-GPS-config) **24.0518**
 
 
