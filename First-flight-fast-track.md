@@ -50,31 +50,31 @@ I expected drones to be easy. Simple. After all the experts all made it sound th
 And it was OPEN SOURCE! :)
 
 
-### 2 Initial plan: Simulate everything on the drone first
+### 2 First step: Simulate everything on the drone first
 
 I thought
 - Simulate ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I initially focused on simulation for one reason because the only big-picture step-by-step intro was from [Intelligent Quads](https://www.youtube.com/watch?v=AP1UC0DlIrE&t=16s). The videos weres 5 years old. It was a major effort to get the examples running. I also had the impression from the comments that only a few people had actually done the demos (I did the entire series with a few exceptions at least 4 times; see my version of his original demo at [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) 1.1-1.4).
 - Get AI working in simulation.
 - Then **buy a drone kit, spend a few days putting it together, plop on the AI, and off we go!**.
 
-The problem: These sim tools were not only not easy to use, but not good at all for AI simulation. So....
+Was I really that naive? :) 
 
-### 3 First test the AI on real HW
+### 3 Then test the AI on real HW
 
 [2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW) sections 2.1-2.4.
 
-### 4 Then HITL (simulate, sim, sim I read)
+### 4 Then test the real (not sim) copter flight controller (FC) with HITL ("hardware in the loop")
 
 [3 Real FC HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
 
 HITL is good for verifying CC flight commands to FC.
-Which I read was important.
+Which I, from what I read, was important.
 And in a way it is.
 But it too complicated, and really only important for complex projects.
 
-But enough of this nonsense. I need to get something flying. Something real.
+HITL was interesting. But enough of this sim nonsense. I need to get something flying. Something real.
 
-### 5 First drone.. why build a kit?
+### 5 First drone: Ardupilot kit (X500)
 - I wanted more control.
 - I wanted to understand construction.
 - I was led to believe it would be easy (yea, right; I first went with the Holybro X-500 which Holybro said would only take 15 mins to assemble; minimal bare bones instructions)
@@ -82,22 +82,22 @@ But enough of this nonsense. I need to get something flying. Something real.
 ### 6 I planned ZiptieAI around the above misconceptions
 
 - Ardupilot (the much heralded open source firmware for the x500 drone) is utter open source chaos.
-- After working on the x500 for a week
+- After working on the x500 for weeks
   - Motors would not start (I also tried Ardupilot on my FPV... same problem; I know the problem is a simple one, but in the rabbit-hole world of Ardupilot finding that problem could take a while).
   - Experts? Help? I had always read that Ardupilot had a great helpful community.
     - Nowhere could I find detailed accurate complete setup info (like for the Intelligent Quads simulation).
     - The experts told me to read some crap docs that only confused me more.
-    - Crap tools like the ridiculous Mission Planner.
+    - The tools (like the ridiculous Mission Planner) were a hodgepodge of functionality and confusion.
 
 ### 7 I was misled (I got suckered)
 
-In particular I saw 2 videos in April 2024 that made a big impression on me.
-- I watched a video from an Ardupilot top expert. He noticed at some drone port that some people were having a "terrible time" getting their drone to fly. He talked them, understood the problem, and went home and programmed a fix. He then posted the (very high quality) step-by-step video in Youtube. I was able to replicate 100% what he did. The problem? He never posted anything in the docs (that I could find) about the existence of the video or about the steps involved. That's when I realized that Ardupilot's supposed open source availability to all users was a scam. In reality its like an old boys club, where only the insiders have the really critical info.
-- Then I saw a Joshua Bardwell video about the x500 [FPV pilot tries Pixhawk for the first time // Introduction to Ardupilot](https://www.youtube.com/watch?v=LKpMfl6EHOQ&t=169s). He is one of the great experts, and he helped me immensely. But I found the video very interesting in 2 ways
+I saw 2 videos in April 2024 that made a big impression on me.
+- An top Ardupilot expert noticed at some drone port that some people were having a "terrible time" getting their drone to fly. He talked them, understood the problem, and went home and programmed a fix. He then posted the (very high quality) step-by-step video in Youtube. I was able to replicate 100% what he did. The problem? He never posted anything in the docs (that I could find) about the existence of the video or about the steps involved. That's when I realized that Ardupilot's supposed open source availability to all users was a scam. In reality its like an old boys club, where only the insiders have the really critical info.
+- Joshua Bardwell showed how to put together the x500 [FPV pilot tries Pixhawk for the first time // Introduction to Ardupilot](https://www.youtube.com/watch?v=LKpMfl6EHOQ&t=169s). He is one of the great experts, and he helped me immensely. But I found the video very interesting in 2 ways
   - "I am out of my comfort zone!" when he ran into problems in the chaotic Ardupilot world. Wow, an honest video about these problems. 
   - He left out some very critical details (then again, this video is about an FPV expert trying Pixhawk, not a step-by-step tutorial). Lets just say its quite probable that he had a lot of help that he did not mention in the video (these drone videos are his day job).
 
-I started to realize that probably a rather large percentage of those that start in this field give up. But you never hear from them. 
+I started to realize that probably a rather large percentage of those that start in this field give up (they simply disappear without a trace, with no warning to others). 
 
 ### 8 Switching gears
 
@@ -120,7 +120,7 @@ After having the same motor problem with AP on the FPV
 - PX4 is open source, but industry supported. Thats the way to go.
 - Ardupilot (as I understand) wanted no industry ownership. No owners, noone maintains usability, and the Ardupilot gods think that makes Ardupilot accessible.
 
-So much better. But still the chaotic Pixhawk world. If only we had the usability of BF with the functionality of PX4...
+So much better. But still the chaotic Pixhawk world. If only we had the usability of BF with the functionality of PX4.
 
 #### 8.4 INAV
 I don't remember exactly how I found INAV, but seems like what I was looking for.
@@ -128,11 +128,9 @@ I don't remember exactly how I found INAV, but seems like what I was looking for
 
 ### 9 Slowly putting all the pieces together
 
-So I started making some progress. And I started to realize that part of the solution to all these challenges is the "SpaceX school of drone dev". Rather than trying to get everything perfect for that first liftoff, you just start ziptie'ing together whatever you can get working ASAP and test. If one thing doesn't work, then try another option. If you hit the wall, go around it. 
+So I started making some progress. And I started to realize that part of the solution to all these challenges is the "SpaceX school of drone dev". Rather than trying to get everything perfect for that first liftoff, you just start ziptie'ing together whatever you can get working ASAP and test. If one thing doesn't work, then try another option. If you hit the wall, go around it. And document, document, document (I have no doubt SpaceX pays great attention to real documentation). 
 
-Basically the same philosophy of ZiptieAI, applied not only to the peripherals and payload of the drone, but also the core drone components (the FC and the firmware).
-
-I had to reorganize the wiki yet again after understanding all of the above.
+Basically the same philosophy of ZiptieAI, applied not only to the peripherals and payload of the drone, but also the core drone components (the FC and the firmware). I had to reorganize the wiki yet again after understanding all of the above.
 
 ### 10 Quality STM32 tools (for use with drones)
 
