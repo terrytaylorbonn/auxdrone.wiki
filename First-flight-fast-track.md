@@ -39,9 +39,9 @@ After this I had several 6-month contract jobs (they were all extended). But non
 
 I needed a change. A restart.
 A career in some tech field. 
-I wandered around (the internet) a few months doing various tech demos and finally decided on AI. Spent a few months studying (my notes are at [2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)).
-Then somehow made my way to drones. More specifically drones and AI. 
-These seemed like an ideal way to brush up on 
+I wandered around (the internet) a few months doing various tech demos and finally decided on AI. I spent a few months doing hand-on examples ([2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)).
+Then somehow I made my way to drones and AI. 
+This seemed like an ideal way to brush up on 
 - C, C++, python, linux and 
 - Documentation tools
 
