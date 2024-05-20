@@ -38,8 +38,8 @@
 
 **[4a Basic platform / SBee F405](Part-4-Basic-platform-build)**
 - [4.1 Batteries](4.1-Batteries)
-- [4a.2 Test frame](4.2-Test-rig) 
-- [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
+  - [4a.2 Test frame](4.2-Test-rig) 
+  - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
 - **x[4a.x Flights 1 (in/outside)](4a.x-Flights-1)**
 - [4a.7 Carbon fiber frame](4.6-Flight-rig) 
