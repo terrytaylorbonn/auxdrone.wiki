@@ -41,10 +41,9 @@
 - [4a.2 Test rig](4.2-Test-rig) 
 - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
-- x[4a.x Indoor / Outdoor first flights](4.5x-First-flights) 24.0520
-- [----------------------------]
+- **x[4a.x Flights 1 (in/outside)](4a.x-Flights-1)**
 - [4a.6 Video/GPS config](4.7-Video-GPS-config) **24.0518**
-- y[4a.y Indoor / Outdoor second flights](4.5x-First-flights) 24.0520
+- y[4a.y Flights 2 (in/outside)](4a.y-Flights-2) 24.0520
 - [4a.7 Improved flight rig](4.6-Flight-rig) 
 
 
