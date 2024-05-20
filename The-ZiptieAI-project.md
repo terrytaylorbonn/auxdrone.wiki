@@ -1,8 +1,13 @@
-What is Ziptie AI?
-- ZiptieAi provides a clear path to mastering the basics of 
-  - AI (object detection and recognition) (*[2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)*) and 
-  - drones (Pixhawk and FPV) (*[4 Basic platform build](Part-4-Platform-build)*), with 
-  - the eventual goal of building specific mission platforms (*[6 Mission platforms](Part-6-Mission-platforms)*).
+What is Ziptie AI? ZiptieAi provides a clear path to 
+- mastering the basics of 
+  - AI (object detection and recognition) (**[2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)**) and 
+  - drones (FPV and Pixhawk)
+    - **[4a Basic platform / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)**
+    - **[4b Basic platform / Pixhawk 6c](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c)**
+- then 
+  - combining the drone and AI ("ziptie" in AI on the drone) **[5 Integrate (ziptie in) AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)**
+- and (finally) 
+  - create specific mission platforms (**[6 Mission platforms](Part-6-Mission-platforms)**).
 
 Why ZiptieAI?
 - I needed to organize my lab notes and research. So I created a wiki and gdrive.
