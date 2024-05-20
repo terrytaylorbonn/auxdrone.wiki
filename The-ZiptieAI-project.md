@@ -7,6 +7,8 @@ What is Ziptie AI? ZiptieAi provides a clear path to
 - and (finally) 
   - creating specific mission platforms (**[6 Mission platforms](Part-6-Mission-platforms)**) (TODO).
 
+*Note: I left out the simulation parts above (**[1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)** and **[3 Real FC HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)**. Logically they belong, but I think they are more trouble than they are worth.*
+
 Why ZiptieAI?
 - I needed to organize my lab notes and research. So I created a wiki and gdrive.
 - I never found a complete all-encompassing overview of how drones work and how to get started (I was really surprised by this). ZiptieAI is meant to fill this void (work in progress).
