@@ -44,12 +44,12 @@
 - **x[4a.x Flights 1 (in/outside)](4a.x-Flights-1)**
 - [4a.6 Video/GPS config](4.7-Video-GPS-config) **24.0518**
 - y[4a.y Flights 2 (in/outside)](4a.y-Flights-2) 24.0520
-- [4a.7 Improved flight rig](4.6-Flight-rig) 
+- [4a.7 Carbon fiber frame](4.6-Flight-rig) 
 
 
 
 **[4b Basic platform / Pixhawk 6c](Part-4b-Basic-platform-build-6c)**
-- x[4b.2 6c Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
+- x[4b.2 6c Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
 - [4b.5 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
 - [4b.6 6c Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config) TODO
 - [4b.7 6c Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
