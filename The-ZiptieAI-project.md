@@ -5,11 +5,11 @@ What is Ziptie AI? ZiptieAi provides a clear path to
 - then 
   - combining AI + drones ("ziptie'ing" AI into drones) **[5 Integrate (ziptie in) AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)**
 - and (finally) 
-  - create specific mission platforms (**[6 Mission platforms](Part-6-Mission-platforms)**).
+  - creating specific mission platforms (**[6 Mission platforms](Part-6-Mission-platforms)**).
 
 Why ZiptieAI?
 - I needed to organize my lab notes and research. So I created a wiki and gdrive.
-- I never found a complete all-encompassing overview of how drones work and how to get started (I was really surprised by this). ZiptieAI will fill this void in the future.
+- I never found a complete all-encompassing overview of how drones work and how to get started (I was really surprised by this). ZiptieAI is meant to fill this void (work in progress).
 
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission.
