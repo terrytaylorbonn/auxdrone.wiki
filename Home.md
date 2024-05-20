@@ -10,7 +10,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 24.0520 Ready for first flight SBee/INAV. See [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca33dd39-b2f6-4886-a8a8-c44ddbb24648) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a741550c-1c8a-412a-a527-f6ca42c83562)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0a56e3b9-46b8-4b52-81b6-85e06c5837b7) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a741550c-1c8a-412a-a527-f6ca42c83562)  
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3758a7c3-0a8e-418e-9c40-e4cc4877a2c9)
 
 
