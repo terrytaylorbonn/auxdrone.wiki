@@ -53,7 +53,7 @@ And it was OPEN SOURCE! :)
 ### 2 Initial plan: Simulate everything on the drone first
 
 I thought
-- Simulate ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I initially focused on simulation for one reason because the only big-picture step-by-step intro was from [Intelligent Quads](https://www.youtube.com/watch?v=AP1UC0DlIrE&t=16s). It was 5 years old and a major effort to get running. I also had the impression from the comments that noone was actually do the demo (I have done the entire series with a few exceptions at least 4 times; see my version of his original demo at [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) 1.1-1.4).
+- Simulate ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I initially focused on simulation for one reason because the only big-picture step-by-step intro was from [Intelligent Quads](https://www.youtube.com/watch?v=AP1UC0DlIrE&t=16s). The videos weres 5 years old. It was a major effort to get the examples running. I also had the impression from the comments that only a few people had actually done the demos (I did the entire series with a few exceptions at least 4 times; see my version of his original demo at [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) 1.1-1.4).
 - Get AI working in simulation.
 - Then buy a drone kit, spend a few days putting together, plop on the AI and off we go.
 
