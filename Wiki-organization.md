@@ -54,10 +54,8 @@ Wiki parts:
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
 
-- [7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files) ([Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)). (v01 24.0515) 
-  - explain what all the possible config files are
-  - collect files for SBEE F405 and Pixhawk 6c
-  - store files regularly on the gdrive [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
+- [7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files) (v01 24.0515). Store the various config files (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*) for all drone components 
+
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/127e9885-7d34-4594-937c-c859c23132f5)
 
