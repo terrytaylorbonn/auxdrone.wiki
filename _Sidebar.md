@@ -36,7 +36,7 @@
 - [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
-**[4a Basic platform / SBee F405](Part-4-Basic-platform-build)** (reorg 0520)
+**[4a Basic platform / SBee F405](Part-4-Basic-platform-build)** (reorg 24.0520)
 - Flight 1
   - [4.1 Batteries](4.1-Batteries)
   - [4a.2 Test frame](4.2-Test-rig) 
