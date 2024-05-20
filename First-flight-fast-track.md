@@ -33,15 +33,13 @@ Its basically a short history of my start (late 2023 to the present) with AI + d
 
 ### 1 How and why I got into the chaotic quadcopter world
 
-I was working on contracts that got extended. 
-But the jobs kept ending because 
-- Product failed (startups)
-- Personnel changes (good tech colleagues replaced with not-so-good colleagues)
-- I had a dream job with AI company, but was fired because of the DoD experimental mRNA injection mandate (5 weeks before Biden had his SOU in congress with no social distancing and no masks). I had natural "immunity" (whatever that means for a corona virus) and was working 100% remote. 
+I had a fantastic full-time job with an AI company in the defense sector (the company managed AI projects; I was not directly involved in AI development). Then Biden decided that although I had natural "immunity" (whatever than means for corona viruses) and I was working 100% remote, I was a threat to others. So I was forced out of my job (I chose not to take the experimental mRNA injections). 5 weeks after I lost my job, Biden held his SOU address in Congress with no distancing and no masks.   
+
+After this I had several 6-month contract jobs (they were all extended). But none of these contracts turned into full-time jobs. The last one ended after the VC money dried up (the project failed). 
 
 I needed a change. A restart.
 A career in some stable field. 
-I wandered around a few months doing various tech demos and finally decided on AI. Spent a few months studying (my notes are at [2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)).
+I wandered around (the internet) a few months doing various tech demos and finally decided on AI. Spent a few months studying (my notes are at [2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)).
 Then somehow made my way to drones. More specifically drones and AI. 
 These seemed like an ideal way to brush up on 
 - C, C++, python, linux and 
