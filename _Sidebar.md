@@ -38,7 +38,7 @@
 
 **[4a Basic platform / SBee F405](Part-4-Basic-platform-build)**
 - [4.1 Batteries](4.1-Batteries)
-- [4a.2 Test rig](4.2-Test-rig) 
+- [4a.2 Test frame](4.2-Test-rig) 
 - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) 24.0514
 - **x[4a.x Flights 1 (in/outside)](4a.x-Flights-1)**
@@ -52,7 +52,7 @@
 - x[4b.2 6c Test rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
 - [4b.5 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
 - [4b.6 6c Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config) TODO
-- [4b.7 6c Flight rig](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
+- [4b.7 6c Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
 
 
 **[5 Development](Part-5-Mission-platform-build)** 
