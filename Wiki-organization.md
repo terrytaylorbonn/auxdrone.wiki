@@ -40,7 +40,7 @@ Wiki parts:
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
 
-- [5 Integrate (ziptie in) AI")](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
+- [5 Integrate (ziptie in) AI)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)).
 
    STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
