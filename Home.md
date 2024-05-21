@@ -9,6 +9,8 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 #### Latest progress
 
+24.0521 Added my first tech note (*[7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)*). These tech notes will explain tech concepts that for some reason the experts never seemed to explain (or problems/issues they conveniently ignored).
+
 24.0520 SBee/INAV first (outdoor, untethered) flight is a success! See [4a.5 Flight 1 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7ac5360f-5de3-401d-8801-923d66735d40)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ee90344f-b6bf-4f55-9fdc-da8352043af2)
