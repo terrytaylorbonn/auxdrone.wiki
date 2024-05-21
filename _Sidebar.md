@@ -45,8 +45,8 @@
 - [4a.y Flight modes / INAV mission](4.y-Flight-modes-missions) 24.0521
 - **[4a.y Flight 2 (in/outside)](4a.y-Flights-2)**
 - [4a.7 Carbon fiber frame](4.6-Flight-rig) 
-- [4a.6 Video/GPS config](4.7-Video-GPS-config) **24.0518**
-- [4a.y Flight 3 (in/outside)](4a.y-Flights-3) 24.0520
+- [4a.6 Video/GPS config](4.7-Video-GPS-config) 24.0518
+- **[4a.y Flight 3 (in/outside)](4a.y-Flights-3)**
 
 
 
