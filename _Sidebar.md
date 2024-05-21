@@ -43,7 +43,7 @@
 - [4a.4 SpeedyBee F405v3 INAV config](4.5a-SpeedyBee-F405v3-config) 24.0514
 - **[4a.5 Flight 1 (outside)](4a.5-Flight-1)** 24.0520
 - [4a.6 Video/GPS config](4.7-Video-GPS-config) 24.0518
-- [4a.7 Flight modes / INAV mission](4a.7-Flight-modes-missions) 24.0521
+- [4a.7 Flight modes / INAV mission](4a.7-Flight-modes-and-missions) 24.0521
 - **[4a.8 Flight 2 (outside)](4a.8-Flight-2)**
 - [4a.9 Carbon fiber frame](4.6-Flight-rig) 
 - [4a.10 Tuning, etc](4.z-Tuning) 
