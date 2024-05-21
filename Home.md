@@ -11,8 +11,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 24.0520 SBee/INAV first flight is a success! See [4a.5 Flight 1 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1).
 
-![6a_cutting_grass](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d5cc34ef-3f03-4433-b2a1-266922a7cf3d)   
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ee90344f-b6bf-4f55-9fdc-da8352043af2)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7ac5360f-5de3-401d-8801-923d66735d40)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ee90344f-b6bf-4f55-9fdc-da8352043af2)
  
 
 24.0515 Created page [Part 7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Describes types of config files that will be stored on the [gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05). These files are the critical result of configurations, but for some reason the experts rarely talk about them.
