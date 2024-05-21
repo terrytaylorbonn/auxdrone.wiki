@@ -36,7 +36,7 @@
 - [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
-**[4a Basic platform / SBee F405 / INAV](Part-4-Basic-platform-build)** (reorg 24.0520)
+**[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (reorg 24.0520)
 - [4.1 Batteries](4.1-Batteries)
 - [4a.2 Test frame](4.2-Test-rig) 
 - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
@@ -51,7 +51,7 @@
 
 
 
-**[4b Basic platform / Pixhawk 6c](Part-4b-Basic-platform-build-6c)**
+**[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
 - x[4b.2 6c Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
 - [4b.5 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
 - [4b.6 6c Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config) TODO
