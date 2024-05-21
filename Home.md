@@ -5,6 +5,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 - **[First flight fast forward (FFFF)](First-flight-fast-track)**. Focus on the absolute essentials to get a basic drone into the air within 1-3 weeks.
 - [Wiki organization](Wiki-organization)
 
+*Note: Git wiki is a great tool. Its simple and works fast. But its not easy to change page names (such as "Home" for this page). So you may notice a page name in the right TOC that does not match the actual page name. I will fix that eventually.*
 
 #### Latest progress
 
