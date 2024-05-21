@@ -70,9 +70,10 @@
 - [6.1 Mine clearance](6.1-Mine-clearance)  
 - [6.2 Target lockon](6.2-Target-lockon)  
 
-**[7 Config files](Part-7-Config-files) 24.0515**
-
-[8 Incoming](Part-7-Incoming)
+**[7 Reference](Part-7-Reference)**
+- [7a Tech notes](7a-Tech-notes) 24.0521
+- [7b Config files](Part-7-Config-files) 24.0515
+- [Incoming](Part-7-Incoming)
 
 <!--
 - [Project demos](Project-demos)
