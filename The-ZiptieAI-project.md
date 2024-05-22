@@ -1,11 +1,9 @@
 What is Ziptie AI? ZiptieAi provides a clear path to 
-- learning (hands-on) the basics of 
+- 1 Learning (hands-on) the basics of 
   - AI (object detection and recognition) (**[2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)**) and 
   - drones (**[4a Basic platform / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)** (FPV) and **[4b Basic platform / Pixhawk 6c](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c)**) (*note that this is a lot more "troublesome" than advertised due to confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation*)
-- then 
-  - combining AI + drones ("ziptie'ing" AI into drones) **[5 Integrate (ziptie in) AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)** (WIP)
-- and (finally) 
-  - creating specific mission platforms (**[6 Mission platforms](Part-6-Mission-platforms)**) (TODO).
+- 2 Combining AI + drones ("ziptie'ing" AI into drones) **[5 Integrate (ziptie in) AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)** (WIP)
+- 3 Creating specific mission platforms (**[6 Mission platforms](Part-6-Mission-platforms)**) (TODO).
 
 *Note: I left out the simulation parts above ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) and [3 Real FC HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL). Unless you don't have a copter (and dont want one) and you really want to learn simulation, you should skip them.*
 
