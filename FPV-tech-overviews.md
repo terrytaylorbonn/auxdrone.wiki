@@ -29,8 +29,8 @@ Tech overviews for each flight:
     - LED strip, sensors, tethered logging, blackbox.
 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9675bea4-c7bd-4459-a128-6cee8c851550)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/59b60d89-ca4c-42d3-9f10-bac351f139d3)
 
 ### NOTES
 
