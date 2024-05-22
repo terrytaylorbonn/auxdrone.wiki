@@ -37,3 +37,6 @@ Tech overviews for each flight:
 [INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4652ddd-0d13-4848-923e-372ef209f679)
 
+[(p360) INAV 7 Quad Setup: full 'step by step' guide and flight demo of POS HOLD and GPS RTH!](https://www.youtube.com/watch?v=7Z8QPXio-i8&t=929s)
+
+[Painless360](https://www.youtube.com/@Painless360)
