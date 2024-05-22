@@ -1,5 +1,5 @@
 To get into the air ASAP (within 3 weeks) 
-  - First read about [Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes).
+  - First read about [avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes).
   - Then build and fly [platform 1 (an FPV quadcopter)](First-flight-fast-track). 
 
 An FPV drone is great. You can flight, record videos. But you might want to then consider building a Pixhawk drone, which has the extra functionality to really take advantage of a companion computer (CC) to run AI. To do this you  
