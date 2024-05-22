@@ -28,9 +28,7 @@ Tech overviews for each flight:
     - Adjustments, alignment tool, 
     - LED strip, sensors, tethered logging, blackbox.
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9675bea4-c7bd-4459-a128-6cee8c851550)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d2dca60e-be29-42ce-9801-6a3356dc892c)
 
 ### NOTES
 
