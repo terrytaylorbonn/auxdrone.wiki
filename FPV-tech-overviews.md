@@ -6,6 +6,8 @@ The docs/diagram listed below basically show the 10 tech configurations. Note th
 - Dont underestimate the complexity of #1 frame and #2 battery; I did). 
 - One reason I first used a plywood frame becomes apparent in the diagram below, namely all components (except the ESC under the FC) are clearly visible and accessed easily).
 
+
+
 - Flight 1
   - #1 Frame
   - #2 Battery
