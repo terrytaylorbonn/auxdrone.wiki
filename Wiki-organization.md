@@ -55,12 +55,9 @@ Wiki parts:
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
 
-- [7 Tech overviews and config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files) (v01 24.0515). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I wrote these docs becuause I never foudn docs with a good understandable overview). And also store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). 
 
-
+- [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
+  - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I wrote these docs becuause I never foudn docs with a good understandable overview). 
+  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/127e9885-7d34-4594-937c-c859c23132f5)
-
-
-- [8 Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)).
-
-   Incoming topics to add to parts 1-7.
+   - [Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)). Incoming topics to add.
