@@ -2,7 +2,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
-- **[Getting into the air... ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focus on the absolute essentials to get a basic drone into the air within 1-3 weeks.
+- **[Getting AI into the air... ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focus on the absolute essentials to get a basic drone into the air within 1-3 weeks.
 - [Wiki organization](Wiki-organization)
 
 *Note: Git wiki is a great tool. Its "simple" and fast. But its not easy to change page names (such as "Home" for this page). So you may notice a page name in the right TOC that does not match the actual page name. Fixing such little mistakes takes a non-trivial amount of effort in Git wiki. I will fix such problems eventually (after things stabilize).*
