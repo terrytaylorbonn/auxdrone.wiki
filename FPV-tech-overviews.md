@@ -46,6 +46,10 @@ Tech overviews for each flight:
 
 **[(mr.d 10monthsago) (HITL) Setting up and flying Waypoint Missions in INAV](https://www.youtube.com/watch?v=5TFfkJmNmhY)
 
+[INAV 7 Ferocious Falcon](https://www.youtube.com/watch?v=8Q8t_KwlSAQ) [FPV University](https://www.youtube.com/@FPVUniversity)
+
+[Ardupilot vs Betaflight and INAV](https://www.youtube.com/watch?v=s-xxiiP7oik) [FPV University](https://www.youtube.com/@FPVUniversity)
+
 #### setting Tx outputs
 
 **[(mr.d 3ya) Connecting the receiver and setting up in iNav](https://www.youtube.com/watch?v=0JPc7RROnY4&t=166s)
