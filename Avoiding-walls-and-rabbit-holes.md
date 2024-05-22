@@ -1,5 +1,4 @@
-The main thing when you are getting started with drones is to avoid show-stoppers (hitting the wall or going down rabbit holes). 
-
+The main thing when you are getting started with drones is to avoid show-stoppers (hitting the wall or going down rabbit holes).  
 To get an idea of what I mean, click below to read about the history of ZiptieAI.
 
 
