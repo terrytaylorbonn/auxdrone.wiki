@@ -41,6 +41,7 @@
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
 **[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (reorg 24.0520)
+- [Technical overviews](FPV-tech-overviews)
 - [4.1 Batteries](4.1-Batteries)
 - [4a.2 Test frame](4.2-Test-rig) 
 - [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
