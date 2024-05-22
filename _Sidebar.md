@@ -2,7 +2,7 @@
 
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project web sites](Project-sites)
-- **[Getting into the air... ASAP (FFF)](Getting-into-the-air-ASAP)**
+- **[Getting into the air... ASAP](Getting-into-the-air-ASAP)**
   - x[Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes)
   - [First flight fast forward (1FFF)](First-flight-fast-track)
   - x[Second flight fast forward (2FFF)](Second-flight-fast-forward)
