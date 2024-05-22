@@ -39,13 +39,34 @@ Tech overviews for each flight:
 
 ### NOTES
 
-#### modes
+#### inav versions
+
+[INAV 7 Ferocious Falcon](https://www.youtube.com/watch?v=8Q8t_KwlSAQ) [FPV University](https://www.youtube.com/@FPVUniversity)
+
+[Ardupilot vs Betaflight and INAV](https://www.youtube.com/watch?v=s-xxiiP7oik) [FPV University](https://www.youtube.com/@FPVUniversity)
+
+
+#### 1 Frame
+#### 2 Battery
+#### 3 PC <> FC/ESC. STM, configurator, esc-configurator.
+#### 4 FC <> ESC -> motors
+
+#### 5 RC <> TX <> FC
+
+**[(mr.d 3ya) Connecting the receiver and setting up in iNav](https://www.youtube.com/watch?v=0JPc7RROnY4&t=166s)
+
+#### 6 GPS to fc
+
+#### 7 Camera -> FC -> VTX -> Goggles
+
+#### 8 modes
 
 [(p360) INAV 7 Quad Setup: full 'step by step' guide and flight demo of POS HOLD and GPS RTH!](https://www.youtube.com/watch?v=7Z8QPXio-i8&t=929s)
 
 
 
-#### missions
+
+#### 9 missions
 
 [(p360 2yago) How to setup and fly INAV 3.0 Missions (including POI!)](https://www.youtube.com/watch?v=aL1M88YLpOg)
 
@@ -58,21 +79,14 @@ Tech overviews for each flight:
 
 [(p360 2ya) INAV 4.0 Multi-missions: How to create, upload and select multiple missions!](https://www.youtube.com/watch?v=J6UBai-OIYQ)
 
-#### versions inav
 
-[INAV 7 Ferocious Falcon](https://www.youtube.com/watch?v=8Q8t_KwlSAQ) [FPV University](https://www.youtube.com/@FPVUniversity)
 
-[Ardupilot vs Betaflight and INAV](https://www.youtube.com/watch?v=s-xxiiP7oik) [FPV University](https://www.youtube.com/@FPVUniversity)
+#### 10 advanced 
 
-#### setting Tx outputs
-
-**[(mr.d 3ya) Connecting the receiver and setting up in iNav](https://www.youtube.com/watch?v=0JPc7RROnY4&t=166s)
-
-#### programming
+##### programming
 
 [INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4652ddd-0d13-4848-923e-372ef209f679)
-
 
 [(fpv uni 4yago) INAV is a PLC now? You Too Can Program INAV](https://www.youtube.com/watch?v=kmRSIfI_h7M)
 
