@@ -13,9 +13,9 @@ REFER TO DIAGRAM BELOW.
 - Flight 2
   - #6 GPS -> FC
   - #7 Camera -> FC -> VTX -> Goggles
-- Flight 3
   - #8 Modes
+- Flight 3
   - #9 Mission plan
-  - #10 Tuning (advanced)
+  - #10 Tuning (logging, mixer, programming (advanced))
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1f953b2f-73a0-4f7b-a0c2-5385e1b39e28)
