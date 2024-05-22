@@ -4,7 +4,7 @@ As of 24.0522, the only tech overview I have written is "#5 RC <> RX <> FC" ([7a
 
 The docs/diagram listed below basically show the 10 tech configurations. Note the following:
 - Dont underestimate the complexity of #1 frame and #2 battery; I did). 
-- One reason I first used a plywood frame becomes apparent in the diagram below, namely all components (except the ESC under the FC) are clearly visible and accessed easily).
+- One reason I first used a plywood frame becomes apparent in the diagram below, namely all components (except the ESC under the FC) are clearly visible and accessed easily).<br>
 
 
 
