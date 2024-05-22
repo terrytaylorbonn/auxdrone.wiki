@@ -6,11 +6,15 @@ To get a copter in the air within 1-3 weeks all you need to do is
 - **1 Order components** as recommended in the [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
 - **2 Build and fly** an FPV copter as described in part [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
+<!--
+
 In the wiki pages mentioned above (*and the docx's they reference that have the core step-by-step directions*) you will see **"FFFF"** (WIP) directions for a quick drone build that are 
 - Step-by-step, with very few options
 - For a very specific build (SpeedyBee v405 flight controller, TX-12, RP1 receiver, etc)
 
 You will not find a better intro to the drone world than the FFFF (*after I finished writing it*). I know that because I myself never found such a demo. I learned the hard way (*click "A short history of ZiptieAI" below for details*). 
+
+-->
 
 #### Caution
 
@@ -23,6 +27,7 @@ You will not find a better intro to the drone world than the FFFF (*after I fini
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
 
+<!--
 
 <details>
   <summary><h2>A short history of ZiptieAI (WIP)<h2/></summary>
@@ -177,7 +182,6 @@ But now there is ZiptieAI FFFF. I hope someone actually uses it! *NOTE: FFFF is 
 
 
 
-<!--
 ########################################################################
 ########################################################################
 
