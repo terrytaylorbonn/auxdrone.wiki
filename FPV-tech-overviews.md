@@ -48,4 +48,6 @@ Tech overviews for each flight:
 
 **[(mr.d 10monthsago) (HITL) Setting up and flying Waypoint Missions in INAV](https://www.youtube.com/watch?v=5TFfkJmNmhY)
 
+#### setting Tx outputs
 
+**[(mr.d 3ya) Connecting the receiver and setting up in iNav](https://www.youtube.com/watch?v=0JPc7RROnY4&t=166s)
