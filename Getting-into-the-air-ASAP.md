@@ -2,7 +2,7 @@ If you are new to the drone world, looking at the right column of this wiki is a
 
 To get into the air ASAP (within 3 weeks) 
 - 1 First read about [avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes).
-- 2 To get a copter in the air within 1-3 weeks all you need to do is
+- 2 To get a copter in the air within 3 weeks you need to do is
   - **Order components** as recommended in the [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
   - **Build and fly** an FPV copter as described in part [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
