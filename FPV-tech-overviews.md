@@ -39,22 +39,26 @@ Tech overviews for each flight:
 
 ### NOTES
 
-[INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4652ddd-0d13-4848-923e-372ef209f679)
+#### modes
 
 [(p360) INAV 7 Quad Setup: full 'step by step' guide and flight demo of POS HOLD and GPS RTH!](https://www.youtube.com/watch?v=7Z8QPXio-i8&t=929s)
 
-[(p360) Flying INAV Missions on your Quad](https://www.youtube.com/watch?v=f-VKuvcnVgs&t=55s)
 
+
+#### missions
 
 [(p360 2yago) How to setup and fly INAV 3.0 Missions (including POI!)](https://www.youtube.com/watch?v=aL1M88YLpOg)
 
-[(fpv uni 4yago) INAV is a PLC now? You Too Can Program INAV](https://www.youtube.com/watch?v=kmRSIfI_h7M)
 
 **[(mr.d 10monthsago) (HITL) Setting up and flying Waypoint Missions in INAV](https://www.youtube.com/watch?v=5TFfkJmNmhY)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cf3dc82e-825c-4c0e-922d-d1cf39de89a7)
 
+[(p360) Flying INAV Missions on your Quad](https://www.youtube.com/watch?v=f-VKuvcnVgs&t=55s)
+
+
+
+#### versions inav
 
 [INAV 7 Ferocious Falcon](https://www.youtube.com/watch?v=8Q8t_KwlSAQ) [FPV University](https://www.youtube.com/@FPVUniversity)
 
@@ -63,3 +67,12 @@ Tech overviews for each flight:
 #### setting Tx outputs
 
 **[(mr.d 3ya) Connecting the receiver and setting up in iNav](https://www.youtube.com/watch?v=0JPc7RROnY4&t=166s)
+
+#### programming
+
+[INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4652ddd-0d13-4848-923e-372ef209f679)
+
+
+[(fpv uni 4yago) INAV is a PLC now? You Too Can Program INAV](https://www.youtube.com/watch?v=kmRSIfI_h7M)
+
