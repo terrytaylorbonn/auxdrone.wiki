@@ -16,3 +16,4 @@ As of 24.0522, the only tech overview I have written is "4 RC <> RX <> FC" ([7a_
   - Mission plan
   - Tuning (advanced)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1f953b2f-73a0-4f7b-a0c2-5385e1b39e28)
