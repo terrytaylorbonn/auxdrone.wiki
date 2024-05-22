@@ -1,7 +1,8 @@
 If you are new to the drone world, looking at the right column of this wiki is a bit intimidating (click "A short history of ZiptieAI" at the bottom of this page for an explanation of why I did things this way). As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
 
 To get into the air ASAP (within 3 weeks) 
-- 1 First read about [avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes).
+- 1 The main thing when you are getting started with drones is to avoid show-stoppers (hitting the wall or going down rabbit holes).
+To get an idea of what I mean, click at the bottom of this page on "A short history of ZiptieAI".
 - 2 To get a copter in the air within 3 weeks you need to do is
   - **Order components** as recommended in the [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).  
   - **Build and fly** an FPV copter as described in part [4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
@@ -17,9 +18,6 @@ An FPV drone is great. You can fly free style, do acrobatics, and record videos.
 3. You will run into this a few times while installing various drone dev SW. You might not want to use your online banking PC for drone dev.<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
-
-The main thing when you are getting started with drones is to avoid show-stoppers (hitting the wall or going down rabbit holes).
-To get an idea of what I mean, click below to read about the history of ZiptieAI.
 
 
 <details>
