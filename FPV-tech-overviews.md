@@ -13,10 +13,11 @@ The docs/diagram listed below basically show the 10 tech configurations (dont un
   - #8 Modes (basic)
 - Flight 2
   - #6 GPS -> FC
-  - #7 Camera -> FC -> VTX -> Goggles
   - #8 Modes (advanced)
   - #9 Mission plan
-- Flight 3 (you dont need to do this)
+- Flight 3
+  - #7 Camera -> FC -> VTX -> Goggles
+- Flight 4 (you dont need to do this)
   - #10 Advanced 
     - Tuning (Eztune, PID tuning, advanced tuning, motor mixer, logging, mixer), 
     - Programming
