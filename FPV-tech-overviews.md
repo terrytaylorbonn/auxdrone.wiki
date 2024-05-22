@@ -2,14 +2,17 @@ I spent a lot of time confused by basic FPV drone concepts. Only to discover tha
 
 As of 24.0522, the only tech overview I have written is "4 RC <> RX <> FC" ([7a_technote_#1_tx12_inputs_mixes_outputs_v01_24.0521.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)). I was totally confused by the RC/RX configuration docs. I spent perhaps almost a week on it. Then I finally figured it out. I was confused because of ridiculously complex UI designs, and Youtube expert videos that never explained the basic concepts.  My doc (draft) explains the entire comm chain from the RC buttons/display to the FC.
 
-- Frame
-- Battery
-- PC <> FC/ESC. STM, configurator, esc-configurator.
-- #1 RC <> RX <> FC. [7a_technote_#1_tx12_inputs_mixes_outputs_v01_24.0521.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
-- Camera -> VTX -> Goggles
-- GPS -> FC
-- FC <> ESC -> motors
-- Mission plan
-- Tuning (advanced)
-- Modes
+- Flight 1
+  - Frame
+  - Battery
+  - PC <> FC/ESC. STM, configurator, esc-configurator.
+  - FC <> ESC -> motors
+  - #1 RC <> RX <> FC. [7a_technote_#1_tx12_inputs_mixes_outputs_v01_24.0521.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)
+- Flight 2
+  - GPS -> FC
+  - Camera -> VTX -> Goggles
+- Flight 3
+  - Modes
+  - Mission plan
+  - Tuning (advanced)
 
