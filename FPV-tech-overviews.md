@@ -13,7 +13,7 @@ Tech overviews for each flight:
   - #2 Battery
   - #3 PC <> FC/ESC. STM, configurator, esc-configurator.
   - #4 FC <> ESC -> motors
-  - #5 RC <> RX <> FC ([7a_technote_#5_tx12_inputs_mixes_outputs_.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)).
+  - #5 RC <> RX <> FC ([7a_tech_overview_#5_RC-RX-FC_v02_24.0522_.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)).
   - #8 Modes (basic)
 - Flight 2
   - #6 GPS -> FC
