@@ -128,12 +128,14 @@ Part [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part
 The quadcopter world is chaotic. Building your first quad with no assistance is not fun. The big picture docs are very few (that's one reason why I created ZiptieAI). You think you finally found a great step-by-step tutorial that leaves you lost half-way through. The Youtubers make videos that avoid difficult subjects. No numbered steps (and every step matters). And rabbit hole directions, like "oh yes, you can also do this.. for other options see the link... only do this if you want to ...". 
 
 How I would have done things differently:
-- Follow an FFFF path to get into the air ASAP (do the AI later).
-- But there arn't any FFFF paths (that I have found), so the best bet is joinning a local drone club to get help.
+- Get something into the air ASAP (do the AI later).
+- But I never found a good "quick start for drones), so the best bet is joinning a local drone club to get help.
 - Don't expect to make quick drone progress. 
 
-But now there is ZiptieAI FFFF. I hope someone actually uses it! *NOTE: FFFF is a WIP, started on 24.0515; it might take me a month or 2 before I get around to it; if you actually read this far, then send me an email at [ziptieai@gmail.com](mailto:ziptieai@gmail.com) if you'd really like to see the FFFF directions sooner.*
+How I would have do things differently now:
+- Follow the ZiptieAI directions (when they are finished)! 
 
+*You can contact me @ ziptieai@gmai.com.*
 
 
 
