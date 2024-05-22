@@ -30,6 +30,13 @@ Tech overviews for each flight:
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d2dca60e-be29-42ce-9801-6a3356dc892c)
 
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
 ### NOTES
 
 [INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
