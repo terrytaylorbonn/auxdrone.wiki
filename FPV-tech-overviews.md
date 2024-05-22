@@ -53,6 +53,9 @@ Tech overviews for each flight:
 
 **[(mr.d 10monthsago) (HITL) Setting up and flying Waypoint Missions in INAV](https://www.youtube.com/watch?v=5TFfkJmNmhY)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cf3dc82e-825c-4c0e-922d-d1cf39de89a7)
+
+
 [INAV 7 Ferocious Falcon](https://www.youtube.com/watch?v=8Q8t_KwlSAQ) [FPV University](https://www.youtube.com/@FPVUniversity)
 
 [Ardupilot vs Betaflight and INAV](https://www.youtube.com/watch?v=s-xxiiP7oik) [FPV University](https://www.youtube.com/@FPVUniversity)
