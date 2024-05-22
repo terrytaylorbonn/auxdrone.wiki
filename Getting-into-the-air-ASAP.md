@@ -14,6 +14,11 @@ You will not find a better intro to the drone world than the FFFF (*after I fini
 
 -->
 
+
+
+- An FPV drone is great. You can fly free style, do acrobatics, and record videos. But you might want to then consider building a copter which has the extra functionality (such as a companion computer (CC) and more advanced flight modes). To do this you build in [part 4b llatform 2 (Pixhawk6c/PX4)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). You will need about a month to get the Pixhawk copter into the air.
+- Then based on platform 2, you build in [part 5 platform 3 with AI (5 Integrate (ziptie in) AI)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
+
 #### Caution
 
 1. Always wear safety glass when near a copter with rotors and a battery.
@@ -24,7 +29,3 @@ You will not find a better intro to the drone world than the FFFF (*after I fini
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
-
-
-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. But you might want to then consider building a copter which has the extra functionality (such as a companion computer (CC) and more advanced flight modes). To do this you build in [part 4b llatform 2 (Pixhawk6c/PX4)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). You will need about a month to get the Pixhawk copter into the air.
-- Then based on platform 2, you build in [part 5 platform 3 with AI (5 Integrate (ziptie in) AI)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
