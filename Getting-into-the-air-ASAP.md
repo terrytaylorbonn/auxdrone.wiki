@@ -1,4 +1,7 @@
-  - [Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes)
-  - [Platform 1: FPV](First-flight-fast-track)
-  - [Platform 2: Pixhawk](Platform-2-Pixhawk) 
-  - [Platform 3: Pixhawk + AI](Platform-3-Pixhawk-AI) 
+To get into the air ASAP (within 3 weeks) 
+  - First learn about [Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes).
+  - Then build and fly [platform 1 (an FPV quadcopter)](First-flight-fast-track). 
+
+An FPV drone is great. You can flight, record videos. But you might want to then consider building a Pixhawk drone, which has the extra functionality to really take advantage of a companion computer (CC) to run AI. To do this you  
+  - First build [platform 2 (a Pixhawk quadcopter)](Platform-2-Pixhawk).
+  - Then add AI to the [(platform 2 + AI)](Platform-3-Pixhawk-AI).
