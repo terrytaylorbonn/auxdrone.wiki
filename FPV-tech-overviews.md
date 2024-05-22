@@ -28,8 +28,7 @@ Tech overviews for each flight:
     - Adjustments, alignment tool, 
     - LED strip, sensors, tethered logging, blackbox.
 
-https://www.youtube.com/watch?v=FmPt-wcT5MM
 
-INAV: Programming Tab
-[DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
+[INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/59b60d89-ca4c-42d3-9f10-bac351f139d3)
