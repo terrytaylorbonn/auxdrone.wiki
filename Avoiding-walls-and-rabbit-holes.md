@@ -4,7 +4,7 @@ To get an idea of what I mean, click below to read about the history of ZiptieAI
 
 
 <details>
-  <summary><h2>A short history of ZiptieAI (WIP)<h2/></summary>
+  <summary><h2>A short history of ZiptieAI<h2/></summary>
 <br>
 
 This section describes why I built ZiptieAI (and later added FFFF). 
