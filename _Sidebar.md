@@ -3,10 +3,12 @@
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project web sites](Project-sites)
 - **[Getting into the air... ASAP](Getting-into-the-air-ASAP) 24.0522**
-  - [Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes)
+<!--
+   - [Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes)
   - [Platform 1: FPV (part 4a)](First-flight-fast-track)
   - [Platform 2: Pixhawk (part 4b)](Platform-2-Pixhawk) 
   - [Platform 3: Pixhawk + AI (part 5)](Platform-3-Pixhawk-AI)
+-->
 - [Wiki organization](Wiki-organization)
 
 **[Concepts](Concepts) 24.0514**
