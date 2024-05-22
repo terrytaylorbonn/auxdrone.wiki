@@ -19,4 +19,4 @@ The docs/diagram listed below basically show the 10 tech configurations (dont un
 - Flight 3
   - #10 Tuning (logging, mixer, programming (advanced))
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/31c888d3-a95a-4c59-905b-4ea6bbbb143a)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/59b60d89-ca4c-42d3-9f10-bac351f139d3)
