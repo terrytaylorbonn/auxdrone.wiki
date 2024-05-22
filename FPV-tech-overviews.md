@@ -16,7 +16,11 @@ The docs/diagram listed below basically show the 10 tech configurations (dont un
   - #7 Camera -> FC -> VTX -> Goggles
   - #8 Modes (advanced)
   - #9 Mission plan
-- Flight 3
-  - #10 Tuning (logging, mixer, programming (advanced))
+- Flight 3 (you dont need to do this)
+  - #10 Advanced 
+    - Tuning (Eztune, PID tuning, advanced tuning, motor mixer, logging, mixer), 
+    - Programming
+    - Adjustments, alignment tool, 
+    - LED strip, sensors, tethered logging, blackbox.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/59b60d89-ca4c-42d3-9f10-bac351f139d3)
