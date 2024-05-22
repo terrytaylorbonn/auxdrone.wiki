@@ -56,7 +56,7 @@ Tech overviews for each flight:
 
 [(p360) Flying INAV Missions on your Quad](https://www.youtube.com/watch?v=f-VKuvcnVgs&t=55s)
 
-
+[(p360 2ya) INAV 4.0 Multi-missions: How to create, upload and select multiple missions!](https://www.youtube.com/watch?v=J6UBai-OIYQ)
 
 #### versions inav
 
