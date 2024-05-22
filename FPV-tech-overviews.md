@@ -29,6 +29,11 @@ Tech overviews for each flight:
     - LED strip, sensors, tethered logging, blackbox.
 
 
-[INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/59b60d89-ca4c-42d3-9f10-bac351f139d3)
+
+
+
+[INAV: Programming Tab](https://www.youtube.com/watch?v=FmPt-wcT5MM) [DontEverGrowUp](https://www.youtube.com/@DontEverGrowUp)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4652ddd-0d13-4848-923e-372ef209f679)
+
