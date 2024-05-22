@@ -39,4 +39,13 @@ Tech overviews for each flight:
 
 [(p360) INAV 7 Quad Setup: full 'step by step' guide and flight demo of POS HOLD and GPS RTH!](https://www.youtube.com/watch?v=7Z8QPXio-i8&t=929s)
 
-[Painless360](https://www.youtube.com/@Painless360)
+[(p360) Flying INAV Missions on your Quad](https://www.youtube.com/watch?v=f-VKuvcnVgs&t=55s)
+
+
+[(p360 2yago) How to setup and fly INAV 3.0 Missions (including POI!)](https://www.youtube.com/watch?v=aL1M88YLpOg)
+
+[(fpv uni 4yago) INAV is a PLC now? You Too Can Program INAV](https://www.youtube.com/watch?v=kmRSIfI_h7M)
+
+**[(mr.d 10monthsago) (HITL) Setting up and flying Waypoint Missions in INAV](https://www.youtube.com/watch?v=5TFfkJmNmhY)
+
+
