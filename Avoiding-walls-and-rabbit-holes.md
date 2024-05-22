@@ -132,7 +132,7 @@ How I would have done things differently:
 - But I never found a good "quick start for drones), so the best bet is joinning a local drone club to get help.
 - Don't expect to make quick drone progress. 
 
-How I would have do things differently now:
+How I would do things differently now:
 - Follow the ZiptieAI directions (when they are finished)! 
 
 *You can contact me @ ziptieai@gmai.com.*
