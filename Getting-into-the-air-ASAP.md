@@ -12,12 +12,9 @@ An FPV drone is great. You can fly free style, do acrobatics, and record videos.
 
 #### Caution
 
-1. Always wear safety glass when near a copter with rotors and a battery.
-
-2. Be careful with batteries. Don't leave a charging battery unattended.
-
-3. You will run into this a few times while installing various drone dev SW. You might not want to use your online banking PC for drone dev.
-
+1. Always wear safety glass when near a copter with rotors and a battery.<br>
+2. Be careful with batteries. Don't leave a charging battery unattended.<br>
+3. You will run into this a few times while installing various drone dev SW. You might not want to use your online banking PC for drone dev.<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
 
