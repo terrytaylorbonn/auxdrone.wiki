@@ -10,12 +10,13 @@ REFER TO DIAGRAM BELOW.
   - #3 PC <> FC/ESC. STM, configurator, esc-configurator.
   - #4 FC <> ESC -> motors
   - #5 RC <> RX <> FC ([7a_technote_#5_tx12_inputs_mixes_outputs_.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)).
+  - #8 Modes (basic)
 - Flight 2
   - #6 GPS -> FC
   - #7 Camera -> FC -> VTX -> Goggles
-  - #8 Modes
-- Flight 3
+  - #8 Modes (advanced)
   - #9 Mission plan
+- Flight 3
   - #10 Tuning (logging, mixer, programming (advanced))
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1f953b2f-73a0-4f7b-a0c2-5385e1b39e28)
