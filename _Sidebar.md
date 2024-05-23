@@ -63,7 +63,7 @@
 - [4b.7 6c Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
 
 
-**[5 Integrate (ziptie in) AI](Part-5-Mission-platform-build)** 
+**[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
 - [5.1 STM32 tools](5.1-STM32-tools)  
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
   - [>>4.4 Firmware build](4.4-Firmware-build) 
