@@ -77,8 +77,8 @@
 - [6.2 Target lockon](6.2-Target-lockon)  
 
 **[7 Reference](Part-7-Reference)**
-- [7a Tech notes](7a-Tech-notes) 24.0521
-- [7b Config files](Part-7-Config-files) 24.0515
+- [7a Tech overviews](7a-Tech-notes)
+- [7b Config files](Part-7-Config-files)
 - [Incoming](Part-7-Incoming)
 
 <!--
