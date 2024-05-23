@@ -82,7 +82,7 @@ Wiki parts (reorg'd 24.0523):
 
 
 
-### Epic 3: Advanced (mission platforms, firmware/ROS dev, AI dev, FC HITL)
+### Epic 3: Advanced FW/SW dev (firmware/ROS dev, AI dev, FC HITL)
 
 
 - [Firmware/ROS dev](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-F-Firmware-ROS-dev)
