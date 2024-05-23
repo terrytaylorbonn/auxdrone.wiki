@@ -73,7 +73,7 @@ Wiki parts (reorg'd 24.0523):
 - [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
   - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I wrote these docs becuause I never foudn docs with a good understandable overview).<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/25ed5a01-f8c7-447d-be3d-cdf6aaeba3ea)
-  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). 
+  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). <br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/127e9885-7d34-4594-937c-c859c23132f5)  
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9e116d8-8dda-443e-abe7-718e06603462)
 
