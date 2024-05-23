@@ -57,7 +57,7 @@
 
 
 **4b-2 Platform 2b: Pixhawk6c/AP** 
-- probably just skip Ardupilot (to many problems with AP) 
+- for now skip Ardupilot (rabbitholes) 
 
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
 - (TODO) 
