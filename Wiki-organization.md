@@ -40,7 +40,7 @@ Wiki parts (reorg'd 24.0523):
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fbe23628-216a-4850-831c-38f3d264c2f4)
 
 
-[4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) (TODO)
+- [4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) (TODO)
 
     How to replace INAV with BF on platform 1
 
