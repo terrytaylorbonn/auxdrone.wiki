@@ -53,10 +53,12 @@
 
 
 **[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
-- x[4b.2 6c Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2b-Test-rig) TODO
+- [4b.1 Batteries](4.b1-Batteries)
+- [4b.2 x500 frame](4b.2-x500-frame) TODO
 - [4b.5 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
-- [4b.6 6c Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config) TODO
-- [4b.7 6c Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
+- [4b.6 6c (Video)/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config) TODO
+- **[4b.7 6c Flight test](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig)** TODO
+
 
 
 **4b-2 Platform 2b: Pixhawk6c/Ardupilot** (SKIP)
