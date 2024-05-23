@@ -42,8 +42,8 @@
 - [4a.7 GPS config](4.7-Video-GPS-config) 24.0518
 - [4a.8 FC modes (using GPS)](xxxxxxxxxxxxxxxxx)
 - **[4a.9 Flight 2 (outside)](4a.8-Flight-2)**
-- [4a.10 Video config](4.7-Video-GPS-config) 24.0518
-- [4a.11 Mission](4a.7-Flight-modes-and-missions) 24.0521
+- [4a.10 Mission](4a.7-Flight-modes-and-missions) 24.0521
+- [4a.11 Video config](4.7-Video-GPS-config) 24.0518
 - [4a.12 Tuning, etc](4.z-Tuning) 
 - **[4a.13 Flight 3 (outside)](4a.y-Flight-3)**
 
