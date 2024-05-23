@@ -61,6 +61,10 @@
 - [5.6 Stealth (wired)](5.6-Stealth) 
   - [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
 
+**[7 Reference](Part-7-Reference)**
+- [7a Tech overviews](7a-Tech-notes)
+- [7b Config files](Part-7-Config-files)
+
 ----------------------
 
 **[Firmware/ROS dev](Part-F-Firmware-ROS-dev)** 
@@ -69,7 +73,6 @@
   - [4.4 Firmware build](4.4-Firmware-build) 
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 - [5.4 ROS](5.4-ROS)
-
 
 
 **[2 Real AI HW](Part-2-Real-AI-HW)** 
@@ -85,15 +88,9 @@
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
 
-
-
-**[7 Reference](Part-7-Reference)**
-- [7a Tech overviews](7a-Tech-notes)
-- [7b Config files](Part-7-Config-files)
-- [5.1 STM32 tools](5.1-STM32-tools)  
+**[Etc](Etc)**
 - [Incoming](Part-7-Incoming)
-
-<!--
+- [5.1 STM32 tools](5.1-STM32-tools)  
 - [Project demos](Project-demos)
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
 - [Industry overview](Industry-overview) 
@@ -104,4 +101,5 @@
 - [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
 - [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
 - [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
+<!--
 -->
