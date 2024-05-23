@@ -1,4 +1,4 @@
-If you are new to the drone world, looking at the right column of this wiki is a bit intimidating (click "A short history of ZiptieAI" at the bottom of this page for an explanation of why I did things this way). As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
+If you are new to the drone world, looking at the right column of this wiki is a bit intimidating. As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
 
 To get into the air ASAP (within 3 weeks) 
 - 1 The main thing when you are getting started with drones is to avoid show-stoppers (hitting the wall or going down rabbit holes).
