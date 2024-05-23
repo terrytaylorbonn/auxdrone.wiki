@@ -44,7 +44,7 @@
 - [4a.10 Tuning, etc](4.z-Tuning) 
 - **[4a.11 Flight 3 (outside)](4a.y-Flight-3)**
 
-**4a-2 Platform 1b: SBeeF405/Betaflight** (TODO)
+**[4a-2 Platform 1b: SBeeF405/Betaflight](4a-2-Platform-1b-SBeeF405-Betaflight)** (TODO)
 - How to replace INAV with BF on platform 1
 
 
