@@ -87,9 +87,8 @@
 - [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
-
-**[Etc](Etc)**
-- [Incoming](Part-7-Incoming)
+**[Incoming](Part-7-Incoming)**
+<!--
 - [5.1 STM32 tools](5.1-STM32-tools)  
 - [Project demos](Project-demos)
 - [SonicModell Baby AR](SonicModell-Baby-AR) 
@@ -101,5 +100,5 @@
 - [Partial sim no Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-no-Gaz)
 - [Partial sim with Gaz](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-Gaz)
 - [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
-<!--
+
 -->
