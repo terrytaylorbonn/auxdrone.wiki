@@ -3,6 +3,8 @@ Wiki parts (reorg'd 24.0523):
 
 <!-- *Note: The organization of this wiki reflects what I understood from reading various material. You read concepts, then (1) simulate, then for each part buying whatever parts you need ("shopping list"). Part 2 use AI HW (because AI is hard and putting a copter into the air is easy, so the experts led me to believe), thne (3) HITL, then platforms FPV (Sbee) and Pixhawk 6c. Then part 5 integrate AI, then build real mission platforms (long-term goal).  Its still a good overall wiki structure. But its probably best to skip the simulation until later (its more difficult often than necessary, and the value a beginner gets from it is quite limited).* -->
 
+### Epic 1: ZiptieAI drone concepts and simulation
+
 - [Concepts](Concepts).    
 
 
@@ -14,19 +16,10 @@ Wiki parts (reorg'd 24.0523):
 
 <!--Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. -->
 
+### Epic 2: Building/flying 3 basic ZiptieAI platforms
 
 
 - [Shopping list](Shopping-list). Describes how to buy the required components.
-
-- [2 Real AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part 1, but with (below right) a real companion computer and camera. 
-
-   
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
-
-- [3 Real FC (HITL)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as part 2, but with (below right in red) a real FC (Pixhawk 6c) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are simulated). 
-
-   
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
 - [4a Basic platform / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
@@ -47,12 +40,27 @@ Wiki parts (reorg'd 24.0523):
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/36cf95c8-b6c2-4de5-a753-cc03bb56008b)
 
+### Epic 3: Advanced (mission platforms, firmware/ROS dev, AI dev, FC HITL)
+
+
 
 - [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
 
    (future) Describe how to build specific types of intelligent drones for various missions.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
+
+- [2 Real AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part 1, but with (below right) a real companion computer and camera. 
+
+   
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
+
+- [3 Real FC (HITL)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as part 2, but with (below right in red) a real FC (Pixhawk 6c) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are simulated). 
+
+   
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
+
+
 
 
 
