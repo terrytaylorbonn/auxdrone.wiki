@@ -42,14 +42,16 @@ Wiki parts (reorg'd 24.0523):
 
 - [4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) (TODO)
 
-    How to replace INAV with BF on platform 1
+   How to replace INAV with BF on platform 1
 
 - [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
 
-- 4b-2 Platform 2b: Pixhawk6c/Ardupilot (SKIP)]. I wasted a lot of time on AP rabbit holes and oudated docs. I want to try to do the AI stuff with PX4.
+- 4b-2 Platform 2b: Pixhawk6c/Ardupilot (SKIP)]. 
+
+   I wasted a lot of time on AP rabbit holes and oudated docs. I want to try to do the AI stuff with PX4.
 
 
 
