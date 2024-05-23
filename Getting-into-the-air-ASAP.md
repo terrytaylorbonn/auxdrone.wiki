@@ -5,7 +5,7 @@ If you are new to the drone world, looking at the right column of this wiki is a
 Build platform 1: 
 - 1 The main thing when you are getting started with drones is to avoid show-stoppers (hitting the wall or going down rabbit holes).
 To get an idea of what I mean, click at the bottom of this page on "A short history of ZiptieAI".
-- 2 To get a FPV copter in the air within 3 weeks follow the directions in [part 4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
+- 2 To get a FPV copter in the air within 3 weeks follow the directions in [part "4a Platform 1: SBeeF405/INAV"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
 An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development.
 
@@ -15,7 +15,7 @@ You need to first build a Pixhawk FC platform 2:
 - 3 Build a copter with a Pixhawk FC which has the extra functionality to support a companion computer (CC) and more advanced flight modes. Complete directions are (WIP) in [part 4b platform 2 (Pixhawk6c/PX4)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). You will need about a month to get the Pixhawk copter into the air.
 
 Then you need to modify that platform by adding AI components (HW, SW). To build the AI platform 3:
-- 4 Follow directions in (WIP) [part 5 Platform 3: Pixhawk6c/PX4 with AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
+- 4 Follow directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
 
 #### Caution
 
