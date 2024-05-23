@@ -13,7 +13,7 @@
 - [Mission platforms](Mission-platforms)
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
-- [Development process (idealistic)](Development-process)
+- [Development process (out of date)](Development-process)
 
 **[1 Total simulation ](Part-1-Total-simulation)**
 - [1.1 Sim AP Core (SITL, Gaz, ROS)](1.1-Sim-AP-core)
