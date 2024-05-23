@@ -52,6 +52,11 @@
 
 
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
+
+
+
+**[Firmware/ROS dev](Part-F-Firmware-ROS-dev)** 
+
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
   - [4.4 Firmware build](4.4-Firmware-build) 
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
