@@ -33,17 +33,19 @@
 
 **[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (reorg 24.0520)
 - [FPV technical overviews](FPV-tech-overviews)
-- [4.1 Batteries](4.1-Batteries)
-- [4a.2 Test frame](4.2-Test-rig) 
-- [4.3 RC config (Tx<>Rx)](4.3-Peripherals-config) 24.0515
-- [4a.4 SpeedyBee F405v3 INAV config](4.5a-SpeedyBee-F405v3-config) 24.0514
-- **[4a.5 Flight 1 (outside)](4a.5-Flight-1)** 24.0520
-- [4a.6 Video/GPS config](4.7-Video-GPS-config) 24.0518
-- [4a.7 Flight modes / INAV mission](4a.7-Flight-modes-and-missions) 24.0521
-- **[4a.8 Flight 2 (outside)](4a.8-Flight-2)**
-- [4a.9 Carbon fiber frame](4.6-Flight-rig) 
-- [4a.10 Tuning, etc](4.z-Tuning) 
-- **[4a.11 Flight 3 (outside)](4a.y-Flight-3)**
+- [4a.1 (2) Test frame](4.2-Test-rig) 
+- [4a.2 (1) Batteries](4.1-Batteries)
+- [4a.3 (4) SpeedyBee F405v3 INAV config](4.5a-SpeedyBee-F405v3-config) 24.0514
+- [4a.4 (3) RC config (Tx<>Rx<>FC)](4.3-Peripherals-config) 24.0515
+- **[4a.5 Flight 1 (inside/outside)](4a.5-Flight-1)** 24.0520
+- [4a.6 Carbon fiber frame (if needed)](4.6-Flight-rig) 
+- [4a.7 GPS config](4.7-Video-GPS-config) 24.0518
+- [4a.8 FC modes (using GPS)](xxxxxxxxxxxxxxxxx)
+- **[4a.9 Flight 2 (outside)](4a.8-Flight-2)**
+- [4a.10 Video config](4.7-Video-GPS-config) 24.0518
+- [4a.11 Mission](4a.7-Flight-modes-and-missions) 24.0521
+- [4a.12 Tuning, etc](4.z-Tuning) 
+- **[4a.13 Flight 3 (outside)](4a.y-Flight-3)**
 
 **[4a-2 Platform 1b: SBeeF405/Betaflight](4a-2-Platform-1b-SBeeF405-Betaflight)** (TODO)
 - How to replace INAV with BF on platform 1
