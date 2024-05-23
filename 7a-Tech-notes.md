@@ -7,4 +7,4 @@ List of tech notes:
 
 (main diagram for 7a_tech_overview_#5_RC-RX-FC_.docx)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0edaab28-e942-437f-b7de-db00bed73916)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a87a549f-7c8a-46ef-995d-86b8e9458aac)
