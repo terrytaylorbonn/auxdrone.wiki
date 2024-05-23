@@ -46,7 +46,7 @@
 - [4a.11 Video config](4.7-Video-GPS-config) 24.0518
 - [4a.12 Tuning, etc](4.z-Tuning) 
 - **[4a.13 Flight 3 (HITL?/outside)](4a.y-Flight-3)**
-<!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission -->
+<!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission .. MAKE SURE RTH WORKS!! -->
 
 **[4a-2 Platform 1b: SBeeF405/Betaflight](4a-2-Platform-1b-SBeeF405-Betaflight)** (TODO)
 - How to replace INAV with BF on platform 1
