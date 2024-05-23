@@ -91,7 +91,7 @@ HITL was interesting. But enough of this sim nonsense. I need to get something f
     - The experts told me to read some crap docs that only confused me more.
     - The tools (like the ridiculous Mission Planner) were a hodgepodge of functionality and confusion.
 
-### 7 I was misled (I got suckered)
+### 7 Started to feel like I was suckered
 
 I saw 2 videos in April 2024 that made a big impression on me.
 - An top Ardupilot expert noticed at some drone port that some people were having a "terrible time" getting their drone to fly. He talked them, understood the problem, and went home and programmed a fix. He then posted the (very high quality) step-by-step video in Youtube. I was able to replicate 100% what he did. The problem? He never posted anything in the docs (that I could find) about the existence of the video or about the steps involved. That's when I realized that Ardupilot's supposed open source availability to all users was a scam. In reality its like an old boys club, where only the insiders have the really critical info.
