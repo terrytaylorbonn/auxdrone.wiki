@@ -42,7 +42,7 @@ Wiki parts (reorg'd 24.0523):
 
 - [4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) (TODO)
 
-   How to replace INAV with BF on platform 1
+   How to backup platform 1 INAV then replace Betaflight with minimal disruption/effort.
 
 - [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
 
