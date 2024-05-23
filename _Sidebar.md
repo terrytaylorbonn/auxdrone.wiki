@@ -46,7 +46,6 @@
 
 **4a-2 Platform 1b: SBeeF405/Betaflight** (TODO)
 - How to replace INAV with BF on platform 1
-- (TODO) 
 
 
 **[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
@@ -56,8 +55,7 @@
 - [4b.7 6c Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
 
 
-**4b-2 Platform 2b: Pixhawk6c/AP** 
-- for now skip Ardupilot (rabbitholes) 
+**4b-2 Platform 2b: Pixhawk6c/AP** (SKIP)
 
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
 - (TODO) 
