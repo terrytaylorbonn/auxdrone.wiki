@@ -44,6 +44,9 @@
 - [4a.10 Tuning, etc](4.z-Tuning) 
 - **[4a.11 Flight 3 (outside)](4a.y-Flight-3)**
 
+**4a-2 Platform 1b: SBeeF405/Betaflight** (TODO)
+- How to replace INAV with BF on platform 1
+- (TODO) 
 
 
 **[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
@@ -54,6 +57,7 @@
 
 
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
+- (TODO) 
 
 **[6 (AI) Mission platforms](Part-6-Mission-platforms)** 24.0508
 - [6.1 Mine clearance](6.1-Mine-clearance)  
