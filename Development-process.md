@@ -1,3 +1,9 @@
+24.0523 out of date.
+But I will leave it like this for a while. 
+Shows how I originally planned to do things (based on what I read).
+See [Wiki organization](https://github.com/terrytaylorbonn/auxdrone/wiki/Wiki-organization) for a more accurate uptodate explanation.
+
+-------------------------------------------------
 
 This project defines 6 development stages:
 
