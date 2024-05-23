@@ -28,18 +28,6 @@
 
 **[Shopping list](Shopping-list)** 
 
-**[2 Real AI HW](Part-2-Real-AI-HW)** 
-- [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
-- [2.2 AI PI4](2.2-AI-PI4) 
-- [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
-- [2.4 AI STM](2.4-AI-STM) 24.0430
-- [2.5 AI study](2.5-AI-study) 
-
-**[3 Real FC HITL](Part-3-Real-FC-HITL)**
-- [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
-- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
-- [3.3 HITL Matlab](3.3-HITL-Matlab)
-
 **[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (reorg 24.0520)
 - [FPV technical overviews](FPV-tech-overviews)
 - [4.1 Batteries](4.1-Batteries)
@@ -71,6 +59,20 @@
 - [5.4 ROS](5.4-ROS)
 - [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
 - [5.6 Stealth (wired)](5.6-Stealth) 
+
+
+**[2 Real AI HW](Part-2-Real-AI-HW)** 
+- [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
+- [2.2 AI PI4](2.2-AI-PI4) 
+- [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
+- [2.4 AI STM](2.4-AI-STM) 24.0430
+- [2.5 AI study](2.5-AI-study) 
+
+**[3 Real FC HITL](Part-3-Real-FC-HITL)**
+- [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
+- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
+- [3.3 HITL Matlab](3.3-HITL-Matlab)
+
 
 **[6 Mission platforms](Part-6-Mission-platforms)** 24.0508
 - [6.1 Mine clearance](6.1-Mine-clearance)  
