@@ -53,7 +53,13 @@
 
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
 
+**[6 (AI) Mission platforms](Part-6-Mission-platforms)** 24.0508
+- [6.1 Mine clearance](6.1-Mine-clearance)  
+- [6.2 Target lockon](6.2-Target-lockon)  
+- [5.6 Stealth (wired)](5.6-Stealth) 
+  - [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
 
+=================================
 
 **[Firmware/ROS dev](Part-F-Firmware-ROS-dev)** 
 
@@ -76,12 +82,6 @@
 - [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
-
-**[6 (AI) Mission platforms](Part-6-Mission-platforms)** 24.0508
-- [6.1 Mine clearance](6.1-Mine-clearance)  
-- [6.2 Target lockon](6.2-Target-lockon)  
-- [5.6 Stealth (wired)](5.6-Stealth) 
-  - [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
 
 
 
