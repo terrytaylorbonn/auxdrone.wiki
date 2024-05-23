@@ -2,7 +2,7 @@
 
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project web sites](Project-sites)
-- **[Getting into the air... ASAP](Getting-into-the-air-ASAP) 24.0522**
+- **[Getting into the air... ASAP](Getting-into-the-air-ASAP)**
 - [Wiki organization](Wiki-organization)
 <!--    - [Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes)
   - [Platform 1: FPV (part 4a)](First-flight-fast-track)
