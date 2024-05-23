@@ -5,7 +5,9 @@ To get into the air ASAP (within 3 weeks) build platform 1:
 To get an idea of what I mean, click at the bottom of this page on "A short history of ZiptieAI".
 - 2 To get a FPV copter in the air within 3 weeks follow the directions in [part 4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
-An FPV drone is great. You can fly free style, do acrobatics, and record videos. But to do AI, you need to build platform 2:
+An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development.
+
+But to do AI, you need to build platform 2:
 - 3 Build a copter with a Pixhawk FC which has the extra functionality to support a companion computer (CC) and more advanced flight modes. Complete directions are (WIP) in [part 4b platform 2 (Pixhawk6c/PX4)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). You will need about a month to get the Pixhawk copter into the air.
 
 Finally you need to add the AI components (HW, SW). To build the AI platform 3:
