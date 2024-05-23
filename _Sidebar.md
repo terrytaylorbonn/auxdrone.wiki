@@ -55,8 +55,8 @@
 - [4b.7 6c Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig) TODO
 
 
-**4b-2 Platform 2b: Pixhawk6c/AP** (SKIP)
-- Ardupilot is too chaotic, complicated, outdated docs
+**4b-2 Platform 2b: Pixhawk6c/Ardupilot** (SKIP)
+- AP = Rabbit holes and outdated docs
 
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
 - (TODO) 
