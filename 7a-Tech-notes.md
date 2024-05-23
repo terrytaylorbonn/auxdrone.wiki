@@ -6,4 +6,4 @@ Explain the chaos of the design, and ask why not I could never find an explanati
 [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) 
 
 List of tech notes:
-- 7a_technote_#1_tx12_inputs_mixes_outputs_v01_24.0521.docx
+- 7a_tech_overview_#5_RC-RX-FC_main_diagram_.docx
