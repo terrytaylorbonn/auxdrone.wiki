@@ -3,6 +3,11 @@ Wiki parts (reorg'd 24.0523):
 
 <!-- *Note: The organization of this wiki reflects what I understood from reading various material. You read concepts, then (1) simulate, then for each part buying whatever parts you need ("shopping list"). Part 2 use AI HW (because AI is hard and putting a copter into the air is easy, so the experts led me to believe), thne (3) HITL, then platforms FPV (Sbee) and Pixhawk 6c. Then part 5 integrate AI, then build real mission platforms (long-term goal).  Its still a good overall wiki structure. But its probably best to skip the simulation until later (its more difficult often than necessary, and the value a beginner gets from it is quite limited).* -->
 
+
+<!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
+
+
+
 ### Epic 1: Concepts and simulation
 
 - [Concepts](Concepts).    
@@ -15,6 +20,12 @@ Wiki parts (reorg'd 24.0523):
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
 
 <!--Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. -->
+
+
+
+<!-- 222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
+
+
 
 ### Epic 2: Building/flying the 3 basic platforms
 
@@ -40,15 +51,27 @@ Wiki parts (reorg'd 24.0523):
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/36cf95c8-b6c2-4de5-a753-cc03bb56008b)
 
-### Epic 3: Advanced (mission platforms, firmware/ROS dev, AI dev, FC HITL)
-
-
 
 - [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
 
    (future) Describe how to build specific types of intelligent drones for various missions.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
+
+
+- [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
+  - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I wrote these docs becuause I never foudn docs with a good understandable overview). 
+  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/127e9885-7d34-4594-937c-c859c23132f5)
+
+
+<!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
+
+
+
+### Epic 3: Advanced (mission platforms, firmware/ROS dev, AI dev, FC HITL)
+
+
 
 - [2 Real AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part 1, but with (below right) a real companion computer and camera. 
 
@@ -61,11 +84,4 @@ Wiki parts (reorg'd 24.0523):
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
-
-
-
-- [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
-  - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I wrote these docs becuause I never foudn docs with a good understandable overview). 
-  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/127e9885-7d34-4594-937c-c859c23132f5)
-   - [Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)). Incoming topics to add.
+- [Incoming](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Incoming) ([Gdrive](https://drive.google.com/drive/folders/1ODDVUcJYQ3be0xZL5ndHu6XoU0W5KvGq)). Incoming topics to add.
