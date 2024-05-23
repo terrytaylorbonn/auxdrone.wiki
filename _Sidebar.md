@@ -26,6 +26,8 @@
 - [1.7 Sim PX4 Matlab UAV toolbox](1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
 - [1.8 Sim PX4 Matlab AI sim](1.8-Sim-Matlab-AI) 24.0225
 
+----------------------
+
 **[Shopping list](Shopping-list)** 
 
 **[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (reorg 24.0520)
