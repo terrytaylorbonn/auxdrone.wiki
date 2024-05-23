@@ -152,7 +152,7 @@ The quadcopter world is chaotic. Building your first quad with no assistance is 
 
 How I would have done things differently:
 - Get something into the air ASAP (do the AI later).
-- But I never found a good "quick start for drones), so the best bet is joinning a local drone club to get help.
+- But I never found a good "quick start for drones), so the best bet is joining a local drone club to get help.
 - Don't expect to make quick drone progress. 
 
 How I would do things differently now:
