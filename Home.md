@@ -7,7 +7,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 *Note: Git wiki is a great tool. Its "simple" and fast. But its not easy to change page names (such as "Home" for this page). So you may notice a page name in the right TOC that does not match the actual page name. Fixing such little mistakes takes a non-trivial amount of effort in Git wiki. I will fix such problems eventually (after things stabilize).*
 
-<br><br><br><br>
+<br><br>-------------------------------------------------------<br><br>
 
 #### Latest progress
 
