@@ -59,7 +59,7 @@
 - [5.6 Stealth (wired)](5.6-Stealth) 
   - [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
 
-=================================
+----------------------
 
 **[Firmware/ROS dev](Part-F-Firmware-ROS-dev)** 
 
