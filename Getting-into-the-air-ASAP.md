@@ -6,7 +6,7 @@ To get an idea of what I mean, click at the bottom of this page on "A short hist
 - 2 To get a FPV copter in the air within 3 weeks follow the directions in [part 4a Basic platform build / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
 An FPV drone is great. You can fly free style, do acrobatics, and record videos. But sometimes you want to do more (like AI). That when you might consider 
-- 3 Building a copter with a Pixhawk FC which has the extra functionality to support a companion computer (CC) and more advanced flight modes. To do this you build in [part 4b platform 2 (Pixhawk6c/PX4)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). You will need about a month to get the Pixhawk copter into the air.
+- 3 Building a copter with a Pixhawk FC which has the extra functionality to support a companion computer (CC) and more advanced flight modes. Complete direction are (WIP) in [part 4b platform 2 (Pixhawk6c/PX4)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). You will need about a month to get the Pixhawk copter into the air.
 - 4 Then based on platform 2, you build in [part 5 platform 3 with AI (5 Integrate (ziptie in) AI)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
 
 #### Caution
