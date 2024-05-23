@@ -58,8 +58,7 @@
 **[6 (AI) Mission platforms](Part-6-Mission-platforms)** 24.0508
 - [6.1 Mine clearance](6.1-Mine-clearance)  
 - [6.2 Target lockon](6.2-Target-lockon)  
-- [5.6 Stealth (wired)](5.6-Stealth) 
-  - [5.5 TxRx dev](5.5-TxRx-dev) **24.0512**
+
 
 **[7 Reference](Part-7-Reference)**
 - [7a Tech overviews](7a-Tech-notes)
@@ -73,6 +72,8 @@
   - [4.4 Firmware build](4.4-Firmware-build) 
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 - [5.4 ROS](5.4-ROS)
+- [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
+- [5.6 Stealth (wired)](5.6-Stealth) 
 
 
 **[2 Real AI HW](Part-2-Real-AI-HW)** 
