@@ -15,7 +15,7 @@ You need to first build a Pixhawk FC platform 2:
 - 3 Build a copter with a Pixhawk FC which has the extra functionality to support a companion computer (CC) and more advanced flight modes. Complete directions are (WIP) in [part 4b platform 2 (Pixhawk6c/PX4)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). You will need about a month to get the Pixhawk copter into the air.
 
 Then you need to modify that platform by adding AI components (HW, SW). To build the AI platform 3:
-- 4 Follow directions in (WIP) [part 5 platform 3 with AI (5 Integrate (ziptie in) AI)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
+- 4 Follow directions in (WIP) [part 5 Platform 3: Pixhawk6c/PX4 with AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
 
 #### Caution
 
