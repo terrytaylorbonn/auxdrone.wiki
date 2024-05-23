@@ -14,6 +14,11 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 #### Latest progress
 
+24.0523 Copter modifications for flight 3. See if this makes things more stable. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/50442570-4e7e-4ac6-9109-a5733fd676b1)
+
+
 24.0523 Reorg'd the Wiki structure yet again. See right pane.
 
 24.0521 Added my first tech overview (*[7a Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)*). These tech overviews will explain tech concepts behind major copter subsystems that the experts never explain (or problems/issues they conveniently ignore when telling you how easy things are).
