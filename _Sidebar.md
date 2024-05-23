@@ -31,7 +31,7 @@
 
 **[Shopping list](Shopping-list)** 
 
-**[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (reorg 24.0520)
+**[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (reorg 24.0523)
 - [FPV technical overviews](FPV-tech-overviews)
 - [4a.1 (2) Test frame](4.2-Test-rig) 
 - [4a.2 (1) Batteries](4.1-Batteries)
