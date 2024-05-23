@@ -76,14 +76,14 @@
 - [5.6 Stealth (wired)](5.6-Stealth) 
 
 
-**[2 Real AI HW](Part-2-AI-HW)** 
+**[2 AI HW](Part-2-Real-AI-HW)** 
 - [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
 - [2.2 AI PI4](2.2-AI-PI4) 
 - [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
 - [2.4 AI STM](2.4-AI-STM) 24.0430
 - [2.5 AI study](2.5-AI-study) 
 
-**[3 Real FC HITL](Part-3-HITL)**
+**[3 FC HITL](Part-3-Real-FC-HITL)**
 - [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
 - [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
