@@ -1,6 +1,36 @@
-(reorganized 24.0520)
+(reorganized 24.0520,0523)
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
+
+- [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
+- Flight 1
+  - [4a.1 (2) Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
+  - [4a.2 (1) Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
+  - [4a.3 (4) SpeedyBee F405v3 INAV config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config) 24.0514
+  - [4a.4 (3) RC config (Tx<>Rx<>FC)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) 24.0515
+  - [4a.5 Flight 1 (inside/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1) 24.0520
+- Flight 2
+  - [4a.6 Carbon fiber frame (if needed)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig)
+  - [4a.7 GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config) 24.0518
+  - [4a.8 FC modes (using GPS)](https://github.com/terrytaylorbonn/auxdrone/wiki/xxxxxxxxxxxxxxxxx)
+  - [4a.9 Flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2)
+- Flight 3
+  - [4a.10 Mission](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.7-Flight-modes-and-missions) 24.0521
+  - [4a.11 Video config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config) 24.0518
+  - [4a.12 Tuning, etc](https://github.com/terrytaylorbonn/auxdrone/wiki/4.z-Tuning)
+  - [4a.13 Flight 3 (HITL?/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.y-Flight-3)
+
+
+
+
+
+
+
+
+
+
+
+
 
 - Flight 1
   - [4a.1 Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
