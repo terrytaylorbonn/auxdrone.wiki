@@ -41,6 +41,8 @@ This is the ZiptieAI wiki. For a quick intro read:
 - *24.0505 Ran my first px4 mod. Tested on Pixhawk 6c. See [5.2 FC FW dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2-FC-firmware-dev).*
 - *24.05 Built PX4 (firmware). Tested on Pixhawk 6c. See [4b.4 PB4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.4-Firmware-build-6c)*.
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5b9e4f1b-162b-420c-9389-2e73ede69d62)
+
 
 24.04-05 Built and kitchen flight tested my 2 test platforms:
 - *24.0507 Installed INAV on SpeedyBee F405 and completed "kitchen table flight test". See [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config).*
