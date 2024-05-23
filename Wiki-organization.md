@@ -88,6 +88,8 @@ Wiki parts (reorg'd 24.0523):
 - [Firmware/ROS dev](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-F-Firmware-ROS-dev)
 This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df3ef003-ecc7-40e3-a276-0d3b751b17fb)
+
 
 
 - [2 AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part 1, but with (below right) a real companion computer and camera. 
