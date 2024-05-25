@@ -29,13 +29,7 @@ This wiki is divided into 3 "epics" and parts (reorg'd 24.0523):
 
 ### Epic 2: Building/flying the 4 basic platforms
 
-(4 platforms = 
-- 4a Basic platform / SBee F405
-- 4a-2 Platform 1b: SBeeF405/Betaflight (TODO)
-- 4b Platform 2: Pixhawk6c/PX4 (Gdrive).
-- SKIP xxx 4b-2 Platform 2b: Pixhawk6c/Ardupilot (too many problems.. maybe figure out later)
-- 5 Platform 3: Pixhawk6c/PX4 with AI
-)<br>
+4 platforms = 4a Basic platform / SBee F405, 4a-2 Platform 1b: SBeeF405/Betaflight, 4b Platform 2: Pixhawk6c/PX4 (Gdrive), 5 Platform 3: Pixhawk6c/PX4 with AI (SKIP 4b-2 Platform 2b: Pixhawk6c/Ardupilot (too many problems.. maybe figure out later)).
 
 
 - [Shopping list](Shopping-list). Describes how to buy the required components (for each part of this epic).
