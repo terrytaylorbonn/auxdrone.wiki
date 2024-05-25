@@ -35,7 +35,7 @@ This wiki is divided into 3 "epics" and parts (reorg'd 24.0523):
 - 4b Platform 2: Pixhawk6c/PX4 (Gdrive).
 - SKIP xxx 4b-2 Platform 2b: Pixhawk6c/Ardupilot (too many problems.. maybe figure out later)
 - 5 Platform 3: Pixhawk6c/PX4 with AI
-)
+)<br>
 
 
 - [Shopping list](Shopping-list). Describes how to buy the required components (for each part of this epic).
