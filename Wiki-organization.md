@@ -30,7 +30,7 @@ This wiki is divided into 3 "epics" and parts (reorg'd 24.0523):
 ### Epic 2: Building/flying the 3 basic platforms
 
 
-- [Shopping list](Shopping-list). Describes how to buy the required components.
+- [Shopping list](Shopping-list). Describes how to buy the required components (for each part of this epic).
 
 
 - [4a Basic platform / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
