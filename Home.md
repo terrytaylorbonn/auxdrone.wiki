@@ -14,6 +14,9 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 #### Latest progress
 
+
+24.0524 First fairly useful version of the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) posted.
+
 24.0523 Copter modifications for flight 3. See if this makes things more stable. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/50442570-4e7e-4ac6-9109-a5733fd676b1)
