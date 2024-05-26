@@ -20,7 +20,7 @@ Organization (see the right sidebar):
   - (SKIP) [4b-2 Platform 2b: Pixhawk6c/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-2-Platform-2b-Pixhawk6c-Ardupilot). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
   - [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Provides some very useful files that you rarely find in any Youtube series tutorials:
     - Tech overviews: My understanding of core drone tech. 
-    - Config files: Most of the configuration of the drone (and a few other components) are totallly define by these config files (that are rarely attached to Youtube expert demos).
+    - Config files: Most of the config of the drone (and a few other components) are totally define by these config files (that are rarely attached to Youtube expert demos).
 - **EPIC 2 -- Adding AI to your drone**: 
   - [5 Platform 3: Pixhawk6c/PX4 with AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)
   - [6 (AI) Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms). Creating specific mission platforms.
