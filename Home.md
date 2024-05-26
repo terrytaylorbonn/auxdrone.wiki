@@ -30,6 +30,8 @@ This is one of the reasons I created ZiptieAI (a work-in-progress (WIP)). The go
 
 *Note: Git wiki is a great tool. Its "simple" and fast. But its not easy to change page names (such as "Home" for this page). So you may notice a page name in the right TOC that does not match the actual page name. Fixing such little mistakes takes a non-trivial amount of effort in Git wiki. I will fix such problems eventually (after things stabilize).*
 
+Moved to a [carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig). Lets see if that helps for [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
+
 24.0524 First fairly useful version of the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) posted.
 
 24.0523 Copter modifications for flight 3. See if this makes things more stable. 
