@@ -16,7 +16,7 @@ This is one of the [discussion group threads I tried](https://discuss.ardupilot.
 
 2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all worked (see [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)). I could not believe that I could not find this info anywhere. Basic concepts were never clearly explained. 
 
-This is one of the reasons I created ZiptieAI (a work-in-progress (WIP)). The goal is helping myself (and others) to avoid the rabbit holes and spend more time creating interesting AI drone platforms.
+This is one of the reasons I created ZiptieAI (a work-in-progress (WIP)). The goal is helping myself (and others) to avoid the rabbit holes and spend more time creating AI drone platforms.
 
 
 <!-- 
