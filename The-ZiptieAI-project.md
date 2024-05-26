@@ -4,7 +4,7 @@ ZiptieAi provides (WIP, work in progress) detailed step-by-step hands-on instruc
 
 How ZiptieAI got started:
 - I wanted to learn how to build intelligent drones.
-- I never found a complete all-encompassing overview of how drones work or how to get started (I was really surprised by this). So I scoured the internet, tried at lot of demos, and started keeping documenting what worked. 
+- I never found a complete all-encompassing overview of how drones work or how to get started (I was really surprised by this). So I scoured the internet, tried at lot of demos, and documented what worked. 
 - The docs kept getting more numerous and bigger. So I created this wiki and Gdrive.
 
 Organization (see the right sidebar):
