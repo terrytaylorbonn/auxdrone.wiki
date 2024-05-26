@@ -37,7 +37,7 @@
 - [4a.2 (1) Batteries](4.1-Batteries)
 - [4a.3 (4) SBee F405/INAV config](4.5a-SpeedyBee-F405v3-config) 24.0514
 - [4a.4 (3) RC config (Tx<>Rx<>FC)](4.3-Peripherals-config) 24.0515
-- **[4a.5 Flight 1a (inside)](4a.5-Flight-1)** 
+- **[4a.5 Flight 1a (inside)](4a.5-Flight-1a)** 
 - **[4a.5 Flight 1b (crash/bush)](4a.5-Flight-1)**
 - **[4a.5 Flight 1c (crash/tree)](4a.5-Flight-1c)** 24.0523
 - [4a.6 Carbon fiber frame (if needed)](4.6-Flight-rig) 
