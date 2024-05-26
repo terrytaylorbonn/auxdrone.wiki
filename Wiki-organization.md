@@ -7,9 +7,6 @@ This wiki is divided into 3 "epics" and parts (reorg'd 24.0523):
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
 
-
-### Epic 1: Concepts and simulation
-
 - [Concepts](Concepts).    
 
 
