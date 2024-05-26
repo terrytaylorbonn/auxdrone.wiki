@@ -30,7 +30,7 @@ The remaining parts are organized into 3 "epics":
 
 
 
-### Epic 2: Building/flying the 4 basic platforms
+### Epic 1: Building/flying the 4 basic platforms
 
 4 platforms = 4a Basic platform / SBee F405, 4a-2 Platform 1b: SBeeF405/Betaflight, 4b Platform 2: Pixhawk6c/PX4 (Gdrive), 5 Platform 3: Pixhawk6c/PX4 with AI (SKIP 4b-2 Platform 2b: Pixhawk6c/Ardupilot (too many problems.. maybe figure out later)).
 
@@ -38,7 +38,7 @@ The remaining parts are organized into 3 "epics":
 - [Shopping list](Shopping-list). Describes how to buy the required components (for each part of this epic).
 
 
-- [4a Basic platform / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
+- [4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
 
    The entire build process from charging batteries to outdoor flight testing. 
 
@@ -49,14 +49,30 @@ The remaining parts are organized into 3 "epics":
 
    How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
 
-- [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). 
+- [4a-3 Platform 1c: SBeeF405/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot). (Installed this in early May, but could not get motors to turn).
+
+- [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). How to replace INAV with BF on platform 1.
 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
 
-- 4b-2 Platform 2b: Pixhawk6c/Ardupilot (SKIP)]. 
 
-   I wasted a lot of time on AP rabbit holes and oudated docs. I want to try to do the AI stuff with PX4.
+
+- [4b-2 Platform 2b: Pixhawk6c/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-2-Platform-2b-Pixhawk6c-Ardupilot) (SKIP). I wasted a lot of time on AP rabbit holes and oudated docs. I want to try to do the AI stuff with PX4.
+
+
+
+- [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
+  - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I wrote these docs becuause I never foudn docs with a good understandable overview).<br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/25ed5a01-f8c7-447d-be3d-cdf6aaeba3ea)
+  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). <br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/59420250-65ec-4e16-a52b-af03b54e56e1)  
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9e116d8-8dda-443e-abe7-718e06603462)
+
+
+<!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
+
+### Epic 2: Drone + AI
 
 
 
@@ -75,19 +91,10 @@ The remaining parts are organized into 3 "epics":
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
 
-- [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
-  - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I wrote these docs becuause I never foudn docs with a good understandable overview).<br>
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/25ed5a01-f8c7-447d-be3d-cdf6aaeba3ea)
-  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). <br>
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/59420250-65ec-4e16-a52b-af03b54e56e1)  
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9e116d8-8dda-443e-abe7-718e06603462)
-
-
-<!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
-
-
 
 ### Epic 3: Advanced FW/SW dev (firmware/ROS dev, AI dev, FC HITL)
+
+
 
 
 - [Firmware/ROS dev](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-F-Firmware-ROS-dev)
