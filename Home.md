@@ -6,7 +6,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 #### Why ZiptieAI?
 
-In May 2024, I watched one of the most inspiring Youtube drone videos I have ever seen: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experiences trying to configure OpenTX (the OS for the stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. 
+In May 2024, I watched one of the most inspiring Youtube drone videos I have ever seen: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experiences trying to configure OpenTX (the OS for the stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. 
 
 "Honest". Spend enough time watching Youtube vidoes from the experts who get the latest free stuff from the drone manufacturers for free, and you'll start to understand what I mean. 
 
