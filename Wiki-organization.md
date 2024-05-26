@@ -21,7 +21,7 @@ This wiki starts with 2 intro parts (I call these "parts", not "chapters", becau
 
 <!-- 222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
-The rest of the wiki is divided into 3 "epics":
+And I further organized the remaining parts of this wiki into 3 "epics":
 
 
 
