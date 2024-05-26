@@ -2,7 +2,7 @@
 
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project web sites](Project-sites)
-- [Wiki organization](Wiki-organization) 24.0523
+- [Wiki organization](Wiki-organization)
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)** 24.0523
 
