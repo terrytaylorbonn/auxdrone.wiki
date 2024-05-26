@@ -6,7 +6,7 @@ This is the ZiptieAI wiki. For a quick intro read:
 
 #### Why ZiptieAI?
 
-In May 2024, I watched one of the most inspiring Youtube drone videos I have ever seen: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest, accurate summary of his (initially) very negative experiences trying to configure OpenTX (the OS for the stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. 
+In May 2024, I watched one of the most inspiring Youtube drone videos I have ever seen: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experiences trying to configure OpenTX (the OS for the stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. 
 
 I myself started with EdgeTX, a follow-on to OpenTX. It took me 2 full days of frustation before I got my setup to magically work. For the details of what I did, open [4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B), starting at "0a Overview" until "RP1 went solid green". There is also a [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) that summarizes the docs on the Gdrive (this is a great example of how this wiki makes it easy to find tech docs). 
 
