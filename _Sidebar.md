@@ -67,7 +67,7 @@
 
 
 
-**[4b-2 Platform 2b: Pixhawk6c/Ardupilot**](4b-2-Platform-2b-Pixhawk6c-Ardupilot) (SKIP)
+**[4b-2 Platform 2b: Pixhawk6c/Ardupilot](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** (SKIP)
 - AP = Rabbit holes and outdated docs
 
 **[7 Reference](Part-7-Reference)**
