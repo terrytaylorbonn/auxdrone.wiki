@@ -51,6 +51,8 @@
 **[4a-2 Platform 1b: SBeeF405/Betaflight](4a-2-Platform-1b-SBeeF405-Betaflight)** (TODO)
 - How to replace INAV with BF on platform 1
 
+**[4a-3 Platform 1c: SBeeF405/Ardupilot](4a-3-Platform-1c-SBeeF405-Ardupilot)** (??)
+- (Installed this in early May, but could not get motors to turn)
 
 **[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
 - [4b.1 Batteries](4.b1-Batteries)
