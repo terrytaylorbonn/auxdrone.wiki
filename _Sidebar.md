@@ -29,7 +29,7 @@
 - [1.7 Sim PX4 Matlab UAV toolbox](1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
 - [1.8 Sim PX4 Matlab AI sim](1.8-Sim-Matlab-AI) 24.0225
 
-EPIC 1 ----------------------
+----------------------
 
 **[Shopping list](Shopping-list)** 24.0524
 
@@ -70,17 +70,18 @@ EPIC 1 ----------------------
 **4b-2 Platform 2b: Pixhawk6c/Ardupilot** (SKIP)
 - AP = Rabbit holes and outdated docs
 
+**[7 Reference](Part-7-Reference)**
+- [7a Tech overviews](7a-Tech-notes)
+- [7b Config files](Part-7-Config-files)
+
+----------------------
+
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
 - (TODO) 
 
 **[6 (AI) Mission platforms](Part-6-Mission-platforms)** 24.0508
 - [6.1 Mine clearance](6.1-Mine-clearance)  
 - [6.2 Target lockon](6.2-Target-lockon)  
-
-
-**[7 Reference](Part-7-Reference)**
-- [7a Tech overviews](7a-Tech-notes)
-- [7b Config files](Part-7-Config-files)
 
 ----------------------
 
@@ -92,7 +93,6 @@ EPIC 1 ----------------------
 - [5.4 ROS](5.4-ROS)
 - [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
 - [5.6 Stealth (wired)](5.6-Stealth) 
-
 
 **[2 AI HW](Part-2-Real-AI-HW)** 
 - [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
