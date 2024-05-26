@@ -12,9 +12,9 @@ Organization (see the right sidebar):
 - Drone ASAP'ers should skip [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) and [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) (I included total simulation because it was the only all-encompassing intro to drones I found, but its 100% (overly complicated) simulation). 
 - **EPIC 1** (for the ASAP'ers) -- **building several basic drones** (*note that this is a lot more "troublesome" than advertised due to confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation*): 
   - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
-  - [4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
-  - [4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight)
-  - [4a-3 Platform 1c: SBeeF405/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot)
+  - [4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build). SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.
+  - [4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight). Simply switch the previous SBee/INAV copter firmware to BF.
+  - [4a-3 Platform 1c: SBeeF405/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
   - [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c)
   - 4b-2 Platform 2b: Pixhawk6c/Ardupilot (SKIP)
   - [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Tech overviews and config files.
