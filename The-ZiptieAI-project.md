@@ -1,4 +1,4 @@
-What is Ziptie AI? ZiptieAi provides (WIP, work in progress) very detailed step-by-step hands-on instructions (shows you what I did) to
+ZiptieAi provides (WIP, work in progress) very detailed step-by-step hands-on instructions (shows you what I did) to
 - Build/fly your first drones (several types). 
 - Add AI (making the drones "intelligent")
 
