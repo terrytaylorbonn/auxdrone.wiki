@@ -14,7 +14,7 @@ I myself started with EdgeTX, a follow-on to OpenTX. It took me 2 full days of f
 
 This is one of the [discussion group threads I tried](https://discuss.ardupilot.org/t/am-i-correct-in-how-to-connect-elrs-receiver-to-the-pixhawk-6c/100577/16) to find the answer in. Note the desperation of some of the participants and my comment at the end. The experts as usual refer you to unintelligible docs, and tell you that its easy. 
 
-2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all works [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). I could not believe that nowhere had I found this info anywhere else. Basic concepts were never clearly explained. 
+2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all works (see [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)). I could not believe that nowhere had I found this info anywhere else. Basic concepts were never clearly explained. 
 
 This is one reason why I created ZiptieAI. Its still a work-in-progress (WIP). The goal is to avoid the rabbit holes so that you can spend more time creating interesting AI drone platforms.
 
