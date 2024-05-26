@@ -10,9 +10,11 @@ In May 2024, I watched one of the most inspiring Youtube drone videos I have eve
 
 I myself started with EdgeTX, a follow-on to OpenTX. It took me 3 days of frustation before I got my setup to magically work. For the details of what I did, open [4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B), starting at "0a Overview" until "RP1 went solid green". There is also a [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) that summarizes the docs on the Gdrive (this is a great example of how this wiki makes it easy to find tech docs). 
 
-The experts I contacted for help basically told me "its easy". Yea right (what I did I documented (roughly)  
+The experts I contacted for help basically told me "its easy". This is one of the [discussion group threads I tried](https://discuss.ardupilot.org/t/am-i-correct-in-how-to-connect-elrs-receiver-to-the-pixhawk-6c/100577/16) to find the answer in. Note the desperation of some of the participants and my comment at the end.  
 
-
+https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes
+https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05
+7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx
 
 
 <!-- 
