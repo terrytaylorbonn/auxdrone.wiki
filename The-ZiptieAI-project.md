@@ -8,7 +8,7 @@ How ZiptieAI got started:
 - The docs kept getting more numerous and bigger. So I created this wiki and Gdrive.
 
 Organization (see the right sidebar):
-- **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month).
+- **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click that link (no need to read further on this page).  
 - Drone ASAP'ers should skip [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) and [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) (I included total simulation because it was the only all-encompassing intro to drones I found, but its 100% (overly complicated) simulation). 
 - **EPIC 1** (for the ASAP'ers) -- **building several basic drones** (*note that this is a lot more "troublesome" than advertised due to confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation*): 
   - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
