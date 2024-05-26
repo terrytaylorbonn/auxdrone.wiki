@@ -1,4 +1,4 @@
-This wiki starts out with with 2 intro pages
+This wiki starts out with with 
 - [Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)
 - [Concepts](Concepts)     
 
