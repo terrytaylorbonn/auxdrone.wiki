@@ -4,7 +4,7 @@
 - [Project web sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 
-**[Getting into the air ASAP](Getting-into-the-air-ASAP)** 24.0523
+**[Getting into the air ASAP](Getting-into-the-air-ASAP)**
 
 
 <!--    - [Avoiding walls and rabbit holes](Avoiding-walls-and-rabbit-holes)
