@@ -5,7 +5,7 @@ ZiptieAi provides (WIP, work in progress) detailed step-by-step hands-on instruc
 How ZiptieAI got started:
 - I wanted to learn how to build intelligent drones.
 - I never found a complete all-encompassing overview of how drones work and how to get started (I was really surprised by this). So I scoured the internet, tried at lot of demos, and started keeping documenting what worked. 
-- The docs kept getting more numerous and bigger. So I created a wiki and gdrive.
+- The docs kept getting more numerous and bigger. So I created this wiki and Gdrive.
 
 Organization (see the right sidebar):
 - **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month).
