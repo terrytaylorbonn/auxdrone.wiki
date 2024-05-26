@@ -18,10 +18,10 @@ Organization (see the right sidebar):
   - [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c)
   - 4b-2 Platform 2b: Pixhawk6c/Ardupilot (SKIP)
   - [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Tech overviews and config files.
-- EPIC 2 -- Ziptieing in AI: 
+- EPIC 2 -- Adding AI to your drone: 
   - [5 Platform 3: Pixhawk6c/PX4 with AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)
   - [6 (AI) Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms). Creating specific mission platforms.
-- EPIC 3 (reference) 
+- EPIC 3 -- Advanced tech and tools 
   - [Firmware/ROS dev](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-F-Firmware-ROS-dev)
   - [2 AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
   - [3 FC HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
