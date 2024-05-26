@@ -44,7 +44,7 @@
 - [4a.8 FC modes (using GPS)](xxxxxxxxxxxxxxxxx)
 - **[4a.5 Flight 1b (crash)](4a.5-Flight-1)**
 - **[4a.5 Flight 1c (crash+burn)](4a.5-Flight-1c)** 24.0523
-- [4a.6 Carbon fiber frame (if needed)](4.6-Flight-rig) 
+- [4a.6 Carbon fiber frame](4.6-Flight-rig) 
 - **[4a.9 Flight 2 (outside)](4a.8-Flight-2)**
 - [4a.10 Mission](4a.7-Flight-modes-and-missions) 24.0521
 - [4a.11 Video config](4.7-Video-GPS-config) 24.0518
