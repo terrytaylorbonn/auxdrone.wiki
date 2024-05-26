@@ -1,21 +1,31 @@
-What is Ziptie AI? ZiptieAi provides (WIP, work in progress) very detailed step-by-step hands-on instructions for getting started with
-- Building/flying drones (several types)
-- Adding AI (making the drones "intelligent")
-
-The main 
-- **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focus on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month).
-
-- 1 Learning (hands-on) the basics of 
-  - AI (object detection and recognition) (**[2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)**) and 
-  - Drones (**[4a Basic platform / SBee F405](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)** (FPV) and **[4b Basic platform / Pixhawk 6c](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c)**) (*note that this is a lot more "troublesome" than advertised due to confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation*)
-- 2 Combining AI + drones ("ziptie'ing" AI into drones) **[5 Integrate (ziptie in) AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)** (WIP)
-- 3 Creating specific mission platforms (**[6 Mission platforms](Part-6-Mission-platforms)**) (TODO).
-
-*Note: I left out the simulation parts above ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) and [3 Real FC HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL). Unless you don't have a copter (and dont want one) and you really want to learn simulation, you should skip them.*
+What is Ziptie AI? ZiptieAi provides (WIP, work in progress) very detailed step-by-step hands-on instructions (shows you what I did) to
+- Build/fly your first drones (several types). 
+- Add AI (making the drones "intelligent")
 
 Why ZiptieAI?
 - I needed to organize my lab notes and research. So I created a wiki and gdrive.
 - I never found a complete all-encompassing overview of how drones work and how to get started (I was really surprised by this). ZiptieAI is meant to fill this void (work in progress).
+
+
+Organization (see the right sidebar):
+- **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month).
+- The ASAP'ers can skip [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) and [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). 
+- EPIC 1 (for the ASAP'ers) -- building several basic drones (*note that this is a lot more "troublesome" than advertised due to confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation*): 
+  - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
+  - [4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build)
+  - [4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight)
+  - [4a-3 Platform 1c: SBeeF405/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot)
+  - [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c)
+  - 4b-2 Platform 2b: Pixhawk6c/Ardupilot (SKIP)
+  - [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Tech overviews and config files.
+- EPIC 2 -- Ziptieing in AI: 
+  - [5 Platform 3: Pixhawk6c/PX4 with AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)
+  - [6 (AI) Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms). Creating specific mission platforms.
+- EPIC 3 (reference) 
+  - [Firmware/ROS dev](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-F-Firmware-ROS-dev)
+  - [2 AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
+  - [3 FC HITL](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
+
 
 Why the name "Zip tie AI"?
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission. *Below: A zip tie drone on the cover of [The Economist](https://www.economist.com/leaders/2024/02/08/killer-drones-pioneered-in-ukraine-are-the-weapons-of-the-future)*.<br>
