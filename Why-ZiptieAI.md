@@ -117,19 +117,15 @@ Main steps
 
 ### 4 the problem with youtube videos (and why wiki+docx's is much better)
 
-i documented what i did. 
-does look pretty, not easy to read.
+i document what i do. 
+- the first docx version is a lab notebook, trying to jot down any detail that might later be needed.
+- gradually take that lab notebook and rework into a user guide
+the edgetx/elrs doc does look pretty, and its not easy to read.
 but the next time i have to go thru the torture of setting up edgetx, 
-i will take out that word doc and update it.
+i will find the details i need, and i can easily update it.
 
 you cant do that with a youtube video (or fancy websites).
-
 The videos can not be maintained.
-My wiki + gdrive docx's can be.
-I can go thru my docx's 6 months from now, 
-they are step by step, 
-so i can easily replicate, find problems, update.
-
 
 
 ### 5 the youtube blogger business model... sell stuff 
