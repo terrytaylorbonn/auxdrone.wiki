@@ -1,6 +1,4 @@
-(24.0527 under construction)
-
-*get stuff from OPenTX Uni*
+(24.0527 under construction  .... *get stuff from OPenTX Uni*)
 
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
