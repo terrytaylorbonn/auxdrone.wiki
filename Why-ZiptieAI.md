@@ -257,7 +257,7 @@ So if you want to succeed, i recommend highly
 - build hands on. slowly, repeating steps.
 - document if you do anything special.
 - patience.
-- **ziptie mentality. if something doesnt work, then ziptie in something that does.**
+- **ziptie mentality. if something doesnt work, then ziptie in something that does.** I spent weeks (month?) trying to get Arudpilot running on both the FPV (small) and Pixhawk (large) drones. Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
 
 
 
