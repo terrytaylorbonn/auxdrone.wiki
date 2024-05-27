@@ -21,8 +21,7 @@ The following summarization of my experiences setting up a RC/receiver* will giv
 
 *The following shows an RC (TX, radio controller) and TX (receiver), which bascially translate movements of sticks/switches on the RC into messages sent to the flight controller (FC) that then modifies the rotor motor speed to implement what the stick movements indicate (button usually indicate flight modes)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/915ec69c-3e3c-4532-94a9-e797f8c9d760)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
 
 ### 1 The needle in the haystack ("honesty, is such a lonely word...") 
