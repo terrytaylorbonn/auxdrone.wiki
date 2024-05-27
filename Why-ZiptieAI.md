@@ -58,8 +58,16 @@ Nowhere have i seen overview diagram of the RC/TX components and the config proc
 
 (1) RC/TX components
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f2e475e8-a669-4445-8fd6-1dd5c0c2d6f6)
+A very rough first draft. 
 
+- Tranmission flow
+  - Sticks and buttons (T1) on the RC are inputs to model.
+  - model outputs (T2) go to (T3) ELRS firmware which sends out via radio HW to the RX via (T4) ELRS radio protocol.
+  - (T5) RX Hw receives and ELRS FW extracts commands.
+  - (T6) RX outputs via CRSF or SBUS protocol the FC (T7).
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0407c319-6c97-4fc6-8ef8-51521cd3e5dc)
 
 (2) config process
 
