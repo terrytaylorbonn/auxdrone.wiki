@@ -9,7 +9,7 @@ The following recollections of my experiences setting up a RC/receiver will give
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
 - 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
 - 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
-- 4 my documentation (wiki+docx) / the problems with the youtube video format 
+- 4 why wiki/docx is (vastly) better doc format than youtube videos 
 - 5 the youtube blogger business model... sell stuff 
 - 6 An example from one of my favorite exepert bloggers
 - 7 summary
@@ -32,24 +32,30 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 Main steps
 - had to figure out what Tx/RX to buy. NOT EASY.
-1. Configure the RP1 (version 2.5.2; see below)
-2. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
-3. Upgrade both to 3.3.2 (works)
-Python downgrade!
-I had to downgrade to 3.11. see section 1.3.
+- the documentation for the RX was a laughable little note. basically nothing.
+- setting up ELRS
+    0. Python downgrade! I had to downgrade to 3.11. see section 1.3.
+    1. Configure the RP1 (version 2.5.2; see below)
+    2. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
+    3. Upgrade both to 3.3.2 (works)
 
 
 
-#### 4 my documentation (wiki+docx) / the problems with the youtube video format 
+#### 4 why wiki/docx is (vastly) better doc format than youtube videos 
 
+i documented what i did. 
+does look pretty, not easy to read.
+but the next time i have to go thru the torture of setting up edgetx, 
+i will take out that word doc and update it.
 
+you cant do that with a youtube video (or fancy websites).
 
 The videos can not be maintained.
 My wiki + gdrive docx's can be.
 I can go thru my docx's 6 months from now, 
 they are step by step, 
 so i can easily replicate, find problems, update.
-you cant do that with youtube vidoes (or fancy websites)
+
 
 
 #### 5 the youtube blogger business model... sell stuff 
