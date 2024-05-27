@@ -8,8 +8,7 @@ The hobbyist drone world is surprisingly not only *not user friendly*, but I wou
 The following recollections of my experiences setting up a RC/receiver will give you an idea of what you must be ready for if you want to get started in the drone world.  
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
 - 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
-- 3 The rocket science reuqired to setup radio controllers 
-- 4 what did i have to do?
+- 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
 - 5 my documentation
 - 6 The problem with the youtube video format 
 - 7 An example from one of my favorite exepert bloggers
@@ -28,12 +27,7 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 #### 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
 
-#### 3 The rocket science reuqired to setup radio controllers 
-
-
-
-
-#### 4 what did i have to do?
+#### 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
 
 Main steps
 - had to figure out what Tx/RX to buy. NOT EASY.
@@ -169,6 +163,7 @@ solder then remove some bridge.
 a good joke :).
 
 i hope this enough to get started... NO IT WASNT.
+that is obvious.
 
 
 
