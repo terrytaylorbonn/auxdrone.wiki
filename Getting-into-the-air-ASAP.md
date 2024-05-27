@@ -3,9 +3,8 @@ If you are new to the drone world, looking at the right column of this wiki is a
 #### To get into the air ASAP (within 3 weeks) build an FPV drone
 
 Build platform 1: 
-- 1 The main thing when you are getting started with drones is to avoid show-stoppers (hitting the wall or going down rabbit holes).
-To get an idea of what I mean, click at the bottom of this page on "A short history of ZiptieAI".
-- 2 To get a FPV copter in the air within 3 weeks follow the directions in [part "4a Platform 1: SBeeF405/INAV"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
+- 1 Buy the components (and required tools) for platform 1 (SBee F405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
+- 2 To get a FPV copter in the air ASAP follow the directions in [part "4a Platform 1: SBeeF405/INAV"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
 An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development.
 
