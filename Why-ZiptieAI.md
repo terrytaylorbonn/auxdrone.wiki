@@ -8,13 +8,13 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say even *hostile to newcommers*. The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users. The professional Youtube video bloggers are focused on keeping those manufacturers happy. The expert programmers are great people, who give free advice (or sometimes ask you to "but a coffee" first), but their general attitude toward newcomers reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. Those colleages (who were desperate to avoid working for Russian management for Russian currency), in response to my claim that you have to make things easier to user for the customer, matter-of-factly informed me that customers who wanted to use our software had to be willing to spend the time to figure out how to use it. 
 
 The following recollections of my experiences setting up a RC/receiver will give you an idea of what you must be ready for if you want to get started in the drone world.  
-#### 1 The needle in the haystack ("honesty, its such a lonely word...") 
-- 1 Example: The rocket science of radio controllers
-- 2 what is the RC, TX, radio, receiver, elrs, etc etc etc?
-- 3 what did i have to do?
-- 4 my documentation
-- 5 The problem with the youtube video format 
-- 6 Summary: An example from one of my favorite exepert bloggers
+- 1 The needle in the haystack ("honesty, its such a lonely word...") 
+- 2 Example: The rocket science of radio controllers
+- 3 what is the RC, TX, radio, receiver, elrs, etc etc etc?
+- 4 what did i have to do?
+- 5 my documentation
+- 6 The problem with the youtube video format 
+- 7 Summary: An example from one of my favorite exepert bloggers
 
 #### 1 The needle in the haystack ("honesty, its such a lonely word...") 
 
