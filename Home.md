@@ -1,5 +1,6 @@
 This is the ZiptieAI wiki. For a quick intro read: 
 
+- [Why ZiptieAI?](Why-ZiptieAI)
 - [The ZiptieAI project](The-ZiptieAI-project)
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
