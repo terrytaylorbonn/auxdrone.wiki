@@ -3,12 +3,13 @@
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
 
-The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say even *hostile to newcomers*. 
+The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say maybe even a bit *hostile to newcomers*. 
 - The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users. 
+- The experienced drone builders/fliers (seems to me) sometimes don't really understand the underlying principals and engineering of much of what they are using. They just know from experience. Its really difficult to follow their instructions.
 - The professional Youtube video bloggers are focused on keeping those manufacturers (who send them free stuff and give them free expert advice) happy. 
 - The expert programmers who work on open source projects are great people who give free advice (or sometimes ask you to "but a coffee" first), but their general attitude toward newcomers reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. Those colleagues (who were desperate to work under Western management for Western currency), in response to my typically Western claim that you have to make a product easier to user for the customer if you want it to be successful, matter-of-factly responded with the typically Eastern (Soviet) claim that customers who wanted to use our software had to be willing to spend the time to figure out how to use it. 
 
-The following recollections of my experiences setting up a RC/receiver will give you an idea of what you must be ready for if you want to get started in the drone world.  
+The following summarization of my experiences setting up a RC/receiver* will give you an idea of what you must be ready for if you want to get started in the drone world.  
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
 - 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
 - 2b My best guess at the (1) RC/TX components and (2) config process
@@ -17,6 +18,12 @@ The following recollections of my experiences setting up a RC/receiver will give
 - 5 the youtube blogger business model... sell stuff 
 - 6 An example from one of my favorite exepert bloggers
 - 7 summary
+
+*The following shows an RC (TX, radio controller) and TX (receiver), which bascially translate movements of sticks/switches on the RC into messages sent to the flight controller (FC) that then modifies the rotor motor speed to implement what the stick movements indicate (button usually indicate flight modes)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/915ec69c-3e3c-4532-94a9-e797f8c9d760)
+
+
 
 ### 1 The needle in the haystack ("honesty, is such a lonely word...") 
 
