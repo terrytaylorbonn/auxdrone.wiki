@@ -25,7 +25,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 
 
-24.0527 Ready for flight test with new carbon frame.  For [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
+24.0527 Ready for flight test with new carbon frame (I added a piece of plywood down the middle to mount the GPS and RX on (so that its not so crowded).  For [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7ea53364-9088-431a-b7f0-5e1a90907310)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0764112e-a02f-43c4-8619-0e478a27d51e)  
 
