@@ -9,8 +9,7 @@ The following recollections of my experiences setting up a RC/receiver will give
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
 - 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
 - 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
-- 5 my documentation
-- 6 The problem with the youtube video format 
+- 5 my documentation (wiki+docx) / the problems with the youtube video format 
 - 7 An example from one of my favorite exepert bloggers
 
 #### 1 The needle in the haystack ("honesty, is such a lonely word...") 
@@ -37,10 +36,7 @@ Main steps
 Python downgrade!
 I had to downgrade to 3.11. see section 1.3.
 
-#### 5 my documentation
-
-
-#### 6 The problem with the youtube video format 
+#### 5 my documentation (wiki+docx) / the problems with the youtube video format 
 
 1 youtube videos never include the RC<>RX.
   they just say "i cover that in another video"
