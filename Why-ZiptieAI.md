@@ -9,9 +9,9 @@ The hobbyist drone world is surprisingly not only *not user friendly*, but I wou
 - The professional Youtube video bloggers are focused on keeping those manufacturers (who send them free stuff and give them free expert advice) happy. 
 - The expert programmers who work on open source projects are great people who give free advice (or sometimes ask you to "but a coffee" first), but their general attitude toward newcomers reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. Those colleagues (who were desperate to work under Western management for Western currency), in response to my typically Western claim that you have to make a product easier to user for the customer if you want it to be successful, matter-of-factly responded with the typically Eastern (Soviet) claim that customers who wanted to use our software had to be willing to spend the time to figure out how to use it. 
 
-The following summarization of my experiences setting up a RC/receiver* will give you an idea of what you must be ready for if you want to get started in the drone world.  
+The following summarization of my experiences setting up a RC/receiver* (see diagram below) will give you an idea of what you must be ready for if you want to get started in the drone world.   
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
-- 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
+- 2 What exactly is EdgeTX, ELRS ?? (i am still not sure)
 - 2b My best guess at the (1) RC/TX components and (2) config process
 - 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
 - 4 why wiki/docx is (vastly) better doc format than youtube videos 
@@ -36,7 +36,7 @@ I initially tried to find answers in a [discussion group thread](https://discuss
 
 This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
 
-### 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
+### 2 What exactly is EdgeTX, ELRS ?? (i am still not sure)
 
 #### 2.1a google "what is express elrs" AI Overiew
 
