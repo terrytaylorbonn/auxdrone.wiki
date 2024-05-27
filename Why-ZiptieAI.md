@@ -14,7 +14,7 @@ The following recollections of my experiences setting up a RC/receiver will give
 - 6 An example from one of my favorite exepert bloggers
 - 7 summary
 
-#### 1 The needle in the haystack ("honesty, is such a lonely word...") 
+### 1 The needle in the haystack ("honesty, is such a lonely word...") 
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
