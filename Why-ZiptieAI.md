@@ -66,7 +66,7 @@ A very rough first draft.
   - (T5) RX Hw receives and ELRS FW extracts commands.
   - (T6) RX outputs via CRSF or SBUS protocol the FC (T7).
 
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f9adfb39-00ca-4372-9717-e6f76496f782)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f9adfb39-00ca-4372-9717-e6f76496f782)
 
 
 (2) config process
