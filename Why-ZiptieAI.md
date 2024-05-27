@@ -8,6 +8,7 @@ The hobbyist drone world is surprisingly not only *not user friendly*, but I wou
 The following recollections of my experiences setting up a RC/receiver will give you an idea of what you must be ready for if you want to get started in the drone world.  
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
 - 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
+- 2b My best guess at the (1) RC/TX components and (2) config process
 - 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
 - 4 why wiki/docx is (vastly) better doc format than youtube videos 
 - 5 the youtube blogger business model... sell stuff 
@@ -51,9 +52,25 @@ EdgeTX is open-source firmware for remote control (RC) transmitters used in hobb
 
 from edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
 
+### 2b My best guess at the (1) RC/TX components and (2) config process
+
+Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
+
+(1) RC/TX components
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f2e475e8-a669-4445-8fd6-1dd5c0c2d6f6)
 
 
-### 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
+(2) config process
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
+
+
+### 3 The rocket science required to setup radio controllers ... what did i have to do?
+
+[gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)
+doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401 (1)
+search for "Main steps"
 
 Main steps
 - had to figure out what Tx/RX to buy. NOT EASY.
