@@ -24,7 +24,7 @@ Then you need to modify that platform by adding AI components (HW, SW). To build
 3. You will run into this a few times while installing various drone dev SW. You might not want to use your online banking PC for drone dev.<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
-
+<!--
 
 <details>
   <summary><h2>A short history of ZiptieAI<h2/></summary>
@@ -160,6 +160,7 @@ How I would do things differently now:
 
 *You can contact me @ ziptieai@gmai.com.*
 
+-->
 
 
 
