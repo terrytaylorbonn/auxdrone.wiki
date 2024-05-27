@@ -7,13 +7,16 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 
 The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say even *hostile to newcommers*. The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users. The professional Youtube video bloggers are focused on keeping those manufacturers happy. The expert programmers are great people, who give free advice (or sometimes ask you to "but a coffee" first), but their general attitude toward newcomers reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. Those colleages (who were desperate to avoid working for Russian management for Russian currency), in response to my claim that you have to make things easier to user for the customer, matter-of-factly informed me that customers who wanted to use our software had to be willing to spend the time to figure out how to use it. 
 
-The following recollections of my experiences will give you an idea of what you must be ready for if you want to get started in the drone world. 
-- 1 Example: The rocket science reuqired to setup radio controllers
-- 1b what did i do?
-- 2 The problem with the youtube video format 
-- 3 An example from one of my favorite exepert bloggers
+The following recollections of my experiences setting up a RC/receiver will give you an idea of what you must be ready for if you want to get started in the drone world.  
+#### 1 The needle in the haystack ("honesty, its such a lonely word...") 
+- 1 Example: The rocket science of radio controllers
+- 2 what is the RC, TX, radio, receiver, elrs, etc etc etc?
+- 3 what did i have to do?
+- 4 my documentation
+- 5 The problem with the youtube video format 
+- 6 Summary: An example from one of my favorite exepert bloggers
 
-#### 1 The rocket science reuqired to setup radio controllers 
+#### 1 The needle in the haystack ("honesty, its such a lonely word...") 
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
@@ -24,6 +27,10 @@ I initially tried to find answers in a [discussion group thread](https://discuss
 2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all worked. I summarized my understanding in [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and on the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes) (disclaimer: I am not 100% sure that all the details in my (rough draft) doc are correct).  
 
 This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
+
+#### 1 The rocket science reuqired to setup radio controllers 
+
+
 
 #### 1b what did i do?
 
