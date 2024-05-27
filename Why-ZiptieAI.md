@@ -28,11 +28,14 @@ I initially tried to find answers in a [discussion group thread](https://discuss
 
 This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
 
-#### 1 The rocket science reuqired to setup radio controllers 
+#### 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
+
+#### 3 The rocket science reuqired to setup radio controllers 
 
 
 
-#### 1b what did i do?
+
+#### 4 what did i do?
 
 Main steps
 - had to figure out what Tx/RX to buy. NOT EASY.
@@ -42,8 +45,10 @@ Main steps
 Python downgrade!
 I had to downgrade to 3.11. see section 1.3.
 
+#### 5 my documentation
 
-#### 2 The problem with the youtube video format 
+
+#### 6 The problem with the youtube video format 
 
 1 youtube videos never include the RC<>RX.
   they just say "i cover that in another video"
@@ -62,7 +67,7 @@ they are step by step,
 so i can easily replicate, find problems, update.
 you cant do that with youtube vidoes (or fancy websites)
 
-#### 3 An example from one of my favorite exepert bloggers
+#### 7 An example from one of my favorite exepert bloggers
 
 
 
