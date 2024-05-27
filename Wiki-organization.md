@@ -3,7 +3,7 @@ How ZiptieAI wiki (and Gdrive docs) got started:
 - I never found a complete all-encompassing overview of how drones work or how to get started (I was really surprised by this). So I scoured the internet for any demo I could get working and documented what I did. 
 - The docs kept getting more numerous and bigger. So I created this wiki and Gdrive.
 
-This wiki starts out with with 
+This wiki starts out with
 - **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) and [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). Total simulation is based on a Youtube series that is the only great all-encompassing intro to drones I found, but its 100% (overly complicated) simulation.     
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
