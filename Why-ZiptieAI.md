@@ -1,7 +1,39 @@
-<!--
-
 get stuff from OPenTX Uni *************************************
 
+
+This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
+
+The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say even *hostile to newcommers*. The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users. The professional Youtube video bloggers are focused on keeping those manufacturers happy. The expert programmers are great people, who give free advice (or sometimes ask you to "but a coffee" first), but their general attitude toward newcomers reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. Those colleages (who were desperate to avoid working for Russian management for Russian currency), in response to my claim that you have to make things easier to user for the customer, matter-of-factly informed me that customers who wanted to use our software had to be willing to spend the time to figure out how to use it. 
+
+The following recollections of my experiences will give you an idea of what you must be ready for if you want to get started in the drone world. 
+- 1 The rocket science reuqired to setup radio controllers
+- 2 The problem with the youtube video format 
+- 3 An example from one of my favorite exepert bloggers
+
+#### 1 The rocket science reuqired to setup radio controllers 
+
+In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
+
+I myself started with EdgeTX, a follow-on to OpenTX. It took me 2 full days of frustation before I got my setup to magically work. For the details of what I did, open [4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B), and start reading at "0a Overview" until "RP1 went solid green" (disclaimer: this was my first time configuring an RC, so my process was rather chaotic). There is also a [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) that summarizes the docs on the Gdrive (this is a great example of how this wiki makes it easy to find tech docs). 
+
+I initially tried to find answers in a [discussion group thread](https://discuss.ardupilot.org/t/am-i-correct-in-how-to-connect-elrs-receiver-to-the-pixhawk-6c/100577/16). Note the desperation of some of the participants and my comment at the end. Its hard to have anything but praise for the experts in the discussion group, because they are helping for free (the wonderful business model that is open source). I just wish they would stop telling me its easy and that I need to read some confusing and poorly maintained documentation.   
+
+2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all worked. I summarized my understanding in [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and on the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes) (disclaimer: I am not 100% sure that all the details in my (rough draft) doc are correct).  
+
+This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
+
+#### 1b what did i do?
+
+Main steps
+- had to figure out what Tx/RX to buy. NOT EASY.
+1. Configure the RP1 (version 2.5.2; see below)
+2. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
+3. Upgrade both to 3.3.2 (works)
+Python downgrade!
+I had to downgrade to 3.11. see section 1.3.
+
+
+#### 2 The problem with the youtube video format 
 
 1 youtube videos never include the RC<>RX.
   they just say "i cover that in another video"
@@ -19,6 +51,9 @@ I can go thru my docx's 6 months from now,
 they are step by step, 
 so i can easily replicate, find problems, update.
 you cant do that with youtube vidoes (or fancy websites)
+
+#### 3 An example from one of my favorite exepert bloggers
+
 
 
 
@@ -129,23 +164,4 @@ i hope this enough to get started... NO IT WASNT.
 
 
 
-what did i do?
-Main steps
-- had to figure out what Tx/RX to buy. NOT EASY.
-1. Configure the RP1 (version 2.5.2; see below)
-2. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
-3. Upgrade both to 3.3.2 (works)
-Python downgrade!
-I had to downgrade to 3.11. see section 1.3.
 
--->
-
-In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
-
-I myself started with EdgeTX, a follow-on to OpenTX. It took me 2 full days of frustation before I got my setup to magically work. For the details of what I did, open [4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B), and start reading at "0a Overview" until "RP1 went solid green" (disclaimer: this was my first time configuring an RC, so my process was rather chaotic). There is also a [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) that summarizes the docs on the Gdrive (this is a great example of how this wiki makes it easy to find tech docs). 
-
-I initially tried to find answers in a [discussion group thread](https://discuss.ardupilot.org/t/am-i-correct-in-how-to-connect-elrs-receiver-to-the-pixhawk-6c/100577/16). Note the desperation of some of the participants and my comment at the end. Its hard to have anything but praise for the experts in the discussion group, because they are helping for free (the wonderful business model that is open source). I just wish they would stop telling me its easy and that I need to read some confusing and poorly maintained documentation.   
-
-2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all worked. I summarized my understanding in [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and on the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes) (disclaimer: I am not 100% sure that all the details in my (rough draft) doc are correct).  
-
-This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
