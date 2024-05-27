@@ -1,4 +1,4 @@
-If you are new to the drone world, looking at the right column of this wiki is a bit intimidating. As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
+As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
 
 #### To build and fly an FPV drone ASAP
 
