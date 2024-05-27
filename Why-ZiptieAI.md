@@ -12,6 +12,7 @@ The following recollections of my experiences setting up a RC/receiver will give
 - 4 my documentation (wiki+docx) / the problems with the youtube video format 
 - 5 the youtube blogger business model... sell stuff 
 - 6 An example from one of my favorite exepert bloggers
+- 7 summary
 
 #### 1 The needle in the haystack ("honesty, is such a lonely word...") 
 
