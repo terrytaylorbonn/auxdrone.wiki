@@ -12,6 +12,13 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 - 3 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in [part "4b Platform 2: Pixhawk6c/PX4"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). 
 - 4 Follow the directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) to add AI components (a companion computer and extra software components).
 
+*The FPV drone (small) and Pixhawk drone (large, for AI)*
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2732b651-4697-4c3e-a746-9bfcc3e86171)
+
+
+
+
 <!--
 #### Caution
 
