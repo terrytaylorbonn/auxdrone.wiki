@@ -1,12 +1,11 @@
 If you are new to the drone world, looking at the right column of this wiki is a bit intimidating. As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
 
-#### To get into the air ASAP (within 3 weeks) build an FPV drone
+#### To build and fly an FPV drone ASAP
 
-Build platform 1: 
 - 1 Buy the components (and required tools) for platform 1 (SBee F405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 To get a FPV copter in the air ASAP follow the directions in [part "4a Platform 1: SBeeF405/INAV"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
-An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development.
+<!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
 #### To build an AI drone
 
