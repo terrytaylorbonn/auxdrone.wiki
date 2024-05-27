@@ -2,7 +2,7 @@ ZiptieAI provides (work in progress) detailed step-by-step hands-on instructions
 - Build/fly your first drones (several types). 
 - Add AI (making the drones "intelligent")
 
-This is the ZiptieAI wiki. For a quick to ZiptieAI and this wiki: 
+The following is a quick intro to ZiptieAI and this wiki: 
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Project sites](Project-sites)
