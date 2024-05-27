@@ -1,6 +1,6 @@
 ZiptieAI provides (work in progress) detailed step-by-step hands-on instructions (shows you what I did) to
 - Build/fly your first drones (a small FPV drone and then a larger AI drone)
-- Add AI (making the drone "intelligent")
+- Add AI to the larger drone
 
 The following is a quick intro to ZiptieAI and this wiki: 
 
