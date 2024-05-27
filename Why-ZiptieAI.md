@@ -1,9 +1,46 @@
 <!--
 
 
+1 youtube videos never include the RC<>RX.
+  they just say "i cover that in another video"
+  they then use some old receiver that works with their old rc tx.
+  because they dont want to bother trying to do edgetx.
+2 in that "other video" they dont show the step by step for a single tx/rx.
+  they might show a bunch of rx's, and say "choose whatever you want".
+  this makes you select an rx easliy that does not work..
+  and then you end up buying another and anotehr until you get something working.
+  (and thats good for their sponsors that give them free stuff).
+
+The videos can not be maintained.
+My wiki + gdrive docx's can be.
+I can go thru my docx's 6 months from now, 
+they are step by step, 
+so i can easily replicate, find problems, update.
+you cant do that with youtube vidoes (or fancy websites)
 
 
-sfadfsa
+Main steps
+1. Configure the RP1 (version 2.5.2; see below)
+2. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
+3. Upgrade both to 3.3.2 (works)
+Python downgrade!
+I had to downgrade to 3.11. see section 1.3.
+
+ExpressLRS definitive getting started guide
+Joshua Bardwell
+https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s
+this expert is pure gold. 
+he really helped me get an idea of what needs to be done.
+but often (usually) his videos did not provide complete info i needed to get going.
+I would have bought whatever he did a video on...
+but he never talks about a single very detailed example.
+and so i was lost.
+@615 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0bc5f65f-eb0e-4f3c-9405-cc6652e1f118)
+
+
+
+
 
 
 -->
