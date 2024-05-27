@@ -56,7 +56,7 @@ from edgetx.org: "EdgeTX is an open-source firmware for remote control transmitt
 
 Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
-(1) RC/TX components
+#### (1) RC/TX components
 
 A very rough first draft. 
 
@@ -84,9 +84,7 @@ A very rough first draft.
     
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/60e42cc2-e7b5-4486-a12c-985aae50a2ca)
 
-
-
-(2) config process
+#### (2) config process
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
