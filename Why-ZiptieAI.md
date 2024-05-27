@@ -28,6 +28,18 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 #### 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
 
+##### google "what is express elrs" AI Overiew
+
+ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems. 
+
+##### [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) @400
+"i want to show you what express lrs is all about... its radio tech... its lora, spread spectrum, its just a different way to modulate rf frequencies"
+what??? WE DONT NEED TO Know this TO USE IT!!!
+a modulation technique? this is what 
+**@455 what express does: they package modulation capability into sw/fw that you can use in modules on your radio** express lrs is open source responsible for doing this
+
+
+
 #### 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
 
 Main steps
