@@ -78,27 +78,23 @@ The remaining parts are organized into 3 "epics":
 
 <!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
-### Epic 2: Drone + AI
+### Epic 2: Adding AI to your drone
 
 
 
 
-- [5 Platform 3: Pixhawk6c/PX4 with AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). 
-
-   Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
+- [5 Platform 3: Pixhawk6c/PX4 with AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/36cf95c8-b6c2-4de5-a753-cc03bb56008b)
 
 
-- [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
-
-   (future) Describe how to build specific types of intelligent drones for various missions.
+- [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
 
 
-### Epic 3: Advanced FW/SW dev (firmware/ROS dev, AI dev, FC HITL)
+### Epic 3: Advanced tech and tools (firmware/ROS dev, AI, FC HITL)
 
 
 
