@@ -7,7 +7,7 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
-#### To build an AI drone
+#### To build an AI drone ASAP
 
 - 3 Build a copter with a Pixhawk FC which has the extra functionality to support a companion computer (CC) and more advanced flight modes. Complete directions are (WIP) in [part "4b Platform 2: Pixhawk6c/PX4"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). 
 - 4 Follow directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). You need to modify that platform by adding AI components (a companion computer and extra software components).
