@@ -155,11 +155,15 @@ they just want to.. i dont know!
 whats wrong with them? i dont know.. but they created it.
 
 @615 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0bc5f65f-eb0e-4f3c-9405-cc6652e1f118)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b2aebd1a-c62f-4e86-9901-33d9c955330c)
+
 @630 he starts showing steps, no step overviews, no specific hw.
 
 @710 does not explain about tx, rx
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b2eb09f7-10e1-44fe-8ccc-5ec1e80b1af7)
+
 i have at this point no idea what rx to buy.
 
 @840 "lua script runs on radio and helps to config the system" ???
@@ -183,7 +187,9 @@ NOTe
 no please show me the simplest way !!
 passthru... too compolicated to udnerstand
 @1920 method 2: you need drivers.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2c5b87dd-d801-4a74-9830-653596eb33de)
+
 @2100 the way #3 we want, show this last. the easiest way (show this last)
 but there are 2 sub-methods... both he will show
 (confused yet? you never get a simple step by step for the simplest main way).
@@ -194,6 +200,7 @@ but at this piont just watching again i struggle to follow.
 @2430  TX module firmware update ... some shit module
 
 an error that is not an erro.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/58dca701-0a4e-4e78-852d-45226b260432)
 
 @2515 he turns internal rf off// external on WHY DO THIS!!!!!!
@@ -203,21 +210,24 @@ an error that is not an erro.
    making a separate network if you dont trust.
 
 @2730 
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6db864d4-d722-4da6-8c8a-5840b4f5c5df)
+
 @28 flash by selecting wifi.
 WHAT DOES FLASH DO??
 
+@2840 2 ways to flash receivers 
 
-@2840 2 ways to flash receivers (
 1 via wifi (recommened)
-2 bf passthru
 
-1 appears in wifi.
-2 build
-3 copy firmeware. rx.
-4. update
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c35e88c-5c84-48fd-98d5-f1788b213861)
-5 finally connect to home network.
+2 bf passthru
+- 1 appears in wifi.
+- 2 build
+- 3 copy firmeware. rx.
+- 4 update <br>
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c35e88c-5c84-48fd-98d5-f1788b213861)
+- 5 finally connect to home network.
+
 IS THIS WHAT ELRS IS.. THE FW to conect to wifi?
 
 @3050 PASSTHRU ... COMPLCATED
