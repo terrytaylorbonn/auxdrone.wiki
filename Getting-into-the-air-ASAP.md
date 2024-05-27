@@ -1,6 +1,6 @@
 As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
 
-#### To build and fly an FPV drone ASAP
+#### To build and fly an FPV drone ASAP (recommended before trying to build an AI drone)
 
 - 1 Buy the components (and required tools) for platform 1 (SBee F405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 Build and fly the FPV copter as described in [part "4a Platform 1: SBeeF405/INAV"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
