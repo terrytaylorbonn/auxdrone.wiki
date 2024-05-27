@@ -14,7 +14,7 @@ The following summarization of my experiences setting up a RC/receiver* (see dia
 - 2 What exactly is EdgeTX, ELRS ?? (i am still not sure)
 - 2b My best guess at the (1) RC/TX components and (2) config process
 - 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
-- 4 why wiki/docx is (vastly) better doc format than youtube videos 
+- 4 the problem with youtube videos (and why wiki+docx's is much better) 
 - 5 the youtube blogger business model... sell stuff 
 - 6 An example from one of my favorite exepert bloggers
 - 7 summary
@@ -115,7 +115,7 @@ Main steps
 
 
 
-### 4 why wiki/docx is (vastly) better doc format than youtube videos 
+### 4 the problem with youtube videos (and why wiki+docx's is much better)
 
 i documented what i did. 
 does look pretty, not easy to read.
