@@ -26,13 +26,13 @@ I initially tried to find answers in a [discussion group thread](https://discuss
 
 This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
 
-#### 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
+### 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
 
-##### google "what is express elrs" AI Overiew
+#### google "what is express elrs" AI Overiew
 
 ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems. 
 
-##### [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) @400
+#### [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) @400
 "i want to show you what express lrs is all about... its radio tech... its lora, spread spectrum, its just a different way to modulate rf frequencies"
 what??? WE DONT NEED TO Know this TO USE IT!!!
 a modulation technique? this is what 
@@ -40,7 +40,7 @@ a modulation technique? this is what
 
 
 
-#### 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
+### 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
 
 Main steps
 - had to figure out what Tx/RX to buy. NOT EASY.
@@ -53,7 +53,7 @@ Main steps
 
 
 
-#### 4 why wiki/docx is (vastly) better doc format than youtube videos 
+### 4 why wiki/docx is (vastly) better doc format than youtube videos 
 
 i documented what i did. 
 does look pretty, not easy to read.
@@ -70,7 +70,7 @@ so i can easily replicate, find problems, update.
 
 
 
-#### 5 the youtube blogger business model... sell stuff 
+### 5 the youtube blogger business model... sell stuff 
 
 1 youtube videos never include the RC<>RX.
   they just say "i cover that in another video"
@@ -83,7 +83,7 @@ so i can easily replicate, find problems, update.
   (and thats good for their sponsors that give them free stuff).
 
 
-#### 6 An example from one of my favorite exepert bloggers
+### 6 An example from one of my favorite exepert bloggers
 
 
 
@@ -189,7 +189,7 @@ a good joke :).
 i hope this enough to get started... NO IT WASNT.
 that is obvious.
 
-#### 7 summary
+### 7 summary
 
 So if you want to succeed, i recommend highly
 - look for specific instructions for specific harware. **buy hardware to fit the instructions**
