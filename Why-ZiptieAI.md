@@ -9,8 +9,9 @@ The following recollections of my experiences setting up a RC/receiver will give
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
 - 2 Alphabet soup: what is the RC, TX, radio, receiver, elrs, etc etc etc?
 - 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
-- 5 my documentation (wiki+docx) / the problems with the youtube video format 
-- 7 An example from one of my favorite exepert bloggers
+- 4 my documentation (wiki+docx) / the problems with the youtube video format 
+- 5 the youtube blogger business model... sell stuff 
+- 6 An example from one of my favorite exepert bloggers
 
 #### 1 The needle in the haystack ("honesty, is such a lonely word...") 
 
@@ -36,7 +37,21 @@ Main steps
 Python downgrade!
 I had to downgrade to 3.11. see section 1.3.
 
-#### 5 my documentation (wiki+docx) / the problems with the youtube video format 
+
+
+#### 4 my documentation (wiki+docx) / the problems with the youtube video format 
+
+
+
+The videos can not be maintained.
+My wiki + gdrive docx's can be.
+I can go thru my docx's 6 months from now, 
+they are step by step, 
+so i can easily replicate, find problems, update.
+you cant do that with youtube vidoes (or fancy websites)
+
+
+#### 5 the youtube blogger business model... sell stuff 
 
 1 youtube videos never include the RC<>RX.
   they just say "i cover that in another video"
@@ -48,14 +63,8 @@ I had to downgrade to 3.11. see section 1.3.
   and then you end up buying another and anotehr until you get something working.
   (and thats good for their sponsors that give them free stuff).
 
-The videos can not be maintained.
-My wiki + gdrive docx's can be.
-I can go thru my docx's 6 months from now, 
-they are step by step, 
-so i can easily replicate, find problems, update.
-you cant do that with youtube vidoes (or fancy websites)
 
-#### 7 An example from one of my favorite exepert bloggers
+#### 6 An example from one of my favorite exepert bloggers
 
 
 
