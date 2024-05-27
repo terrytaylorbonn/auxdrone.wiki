@@ -25,9 +25,10 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 
 
-24.0525 Moved to a [carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig) (and fixed the damage from the crash into the tree). Lets see if that helps for [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
+24.0527 Ready for flight test with new carbon frame.  For [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/95915c2e-b943-4cbe-8c21-a9e258ee932c)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0764112e-a02f-43c4-8619-0e478a27d51e)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5b1072db-83ce-4667-bfef-4498a563410e)
 
 
 24.0524 First fairly useful version of the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) posted.
