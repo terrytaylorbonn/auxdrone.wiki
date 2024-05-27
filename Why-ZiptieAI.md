@@ -170,8 +170,14 @@ a good joke :).
 i hope this enough to get started... NO IT WASNT.
 that is obvious.
 
+#### 7 summary
 
-
+So if you want to succeed, i recommend highly
+- look for specific instructions for specific harware. **buy hardware to fit the instructions**
+- build hands on. slowly, repeating steps.
+- document if you do anything special.
+- patience.
+- **ziptie mentality. if something doesnt work, then ziptie in something that does.**
 
 
 
