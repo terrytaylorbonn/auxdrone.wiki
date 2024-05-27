@@ -1,9 +1,13 @@
-This is the ZiptieAI wiki. For a quick intro read: 
+ZiptieAi provides (WIP, work in progress) detailed step-by-step hands-on instructions (shows you what I did) to
+- Build/fly your first drones (several types). 
+- Add AI (making the drones "intelligent")
 
-- [Why ZiptieAI?](Why-ZiptieAI)
-- [The ZiptieAI project](The-ZiptieAI-project)
+This is the ZiptieAI wiki. For a quick to ZiptieAI and this wiki: 
+
+<!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
+- [Why ZiptieAI?](Why-ZiptieAI)
 
 *Note: Git wiki is a great tool. Its "simple" and fast. But its not easy to change page names (such as "Home" for this page). So you may notice a page name in the right TOC that does not match the actual page name. Fixing such little mistakes takes a non-trivial amount of effort in Git wiki. I will fix such problems eventually (after things stabilize).*
 
