@@ -211,7 +211,7 @@ an error that is not an erro.
 
 @2730 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6db864d4-d722-4da6-8c8a-5840b4f5c5df)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/10c9955a-b973-4c11-b838-96a96f3a4fba)
 
 @28 flash by selecting wifi.
 WHAT DOES FLASH DO??
