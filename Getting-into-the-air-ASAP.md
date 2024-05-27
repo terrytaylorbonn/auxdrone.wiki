@@ -17,6 +17,7 @@ You need to first build a Pixhawk FC platform 2:
 Then you need to modify that platform by adding AI components (HW, SW). To build the AI platform 3:
 - 4 Follow directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build). This can get quite complicated, and involves a companion computer and extra software components. But you might be able to get a basic AI copter into the air within a month.
 
+<!--
 #### Caution
 
 1. Always wear safety glass when near a copter with rotors and a battery.<br>
@@ -24,7 +25,6 @@ Then you need to modify that platform by adding AI components (HW, SW). To build
 3. You will run into this a few times while installing various drone dev SW. You might not want to use your online banking PC for drone dev.<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/55d148e7-4a0e-49b4-8dbb-bc64ab81133c)
 
-<!--
 
 <details>
   <summary><h2>A short history of ZiptieAI<h2/></summary>
