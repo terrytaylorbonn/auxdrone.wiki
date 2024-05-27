@@ -130,15 +130,8 @@ The videos can not be maintained.
 
 ### 5 the youtube blogger business model... sell stuff 
 
-1 youtube videos never include the RC<>RX.
-  they just say "i cover that in another video"
-  they then use some old receiver that works with their old rc tx.
-  because they dont want to bother trying to do edgetx.
-2 in that "other video" they dont show the step by step for a single tx/rx.
-  they might show a bunch of rx's, and say "choose whatever you want".
-  this makes you select an rx easliy that does not work..
-  and then you end up buying another and anotehr until you get something working.
-  (and thats good for their sponsors that give them free stuff).
+- 1 youtube videos seem to always bypass the RC<>RX setup.   they just say "i cover that in another video". then they then use some old receiver that works with their old rc tx. Its because they dont want to bother trying to do edgetx.
+2 in that "other video" they dont show the step by step for a single tx/rx.  they might show a bunch of rx's, and say "choose whatever you want". this makes you select an rx easliy that does not work.. and then you end up buying another and anotehr until you get something working. (and thats good for their sponsors that give them free stuff).
 
 
 ### 6 An example from one of my favorite exepert bloggers
