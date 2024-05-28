@@ -9,7 +9,7 @@ Part 4b ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRC
 - [4b.6 6c Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.7-Video-GPS-config) TODO
 - **[4b.7 6c Flight test](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig)** TODO
 
-
+<!-- 
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 24.0517
 
@@ -17,3 +17,5 @@ all builds (px4, BF, ardu, etc) all in one file now 4.4-1_build_fw_(all)_v02_24.
  not in this - [4b.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.4-Firmware-build-6c)
 
 Hello sky, etc... new modules.. this is all in mission platform dev 5.2_ files.
+
+-->
