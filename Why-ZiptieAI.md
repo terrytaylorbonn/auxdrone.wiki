@@ -103,20 +103,18 @@ A very rough first draft.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
 
-### 4 The rocket science required to setup radio controllers ... what did i have to do?
+### 4 The rocket science required to setup radio controllers: What did I have to do?
 
-[gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)
-doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401 (1)
-search for "Main steps"
+I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps".
 
-Main steps
-- had to figure out what Tx/RX to buy. NOT EASY.
-- the documentation for the RX was a laughable little note. basically nothing.
-- setting up ELRS
-    0. Python downgrade! I had to downgrade to 3.11. see section 1.3.
-    1. Configure the RP1 (version 2.5.2; see below)
-    2. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
-    3. Upgrade both to 3.3.2 (works)
+Summary (this required 2 full days)
+- Had to figure out what Tx/RX to buy. NOT EASY.
+- Docs for the RX was a laughable little note. Basically nothing.
+- Setting up ELRS
+    1. Python downgrade! I had to downgrade to 3.11. See section 1.3.
+    2. Configure the RP1 (version 2.5.2).
+    3. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
+    4. Upgrade both to 3.3.2 (works).
 
 
 
