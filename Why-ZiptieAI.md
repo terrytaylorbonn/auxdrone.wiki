@@ -202,10 +202,15 @@ Josh has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.y
 
 ### 8 Summary
 
-If you want to succeed in drones, I highly recommend the following:
+If you read this far, then I hope I impressed upon you the challenge in getting started with drones (by yourself):
+- There is nobody running the shop. Its a lot of Chinese components, open-source software with little real documentation (especially for beginners). 
+- The Youtubers are probably your best source of info. But their presentations are often out of date, unorganized, and incomplete.
+
+So if you want to succeed in drones, I highly recommend the following:
 - Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
 - Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later.
-- Be patient.
+- Expect to spend a lot more time than you expected. Learn how to use forums and web search sites. Became a patreon subscriber of a few experts (that will help to get some answers). Never give up. 
+- Join a local club, remotely if physically is not possible.
 - Have the **Ziptie mentality. If something doesnt work, then ziptie in something that does.** I spent several weeks trying to get Arudpilot running on both the FPV (small) and Pixhawk (large) drones. Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
 
 
