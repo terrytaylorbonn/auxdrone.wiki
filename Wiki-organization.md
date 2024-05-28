@@ -26,7 +26,7 @@ The remaining parts are organized into 3 "epics":
 - [Epic 2: Adding AI missions to your drone](Wiki-organization#epic-2-adding-ai-missions-to-your-drone)
 - [Epic 3: Advanced tech and tools (firmware/ROS dev, AI, HITL, SIM)](Wiki-organization#epic-3-advanced-tech-and-tools-firmwareros-dev-ai-hitl-sim)
 
-<br><br>
+<br>
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
 
@@ -79,7 +79,7 @@ The remaining parts are organized into 3 "epics":
 
 
 <!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
-
+<br>
 ### Epic 2: Adding AI missions to your drone
 
 
@@ -102,7 +102,7 @@ The remaining parts are organized into 3 "epics":
 
 <!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
-
+<br>
 ### Epic 3: Advanced tech and tools (firmware/ROS dev, AI, HITL, SIM)
 
 
