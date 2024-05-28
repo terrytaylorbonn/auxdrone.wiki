@@ -20,16 +20,6 @@
 - [The "AI" part](The-AI-part)
 - [Development process (out of date)](Development-process)
 
-**[1 Total simulation ](Part-1-Total-simulation)**
-- [1.1 Sim AP Core (SITL, Gaz, ROS)](1.1-Sim-AP-core)
-- [1.2 Sim AP C++ mission as ROS node](1.2-Sim-AP-cpp-mission-as-ROS-node)
-- [1.3a Sim AP AI Yolo obj recog](1.3a-Sim-AP-AI-yolo-obj-recog)
-- [1.3b Sim AP Lidar obj avoid](1.3b-Sim-AP-lidar-obj-avoid)
-- [1.4 Sim AP Drone swarm](1.4-Sim-AP-swarm)
-- [1.5 Sim AP Flight planners](1.5-Sim-AP-flight-planners)
-- [1.6 Sim PX4 Core (SITL, Gaz, ROS)](1.6-Sim-PX4-core) 24.0219
-- [1.7 Sim PX4 Matlab UAV toolbox](1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
-- [1.8 Sim PX4 Matlab AI sim](1.8-Sim-Matlab-AI) 24.0225
 
 ----------------------
 
@@ -96,6 +86,18 @@
 - [5.4 ROS](5.4-ROS)
 - [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
 - [5.6 Stealth (wired)](5.6-Stealth) 
+
+**[1 Total simulation ](Part-1-Total-simulation)**
+- [1.1 Sim AP Core (SITL, Gaz, ROS)](1.1-Sim-AP-core)
+- [1.2 Sim AP C++ mission as ROS node](1.2-Sim-AP-cpp-mission-as-ROS-node)
+- [1.3a Sim AP AI Yolo obj recog](1.3a-Sim-AP-AI-yolo-obj-recog)
+- [1.3b Sim AP Lidar obj avoid](1.3b-Sim-AP-lidar-obj-avoid)
+- [1.4 Sim AP Drone swarm](1.4-Sim-AP-swarm)
+- [1.5 Sim AP Flight planners](1.5-Sim-AP-flight-planners)
+- [1.6 Sim PX4 Core (SITL, Gaz, ROS)](1.6-Sim-PX4-core) 24.0219
+- [1.7 Sim PX4 Matlab UAV toolbox](1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
+- [1.8 Sim PX4 Matlab AI sim](1.8-Sim-Matlab-AI) 24.0225
+
 
 **[2 AI HW](Part-2-Real-AI-HW)** 
 - [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
