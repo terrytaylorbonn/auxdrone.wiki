@@ -99,7 +99,7 @@ The remaining parts are organized into 3 "epics":
 
 
 
-- [Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
+- [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
 This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df3ef003-ecc7-40e3-a276-0d3b751b17fb)
