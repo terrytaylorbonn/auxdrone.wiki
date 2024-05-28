@@ -41,7 +41,7 @@ I initially tried to find answers in a [discussion group thread](https://discuss
 
 This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
 
-### 2 What exactly is EdgeTX, ELRS ?? (i am still not sure)
+### 2 What exactly is EdgeTX, ELRS? (I am still not sure)
 
 #### 2.1a google "what is express elrs" AI Overiew
 
