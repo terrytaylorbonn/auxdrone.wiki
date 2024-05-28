@@ -10,9 +10,6 @@ This wiki starts out with
 
 
 <!-- Then the first part (a wiki "part" has several, if not many, large word .docx files on its own [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)):
-
-
-
 - [1 Total simulation](Part-1-Total-simulation) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. You probably want to skip this, but it is interesting to explore all the basics (except using RC) of drones and AI without actually buying/building anything. But its not simple to set up.-->
 
   
@@ -20,6 +17,13 @@ This wiki starts out with
 
 <!-- *Note: The organization of this wiki reflects what I understood from reading various material. You read concepts, then (1) simulate, then for each part buying whatever parts you need ("shopping list"). Part 2 use AI HW (because AI is hard and putting a copter into the air is easy, so the experts led me to believe), thne (3) HITL, then platforms FPV (Sbee) and Pixhawk 6c. Then part 5 integrate AI, then build real mission platforms (long-term goal).  Its still a good overall wiki structure. But its probably best to skip the simulation until later (its more difficult often than necessary, and the value a beginner gets from it is quite limited).* -->
 
+
+
+<br>
+The remaining parts are organized into 3 "epics":
+- [Epic 1: Building/flying the 4-5 basic platforms](Wiki-organization#epic-1-buildingflying-the-4-5-basic-platforms)
+- [Epic 2: Adding AI missions to your drone](Wiki-organization#epic-2-adding-ai-missions-to-your-drone)
+- [Epic 3: Advanced tech and tools (firmware/ROS dev, AI, HITL, SIM)](Wiki-organization#epic-3-advanced-tech-and-tools-firmwareros-dev-ai-hitl-sim)
 
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
@@ -30,8 +34,6 @@ This wiki starts out with
 <!--Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. -->
 
 
-<br>
-The remaining parts are organized into 3 "epics":
 
 
 
