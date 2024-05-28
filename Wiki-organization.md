@@ -78,7 +78,7 @@ The remaining parts are organized into 3 "epics":
 
 <!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
-### Epic 2: Adding AI to your drone
+### Epic 2: Adding AI missions to your drone
 
 
 
