@@ -66,7 +66,7 @@ The above text gave me a vague idea at best. This video is one of the best, but 
 - No overview, no content structure (and it 65 mins long)
 - No concepts section
 
-Note: The most important part of the video is @5:35, where he explains the open source business model: **"The key thing about open source, the developers are volunteers, so treat them with kid gloves**. 
+Note: The most important part of the video is @5:35, where he explains the open source business model: **"The key thing about open source, the developers are volunteers, so treat them with kid gloves"**. 
 
 #### 2.2 : The Google "What is express elrs" AI generated overiew
 
