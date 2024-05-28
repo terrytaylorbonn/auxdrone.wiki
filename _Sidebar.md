@@ -43,7 +43,7 @@
 - [4a.4 (3) RC config (Tx<>Rx<>FC)](4.3-Peripherals-config) 24.0515
 - **[4a.5 Flight 1a (inside)](4a.5-Flight-1a)** 
 - [4a.7 GPS config](4.7-Video-GPS-config) 24.0518
-- [4a.8 FC modes (using GPS)](xxxxxxxxxxxxxxxxx)
+- [4a.8 FC modes (using GPS)](4a.8-FC-modes-using-GPS)
 - **[4a.5 Flight 1b (crash)](4a.5-Flight-1)**
 - [4a.11 Video config](4.7-Video-GPS-config) 24.0518
 - **[4a.5 Flight 1c (crash+burn)](4a.5-Flight-1c)** 24.0523
