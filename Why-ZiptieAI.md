@@ -122,9 +122,8 @@ Main steps
 
 ### 4 A wiki + docx's is the best doc format 
 
-A drone is a very complex flying machine. All config details matter. 
-
-Wiki + docx's can
+A drone is a very complex flying machine. All config details matter. Wiki + docx's can
+- **Provide an global, organized big-picture view of the drone world.** The blogger videos by comparison are at most organized into a bunch of playlists. There is not structured organization of all of their content.
 - Guide you step-by-step through complex startups 
 - Be maintained and updated easily (not possible with Youtube videos)
 
