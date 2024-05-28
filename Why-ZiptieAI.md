@@ -160,72 +160,41 @@ Please note:
 - No overview of what we need to do.
 - No system diagram.
 
-@17:30 "3 ways to flahs firmware... i will show you all.. "
-no please show me the simplest way !!
-passthru... too compolicated to udnerstand
-@1920 method 2: you need drivers.
+@17:30 "There are 3 ways to flash. I will show you all 3." No please show me the simplest way! The passthru method is too complicated for even him to understand. @19:20 Method 2 requires the installation of drivers on your PC.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2c5b87dd-d801-4a74-9830-653596eb33de)
 
-@2100 the way #3 we want, show this last. the easiest way (show this last)
-but there are 2 sub-methods... both he will show
-(confused yet? you never get a simple step by step for the simplest main way).
+@21:00 He shows method #3, the one beginners all want. The easiest way. But 2 sub-methods, and he will show both (confused yet? You never get a simple step by step for the simplest main method. I have been working on this stuff on and off now for 2 months, yet I still struggle to follow this video.
 
-i have been working on this stuff for 2 months,
-but at this piont just watching again i struggle to follow.
-
-@2430  TX module firmware update ... some crap module
-
-an error that is not an erro.
+@24:30 TX module firmware update for some crap module. An error that is not an error. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/58dca701-0a4e-4e78-852d-45226b260432)
 
-@2515 he turns internal rf off// external on WHY DO THIS!!!!!!
-
-@2530 talks about home wifi network... this is easiest way.
-   now (at @26 of @37 he finally shows this)
-   making a separate network if you dont trust.
-
-@2730 
+@25:30 He finally talks about the home Wiki network which is the easiest way. @26 and @37 he finally shows this for TX/RX. @27:30 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/10c9955a-b973-4c11-b838-96a96f3a4fba)
 
-@28 flash by selecting wifi.
-WHAT DOES FLASH DO??
+@28 flash by selecting wifi. WHAT DOES FLASH DO??
 
-@2840 2 ways to flash receivers 
+@28:40 2 ways to flash receivers:
+- Via wifi (recommeneded).
+- Betaflight passthrough. A complicate method.
 
-1 via wifi (recommened)
+Is this what ELRS is, the FW to connect to the wifi?
 
-2 bf passthru
-- 1 appears in wifi.
-- 2 build
-- 3 copy firmeware. rx.
-- 4 update <br>
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c35e88c-5c84-48fd-98d5-f1788b213861)
-- 5 finally connect to home network.
+@30:50 Describing the insanely complex method of passthrough on RX's. Solder then remove some bridge. @31:30 "OMG Why would you ever do this?". Then why show it?
 
-IS THIS WHAT ELRS IS.. THE FW to conect to wifi?
+@32:00 Flashing via FTDI. "Obscure method, only if you brick your module."
 
-@3050 PASSTHRU ... COMPLCATED
-solder then remove some bridge.
-@3130 "OMG .. why would you ever do this?"
+@32:30 "Before doign that look at lua scripts:
+- Packet rate options (WHY TALK ABOUT THIS!)
+- Telem ratio
+- Switch mode hybrid > wide
+- Aux1 must be high armed or you will have probelems
+- Max power
+- Dynamic power
 
-@3200 FLASHING VIA FTDI "obscure... for if you brick your module"
-
-@3230  before doing that look at lua scripts
-1 packet rate  options (WHY TALK ABOUT THIS!!!!!!)
-2 telem ratio
-3 switch mode    hybrid > wide
-4 aux1 must be high armed ... or have probelems
-5 max power
-6 dynamic power
-
-@3650 "and that is everythign you could possibly want to know" 
-a good joke :).
-
-i hope this enough to get started... NO IT WASNT.
-that is obvious.
+I am confused. @36:50 "And that is everything you could possibly want to know". Yea, right. :) It was far from enough to get started and he knew that.
 
 ### 8 summary
 
