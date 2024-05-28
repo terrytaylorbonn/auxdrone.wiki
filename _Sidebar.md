@@ -74,6 +74,7 @@
 **[6b (AI) Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.1 Mine clearance](6b.1-Mine-clearance)  
 - [6b.2 Target lockon](6b.2-Target-lockon)  
+- [6b.3 Stealth drone (intermittent comms](6b.3-Stealth-drone-intermittent-comms)  
 
 ----------------------
 
