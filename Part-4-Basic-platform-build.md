@@ -1,5 +1,8 @@
 (reorganized 24.0520,0523,0528)
 
+24.0528 page names are not all correct.. but i think links all work, structure is correct.
+test flight later today.
+
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
 - [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews). Tech background (detailed, useful) for about 10 different drone tech topics that will help you understand important (relevant) aspects of the basic platform build.
