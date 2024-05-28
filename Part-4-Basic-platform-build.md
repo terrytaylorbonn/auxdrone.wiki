@@ -16,7 +16,7 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
     - [4a.5 Flight 1b (so far 3 crashes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1)
   - Flight 1c (inside): Video (camera, VTX, video receiver)
     - [4a.11 Video config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config) 
-    - [4a.5 Flight 1c (future)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1c) 
+    - [4a.5 Flight 1c (24.0518?)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1c) 
 - Flight 2 (move to carbon fiber frame)
   - [4a.6 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig)
   - [4a.9 Flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2)
