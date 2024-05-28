@@ -32,6 +32,10 @@ A good example of what I mean is the arduous process I went through to setup an 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
 
+
+
+
+
 ### 1 The needle in the haystack ("honesty, is such a lonely word...") 
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
@@ -44,30 +48,40 @@ I initially tried to find answers in a [discussion group thread](https://discuss
 
 This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
 
-### 2 What exactly is EdgeTX, ELRS? (I am still not sure)
-
-#### 2.1a google "what is express elrs" AI Overiew
-
-ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems. 
-
-
-#### 2.1b [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) @400
-
-"i want to show you what express lrs is all about... its radio tech... its lora, spread spectrum, its just a different way to modulate rf frequencies"
-what??? WE DONT NEED TO Know this TO USE IT!!!
-a modulation technique? this is what 
-
-**@455 what express does: they package modulation capability into sw/fw that you can use in modules on your radio** express lrs is open source responsible for doing this
-
-**@535 key thing about open source.. these are volunteers, so treat tehm with kid gloves**. he sums it up perfectly.
 
 
 
-#### 2.2 google "what is edgetx" AI Overiew
 
-EdgeTX is open-source firmware for remote control (RC) transmitters used in hobbyist activities like flying. It's a customizable platform that supports many RC protocols and is compatible with a variety of transmitters from different manufacturers. 
 
-from edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
+### 2 What exactly is EdgeTX and ELRS? (I am still not sure)
+
+Here are a few explanations that will confuse you even more (the AI explanations are the best, but they only rehash what they find elsewhere).
+
+#### 2.1 A good Youtube video [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) 
+
+@4:00 "I want to show you what Express LRS is all about. It about radio tech, its Lora, spread spectrum, its just a different way to modulate rf frequencies... @4:55 They package modulation capability into SW/FW that you can use in modules on your radio. ELRS is responsible for doing this."  
+
+The above text gave me a vague idea at best. This video is one of the best, but it has
+- No functional diagrams.
+- No overview, no content structure (and it 65 mins long)
+- No concepts section
+
+Note: The most important part of the video is @5:35, where he explains the open source business model: **"The key thing about open source, the developers are volunteers, so treat them with kid gloves**. 
+
+#### 2.2 : The Google "What is express elrs" AI generated overiew
+
+The best explanation I have found: "ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems."
+
+#### 2.3 The Google "What is EdgeTX" AI generated overiew
+
+Again, the best explanation I have found: "EdgeTX is open-source firmware for remote control (RC) transmitters used in hobbyist activities like flying. It's a customizable platform that supports many RC protocols and is compatible with a variety of transmitters from different manufacturers."
+
+From Edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
+
+
+
+
+
 
 ### 3 My understanding (best guess) of the (1) RC/TX components and (2) config process
 
