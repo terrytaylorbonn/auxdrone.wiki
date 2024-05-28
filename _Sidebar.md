@@ -78,7 +78,7 @@
 
 ----------------------
 
-**[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
+**[6 Platform 3: Pixhawk6c/PX4 with AI](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
 - (TODO) 
 
 **[6b (AI) Mission platforms](Part-6b-Mission-platforms)** 24.0508
