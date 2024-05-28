@@ -22,8 +22,11 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
   - [4a.9 Flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2)
 - Flight 3 Missions (HITL?) + tuning
   - [4a.10 Mission](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.7-Flight-modes-and-missions) 
-  - [4a.12 Tuning, etc](https://github.com/terrytaylorbonn/auxdrone/wiki/4.z-Tuning)
-  - [4a.13 Flight 3 (HITL?/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.y-Flight-3)
+  - [4a.12 Tuning, etc](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.12-Tuning)
+  - [4a.13 Flight 3 (HITL?/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.13-Flight-3_missions-tuning)
+
+
+
 
 <!--
 - [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
@@ -65,4 +68,5 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 - [4a.5 SpeedyBee F405v3 config](4.5a-SpeedyBee-F405v3-config) (for the FPV drone)
 - [4a.6 Video/GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config)
 - [4a.7 Flight rig](4.6-Flight-rig). Move the build to a manufactured frame (for the FPV), or simply improve the test rig.
--->
+-->[4a.12 Tuning, etc](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.12-Tuning)
+[4a.13 Flight 3 (HITL?/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.13-Flight-3_missions-tuning)
