@@ -202,7 +202,7 @@ but there are 2 sub-methods... both he will show
 i have been working on this stuff for 2 months,
 but at this piont just watching again i struggle to follow.
 
-@2430  TX module firmware update ... some shit module
+@2430  TX module firmware update ... some crap module
 
 an error that is not an erro.
 
