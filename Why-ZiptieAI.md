@@ -66,7 +66,7 @@ EdgeTX is open-source firmware for remote control (RC) transmitters used in hobb
 
 from edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
 
-### 3 My best guess at the (1) RC/TX components and (2) config process
+### 3 My understanding (best guess) of the (1) RC/TX components and (2) config process
 
 Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
