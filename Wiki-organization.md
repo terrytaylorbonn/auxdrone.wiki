@@ -106,12 +106,12 @@ This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLi
 
 
 
-- [2 AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part 1, but with (below right) a real companion computer and camera. 
+- [2 AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part [1 Total simulation](Part-1-Total-simulation), but with (below right) a real companion computer and camera. 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
-- [3 FC (HITL)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as part 2, but with (below right in red) a real FC (Pixhawk 6c) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are simulated). 
+- [3 FC (HITL)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as part [2 AI HW](Part-2-Real-AI-HW), but with (below right in red) a real FC (Pixhawk 6c) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are simulated). 
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
