@@ -19,7 +19,7 @@ The following summarization of my experiences setting up a RC/receiver* (see dia
 - 5 youtube videos cant guide you through such complex setups
 - 6 the youtube blogger business model... sell stuff 
 - 7 An example from one of my favorite exepert bloggers
-- 8 summary
+- [8 Summary](Why-ZiptieAI#8-summary)
 
 *The following shows the 
 - (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
