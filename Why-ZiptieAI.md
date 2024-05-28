@@ -18,7 +18,7 @@ A good example of what I mean is the arduous process I went through to setup an 
 - [3 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#3-my-best-guess-an-edgetxelrs-functional-overview)
 - [4 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#4-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
 - [5 A wiki + docx's is the best doc format](Why-ZiptieAI#5-a-wiki--docxs-is-the-best-doc-format)
-- [6 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-youtube-blogger-business-model-is-to-sell-stuff) 
+- [6 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-the-youtube-blogger-business-model-is-to-sell-stuff) 
 - [7 An example from one of my favorite expert bloggers](Why-ZiptieAI#7-an-example-from-one-of-my-favorite-expert-bloggers)
 - [8 Summary](Why-ZiptieAI#8-summary)
 
