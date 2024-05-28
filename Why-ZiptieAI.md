@@ -137,43 +137,30 @@ The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time
 ### 7 An example from one of my favorite exepert bloggers
 
 [ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
-This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX.
+This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact).
 
-@200 open source.. thats what makes it appealing.
-the developer put all this work into the proejct.. becuase 
-they just want to.. i dont know! 
-whats wrong with them? i dont know.. but they created it.
+@2:00 "Open source is what makes ELRS appealing. The developers put all their work into the project for free! I don't know what's wrong with them!"
 
-@615 
+@6:15 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b2aebd1a-c62f-4e86-9901-33d9c955330c)
 
-@630 he starts showing steps, no step overviews, no specific hw.
-
-@710 does not explain about tx, rx
+@6:30 He starts showing the steps. No overview, no specific HW. He explains nothing about TX, RX.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b2eb09f7-10e1-44fe-8ccc-5ec1e80b1af7)
 
-i have at this point no idea what rx to buy.
+I have at this point no idea what RX to buy (I luckily chose the right one, but it took a long time to decide).
 
-@840 "lua script runs on radio and helps to config the system" ???
-@1120 finally start to do soemthing.
-@1200 get FC up and working and connect your RX. one sentence. 
-   thats all.
-then back to config Tx.
-@1420 BINDING
-binding 
-@1510 "i have all these modules... the privelege of being a youtuber i guess"...
-    these companies send him stuff for pushing their wares, not getting you started easily.
- they also help him with any tech problems.
-  this is how the business works. 
+@8:40 "A Lua script runs on a radio and helps to config the system." What does that mean? @11:20 We finally get started. @12:00 "Get FC up and working and connect your RX." One sentence. Thats all. Then back to configuring the Tx. @14:20 Binding. 
 
-NOTe
-- steps not numbered.
-- no overview of what we need to do.
-- no sys diagram.
+**@15:10 "I have all these modules. The privelege of being a Youtuber i guess."** Companies send him stuff for pushing their wares, not getting you started easily. They also help him with any tech problems. This is how the business works. 
 
-@1730 "3 ways to flahs firmware... i will show you all.. "
+Please note:
+- Steps are not numbered.
+- No overview of what we need to do.
+- No system diagram.
+
+@17:30 "3 ways to flahs firmware... i will show you all.. "
 no please show me the simplest way !!
 passthru... too compolicated to udnerstand
 @1920 method 2: you need drivers.
