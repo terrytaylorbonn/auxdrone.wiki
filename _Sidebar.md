@@ -50,8 +50,8 @@
 - [4a.6 Carbon fiber frame](4.6-Flight-rig) 
 - **[4a.9 Flight 2 (outside)](4a.8-Flight-2)**
 - [4a.10 Mission](4a.7-Flight-modes-and-missions) 24.0521
-- [4a.12 Tuning, etc](4.z-Tuning) 
-- **[4a.13 Flight 3 (HITL?/outside)](4a.y-Flight-3)**
+- [4a.12 Tuning, etc](4a.12-Tuning) 
+- **[4a.13 Flight 3 (HITL?/outside)](4a.13-Flight-3_missions-tuning)**
 <!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission .. MAKE SURE RTH WORKS!! -->
 
 **[4a-2 Platform 1b: SBeeF405/Betaflight](4a-2-Platform-1b-SBeeF405-Betaflight)** (TODO)
