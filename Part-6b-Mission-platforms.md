@@ -7,5 +7,5 @@ This would use the tech intro'd in
 - Any required extra [advanced platform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) (in this case infrared)
 
 (These are just skeleton examples for now)
-- [6.1 Mine clearance](https://github.com/terrytaylorbonn/auxdrone/wiki/6.1-Mine-clearance)
-- [6.2 Target lockon](https://github.com/terrytaylorbonn/auxdrone/wiki/6.2-Target-lockon)
+- [6b.1 Mine clearance](https://github.com/terrytaylorbonn/auxdrone/wiki/6.1-Mine-clearance)
+- [6b.2 Target lockon](https://github.com/terrytaylorbonn/auxdrone/wiki/6.2-Target-lockon)
