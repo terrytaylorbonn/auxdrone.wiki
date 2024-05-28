@@ -2,13 +2,15 @@
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
 
+### The lack of user friendliness in the hobbyist drone (quadcopter) world
+
 The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say maybe even a bit *hostile to newcomers*. 
 - The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users (after working with Chinese drone parts and open source SW for months, when I first started working with European STM32 products (some test boards and SW tools) a few months ago, I was (pleasantly) shocked by the quality of the HW, SW, and docs). 
 - The experienced drone builders/fliers are truly a blessing. But they sometimes (seems to me) don't really understand the underlying principals and engineering of much of what they are using. They just know what to do from experience. Its really difficult to follow their instructions.
 - The professional Youtube video bloggers are also a great help, but I get the impression that they are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. Their videos look impressive at first, but when you try to replicate what they did, you discover that they kind of failed to mention quite a lot of rather important details (but they did get you to buy their sponsors drone stuff). **These bloggers never provide parameter files or a complete description of their final setup (and details are everything for complex flying machines like quadcopters).** 
 - The expert programmers who work on open source projects are great people who give free advice (or sometimes ask you to "but a coffee" first), but their general attitude toward newcomers reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. Those colleagues (who were desperate to work under Western management for Western currency), in response to my typically Western claim that you have to make a product easier to user for the customer if you want it to be successful, matter-of-factly responded with the traditional (Soviet) thinking that customers who wanted to use our software had to be willing to spend the time to figure out how to use it. 
 
-### An example of what I wrote above
+### An example of what I mean
 
 The following summarization of my experiences setting up a RC/receiver* (see diagram below) will give you an idea of what you must be ready for if you want to get started in the drone world.   
 - [1 The needle in the haystack ("honesty, is such a lonely word...")](Why-ZiptieAI#1-the-needle-in-the-haystack-honesty-is-such-a-lonely-word)
