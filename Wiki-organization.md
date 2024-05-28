@@ -19,13 +19,14 @@ This wiki starts out with
 
 
 
-<br>
+
 The remaining parts are organized into 3 "epics":
 
 - [Epic 1: Building/flying the 4-5 basic platforms](Wiki-organization#epic-1-buildingflying-the-4-5-basic-platforms)
 - [Epic 2: Adding AI missions to your drone](Wiki-organization#epic-2-adding-ai-missions-to-your-drone)
 - [Epic 3: Advanced tech and tools (firmware/ROS dev, AI, HITL, SIM)](Wiki-organization#epic-3-advanced-tech-and-tools-firmwareros-dev-ai-hitl-sim)
 
+<br><br>
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
 
