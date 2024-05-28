@@ -120,39 +120,25 @@ Main steps
 
 
 
-### 4 youtube videos cant guide you throught such complex setups
+### 4 A wiki + docx's is the best doc format 
 
-wiki+docx's (what i do) is much better.
-- the first docx version is a lab notebook, trying to jot down any detail that might later be needed.
-- gradually take that lab notebook and rework into a user guide.
+A drone is a very complex flying machine. All config details matter. 
 
-the edgetx/elrs doc does look pretty, and its not easy to read.
-but the next time i have to go thru the torture of setting up edgetx, 
-i will find the details i need, and i can easily update it.
+Wiki + docx's can
+- Guide you step-by-step through complex startups 
+- Be maintained and updated easily (not possible with Youtube videos)
 
-you cant do that with a youtube video (or fancy websites).
-The videos can not be maintained.
+The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time i have to go thru the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
 
-### 5 the youtube blogger business model... sell stuff 
+### 5 Youtube blogger business model is to sell stuff
 
-but maintaining really useful info is not the point of the pro blogger youtubes. its about their profession: getting clicks and selling stuff from manufacturers.
-
-- 1 youtube videos seem to always bypass the RC<>RX setup.   they just say "i cover that in another video". then they then use some old receiver that works with their old rc tx. Its because they dont want to bother trying to do edgetx.
-- 2 in that "other video" they dont show the step by step for a single tx/rx.  they might show a bunch of rx's, and say "choose whatever you want". this makes you select an rx easliy that does not work.. and then you end up buying another and anotehr until you get something working. (and thats good for their sponsors that give them free stuff).
-
+- Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
+- They dont show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
 
 ### 6 An example from one of my favorite exepert bloggers
 
 [ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
-this expert is pure gold. 
-he really helped me get an idea of what needs to be done.
-
-but often (usually) his videos did not provide complete info i needed to get going.
-I would have bought whatever he did a video on...
-but he never talks about a single very detailed example.
-and so i was always lost.
-
-The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX.
+This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX.
 
 @200 open source.. thats what makes it appealing.
 the developer put all this work into the proejct.. becuase 
