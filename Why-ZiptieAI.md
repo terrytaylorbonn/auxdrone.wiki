@@ -2,7 +2,7 @@
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
 
-### The lack of user friendliness in the hobbyist drone (quadcopter) world
+### The lack of newcomer friendliness in the hobbyist drone (quadcopter) world
 
 The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say maybe even a bit *hostile to newcomers*. 
 - The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users (after working with Chinese drone parts and open source SW for months, when I first started working with European STM32 products (some test boards and SW tools) a few months ago, I was (pleasantly) shocked by the quality of the HW, SW, and docs). 
