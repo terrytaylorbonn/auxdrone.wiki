@@ -12,7 +12,7 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
     - [4a.5 Flight 1a (inside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1a)
   - Flight 1b (outside): GPS and flight modes
     - [4a.7 GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config) 
-    - [4a.8 FC modes (using GPS)](https://github.com/terrytaylorbonn/auxdrone/wiki/xxxxxxxxxxxxxxxxx)
+    - [4a.8 FC flight modes (using GPS)](4a.8-FC-modes-using-GPS)
     - [4a.5 Flight 1b (crash)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1)
   - Flight 1c (inside): Video (camera, VTX, video receiver)
     - [4a.11 Video config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config) 
