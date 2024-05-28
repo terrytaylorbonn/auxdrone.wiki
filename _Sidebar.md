@@ -81,9 +81,9 @@
 **[5 Platform 3: Pixhawk6c/PX4 with AI](Part-5-Mission-platform-build)** 
 - (TODO) 
 
-**[6 (AI) Mission platforms](Part-6-Mission-platforms)** 24.0508
-- [6.1 Mine clearance](6.1-Mine-clearance)  
-- [6.2 Target lockon](6.2-Target-lockon)  
+**[6b (AI) Mission platforms](Part-6b-Mission-platforms)** 24.0508
+- [6b.1 Mine clearance](6b.1-Mine-clearance)  
+- [6b.2 Target lockon](6b.2-Target-lockon)  
 
 ----------------------
 
