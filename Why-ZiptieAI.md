@@ -74,6 +74,14 @@ Nowhere have i seen overview diagram of the RC/TX components and the config proc
 
 A very rough first draft. 
 
+- EdgeTX (TX/RX firmware, basically like OS)
+  - (O1) PC makes connection to TX via wifi and Edgetx (edgetx implements wifi on tx).
+  - (O2) Click SYS button on TX to access edgetx settings (?).
+  - (O3) Edgetx has access to ELRS (??)
+  - (O4,O5) same on receiver. 
+    
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/60e42cc2-e7b5-4486-a12c-985aae50a2ca)
+
 
 - ELRS (radio tranmission flow, basically like low-level OS network drivers)
   - Sticks and buttons (T1) on the RC are inputs to model.
@@ -89,14 +97,6 @@ A very rough first draft.
   - (L3) this allows to use lua provided options on screen to modify (L3) ELRS radio settings, such as "limit max power".
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/546d971c-f145-4924-b816-2348b0d99bf0)
-
-- EdgeTX (TX/RX firmware, basically like OS)
-  - (O1) PC makes connection to TX via wifi and Edgetx (edgetx implements wifi on tx).
-  - (O2) Click SYS button on TX to access edgetx settings (?).
-  - (O3) Edgetx has access to ELRS (??)
-  - (O4,O5) same on receiver. 
-    
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/60e42cc2-e7b5-4486-a12c-985aae50a2ca)
 
 #### (2) config process
 
