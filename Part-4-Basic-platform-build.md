@@ -63,6 +63,9 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/147a8e4e-3767-4c77-b612-97ccdb5dce56)
 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0c899fe6-02c3-44ea-9117-37345fa83e24)
+
+
 <!--
 - [4a.1 Batteries](4.1-Batteries)
 - [4a.2 Test rig](4.2-Test-rig). I built a "test rig" as my copter frame (for the FPV build). This gave me lots of space for my first build. I highly recommend this.
