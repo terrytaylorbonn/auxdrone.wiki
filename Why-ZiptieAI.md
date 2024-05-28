@@ -14,12 +14,12 @@ The hobbyist drone world is surprisingly not only *not user friendly*, but I wou
 The following summarization of my experiences setting up a RC/receiver* (see diagram below) will give you an idea of what you must be ready for if you want to get started in the drone world.   
 - 1 The needle in the haystack ("honesty, is such a lonely word...") 
 - 2 What exactly is EdgeTX, ELRS ?? (i am still not sure)
-- 2b My best guess at the (1) RC/TX components and (2) config process
-- 3 The rocket science reuqired to setup radio controllers ... what did i have to do?
-- 4 youtube videos cant guide you through such complex setups
-- 5 the youtube blogger business model... sell stuff 
-- 6 An example from one of my favorite exepert bloggers
-- 7 summary
+- 3 My best guess at the (1) RC/TX components and (2) config process
+- 4 The rocket science reuqired to setup radio controllers ... what did i have to do?
+- 5 youtube videos cant guide you through such complex setups
+- 6 the youtube blogger business model... sell stuff 
+- 7 An example from one of my favorite exepert bloggers
+- 8 summary
 
 *The following shows the 
 - (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
@@ -66,7 +66,7 @@ EdgeTX is open-source firmware for remote control (RC) transmitters used in hobb
 
 from edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
 
-### 2b My best guess at the (1) RC/TX components and (2) config process
+### 3 My best guess at the (1) RC/TX components and (2) config process
 
 Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
@@ -103,7 +103,7 @@ A very rough first draft.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
 
-### 3 The rocket science required to setup radio controllers ... what did i have to do?
+### 4 The rocket science required to setup radio controllers ... what did i have to do?
 
 [gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)
 doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401 (1)
@@ -120,7 +120,7 @@ Main steps
 
 
 
-### 4 A wiki + docx's is the best doc format 
+### 5 A wiki + docx's is the best doc format 
 
 A drone is a very complex flying machine. All config details matter. Wiki + docx's can
 - **Provide an global, organized big-picture view of the drone world.** The blogger videos by comparison are at most organized into a bunch of playlists. There is not structured organization of all of their content.
@@ -129,12 +129,12 @@ A drone is a very complex flying machine. All config details matter. Wiki + docx
 
 The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time i have to go thru the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
 
-### 5 Youtube blogger business model is to sell stuff
+### 6 Youtube blogger business model is to sell stuff
 
 - Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
 - They dont show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
 
-### 6 An example from one of my favorite exepert bloggers
+### 7 An example from one of my favorite exepert bloggers
 
 [ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
 This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX.
@@ -240,7 +240,7 @@ a good joke :).
 i hope this enough to get started... NO IT WASNT.
 that is obvious.
 
-### 7 summary
+### 8 summary
 
 So if you want to succeed, i recommend highly
 - look for specific instructions for specific harware. **buy hardware to fit the instructions**
