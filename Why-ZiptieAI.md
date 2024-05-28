@@ -18,7 +18,7 @@ The following summarization of my experiences setting up a RC/receiver* (see dia
 - [3 My understanding (best guess) of the (1) RC/TX components and (2) config process](Why-ZiptieAI#3-my-understanding-best-guess-of-the-1-rctx-components-and-2-config-process)
 - [4 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#4-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
 - [5 A wiki + docx's is the best doc format](Why-ZiptieAI#5-a-wiki--docxs-is-the-best-doc-format)
-- [6 Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-youtube-blogger-business-model-is-to-sell-stuff) 
+- [6 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-youtube-blogger-business-model-is-to-sell-stuff) 
 - [7 An example from one of my favorite expert bloggers](Why-ZiptieAI#7-an-example-from-one-of-my-favorite-expert-bloggers)
 - [8 Summary](Why-ZiptieAI#8-summary)
 
@@ -130,7 +130,7 @@ A drone is a very complex flying machine. All config details matter. Wiki + docx
 
 The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time i have to go thru the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
 
-### 6 Youtube blogger business model is to sell stuff
+### 6 The Youtube blogger business model is to sell stuff
 
 - Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
 - They dont show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
