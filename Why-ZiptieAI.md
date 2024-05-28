@@ -21,7 +21,10 @@ The following summarization of my experiences setting up a RC/receiver* (see dia
 - 6 An example from one of my favorite exepert bloggers
 - 7 summary
 
-*The following shows an RC (TX, radio controller) and TX (receiver), which bascially translate movements of sticks/switches on the RC into messages sent to the flight controller (FC) that then modifies the rotor motor speed to implement what the stick movements indicate (button usually indicate flight modes)
+*The following shows the 
+- (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
+- (2) RX (aka receiver), which basically translates the radio signals into flight commands that are sent to the 
+- (3) flight controller (FC) that then modifies the rotor motor speed to implement the flight movements / modes the pilot requested (by moving the sticks / switches on the RC). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
