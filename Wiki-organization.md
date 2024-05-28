@@ -30,8 +30,6 @@ This wiki starts out with
 <!--Below (middle) the sim copter with its sim companion computer + sim camera and (right) the sim objects it AI-recognized in the sim world. -->
 
 
-
-<!-- 222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 <br>
 The remaining parts are organized into 3 "epics":
 
@@ -76,7 +74,7 @@ The remaining parts are organized into 3 "epics":
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9e116d8-8dda-443e-abe7-718e06603462)
 
 
-<!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
+<!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
 ### Epic 2: Adding AI missions to your drone
 
@@ -98,7 +96,10 @@ The remaining parts are organized into 3 "epics":
 
 
 
-### Epic 3: Advanced tech and tools (firmware/ROS dev, AI, FC HITL)
+<!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
+
+
+### Epic 3: Advanced tech and tools (firmware/ROS dev, AI, HITL, SIM)
 
 
 
