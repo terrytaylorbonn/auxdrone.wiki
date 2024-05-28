@@ -90,7 +90,7 @@
 **[Firmware/ROS dev](Part-F-Firmware-ROS-dev)** 
 
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
-  - [4.4 Firmware build](4.4-Firmware-build) 
+<!--  - [4.4 Firmware build](4.4-Firmware-build) -->
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 - [5.4 ROS](5.4-ROS)
 - [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
