@@ -13,10 +13,10 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
   - Flight 1b (outside): GPS and flight modes
     - [4a.7 GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config) 
     - [4a.8 FC flight modes (using GPS)](4a.8-FC-modes-using-GPS)
-    - [4a.5 Flight 1b (crash)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1)
+    - [4a.5 Flight 1b (so far 3 crashes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1)
   - Flight 1c (inside): Video (camera, VTX, video receiver)
     - [4a.11 Video config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config) 
-    - [4a.5 Flight 1c (crash+burn)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1c) 
+    - [4a.5 Flight 1c (future)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1c) 
 - Flight 2 (move to carbon fiber frame)
   - [4a.6 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig)
   - [4a.9 Flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2)
