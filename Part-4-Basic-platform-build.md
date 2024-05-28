@@ -2,7 +2,7 @@
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
-[FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
+- [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
 - Flight 1
   - [4a.1 (2) Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
   - [4a.2 (1) Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries)
