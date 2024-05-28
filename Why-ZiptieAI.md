@@ -91,7 +91,7 @@ A very rough first draft.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f9adfb39-00ca-4372-9717-e6f76496f782)
 
-- LUA scripts
+- LUA scripts (kind of like Contro Panel in Windows (??))
   - (L1) download ELRS scripts to PC, then from PC to TX (L2). 
   - the edgetx OS can run the compiled lua scripts, giving access to internal functionality.
   - (L3) this allows to use lua provided options on screen to modify (L3) ELRS radio settings, such as "limit max power".
