@@ -12,14 +12,16 @@ The hobbyist drone world is surprisingly not only *not user friendly*, but I wou
 ### An example of what I wrote above
 
 The following summarization of my experiences setting up a RC/receiver* (see diagram below) will give you an idea of what you must be ready for if you want to get started in the drone world.   
-- 1 The needle in the haystack ("honesty, is such a lonely word...") 
-- 2 What exactly is EdgeTX, ELRS ?? (i am still not sure)
-- 3 My best guess at the (1) RC/TX components and (2) config process
-- 4 The rocket science reuqired to setup radio controllers ... what did i have to do?
-- 5 youtube videos cant guide you through such complex setups
-- 6 the youtube blogger business model... sell stuff 
-- 7 An example from one of my favorite exepert bloggers
+- [1 The needle in the haystack ("honesty, is such a lonely word...")](Why-ZiptieAI#1-the-needle-in-the-haystack-honesty-is-such-a-lonely-word)
+- [2 What exactly is EdgeTX, ELRS? (I am still not sure)](Why-ZiptieAI#2-what-exactly-is-edgetx-elrs-i-am-still-not-sure)
+- [3 My understanding (best guess) of the (1) RC/TX components and (2) config process](Why-ZiptieAI#3-my-understanding-best-guess-of-the-1-rctx-components-and-2-config-process)
+- [4 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#4-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
+- [5 A wiki + docx's is the best doc format](Why-ZiptieAI#5-a-wiki--docxs-is-the-best-doc-format)
+- [6 Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-youtube-blogger-business-model-is-to-sell-stuff) 
+- [7 An example from one of my favorite expert bloggers](Why-ZiptieAI#7-an-example-from-one-of-my-favorite-expert-bloggers)
 - [8 Summary](Why-ZiptieAI#8-summary)
+
+
 
 *The following shows the 
 - (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
