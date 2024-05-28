@@ -198,21 +198,15 @@ I am confused. @36:50 "And that is everything you could possibly want to know". 
 
 --------------------------------
 
-Josh has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s).
+Josh has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video, and just wanted something that showed how to do the basics. Viewers just want to show how to bind. He then talks about all the basics he wont cover in this video. :)
 
+### 8 Summary
 
-
-### 8 summary
-
-
-
-
-So if you want to succeed, i recommend highly
-- look for specific instructions for specific harware. **buy hardware to fit the instructions**
-- build hands on. slowly, repeating steps.
-- document if you do anything special.
-- patience.
-- **ziptie mentality. if something doesnt work, then ziptie in something that does.** I spent weeks (month?) trying to get Arudpilot running on both the FPV (small) and Pixhawk (large) drones. Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
+If you want to succeed in drones, I highly recommend the following:
+- Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
+- Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later.
+- Be patient.
+- Have the **Ziptie mentality. If something doesnt work, then ziptie in something that does.** I spent several weeks trying to get Arudpilot running on both the FPV (small) and Pixhawk (large) drones. Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
 
 
 
