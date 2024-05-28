@@ -2,7 +2,7 @@
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
-- [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews). Tech background (detailed, useful) for about 10 different drone tech topics that will help you understand the basic platform build.
+- [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews). Tech background (detailed, useful) for about 10 different drone tech topics that will help you understand important (relevant) aspects of the basic platform build.
 - Flight 1: System integration (battery, FC/ESC, motors, RC/TX, GPS, Video) on a plywood test frame
   - Flight 1a (inside): Test frame, battery, FC/ESC, motors, RC/TX
     - [4a.1 (2) Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig)
