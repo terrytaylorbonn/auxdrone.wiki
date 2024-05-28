@@ -14,7 +14,7 @@ The hobbyist drone world is surprisingly not only *not user friendly*, but I wou
 
 A good example of what I mean is the arduous process I went through to setup an RC/receiver* (see diagram below). This example will give you a good idea of what you must be ready for if you want to get started in the drone world.   
 - [1 The needle in the haystack ("honesty, is such a lonely word...")](Why-ZiptieAI#1-the-needle-in-the-haystack-honesty-is-such-a-lonely-word)
-- [2 What exactly is EdgeTX, ELRS? (I am still not sure)](Why-ZiptieAI#2-what-exactly-is-edgetx-elrs-i-am-still-not-sure)
+- [2 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#2-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
 - [3 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#3-my-best-guess-an-edgetxelrs-functional-overview)
 - [4 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#4-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
 - [5 A wiki + docx's is the best doc format](Why-ZiptieAI#5-a-wiki--docxs-is-the-best-doc-format)
