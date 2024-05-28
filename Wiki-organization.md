@@ -81,9 +81,8 @@ The remaining parts are organized into 3 "epics":
 ### Epic 2: Adding AI to your drone
 
 
-6-Platform-3-Pixhawk6c-PX4-with-AI
 
-- [6 Platform 3: Pixhawk6c/PX4 with AI](6-Platform-3-Pixhawk6c-PX4-with-AI). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
+- [6 Platform 3: Pixhawk6c/PX4 with AI](6-Platform-3-Pixhawk6c-PX4-with-AI)([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/36cf95c8-b6c2-4de5-a753-cc03bb56008b)
 
