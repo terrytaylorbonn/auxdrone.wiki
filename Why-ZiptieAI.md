@@ -134,7 +134,7 @@ The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time
 - Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
 - They dont show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
 
-### 7 An example from one of my favorite exepert bloggers
+### 7 An example from one of my favorite expert bloggers
 
 [ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
 This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact).
