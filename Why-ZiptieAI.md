@@ -196,7 +196,16 @@ Is this what ELRS is, the FW to connect to the wifi?
 
 I am confused. @36:50 "And that is everything you could possibly want to know". Yea, right. :) It was far from enough to get started and he knew that.
 
+--------------------------------
+
+Josh has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s).
+
+
+
 ### 8 summary
+
+
+
 
 So if you want to succeed, i recommend highly
 - look for specific instructions for specific harware. **buy hardware to fit the instructions**
