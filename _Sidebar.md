@@ -24,6 +24,11 @@
 
 **[Shopping list](Shopping-list)** 24.0524
 
+**[7 Reference](Part-7-Reference)**
+- [7a Tech overviews](7a-Tech-notes)
+- [7b Config files](Part-7-Config-files)
+
+
 ----------------------
 
 **[1a: SBeeF405/INAV](Part-4-Basic-platform-build)** (24.0529)
@@ -85,9 +90,6 @@
 
 ----------------------
 
-**[7 Reference](Part-7-Reference)**
-- [7a Tech overviews](7a-Tech-notes)
-- [7b Config files](Part-7-Config-files)
 
 **[6b Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.0a (FPV) Minefield mapping](6b.0a-Minefield-mapping)  
