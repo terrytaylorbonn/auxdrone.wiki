@@ -8,7 +8,7 @@ This wiki starts out with
 - **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) 
 - [Shopping list](Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
-- [7 Reference (tech overviews + config files for the FPV/AI drone builds)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Reference info for the drone builds.
+- [7 Reference (tech overviews + config files for the FPV/AI drone builds)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Reference info for the drone builds (Epics 1 and 2).
 
 <!--
   - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I will write these docs becuause I have never found docs with a good understandable overview).<br>
