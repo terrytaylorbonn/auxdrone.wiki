@@ -3,4 +3,4 @@ Building and flying drones was NOT the easy part. During the past 6 months I jus
 The current dev process follows closely the wiki structure
 - Follows closely the 
  
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cbf4134b-a0b1-401d-b8e0-76c53ed4e290)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ef5d2c09-d444-458b-b91c-8900561ae6b4)
