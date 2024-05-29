@@ -21,9 +21,9 @@
 - [Development process (out of date)](Development-process)
 
 
-----------------------
-
 **[Shopping list](Shopping-list)** 24.0524
+
+----------------------
 
 **[4a Platform 1: SBeeF405/INAV](Part-4-Basic-platform-build)** (24.0528)
 - [FPV technical overviews](FPV-tech-overviews)
