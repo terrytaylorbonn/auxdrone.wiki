@@ -5,7 +5,7 @@ How ZiptieAI wiki (and Gdrive docs) got started:
 
 This wiki starts out with
 - **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
-- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) 
+- [Concepts (outdated)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) 
 
 
 
