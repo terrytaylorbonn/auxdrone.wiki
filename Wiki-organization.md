@@ -60,13 +60,6 @@ The remaining parts are organized into 3 "epics":
 - [4a-3 Platform 1c: SBeeF405/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
 
 
-- [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Provides some very useful files that you rarely find in any Youtube series tutorials:
-  - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I will write these docs becuause I have never found docs with a good understandable overview).<br>
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/25ed5a01-f8c7-447d-be3d-cdf6aaeba3ea)
-  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Most of the config of the drone (and a few other components) are totally define by these config files (that are rarely attached to Youtube expert demos). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). <br>
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/87047c00-ca4b-40f1-9562-8aa5c64e20c7) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/236017a1-dfe1-4d20-988b-729c2f38c835)
-
-
 <!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 <br>
 
@@ -106,7 +99,16 @@ The remaining parts are organized into 3 "epics":
 
 ### Epic 3: Advanced 
 
-(firmware/ROS dev, AI, HITL, SIM)
+(reference; firmware/ROS dev, AI, HITL, SIM)
+
+
+
+- [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Provides some very useful files that you rarely find in any Youtube series tutorials:
+  - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I will write these docs becuause I have never found docs with a good understandable overview).<br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/25ed5a01-f8c7-447d-be3d-cdf6aaeba3ea)
+  - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Most of the config of the drone (and a few other components) are totally define by these config files (that are rarely attached to Youtube expert demos). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). <br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/87047c00-ca4b-40f1-9562-8aa5c64e20c7) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/236017a1-dfe1-4d20-988b-729c2f38c835)
+
 
 
 - [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
