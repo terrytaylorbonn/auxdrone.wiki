@@ -12,7 +12,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 - [Why ZiptieAI?](Why-ZiptieAI)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 
-*Note: Git wiki is a great tool. Its "simple" and fast. But its not easy to change page names (such as "Home" for this page). So you may notice a page name in the right TOC that does not match the actual page name. Fixing such little mistakes takes a non-trivial amount of effort in Git wiki. I will fix such problems eventually (after things stabilize).*
+*Note: I keep rearranging the Git topics. And renaming Git pages is a bit complicated. So you may notice page headings that dont match the right column "TOC". I'll fix this later.*
 
 <!-- 
 <br><br>
