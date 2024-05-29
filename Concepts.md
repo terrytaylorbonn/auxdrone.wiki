@@ -1,8 +1,7 @@
-This section describes the core concepts for
-
-
-- [Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Mission-platforms)
-- [The "Ziptie" part](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Ziptie-part)
-- [The "AI" part](https://github.com/terrytaylorbonn/auxdrone/wiki/The-AI-part)
-- [Development process](https://github.com/terrytaylorbonn/auxdrone/wiki/Development-process)
+This section describes the core ZiptieAI concepts
+- [Platform build goals](Mission-platforms)
+- [The "Ziptie" part](The-Ziptie-part)
+- [The "AI" part](The-AI-part)
+- [Initial dev process (24.01)](Development-process)
+- [Current dev process (24.06)](Dev-process-current)
 
