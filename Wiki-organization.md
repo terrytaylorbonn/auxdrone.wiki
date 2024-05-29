@@ -48,16 +48,14 @@ The remaining parts are organized into 3 "epics":
 4 platforms = 4a Basic platform / SBee F405, 4a-2 Platform 1b: SBeeF405/Betaflight, 4b Platform 2: Pixhawk6c/PX4 (Gdrive), 5 Platform 3: Pixhawk6c/PX4 with AI (SKIP 4b-2 Platform 2b: Pixhawk6c/Ardupilot (too many problems.. maybe figure out later)). -->
 
 
-
-
-- [4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.  
+- [1a: SBee/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.  
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fbe23628-216a-4850-831c-38f3d264c2f4)
 
 
-- [4a-2 Platform 1b: SBeeF405/Betaflight](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
+- [1b: SBee/BF](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
 
-- [4a-3 Platform 1c: SBeeF405/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
+- [1c: SBee/AP](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
 
 
 <!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
