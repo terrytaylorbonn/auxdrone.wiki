@@ -66,7 +66,6 @@
 - [2a Technical overviews](Pix-tech-overviews)
 - [2a.1 Flight 1 (First flight (indoors))](2a.1-Pix-PX4-first-flight)
 
-
 <!--
 **[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
 - [4b.1 Batteries](4.b1-Batteries)
@@ -76,14 +75,11 @@
 - **[4b.7 6c Flight test](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig)** TODO
 -->
 
+**[2b: Pix6c/AP](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** 
+- Installed 24.04, but no motor movement
 
-
-
-**[4b-2 Platform 2b: Pixhawk6c/Ardupilot](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** (SKIP)
-- AP = Rabbit holes and outdated docs
-
-**[(GOAL) 6 Platform 3: Pix6c/PX4 with AI](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
-- (TODO) 
+**[2c: Pix6c/PX4 + AI (GOAL)](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
+- (TODO) X500 + camera + CC + AI 
 
 
 ----------------------
