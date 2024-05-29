@@ -62,10 +62,6 @@
 **[4b-2 Platform 2b: Pixhawk6c/Ardupilot](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** (SKIP)
 - AP = Rabbit holes and outdated docs
 
-**[7 Reference](Part-7-Reference)**
-- [7a Tech overviews](7a-Tech-notes)
-- [7b Config files](Part-7-Config-files)
-
 ----------------------
 
 **[6 Platform 3: Pixhawk6c/PX4 with AI](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
@@ -77,6 +73,12 @@
 - [6b.3 Stealth drone (burst comms)](6b.3-Stealth-drone-burst-comms)  
 
 ----------------------
+
+
+**[7 Reference](Part-7-Reference)**
+- [7a Tech overviews](7a-Tech-notes)
+- [7b Config files](Part-7-Config-files)
+
 
 **[5 Firmware/ROS dev](Part-5-Firmware-ROS-dev)** 
 
