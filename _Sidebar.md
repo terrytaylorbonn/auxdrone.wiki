@@ -53,11 +53,11 @@
 -->
 
 
-**[4a-2 Platform 1b: SBeeF405/Betaflight](4a-2-Platform-1b-SBeeF405-Betaflight)** (TODO)
-- How to replace INAV with BF on platform 1
+**[1b: SBeeF405/BF](4a-2-Platform-1b-SBeeF405-Betaflight)**
+- BF was first installation 24.04
 
-**[4a-3 Platform 1c: SBeeF405/Ardupilot](4a-3-Platform-1c-SBeeF405-Ardupilot)** (??)
-- (Installed this in early May, but could not get motors to turn)
+**[1c: SBeeF405/AP](4a-3-Platform-1c-SBeeF405-Ardupilot)**
+- Installed 24.05, but no motor movement
 
 
 ----------------------
