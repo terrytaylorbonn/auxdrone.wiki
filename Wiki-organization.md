@@ -48,14 +48,14 @@ The remaining parts are organized into 3 "epics":
 4 platforms = 4a Basic platform / SBee F405, 4a-2 Platform 1b: SBeeF405/Betaflight, 4b Platform 2: Pixhawk6c/PX4 (Gdrive), 5 Platform 3: Pixhawk6c/PX4 with AI (SKIP 4b-2 Platform 2b: Pixhawk6c/Ardupilot (too many problems.. maybe figure out later)). -->
 
 
-- [1a: SBee/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.  
+- [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.  
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fbe23628-216a-4850-831c-38f3d264c2f4)
 
 
-- [1b: SBee/BF](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
+- [1b: SBeeF405/BF](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
 
-- [1c: SBee/AP](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
+- [1c: SBeeF405/AP](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
 
 
 <!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
@@ -64,18 +64,18 @@ The remaining parts are organized into 3 "epics":
 ### Epic 2: AI platforms
 
 
-- [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
+- [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
 
 
 
-- [4b-2 Platform 2b: Pixhawk6c/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-2-Platform-2b-Pixhawk6c-Ardupilot). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
+- [2b: Pix6c/AP](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-2-Platform-2b-Pixhawk6c-Ardupilot). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
 
 
 
-- [6 Platform 3: Pixhawk6c/PX4 with AI](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
+- [2c: Pix6c/PX4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/36cf95c8-b6c2-4de5-a753-cc03bb56008b)
 
