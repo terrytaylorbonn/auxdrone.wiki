@@ -27,11 +27,11 @@
 
 **[1a: SBeeF405/INAV](Part-4-Basic-platform-build)** (24.0529)
 - [FPV technical overviews](FPV-tech-overviews)
-- [1a.1 Flight 1 (First flight (indoors))](1a-1 SBee/INAV first flight)
-- [1a.2 Flight 2 (GPS, flight modes)](1a-2 SBee/INAV GPS/modes)
-- [1a.3 Flight 3 (video)](1a-3 SBee/INAV video)
-- [1a.4 Flight 4 (carbon frame)](1a-4 SBee/INAV carbon frame)
-- [1a.5 Flight 5 (tuning, missions)](1a-5 SBee/INAV tuning/missions)
+- [1a.1 Flight 1 (First flight (indoors))](1a.1-SBee-INAV-first-flight)
+- [1a.2 Flight 2 (GPS, flight modes)](1a.2-SBee-INAV-GPS-modes)
+- [1a.3 Flight 3 (video)](1a.3-SBee-INAV-video)
+- [1a.4 Flight 4 (carbon frame)](1a.4-SBee-INAV-carbon-frame)
+- [1a.5 Flight 5 (tuning, missions)](1a.5-SBee-INAV-tuning-missions)
 
 
 
