@@ -18,8 +18,8 @@
 - [Goals (platform builds)](Mission-platforms)
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
-- [Initial dev process](Development-process)
-- [Current dev process (6 months later)](Development-process)
+- [Initial dev process (24.01)](Development-process)
+- [Current dev process (24.06)](Development-process)
 
 
 **[Shopping list](Shopping-list)** 24.0524
