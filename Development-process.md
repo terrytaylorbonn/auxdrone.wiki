@@ -1,7 +1,4 @@
-24.0523 out of date.
-But I will leave it like this for a while. 
-Shows how I originally planned to do things (based on what I read).
-See [Wiki organization](https://github.com/terrytaylorbonn/auxdrone/wiki/Wiki-organization) for a more accurate uptodate explanation.
+This page shows how I originally (24 Jan) planned to do things. Based on what I read, I thought that building flying drones was the easy part. So I focused first on simulation and AI. 
 
 -------------------------------------------------
 
