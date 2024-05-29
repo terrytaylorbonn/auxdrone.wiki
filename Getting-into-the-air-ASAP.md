@@ -11,7 +11,7 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). 
-- 5 Follow the directions in (WIP) part [2c: Pix6c/Px4 + AI (GOAL)](6-Platform-3-Pixhawk6c-PX4-with-AI) to add AI components (a companion computer and extra software components).
+- 5 Follow the directions in (WIP) part [2c: Pix6c/Px4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI) to add AI components (a companion computer and extra software components).
 
 
 
