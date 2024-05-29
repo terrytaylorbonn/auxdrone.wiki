@@ -1,4 +1,4 @@
-Building and flying drones was NOT the easy part. During the past 6 months I have probably reorganized this wiki a dozen times to better fit the main Ziptie + AI drone dev concepts (as I understood them). :) The last major reorg was on 24.0529 (maybe I got it right this time). :) 
+Building and flying drones is NOT the easy part. During the past 6 months I have probably reorganized this wiki a dozen times to better fit the main Ziptie + AI drone dev concepts (as I understood them). :) The last major reorg was on 24.0529 (maybe I got it right this time). :) 
 
 ---------------
 
