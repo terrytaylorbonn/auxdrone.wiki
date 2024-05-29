@@ -62,6 +62,11 @@
 **[4b-2 Platform 2b: Pixhawk6c/Ardupilot](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** (SKIP)
 - AP = Rabbit holes and outdated docs
 
+**[4c (FPV) Mission platforms (not AI)](Part-4c-FPV-Mission-platforms)** 
+- [4c.1 Minefield mapping](4c.1-Minefield-mapping)  
+- [4c.2 (6b.3) Stealth drone (burst comms)](6b.3-Stealth-drone-burst-comms)  
+
+
 ----------------------
 
 **[6 Platform 3: Pixhawk6c/PX4 with AI](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
@@ -70,7 +75,6 @@
 **[6b (AI) Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.1 Mine clearance](6b.1-Mine-clearance)  
 - [6b.2 Target lockon](6b.2-Target-lockon)  
-- [6b.3 Stealth drone (burst comms)](6b.3-Stealth-drone-burst-comms)  
 
 ----------------------
 
