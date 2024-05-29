@@ -10,7 +10,7 @@ The current dev process ("dev" means your personal development) follows closely 
 - 4 Understand the inner workings of the main drone tech.<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/113853ed-83bb-4267-b845-13611465b45d)
 - 5 Build mission platforms.<br>
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aef1e6-506a-4244-94de-b31f1c65a90f)
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f2d7b0ec-760b-4875-90a7-66fbcac29bd0)
 - 6 Explore advanced topics.<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aef1e6-506a-4244-94de-b31f1c65a90f)
 
