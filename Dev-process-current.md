@@ -12,6 +12,6 @@ The current dev process ("dev" means your personal development) follows closely 
 - 5 Build mission platforms.<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f2d7b0ec-760b-4875-90a7-66fbcac29bd0)
 - 6 Explore advanced topics.<br>
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aef1e6-506a-4244-94de-b31f1c65a90f)
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3a0c6f47-c823-4525-84b8-3cf4cb41ea98)
 
 
