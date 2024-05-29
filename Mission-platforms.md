@@ -1,9 +1,11 @@
-The goal of ZiptieAI is to build specific platforms for specific missions. These will be listed in 
-- [6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms)
-
-For now there are just 2 placeholder mission platforms (to be built in the future):
-- [6.1 Mine clearance](https://github.com/terrytaylorbonn/auxdrone/wiki/6.1-Mine-clearance)
-- [6.2 Target lockon](https://github.com/terrytaylorbonn/auxdrone/wiki/6.2-Target-lockon)
+There are 3 main goals in this wiki. 
+- 1 To build an FPV drone (one of the following):
+  - [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) 
+  - [1b: SBeeF405/BF](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight)
+- 2 To build a Pixhawk drone with AI:
+  - [2c: Pix6c/PX4 + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI) 
+- 3 To build mission platforms based on FPV or Pixhawk+AI
+  - [6b Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6b-Mission-platforms)
 
 
 
