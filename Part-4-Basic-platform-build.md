@@ -5,6 +5,16 @@ test flight later today.
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
+24.0529 new
+- [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
+- [1a.1 Flight 1 (First flight (indoors))](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.1-SBee-INAV-first-flight)
+- [1a.2 Flight 2 (GPS, flight modes)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.2-SBee-INAV-GPS-modes)
+- [1a.3 Flight 3 (video)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3-SBee-INAV-video)
+- [1a.4 Flight 4 (carbon frame)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.4-SBee-INAV-carbon-frame)
+- [1a.5 Flight 5 (tuning, missions)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions)
+
+
+OLD
 - [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews). Tech background (detailed, useful) for about 10 different drone tech topics that will help you understand important (relevant) aspects of the basic platform build.
 - Flight 1: System integration (battery, FC/ESC, motors, RC/TX, GPS, Video) on a plywood test frame
   - Flight 1a (inside): Test frame, battery, FC/ESC, motors, RC/TX
