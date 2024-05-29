@@ -4,7 +4,6 @@ The current dev process ("dev" means your personal development) follows closely 
 - 1 Learn how to shop for components and tools:<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/375b6f62-4a99-4fa3-b24c-93a6965cf7a1)
 - 2 Build an FPV drone (INAV or BF)<br>
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4a115a79-15cd-46a7-8447-fabb674d3cca)
-
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aef1e6-506a-4244-94de-b31f1c65a90f)
 
 
