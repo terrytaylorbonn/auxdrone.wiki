@@ -90,7 +90,7 @@
 
 **[6b Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.0a (FPV) Minefield mapping](6b.0a-Minefield-mapping)  
-- [6b.0b (FPV) (6b.3) Stealth drone (burst comms)](6b.0b-Stealth-drone-burst-comms)  
+- [6b.0b (FPV) Stealth drone (burst comms)](6b.0b-Stealth-drone-burst-comms)  
 - [6b.1 (AI) Mine clearance](6b.1-Mine-clearance)  
 - [6b.2 (AI) Target lockon](6b.2-Target-lockon)  
 
