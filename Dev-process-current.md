@@ -1,5 +1,7 @@
 Building and flying drones was NOT the easy part. During the past 6 months I have probably reorganized this wiki a dozen times to better fit the main Ziptie + AI drone dev concepts (as I understood them). :) The last major reorg was on 24.0529 (maybe I got it right this time). :) 
 
+---------------
+
 The current dev process ("dev" means your personal development) follows closely the wiki structure
 - 1 Learn how to shop for components and tools.<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/368422b1-a674-4962-b540-db4627941a08)
