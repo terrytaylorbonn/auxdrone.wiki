@@ -78,7 +78,7 @@
 **[2b: Pix6c/AP](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** 
 - Installed 24.04, but no motor movement
 
-**[2c: Pix6c/PX4 + AI (GOAL)](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
+**[2c: Pix6c/PX4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
 - (TODO) X500 + camera + CC + AI 
 
 
