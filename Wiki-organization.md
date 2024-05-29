@@ -23,9 +23,9 @@ This wiki starts out with
 
 The remaining parts are organized into 3 "epics":
 
-- [Epic 1: Building/flying the 4-5 basic platforms](Wiki-organization#epic-1-buildingflying-the-4-5-basic-platforms)
-- [Epic 2: Adding AI missions to your drone](Wiki-organization#epic-2-adding-ai-missions-to-your-drone)
-- [Epic 3: Advanced tech and tools (firmware/ROS dev, AI, HITL, SIM)](Wiki-organization#epic-3-advanced-tech-and-tools-firmwareros-dev-ai-hitl-sim)
+- [Epic 1: 3-4 FPV platforms](Wiki-organization#epic-1-buildingflying-the-4-5-basic-platforms) (SBee-based build/fly/missions)
+- [Epic 2: 1-2 AI platforms](Wiki-organization#epic-2-adding-ai-missions-to-your-drone) (Pixhawk-based build/fly/missions)
+- [Epic 3: Advanced](Wiki-organization#epic-3-advanced-tech-and-tools-firmwareros-dev-ai-hitl-sim) (firmware/ROS dev, AI, HITL, SIM)
 
 <br>
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
@@ -40,7 +40,7 @@ The remaining parts are organized into 3 "epics":
 
 
 
-### Epic 1: Building/flying the 4-5 basic platforms
+### Epic 1: FPV platforms
 
 *This is a lot more difficult than advertised due to confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation*
 
@@ -81,7 +81,7 @@ The remaining parts are organized into 3 "epics":
 <!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 <br>
 
-### Epic 2: Adding AI missions to your drone
+### Epic 2: AI platforms
 
 
 
@@ -105,9 +105,9 @@ The remaining parts are organized into 3 "epics":
 
 <br>
 
-### Epic 3: Advanced tech and tools (firmware/ROS dev, AI, HITL, SIM)
+### Epic 3: Advanced 
 
-
+(firmware/ROS dev, AI, HITL, SIM)
 
 
 - [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
