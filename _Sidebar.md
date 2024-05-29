@@ -32,9 +32,9 @@
 - [1a.3 Flight 3 (video)](1a.3-SBee-INAV-video)
 - [1a.4 Flight 4 (carbon frame)](1a.4-SBee-INAV-carbon-frame)
 - [1a.5 Flight 5 (tuning, missions)](1a.5-SBee-INAV-tuning-missions)
+<!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission .. MAKE SURE RTH WORKS!! -->
 
-ssss
-
+<!--
 - [4a.1 (2) Test frame](4.2-Test-rig) 
 - [4a.2 (1) Batteries](4.1-Batteries)
 - [4a.3 (4) SBee F405/INAV config](4.5a-SpeedyBee-F405v3-config) 24.0514
@@ -50,7 +50,8 @@ ssss
 - [4a.10 Mission](4a.7-Flight-modes-and-missions) 24.0521
 - [4a.12 Tuning, etc](4a.12-Tuning) 
 - **[4a.13 Flight 3 (HITL?/outside)](4a.13-Flight-3_missions-tuning)**
-<!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission .. MAKE SURE RTH WORKS!! -->
+-->
+
 
 **[4a-2 Platform 1b: SBeeF405/Betaflight](4a-2-Platform-1b-SBeeF405-Betaflight)** (TODO)
 - How to replace INAV with BF on platform 1
