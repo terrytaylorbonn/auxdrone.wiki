@@ -1,4 +1,4 @@
-(reorganized 24.0520,0523,0528)
+(reorganized 24.0520,0523,0528,0529)
 
 24.0528 page names are not all correct.. but i think links all work, structure is correct.
 test flight later today.
