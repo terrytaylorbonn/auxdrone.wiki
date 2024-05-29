@@ -23,9 +23,9 @@ This wiki starts out with
 
 The remaining parts are organized into 3 "epics":
 
-- [Epic 1: FPV platforms](Wiki-organization#epic-1-fpv-platforms) (3-4 SBee-based build/fly/missions)
-- [Epic 2: AI platforms](Wiki-organization#epic-2-ai-platforms) (1-2 Pixhawk-based build/fly/missions)
-- [Epic 3: Advanced](Wiki-organization#epic-3-advanced) (reference; firmware/ROS dev, AI, HITL, SIM)
+- [Epic 1: FPV platforms](Wiki-organization#epic-1-fpv-platforms) (3-4 SBee-based build/fly)
+- [Epic 2: AI platforms](Wiki-organization#epic-2-ai-platforms) (1-2 Pixhawk-based build/fly)
+- [Epic 3: Advanced](Wiki-organization#epic-3-advanced) (missions, tech notes, config files, firmware/ROS dev, AI, HITL, SIM)
 
 <br>
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
@@ -87,11 +87,6 @@ The remaining parts are organized into 3 "epics":
 
 
 
-- [6b Mission platforms](Part-6b-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
-
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
-
-
 
 <!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
@@ -99,7 +94,12 @@ The remaining parts are organized into 3 "epics":
 
 ### Epic 3: Advanced 
 
-(reference; firmware/ROS dev, AI, HITL, SIM)
+(missions, reference; firmware/ROS dev, AI, HITL, SIM)
+
+
+- [6b Mission platforms](Part-6b-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
 
 
