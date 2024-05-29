@@ -25,7 +25,7 @@ The remaining parts are organized into 3 "epics":
 
 - [Epic 1: FPV platforms](Wiki-organization#epic-1-fpv-platforms) (3-4 SBee-based build/fly/missions)
 - [Epic 2: AI platforms](Wiki-organization#epic-2-ai-platforms) (1-2 Pixhawk-based build/fly/missions)
-- [Epic 3: Advanced](Wiki-organization#epic-3-advanced) (firmware/ROS dev, AI, HITL, SIM)
+- [Epic 3: Advanced](Wiki-organization#epic-3-advanced) (reference; firmware/ROS dev, AI, HITL, SIM)
 
 <br>
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
