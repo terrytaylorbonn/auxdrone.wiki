@@ -59,16 +59,6 @@ The remaining parts are organized into 3 "epics":
 
 - [4a-3 Platform 1c: SBeeF405/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
 
-- [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
-
-
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
-
-
-
-- [4b-2 Platform 2b: Pixhawk6c/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-2-Platform-2b-Pixhawk6c-Ardupilot). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
-
-
 
 - [7 Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Provides some very useful files that you rarely find in any Youtube series tutorials:
   - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I will write these docs becuause I have never found docs with a good understandable overview).<br>
@@ -82,6 +72,16 @@ The remaining parts are organized into 3 "epics":
 <br>
 
 ### Epic 2: AI platforms
+
+
+- [4b Platform 2: Pixhawk6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
+
+
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
+
+
+
+- [4b-2 Platform 2b: Pixhawk6c/Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-2-Platform-2b-Pixhawk6c-Ardupilot). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
 
 
 
