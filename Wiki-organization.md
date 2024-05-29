@@ -6,6 +6,7 @@ How ZiptieAI wiki (and Gdrive docs) got started:
 This wiki starts out with
 - **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
 - [Concepts (outdated)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) 
+- [Shopping list](Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
 
 
 
@@ -47,7 +48,6 @@ The remaining parts are organized into 3 "epics":
 4 platforms = 4a Basic platform / SBee F405, 4a-2 Platform 1b: SBeeF405/Betaflight, 4b Platform 2: Pixhawk6c/PX4 (Gdrive), 5 Platform 3: Pixhawk6c/PX4 with AI (SKIP 4b-2 Platform 2b: Pixhawk6c/Ardupilot (too many problems.. maybe figure out later)). -->
 
 
-- [Shopping list](Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
 
 
 - [4a Platform 1: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build). The entire build process from charging batteries to outdoor flight testing. SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.  
