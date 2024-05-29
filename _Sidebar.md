@@ -14,11 +14,12 @@
   - [Platform 2: Pixhawk (part 4b)](Platform-2-Pixhawk) 
   - [Platform 3: Pixhawk + AI (part 5)](Platform-3-Pixhawk-AI) -->
 
-**[Concepts](Concepts)** (outdated)
-- [Mission platforms](Mission-platforms)
+**[Concepts](Concepts)** 24.0529
+- [Goals (platforms)](Mission-platforms)
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
-- [Development process (out of date)](Development-process)
+- [Initial dev process](Development-process)
+- [Current dev process (6 months later)](Development-process)
 
 
 **[Shopping list](Shopping-list)** 24.0524
