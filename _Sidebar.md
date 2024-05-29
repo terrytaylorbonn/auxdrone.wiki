@@ -72,6 +72,9 @@
 
 ----------------------
 
+**[7 Reference](Part-7-Reference)**
+- [7a Tech overviews](7a-Tech-notes)
+- [7b Config files](Part-7-Config-files)
 
 **[6b Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.0a (FPV) Minefield mapping](6b.0a-Minefield-mapping)  
@@ -79,9 +82,6 @@
 - [6b.1 (AI) Mine clearance](6b.1-Mine-clearance)  
 - [6b.2 (AI) Target lockon](6b.2-Target-lockon)  
 
-**[7 Reference](Part-7-Reference)**
-- [7a Tech overviews](7a-Tech-notes)
-- [7b Config files](Part-7-Config-files)
 
 
 **[5 Firmware/ROS dev](Part-5-Firmware-ROS-dev)** 
