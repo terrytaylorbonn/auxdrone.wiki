@@ -14,31 +14,6 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 - [1a.5 Flight 5 (tuning, missions)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions)
 
 
-OLD
-- [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews). Tech background (detailed, useful) for about 10 different drone tech topics that will help you understand important (relevant) aspects of the basic platform build.
-- Flight 1: System integration (battery, FC/ESC, motors, RC/TX, GPS, Video) on a plywood test frame
-  - Flight 1a (inside): Test frame, battery, FC/ESC, motors, RC/TX
-    - [4a.1 (2) Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig). A plywood frame that give the space need to confidently install/config components.
-    - [4a.2 (1) Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries). How to charge, safety.
-    - [4a.3 (4) SBee F405/INAV config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config). FC/ESC stack config, soldering.
-    - [4a.4 (3) RC config (Tx<>Rx<>FC)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config). The very complex RC<>TX<>FC integration.
-    - [4a.5 Flight 1a (inside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1a). Kitchen table test flight (just to make sure basics work).
-  - Flight 1b (outside): GPS and flight modes
-    - [4a.7 GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config). 
-    - [4a.8 FC flight modes (using GPS)](4a.8-FC-modes-using-GPS). Arm, angle, and nav poshold.
-    - [4a.5 Flight 1b (outdoors; so far 3 crashes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1). Outdoor test (need GPS to fly modes).
-  - Flight 1c (inside): Video (camera, VTX, video receiver)
-    - [4a.11 Video config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config). Install/config camera, VTX, antenna, receiver/display. AND OSD.
-    - [4a.5 Flight 1c (optional) (24.0518?)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1c). Optional because dont need flight testing, but maybe good for OSD.
-- Flight 2 (move to carbon fiber frame)
-  - [4a.6 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig). MOve all components. Verify nothing broken.
-  - [4a.9 Flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2). Flight characteristics might be much different.
-- Flight 3 Missions (HITL?) + tuning
-  - [4a.10 Mission](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.7-Flight-modes-and-missions)
-  - [4a.12 Tuning, etc](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.12-Tuning)
-  - [4a.13 Flight 3 (HITL?/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.13-Flight-3_missions-tuning)
-
-
 
 
 <!--
@@ -74,6 +49,33 @@ OLD
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0c899fe6-02c3-44ea-9117-37345fa83e24)
+
+
+
+OLD
+- [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews). Tech background (detailed, useful) for about 10 different drone tech topics that will help you understand important (relevant) aspects of the basic platform build.
+- Flight 1: System integration (battery, FC/ESC, motors, RC/TX, GPS, Video) on a plywood test frame
+  - Flight 1a (inside): Test frame, battery, FC/ESC, motors, RC/TX
+    - [4a.1 (2) Test frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.2-Test-rig). A plywood frame that give the space need to confidently install/config components.
+    - [4a.2 (1) Batteries](https://github.com/terrytaylorbonn/auxdrone/wiki/4.1-Batteries). How to charge, safety.
+    - [4a.3 (4) SBee F405/INAV config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config). FC/ESC stack config, soldering.
+    - [4a.4 (3) RC config (Tx<>Rx<>FC)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config). The very complex RC<>TX<>FC integration.
+    - [4a.5 Flight 1a (inside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1a). Kitchen table test flight (just to make sure basics work).
+  - Flight 1b (outside): GPS and flight modes
+    - [4a.7 GPS config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config). 
+    - [4a.8 FC flight modes (using GPS)](4a.8-FC-modes-using-GPS). Arm, angle, and nav poshold.
+    - [4a.5 Flight 1b (outdoors; so far 3 crashes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1). Outdoor test (need GPS to fly modes).
+  - Flight 1c (inside): Video (camera, VTX, video receiver)
+    - [4a.11 Video config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.7-Video-GPS-config). Install/config camera, VTX, antenna, receiver/display. AND OSD.
+    - [4a.5 Flight 1c (optional) (24.0518?)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1c). Optional because dont need flight testing, but maybe good for OSD.
+- Flight 2 (move to carbon fiber frame)
+  - [4a.6 Carbon fiber frame](https://github.com/terrytaylorbonn/auxdrone/wiki/4.6-Flight-rig). MOve all components. Verify nothing broken.
+  - [4a.9 Flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2). Flight characteristics might be much different.
+- Flight 3 Missions (HITL?) + tuning
+  - [4a.10 Mission](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.7-Flight-modes-and-missions)
+  - [4a.12 Tuning, etc](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.12-Tuning)
+  - [4a.13 Flight 3 (HITL?/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.13-Flight-3_missions-tuning)
+
 
 
 <!--
