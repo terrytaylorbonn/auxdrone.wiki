@@ -15,7 +15,7 @@
   - [Platform 3: Pixhawk + AI (part 5)](Platform-3-Pixhawk-AI) -->
 
 **[Concepts](Concepts)** 24.0529
-- [Goals (platforms)](Mission-platforms)
+- [Goals (platform builds)](Mission-platforms)
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
 - [Initial dev process](Development-process)
