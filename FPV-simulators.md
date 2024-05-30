@@ -1,26 +1,30 @@
 
 
-### steam
+### steam ---------------------------------
 
-### fpv skydive
 
-### liftoff
+Oscar: Plus, Steam offers a consumer-friendly return policy, allowing refunds for games played for less than two hours—perfect for testing out a simulator to see if it meets your expectations.
+
+### fpv skydive --------------------------
+
+### liftoff ---------------------
 https://www.liftoff-game.com/liftoff-fpv-drone-racing
 
 
-### Racing Drone Simulator - LIFTOFF [FliteTest](https://www.youtube.com/@FliteTest)
+### Racing Drone Simulator - LIFTOFF [FliteTest](https://www.youtube.com/@FliteTest) ---------------------
 https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 
-### Liftoff FPV Drone Simulator | REVIEW (hoarse bardwell)
+### Liftoff FPV Drone Simulator | REVIEW (hoarse bardwell) ----------------------
 
 [link](https://www.youtube.com/watch?v=teMAkfzejwg&t=156s)
 
-### DRL
+### DRL -----------------------------
 
 [oscar](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator)
 
+https://store.steampowered.com/app/641780/The_Drone_Racing_League_Simulator/
 
-### [Oscar: The Best FPV Drone Simulators Round-up 15th February 2024](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator)
+### [Oscar: The Best FPV Drone Simulators Round-up 15th February 2024](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator) ----------------
 
 ##### My Recommendations
 - The best for total beginners: [DRL](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator)
