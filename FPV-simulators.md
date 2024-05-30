@@ -13,5 +13,5 @@ https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 
 #### Liftoff FPV Drone Simulator | REVIEW
 
-[Joshua Bardwell](https://www.youtube.com/@JoshuaBardwell)
+[link](https://www.youtube.com/watch?v=teMAkfzejwg&t=156s)
 
