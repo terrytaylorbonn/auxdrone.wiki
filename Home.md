@@ -27,6 +27,13 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0530 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1924a6a1-72c0-4a71-8b00-2fce9554848c)
+
+
+
+
 #### 24.0529 successful several-minute flights, several crashes, copter still works
 
 ([details](1a.4-SBee-INAV-carbon-frame))
