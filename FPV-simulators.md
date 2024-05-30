@@ -43,10 +43,6 @@ https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bc885ab9-f50a-49a6-8341-27c3e4d0dc40)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/802e7bf2-4eb6-49f3-a5d9-e36dd4768925)
-
-
-
 
 
 
