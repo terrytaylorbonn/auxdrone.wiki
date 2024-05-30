@@ -50,14 +50,18 @@ amazing that these aspects for first pilots are never discussed by the experts l
 
 
 
-#### 24.0527 Ready for flight test with new carbon frame (I added a piece of plywood down the middle to mount the GPS and RX on (so that its not so crowded).  For [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
+#### 24.0527 Ready for flight test with new carbon frame 
+
+(I added a piece of plywood down the middle to mount the GPS and RX on (so that its not so crowded).  For [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7ea53364-9088-431a-b7f0-5e1a90907310)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0764112e-a02f-43c4-8619-0e478a27d51e)  
 
 #### 24.0524 First fairly useful version of the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) posted.
 
 
-#### 24.0521 Added my first tech overview (*[7a Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)*). These tech overviews will explain tech concepts behind major copter subsystems that the experts never explain (or problems/issues they conveniently ignore when telling you how easy things are).
+#### 24.0521 Added my first tech overview (*[7a Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)*). 
+
+These tech overviews will explain tech concepts behind major copter subsystems that the experts never explain (or problems/issues they conveniently ignore when telling you how easy things are).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b54aec24-4921-4b40-bad8-5a67ea101687)
 
