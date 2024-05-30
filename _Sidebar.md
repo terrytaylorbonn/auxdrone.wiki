@@ -31,7 +31,7 @@
 
 ----------------------
 
-**[FPV simulators](FPV-simulators)** (24.0529)
+**[0 FPV simulators](FPV-simulators)** (24.0529)
 
 **[1a: SBeeF405/INAV](Part-4-Basic-platform-build)** (24.0529)
 - [1a Technical overviews](FPV-tech-overviews)
