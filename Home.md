@@ -28,14 +28,6 @@ The following is a quick intro to ZiptieAI and this wiki:
 ([details](1a.4-SBee-INAV-carbon-frame))
 
 but i am appreciating now how flying an FPV is like learning to drive a car. when i first learn to drive, i could not keep the car going straight, constantly correctly the steering wheel. braking was a challenge. i hate it... moving a ton of steel down the road at 100 km/h was not fun. but after a while your subconciously learned to make inputs that smooth out movements. 
-- as you start to stop, you let off the brake, you dont hold down the pedal until you stop fully.
-- when you change lanes, you understand that the lane change itself will separate you more from the car in front of you.
-- you make lane changes in a sine wave style... start off very little, in the middle most change, and at the end you taper off.
-- you learn to "feel" the controls inputs, how to gentle give inputs, before they are needed, just like in changing lanes. 
-
-its instinctive for humans to do this. I think maybe its can be defined as inputs to the following
-- [Underlying dynamic system model](https://en.wikipedia.org/wiki/Kalman_filter)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/560ef8d8-343b-4a31-8e92-c86a8a380687)
 
 after.. crashed several times.. battery thrown off, 2-3 zipties broken that held it in place. but the copter still works. impressive. 
 today was the first day i could hold it in the air and move around.. just now starting to get used to the sticks.
