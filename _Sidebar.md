@@ -31,6 +31,8 @@
 
 ----------------------
 
+**[FPV simulators](FPV-simulators)** (24.0529)
+
 **[1a: SBeeF405/INAV](Part-4-Basic-platform-build)** (24.0529)
 - [1a Technical overviews](FPV-tech-overviews)
 - [1a.1 Flight 1 (First flight (indoors))](1a.1-SBee-INAV-first-flight)
