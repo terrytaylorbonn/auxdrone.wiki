@@ -20,6 +20,8 @@ https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5110529d-da03-4d6e-a49f-0b0e0b9ea144)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4debf916-727e-4b52-800c-2a41c33e0881)
+
 
 
 
