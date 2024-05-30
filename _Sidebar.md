@@ -24,9 +24,9 @@
 
 **[Shopping list](Shopping-list)** 
 
-**[7 Reference](Part-7-Reference)**
-- [7a Tech overviews](7a-Tech-notes)
-- [7b Config files](Part-7-Config-files)
+**[Reference](Part-7-Reference)**
+- [Tech overviews](7a-Tech-notes)
+- [Config files](Part-7-Config-files)
 
 
 ----------------------
