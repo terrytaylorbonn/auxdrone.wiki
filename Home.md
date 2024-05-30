@@ -41,7 +41,7 @@ crashed several times.. battery thrown off, 2-3 zipties broken that held it in p
 today was the first day i could hold it in the air for a few minutes and move around.. just now starting to get used to the sticks.
 just like when i first started drive a car.
 **i have now learned respect for the skills of good copter pilots**. 
-amazing that these aspects for first pilots are never discussed by the experts like i just have.
+amazing that these aspects for first pilots are never discussed by the experts.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21f85b35-6df2-411c-a9aa-84973d5a7a9e)
 
