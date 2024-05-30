@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 [oscar](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator)
 
 
-### [oscar](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator)
+### [Oscar: The Best FPV Drone Simulators Round-up 15th February 2024](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator)
 
 ##### My Recommendations
 - The best for total beginners: [DRL](https://oscarliang.com/fpv-simulator/#The-DRL-Simulator)
