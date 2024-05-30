@@ -31,12 +31,16 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ([details](1a.4-SBee-INAV-carbon-frame))
 
-but i am appreciating now how flying an FPV is like learning to drive a car. when i first learn to drive, i could not keep the car going straight, constantly correctly the steering wheel. braking was a challenge. i hate it... moving a ton of steel down the road at 100 km/h was not fun. but after a while your subconciously learned to make inputs that smooth out movements. 
+i am starting to appreciate how flying an FPV is like learning to drive a car. when i first learned to drive, i could not keep the car going straight, was constantly correctly the steering wheel. braking was a challenge. i hated it... moving a ton of steel down the road at 100 km/h was not fun. but after a while you subconciously learn to make inputs that smooth out movements. 
 
-after.. crashed several times.. battery thrown off, 2-3 zipties broken that held it in place. but the copter still works. impressive. 
-today was the first day i could hold it in the air and move around.. just now starting to get used to the sticks.
+same with flying a drone. except
+- you are in air (more complex)
+- crashing wont kill you (if the copter does not crash into you)
+
+crashed several times.. battery thrown off, 2-3 zipties broken that held it in place. but the copter still works. impressive. 
+today was the first day i could hold it in the air for a few minutes and move around.. just now starting to get used to the sticks.
 just like when i first started drive a car.
-**i learned to respect the skills of good copter pilots**. 
+**i have now learned respect for the skills of good copter pilots**. 
 amazing that these aspects for first pilots are never discussed by the experts like i just have.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21f85b35-6df2-411c-a9aa-84973d5a7a9e)
