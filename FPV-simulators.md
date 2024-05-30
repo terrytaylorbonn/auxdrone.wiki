@@ -36,10 +36,14 @@ https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/970a4c9b-46e1-4727-b9c8-5ea964870146)
 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b9320025-5b80-4b6e-92ab-2f3035aa22fb)
 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/15dca9ed-4841-4dab-b965-cd221340d3c0)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bc885ab9-f50a-49a6-8341-27c3e4d0dc40)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/802e7bf2-4eb6-49f3-a5d9-e36dd4768925)
 
 
 
