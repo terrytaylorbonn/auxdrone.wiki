@@ -4,7 +4,7 @@ In particular, for first time drone builders, ZiptieAI provides detailed step-by
 - Build/fly your first drones (a small FPV drone and then a larger AI drone)
 - Add AI to the larger drone
 
-The goal of ZiptieAI is to avoid [the hell of getting started with drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0) and AI.
+The goal of ZiptieAI is to avoid [the hell of getting started with drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0) (note the link to [Radiomaster TX16S Beginner's How To Series](https://www.youtube.com/playlist?list=PL1fGEpsCNIpYLt6lJq8HiRf6XE5-t0mST)) and AI.
 
 The following is a quick intro to ZiptieAI and this wiki: 
 
