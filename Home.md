@@ -25,6 +25,8 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0529 successful several-minute flights, several crashes, copter still works
 
+([details](1a.4-SBee-INAV-carbon-frame))
+
 but i am appreciating now how flying an FPV is like learning to drive a car. when i first learn to drive, i could not keep the car going straight, constantly correctly the steering wheel. braking was a challenge. i hate it... moving a ton of steel down the road at 100 km/h was not fun. but after a while your subconciously learned to make inputs that smooth out movements. 
 - as you start to stop, you let off the brake, you dont hold down the pedal until you stop fully.
 - when you change lanes, you understand that the lane change itself will separate you more from the car in front of you.
