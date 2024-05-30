@@ -54,7 +54,7 @@ The remaining parts are organized into 3 "epics":
 *This is a lot more difficult than advertised due to confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation*
 
 
-- [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators) (24.0529). These are useful simulators, not like the amazingly complex simulators I used in early 2024 (Gazebo, etc) for Pixhawk dronees ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I added them after crashing my first FPV drone endless times because I had no training on the RC sticks. 
+- [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators) (24.0529). These are useful simulators, not like the amazingly complex simulators I used in early 2024 (Gazebo, etc) for Pixhawk dronees ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I added them after crashing my first FPV drone endless times because I had no training on the RC sticks (I actually thought I would not need it :) ). 
 
 
 
