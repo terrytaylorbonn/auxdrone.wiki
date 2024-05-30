@@ -7,6 +7,11 @@ Oscar: Plus, Steam offers a consumer-friendly return policy, allowing refunds fo
 
 ### fpv skydive --------------------------
 
+### velocidrone
+
+https://velocidrone.co.uk/
+
+
 ### liftoff ---------------------
 https://www.liftoff-game.com/liftoff-fpv-drone-racing
 
