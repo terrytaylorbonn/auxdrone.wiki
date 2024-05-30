@@ -22,7 +22,7 @@
 - [Current dev process (24.06)](Dev-process-current)
 
 
-**[Shopping list](Shopping-list)** 24.0524
+**[Shopping list](Shopping-list)** 
 
 **[7 Reference](Part-7-Reference)**
 - [7a Tech overviews](7a-Tech-notes)
