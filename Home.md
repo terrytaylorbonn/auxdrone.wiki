@@ -27,6 +27,11 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0531
+
+[Why INAV climbs rapidly in Altitude Hold mode?](https://www.youtube.com/watch?v=aE5oVbBtlig). This vidoe explains why in one of my first flights when I took off the copter shot up into the sky, straight up. There is an error in the flight algorigthms in INAV. Nice :)
+
+
 #### 24.0530 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1924a6a1-72c0-4a71-8b00-2fce9554848c)
