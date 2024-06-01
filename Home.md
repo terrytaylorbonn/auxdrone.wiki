@@ -29,7 +29,11 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0601
 
-Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions).
+Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions). Bad weather.
+
+Waiting for an antenna for a new VTX. I think my SBee VTX failed. 
+
+
 
 #### 24.0531
 
