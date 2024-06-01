@@ -31,6 +31,9 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions). Bad weather.
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/11f6dce8-3e2f-4377-bab7-14790fc7960d)
+
+
 Waiting for an antenna for a new cheapo VTX. I think my SBee VTX failed. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f7e50fb-9d04-4b81-a83a-e29d157653e8)
