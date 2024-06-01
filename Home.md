@@ -27,6 +27,10 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0601
+
+Getting ready for test [INAV mission flight](1a.5-SBee-INAV-tuning-missions).
+
 #### 24.0531
 
 [Why INAV climbs rapidly in Altitude Hold mode?](https://www.youtube.com/watch?v=aE5oVbBtlig). This video explains why in one of my first flights when I took off the copter shot up into the sky, straight up?? There is an error in the flight algorigthms in INAV?
