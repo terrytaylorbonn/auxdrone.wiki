@@ -29,7 +29,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0601
 
-Getting ready for test [INAV mission flight](1a.5-SBee-INAV-tuning-missions).
+Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions).
 
 #### 24.0531
 
