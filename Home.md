@@ -33,6 +33,11 @@ Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions). Bad
 
 Waiting for an antenna for a new VTX. I think my SBee VTX failed. 
 
+Excellent flight sim Liftoff... training to fly.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ebbf6fb-30fe-4e08-a60c-54902ff37e22)
+
+
 
 
 #### 24.0531
