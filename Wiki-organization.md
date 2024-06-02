@@ -122,6 +122,14 @@ This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLi
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df3ef003-ecc7-40e3-a276-0d3b751b17fb)
 
 
+- [X Special projects](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-X-Special-projects) 24.0602
+This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth) and [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar).
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6569805-2a71-4b9a-bcd5-df75170ded94)
+
+
+
+
 - [2 AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part [1 Total simulation](Part-1-Total-simulation), but with (below right) a real companion computer and camera. 
 
    
