@@ -116,6 +116,11 @@
 - [X.2 ESP32 Radar](X.2-ESP32-Radar) 
 
 
+**[3 FC HITL](Part-3-Real-FC-HITL)**
+- [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
+- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
+- [3.3 HITL Matlab](3.3-HITL-Matlab)
+
 
 **[2 AI HW](Part-2-Real-AI-HW)** 
 - [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
@@ -123,11 +128,6 @@
 - [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
 - [2.4 AI STM](2.4-AI-STM) 24.0430
 - [2.5 AI study](2.5-AI-study) 
-
-**[3 FC HITL](Part-3-Real-FC-HITL)**
-- [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
-- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
-- [3.3 HITL Matlab](3.3-HITL-Matlab)
 
 **[1 Total simulation ](Part-1-Total-simulation)**
 - [1.1 Sim AP Core (SITL, Gaz, ROS)](1.1-Sim-AP-core)
