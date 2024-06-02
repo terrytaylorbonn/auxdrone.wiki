@@ -114,6 +114,8 @@
 **[X Special projects](Part-X-Special-projects)** 24.0602
 - [X.6 Stealth (wired comms)](5.6-Stealth) 
 - [X.2 ESP32 Radar](X.2-ESP32-Radar) 
+- [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) 
+
 
 
 **[3 FC HITL](Part-3-Real-FC-HITL)**
