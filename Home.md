@@ -37,7 +37,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 
 
-#### 24.0601 Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions). Bad weather.
+#### 24.0601 Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions) (not this weekend... bad weather)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/11f6dce8-3e2f-4377-bab7-14790fc7960d)
 
