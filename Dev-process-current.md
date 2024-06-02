@@ -22,7 +22,7 @@ The current dev process ("dev" means your personal development) follows closely 
 - 4 Build a Pixhawk drone (PX4) with basic AI capability (maybe object dectection, recognition, tracking).<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fa721c08-924c-408e-be61-45cdca2916df)
 
-Epic 3: Missions
+## Epic 3: Missions
 
 After finishing the above, then comes the really the really interesting stuff:
 - 5 Build mission platforms.<br>
