@@ -27,7 +27,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0601 cheapo VTX works! I think my SBee VTX failed. 
+#### 24.0601 cheapo VTX works! (I bought it to verify my SBee VTX failed) 
 
 [1a.3 Flight 3 (video)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3-SBee-INAV-video)
 
