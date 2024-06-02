@@ -38,7 +38,7 @@
 - [1a.1 Flight 1 (indoor test)](1a.1-SBee-INAV-first-flight)
 - [1a.2 Flight 2 (GPS / flight modes)](1a.2-SBee-INAV-GPS-modes)
 - [1a.3 Flight 3 (video)](1a.3-SBee-INAV-video)
-  - **[1a.3b Zeus smart audio](1a.3b-Zeus-smart-audio) 24.0602**
+  - **[1a.3b Smart audio](1a.3b-Smart-audio) 24.0602**
 - [1a.4 Flight 4 (carbon frame)](1a.4-SBee-INAV-carbon-frame)
 - [1a.5 Flight 5 (missions / flight modes)](1a.5-SBee-INAV-tuning-missions)
 <!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission .. MAKE SURE RTH WORKS!! -->
