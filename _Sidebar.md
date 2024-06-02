@@ -109,7 +109,11 @@
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 - [5.4 ROS](5.4-ROS)
 - [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
-- [5.6 Stealth (wired)](5.6-Stealth) 
+
+
+**[X Special projects](Part-X-Special-projects)** 24.0602
+- [X.6 Stealth (wired comms)](5.6-Stealth) 
+- [X.2 ESP32 Radar](X.2-ESP32-Radar) 
 
 
 
