@@ -1,3 +1,14 @@
+
+
+PDF list of all flight modes
+https://www.rcgroups.com/forums/showatt.php?attachmentid=11240541
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ad5b867-b109-49c0-b95e-2897fbeb1a93)
+
+
+
+
+------------------------
+
 I spent a lot of time confused by basic FPV drone concepts. Only to discover that my confusion was because the basic tech concepts were explained rather "sparingly" (if at all) by the experts and product docs (that I found). So on 24.0520 I started writing my own tech concept overviews.
 
 As of 24.0522, the only tech overview I have written is "#5 RC <> RX <> FC" ([7a_tech_overview_#5_RC-RX-FC_v02_24.0522_.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)). I was totally confused by the RC/RX configuration docs. I spent perhaps in total a week in confusion trying to figure things out. I was confused because of complex UI designs, incorrect terms, and Youtube expert videos that never explained the basic concepts.  My doc (draft) explains the entire comm chain from the RC buttons/display to the FC.
