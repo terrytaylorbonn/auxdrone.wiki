@@ -7,11 +7,17 @@ The current dev process ("dev" means your personal development) follows closely 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/368422b1-a674-4962-b540-db4627941a08)
 - 1b During the build/fly process, refer to the [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference) material ([Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes) and [Config files].(https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files)). These (will) provide a lot of background info.<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/77921f94-c18b-458c-b715-73cc82938a92)
+
+## Epic 1: Build/fly FPV drone
+
 - 1c Learn how to fly quadcopter using [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Learning to fly a copter is nothing like a fixed wing, and learning to fly will be like learing to ride a bike or drive a car (it will take time).<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/836a3eea-f795-439a-9310-abaebc1d98dd)- 2 Understand the inner workings of the main drone tech.<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/113853ed-83bb-4267-b845-13611465b45d)<br>
 - 3 Build an FPV drone (INAV or BF).<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aef1e6-506a-4244-94de-b31f1c65a90f)
+
+## Epic 2: Build/fly Pixhawk drone with AI
+
 - 4 Build a Pixhawk drone (PX4) with basic AI capability (maybe object dectection, recognition, tracking).<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fa721c08-924c-408e-be61-45cdca2916df)
 
