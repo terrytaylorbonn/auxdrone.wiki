@@ -27,12 +27,17 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0602 was able to set zeus vtx band/channels using rc switch/lua
+#### 24.0602 was able to set zeus vtx band/channels using rc (1) switch, (2) lua, (3) sticks
 
 [1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch](1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a59d0d77-134b-4423-a625-15d4a493620c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ac529b64-d3dd-41c3-902a-1eb6ff3fa4f3)
 
+also using sticks 
+
+[1a.3c VTX control in OSD](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3c-VTX-control-OSD)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6f32005a-aa27-47d0-a29f-1720511be211)
 
 
 
