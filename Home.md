@@ -27,7 +27,14 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0601 cheapo VTX works! (I bought it to verify my SBee VTX failed) 
+#### 24.0602 Added a new part to this wiki: [X Special projects](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-X-Special-projects) 24.0602
+
+Right now only contains 2 sections:
+- [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth). The idea is to have a drone that makes no wireless comm emissions.
+- [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar). Not sure about this.. Just discovered today. Seems to be a way to discover those (uavs) around you if they have the same equipment? Or is it like real radar?
+
+
+#### 24.0601 Cheapo VTX works! (I bought it to verify my SBee VTX failed) 
 
 [1a.3 Flight 3 (video)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3-SBee-INAV-video)
 
