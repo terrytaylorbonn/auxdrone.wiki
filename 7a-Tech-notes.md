@@ -1,6 +1,8 @@
 (v1 20.0521)
 
-[FULL LIST for FPV](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
+[FULL LIST for Sbee/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
+[Full list for Pixhawk/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Pix-tech-overviews)
+
 
 These tech overviews will explain tech concepts behind major copter subsystems that the experts never explain (or problems/issues they conveniently ignore when telling you how easy things are). [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) 
 
