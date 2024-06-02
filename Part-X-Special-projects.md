@@ -7,3 +7,5 @@ Right now only contains 2 sections:
 - [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar). Not sure about this.. Just discovered today. Seems to be a way to discover those (uavs) around you if they have the same equipment? Or is it like real radar?
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/62ade22b-cc82-4826-97c5-1bca431940b4)
+
+- [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) 
