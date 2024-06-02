@@ -32,6 +32,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 [1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch](1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch)
 
 switch 
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ac529b64-d3dd-41c3-902a-1eb6ff3fa4f3)
 
 lua 
