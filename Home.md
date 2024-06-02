@@ -51,12 +51,7 @@ Liftoff was $20 very well spent. See [FPV-simulators](FPV-simulators).
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ebbf6fb-30fe-4e08-a60c-54902ff37e22)
 
 
-#### 24.0531 INAV HITL ONLY works for plane (not copter)
-
-
-
-
-[INAV xplane HITL only works for plane (not copter)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions#inav-xplane-hitl-only-works-for-plane-not-copter)
+#### 24.0531 [INAV xplane HITL only works for plane (not copter)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions#inav-xplane-hitl-only-works-for-plane-not-copter)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0fb40f4-f77f-4c87-89b9-009c11976602)
 
