@@ -44,9 +44,9 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 
 
-#### 24.0601 Excellent flight sim Liftoff... 
+#### 24.0601 I finally started honing drone flying skills on a simulator
 
-training to fly. See [FPV-simulators](FPV-simulators)
+Liftoff was $20 very well spent. See [FPV-simulators](FPV-simulators).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ebbf6fb-30fe-4e08-a60c-54902ff37e22)
 
