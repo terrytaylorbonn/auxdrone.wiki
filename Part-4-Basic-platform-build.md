@@ -10,6 +10,7 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 - [1a.1 Flight 1 (First flight (indoors))](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.1-SBee-INAV-first-flight)
 - [1a.2 Flight 2 (GPS, flight modes)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.2-SBee-INAV-GPS-modes)
 - [1a.3 Flight 3 (video)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3-SBee-INAV-video)
+  - [1a.3b Smart audio](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3b-Smart-audio) 24.0602
 - [1a.4 Flight 4 (carbon frame)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.4-SBee-INAV-carbon-frame)
 - [1a.5 Flight 5 (tuning, missions)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions)
 
