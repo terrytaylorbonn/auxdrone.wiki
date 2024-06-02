@@ -27,19 +27,25 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0601
+#### 24.0601 cheapo VTX works! I think my SBee VTX failed. 
 
-Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions). Bad weather.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/579eb0b3-c1e0-4e44-8fde-1325fff93ac6)
+
+
+
+
+
+#### 24.0601 Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions). Bad weather.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/11f6dce8-3e2f-4377-bab7-14790fc7960d)
 
 
-Waiting for an antenna for a new cheapo VTX. I think my SBee VTX failed. 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f7e50fb-9d04-4b81-a83a-e29d157653e8)
 
 
-Excellent flight sim Liftoff... training to fly. See [FPV-simulators](FPV-simulators)
+#### 24.0601 Excellent flight sim Liftoff... 
+
+training to fly. See [FPV-simulators](FPV-simulators)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ebbf6fb-30fe-4e08-a60c-54902ff37e22)
 
