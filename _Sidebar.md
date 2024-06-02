@@ -71,7 +71,7 @@
 ----------------------
 
 **[2a: Pix6c/PX4](Part-4b-Basic-platform-build-6c)**
-- [2a Technical overviews](Pix-tech-overviews)
+- [2a Tech overviews (config files?)](Pix-tech-overviews)
 - [2a.1 Flight 1 (First flight (indoors))](2a.1-Pix-PX4-first-flight)
 
 <!--
