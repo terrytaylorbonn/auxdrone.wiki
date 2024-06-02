@@ -1,11 +1,17 @@
 
+## MODES
 
 PDF list of all flight modes
 https://www.rcgroups.com/forums/showatt.php?attachmentid=11240541
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ad5b867-b109-49c0-b95e-2897fbeb1a93)
 
+A Guide For Newbies - Setting Up Modes and Switches for iNav
+[Mr.D - Falling with style](https://www.youtube.com/@MrD)
+https://www.youtube.com/watch?v=6aMzKn1R6gE 
 
-
+Receiver, Failsafe & Modes | INAV on a FPV drone tutorial
+[FPV University](https://www.youtube.com/@FPVUniversity)
+https://www.youtube.com/watch?v=HkTqgtXIHmQ
 
 ------------------------
 
