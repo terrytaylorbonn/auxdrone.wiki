@@ -1,5 +1,11 @@
 (v01 24.0602)
 
+
+## (22.0417 mr.d) Updating and setting up ESP32 Radar, previously iNav Radar 
+
+https://www.youtube.com/watch?v=7_9vGOzqXAw&t=677s
+
+
 ## INAV Radar LoRa based inter UAV communication
 
 INAV-Radar is an addition to the [INAV](https://github.com/iNavFlight/inav) flight control software, it relays information about UAVs in the area to the flight controller for display on the OSD. INAV-Radar does this by using [LoRa](https://en.wikipedia.org/wiki/LoRa) radio to broadcast position, altitude, speed and plane name. It also listens for other UAVs so INAV OSD can display this information as a HUD.
