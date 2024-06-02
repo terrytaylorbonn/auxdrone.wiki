@@ -56,7 +56,7 @@ training to fly. See [FPV-simulators](FPV-simulators)
 
 
 
-[1a.5 Flight 5 (tuning, missions)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions#inav-xplane-hitl-only-works-for-plane-not-copter)
+[INAV xplane HITL only works for plane (not copter)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions#inav-xplane-hitl-only-works-for-plane-not-copter)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0fb40f4-f77f-4c87-89b9-009c11976602)
 
