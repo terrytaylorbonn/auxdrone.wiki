@@ -31,9 +31,14 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 [1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch](1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a59d0d77-134b-4423-a625-15d4a493620c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ac529b64-d3dd-41c3-902a-1eb6ff3fa4f3)
+switch 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ac529b64-d3dd-41c3-902a-1eb6ff3fa4f3)
 
-also using sticks 
+lua 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a59d0d77-134b-4423-a625-15d4a493620c)  
+
+sticks 
 
 [1a.3c VTX control in OSD](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3c-VTX-control-OSD)
 
