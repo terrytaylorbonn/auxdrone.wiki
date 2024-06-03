@@ -132,16 +132,6 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 
 
-
-### 5 A wiki + docx's is the best doc format 
-
-A drone is a very complex flying machine. All config details matter. Wiki + docx's can
-- **Provide an global, organized big-picture view of the drone world.** The blogger videos by comparison are at most organized into a bunch of playlists. There is not structured organization of all of their content.
-- Guide you step-by-step through complex startups 
-- Be maintained and updated easily (not possible with Youtube videos)
-
-The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time i have to go thru the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
-
 ### 6 The Youtube blogger business model is to sell stuff
 
 - Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
@@ -214,6 +204,20 @@ I am confused. @36:50 "And that is everything you could possibly want to know". 
 Josh has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video, and just wanted something that showed how to do the basics. Viewers just want to show how to bind. He then talks about all the basics he wont cover in this video. :)
 
 ### 8 Summary
+
+
+
+#### 5 A wiki + docx's is the best doc format 
+
+A drone is a very complex flying machine. All config details matter. Wiki + docx's can
+- **Provide an global, organized big-picture view of the drone world.** The blogger videos by comparison are at most organized into a bunch of playlists. There is not structured organization of all of their content.
+- Guide you step-by-step through complex startups 
+- Be maintained and updated easily (not possible with Youtube videos)
+
+The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time i have to go thru the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
+
+
+
 
 If you read this far, then I hope I impressed upon you the challenge in getting started with drones (by yourself):
 - There is nobody running the shop. Its a lot of Chinese components, open-source software with little real documentation (especially for beginners). 
