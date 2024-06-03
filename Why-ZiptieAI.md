@@ -139,15 +139,8 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 
 
-## The Youtube blogger business model is to sell stuff
 
-These youtube vidoes always seem to 
-- Bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
-- Not show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". 
-
-The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
-
-### *An example from one of my favorite expert bloggers*
+## Example: An expert's oversimplified "definitive guide" RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
 This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note:
