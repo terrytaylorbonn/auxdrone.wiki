@@ -1,6 +1,12 @@
 (24.0603 WIP)
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
+- [The hobbyist drone (quadcopter) world is not newcomer friendly](Why-ZiptieAI#the-hobbyist-drone-quadcopter-world-is-not-newcomer-friendly)
+- [The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
+- [Example: An expert's oversimplified "definitive guide" RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-rcreceiver-config)
+- [Summary](Why-ZiptieAI#summary)
+
+
 
 ## The hobbyist drone (quadcopter) world is not newcomer friendly
 
