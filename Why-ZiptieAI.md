@@ -99,11 +99,11 @@ The above text gave me a vague idea at best. This video is one of the best, but 
 
 Note: The most important part of the video is @5:35, where he explains the open source business model: **"The key thing about open source, the developers are volunteers, so treat them with kid gloves"**. 
 
-#### The Google "What is express elrs" AI generated overiew
+#### The Google "What is express elrs" AI generated overview
 
 The best explanation I have found: "ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems."
 
-#### The Google "What is EdgeTX" AI generated overiew
+#### The Google "What is EdgeTX" AI generated overview
 
 Again, the best explanation I have found: "EdgeTX is open-source firmware for remote control (RC) transmitters used in hobbyist activities like flying. It's a customizable platform that supports many RC protocols and is compatible with a variety of transmitters from different manufacturers."
 
