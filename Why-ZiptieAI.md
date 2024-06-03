@@ -6,7 +6,7 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 - [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
 - [Summary](Why-ZiptieAI#summary)
 
-*Note: See also [Chinese brand components](https://github.com/terrytaylorbonn/auxdrone/wiki/Chinese-brand-components).*
+*Note: See also a summary of the issues with [Chinese brand components](https://github.com/terrytaylorbonn/auxdrone/wiki/Chinese-brand-components).*
 
 ## Why its so difficult to get started in the quadcopter world
 
