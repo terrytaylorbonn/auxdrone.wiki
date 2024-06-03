@@ -14,6 +14,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 - [Project sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 - [Why ZiptieAI?](Why-ZiptieAI)
+- [Chinese brand parts and western salesmen](https://github.com/terrytaylorbonn/auxdrone/wiki/Chinese-parts-and-their-western-salesmen)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 
 *I keep rearranging the Git topics. And renaming Git pages is a bit complicated. So you may notice page headings that dont match the right column "TOC". I'll fix this later.*
