@@ -143,7 +143,7 @@ The ensuing confusion is good for sales: You end up buying RX's until you get so
 
 ### *An example from one of my favorite expert bloggers*
 
-[ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
+[ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
 This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note:
 - Steps are not numbered.
 - No overview of what we need to do.
