@@ -1,14 +1,14 @@
 (24.0603 WIP)
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
-- [The hobbyist drone (quadcopter) world is not newcomer friendly](Why-ZiptieAI#the-hobbyist-drone-quadcopter-world-is-not-newcomer-friendly)
+- [Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#the-hobbyist-drone-quadcopter-world-is-not-newcomer-friendly)
 - [The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
 - [Example: An expert's oversimplified "definitive guide" RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-rcreceiver-config)
 - [Summary](Why-ZiptieAI#summary)
 
 
 
-## The hobbyist drone (quadcopter) world is not newcomer friendly
+## Why its so difficult to get started in the quadcopter world
 
 - The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users. 
 - The professional Youtube video bloggers are a great help, but they are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff). They never never provide parameter files or a complete description of their final setup. 
