@@ -7,9 +7,35 @@ SpeedyBee products are all the rage lately. Good advertising, cheap prices. Thei
 - My SBee ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long.
 - My SBee VTX was junk. I swapped in a cheap Zeus, and it worked. And that verified that I was not doing anything wrong.  
 
-### 2 The inside story about Chinese brands (I lived there, speak and read Mandarin quite well)
+
+
+### 2 Made in China means nothing; its the brand that matters
+
+(xxx)
+
+### 5 The inside story about Chinese brands (I lived there, speak and read Mandarin quite well)
 
 (WIP)
+
+### 4 DJI is not a Chinese brand
+
+(Huawei: We tried development in China.. did not work... went back to california)
+
+
+
+### 3 You can buy cheap components only thanks to Chinese laborers working for peanuts
+
+(be thankful)
+
+### 4 Amazon.com reviews and return notices
+
+(amazon warned me about the speedybee FC.. when I mentioned the quality problems on a forum, the "experts" mocked me for saying SBee was low quality.. until I posted the Amazon warning.. they knew the problems already, but did not want to admit it).
+
+
+### 4 The shock of STM32 parts
+
+(european quality... a shock after using Chinese brands)
+
 
 ### 3 Your favorite Youtubers are part of the problem
 
@@ -17,6 +43,7 @@ The Youtube blogger business model is to sell stuff. Chinese brand stuff. They w
 
 ### 4 Summary
 
+- Pay attention to Amazon.com reviews and return notices
 - Have the **Ziptie mentality. If something doesnt work, then ziptie in something that does.** 
 - Closely follow the directions in ZiptieAI.
 - Buy the same components. 
