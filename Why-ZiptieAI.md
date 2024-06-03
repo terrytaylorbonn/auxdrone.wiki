@@ -9,7 +9,12 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 - The expert programmers who work on open source projects are great people who work for free. But they have limited interest in explaining to "newbies" how to use their product.
 
 
-## An example: The arduous process I went through to setup an RC/receiver
+### Example: A "getting started" with drones video (with no details)
+
+One of the main goals ZiptieAI is to avoid [the rabbit holes of getting started with drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0). Note that the linked youtube is fun to watch, and provides a lot of great general advice. But it provides no detailed documentation, no specific path to take (typical of youtube videos), and the last 2/3 is about racing. When you really start to build/fly, you don't need entertaining videos (especially about racing), but rather dry straight-to-the-point step-by-step guidance that enables you to get into the air ASAP. That is truly exciting. That is ZiptieAI (WIP).* 
+
+
+## The arduous process I went through to setup an RC/receiver
 
 A great example of what I mean is my experience setting up an RC/receiver. The following summarizes:
 
