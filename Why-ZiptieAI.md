@@ -20,14 +20,12 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
 The following sections describe what I had to go thru to get it setup:
-- [1 The needle in the haystack ("honesty, is such a lonely word...")](Why-ZiptieAI#1-the-needle-in-the-haystack-honesty-is-such-a-lonely-word)
-- [2 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#2-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
-- [3 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#3-my-best-guess-an-edgetxelrs-functional-overview)
-- [4 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#4-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
-- [5 A wiki + docx's is the best doc format](Why-ZiptieAI#5-a-wiki--docxs-is-the-best-doc-format)
-- [6 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-the-youtube-blogger-business-model-is-to-sell-stuff) 
-- [7 An example from one of my favorite expert bloggers](Why-ZiptieAI#7-an-example-from-one-of-my-favorite-expert-bloggers)
-- [8 Summary](Why-ZiptieAI#8-summary)
+- [1 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#1-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
+- [2 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#2-my-best-guess-an-edgetxelrs-functional-overview)
+- [3 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#3-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
+- [4 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#4-the-youtube-blogger-business-model-is-to-sell-stuff) 
+- [5 An example from one of my favorite expert bloggers](Why-ZiptieAI#5-an-example-from-one-of-my-favorite-expert-bloggers)
+- [6 Finally: One honest expert that admits he almost gave up on OpenTX](Why-ZiptieAI#6-finally-one-honest-expert-that-admits-he-almost-gave-up-on-opentx)
 
 
 
