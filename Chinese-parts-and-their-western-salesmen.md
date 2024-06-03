@@ -1,5 +1,9 @@
 (24.0603 WIP)
 
+### For a newbie, a bad component can easily mean a week of effort
+
+You have no idea where the problem could be.
+
 ### 1 Crap components that you hear nothing bad about
 
 SpeedyBee products are all the rage lately. Good advertising, cheap prices. Their 405 FC/ESC combination is kind of a standard. But I had some real problems with their stuff:
