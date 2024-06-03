@@ -194,9 +194,12 @@ He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.you
 
 ## Summary
 
+If you read this far, then I hope I impressed upon you the challenge in getting started with drones (by yourself):
+- There is nobody running the shop. Its a lot of Chinese components, open-source software with little real documentation (especially for beginners). 
+- The Youtubers are probably your best source of info. But their presentations are often out of date, unorganized, and incomplete.
 
 
-A wiki + docx's is the best doc format 
+### *A wiki + docx's is the best doc format*
 
 A drone is a very complex flying machine. All config details matter. Wiki + docx's can
 - **Provide an global, organized big-picture view of the drone world.** The blogger videos by comparison are at most organized into a bunch of playlists. There is not structured organization of all of their content.
@@ -205,14 +208,7 @@ A drone is a very complex flying machine. All config details matter. Wiki + docx
 
 The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time i have to go thru the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
 
-
-
-
-If you read this far, then I hope I impressed upon you the challenge in getting started with drones (by yourself):
-- There is nobody running the shop. Its a lot of Chinese components, open-source software with little real documentation (especially for beginners). 
-- The Youtubers are probably your best source of info. But their presentations are often out of date, unorganized, and incomplete.
-
-So if you want to succeed in drones, I highly recommend the following:
+### *If you want to succeed in drones, I highly recommend the following:*
 - Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
 - Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later.
 - Expect to spend a lot more time than you expected. Learn how to use forums and web search sites. Become a patreon subscriber of a few experts (that will help to get some answers). Never give up. 
