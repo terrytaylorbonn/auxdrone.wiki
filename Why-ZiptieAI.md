@@ -9,13 +9,12 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 - The expert programmers who work on open source projects are great people who work for free. But they have limited interest in explaining to "newbies" how to use their product.
 
 
-## The arduous process I went through to setup an RC/receiver* 
+## An example: The arduous process I went through to setup an RC/receiver
 
-
-*The following shows the 
+It took me 2 full days to setup an RC/RX. The diagram below shows the
 - (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
 - (2) RX (aka receiver), which basically translates the radio signals into flight commands that are sent to the 
-- (3) flight controller (FC) that then modifies the rotor motor speed to implement the flight movements / modes the pilot requested (by moving the sticks / switches on the RC). 
+- (3) Flight controller (FC) that then modifies the rotor motor speed to implement the flight movements / modes the pilot requested (by moving the sticks / switches on the RC). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
