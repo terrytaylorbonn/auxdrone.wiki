@@ -33,51 +33,18 @@ The following sections describe what I had to go thru to get it setup:
 
 
 
+### 4 The rocket science required to setup radio controllers: What did I have to do?
 
-### 1 The needle in the haystack ("honesty, is such a lonely word...") 
+I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps".
 
-In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
-
-I myself started with EdgeTX, a follow-on to OpenTX. It took me 2 full days of frustation before I got my setup to magically work. For the details of what I did, open [4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B), and start reading at "0a Overview" until "RP1 went solid green" (disclaimer: this was my first time configuring an RC, so my process was rather chaotic). There is also a [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) that summarizes the docs on the Gdrive (this is a great example of how this wiki makes it easy to find tech docs). 
-
-I initially tried to find answers in a [discussion group thread](https://discuss.ardupilot.org/t/am-i-correct-in-how-to-connect-elrs-receiver-to-the-pixhawk-6c/100577/16). Note the desperation of some of the participants and my comment at the end. Its hard to have anything but praise for the experts in the discussion group, because they are helping for free (the wonderful business model that is open source). I just wish they would stop telling me its easy and that I need to read some confusing and poorly maintained documentation.   
-
-2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all worked. I summarized my understanding in [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and on the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes) (disclaimer: I am not 100% sure that all the details in my (rough draft) doc are correct).  
-
-This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
-
-
-
-
-
-
-### 2 What exactly is EdgeTX and ELRS? (I am still not sure)
-
-Here are a few explanations that will confuse you even more (the AI explanations are the best, but they only rehash what they find elsewhere).
-
-#### 2.1 A good Youtube video [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) 
-
-@4:00 "I want to show you what Express LRS is all about. It about radio tech, its Lora, spread spectrum, its just a different way to modulate rf frequencies... @4:55 They package modulation capability into SW/FW that you can use in modules on your radio. ELRS is responsible for doing this."  
-
-The above text gave me a vague idea at best. This video is one of the best, but it has
-- No functional diagrams.
-- No overview, no content structure (and it 65 mins long)
-- No concepts section
-
-Note: The most important part of the video is @5:35, where he explains the open source business model: **"The key thing about open source, the developers are volunteers, so treat them with kid gloves"**. 
-
-#### 2.2 : The Google "What is express elrs" AI generated overiew
-
-The best explanation I have found: "ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems."
-
-#### 2.3 The Google "What is EdgeTX" AI generated overiew
-
-Again, the best explanation I have found: "EdgeTX is open-source firmware for remote control (RC) transmitters used in hobbyist activities like flying. It's a customizable platform that supports many RC protocols and is compatible with a variety of transmitters from different manufacturers."
-
-From Edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
-
-
-
+Summary (this required 2 full days)
+- Had to figure out what Tx/RX to buy. NOT EASY.
+- Docs for the RX was a laughable little note. Basically nothing.
+- Setting up ELRS
+    1. Python downgrade! I had to downgrade to 3.11. See section 1.3.
+    2. Configure the RP1 (version 2.5.2).
+    3. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
+    4. Upgrade both to 3.3.2 (works).
 
 
 
@@ -118,18 +85,51 @@ A very rough first draft.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
 
-### 4 The rocket science required to setup radio controllers: What did I have to do?
 
-I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps".
+### 2 What exactly is EdgeTX and ELRS? (I am still not sure)
 
-Summary (this required 2 full days)
-- Had to figure out what Tx/RX to buy. NOT EASY.
-- Docs for the RX was a laughable little note. Basically nothing.
-- Setting up ELRS
-    1. Python downgrade! I had to downgrade to 3.11. See section 1.3.
-    2. Configure the RP1 (version 2.5.2).
-    3. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
-    4. Upgrade both to 3.3.2 (works).
+Here are a few explanations that will confuse you even more (the AI explanations are the best, but they only rehash what they find elsewhere).
+
+#### 2.1 A good Youtube video [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) 
+
+@4:00 "I want to show you what Express LRS is all about. It about radio tech, its Lora, spread spectrum, its just a different way to modulate rf frequencies... @4:55 They package modulation capability into SW/FW that you can use in modules on your radio. ELRS is responsible for doing this."  
+
+The above text gave me a vague idea at best. This video is one of the best, but it has
+- No functional diagrams.
+- No overview, no content structure (and it 65 mins long)
+- No concepts section
+
+Note: The most important part of the video is @5:35, where he explains the open source business model: **"The key thing about open source, the developers are volunteers, so treat them with kid gloves"**. 
+
+#### 2.2 : The Google "What is express elrs" AI generated overiew
+
+The best explanation I have found: "ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems."
+
+#### 2.3 The Google "What is EdgeTX" AI generated overiew
+
+Again, the best explanation I have found: "EdgeTX is open-source firmware for remote control (RC) transmitters used in hobbyist activities like flying. It's a customizable platform that supports many RC protocols and is compatible with a variety of transmitters from different manufacturers."
+
+From Edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
+
+
+
+
+### 1 The needle in the haystack ("honesty, is such a lonely word...") 
+
+In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). He talks about how he almost gave up on OpenTX. I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
+
+I myself started with EdgeTX, a follow-on to OpenTX. It took me 2 full days of frustation before I got my setup to magically work. For the details of what I did, open [4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401.docx](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B), and start reading at "0a Overview" until "RP1 went solid green" (disclaimer: this was my first time configuring an RC, so my process was rather chaotic). There is also a [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/4.3-Peripherals-config) that summarizes the docs on the Gdrive (this is a great example of how this wiki makes it easy to find tech docs). 
+
+I initially tried to find answers in a [discussion group thread](https://discuss.ardupilot.org/t/am-i-correct-in-how-to-connect-elrs-receiver-to-the-pixhawk-6c/100577/16). Note the desperation of some of the participants and my comment at the end. Its hard to have anything but praise for the experts in the discussion group, because they are helping for free (the wonderful business model that is open source). I just wish they would stop telling me its easy and that I need to read some confusing and poorly maintained documentation.   
+
+2 months after I got the RC working, I had finally spent enough time hacking around that I finally understood how it all worked. I summarized my understanding in [7a_tech_overview_#5_RC-RX-FC_v04_24.0525.docx](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) and on the [wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes) (disclaimer: I am not 100% sure that all the details in my (rough draft) doc are correct).  
+
+This is an example of why I created ZiptieAI (a work-in-progress). The goal is to help myself (and others) avoid the rabbit holes and spend more time creating great AI drone platforms.
+
+
+
+
+
 
 
 
