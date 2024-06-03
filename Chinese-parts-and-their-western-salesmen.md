@@ -2,7 +2,7 @@
 
 "ziptie" means mission platform flexibility. You switch in parts quickly. 
 
-But there is also anothing reason for the ziptie philosophy: Chinese brand component quality issues. 
+But there is also anothing reason for the ziptie philosophy: Chinese brand component quality issues. I know this firsthand. I worked in China for years, speak and read the language. In particular my experience working at Huawei was an eye-opener (I talk about this later below).
 
 
 ### For a newbie, a bad component can easily mean a week of effort
