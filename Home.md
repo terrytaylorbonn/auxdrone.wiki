@@ -27,6 +27,13 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0603 speedybee junk vtx
+
+[1a.3d SBee VTX tests 24.0603](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3d-SBee-VTX-tests)
+
+
+
+
 #### 24.0602 was able to set zeus vtx band/channels using rc (1) switch, (2) lua, (3) sticks
 
 [1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch](1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch)
