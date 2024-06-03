@@ -4,9 +4,7 @@
 - [Project web sites](Project-sites)
 - [Wiki organization](Wiki-organization)
 - [Why ZiptieAI?](Why-ZiptieAI)
-- [Chinese parts and their western salesmen](Why-ZiptieAI)
-
-
+- [Chinese parts and their western salesmen](Chinese-parts-and-their-western-salesmen)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
