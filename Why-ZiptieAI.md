@@ -18,7 +18,7 @@ It took me 2 full days to setup an RC/RX. The diagram below shows the
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
-The following sections describe what I had to go thru to get it setup:
+The following sections summarizes:
 - [1 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#1-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
 - [2 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#2-my-best-guess-an-edgetxelrs-functional-overview)
 - [3 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#3-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
