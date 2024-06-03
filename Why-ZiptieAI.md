@@ -14,6 +14,16 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 
 The video [Watch these 56 minutes if you want to start flying FPV drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0) is from one of my favorite bloggers/pilots. He has created some really great videos. But I spent an hour watching this video, and got little from it. Its fun to watch, and provides a lot of great general advice. But it provides no detailed documentation, no specific path to take (typical of youtube videos), and the last 2/3 is about racing. When you really start to build/fly, you don't need entertaining videos (especially about racing), but rather dry straight-to-the-point step-by-step guidance that enables you to get into the air ASAP. That is truly exciting. That is ZiptieAI (WIP).* 
 
+<!--
+## The Youtube blogger business model is to sell stuff
+These youtube vidoes always seem to 
+- Bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
+- Not show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". 
+
+The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
+-->
+
+
 
 ## The arduous process I went through to setup an RC/receiver
 
