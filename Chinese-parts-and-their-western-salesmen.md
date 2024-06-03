@@ -29,10 +29,6 @@ DJI is not a Chinese brand
 (Huawei: We tried development in China.. did not work... went back to california)
 
 
-### 4 Your favorite Youtubers are part of the problem
-
-The Youtube blogger business model is to sell stuff. Chinese brand stuff. They will not say the bad truth about any brand that is supporting them financially. Thats not good for you. 
-
 ### 5 A big help: Amazon.com reviews and return notices
 
 (amazon warned me about the speedybee FC.. when I mentioned the quality problems on a forum, the "experts" mocked me for saying SBee was low quality.. until I posted the Amazon warning.. they knew the problems already, but did not want to admit it).
