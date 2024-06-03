@@ -4,7 +4,7 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 
 ### The hobbyist drone (quadcopter) world is not newcomer friendly
 
-The hobbyist drone world is surprisingly not only *not user friendly*, but I would dare to say maybe even a bit *hostile to newcomers*. 
+The hobbyist drone world is difficult for newcomers to join:
 - The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users. 
 - The professional Youtube video bloggers are a great help, but they are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff). They never never provide parameter files or a complete description of their final setup. 
 - The expert programmers who work on open source projects are great people who work for free. But they have limited interest in explaining to "newbies" how to use their product.
