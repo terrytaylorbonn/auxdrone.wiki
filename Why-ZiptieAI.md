@@ -2,14 +2,14 @@
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
 
-### The hobbyist drone (quadcopter) world is not newcomer friendly
+## The hobbyist drone (quadcopter) world is not newcomer friendly
 
 - The combination of open-source no-ownership software and mainland Chinese manufacturers results in a very complex environment for new users. 
 - The professional Youtube video bloggers are a great help, but they are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff). They never never provide parameter files or a complete description of their final setup. 
 - The expert programmers who work on open source projects are great people who work for free. But they have limited interest in explaining to "newbies" how to use their product.
 
 
-### The arduous process I went through to setup an RC/receiver* 
+## The arduous process I went through to setup an RC/receiver* 
 
 
 *The following shows the 
@@ -33,7 +33,7 @@ The following sections describe what I had to go thru to get it setup:
 
 
 
-### 4 The rocket science required to setup radio controllers: What did I have to do?
+### 1 The rocket science required to setup radio controllers: What did I have to do?
 
 I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps".
 
@@ -48,7 +48,7 @@ Summary (this required 2 full days)
 
 
 
-### 3 My best guess: An EdgeTX/ELRS functional overview
+### 2 My best guess: An EdgeTX/ELRS functional overview
 
 Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
@@ -80,17 +80,17 @@ A very rough first draft.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/546d971c-f145-4924-b816-2348b0d99bf0)
 
-#### (2) config process
+### (2) config process
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
 
 
-### 2 What exactly is EdgeTX and ELRS? (I am still not sure)
+### 3 What exactly is EdgeTX and ELRS? (I am still not sure)
 
 Here are a few explanations that will confuse you even more (the AI explanations are the best, but they only rehash what they find elsewhere).
 
-#### 2.1 A good Youtube video [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) 
+#### A good Youtube video [Intro to Express LRS • For ELRS Novices](https://www.youtube.com/watch?v=AdgBoYJNI0M) 
 
 @4:00 "I want to show you what Express LRS is all about. It about radio tech, its Lora, spread spectrum, its just a different way to modulate rf frequencies... @4:55 They package modulation capability into SW/FW that you can use in modules on your radio. ELRS is responsible for doing this."  
 
@@ -101,11 +101,11 @@ The above text gave me a vague idea at best. This video is one of the best, but 
 
 Note: The most important part of the video is @5:35, where he explains the open source business model: **"The key thing about open source, the developers are volunteers, so treat them with kid gloves"**. 
 
-#### 2.2 : The Google "What is express elrs" AI generated overiew
+#### The Google "What is express elrs" AI generated overiew
 
 The best explanation I have found: "ExpressLRS (ELRS) is a radio frequency (RF) communication technology that allows for remote control of ground vehicles and aircraft. It's an open-source radio control link that aims to provide a high refresh rate, low latency, and maximum range. ELRS is capable of high packet rates (up to 1000 Hz) and extreme sensitivity, with some ranges exceeding 100 km using 2.4 GHz hardware. Because it's open-source, ELRS is also less expensive than other systems."
 
-#### 2.3 The Google "What is EdgeTX" AI generated overiew
+#### The Google "What is EdgeTX" AI generated overiew
 
 Again, the best explanation I have found: "EdgeTX is open-source firmware for remote control (RC) transmitters used in hobbyist activities like flying. It's a customizable platform that supports many RC protocols and is compatible with a variety of transmitters from different manufacturers."
 
@@ -114,7 +114,7 @@ From Edgetx.org: "EdgeTX is an open-source firmware for remote control transmitt
 
 
 
-### 1 Finally: One honest expert that admits he almost gave up on OpenTX
+### 4 Finally: One honest expert that admits he almost gave up on OpenTX
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
@@ -132,12 +132,12 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 
 
-### 6 The Youtube blogger business model is to sell stuff
+### 5 The Youtube blogger business model is to sell stuff
 
 - Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
 - They dont show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
 
-### 7 An example from one of my favorite expert bloggers
+### 6 An example from one of my favorite expert bloggers
 
 [ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
 This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact).
@@ -203,7 +203,7 @@ I am confused. @36:50 "And that is everything you could possibly want to know". 
 
 Josh has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video, and just wanted something that showed how to do the basics. Viewers just want to show how to bind. He then talks about all the basics he wont cover in this video. :)
 
-### 8 Summary
+### 7 Summary
 
 
 
