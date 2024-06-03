@@ -31,7 +31,7 @@ The following sections describe what I had to go thru to get it setup:
 
 
 
-### 1 The rocket science required to setup radio controllers: What did I have to do?
+### *1 The rocket science required to setup radio controllers: What did I have to do?*
 
 I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps".
 
@@ -46,7 +46,7 @@ Summary (this required 2 full days)
 
 
 
-### 2 My best guess: An EdgeTX/ELRS functional overview
+### *2 My best guess: An EdgeTX/ELRS functional overview*
 
 Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
@@ -84,7 +84,7 @@ A very rough first draft.
 
 
 
-### 3 What exactly is EdgeTX and ELRS? (I am still not sure)
+### *3 What exactly is EdgeTX and ELRS? (I am still not sure)*
 
 Here are a few explanations that will confuse you even more (the AI explanations are the best, but they only rehash what they find elsewhere).
 
@@ -112,7 +112,7 @@ From Edgetx.org: "EdgeTX is an open-source firmware for remote control transmitt
 
 
 
-### 4 Finally: One honest expert that admits he almost gave up on OpenTX
+### *4 Finally: One honest expert that admits he almost gave up on OpenTX*
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
@@ -135,7 +135,7 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 - Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
 - They dont show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
 
-#### An example from one of my favorite expert bloggers
+### *An example from one of my favorite expert bloggers*
 
 [ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
 This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact).
