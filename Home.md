@@ -31,6 +31,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 [1a.3d SBee VTX tests 24.0603](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3d-SBee-VTX-tests)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3e459e51-96b2-4f98-9841-df58e736c03f)
 
 
 
