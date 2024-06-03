@@ -3,7 +3,7 @@
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
 - [Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
 - [The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
-- [Example: An expert's oversimplified "definitive guide" RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-rcreceiver-config)
+- [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
 - [Summary](Why-ZiptieAI#summary)
 
 
@@ -156,7 +156,7 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 
 
-## Example: An expert's oversimplified "definitive guide" RC/receiver config
+## Example: An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
 This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note:
