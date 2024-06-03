@@ -13,6 +13,9 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 
 A great example of what I mean is my experience setting up an RC/receiver. The following summarizes:
 
+
+
+- [0 The task](Why-ZiptieAI#0-the-task)
 - [1 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#1-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
 - [2 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#2-my-best-guess-an-edgetxelrs-functional-overview)
 - [3 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#3-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
@@ -21,7 +24,7 @@ A great example of what I mean is my experience setting up an RC/receiver. The f
 - [4 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#4-the-youtube-blogger-business-model-is-to-sell-stuff) 
 - [5 An example from one of my favorite expert bloggers](Why-ZiptieAI#5-an-example-from-one-of-my-favorite-expert-bloggers) -->
 
-### *0 The task 
+### *0 The task* 
 
 It took me 2 full days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 - (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
