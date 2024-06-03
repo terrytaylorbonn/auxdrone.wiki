@@ -37,11 +37,11 @@ A great example of what I mean is my experience setting up an RC/receiver. The f
 
 
 
-- [0 The task](Why-ZiptieAI#0-the-task)
-- [1 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#1-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
-- [2 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#2-my-best-guess-an-edgetxelrs-functional-overview)
-- [3 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#3-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
-- [4 Finally: One honest expert that admits he almost gave up on OpenTX](Why-ZiptieAI#4-finally-one-honest-expert-that-admits-he-almost-gave-up-on-opentx)
+- *[0 The task](Why-ZiptieAI#0-the-task)*
+- *[1 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#1-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)*
+- *[2 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#2-my-best-guess-an-edgetxelrs-functional-overview)*
+- *[3 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#3-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)*
+- *[4 Finally: One honest expert that admits he almost gave up on OpenTX](Why-ZiptieAI#4-finally-one-honest-expert-that-admits-he-almost-gave-up-on-opentx)*
 <!--
 - [4 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#4-the-youtube-blogger-business-model-is-to-sell-stuff) 
 - [5 An example from one of my favorite expert bloggers](Why-ZiptieAI#5-an-example-from-one-of-my-favorite-expert-bloggers) -->
