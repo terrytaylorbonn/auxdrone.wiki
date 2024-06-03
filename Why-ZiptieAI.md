@@ -11,14 +11,8 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 
 ## An example: The arduous process I went through to setup an RC/receiver
 
-It took me 2 full days to setup an RC/RX. The diagram below shows the
-- (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
-- (2) RX (aka receiver), which basically translates the radio signals into flight commands that are sent to the 
-- (3) Flight controller (FC) that then modifies the rotor motor speed to implement the flight movements / modes the pilot requested (by moving the sticks / switches on the RC). 
+A great example of what I mean is my experience setting up an RC/receiver. The following summarizes:
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
-
-The following sections summarizes:
 - [1 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#1-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
 - [2 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#2-my-best-guess-an-edgetxelrs-functional-overview)
 - [3 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#3-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
@@ -27,8 +21,14 @@ The following sections summarizes:
 - [4 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#4-the-youtube-blogger-business-model-is-to-sell-stuff) 
 - [5 An example from one of my favorite expert bloggers](Why-ZiptieAI#5-an-example-from-one-of-my-favorite-expert-bloggers) -->
 
+### *0 The task 
 
+It took me 2 full days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
+- (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
+- (2) RX (aka receiver), which basically translates the radio signals into flight commands that are sent to the 
+- (3) Flight controller (FC) that then modifies the rotor motor speed to implement the flight movements / modes the pilot requested (by moving the sticks / switches on the RC). 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
 
 ### *1 The rocket science required to setup radio controllers: What did I have to do?*
@@ -48,7 +48,7 @@ Summary (this required 2 full days)
 
 ### *2 My best guess: An EdgeTX/ELRS functional overview*
 
-Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
+The following is my best guess at how all the components work together.
 
 #### (1) RC/TX components
 
