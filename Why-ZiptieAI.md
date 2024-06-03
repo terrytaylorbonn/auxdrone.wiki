@@ -51,7 +51,7 @@ Summary (this required 2 full days)
 
 ### *2 My best guess: An EdgeTX/ELRS functional overview*
 
-The following is my best guess at how all the components work together (you probably dont want to read through this, but it shows how complex the inner workings are (and you need to understand this)).
+The following is my best guess at how all the components work together *(you probably dont want to read through this, but it shows how complex the inner workings are, and anyone planning to do the configuration needs to understand this))*.
 
 #### (1) RC/TX components
 
