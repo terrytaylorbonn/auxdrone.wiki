@@ -1,8 +1,7 @@
 (24.0603 WIP)
 
-"ziptie" means mission platform flexibility. You switch in parts quickly. 
+Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
-But there is also anothing reason for the ziptie philosophy: Hobbyist drones use mainly cheap Chinese components. With Chinese brand component quality issues. I know this firsthand. I worked in China for years, speak and read the language. In particular my experience working at Huawei was an eye-opener (I talk about this later below).
 
 
 ### 1 For a newbie, a bad component can easily mean a week of effort
@@ -18,20 +17,21 @@ SpeedyBee products are all the rage lately. Good advertising, cheap prices. Thei
 
 
 
-### 3 Made in China means nothing; its the brand that matters
+### 3 The problem with mainland Chinese brands
 
-(xxx)
+I worked at Huawei in China. It was an eye-opener. I worked in China for years, speak and read the language. Once a Chinese manager told me about the attempt to develop products in China. It didn't work. They shifted design and development back to California. Companies like Huawei (such as DJI) make some quality stuff because these are not really China-based companies. 
 
-The inside story about Chinese brands (I lived there, speak and read Mandarin quite well)
-
-DJI is not a Chinese brand
-
-(Huawei: We tried development in China.. did not work... went back to california)
+But most of the components you will buy for drones are from truly China-based companies. This cause the following problems:
+- Quality
+- Payment and delivery (and returns)
+- Documentation and website issues
 
 
 ### 5 A big help: Amazon.com reviews and return notices
 
-(amazon warned me about the speedybee FC.. when I mentioned the quality problems on a forum, the "experts" mocked me for saying SBee was low quality.. until I posted the Amazon warning.. they knew the problems already, but did not want to admit it).
+Amazon warned me about the Speedybee FC. I bought it anyway because its kind of the defacto standard. And I did have some major issues.
+
+*Note: When I mentioned the quality problems in a forum, the "experts" mocked me for saying the the SBee FC was low quality. Until I posted the Amazon warning. They knew the problems already, but did not want to admit it.*
 
 
 ### 6 Summary
