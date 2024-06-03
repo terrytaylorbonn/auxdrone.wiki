@@ -9,24 +9,7 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 - The expert programmers who work on open source projects are great people who work for free. But they have limited interest in explaining to "newbies" how to use their product.
 
 
-<!--
-After working with Chinese drone parts and open source SW for months, when I first started working with European STM32 products (some test boards and SW tools) a few months ago, I was (quite pleasantly) shocked by the quality of the HW, SW, and docs. 
-
-
-*but their general attitude toward newcomers is sometimes almost hostile (recently I read a complaint from an expert about how he tires of telling newcomers the same things all the time; he did not appreciate my comment that they might consider documenting key required steps when configuring a drone)*. It reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. My colleagues (who were desperate to work under Western management for Western currency), in response to my typically Western claim that you have to make a product easier to user for the customer if you want it to be successful, matter-of-factly responded with the traditional (Soviet) thinking that customers who wanted to use our software had to be willing to spend the time to figure out how to use it.  -->
-
-### An example of what I mean
-
-A good example of what I mean is the arduous process I went through to setup an RC/receiver* (see diagram below). This example will give you a good idea of what you must be ready for if you want to get started in the drone world.   
-- [1 The needle in the haystack ("honesty, is such a lonely word...")](Why-ZiptieAI#1-the-needle-in-the-haystack-honesty-is-such-a-lonely-word)
-- [2 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#2-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
-- [3 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#3-my-best-guess-an-edgetxelrs-functional-overview)
-- [4 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#4-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
-- [5 A wiki + docx's is the best doc format](Why-ZiptieAI#5-a-wiki--docxs-is-the-best-doc-format)
-- [6 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-the-youtube-blogger-business-model-is-to-sell-stuff) 
-- [7 An example from one of my favorite expert bloggers](Why-ZiptieAI#7-an-example-from-one-of-my-favorite-expert-bloggers)
-- [8 Summary](Why-ZiptieAI#8-summary)
-
+### The arduous process I went through to setup an RC/receiver* 
 
 
 *The following shows the 
@@ -35,6 +18,16 @@ A good example of what I mean is the arduous process I went through to setup an 
 - (3) flight controller (FC) that then modifies the rotor motor speed to implement the flight movements / modes the pilot requested (by moving the sticks / switches on the RC). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
+
+The following sections describe what I had to go thru to get it setup:
+- [1 The needle in the haystack ("honesty, is such a lonely word...")](Why-ZiptieAI#1-the-needle-in-the-haystack-honesty-is-such-a-lonely-word)
+- [2 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#2-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)
+- [3 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#3-my-best-guess-an-edgetxelrs-functional-overview)
+- [4 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#4-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)
+- [5 A wiki + docx's is the best doc format](Why-ZiptieAI#5-a-wiki--docxs-is-the-best-doc-format)
+- [6 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#6-the-youtube-blogger-business-model-is-to-sell-stuff) 
+- [7 An example from one of my favorite expert bloggers](Why-ZiptieAI#7-an-example-from-one-of-my-favorite-expert-bloggers)
+- [8 Summary](Why-ZiptieAI#8-summary)
 
 
 
@@ -234,6 +227,12 @@ So if you want to succeed in drones, I highly recommend the following:
 - Have the **Ziptie mentality. If something doesnt work, then ziptie in something that does.** I spent several weeks trying to get Ardupilot running on both the FPV (small) and Pixhawk (large) drones (I got everything installed, but could not get the motors to turn). Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
 
 
+
+<!--
+After working with Chinese drone parts and open source SW for months, when I first started working with European STM32 products (some test boards and SW tools) a few months ago, I was (quite pleasantly) shocked by the quality of the HW, SW, and docs. 
+
+
+*but their general attitude toward newcomers is sometimes almost hostile (recently I read a complaint from an expert about how he tires of telling newcomers the same things all the time; he did not appreciate my comment that they might consider documenting key required steps when configuring a drone)*. It reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. My colleagues (who were desperate to work under Western management for Western currency), in response to my typically Western claim that you have to make a product easier to user for the customer if you want it to be successful, matter-of-factly responded with the traditional (Soviet) thinking that customers who wanted to use our software had to be willing to spend the time to figure out how to use it.  -->
 
 
 
