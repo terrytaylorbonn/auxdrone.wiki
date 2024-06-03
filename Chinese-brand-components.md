@@ -29,7 +29,7 @@ But most of the components you will buy for drones are from truly China-based co
 
 ### 5 A big help: Amazon.com reviews and return notices
 
-Amazon warned me about the Speedybee FC. I bought it anyway because its kind of the defacto standard. And I did have some major issues.
+Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. And I did have some major issues.
 
 *Note: When I mentioned the quality problems in a forum, the "experts" mocked me for saying the the SBee FC was low quality. Until I posted the Amazon warning. They knew the problems already, but did not want to admit it.*
 
