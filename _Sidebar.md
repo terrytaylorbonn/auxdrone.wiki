@@ -41,6 +41,7 @@
   - [1a.3a Cam joystick](1a.3a-Cam-joystick) 24.0602
   - [1a.3b Smart audio / tramp / vtx table](1a.3b-Smart-audio)
   - [1a.3c VTX control in OSD](1a.3c-VTX-control-OSD)
+  - [1a.3d SBee VTX tests 24.0603](1a.3d-SBee-VTX-tests)
 - [1a.4 Flight 4 (carbon frame)](1a.4-SBee-INAV-carbon-frame)
 - [1a.5 Flight 5 (missions / flight modes)](1a.5-SBee-INAV-tuning-missions)
 <!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission .. MAKE SURE RTH WORKS!! -->
