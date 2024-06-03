@@ -135,40 +135,40 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 
 ## The Youtube blogger business model is to sell stuff
 
-- Youtube videos seem to always bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
-- They dont show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
+These youtube vidoes always seem to 
+- Bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
+- Not show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". 
+
+The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
 
 ### *An example from one of my favorite expert bloggers*
 
 [ExpressLRS definitive getting started guide / Joshua Bardwell](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
-This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact).
+This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note:
+- Steps are not numbered.
+- No overview of what we need to do.
+- No system diagrams.
 
-@2:00 "Open source is what makes ELRS appealing. The developers put all their work into the project for free! I don't know what's wrong with them!"
 
-@6:15 
+@2:00 "Open source is what makes ELRS appealing. The developers put all their work into the project for free! I don't know what's wrong with them!". He really summed it well. :)
+
+@6:15 He shows all the modules he has. Later in the video (@15:10) he says "I have all these modules. The privelege of being a Youtuber i guess." Companies send him stuff for pushing their wares, not getting you started easily. They also help him with any tech problems. This is how the business works.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b2aebd1a-c62f-4e86-9901-33d9c955330c)
 
-@6:30 He starts showing the steps. No overview, no specific HW. He explains nothing about TX, RX.
+@6:30 He starts showing the steps. No overview, no specific HW. He explains nothing about TX, RX. I have at this point no idea what RX to buy (I luckily chose the right one, but it took a long time to decide).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b2eb09f7-10e1-44fe-8ccc-5ec1e80b1af7)
 
-I have at this point no idea what RX to buy (I luckily chose the right one, but it took a long time to decide).
+@8:40 "A Lua script runs on a radio and helps to config the system." What does that mean? 
 
-@8:40 "A Lua script runs on a radio and helps to config the system." What does that mean? @11:20 We finally get started. @12:00 "Get FC up and working and connect your RX." One sentence. Thats all. Then back to configuring the Tx. @14:20 Binding. 
+@11:20 We finally get started. @12:00 "Get FC up and working and connect your RX." One sentence. Thats all. Then back to configuring the Tx. 
 
-**@15:10 "I have all these modules. The privelege of being a Youtuber i guess."** Companies send him stuff for pushing their wares, not getting you started easily. They also help him with any tech problems. This is how the business works. 
-
-Please note:
-- Steps are not numbered.
-- No overview of what we need to do.
-- No system diagram.
-
-@17:30 "There are 3 ways to flash. I will show you all 3." No please show me the simplest way! The passthru method is too complicated for even him to understand. @19:20 Method 2 requires the installation of drivers on your PC.
+@17:30 "There are 3 ways to flash. I will show you all 3." No please show me the simplest way! The passthru method is too complicated for even him to understand. Method 2 requires the installation of drivers on your PC.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2c5b87dd-d801-4a74-9830-653596eb33de)
 
-@21:00 He shows method #3, the one beginners all want. The easiest way. But 2 sub-methods, and he will show both (confused yet? You never get a simple step by step for the simplest main method. I have been working on this stuff on and off now for 2 months, yet I still struggle to follow this video.
+@21:00 He shows method #3, the one beginners all want. The easiest way. But he shows both sub-methods (Confused yet? I have been working on this stuff on and off now for 2 months, yet I still struggle to follow this video).
 
 @24:30 TX module firmware update for some crap module. An error that is not an error. 
 
@@ -176,33 +176,17 @@ Please note:
 
 @25:30 He finally talks about the home Wiki network which is the easiest way. @26 and @37 he finally shows this for TX/RX. @27:30 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/10c9955a-b973-4c11-b838-96a96f3a4fba)
-
-@28 flash by selecting wifi. WHAT DOES FLASH DO??
-
-@28:40 2 ways to flash receivers:
+@28:40 2 ways to flash receivers (WHAT DOES FLASH DO??). Is this what ELRS is, the FW to connect to the wifi?
 - Via wifi (recommeneded).
 - Betaflight passthrough. A complicate method.
 
-Is this what ELRS is, the FW to connect to the wifi?
+@30:50 Describing the insanely complex method of passthrough on RX's. Solder then remove some bridge. "OMG Why would you ever do this?". @32:00 Flashing via FTDI. "Obscure method, only if you brick your module."  Why are you talking about this?
 
-@30:50 Describing the insanely complex method of passthrough on RX's. Solder then remove some bridge. @31:30 "OMG Why would you ever do this?". Then why show it?
+@32:30 "Before doing that look at Lua scripts (Packet rate options (WHY TALK ABOUT THIS!), Telem ratio, Switch mode hybrid > wide, Aux1 must be high  armed or you will have probelems, Max power, Dynamic power). I am utterly confused. 
 
-@32:00 Flashing via FTDI. "Obscure method, only if you brick your module."
+@36:50 "And that is everything you could possibly want to know". Yea, right. :) It was far from enough to get started and he knew that.
 
-@32:30 "Before doign that look at lua scripts:
-- Packet rate options (WHY TALK ABOUT THIS!)
-- Telem ratio
-- Switch mode hybrid > wide
-- Aux1 must be high armed or you will have probelems
-- Max power
-- Dynamic power
-
-I am confused. @36:50 "And that is everything you could possibly want to know". Yea, right. :) It was far from enough to get started and he knew that.
-
---------------------------------
-
-Josh has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video, and just wanted something that showed how to do the basics. Viewers just want to show how to bind. He then talks about all the basics he wont cover in this video. :)
+He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video, and just wanted something that showed how to do the basics (those lazy viewers just want to see how to get things working; the nerve). He then talks about all the basics he wont cover in this video. :)
 
 
 
