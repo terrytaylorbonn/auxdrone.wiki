@@ -29,6 +29,14 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0604 [Simulation video](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF/view?usp=drive_link)
+
+Click link above to see how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
+
+
+
 #### 24.0603 drone flies good (phone [video of last part of RTH](https://drive.google.com/file/d/1uZPRV3h2o5oAtxDXFydky_33LaWY2Nqc/view?usp=drive_link)): Failsafe, Angle and RTH modes work
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4b8d1b96-9069-4f5c-857c-49f8d7ad2e67)
