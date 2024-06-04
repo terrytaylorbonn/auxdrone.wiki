@@ -1,6 +1,10 @@
 
 # Liftoff simulator for drone beginners.. A MUST 24.0604
 
+I was working (for free) for some American NGO (remotely) in late 2024 in Ukraine. The NGO boss wanted me to take drone flight training at some center in Kyiv. Of course, corrupt. They changed the prices and wanted payment to some person paypal account (thats Ukraine, the land of freedom.. to steal). The NGO boss was probably trying to do a favor for a friend by ripping me off for $400. Anyway, what I really needed was this simulator training. Cheap, always available. I will document my person thoughts and theory (I have not read comparable thoughts elsewhere) about this in this wiki in the near future.
+
+This explains how to setup and get started.
+
 #### 0 Download install Steam / Liftoff
 
 (write about this later)
@@ -52,7 +56,7 @@ Click yes. Now you have the coveted BTC view.
 
 #### 2 Basic control [Simulation video 2](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF)
 
-[Simulation video 2] shows how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later.  
+[Simulation video 2] shows how I recommend to any beginner to train on Liftoff simulator.  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
@@ -61,7 +65,6 @@ I was trying to fly around the pilot, pointing the FPV camera at the pilot. The 
 
 The biggest problem is honing your instincts of how to move the sticks. There are 4 movements. Even after 5 hours of training, I am still instinctively pushing the wrong stick direction in many situations (my worst habit: when I start to lose control or get confused, I always push the left stick up.. that increase prop speed and usually only makes things worse). Its really hard to break the habit. This is the key of sim training. You often read about how a simulator is not realistic enough, etc. Thats not the point. The point is to break you of your incorrect instincts.
 
-I was working (for free) for some American NGO (remotely) while in Ukraine. The NGO boss wanted me to take drone flight training at some center in Kyiv. Of course, corrupt. They changed the prices and wanted payment to some person paypal account (thats Ukraine, the land of freedom.. to steal). The NGO boss was probably trying to do a favor for a friend by ripping me off for $400. Anyway, what I really needed was this simulator training. Cheap, always available. I will document my person thoughts and theory (I have not read comparable thoughts elsewhere) about this in this wiki in the near future.
 
 PS: One problem with this simulation. It does not have a "stabilization" mode for flying (such as angle). Angle mode stabilizes the drone, making fast movements impossible, but slow movements much easier. Perfect for a beginner. The simulators I have tried dont do this (to me it should be obvious that beginners need such a mode).
 
