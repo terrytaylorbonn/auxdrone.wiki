@@ -7,7 +7,35 @@ This explains how to setup and get started.
 
 #### 0 Download install Steam / Liftoff
 
-(write about this later)
+
+https://www.liftoff-game.com/liftoff-fpv-drone-racing
+
+
+
+#### Liftoff FPV Drone Simulator | REVIEW (hoarse bardwell) ----------------------
+
+[link](https://www.youtube.com/watch?v=teMAkfzejwg&t=156s)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5110529d-da03-4d6e-a49f-0b0e0b9ea144)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4debf916-727e-4b52-800c-2a41c33e0881)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a2ac7a3e-1aaf-4a46-904a-18d1815486e5)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d5a1fe91-5a3c-4d5f-a58c-23ecb21de847)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/04a7eb3f-2686-4f07-a8f2-6589f618d664)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/970a4c9b-46e1-4727-b9c8-5ea964870146)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b9320025-5b80-4b6e-92ab-2f3035aa22fb)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/15dca9ed-4841-4dab-b965-cd221340d3c0)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bc885ab9-f50a-49a6-8341-27c3e4d0dc40)
+
 
 #### 1 The required view 
 
@@ -93,31 +121,6 @@ Again, it amazes me that no "getting started" with drones video I have seen make
 #### liftoff ---------------------
 https://www.liftoff-game.com/liftoff-fpv-drone-racing
 
-
-
-#### Liftoff FPV Drone Simulator | REVIEW (hoarse bardwell) ----------------------
-
-[link](https://www.youtube.com/watch?v=teMAkfzejwg&t=156s)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5110529d-da03-4d6e-a49f-0b0e0b9ea144)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4debf916-727e-4b52-800c-2a41c33e0881)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a2ac7a3e-1aaf-4a46-904a-18d1815486e5)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d5a1fe91-5a3c-4d5f-a58c-23ecb21de847)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/04a7eb3f-2686-4f07-a8f2-6589f618d664)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/970a4c9b-46e1-4727-b9c8-5ea964870146)
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b9320025-5b80-4b6e-92ab-2f3035aa22fb)
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/15dca9ed-4841-4dab-b965-cd221340d3c0)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bc885ab9-f50a-49a6-8341-27c3e4d0dc40)
 
 #### Racing Drone Simulator - LIFTOFF [FliteTest](https://www.youtube.com/@FliteTest) ---------------------
 https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
