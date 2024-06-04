@@ -1,5 +1,5 @@
 
-# Simulation for drone newbies.. my philosophy, analysis 24.0604
+# Liftoff simulator for drone beginners.. A MUST 24.0604
 
 #### 0 Download install Steam / Liftoff
 
