@@ -10,20 +10,26 @@ This explains how to setup and get started.
 
 https://www.liftoff-game.com/liftoff-fpv-drone-racing
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5110529d-da03-4d6e-a49f-0b0e0b9ea144)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1166c97-89ae-4a2d-97b9-f0f250d450e8)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4debf916-727e-4b52-800c-2a41c33e0881)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d4f32b14-e85d-411f-883d-8eb849c020b8)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a2ac7a3e-1aaf-4a46-904a-18d1815486e5)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3649d568-a940-45bd-a52f-c6fe390ee1cc)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d5a1fe91-5a3c-4d5f-a58c-23ecb21de847)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d3687623-9235-43b1-bec4-385d62980245)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/04a7eb3f-2686-4f07-a8f2-6589f618d664)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bad792dd-fdcc-48a2-b595-c16a2babf7cd)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/970a4c9b-46e1-4727-b9c8-5ea964870146)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d83bd98d-d12b-495d-b5c5-fc9c9c4f4403)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e46f574f-7bb1-4ef0-aa66-c921143a9af2)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9b83c75e-b7d1-4c2c-9aab-27255b9ecc41)
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b9320025-5b80-4b6e-92ab-2f3035aa22fb)
+----------------
+
+
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/15dca9ed-4841-4dab-b965-cd221340d3c0)
