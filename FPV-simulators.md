@@ -73,7 +73,7 @@ Click yes. Now you have the coveted BTC view.
 
 #### 2 Basic control [Simulation video 2](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF)
 
-[Simulation video 2] shows how I recommend to any beginner to train on Liftoff simulator.  
+[Simulation video 2](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF) shows how I recommend to any beginner to train on Liftoff simulator.  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
