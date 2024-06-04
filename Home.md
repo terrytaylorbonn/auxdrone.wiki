@@ -39,7 +39,7 @@ The biggest problem is honing your instincts of how to move the sticks. There ar
 
 I was working (for free) for some American NGO (remotely) while in Ukraine. The NGO boss wanted me to take drone flight training at some center in Kyiv. Of course, corrupt. They changed the prices and wanted payment to some person paypal account (thats Ukraine, the land of freedom.. to steal). The NGO boss was probably trying to do a favor for a friend by ripping me off for $400. Anyway, what I really needed was this simulator training. Cheap, always available. I will document my person thoughts and theory (I have not read comparable thoughts elsewhere) about this in this wiki in the near future.
 
-
+PS: One problem with this simulation. It does not have a "stabilization" mode for flying (such as angle). Angle mode stabilizes the drone, making fast movements impossible, but slow movements much easier. Perfect for a beginner. The simulators I have tried dont do this (to me it should be obvious that beginners need such a mode).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
