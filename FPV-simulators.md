@@ -10,7 +10,12 @@
 
 #### 2 Basic control [Simulation video 2](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF)
 
-[Simulation video 2] shows how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later.  I was trying to fly around the pilot, pointing the FPV camera at the pilot. The goal is CONTROL, always flying under control.. this took me probably 5 hours of sim training before I could do this. Its not easy. None of the simulators focus on this aspect.. this is the key aspect to master before you go out to fly first time.
+[Simulation video 2] shows how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later.  
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
+
+
+I was trying to fly around the pilot, pointing the FPV camera at the pilot. The goal is CONTROL, always flying under control.. this took me probably 5 hours of sim training before I could do this. Its not easy. None of the simulators focus on this aspect.. this is the key aspect to master before you go out to fly first time.
 
 The key here is the aspect. I would prefer to show the view from pilots eyes, but this is not easy to use. This view (from behind the copter) is key, not FPV view, because when you first go out to fly you should not be using FPV goggles (unless you are in a remote area). And my area is not remote. You want to fly the copter slowly, controlled, and have the instincts developed on the flight sim (how to move the sticks.. its like learning to drive a car or ride a bike again) ready for when you start to get out of control. ITS VERY COMPLICATED AT FIRST.
 
@@ -20,13 +25,15 @@ I was working (for free) for some American NGO (remotely) while in Ukraine. The 
 
 PS: One problem with this simulation. It does not have a "stabilization" mode for flying (such as angle). Angle mode stabilizes the drone, making fast movements impossible, but slow movements much easier. Perfect for a beginner. The simulators I have tried dont do this (to me it should be obvious that beginners need such a mode).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
 
 
 #### 3 Momentum ([Simulation video 3](https://drive.google.com/file/d/1-93ViYj-UCdA_3JMN_dcTmhBqDvu0CES))
 
 [Simulation video 3](https://drive.google.com/file/d/1-93ViYj-UCdA_3JMN_dcTmhBqDvu0CES) shows the importance of maintaining momentum when flying.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dbe51b0e-fb21-4744-87c4-b08609155787)
+
 
 @0:00 (start of video) I cut the motors, and the drone falls. In the past, I would (as most beginners) give full throttle as the drone nears the ground. And I'd always hit the ground. :) What I failed to appreciate is maintaining momentum. In this video I gave full throttle, but I also pitched forward. This changes everything. It maintains momentum. The downward momentum is turned into forward momentum. The simulator probably overdoes this, but its a basic concept in drone flying (that I just an hour ago came to appreciate). 
 
