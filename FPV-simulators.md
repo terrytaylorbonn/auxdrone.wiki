@@ -62,7 +62,7 @@ In OPTIONS click Game options. Set the options as shown here.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/da67129f-323c-4ae4-a9df-a8571c351bae)
 
-Click resume. you get this reload level dialog.
+**Click resume. you get this reload level dialog. This is the trick.. it brings up the BTC mode.**
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/57e3f799-0d23-4dbd-9bf8-de0ada21fc66)
 
