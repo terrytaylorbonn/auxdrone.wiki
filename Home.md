@@ -29,7 +29,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0603 drone flies good (video), Angle and RTH modes work
+#### 24.0603 drone flies good ([video](https://drive.google.com/file/d/1uZPRV3h2o5oAtxDXFydky_33LaWY2Nqc/view?usp=drive_link)), Angle and RTH modes work
 
 not enough battery and gps blinking strange... will try mission tomorrow.
 
