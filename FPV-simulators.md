@@ -1,25 +1,19 @@
 
-
-### steam ---------------------------------
-
-
-Oscar: Plus, Steam offers a consumer-friendly return policy, allowing refunds for games played for less than two hours—perfect for testing out a simulator to see if it meets your expectations.
-
-### fpv skydive --------------------------
-
-### velocidrone
-
-https://velocidrone.co.uk/
+# 
 
 
-### liftoff ---------------------
+
+
+
+
+# Overview of simulators
+
+#### liftoff ---------------------
 https://www.liftoff-game.com/liftoff-fpv-drone-racing
 
 
-### Racing Drone Simulator - LIFTOFF [FliteTest](https://www.youtube.com/@FliteTest) ---------------------
-https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 
-### Liftoff FPV Drone Simulator | REVIEW (hoarse bardwell) ----------------------
+#### Liftoff FPV Drone Simulator | REVIEW (hoarse bardwell) ----------------------
 
 [link](https://www.youtube.com/watch?v=teMAkfzejwg&t=156s)
 
@@ -43,28 +37,16 @@ https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bc885ab9-f50a-49a6-8341-27c3e4d0dc40)
 
+#### Racing Drone Simulator - LIFTOFF [FliteTest](https://www.youtube.com/@FliteTest) ---------------------
+https://www.youtube.com/watch?v=Smfyw-wd_b4&t=16s
 
 
 
+#### fpv skydive --------------------------
 
+#### velocidrone
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+https://velocidrone.co.uk/
 
 
 
