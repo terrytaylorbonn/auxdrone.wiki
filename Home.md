@@ -31,6 +31,9 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0603 drone flies good (phone [video of last part of RTH](https://drive.google.com/file/d/1uZPRV3h2o5oAtxDXFydky_33LaWY2Nqc/view?usp=drive_link)): Failsafe, Angle and RTH modes work
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4b8d1b96-9069-4f5c-857c-49f8d7ad2e67)
+
+
 *Training with the simulator + working angle mode made it much more relaxing flying (under control)*.
 
 MODES tested:
