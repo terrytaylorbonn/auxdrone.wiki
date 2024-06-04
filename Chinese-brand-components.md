@@ -13,7 +13,7 @@ You have no idea where the problem could be.
 SpeedyBee products are all the rage lately. Good advertising, cheap prices. Their F405 FC/ESC combination is kind of a standard. But I had some real problems with the SBee components:
 - F405 FC connectors were crap. I had to cut up the plastic on one to get the connection to work. 1+ days of effort. I wasted another day before I could even find the source of the problem. I almost bought a different FC.
 - F405 ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long.
-- T-800 VTX was junk. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong).  
+- T-800 VTX was junk. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800).  
 
 
 
