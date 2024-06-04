@@ -32,8 +32,7 @@ PS: One problem with this simulation. It does not have a "stabilization" mode fo
 
 [Simulation video 3](https://drive.google.com/file/d/1-93ViYj-UCdA_3JMN_dcTmhBqDvu0CES) shows the importance of maintaining momentum when flying.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dbe51b0e-fb21-4744-87c4-b08609155787)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aae19686-a370-4d45-895d-f5383fa3b02c)
 
 @0:00 (start of video) I cut the motors, and the drone falls. In the past, I would (as most beginners) give full throttle as the drone nears the ground. And I'd always hit the ground. :) What I failed to appreciate is maintaining momentum. In this video I gave full throttle, but I also pitched forward. This changes everything. It maintains momentum. The downward momentum is turned into forward momentum. The simulator probably overdoes this, but its a basic concept in drone flying (that I just an hour ago came to appreciate). 
 
