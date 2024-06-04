@@ -159,7 +159,7 @@ This is an example of why I created ZiptieAI (a work-in-progress). The goal is t
 ## Example: An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
-This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarly provide the complete info I needed to get going. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note:
+This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
 - No overview of what we need to do.
 - No system diagrams.
@@ -167,7 +167,7 @@ This expert is pure gold. He really helped me get an idea of what needs to be do
 
 @2:00 "Open source is what makes ELRS appealing. The developers put all their work into the project for free! I don't know what's wrong with them!". He really summed it well. :)
 
-@6:15 He shows all the modules he has. Later in the video (@15:10) he says "I have all these modules. The privelege of being a Youtuber i guess." Companies send him stuff for pushing their wares, not getting you started easily. They also help him with any tech problems. This is how the business works.
+@6:15 He shows all the radio modules he has. Later in the video (@15:10) he says "I have all these modules. The privelege of being a Youtuber I guess." He has that privelege as long as he keep the manufacturers happy by pushing their wares, not for getting you started easily. They also help him with any tech problems. This is how the business works.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b2aebd1a-c62f-4e86-9901-33d9c955330c)
 
@@ -183,25 +183,25 @@ This expert is pure gold. He really helped me get an idea of what needs to be do
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2c5b87dd-d801-4a74-9830-653596eb33de)
 
-@21:00 He shows method #3, the one beginners all want. The easiest way. But he shows both sub-methods (Confused yet? I have been working on this stuff on and off now for 2 months, yet I still struggle to follow this video).
+@21:00 He shows method #3, the one beginners all want. The easiest way. But he shows both sub-methods. Confused yet? I have been working on this stuff on and off now for 2 months, yet I still struggle to follow this video.
 
 @24:30 TX module firmware update for some crap module. An error that is not an error. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/58dca701-0a4e-4e78-852d-45226b260432)
 
-@25:30 He finally talks about the home Wiki network which is the easiest way. @26 and @37 he finally shows this for TX/RX. @27:30 
+@25:30 He finally talks about the home Wiki network which is the easiest way. @26 and @37 he finally shows this for TX/RX.
 
 @28:40 2 ways to flash receivers (WHAT DOES FLASH DO??). Is this what ELRS is, the FW to connect to the wifi?
-- Via wifi (recommeneded).
-- Betaflight passthrough. A complicate method.
+- Via wifi (recommended).
+- Betaflight passthrough. A complicated method.
 
-@30:50 Describing the insanely complex method of passthrough on RX's. Solder then remove some bridge. "OMG Why would you ever do this?". @32:00 Flashing via FTDI. "Obscure method, only if you brick your module."  Why are you talking about this?
+@30:50 He describes the insanely complex method of passthrough on RX's. Solder then remove some bridge. "OMG Why would you ever do this?". @32:00 Flashing via FTDI. "Obscure method, use only if you brick your module."  Why are you talking about this?
 
-@32:30 "Before doing that look at Lua scripts (Packet rate options (WHY TALK ABOUT THIS!), Telem ratio, Switch mode hybrid > wide, Aux1 must be high  armed or you will have probelems, Max power, Dynamic power). I am utterly confused. 
+@32:30 "Before doing that, look at Lua scripts (packet rate options (WHY TALK ABOUT THIS!), telem ratio, switch mode hybrid > wide, aux1 must be high  armed or you will have probelems, max power, dynamic power). I am totally confused. 
 
-@36:50 "And that is everything you could possibly want to know". Yea, right. :) It was far from enough to get started and he knew that.
+@36:50 "And that is everything you could possibly want to know". It was more than I wanted to know, and not nearly enough to get started.
 
-He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video, and just wanted something that showed how to do the basics (those lazy viewers just want to see how to get things working; the nerve). He then talks about all the basics he wont cover in this video. :)
+He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video. They just wanted something that showed how to do the basics (those lazy viewers just want to see how to get things working). He then talks about all the basics he wont cover in this video. :)
 
 
 
@@ -210,18 +210,18 @@ He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.you
 ## Summary
 
 If you read this far, then I hope I impressed upon you the challenge in getting started with drones (by yourself):
-- There is nobody running the shop. Its a lot of Chinese components, open-source software with little real documentation (especially for beginners). 
+- There is nobody running the shop. Its a lot of Chinese components and open-source software with little real documentation (especially for beginners). 
 - The Youtubers are probably your best source of info. But their presentations are often out of date, unorganized, and incomplete.
 
 
 ### *A wiki + docx's is the best doc format*
 
 A drone is a very complex flying machine. All config details matter. Wiki + docx's can
-- Provide an global, organized big-picture view of the drone world. The blogger videos by comparison are at most organized into a bunch of playlists. There is not structured organization of all of their content.
-- Guide you step-by-step through complex startups 
-- Be maintained and updated easily (not possible with Youtube videos)
+- Provide an global, organized big-picture view of the drone world. The blogger videos by comparison are at most organized into a bunch of playlists. There is no structured organization of their content.
+- Guide you step-by-step through complex startups.
+- Be maintained and updated easily (not possible with Youtube videos).
 
-The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time i have to go thru the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
+The ZiptieAI EdgeTX/ELRS docx is not pretty, not easy to read, but the next time I have to go through the rabbithole of setting up EdgeTX (the process might change significantly), I can easily update the content to the newest standard. You can't do that with a youtube video (or fancy websites). Videos can not be maintained.
 
 ### *If you want to succeed in drones, I highly recommend the following:*
 - Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
