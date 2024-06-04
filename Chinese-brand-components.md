@@ -23,7 +23,7 @@ I worked at Huawei in China. It was an eye-opener. I worked in China for years, 
 
 But most of the components you will buy for drones are from truly China-based companies (quality standards and control are defined in China). This cause the following problems:
 - Quality (nothing is thrown away at the factory)
-- Payment and delivery (and returns)
+- Complicated and insecure payment and delivery (and returns)
 - Documentation and website issues
 
 
