@@ -37,6 +37,9 @@ Why this aspect? This view (from behind the copter) is key, not FPV view, becaus
 
 #### 1b How to setup the "behind the copter" (BTC) view?
 
+##### The UI is chaos.. I get lost in it all the time.. this is my best guess to get there.
+
+
 Somehow I was messing around in Liftoff and the mode changed to BTC. It seems to be a bug or something in teh software that shows a view that is in the software, but is not supposed to be used (?).  
 
 Anyway, this is my best guess on how to get there.
