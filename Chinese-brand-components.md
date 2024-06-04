@@ -19,7 +19,7 @@ SpeedyBee products are all the rage lately. Good advertising, cheap prices. Thei
 
 ### 3 The problem with mainland Chinese brands
 
-I worked at Huawei in China. It was an eye-opener. I worked in China for years, speak and read the language. Once a Chinese manager told me about the attempt to develop products in China. It didn't work. They shifted design and development back to California. Companies like Huawei (such as DJI) make some quality stuff because these are not really China-based companies. 
+I worked at Huawei in China. It was an eye-opener. I worked in China for years, speak and read the language. Once a Chinese manager told me about the attempt to develop products in China. It didn't work. They shifted design and development back to California. Companies like Huawei (and DJI) make some quality stuff because these are not really China-based companies. 
 
 But most of the components you will buy for drones are from truly China-based companies. This cause the following problems:
 - Quality
