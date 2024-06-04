@@ -29,10 +29,17 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0603 drone flies good ([video](https://drive.google.com/file/d/1uZPRV3h2o5oAtxDXFydky_33LaWY2Nqc/view?usp=drive_link)), Angle and RTH modes work
+#### 24.0603 drone flies good (phone [video](https://drive.google.com/file/d/1uZPRV3h2o5oAtxDXFydky_33LaWY2Nqc/view?usp=drive_link)): Failsafe, Angle and RTH modes work
 
-not enough battery and gps blinking strange... will try mission tomorrow.
+MODES tested:
+- 1 Beep OK
+- 2 Failsafe (land) OK
+- 3 Nav poshold.. seemed to start rocketing into space again.. FAILED?
+- 4 NAV RTH (return to home) OK
+- 5 Angle OK (Great)
+- 6 Nav WP (waypoints, mission) TOMORROW.. not enough battery and gps blinking strange... will try mission tomorrow.
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ff25d73-2c25-4564-8107-8f07886ba782)
 
 
 
