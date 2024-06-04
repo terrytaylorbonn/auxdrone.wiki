@@ -29,11 +29,9 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0604 [Simulation video](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF/view?usp=drive_link)
+#### 24.0604 Simulation with Liftoff
 
-Click link above to see how I recommend to any beginner to train on Liftoff simulator. 
-
-For more info see [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators).
+Click [Simulation video](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF/view?usp=drive_link) to see how I recommend to any beginner to train on Liftoff simulator.  For more info see [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
