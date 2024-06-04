@@ -35,6 +35,9 @@ Click link above to see how I recommend to any beginner to train on Liftoff simu
 
 The key here is the aspect. I would prefer to show the view from pilots eyes, but this is not easy to use. This view (from behind the copter) is key, not FPV view, because when you first go out to fly you should not be using FPV goggles (unless you are in a remote area). And my area is not remote. You want to fly the copter slowly, controlled, and have the instincts developed on the flight sim (how to move the sticks.. its like learning to drive a car or ride a bike again) ready for when you start to get out of control. ITS VERY COMPLICATED AT FIRST.
 
+The biggest problem is honing your instincts of how to move the sticks. There are 4 movements. Even after 5 hours of training, I am still instinctively pushing the wrong stick direction in many situations. Its really hard to break the habit. This is the key of sim training. You often read about how a simulator is not realistic enough, etc. Thats not the point. The point is to break you of your incorrect instincts.
+
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
 
