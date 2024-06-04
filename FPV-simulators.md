@@ -43,7 +43,9 @@ Anyway, this is my best guess on how to get there.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4f76e72b-833f-4e14-94f5-8e1fff07f826)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c33a7d4-5e89-41a9-96e3-2cfff9d27bc3)
+Select line of sight.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/87422eb3-e31d-4a49-bcbe-b511d36a3859)
 
 This is the first of 24 (!!) times you get some message and have to click next. 
 
