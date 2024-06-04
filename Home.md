@@ -43,6 +43,10 @@ MODES tested:
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ff25d73-2c25-4564-8107-8f07886ba782)
 
+VTX tx wire came loose.. cheap wires (SBEE wires)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70788c9c-1f51-4a98-9ff9-18b45c12db33)
+
 
 
 
