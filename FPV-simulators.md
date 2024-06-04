@@ -22,7 +22,7 @@ https://www.liftoff-game.com/liftoff-fpv-drone-racing
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d83bd98d-d12b-495d-b5c5-fc9c9c4f4403)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e46f574f-7bb1-4ef0-aa66-c921143a9af2)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/578757d1-0f6a-4038-b29e-1e7a8ed93154)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c89493ae-5a01-45d3-9d39-bb006c590085)
 
