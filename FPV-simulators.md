@@ -10,12 +10,6 @@ This explains how to setup and get started.
 
 https://www.liftoff-game.com/liftoff-fpv-drone-racing
 
-
-
-#### Liftoff FPV Drone Simulator | REVIEW (hoarse bardwell) ----------------------
-
-[link](https://www.youtube.com/watch?v=teMAkfzejwg&t=156s)
-
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5110529d-da03-4d6e-a49f-0b0e0b9ea144)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4debf916-727e-4b52-800c-2a41c33e0881)
