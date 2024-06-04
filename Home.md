@@ -29,6 +29,14 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0603 drone flies good (video), Angle and RTH modes work
+
+not enough battery and gps blinking strange... will try mission tomorrow.
+
+
+
+
+
 #### 24.0603 speedybee junk vtx
 
 [1a.3d SBee VTX tests 24.0603](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3d-SBee-VTX-tests)
