@@ -31,7 +31,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0604 [Simulation video](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF/view?usp=drive_link)
 
-Click link above to see how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later.  I was trying to fly around the pilot, pointing the FPV camera at the pilot. The goal is CONTROL, always flying under control.. this took me probably 10 hours of sim training before I could do this. Its not easy. None of the simulators focus on this aspect.. this is the key aspect to master before you go out to fly first time.
+Click link above to see how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later.  I was trying to fly around the pilot, pointing the FPV camera at the pilot. The goal is CONTROL, always flying under control.. this took me probably 5 hours of sim training before I could do this. Its not easy. None of the simulators focus on this aspect.. this is the key aspect to master before you go out to fly first time.
 
 The key here is the aspect. I would prefer to show the view from pilots eyes, but this is not easy to use. This view (from behind the copter) is key, not FPV view, because when you first go out to fly you should not be using FPV goggles (unless you are in a remote area). And my area is not remote. You want to fly the copter slowly, controlled, and have the instincts developed on the flight sim (how to move the sticks.. its like learning to drive a car or ride a bike again) ready for when you start to get out of control. ITS VERY COMPLEX AT FIRST.
 
