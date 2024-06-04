@@ -61,7 +61,7 @@ In OPTIONS click Game options. Set the options as shown here.
 
 Click resume. you get this reload level dialog.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3354bcdc-9157-444a-96b4-df0e9ebc2654)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/57e3f799-0d23-4dbd-9bf8-de0ada21fc66)
 
 Click yes. Now you have the coveted BTC view.
 
