@@ -55,19 +55,16 @@ In PAUSE MENU CLICK options.
 
 In OPTIONS click Game options. Set the options as shown here.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4c20f3cf-55cf-43e2-8719-8c9761a5ccd0)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/da67129f-323c-4ae4-a9df-a8571c351bae)
 
 Click resume. you get this reload level dialog.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/904f7d29-5f9d-4e14-8182-ad867c98dfde)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6c7ab17d-55e9-4abc-ab86-cda56da1706d)
 
 Click yes. Now you have the coveted BTC view.
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e809fd77-88e9-4218-9ee0-1ca406be9b36)
-
-
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/57566621-ced0-4a66-adb4-384e6a40f437)
 
 
 
