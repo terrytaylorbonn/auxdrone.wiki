@@ -5,7 +5,53 @@
 
 (write about this later)
 
-#### 1 The best simulation setup
+#### 1 The required view 
+
+the perfect mode I had been looking for. Its with you viewing the world as if you are just behind the copter (facing in direction of the FPV camera). Its perfect. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aae19686-a370-4d45-895d-f5383fa3b02c)
+
+Why this aspect? This view (from behind the copter) is key, not FPV view, because when you first go out to fly you should not be using FPV goggles (unless you are in a remote area). And my area is not remote. You want to fly the copter slowly, controlled, and have the instincts developed on the flight sim (how to move the sticks.. its like learning to drive a car or ride a bike again) ready for when you start to get out of control. ITS VERY COMPLICATED AT FIRST.
+
+#### 1b How to setup the "behind the copter" (BTC) view?
+
+Somehow I was messing around in Liftoff and the mode changed to BTC. It seems to be a bug or something in teh software that shows a view that is in the software, but is not supposed to be used (?).  
+
+Anyway, this is my best guess on how to get there.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4f76e72b-833f-4e14-94f5-8e1fff07f826)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c33a7d4-5e89-41a9-96e3-2cfff9d27bc3)
+
+This is the first of 24 (!!) times you get some message and have to click next. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/593e88d0-70b2-4a65-9ff2-e24cf600a983)
+
+Click ESC.
+
+In PAUSE MENU CLICK options.
+
+In OPTIONS click Game options.
+
+
+
+
+
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4c20f3cf-55cf-43e2-8719-8c9761a5ccd0)
+
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d99d9f6-1249-45b8-8b86-b9087345cc9d)
+
+
+
+
+
+
+
+
 
 
 #### 2 Basic control [Simulation video 2](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF)
@@ -16,8 +62,6 @@
 
 
 I was trying to fly around the pilot, pointing the FPV camera at the pilot. The goal is CONTROL, always flying under control.. this took me probably 5 hours of sim training before I could do this. Its not easy. None of the simulators focus on this aspect.. this is the key aspect to master before you go out to fly first time.
-
-The key here is the aspect. I would prefer to show the view from pilots eyes, but this is not easy to use. This view (from behind the copter) is key, not FPV view, because when you first go out to fly you should not be using FPV goggles (unless you are in a remote area). And my area is not remote. You want to fly the copter slowly, controlled, and have the instincts developed on the flight sim (how to move the sticks.. its like learning to drive a car or ride a bike again) ready for when you start to get out of control. ITS VERY COMPLICATED AT FIRST.
 
 The biggest problem is honing your instincts of how to move the sticks. There are 4 movements. Even after 5 hours of training, I am still instinctively pushing the wrong stick direction in many situations (my worst habit: when I start to lose control or get confused, I always push the left stick up.. that increase prop speed and usually only makes things worse). Its really hard to break the habit. This is the key of sim training. You often read about how a simulator is not realistic enough, etc. Thats not the point. The point is to break you of your incorrect instincts.
 
