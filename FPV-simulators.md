@@ -31,22 +31,18 @@ Click ESC.
 
 In PAUSE MENU CLICK options.
 
-In OPTIONS click Game options.
-
-
-
-
-
-
+In OPTIONS click Game options. Set the options as shown here.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4c20f3cf-55cf-43e2-8719-8c9761a5ccd0)
 
+Click resume. you get this reload level dialog.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/904f7d29-5f9d-4e14-8182-ad867c98dfde)
+
+Click yes. Now you have the coveted BTC view.
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d99d9f6-1249-45b8-8b86-b9087345cc9d)
-
-
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e809fd77-88e9-4218-9ee0-1ca406be9b36)
 
 
 
