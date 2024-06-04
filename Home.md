@@ -31,7 +31,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0604 [Simulation video](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF/view?usp=drive_link)
 
-Click link above to see how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later. 
+Click link above to see how I recommend to any beginner to train on Liftoff simulator. I am not sure how I got to that location in the complicated UI... will write details later.  I was trying to fly around the pilot, pointing the FPV camera at the pilot. The goal is CONTROL, always flying under control.. this took me probably 10 hours of sim training before I could do this. Its not easy. None of the simulators focus on this aspect.. this is the key aspect to master before you go out to fly first time.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
