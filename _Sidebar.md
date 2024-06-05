@@ -40,6 +40,7 @@
 - [1a.1 Flight 1 (indoor test)](1a.1-SBee-INAV-first-flight)
 - [1a.2 Flight 2 (GPS / flight modes)](1a.2-SBee-INAV-GPS-modes)
 - [1a.3 Flight 3 (video)](1a.3-SBee-INAV-video)
+  - [Goggles](FPV-goggles) 24.0605
   - [1a.3a Cam joystick](1a.3a-Cam-joystick) 24.0602
   - [1a.3b Smart audio / tramp / vtx table](1a.3b-Smart-audio)
   - [1a.3c VTX control in OSD](1a.3c-VTX-control-OSD)
