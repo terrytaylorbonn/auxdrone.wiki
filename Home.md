@@ -29,6 +29,13 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0604 The laughably bad quality of the INAV mission implementation
+
+
+[1a.5 Flight 5 (missions / flight modes)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions)
+
+
+
 #### 24.0604 Simulation with Liftoff
 
 Click [Simulation video](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF/view?usp=drive_link) to see how I recommend to any beginner to train on Liftoff simulator.  For more info see [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators).
