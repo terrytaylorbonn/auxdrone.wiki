@@ -79,6 +79,8 @@
 
 ----------------------
 
+**EPIC 2**
+
 **[2a: Pix6c/PX4](Part-4b-Basic-platform-build-6c)**
 - [2a Tech overviews (config files?)](Pix-tech-overviews)
 - [2a.1 Flight 1 (First flight (indoors))](2a.1-Pix-PX4-first-flight)
@@ -101,6 +103,8 @@
 
 ----------------------
 
+
+**EPIC 3**
 
 **[6b Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.0a (FPV) Minefield mapping](6b.0a-Minefield-mapping)  
