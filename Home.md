@@ -37,6 +37,8 @@ this works:
 - take outside and get a gps lock
 - rc inputs
 
+see https://docs.google.com/document/d/1VBEOEkMKKMv-FSmUwOdMtoQpaRNToENd
+
 seems like everything need for test flight. but..
 - but need to add legs.
 
