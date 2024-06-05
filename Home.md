@@ -29,6 +29,26 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0605 Pixhawk 6c drone (not touched in a month) still works :)
+
+
+this works:
+-	motor test spin 
+-	take outside and get a gps lock
+-	rc inputs
+seems like everything need for test flight.
+but need to add legs.. rain today.. maybe tomorrow.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a02b5ad9-8074-4f81-bc7c-bf04bf1ce2ec)
+
+
+ 
+
+
+
+
+
+
 #### 24.0605 FPV drone is shot
 
 tested this morning.. one motor messed up, flipped over and hit (wet) dirt. This will take some time to fix. time to switch to Pixhawk 6c drone.
