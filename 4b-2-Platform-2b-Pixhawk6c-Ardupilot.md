@@ -4,3 +4,13 @@ This was what i was first trying, what i planned to have as my first drone.
 
 I could not get the motors to turn (as on SBee).
 Sick and tired of AP.. maybe try again later.
+
+
+
+- Success with Ardu EXCEPT never could get the motors to move. Try this later again.
+  - 4.5b-01_config_pix_ap_p360_mp_v09_24.0423.docx
+  - 4.5b-02_config_pix_ap_x500_bardwell_qgc_(joystick)_v03_24.0428.docx
+  - 4.5b-03_config_pix_ap_piper_x500_v01_24.0504.docx
+
+
+![success_flight_x500](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6a9104d2-b1ba-4d15-b0b3-fd3c3f0bcd8b)
