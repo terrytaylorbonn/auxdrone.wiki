@@ -33,11 +33,15 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 
 this works:
--	motor test spin 
--	take outside and get a gps lock
--	rc inputs
-seems like everything need for test flight.
-but need to add legs.. rain today.. maybe tomorrow.
+- motor test spin 
+- take outside and get a gps lock
+- rc inputs
+
+seems like everything need for test flight. but..
+- but need to add legs.
+
+
+rain today.. first attempt flight maybe tomorrow.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a02b5ad9-8074-4f81-bc7c-bf04bf1ce2ec)
 
