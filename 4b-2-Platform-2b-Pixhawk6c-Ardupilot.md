@@ -1,5 +1,7 @@
 24.0528
 
+[Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD).
+
 This was what i was first trying, what i planned to have as my first drone.
 
 I could not get the motors to turn (as on SBee).
