@@ -1,5 +1,4 @@
-Part 4b ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes 6x x500 platform build:
-
+[Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD).
 
 - [2a Tech overviews (config files?)](https://github.com/terrytaylorbonn/auxdrone/wiki/Pix-tech-overviews)
 - [2a.1 Flight 1 (First flight (indoors))](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.1-Pix-PX4-first-flight)
