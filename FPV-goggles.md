@@ -2,11 +2,16 @@
 
 # analog
 
+### [Як обрати FPV окуляри? Важливі характеристики та порівняння Skyzone Cobra, SKY04X V2, Eachine EV800](https://www.youtube.com/watch?v=5feqN0IzEQc)
+
+[Є-Дрон](https://www.youtube.com/@E-Drone)
+
+
 
 
 # digital
 
-### 2024 [SKYZONE SKY04X PRO FPV Goggle Review](https://www.youtube.com/watch?v=Z4h0aYhyhLM&t=25s) 
+### 2024 $500 [SKYZONE SKY04X PRO FPV Goggle Review](https://www.youtube.com/watch?v=Z4h0aYhyhLM&t=25s) 
 
 [Albert Kim](https://www.youtube.com/@AlbertKimTV)
 
