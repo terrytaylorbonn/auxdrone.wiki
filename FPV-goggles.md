@@ -6,6 +6,7 @@
 
 [Є-Дрон](https://www.youtube.com/@E-Drone)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0ffa24a6-c58a-4e82-9a4a-6f72e2071f79)
 
 
 
