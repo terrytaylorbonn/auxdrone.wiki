@@ -29,6 +29,14 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0605 FPV drone is shot
+
+tested this morning.. one motor messed up, flipped over and hit (wet) dirt. This will take some time to fix. time to switch to Pixhawk 6c drone.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d8f6c91-96f4-4ae6-8140-aab09d987aae)
+
+
+
 #### 24.0604 The laughably bad quality of the INAV mission implementation
 
 
