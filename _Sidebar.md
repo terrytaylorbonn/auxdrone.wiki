@@ -98,7 +98,8 @@
 - Installed 24.04, but no motor movement
 
 **[2c: Pix6c/PX4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
-- (TODO) X500 + camera + CC + AI 
+- [2c.1a Add PI5 and camera](2c.1a-Add-PI5-and-camera) 24.0606
+- [2c.1b Add JNano and camera](2c.1b-Add-JNano-and-camera) 24.0606
 
 
 ----------------------
