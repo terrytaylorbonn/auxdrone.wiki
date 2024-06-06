@@ -37,7 +37,9 @@ this works:
 - take outside and get a gps lock
 - rc inputs
 
-See 4b.5-11_config_pix_px4_(mine-works+mads)_v04_24.0505_0516_0605.docx @ [Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD).
+See 
+- [video](https://drive.google.com/file/d/1CiRPCQmWWr9ziAMhTEcSMKGtPXCD-MHB)
+- 4b.5-11_config_pix_px4_(mine-works+mads)_v04_24.0505_0516_0605.docx @ [Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD).
 
 
 seems like everything need for test flight. but..
