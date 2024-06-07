@@ -32,7 +32,7 @@
 
 ----------------------
 
-**EPIC 1 - FPV**
+**EPIC 1 - Ziptie'd FPVs**
 
 **[FPV simulators](FPV-simulators)** (24.0604)
 
@@ -79,7 +79,7 @@
 
 ----------------------
 
-**EPIC 2 - Pixhawk**
+**EPIC 2 - Ziptie'd Pixhawks**
 
 **[2a: Pix6c/PX4](Part-4b-Basic-platform-build-6c)**
 - [2a Tech overviews (config files?)](Pix-tech-overviews)
@@ -139,7 +139,7 @@
 ----------------------
 
 
-**EPIC 4 - Real world platforms, total sim**
+**EPIC 4 - Advanced plaforms, total sim**
 
 
 
