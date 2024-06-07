@@ -97,8 +97,8 @@ The rest of the wiki is organized into 4 "epics":
 
 - [2 CC AI](Part-2-Real-AI-HW). 
   - Create the 
-    - AI program (that does, for example, object recognition) and the 
-    - C++/Python program (that inputs the AI results and in response sends flight commands to the FC). 
+    - AI program (that performs, for example, object recognition) and the 
+    - C++/Python program (that, based on AI program outputs, sends flight commands to the FC). 
   - Flight test in the
     - (1) simulated world and then the  
     - (2) real world.
