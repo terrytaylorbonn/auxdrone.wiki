@@ -77,6 +77,9 @@ The rest of the wiki is organized into 4 "epics":
 
 - [R ROS ecosystem](5.4-ROS)
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4049f736-65c7-40f2-bcda-f0298d10f16f)
+
+
 - [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate everything but the FC (and maybe a few other components) so that you fly a sim mission to test AI logic without a risky real flight test.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
