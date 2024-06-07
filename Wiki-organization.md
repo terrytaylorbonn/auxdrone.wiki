@@ -31,7 +31,7 @@ The rest of the wiki is organized into 4 "epics":
 - [Epic 4: Advanced](Wiki-organization#epic-3-advanced) (missions, tech notes, config files, firmware/ROS dev, AI, HITL, SIM)
 
 
-
+----------------------------------------------------------------------------------------------
 <br><!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
 ### Epic 1: Ziptied FPVs
@@ -49,7 +49,7 @@ The rest of the wiki is organized into 4 "epics":
 - [1c: SBeeF405/AP](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Not recommened, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee-based drone.
 
 
-
+----------------------------------------------------------------------------------------------
 <br><!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
 ### Epic 2: Ziptied Pixhawks
@@ -65,7 +65,7 @@ The rest of the wiki is organized into 4 "epics":
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/36cf95c8-b6c2-4de5-a753-cc03bb56008b)
 
 
-
+----------------------------------------------------------------------------------------------
 <br><!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
 ### Epic 3: Pixhawk AI 
@@ -83,31 +83,11 @@ The rest of the wiki is organized into 4 "epics":
 -----------------
 
 
-
-
-
-
-
-
-
-
-
-
-- [6b Mission platforms](Part-6b-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
-
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
-
-
 - [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
 This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df3ef003-ecc7-40e3-a276-0d3b751b17fb)
 
-
-- [X Special projects (drone, not AI)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-X-Special-projects) 24.0602
-This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth) and [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar).
-
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfbe1f6b-570a-4a34-a731-d68fa4c83bc4)
 
 
 
@@ -122,6 +102,22 @@ This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (
 
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
+
+----------------------------------------------------------------------------------------------
+
+
+- [6b Mission platforms](Part-6b-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
+
+
+
+- [X Special projects (drone, not AI)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-X-Special-projects) 24.0602
+This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth) and [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar).
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfbe1f6b-570a-4a34-a731-d68fa4c83bc4)
+
+
 
 - [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). Total simulation is based on a Youtube series that is the only great all-encompassing intro to drones I found, but its 100% (overly complicated) simulation.     
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
