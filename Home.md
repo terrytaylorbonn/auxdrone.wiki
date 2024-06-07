@@ -33,7 +33,9 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 Making stupid mistakes with cheap FPV and then training on Liftoff simulator paid off. :)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a341fa61-1031-4670-9449-86f07bc86fba)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/40954d33-1657-4e7e-956b-e18590594016)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f87da154-ee0e-48d0-b332-2e70bc4d6bf3)
+
+
 
 [Video of loiter/hold + land in wind](https://drive.google.com/file/d/1vpM2oIKN95tgz7lNovNeswSDh1VA4rpL).
 
