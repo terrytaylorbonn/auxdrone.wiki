@@ -101,9 +101,9 @@
 
 ----------------------
 
-**EPIC 3 - AI**
+**EPIC 3 - Pix6c/PX4 AI**
 
-**[2c: Pix6c/PX4 + AI (basic examples)](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
+**[2c: AI basic examples)](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
 - [2c.1a Add PI5 and camera](2c.1a-Add-PI5-and-camera) 24.0606
 - [2c.1b Add JNano and camera](2c.1b-Add-JNano-and-camera) 24.0606
 
@@ -122,7 +122,7 @@
 
 **[3 FC HITL (sim)](Part-3-Real-FC-HITL)**
 - [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
-- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
+- xx[3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
 
