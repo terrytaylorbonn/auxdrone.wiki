@@ -31,6 +31,8 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0606 [Flawless (no crashes) maiden flights for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a341fa61-1031-4670-9449-86f07bc86fba)
+
 [Video of loiter/hold + land in wind](https://drive.google.com/file/d/1vpM2oIKN95tgz7lNovNeswSDh1VA4rpL).
 
 
