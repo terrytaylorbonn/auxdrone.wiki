@@ -91,7 +91,7 @@ The rest of the wiki is organized into 4 "epics":
 
 <!--   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)  -->
 
-- [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows to test the AI algorithms safely before the first real flight.
+- [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI algorithms safely before the first real flight.
  
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
