@@ -2,8 +2,8 @@
 
 How the ZiptieAI wiki (and Gdrive docs) got started:
 - I wanted to learn how to build intelligent drones.
-- I (surprisingly) never found a complete guide to getting started building/flying drones. So I searched the internet for any demo I could get working and documented what I did. 
-- The docs kept getting more numerous and bigger. So I created this wiki (which I have probably reorg'd 100 times) and the Gdrive.
+- I (surprisingly) never found a complete guide to getting started building/flying drones. So I searched the internet for any demo I could get working. 
+- I created this wiki (which I have probably reorg'd 100 times) and the Gdrive docx files as the primary documentation.
 
 This wiki starts out with
 - **[Getting into the air ASAP](Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
