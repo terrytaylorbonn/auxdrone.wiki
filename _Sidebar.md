@@ -32,7 +32,7 @@
 
 ----------------------
 
-**EPIC 1**
+**EPIC 1 - FPV**
 
 **[FPV simulators](FPV-simulators)** (24.0604)
 
@@ -79,7 +79,7 @@
 
 ----------------------
 
-**EPIC 2**
+**EPIC 2 - Pixhawk**
 
 **[2a: Pix6c/PX4](Part-4b-Basic-platform-build-6c)**
 - [2a Tech overviews (config files?)](Pix-tech-overviews)
@@ -98,14 +98,14 @@
 **[2b: Pix6c/AP](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** 
 - Installed 24.04, but no motor movement
 
-**[2c: Pix6c/PX4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
-- [2c.1a Add PI5 and camera](2c.1a-Add-PI5-and-camera) 24.0606
-- [2c.1b Add JNano and camera](2c.1b-Add-JNano-and-camera) 24.0606
-
 
 ----------------------
 
-**EPIC 3**
+**EPIC 3 - AI**
+
+**[2c: Pix6c/PX4 + AI (basic examples)](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
+- [2c.1a Add PI5 and camera](2c.1a-Add-PI5-and-camera) 24.0606
+- [2c.1b Add JNano and camera](2c.1b-Add-JNano-and-camera) 24.0606
 
 **[5 Firmware/APIs](Part-5-Firmware-ROS-dev)** 
 
@@ -139,7 +139,7 @@
 ----------------------
 
 
-**EPIC 4**
+**EPIC 4 - Real world platforms, total sim**
 
 
 
