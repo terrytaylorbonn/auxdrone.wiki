@@ -71,9 +71,9 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 3: Pixhawk AI 
 
-*The CC makes the drone "intelligent" by 
-- (1) gathering input from external sensors, 
-- (2) performing AI (such as object detection/recognition), and 
+*The CC makes the drone "intelligent" by
+- (1) gathering input from external sensors,
+- (2) performing AI (such as object detection/recognition), and
 - (3) sending (text-based) flight commands to the FC.*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6805ee0-09c6-4f1a-bb01-55fdb5269d67)
