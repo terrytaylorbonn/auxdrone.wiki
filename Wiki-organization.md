@@ -77,7 +77,7 @@ The rest of the wiki is organized into 4 "epics":
 
 *Basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC)*.
 
-- [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
+- [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller.  
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
