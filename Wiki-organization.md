@@ -28,7 +28,7 @@ The rest of the wiki is organized into 4 "epics":
 - [Epic 1: Ziptied FPVs](Wiki-organization#epic-1-ziptied-fpvs)
 - [Epic 2: Ziptied Pixhawks](Wiki-organization#epic-2-ziptied-pixhawks)
 - [Epic 3: Pixhawk AI](Wiki-organization#epic-3-pixhawk-ai)
-- [Wiki-organization#epic-4-advanced-platforms-total-sim](Wiki-organization#epic-4-advanced-platforms-total-sim)
+- [Epic 4: Advanced platforms, total sim](Wiki-organization#epic-4-advanced-platforms-total-sim)
 
 
 ----------------------------------------------------------------------------------------------
