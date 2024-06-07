@@ -67,6 +67,7 @@ The rest of the wiki is organized into 4 "epics":
 
 - [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7501d8a1-7ec4-4a95-9e67-ab9e19bc6eaf)
 
 - [5 Firmware/APIs](Part-5-Firmware-ROS-dev). STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc).
 
@@ -74,9 +75,7 @@ The rest of the wiki is organized into 4 "epics":
 
 - [R ROS ecosystem](5.4-ROS)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/01ab7559-cee0-4470-8721-7c32d5de5b15)
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)
-
 
 - [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate everything but the FC (and maybe a few other components) so that you fly a sim mission to test AI logic without a risky real flight test.
 
