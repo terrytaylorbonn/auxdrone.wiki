@@ -75,7 +75,7 @@ The rest of the wiki is organized into 4 "epics":
 
 - [R ROS ecosystem](5.4-ROS)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/99cb7035-2202-4c51-b395-0f0b1ede66c6)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3993d73d-be51-4013-9b7a-68d14f341e79)
 
 <!--   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)  -->
 
@@ -84,7 +84,6 @@ The rest of the wiki is organized into 4 "epics":
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6b10c4df-373f-4fd4-83e4-5e75ed32593a)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 - [2 CC AI](Part-2-Real-AI-HW). First run the CC AI mission program in the sim world, then the real world.
-
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/78ccee10-0078-4fa6-8af8-b229649bdd83) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42a2a528-d1fa-40cc-8e28-08b1dbd6dd35)
 
