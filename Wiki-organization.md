@@ -96,12 +96,12 @@ The rest of the wiki is organized into 4 "epics":
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 - [2 CC AI](Part-2-Real-AI-HW). 
-  - Create the SW
+  - Create the 
     - AI program (that does, for example, object recognition) and the 
-    - C++/Python (that inputs the AI results and in response sends flight commands to the FC). 
-  - Flight test the AI + C++/Python  
-    - (1) in a sim world and then 
-    - (2) in the real world.
+    - C++/Python program (that inputs the AI results and in response sends flight commands to the FC). 
+  - Flight test in the
+    - (1) simulated world and then the  
+    - (2) real world.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/78ccee10-0078-4fa6-8af8-b229649bdd83) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42a2a528-d1fa-40cc-8e28-08b1dbd6dd35)
 
