@@ -4,10 +4,10 @@ How ZiptieAI wiki (and Gdrive docs) got started:
 - The docs kept getting more numerous and bigger. So I created this wiki (which I have probably reorg'd 100 times) and the Gdrive.
 
 This wiki starts out with
-- **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
-- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) 
+- **[Getting into the air ASAP](Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
+- [Concepts](Concepts) 
 - [Shopping list](Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
-- [Reference (tech overviews + config files for the FPV/AI drone builds)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Reference info for the drone builds (epics 1 and 2).
+- [Reference (tech overviews + config files for the FPV/AI drone builds)](Part-7-Reference). Reference info for the drone builds (epics 1 and 2).
 
 <!-- =============================================
 
