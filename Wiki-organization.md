@@ -1,3 +1,5 @@
+(reorg'd 24.0607.. after 6 months of working on this project, I think I finally got the core conceptual wiki structure right)
+
 How ZiptieAI wiki (and Gdrive docs) got started:
 - I wanted to learn how to build intelligent drones.
 - I (surprisingly) never found a complete guide to getting started building/flying drones. So I searched the internet for any demo I could get working and documented what I did. 
