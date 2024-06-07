@@ -74,11 +74,11 @@ The rest of the wiki is organized into 4 "epics":
 *The CC makes the drone "intelligent" by 
 - (1) gathering input from external sensors, 
 - (2) performing AI (such as object detection/recognition), and 
-- (3) sending (text-based) flight commands to the FC.
+- (3) sending (text-based) flight commands to the FC.*
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6805ee0-09c6-4f1a-bb01-55fdb5269d67)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6805ee0-09c6-4f1a-bb01-55fdb5269d67)
 
-Basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC)*.
+*Basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC)*.
 
 - [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
 
