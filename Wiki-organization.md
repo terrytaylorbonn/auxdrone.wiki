@@ -78,8 +78,8 @@ The rest of the wiki is organized into 4 "epics":
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)
 
 - [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate everything but the FC (and maybe a few other components) so that you fly a sim mission to test AI logic without a risky real flight test.
-
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
+ 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6b10c4df-373f-4fd4-83e4-5e75ed32593a)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 - [2 CC AI](Part-2-Real-AI-HW)
 
