@@ -62,11 +62,7 @@ The rest of the wiki is organized into 4 "epics":
 
 - [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
 
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b5bc1274-7286-45b1-bc7c-2cdca34e4b01)
-
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/388ee5cc-d458-4bf1-bac5-8f826076852c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/54327a4c-606a-4016-9bc8-8759ed4febaf)
-
-
 
 - [2b: Pix6c/AP](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-2-Platform-2b-Pixhawk6c-Ardupilot). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
 
