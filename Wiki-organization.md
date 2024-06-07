@@ -58,6 +58,10 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 2: Ziptied Pixhawks
 
+*Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pix FCs have more advanced functionality that make them best for using with a companion computer (CC) that makes the drone "intelligent" by monitoring/analyzing the environment and sending flight commands to the FC (basically doing what the pilot normally does with the sticks and switches on a radio controller (RC).*
+
+
+
 - [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/388ee5cc-d458-4bf1-bac5-8f826076852c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/54327a4c-606a-4016-9bc8-8759ed4febaf)
