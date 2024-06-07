@@ -9,7 +9,8 @@ This wiki starts out with
 - [Shopping list](Shopping-list) shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right quality parts can be a challenge.
 - [Reference (tech overviews + config files for the FPV/AI drone builds)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference). Reference info for the drone builds (epics 1 and 2).
 
-<!-- -----------------------------------------------------
+<!-- =============================================
+
   - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I will write these docs becuause I have never found docs with a good understandable overview).<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/25ed5a01-f8c7-447d-be3d-cdf6aaeba3ea)
   - [7b Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Most of the config of the drone (and a few other components) are totally define by these config files (that are rarely attached to Youtube expert demos). Store the various drone component config files and describe in the readme (*on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05)*). <br>
@@ -19,16 +20,15 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - [1 Total simulation](Part-1-Total-simulation) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). Total simulation of the world and copter. You probably want to skip this, but it is interesting to explore all the basics (except using RC) of drones and AI without actually buying/building anything. But its not simple to set up.
 
 *Note: The organization of this wiki reflects what I understood from reading various material. You read concepts, then (1) simulate, then for each part buying whatever parts you need ("shopping list"). Part 2 use AI HW (because AI is hard and putting a copter into the air is easy, so the experts led me to believe), thne (3) HITL, then platforms FPV (Sbee) and Pixhawk 6c. Then part 5 integrate AI, then build real mission platforms (long-term goal).  Its still a good overall wiki structure. But its probably best to skip the simulation until later (its more difficult often than necessary, and the value a beginner gets from it is quite limited).* 
------------------------------ -->
 
+====================================== -->
 
-
-
-The remaining parts are organized into 3 "epics":
+The rest of the wiki is organized into 4 "epics":
 
 - [Epic 1: FPV platforms](Wiki-organization#epic-1-fpv-platforms) (3-4 SBee-based build/fly)
 - [Epic 2: AI platforms](Wiki-organization#epic-2-ai-platforms) (1-2 Pixhawk-based build/fly + PX4 AI)
 - [Epic 3: Advanced](Wiki-organization#epic-3-advanced) (missions, tech notes, config files, firmware/ROS dev, AI, HITL, SIM)
+- [Epic 4: Advanced](Wiki-organization#epic-3-advanced) (missions, tech notes, config files, firmware/ROS dev, AI, HITL, SIM)
 
 <br>
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
