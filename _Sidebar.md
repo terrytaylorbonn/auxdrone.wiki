@@ -111,7 +111,7 @@
 
 - [5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
-<!--  - [4.4 Firmware build](4.4-Firmware-build) -->
+  - [4.4 Firmware build](4.4-Firmware-build) 
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 
 
