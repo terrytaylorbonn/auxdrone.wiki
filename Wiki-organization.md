@@ -75,7 +75,7 @@ The rest of the wiki is organized into 4 "epics":
 
 - [R ROS ecosystem](5.4-ROS)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3993d73d-be51-4013-9b7a-68d14f341e79)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69192cf2-f77a-490e-a7ff-158d8d19c606)
 
 <!--   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)  -->
 
