@@ -31,6 +31,13 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0606 [New wiki page about how to setup PI5/JNano for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI)
 
+
+
+
+
+
+#### 24.0606 [New wiki page about how to setup PI5/JNano for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI)
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5a41dfc8-a29f-4e2e-9dfa-f6ac70f54f38)
 
 
