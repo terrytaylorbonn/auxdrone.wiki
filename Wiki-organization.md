@@ -1,6 +1,6 @@
 How ZiptieAI wiki (and Gdrive docs) got started:
 - I wanted to learn how to build intelligent drones.
-- I never found (surprisingly) a complete all-encompassing overview of how drones work or how to get started. So I searched the internet for any demo I could get working and documented what I did. 
+- I (surprisingly) never found a complete guide to getting started building/flying drones. So I searched the internet for any demo I could get working and documented what I did. 
 - The docs kept getting more numerous and bigger. So I created this wiki (which I have probably reorg'd 100 times) and the Gdrive.
 
 This wiki starts out with
