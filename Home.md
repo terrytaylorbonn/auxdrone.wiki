@@ -29,9 +29,9 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0606 [New wiki page about how to setup PI5/JNano for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI)
+#### 24.0606 [Flawless (no crashes) maiden flights for PX4 X500](https://drive.google.com/file/d/1vpM2oIKN95tgz7lNovNeswSDh1VA4rpL)
 
-
+[Video of loiter/hold + land in wind](https://drive.google.com/file/d/1vpM2oIKN95tgz7lNovNeswSDh1VA4rpL).
 
 
 
