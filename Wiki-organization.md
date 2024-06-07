@@ -65,11 +65,9 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 3: Pixhawk AI 
 
-
-
 - [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/45f7eb03-11ee-4d4c-8c23-ff41fce6f29a)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)
 
 - [5 Firmware/APIs](Part-5-Firmware-ROS-dev). STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc).
 
