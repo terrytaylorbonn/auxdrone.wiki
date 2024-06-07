@@ -58,7 +58,7 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 2: Ziptied Pixhawks
 
-*Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pix FCs have more advanced functionality that make them best for using with a companion computer (CC) that makes the drone "intelligent" by monitoring/analyzing the environment and sending flight commands to the FC (basically doing what the pilot normally does with the sticks and switches on a radio controller (RC).*
+*Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pixhawk FCs have more advanced functionality that makes them the best choice for drones with a companion computer (CC). The CC makes the drone "intelligent" by monitoring/analyzing the environment and sending flight commands to the FC (basically doing what the pilot normally does with the sticks and switches on a radio controller (RC)).*
 
 
 
