@@ -31,7 +31,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0606 [Flawless (no crashes) maiden flights for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
 
-Making stupid mistakes with cheap FPV and then training on Liftoff simulator paid off. :)
+Making stupid mistakes first with a cheap FPV and training on the Liftoff simulator paid off. :)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/40954d33-1657-4e7e-956b-e18590594016)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f87da154-ee0e-48d0-b332-2e70bc4d6bf3)
 
