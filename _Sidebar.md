@@ -2,7 +2,7 @@
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Project web sites](Project-sites)
-- [Wiki organization](Wiki-organization)
+- **[Wiki organization](Wiki-organization) 24.0607 reorg**
 - [Why ZiptieAI?](Why-ZiptieAI)
   - [Chinese brand components](Chinese-brand-components)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
