@@ -103,7 +103,7 @@ The rest of the wiki is organized into 4 "epics":
     - (1) simulated world and then the  
     - (2) real world.
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/78ccee10-0078-4fa6-8af8-b229649bdd83) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42a2a528-d1fa-40cc-8e28-08b1dbd6dd35)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/53cbc096-667c-4c01-87fc-f63844aaa253) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42a2a528-d1fa-40cc-8e28-08b1dbd6dd35)
 
 
 <!-- ==============================================================================
