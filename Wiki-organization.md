@@ -44,11 +44,11 @@ The rest of the wiki is organized into 4 "epics":
 
 - [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators) (24.0529). These are useful simulators, not like the amazingly complex simulators I used in early 2024 (Gazebo, etc) for Pixhawk dronees ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I added them after crashing my first FPV drone endless times because I had no training on the RC sticks (I actually thought I would not need it :) ). 
 
-- [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.  
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f5525aa3-c531-4e8e-99b0-5a7eac7c19aa)
 
+- [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SBee is the FC (flight controller) type. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but its (or SBee/Betaflight) the best to start out with.  
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1d635a95-94f2-4940-b556-d6186b0d5017) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca9cbd63-b045-4f0c-9375-6273cb6e3ef1)
-
 
 - [1b: SBeeF405/BF](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
 
