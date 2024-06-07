@@ -71,7 +71,7 @@ The rest of the wiki is organized into 4 "epics":
 
 - [5 Firmware/APIs](Part-5-Firmware-ROS-dev). STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc).
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df3ef003-ecc7-40e3-a276-0d3b751b17fb)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c6aea5f9-9432-47f7-a094-4b2315aadf6e)
 
 - [R ROS ecosystem](5.4-ROS)
 
