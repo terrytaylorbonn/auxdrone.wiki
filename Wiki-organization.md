@@ -128,6 +128,9 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
 ### Epic 4: Advanced platforms, total sim 
 
+*Specific mission platforms (such as minefield detection), special projects (such as "stealth" drone), and finally total simulation (my updated and simplified version of the total sim tutorial from Intelligent Quads). I got my start in drones by doing the IQ tutorial series, which, other than ZiptieAI, is the only complete drone intro that I know of (the IQ tutorial only covers simulation).*
+
+
 - [6b Mission platforms](Part-6b-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
