@@ -70,38 +70,37 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 3: Pixhawk AI 
 
-[2c: AI basic examples)](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI) 24.0528
+[2c: AI basic examples)](6-Platform-3-Pixhawk6c-PX4-with-AI) 24.0528
 
-[5 Firmware/APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Firmware-ROS-dev)
-
-[R ROS ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/5.4-ROS)
-
-[3 FC HITL (sim)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
-
-[2 CC AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
-
------------------
-
-
-- [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
-This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc), ROS, RC (TxRx), and stealth (wired comms).
+[5 Firmware/APIs](Part-5-Firmware-ROS-dev). STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df3ef003-ecc7-40e3-a276-0d3b751b17fb)
 
+[R ROS ecosystem](5.4-ROS)
 
+[3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate everything but the FC (and maybe a few other components) so that you fly a sim mission to test AI logic without a risky real flight test.
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
+
+[2 CC AI](Part-2-Real-AI-HW)
+
+<!-- ==============================================================================
+
+- [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
+This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
 - [3 FC (HITL)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as part [2 AI HW](Part-2-Real-AI-HW), but with (below right in red) a real FC (Pixhawk 6c) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are simulated). 
 
-   
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
-
-
 - [2 AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part [1 Total simulation](Part-1-Total-simulation), but with (below right) a real companion computer and camera. 
-
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
+
+==============================================================================  -->
+
+
+
 
 ----------------------------------------------------------------------------------------------
 <!-- 444444444444444444444444444444444444444444444444444444444444444444444 -->
