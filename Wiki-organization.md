@@ -81,9 +81,6 @@ The rest of the wiki is organized into 4 "epics":
 [2 CC AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
 
 -----------------
-<!-- 444444444444444444444444444444444444444444444444444444444444444444444 -->
-
-### Epic 4: Advanced platforms, total sim 
 
 
 - [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
@@ -107,6 +104,9 @@ This section (for now) describes STM32 tools, firmware dev, firmware APIs (MavLi
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 
 ----------------------------------------------------------------------------------------------
+<!-- 444444444444444444444444444444444444444444444444444444444444444444444 -->
+
+### Epic 4: Advanced platforms, total sim 
 
 
 - [6b Mission platforms](Part-6b-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
