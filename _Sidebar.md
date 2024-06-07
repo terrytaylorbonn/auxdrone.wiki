@@ -105,8 +105,43 @@
 
 ----------------------
 
-
 **EPIC 3**
+
+**[5 Firmware/APIs](Part-5-Firmware-ROS-dev)** 
+
+- [5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
+- [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
+<!--  - [4.4 Firmware build](4.4-Firmware-build) -->
+- [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
+- [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
+
+**[R ROS ecosystem](Part-R-ROS-ecosystem)** 
+
+- (all ROS stuff)
+
+
+**[3 FC HITL (sim)](Part-3-Real-FC-HITL)**
+- [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
+- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
+- [3.3 HITL Matlab](3.3-HITL-Matlab)
+
+
+
+**[2 CC AI](Part-2-Real-AI-HW)** 
+- [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
+- [2.2 AI PI4](2.2-AI-PI4) 
+- [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
+- [2.4 AI STM](2.4-AI-STM) 24.0430
+- [2.5 AI study](2.5-AI-study) 
+
+
+
+----------------------
+
+
+**EPIC 4**
+
+
 
 **[6b Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.0a (FPV) Minefield mapping](6b.0a-Minefield-mapping)  
@@ -116,15 +151,6 @@
 
 
 
-**[5 Firmware/ROS dev](Part-5-Firmware-ROS-dev)** 
-
-- [5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
-- [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
-<!--  - [4.4 Firmware build](4.4-Firmware-build) -->
-- [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
-- [5.4 ROS](5.4-ROS)
-- [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
-
 
 **[X Special projects](Part-X-Special-projects)** 24.0602
 - [X.6 Stealth (wired comms)](5.6-Stealth) 
@@ -132,18 +158,6 @@
 - [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) 
 
 
-**[3 FC HITL](Part-3-Real-FC-HITL)**
-- [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
-- [3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
-- [3.3 HITL Matlab](3.3-HITL-Matlab)
-
-
-**[2 AI HW](Part-2-Real-AI-HW)** 
-- [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
-- [2.2 AI PI4](2.2-AI-PI4) 
-- [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
-- [2.4 AI STM](2.4-AI-STM) 24.0430
-- [2.5 AI study](2.5-AI-study) 
 
 **[1 Total simulation ](Part-1-Total-simulation)**
 - [1.1 Sim AP Core (SITL, Gaz, ROS)](1.1-Sim-AP-core)
