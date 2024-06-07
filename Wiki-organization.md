@@ -83,7 +83,8 @@ The rest of the wiki is organized into 4 "epics":
 
 - [2 CC AI](Part-2-Real-AI-HW)
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4049f736-65c7-40f2-bcda-f0298d10f16f)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42a2a528-d1fa-40cc-8e28-08b1dbd6dd35)
+
 
 <!-- ==============================================================================
 
