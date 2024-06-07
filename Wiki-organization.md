@@ -85,7 +85,7 @@ The rest of the wiki is organized into 4 "epics":
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d7631c7-0316-452f-ad14-e077cc0d8751)
 
-- [R ROS ecosystem](5.4-ROS)
+- [R ROS ecosystem](5.4-ROS). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to send and receive messages. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69192cf2-f77a-490e-a7ff-158d8d19c606)
 
