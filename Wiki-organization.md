@@ -1,4 +1,4 @@
-(reorg'd 24.0607.. after 6 months of working on this project, I think I finally got the core conceptual wiki structure right)
+*(reorg'd 24.0607.. after 6 months of working on this project, I think I finally got the core conceptual wiki structure right)*
 
 How ZiptieAI wiki (and Gdrive docs) got started:
 - I wanted to learn how to build intelligent drones.
