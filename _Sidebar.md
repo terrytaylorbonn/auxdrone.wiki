@@ -84,6 +84,7 @@
 **[2a: Pix6c/PX4](Part-4b-Basic-platform-build-6c)**
 - [2a Tech overviews (config files?)](Pix-tech-overviews)
 - [2a.1 Flight 1 (First flight (indoors))](2a.1-Pix-PX4-first-flight)
+- [2a.2 Flight 2 (GPS / flight modes)](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
 
 <!--
 **[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
