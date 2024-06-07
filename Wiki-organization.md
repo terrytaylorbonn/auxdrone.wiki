@@ -81,9 +81,9 @@ The rest of the wiki is organized into 4 "epics":
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
-- [5 Firmware/APIs](Part-5-Firmware-ROS-dev). STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc).
+- [5 Firmware/APIs](Part-5-Firmware-ROS-dev). Explore the FC firmware ecosystem (STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc)) to understand what FC functionality is available to the CC.
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c6aea5f9-9432-47f7-a094-4b2315aadf6e)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d7631c7-0316-452f-ad14-e077cc0d8751)
 
 - [R ROS ecosystem](5.4-ROS)
 
