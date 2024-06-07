@@ -58,9 +58,7 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 2: Ziptied Pixhawks
 
-*Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pixhawk FCs have more advanced functionality that makes them the best choice for drones with a companion computer (CC). The CC makes the drone "intelligent" by monitoring/analyzing the environment and sending flight commands to the FC (basically doing what the pilot normally does with the sticks and switches on a radio controller (RC)).*
-
-
+*Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pixhawk FCs have more advanced functionality that makes them the best choice for drones with a companion computer (CC).*
 
 - [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
 
@@ -73,12 +71,15 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 3: Pixhawk AI 
 
+*The CC makes the drone "intelligent" by 
+- (1) gathering input from external sensors, 
+- (2) performing AI (such as object detection/recognition), and 
+- (3) sending (text-based) flight commands to the FC.
+<br>Basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC)*.
+
 - [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Ziptie'ing in the AI to the platform copter is the core of the ZiptieAI project. 
 
-   
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5145927f-7c15-4796-a7a9-ffc812bac538)
-
-
 
 - [5 Firmware/APIs](Part-5-Firmware-ROS-dev). STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc).
 
