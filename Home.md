@@ -35,8 +35,7 @@ Strange feeling after all the problems with the FPV drone :) .
 
 [Video of mission plan flight (I flicked a switched and the copter did the rest by itself](https://drive.google.com/file/d/1wAwOtslBJI40Zr1tmWk_j1v63eGQvKlD/view?usp=drive_link)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e4039cb5-fe47-4dc4-8902-20a3fc6d4bff)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/746be019-72d3-43f6-b76b-e727f3a1828d)
 
 
 #### 24.0606 [Flawless (no crashes) maiden flight for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
