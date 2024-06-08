@@ -29,9 +29,19 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0606 [Flawless (no crashes) maiden flights for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
+#### 24.0607 [Flawless first mission flight test for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
 
-Making stupid mistakes first with a cheap FPV and training on the Liftoff simulator paid off. :)
+Strange feeling after all the problems with the FPV drone :) .
+
+[Video of mission plan flight (I flicked a switched and the copter did the rest by itself](https://drive.google.com/file/d/1wAwOtslBJI40Zr1tmWk_j1v63eGQvKlD/view?usp=drive_link)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e4039cb5-fe47-4dc4-8902-20a3fc6d4bff)
+
+
+
+#### 24.0606 [Flawless (no crashes) maiden flight for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
+
+Making stupid mistakes with cheap FPV and then training on Liftoff simulator paid off. :)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/40954d33-1657-4e7e-956b-e18590594016)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f87da154-ee0e-48d0-b332-2e70bc4d6bf3)
 
