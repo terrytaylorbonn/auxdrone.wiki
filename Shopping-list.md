@@ -6,3 +6,17 @@ shopping_list_.docx [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6032f962-8f84-4524-beaf-1004c40ea219)
+
+
+------------
+
+## NOTES #########################
+
+#### Skyzone M5 FPV Monitor Review
+
+[Albert Kim](https://www.youtube.com/@AlbertKimTV)
+
+https://www.youtube.com/watch?v=QCXWfIUahRM
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93c3961b-ef4a-4e78-9a37-f5e89afc831b)
