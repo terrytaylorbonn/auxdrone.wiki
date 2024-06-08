@@ -104,11 +104,13 @@
 
 **EPIC 3 - Pix6c/PX4 AI**
 
-**[2c: AI basic examples)](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
+**[2c: AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
 - [2c.1a Add PI5 and camera](2c.1a-Add-PI5-and-camera) 24.0606
 - [2c.1b Add JNano and camera](2c.1b-Add-JNano-and-camera) 24.0606
-  - (1) Initial test setup
-  - (2) Power (battery), mounting, startup
+  - [JNano-6c connection](2c.1b-1-Jnano-6c-connection)
+  - [Initial test setup](2c.1b-2-Jnano-6c-initial-test)
+  - [Power (battery), mounting, startup](2c.1b-3-Power-mounting-startup)
+  - [Flight test 1](2c.1b-3-Flight-test-1)
 
 
 **[5 Firmware/APIs](Part-5-Firmware-ROS-dev)** 
