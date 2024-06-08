@@ -21,8 +21,11 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0c899fe6-02c3-44ea-9117-37345fa83e24)
 
+<br><br><br><br>
 
-NOTES 24.0608 (chrome tabs from my pc) ####################
+------------- 
+
+## NOTES 24.0608 (chrome tabs from my pc) ####################
 
 
 
