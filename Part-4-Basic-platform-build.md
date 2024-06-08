@@ -27,7 +27,16 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 ## NOTES 24.0608 (chrome tabs from my pc) ####################
 
+#### OScar Set VTX Table from Presets
 
+https://oscarliang.com/smartaudio-tramp-vtx-control-vtxtables/
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7584f831-7bf9-4541-bf98-038532dcf472)
+
+
+#### [Build an FPV drone in 2023 - Part 4 - Analog Video Transmitter](https://www.youtube.com/watch?v=yIcRf_xSujc)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8afd9f86-1bcc-4290-8d2e-ef0f500612a0)
 
 
 
