@@ -29,7 +29,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
-#### 24.0607 [Flawless first mission flight test for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
+#### 24.0607 [Flawless first mission flight test for PX4 X500](2a.3-Pix-PX4-mission-test-flight)
 
 Strange feeling after all the problems with the FPV drone :) .
 
