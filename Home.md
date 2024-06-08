@@ -35,6 +35,9 @@ Strange feeling after all the problems with the FPV drone :) .
 
 [Video of mission plan flight (I flicked a switched and the copter did the rest by itself](https://drive.google.com/file/d/1wAwOtslBJI40Zr1tmWk_j1v63eGQvKlD/view?usp=drive_link)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b686d16-a422-432c-9c2d-46a3fc447074)
+
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/746be019-72d3-43f6-b76b-e727f3a1828d)
 
 
