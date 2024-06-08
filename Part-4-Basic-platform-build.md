@@ -27,6 +27,37 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 ## NOTES 24.0608 (chrome tabs from my pc) ####################
 
+
+#### Review: HGLRC Zeus Nano VTX – Flexible Mounting Solution
+
+https://oscarliang.com/hglrc-zeus-nano-vtx/
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dfa0209c-a69c-40d8-9db1-1ac2d95e36e6)
+
+
+#### Setting up IRC Tramp for the Matek 1G3SE in iNav
+
+[Mr.D - Falling with style](https://www.youtube.com/@MrD)
+
+https://www.youtube.com/watch?v=lwiLS8ktA90 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/52d59f1d-686d-4482-8c3c-807b73abb656)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #### INAV VTX power on a radio switch - tutorial (I did this)
 
 https://www.youtube.com/watch?v=g3N7e_SHSwM
