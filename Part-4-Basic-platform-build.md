@@ -16,6 +16,13 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/147a8e4e-3767-4c77-b612-97ccdb5dce56)
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0c899fe6-02c3-44ea-9117-37345fa83e24)
+
+
+
 
 <!--
 - [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
@@ -44,14 +51,7 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 
 
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/147a8e4e-3767-4c77-b612-97ccdb5dce56)
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0c899fe6-02c3-44ea-9117-37345fa83e24)
-
-
+<!--
 
 OLD
 - [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews). Tech background (detailed, useful) for about 10 different drone tech topics that will help you understand important (relevant) aspects of the basic platform build.
@@ -76,7 +76,7 @@ OLD
   - [4a.10 Mission](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.7-Flight-modes-and-missions)
   - [4a.12 Tuning, etc](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.12-Tuning)
   - [4a.13 Flight 3 (HITL?/outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.13-Flight-3_missions-tuning)
-
+-->
 
 
 <!--
