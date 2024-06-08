@@ -27,6 +27,23 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 ## NOTES 24.0608 (chrome tabs from my pc) ####################
 
+#### INAV VTX power on a radio switch - tutorial (I did this)
+
+https://www.youtube.com/watch?v=g3N7e_SHSwM
+
+[FPV University](https://www.youtube.com/@FPVUniversity)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/bd6a6f9b-2035-43a0-9b12-32a41ad38929)
+
+
+
+#### mr.d The Ultimate Auto VTx Power Adjustment with iNav Logic Conditions
+
+https://www.youtube.com/watch?v=jnm-DfokGA0&t=3s
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fee3e26e-3d3d-4f35-9e35-631720f5b648)
+
+
 #### OScar Set VTX Table from Presets
 
 https://oscarliang.com/smartaudio-tramp-vtx-control-vtxtables/
