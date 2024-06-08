@@ -33,6 +33,8 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 Strange feeling after all the problems with the FPV drone :) .
 
+[docx](https://docs.google.com/document/d/1QTMzZgpjy6Z1K_9o4BfTpAAmx3s8Xwc5)
+
 [Video of mission plan flight (I flicked a switched and the copter did the rest by itself](https://drive.google.com/file/d/1wAwOtslBJI40Zr1tmWk_j1v63eGQvKlD/view?usp=drive_link)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b686d16-a422-432c-9c2d-46a3fc447074)
