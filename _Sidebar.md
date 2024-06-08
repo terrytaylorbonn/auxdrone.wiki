@@ -154,7 +154,7 @@
 
 
 **[X Special projects](Part-X-Special-projects)** 24.0602
-- [X.6 Stealth (wired comms)](5.6-Stealth) (crsf arduino 0608) 
+- [X.6 Stealth (wired comms)](5.6-Stealth) (crsf arduino) 
   - [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
 - [X.2 ESP32 Radar](X.2-ESP32-Radar) 
 - [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) 
