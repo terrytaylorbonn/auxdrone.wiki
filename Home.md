@@ -49,6 +49,7 @@ Now need to
 - 4 start up procedure
 
 then plan to test (very simple test)
+- 0 HITL test? (jmavsim... done this before)
 - 1 copter flies simple mission.
 - 2 I walk in front of camera, jnano recognizes me, and commands copter to land
 
