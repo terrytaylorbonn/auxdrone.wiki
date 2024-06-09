@@ -27,7 +27,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 
 ## Latest progress
-<br>
+
 
 #### 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
 
