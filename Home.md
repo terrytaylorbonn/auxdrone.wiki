@@ -42,6 +42,8 @@ person detected at 22 fps :)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/77eb8622-2d47-4f93-9652-c988c5d81521)
 
 
+<br>
+
 ## 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
 
 [Test document](https://docs.google.com/document/d/1ccjOOJCxbzmLXJ7gts9NyyDBL8HMHLHP)
@@ -79,6 +81,8 @@ mavlink links
 do with mavsdk in future?
   - https://mavsdk.mavlink.io/main/en/python/quickstart.html
 
+<br>
+
 
 ## 24.0607 [Flawless first mission flight test for PX4 X500](2a.3-Pix-PX4-mission-test-flight)
 
@@ -93,8 +97,10 @@ Strange feeling after all the problems with the FPV drone :) .
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/746be019-72d3-43f6-b76b-e727f3a1828d)
 
+<br>
 
-#### 24.0606 [Flawless (no crashes) maiden flight for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
+
+## 24.0606 [Flawless (no crashes) maiden flight for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/2a.2-Pix-PX4-second-outdoor-flight)
 
 Making stupid mistakes with cheap FPV and then training on Liftoff simulator paid off. :)
 
@@ -106,14 +112,18 @@ Making stupid mistakes with cheap FPV and then training on Liftoff simulator pai
 
 
 
+<br>
 
-#### 24.0606 [New wiki page about how to setup PI5/JNano for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI)
+
+## 24.0606 [New wiki page about how to setup PI5/JNano for PX4 X500](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5a41dfc8-a29f-4e2e-9dfa-f6ac70f54f38)
 
 
+<br>
 
-#### 24.0605 Pixhawk 6c drone (not touched in a month) still works :)
+
+## 24.0605 Pixhawk 6c drone (not touched in a month) still works :)
 
 
 this works:
@@ -140,32 +150,40 @@ rain today.. first attempt flight maybe tomorrow.
 
 
 
+<br>
 
 
-#### 24.0605 FPV drone is shot
+
+## 24.0605 FPV drone is shot
 
 tested this morning.. one motor messed up, flipped over and hit (wet) dirt. This will take some time to fix. time to switch to Pixhawk 6c drone.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d8f6c91-96f4-4ae6-8140-aab09d987aae)
 
 
+<br>
 
-#### 24.0604 The laughably bad quality of the INAV mission implementation
+
+## 24.0604 The laughably bad quality of the INAV mission implementation
 
 
 [1a.5 Flight 5 (missions / flight modes)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions)
 
 
+<br>
 
-#### 24.0604 Simulation with Liftoff
+
+## 24.0604 Simulation with Liftoff
 
 Click [Simulation video](https://drive.google.com/file/d/13xic4ta1rnqPwMTtw8K4Uwj2XosschiF/view?usp=drive_link) to see how I recommend to any beginner to train on Liftoff simulator.  For more info see [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ab593f49-7e18-4b96-9e02-00038e9cfe52)
 
 
+<br>
 
-#### 24.0603 drone flies good (phone [video of last part of RTH](https://drive.google.com/file/d/1uZPRV3h2o5oAtxDXFydky_33LaWY2Nqc/view?usp=drive_link)): Failsafe, Angle and RTH modes work
+
+## 24.0603 drone flies good (phone [video of last part of RTH](https://drive.google.com/file/d/1uZPRV3h2o5oAtxDXFydky_33LaWY2Nqc/view?usp=drive_link)): Failsafe, Angle and RTH modes work
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4b8d1b96-9069-4f5c-857c-49f8d7ad2e67)
 
@@ -188,16 +206,20 @@ VTX tx wire came loose.. cheap wires (SBEE wires)
 
 
 
+<br>
 
-#### 24.0603 speedybee junk vtx
+
+## 24.0603 speedybee junk vtx
 
 [1a.3d SBee VTX tests 24.0603](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3d-SBee-VTX-tests)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3e459e51-96b2-4f98-9841-df58e736c03f)
 
 
+<br>
 
-#### 24.0602 was able to set zeus vtx band/channels using rc (1) switch, (2) lua, (3) sticks
+
+## 24.0602 was able to set zeus vtx band/channels using rc (1) switch, (2) lua, (3) sticks
 
 [1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch](1a.3b-Smart-audio#setting-levels-band--works-240602-using-tx12-lua-and-switch)
 
@@ -216,8 +238,10 @@ sticks
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6f32005a-aa27-47d0-a29f-1720511be211)
 
 
+<br>
 
-#### 24.0602 Added a new part to this wiki: [X Special projects](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-X-Special-projects) 24.0602
+
+## 24.0602 Added a new part to this wiki: [X Special projects](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-X-Special-projects) 24.0602
 
 Right now only contains 2 sections:
 - [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth). The idea is to have a drone that makes no wireless comm emissions.
@@ -225,8 +249,10 @@ Right now only contains 2 sections:
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/62ade22b-cc82-4826-97c5-1bca431940b4)
 
+<br>
 
-#### 24.0601 Cheapo VTX works! (I bought it to verify my SBee VTX failed) 
+
+## 24.0601 Cheapo VTX works! (I bought it to verify my SBee VTX failed) 
 
 [1a.3 Flight 3 (video)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.3-SBee-INAV-video)
 
@@ -235,42 +261,54 @@ Right now only contains 2 sections:
 
 
 
+<br>
 
-#### 24.0601 Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions) (not this weekend... bad weather)
+
+## 24.0601 Getting ready to test [INAV mission flight](1a.5-SBee-INAV-tuning-missions) (not this weekend... bad weather)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/11f6dce8-3e2f-4377-bab7-14790fc7960d)
 
 
 
+<br>
 
-#### 24.0601 I finally started honing drone flying skills on a simulator
+
+## 24.0601 I finally started honing drone flying skills on a simulator
 
 Liftoff was $20 very well spent. See [FPV-simulators](FPV-simulators).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ebbf6fb-30fe-4e08-a60c-54902ff37e22)
 
+<br>
 
-#### 24.0531 [INAV xplane HITL only works for plane (not copter)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions#inav-xplane-hitl-only-works-for-plane-not-copter)
+
+## 24.0531 [INAV xplane HITL only works for plane (not copter)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions#inav-xplane-hitl-only-works-for-plane-not-copter)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0fb40f4-f77f-4c87-89b9-009c11976602)
 
 
 
 
+<br>
 
-#### 24.0531
+
+## 24.0531
 
 [Why INAV climbs rapidly in Altitude Hold mode?](https://www.youtube.com/watch?v=aE5oVbBtlig). This video explains why in one of my first flights when I took off the copter shot up into the sky, straight up?? There is an error in the flight algorigthms in INAV?
 
+<br>
 
-#### 24.0530 
+
+## 24.0530 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1924a6a1-72c0-4a71-8b00-2fce9554848c)
 
 
 
+<br>
 
-#### 24.0529 successful several-minute flights, several crashes, copter still works
+
+## 24.0529 successful several-minute flights, several crashes, copter still works
 
 ([details](1a.4-SBee-INAV-carbon-frame))
 
@@ -294,47 +332,62 @@ amazing that these aspects for first pilots are never discussed by the experts.
 
 
 
+<br>
 
-#### 24.0527 Ready for flight test with new carbon frame 
+
+## 24.0527 Ready for flight test with new carbon frame 
 
 (I added a piece of plywood down the middle to mount the GPS and RX on (so that its not so crowded).  For [flight 2 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.8-Flight-2).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7ea53364-9088-431a-b7f0-5e1a90907310)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0764112e-a02f-43c4-8619-0e478a27d51e)  
 
-#### 24.0524 First fairly useful version of the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) posted.
+<br>
 
 
-#### 24.0521 Added my first tech overview (*[7a Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)*). 
+## 24.0524 First fairly useful version of the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) posted.
+
+<br>
+
+
+## 24.0521 Added my first tech overview (*[7a Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)*). 
 
 These tech overviews will explain tech concepts behind major copter subsystems that the experts never explain (or problems/issues they conveniently ignore when telling you how easy things are).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b54aec24-4921-4b40-bad8-5a67ea101687)
 
 
+<br>
 
-#### 24.0520 SBee/INAV first (outdoor, untethered) flight is a success! 
+
+## 24.0520 SBee/INAV first (outdoor, untethered) flight is a success! 
 
 See [4a.5 Flight 1 (outside)](https://github.com/terrytaylorbonn/auxdrone/wiki/4a.5-Flight-1).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7ac5360f-5de3-401d-8801-923d66735d40)   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ee90344f-b6bf-4f55-9fdc-da8352043af2)
  
+<br>
 
-#### 24.0515 Created page [Part 7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). 
+
+## 24.0515 Created page [Part 7 Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). 
 
 Describes types of config files that will be stored on the [gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05). These files are the critical result of configurations, but for some reason the experts rarely talk about them. File types include .hex, .bin, .yml, .etx, .txt.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7442baf9-9b35-4523-8999-0c9f1ba05cd9)
 
 
+<br>
 
-#### 24.0514 Updated [The AI part](https://github.com/terrytaylorbonn/auxdrone/wiki/The-AI-part) 
+
+## 24.0514 Updated [The AI part](https://github.com/terrytaylorbonn/auxdrone/wiki/The-AI-part) 
 
 with a unique definition of AI for the the ZiptieAI project.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f598ae27-feb7-4402-b15e-c8223ab903b0)
 
+<br>
 
-#### 24.05 Started to build/modify/understand the messaging chain for PX4 drone 
+
+## 24.05 Started to build/modify/understand the messaging chain for PX4 drone 
 
 (goal is, among other things, "stealth" drone (all comms over wire, no wireless xmissions... see [5.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth))):
 - *24.0511 Built edgtx (rc firmware). Goal is to understand how RC comms with FC (via Rx). See [5.5 PA5 RxTx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.5-TxRx-dev)*.
@@ -343,8 +396,10 @@ with a unique definition of AI for the the ZiptieAI project.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5b9e4f1b-162b-420c-9389-2e73ede69d62)
 
+<br>
 
-#### 24.04-05 Built and kitchen flight tested my 2 test platforms:
+
+## 24.04-05 Built and kitchen flight tested my 2 test platforms:
 - *24.0507 Installed INAV on SpeedyBee F405 and completed "kitchen table flight test". See [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config).*
 
 - *24.0415 Installed Betaflight (BF) on SpeedyBee F405 and completed "kitchen table flight test" (my very first build). See [4a.5 SpeedyBee F405v3 config](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5a-SpeedyBee-F405v3-config).*
