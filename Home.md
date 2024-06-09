@@ -31,7 +31,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 #### 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
 
-[doc](https://docs.google.com/document/d/1ccjOOJCxbzmLXJ7gts9NyyDBL8HMHLHP)
+[Test document](https://docs.google.com/document/d/1ccjOOJCxbzmLXJ7gts9NyyDBL8HMHLHP)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6effe76e-0fc3-4a44-a154-be4033c0b530)
 
