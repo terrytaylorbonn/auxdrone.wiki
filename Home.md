@@ -22,7 +22,8 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 <!-- 
 <br><br>
-=======================================
+
+-------------------
 
 <br><br>
 -->
