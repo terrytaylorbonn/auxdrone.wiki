@@ -24,7 +24,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ----------
 
-<br><br>
+<br>
 
 # Latest progress
 
@@ -40,7 +40,7 @@ person detected at 22 fps :)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/77eb8622-2d47-4f93-9652-c988c5d81521)
 
 
-#### 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
+## 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
 
 [Test document](https://docs.google.com/document/d/1ccjOOJCxbzmLXJ7gts9NyyDBL8HMHLHP)
 
@@ -78,7 +78,7 @@ do with mavsdk in future?
   - https://mavsdk.mavlink.io/main/en/python/quickstart.html
 
 
-#### 24.0607 [Flawless first mission flight test for PX4 X500](2a.3-Pix-PX4-mission-test-flight)
+## 24.0607 [Flawless first mission flight test for PX4 X500](2a.3-Pix-PX4-mission-test-flight)
 
 Strange feeling after all the problems with the FPV drone :) .
 
