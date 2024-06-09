@@ -20,13 +20,14 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 *I keep rearranging the Git topics. And renaming Git pages is a bit complicated. So you may notice page headings that dont match the right column "TOC". I'll fix this later.*
 
+<br><br>
 
-
+----------
 
 <br><br>
 
 
-## Latest progress
+### Latest progress
 
 
 #### 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
