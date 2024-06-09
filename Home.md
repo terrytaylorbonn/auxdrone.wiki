@@ -51,6 +51,13 @@ then plan to test (very simple test)
 - 1 copter flies simple mission.
 - 2 I walk in front of camera, jnano recognizes me, and commands copter to land
 
+mavlink links
+  - https://mavlink.io/en/mavgen_python/
+  - https://mavlink.io/en/messages/common.html
+
+do with mavsdk in future?
+  - https://mavsdk.mavlink.io/main/en/python/quickstart.html
+
 
 #### 24.0607 [Flawless first mission flight test for PX4 X500](2a.3-Pix-PX4-mission-test-flight)
 
