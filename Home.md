@@ -29,6 +29,27 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ### Latest progress
 
+#### 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6effe76e-0fc3-4a44-a154-be4033c0b530)
+
+Switch between RTL and land works. 0
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ae8d9e01-d149-4da6-86cf-f889f38e8f57)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/288f2aab-9a38-4558-8a77-b2417bd0a044)
+
+Now need to 
+- 1 add 920s camera to jnano (did this before)
+- 2 Add obj recog to Jnano (did this months ago)
+- 3 Figure out how to power Jnano (own battery or split from drone battery?)
+- 4 start up procedure
+
+then plan to test (very simple test)
+- 1 copter flies simple mission.
+- 2 I walk in front of camera, jnano recognizes me, and commands copter to land
+
+
 #### 24.0607 [Flawless first mission flight test for PX4 X500](2a.3-Pix-PX4-mission-test-flight)
 
 Strange feeling after all the problems with the FPV drone :) .
