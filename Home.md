@@ -36,6 +36,11 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 [step by step doc (my test)](https://docs.google.com/document/d/1ElHSIn1wKxLFrstDzSmmiO_sTtMrIPCT/edit?usp=drive_link)
 
+person detected at 22 fps :)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/77eb8622-2d47-4f93-9652-c988c5d81521)
+
+
 #### 24.0609 Switching pixhawk flight modes via pymavlink program on JNano
 
 [Test document](https://docs.google.com/document/d/1ccjOOJCxbzmLXJ7gts9NyyDBL8HMHLHP)
