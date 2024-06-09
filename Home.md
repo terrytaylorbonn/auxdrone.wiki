@@ -28,7 +28,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 # Latest progress
 
-## 24.0609 Object detection using Jetson Nano + logitech 920s camera
+<br>## 24.0609 Object detection using Jetson Nano + logitech 920s camera
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9348a6f5-6869-4dd5-bff1-e69589abc498)
