@@ -32,14 +32,15 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ## 24.0609 Object detection using Jetson Nano + logitech 920s camera
 
+person detected at 22 fps :)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/77eb8622-2d47-4f93-9652-c988c5d81521)
+
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9348a6f5-6869-4dd5-bff1-e69589abc498)
 
 [step by step doc (my test)](https://docs.google.com/document/d/1ElHSIn1wKxLFrstDzSmmiO_sTtMrIPCT/edit?usp=drive_link)
-
-person detected at 22 fps :)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/77eb8622-2d47-4f93-9652-c988c5d81521)
 
 
 <br>
