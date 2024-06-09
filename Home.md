@@ -53,9 +53,6 @@ person detected at 22 fps :)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6cf35bdb-e3a2-4c54-ab70-80414b060cad)
 
 
-----
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6effe76e-0fc3-4a44-a154-be4033c0b530)
 
 Switch between RTL and land works.
 
