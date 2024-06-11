@@ -11,9 +11,8 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Project sites](Project-sites)
-- **[Wiki organization](Wiki-organization)** *(reorg'd 24.0607.. after 6 months of working on this project, I think I finally got the core conceptual wiki structure right).*
+- [Wiki organization](Wiki-organization) *(reorg'd 24.0607.. after 6 months of working on this project, I think I finally got the core conceptual wiki structure right).*
 - [Why ZiptieAI?](Why-ZiptieAI)
-  - [Chinese brand components](Chinese-brand-components)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 
 *I keep rearranging the Git topics. And renaming Git pages is a bit complicated. So you may notice page headings that dont match the right column "TOC". I'll fix this later.*
