@@ -46,7 +46,7 @@ win11: mode = land
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1319cf5-0149-49c4-9d9c-1fe919a64c14)
 
-setup
+setup (could use RC to change modes, start a flight mission (no props, but motors spin), etc)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/101d960c-4fcb-43ac-a52f-1bb5df2962af)
 
