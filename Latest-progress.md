@@ -1,7 +1,4 @@
 
-# Latest progress
-
-<br>
 
 ## After 7 months, I've almost reached my main goal :)
 
