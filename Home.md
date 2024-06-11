@@ -28,6 +28,20 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 # Latest progress
 
+
+<br>
+
+## 24.0610 tt16 try HITL w/ pymavlink (failed)
+
+trying hitl with jnano object recog + pymavlink changing the flight mode to land. so many problems... 
+- 1  i was trying to run mavproxy while running the pymavlink. i think thats a  no no. did not realize it until late.
+- 2 thats caused because i was using both usb ports (top and side)... and internally apparently these use same hardware.
+- 3 hitl requires the usb, and the usb (ttl) is the only reliable connection i have so far. 
+- 4 so i need to find an other way to connect. (telem2, etc). 
+- 5 or just go to SITL (which is probably good enough).
+
+
+
 <br>
 
 ## 24.0609 Object detection using Jetson Nano + logitech 920s camera
