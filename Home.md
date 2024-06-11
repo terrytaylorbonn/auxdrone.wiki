@@ -20,6 +20,9 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 *I have rearranged the Git topics several times. But renaming Git pages is a bit complicated. So you may notice page headings that dont match the  "TOC" on the right. I'll fix this later.*
 
+2024.0611 (25) [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [ZiptieAI.com](https://ziptieai.com/), [ZiptieAI docs](https://docs.ziptieai.com/). The author is [looking for a job](https://ziptieai.com/about/)!
+
+
 <br><br>
 
 ----------
