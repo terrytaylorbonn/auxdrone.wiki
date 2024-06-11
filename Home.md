@@ -1,6 +1,4 @@
-ZiptieAI provides a lot of detailed instructions (shows you what I did) and conceptual guidance for building AI drones. ZiptieAI is a work-in-progress (WIP) that I started 6 months ago.
-
-Specifically, for first time drone builders, ZiptieAI provides detailed step-by-step hands-on instructions to
+ZiptieAI provides a lot of detailed instructions (shows you what I did) and conceptual guidance for building AI drones (ZiptieAI is a work-in-progress (WIP) that I started 6 months ago). Specifically, for first time drone builders, ZiptieAI provides detailed step-by-step hands-on instructions to
 - Build/fly your first drones (a small FPV drone and then a larger AI drone)
 - Add AI to the larger drone
 
