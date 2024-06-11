@@ -51,6 +51,16 @@ setup (could use RC to change modes, start a flight mission (no props, but motor
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/101d960c-4fcb-43ac-a52f-1bb5df2962af)
 
 
+Now need to 
+- 3 Figure out how to power Jnano (own battery or split from drone battery?)
+- 4 start up procedure
+
+then plan to test (very simple test)
+- 1 copter flies simple mission.
+- 2 I walk in front of camera, jnano recognizes me, and commands copter to land
+
+
+
 
 ## 24.0610 tt16 try HITL w/ pymavlink (failed)
 
