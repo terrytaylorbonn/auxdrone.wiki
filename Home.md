@@ -51,7 +51,7 @@ nano camera (920s) recognizes person (at ~22 frames/sec @ 1080x720 (!) ):
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34405a52-2aae-4c37-8029-15cdba3fc684)
 
-win11: mode = land
+nano changes the FC mode to land (screenshot from win11: mode = land)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1319cf5-0149-49c4-9d9c-1fe919a64c14)
 
