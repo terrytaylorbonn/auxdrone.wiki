@@ -71,11 +71,11 @@ The rest of the wiki is organized into 4 "epics":
 
 ### Epic 3: Pixhawk AI 
 
-*The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC.*
+*The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC (basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC))*.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6805ee0-09c6-4f1a-bb01-55fdb5269d67)
 
-*Basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC)*.
+
 
 - [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller.  
 
