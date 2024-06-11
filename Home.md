@@ -34,17 +34,22 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ## 24.0610 Nano recognizes person and modifies PX4 flight mode
 
-win11: mode = stabilize
+win11: mode = stabilize (link via wireless telem)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ffb370e3-4926-472e-8673-71ce3f537421)
 
-nano camera recognizes person:
+nano camera (920s) recognizes person:
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34405a52-2aae-4c37-8029-15cdba3fc684)
 
 win11: mode = land
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1319cf5-0149-49c4-9d9c-1fe919a64c14)
+
+setup
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/101d960c-4fcb-43ac-a52f-1bb5df2962af)
+
 
 
 ## 24.0610 tt16 try HITL w/ pymavlink (failed)
