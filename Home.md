@@ -38,7 +38,7 @@ win11: mode = stabilize (link via wireless telem)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ffb370e3-4926-472e-8673-71ce3f537421)
 
-nano camera (920s) recognizes person:
+nano camera (920s) recognizes person (at ~22 frames/sec @ 1080x720 (!) ):
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/34405a52-2aae-4c37-8029-15cdba3fc684)
 
