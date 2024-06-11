@@ -42,6 +42,8 @@ In late 2023, I started out doing [total simulation](Part-1-Total-simulation). T
   - (2) Figure out (and document) all the details, step by step, so that I could easily replicate.
   - (3) To build a conceptual summary of the entire process (that I, surprisingly, found nowhere in all my drone studies). 
 
+I will visit Ukraine in early July, so trying to get goal (1) accomplished before then.
+
 <br>
 
 
