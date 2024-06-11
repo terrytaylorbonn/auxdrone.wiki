@@ -32,7 +32,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ## After 7 months, almost reached my first goal :)
 
-In late 2023, I started out doing [total simulation](Part-1-Total-simulation). The key part of that youtube tutorial was the [object recognition mission](1.3a-Sim-AP-AI-yolo-obj-recog), in which the sim copter recognized a person and landed to give the person assistance. 
+In late 2023, I started with drones by doing [total simulation](Part-1-Total-simulation) (it was winter). The key part of that youtube tutorial was the [object recognition mission](1.3a-Sim-AP-AI-yolo-obj-recog), in which the sim copter recognized a person and landed to give the person assistance. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b4062ac-4a24-4ea1-8f61-fe6ed403ea0f)
 
