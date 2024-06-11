@@ -1,6 +1,7 @@
 **[Home](Home)** 
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
+- [Latest progress](Latest-progress)
 - [Project web sites](Project-sites)
 - **[Wiki organization](Wiki-organization) 24.0607 reorg**
 - [Why ZiptieAI?](Why-ZiptieAI)
