@@ -159,7 +159,7 @@
 ----------------------
 
 
-**EPIC 4 - Advanced plaforms, total sim**
+**EPIC 4 - Advanced mission plaforms**
 
 
 
