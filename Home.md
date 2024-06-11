@@ -42,7 +42,7 @@ In late 2023, I started with drones by doing [total simulation](Part-1-Total-sim
   - (2) Figure out (and document) the entire "tech journey" required to reach goal (1). The details, step by step, so that I could easily replicate.
   - (3) To build a conceptual summary of the entire process (that, surprisingly, I never found during my drone studies). 
 
-I will visit Ukraine in early July, so trying to get goal (1) accomplished before then. 
+I will visit Ukraine in early July, so I am trying to get goal (1) accomplished before then. The real challenge right now is figuring out how to power the Jetson Nano. 
 
 <br>
 
