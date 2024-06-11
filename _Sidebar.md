@@ -24,9 +24,9 @@
 - [Current dev process (24.06)](Dev-process-current)
 
 
-**[Shopping list](Shopping-list)** 
 
 **[Reference](Part-7-Reference)**
+- [Shopping list](Shopping-list) 
 - [Tech overviews](7a-Tech-notes)
 - [Config files](Part-7-Config-files)
 
