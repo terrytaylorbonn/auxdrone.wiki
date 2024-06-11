@@ -81,6 +81,18 @@ The rest of the wiki is organized into 4 "epics":
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
+- [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI algorithms safely before the first real flight.
+ 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
+
+
+- [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). Total simulation is based on a Youtube series that is the only great all-encompassing intro to drones I found, but its 100% (overly complicated) simulation.     
+
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
+ 
+
+
+
 - [5 Firmware/APIs](Part-5-Firmware-ROS-dev). Explore the FC firmware ecosystem (STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc)) to understand what FC functionality is available to the CC.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d7631c7-0316-452f-ad14-e077cc0d8751)
@@ -91,9 +103,6 @@ The rest of the wiki is organized into 4 "epics":
 
 <!--   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)  -->
 
-- [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI algorithms safely before the first real flight.
- 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 - [2 CC AI](Part-2-Real-AI-HW). 
   - Create the 
@@ -140,9 +149,6 @@ This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfbe1f6b-570a-4a34-a731-d68fa4c83bc4)
 
-- [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). Total simulation is based on a Youtube series that is the only great all-encompassing intro to drones I found, but its 100% (overly complicated) simulation.     
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
- 
 
 ----------------------------------------------------------
 
