@@ -11,7 +11,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Project sites](Project-sites)
-- [Wiki organization](Wiki-organization) *(reorg'd 24.0607.. after 6 months of working on this project, I think I finally got the core conceptual wiki structure right).*
+- [Wiki organization](Wiki-organization)
 - [Why ZiptieAI?](Why-ZiptieAI)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 
