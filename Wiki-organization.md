@@ -77,7 +77,7 @@ The rest of the wiki is organized into 4 "epics":
 
 
 
-- [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller.  
+- [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
