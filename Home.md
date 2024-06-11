@@ -36,7 +36,7 @@ In late 2023, I started out doing [total simulation](Part-1-Total-simulation). T
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b4062ac-4a24-4ea1-8f61-fe6ed403ea0f)
 
-It took me a long time to get that tutorial series running (that tutorial back then was first in the wiki, but now it at the end). But it was part of the inspiration to name my project ZiptieAI (it was the "AI" part; the "Ziptie" part was from Ukraine). I spent the last 5 months working my way slowly, step by step, to get to where an autonomous drone would fly a mission until it object-recognized a person and landed. And withe the latest progress on 24.0609-10, I am almost there. 
+It took me a long time to get that tutorial series running (that tutorial back then was first in this wiki; now its at the end). But it was part of the inspiration to name my project ZiptieAI (it was the "AI" part; the "Ziptie" part was from Ukrainian drones). I spent the last 5 months working my way slowly, step by step, to build a ("intelligent", "autonomous") drone that would fly a mission (a pre-defined path) until it object-recognized a person and landed. And with the latest progress on 24.0609-10, I am almost there. 
 
 <br>
 
