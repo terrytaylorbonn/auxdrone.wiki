@@ -37,7 +37,7 @@ In late 2023, I started with drones by doing [total simulation](Part-1-Total-sim
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b4062ac-4a24-4ea1-8f61-fe6ed403ea0f)
 
 - It took me a long time to get that tutorial series running (that tutorial back then was at the beginning of this wiki; now its at the end). But it was part of the inspiration to name my project ZiptieAI (it was the "AI" part; the "Ziptie" part was from Ukrainian drones). 
-- And to make my main goal: (1) To build a ("intelligent", "autonomous") drone that would fly a mission (a pre-defined path) until it object-recognized a person and landed. And with the latest progress on 24.0609-10, I am almost there. 
+- And that tutorial was key to reach my main goal: (1) To build a ("intelligent", "autonomous") drone that would fly a mission (a pre-defined path) until it object-recognized a person and landed. And with the latest progress on 24.0609-10, I am almost there. 
 - I spent the last 5 months working my way slowly, step by step, because I had two other goals:
   - (2) Figure out (and document) the entire "tech journey" required to reach goal (1). The details, step by step, so that I could easily replicate.
   - (3) To build a conceptual summary of the entire process (that I, surprisingly, found nowhere in all my drone studies). 
