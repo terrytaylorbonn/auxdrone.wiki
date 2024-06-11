@@ -159,7 +159,7 @@
 ----------------------
 
 
-**EPIC 4 - Advanced mission plaforms**
+**EPIC 4 - Advanced platforms**
 
 
 
