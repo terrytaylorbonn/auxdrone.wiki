@@ -81,12 +81,12 @@ The rest of the wiki is organized into 4 "epics":
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
-- [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI algorithms safely before the first real flight.
+- [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
  
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
-- [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). Total simulation is based on a Youtube series that is the only great all-encompassing intro to drones I found, but its 100% (overly complicated) simulation.     
+- [1 Total simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series that is a great complete intro to drones (that I started out with).*      
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
  
