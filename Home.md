@@ -28,6 +28,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 # Latest progress
 
+<br>
 
 ## After 7 months, almost reached my first goal :)
 
