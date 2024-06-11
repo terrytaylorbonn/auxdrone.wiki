@@ -114,19 +114,6 @@
   - [Flight test 1](2c.1b-3-Flight-test-1)
 
 
-**[5 Firmware/APIs](Part-5-Firmware-ROS-dev)** 
-
-- [5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
-- [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
-  - [4.4 Firmware build](4.4-Firmware-build) 
-- [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
-
-
-**[R ROS ecosystem](5.4-ROS)** 
-
-- (all ROS stuff)
-
-
 **[3 FC HITL (sim)](Part-3-Real-FC-HITL)**
 - [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
 - xx[3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
@@ -143,6 +130,20 @@
 - [1.6 Sim PX4 Core (SITL, Gaz, ROS)](1.6-Sim-PX4-core) 24.0219
 - [1.7 Sim PX4 Matlab UAV toolbox](1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
 - [1.8 Sim PX4 Matlab AI sim](1.8-Sim-Matlab-AI) 24.0225
+
+
+**[5 Firmware/APIs](Part-5-Firmware-ROS-dev)** 
+
+- [5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
+- [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
+  - [4.4 Firmware build](4.4-Firmware-build) 
+- [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
+
+
+**[R ROS ecosystem](5.4-ROS)** 
+
+- (all ROS stuff)
+
 
 
 
