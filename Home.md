@@ -39,7 +39,7 @@ In late 2023, I started with drones by doing [total simulation](Part-1-Total-sim
 - It took me a long time to get that tutorial series running (that tutorial back then was first in this wiki; now its at the end). But it was part of the inspiration to name my project ZiptieAI (it was the "AI" part; the "Ziptie" part was from Ukrainian drones). 
 - And to make my main goal: (1) To build a ("intelligent", "autonomous") drone that would fly a mission (a pre-defined path) until it object-recognized a person and landed. And with the latest progress on 24.0609-10, I am almost there. 
 - I spent the last 5 months working my way slowly, step by step, because I had two other goals:
-  - (2) Figure out (and document) all the details, step by step, so that I could easily replicate.
+  - (2) Figure out (and document) the entire "tech journey" required to reach goal (1). The details, step by step, so that I could easily replicate.
   - (3) To build a conceptual summary of the entire process (that I, surprisingly, found nowhere in all my drone studies). 
 
 I will visit Ukraine in early July, so trying to get goal (1) accomplished before then. 
