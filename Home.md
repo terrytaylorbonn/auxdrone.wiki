@@ -10,7 +10,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Latest progress](Latest-progress)
 - [Project sites](Project-sites)
-- [Wiki organization](Wiki-organization)
+- **[Wiki organization](Wiki-organization)**
 - [Why ZiptieAI?](Why-ZiptieAI)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 
