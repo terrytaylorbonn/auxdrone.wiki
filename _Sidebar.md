@@ -109,7 +109,7 @@
 - [2c.1a PI5](2c.1a-Add-PI5-and-camera) (TODO)
 - [2c.1b JNano](2c.1b-Add-JNano-and-camera) 24.0612 
   - [Kitchen build/test](2c.1b-2-Jnano-6c-initial-test)
-  - [Flight build/test (battery/mount/startup)](2c.1b-3-Power-mounting-startup)
+  - [Flight build/test](2c.1b-3-Power-mounting-startup)
 
 <!--  
  - [JNano-6c connection](2c.1b-1-Jnano-6c-connection) 
