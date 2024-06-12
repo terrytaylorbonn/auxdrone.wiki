@@ -41,7 +41,7 @@ The rest of the wiki is organized into 4 "epics":
 
 *What makes building/flying your first drone so difficult are confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation. Its best to get acquainted with the drone ecosystem by first building a simple FPV drone.*
 
-- [(1) FPV simulators](FPV-simulators) [Gdrive](https://drive.google.com/drive/folders/1-DBcSZviCPJMUmKtzQwqMMzAUxE4rjrp) (24.0529). These are useful simulators for beginners (unlike the amazingly complicated simulators I used in early 2024 (Gazebo, etc) for Pixhawk drones ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I added them after crashing my first FPV drone endless times because I had no training on the RC sticks (I actually thought I would not need it). 
+- [(1) FPV simulators](FPV-simulators) ([Gdrive](https://drive.google.com/drive/folders/1-DBcSZviCPJMUmKtzQwqMMzAUxE4rjrp)) (24.0529). These are useful simulators for beginners (unlike the amazingly complicated simulators I used in early 2024 (Gazebo, etc) for Pixhawk drones ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I added them after crashing my first FPV drone endless times because I had no training on the RC sticks (I actually thought I would not need it). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f5525aa3-c531-4e8e-99b0-5a7eac7c19aa)
 
