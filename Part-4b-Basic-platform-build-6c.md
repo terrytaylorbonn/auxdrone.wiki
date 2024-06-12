@@ -1,4 +1,4 @@
-EPIC 2 - Ziptie'd Pixhawks.
+EPIC 2 - Ziptie'd Pixhawks / (5) Pix6c/PX4 (2a)
 
 Building/flying Pix6c/PX4.
 
