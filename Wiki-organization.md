@@ -41,7 +41,7 @@ The rest of the wiki is organized into 4 "epics":
 
 *What makes building/flying your first drone so difficult are confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation. Its best to get acquainted with the drone ecosystem by first building a simple FPV drone.*
 
-- [(1) FPV simulators](FPV-simulators) (24.0529). These are useful simulators for beginners (unlike the amazingly complicated simulators I used in early 2024 (Gazebo, etc) for Pixhawk drones ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I added them after crashing my first FPV drone endless times because I had no training on the RC sticks (I actually thought I would not need it). 
+- [(1) FPV simulators](FPV-simulators) [Gdrive](https://drive.google.com/drive/folders/1-DBcSZviCPJMUmKtzQwqMMzAUxE4rjrp) (24.0529). These are useful simulators for beginners (unlike the amazingly complicated simulators I used in early 2024 (Gazebo, etc) for Pixhawk drones ([1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)). I added them after crashing my first FPV drone endless times because I had no training on the RC sticks (I actually thought I would not need it). 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f5525aa3-c531-4e8e-99b0-5a7eac7c19aa)
 
@@ -49,9 +49,9 @@ The rest of the wiki is organized into 4 "epics":
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1d635a95-94f2-4940-b556-d6186b0d5017) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca9cbd63-b045-4f0c-9375-6273cb6e3ef1)
 
-- [(3) SBeeF405/BF (1b)](4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
+- [(3) SBeeF405/BF (1b)](4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/16cQvZeg9Tn5vi9HwBhBT6V1BLeBhnLTC)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
 
-- [(4) SBeeF405/AP (Ardupilot) (1c)](4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). Not recommended, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee AP-based drone.
+- [(4) SBeeF405/AP (Ardupilot) (1c)](4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1AShzYk7a4CeFIJlZP-QnlX20ecRZrdSW)). Not recommended, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee AP-based drone.
 
 
 ----------------------------------------------------------------------------------------------
@@ -61,11 +61,11 @@ The rest of the wiki is organized into 4 "epics":
 
 *Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pixhawk FCs have more advanced functionality that makes them the best choice for drones with a companion computer (CC).*
 
-- [(5) Pix6c/PX4 (2a)](Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
+- [(5) Pix6c/PX4 (2a)](Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/388ee5cc-d458-4bf1-bac5-8f826076852c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/54327a4c-606a-4016-9bc8-8759ed4febaf)
 
-- [(6) Pix6c/AP (2b)](4b-2-Platform-2b-Pixhawk6c-Ardupilot). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
+- [(6) Pix6c/AP (2b)](4b-2-Platform-2b-Pixhawk6c-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1b7l00ONJXZ8_1NaKlu4GMcoe3LMnnh7f)). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
 
 ----------------------------------------------------------------------------------------------
 <!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
