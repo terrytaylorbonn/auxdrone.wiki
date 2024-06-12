@@ -15,8 +15,19 @@ In late 2023, I started with drones by doing [total simulation](Part-1-Total-sim
 
 I will visit Ukraine in early July, so I am trying to get goal (1) accomplished before then. The real challenge right now is figuring out how to power the Jetson Nano. 
 
+
+
+
 <br>
 
+## 24.0612 Nano seems to work on (slim phone) battery power 
+
+@ 3-4 meters, ~7 fps (good enough for test)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/92ab7ef3-cc16-47e0-8cdd-aa9a132e5d25)
+
+
+<br>
 
 ## 24.0610 Nano recognizes person and modifies PX4 flight mode
 
