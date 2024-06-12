@@ -89,7 +89,7 @@
 - [2a.3 Flight 3 (Mission)](2a.3-Pix-PX4-mission-test-flight)
 
 <!--
-**(6) [4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
+**[4b Platform 2: Pixhawk6c/PX4](Part-4b-Basic-platform-build-6c)**
 - [4b.1 Batteries](4.b1-Batteries)
 - [4b.2 x500 frame](4b.2-x500-frame) TODO
 - [4b.5 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config)
@@ -97,7 +97,7 @@
 - **[4b.7 6c Flight test](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.6-Flight-rig)** TODO
 -->
 
-**(7) [2b: Pix6c/AP](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** 
+**(6) [2b: Pix6c/AP](4b-2-Platform-2b-Pixhawk6c-Ardupilot)** 
 - Installed 24.04, but no motor movement
 
 
@@ -105,7 +105,7 @@
 
 **EPIC 3 - Pix6c/PX4 AI**
 
-**(8) [2c: AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
+**(7) [2c: AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
 - [2c.1a PI5](2c.1a-Add-PI5-and-camera) (TODO)
 - [2c.1b JNano](2c.1b-Add-JNano-and-camera) 24.0612 
   - [Kitchen build/test](2c.1b-2-Jnano-6c-initial-test)
@@ -116,13 +116,13 @@
 - [Flight test 1](2c.1b-3-Flight-test-1)  -->
 
 
-**(9) [3 FC HITL (sim)](Part-3-Real-FC-HITL)**
+**(8) [3 FC HITL (sim)](Part-3-Real-FC-HITL)**
 - [3.1 HITL PX4](3.1-HITL-PX4) **24.0320**
 - xx[3.2 HITL Ardupilot](3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](3.3-HITL-Matlab)
 
 
-**(10) [1 Total simulation ](Part-1-Total-simulation)**
+**(9) [1 Total simulation ](Part-1-Total-simulation)**
 - [1.1 Sim AP Core (SITL, Gaz, ROS)](1.1-Sim-AP-core)
 - [1.2 Sim AP C++ mission as ROS node](1.2-Sim-AP-cpp-mission-as-ROS-node)
 - [1.3a Sim AP AI Yolo obj recog](1.3a-Sim-AP-AI-yolo-obj-recog)
@@ -134,7 +134,7 @@
 - [1.8 Sim PX4 Matlab AI sim](1.8-Sim-Matlab-AI) 24.0225
 
 
-**(11) [5 Firmware/APIs](Part-5-Firmware-ROS-dev)** 
+**(10) [5 Firmware/APIs](Part-5-Firmware-ROS-dev)** 
 
 - [5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
 - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
@@ -142,14 +142,14 @@
 - [5.3 FC firmware APIs](5.3-FC-firmware-APIs)  
 
 
-**(12) [R ROS ecosystem](5.4-ROS)** 
+**(11) [R ROS ecosystem](5.4-ROS)** 
 
 - (all ROS stuff)
 
 
 
 
-**(13) [2 CC AI](Part-2-Real-AI-HW)** 
+**(12) [2 CC AI](Part-2-Real-AI-HW)** 
 - [2.1 AI Ubuntu](2.1-AI-Ubuntu) 
 - [2.2 AI PI4](2.2-AI-PI4) 
 - [2.3 AI Jetson Nano](2.3-AI-Jetson-Nano) 
@@ -165,7 +165,7 @@
 
 
 
-**(14) [6b Mission platforms](Part-6b-Mission-platforms)** 24.0508
+**(13) [6b Mission platforms](Part-6b-Mission-platforms)** 24.0508
 - [6b.0a (FPV) Minefield mapping](6b.0a-Minefield-mapping)  
 - [6b.0b (FPV) Stealth drone (burst comms)](6b.0b-Stealth-drone-burst-comms)  
 - [6b.1 (AI) Mine clearance](6b.1-Mine-clearance)  
@@ -174,7 +174,7 @@
 
 
 
-**(15) [X Special projects](Part-X-Special-projects)** 24.0602
+**(14) [X Special projects](Part-X-Special-projects)** 24.0602
 - [X.6 Stealth (wired comms)](5.6-Stealth) (crsf arduino) 
   - [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
 - [X.2 ESP32 Radar](X.2-ESP32-Radar) 
