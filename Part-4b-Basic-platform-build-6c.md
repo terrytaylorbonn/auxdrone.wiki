@@ -1,3 +1,6 @@
+EPIC 2 - Ziptie'd Pixhawks
+Building/flying Pix6c/PX4.
+
 [Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD).
 
 
