@@ -1,4 +1,6 @@
-24.0528 this section should focus on the basic build with AI. Just how to 
+(8) 24.0528 
+
+this section should focus on the basic build with AI. Just how to 
 - add a CC
 - CC <> FC comm
 - camera
