@@ -27,8 +27,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/066c5a18-ccb0-46ec-8d10-98f724cbcded)
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/92ab7ef3-cc16-47e0-8cdd-aa9a132e5d25)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4cbf1612-1de7-4df4-b407-7230315d4b43)
 
 
 <br>
