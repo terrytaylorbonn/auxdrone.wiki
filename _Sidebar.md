@@ -111,7 +111,8 @@
   - [JNano-6c connection](2c.1b-1-Jnano-6c-connection)
   - [Kitchen table test setup](2c.1b-2-Jnano-6c-initial-test)
   - [Flight test setup (battery/mount/startup)](2c.1b-3-Power-mounting-startup)
-  - [Flight test 1](2c.1b-3-Flight-test-1)
+
+<!--  - [Flight test 1](2c.1b-3-Flight-test-1)  -->
 
 
 **(9) [3 FC HITL (sim)](Part-3-Real-FC-HITL)**
