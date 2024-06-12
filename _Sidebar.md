@@ -106,10 +106,12 @@
 **EPIC 3 - Pix6c/PX4 AI**
 
 **(7) [AI basic examples (2c)](6-Platform-3-Pixhawk6c-PX4-with-AI)** 24.0528
-- [7.2.1 PI5 (2c.1a )](2c.1a-Add-PI5-and-camera) (TODO)
+- [7.1 PI5 (2c.1a )](2c.1a-Add-PI5-and-camera) (TODO)
 - [7.2 JNano (2c.1b )](2c.1b-Add-JNano-and-camera) 24.0612 
-  - [7.2.1 Kitchen build/test](2c.1b-2-Jnano-6c-initial-test)
-  - [Flight build/test](2c.1b-3-Power-mounting-startup)
+  - [7.2.1 Kitchen build test](7.2.1-Pix6c-PX4-AI-JNano-:-Kitchen-build-test)
+  - [7.2.2 Flight build test in outdoors](7.2.2-Pix6c-PX4-AI-JNano-:-Flight-build-test-in-outdoors)
+
+
 
 <!--  
  - [JNano-6c connection](2c.1b-1-Jnano-6c-connection) 
