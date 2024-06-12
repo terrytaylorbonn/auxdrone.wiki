@@ -78,34 +78,34 @@ The rest of the wiki is organized into 4 "epics":
 
 
 
-- [2c: Pixhawk (PX4) AI basic examples](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
+- [(7) AI basic examples (Pix6c/PX4) (2c)](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
-- [3 FC HITL (sim)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
+- [(8) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
  
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
-- [1 Total simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
+- [(9) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-1-Total-simulation). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
  
 
 
 
-- [5 Firmware/APIs](Part-5-Firmware-ROS-dev). Explore the FC firmware ecosystem (STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc)) to understand what FC functionality is available to the CC.
+- [(10) Firmware/APIs (Pix6c/PX4) (5)](Part-5-Firmware-ROS-dev). Explore the FC firmware ecosystem (STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc)) to understand what FC functionality is available to the CC.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d7631c7-0316-452f-ad14-e077cc0d8751)
 
-- [R ROS ecosystem](5.4-ROS). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
+- [(11) ROS ecosystem (Pix6c/PX4)](5.4-ROS). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69192cf2-f77a-490e-a7ff-158d8d19c606)
 
 <!--   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)  -->
 
 
-- [2 CC AI](Part-2-Real-AI-HW). 
+- [(12) CC AI (Pix6c/PX4) (2)](Part-2-Real-AI-HW). 
   - Create the 
     - AI program (that performs, for example, object recognition) and the 
     - C++/Python program (that, based on AI program outputs, sends flight commands to the FC). 
