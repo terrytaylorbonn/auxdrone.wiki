@@ -78,34 +78,34 @@ The rest of the wiki is organized into 4 "epics":
 
 
 
-- [(7) AI basic examples (Pix6c/PX4) (2c)](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
+- [(7) AI basic examples (Pix6c/PX4) (2c)](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
-- [(8) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-3-Real-FC-HITL). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
+- [(8) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
  
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
-- [(9) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-1-Total-simulation). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
+- [(9) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-1-Total-simulation) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
  
 
 
 
-- [(10) Firmware/APIs (Pix6c/PX4) (5)](Part-5-Firmware-ROS-dev). Explore the FC firmware ecosystem (STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc)) to understand what FC functionality is available to the CC.
+- [(10) Firmware/APIs (Pix6c/PX4) (5)](Part-5-Firmware-ROS-dev) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). Explore the FC firmware ecosystem (STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc)) to understand what FC functionality is available to the CC.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d7631c7-0316-452f-ad14-e077cc0d8751)
 
-- [(11) ROS ecosystem (Pix6c/PX4)](5.4-ROS). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
+- [(11) ROS ecosystem (Pix6c/PX4)](5.4-ROS) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69192cf2-f77a-490e-a7ff-158d8d19c606)
 
 <!--   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)  -->
 
 
-- [(12) CC AI (Pix6c/PX4) (2)](Part-2-Real-AI-HW). 
+- [(12) CC AI (Pix6c/PX4) (2)](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). 
   - Create the 
     - AI program (that performs, for example, object recognition) and the 
     - C++/Python program (that, based on AI program outputs, sends flight commands to the FC). 
@@ -145,7 +145,7 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
-- [(14) Special (drone) projects](Part-X-Special-projects) 24.0602
+- [(14) Special (drone) projects](Part-X-Special-projects) ([Gdrive](https://drive.google.com/drive/folders/1xBfN6KBiBVqFI86-ckxt-OuqaRzE2iqg)) 24.0602
 This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth) and [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfbe1f6b-570a-4a34-a731-d68fa4c83bc4)
