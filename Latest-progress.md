@@ -22,9 +22,13 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0612 Nano seems to work on (slim phone) battery power 
 
-@ 3-4 meters, ~7 fps (good enough for test)
+@ ~3-4 meters, ~11 fps (good enough for flight test)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/066c5a18-ccb0-46ec-8d10-98f724cbcded)
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/92ab7ef3-cc16-47e0-8cdd-aa9a132e5d25)
+
 
 
 <br>
