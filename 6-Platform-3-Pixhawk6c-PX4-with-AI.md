@@ -1,7 +1,7 @@
 24.0528,0612 
 
 EPIC 3 - Pix6c/PX4 AI / (7) AI basic examples (2c)
-([Gdrive](https://drive.google.com/drive/folders/1b7l00ONJXZ8_1NaKlu4GMcoe3LMnnh7f)).
+([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).
 
 
 For PI5/JNano:
