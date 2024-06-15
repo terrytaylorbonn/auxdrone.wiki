@@ -18,13 +18,20 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
-## 24.0615 evening QGC running on Jnano, receiving (not sending) mavlink
+## 24.0615 evening: Will try with ethernet adapter / telem3. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c51fb63-6ad2-4733-a7e1-d52f1f5640e1)
+
+
+## 24.0614 evening QGC running on Jnano, receiving (not sending) mavlink
 
 QGC can receive via holybro telem radio link from jnano.
 Have not figured out how to send (is it possible) using py script via qgc?
 That functionality once existed i think, but now gone.
 
 See [flatpak_install_v02_24.0615](flatpak_install_v02_24.0615)
+
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/deda7733-713e-44b7-bbea-d4a42ff78ce6)
 
