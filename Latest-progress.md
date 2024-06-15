@@ -18,6 +18,8 @@ In late 2023, I started with drones by doing [total simulation](Part-1-Total-sim
 
 I will visit Ukraine in early July, so I am trying to get goal (1) accomplished before then. The real challenge right now is figuring out how to power the Jetson Nano. 
 
+<br>
+
 ------------------
 
 
