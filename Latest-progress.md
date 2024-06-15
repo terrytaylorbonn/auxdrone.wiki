@@ -25,16 +25,31 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
-## 24.0615 evening: Will try with ethernet adapter / telem3
+## 24.0615 progress on heartbeat problem
+
+Seems like getting a heartbeat error. I posted in [px4 forum about this](https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261)
+
+did a lot of testing on this. Word file for what I am trying to do (with screenshots; see the two chapters “0615 …” for details of pixhawk 6c <> jnano object recognition tests)
+E3-7.2.1b_jnano_pix6c_pymavlink_tests_v04_24.0609_0615
+@ [E3-7 AI basic examples (2c) - Google Drive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
+
+setup
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b45898f0-98da-4556-a0a3-b206c7b444e6)
+
+
+
+evening: Will try with ethernet adapter / telem3
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c51fb63-6ad2-4733-a7e1-d52f1f5640e1)
 
 If this does not work, them maybe try to start from 0... reinstall PX4. clean.
 
-
+<br>
 
 
 ## 24.0614 evening QGC running on Jnano, receiving (not sending) mavlink
+
 
 QGC can receive via holybro telem radio link from jnano.
 Have not figured out how to send (is it possible) using py script via qgc?
