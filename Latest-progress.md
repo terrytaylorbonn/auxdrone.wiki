@@ -27,9 +27,9 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0615 progress on heartbeat problem
 
-Seems like getting a heartbeat error. I posted in [px4 forum about this](https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261)
+Seems like getting a heartbeat error. I posted in [px4 forum about this](https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261).
 
-did a lot of testing on this. Word file for what I am trying to do (with screenshots; see the two chapters “0615 …” for details of pixhawk 6c <> jnano object recognition tests)
+figured out how to "coax" this to work after a lot of testing on this. Word file for details (with screenshots; see the two chapters “0615 …” for details of pixhawk 6c <> jnano object recognition tests)
 E3-7.2.1b_jnano_pix6c_pymavlink_tests_v04_24.0609_0615
 @ [E3-7 AI basic examples (2c) - Google Drive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
 
