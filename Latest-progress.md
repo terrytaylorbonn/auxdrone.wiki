@@ -42,7 +42,13 @@ See [flatpak_install_v02_24.0615](flatpak_install_v02_24.0615)
 
 Just when i thought i had it all completed... PX4 throws me a curve ball.
 
-The link between JNano and 6c were working fine on 24.0609 (see [jnano_pix6c_pymavlink_tests_v03_24.0609.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)), but on 0613 did not work. Tried everything for 2 days... no luck.
+The link between JNano and 6c were working fine on 24.0609 (see [jnano_pix6c_pymavlink_tests_v03_24.0609.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)), 
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/885ecdf0-74ea-4008-a911-cb719e6c9abe)
+
+
+but on 0613 did not work. Tried everything for 2 days... no luck.
 
 
 Cant get a heartbeat from Jnano on ttl-usb or telem2, telem3. 
