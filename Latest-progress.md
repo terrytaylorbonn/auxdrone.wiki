@@ -16,7 +16,35 @@ In late 2023, I started with drones by doing [total simulation](Part-1-Total-sim
 I will visit Ukraine in early July, so I am trying to get goal (1) accomplished before then. The real challenge right now is figuring out how to power the Jetson Nano. 
 
 
+<br>
 
+## 24.0615 evening QGC running on Jnano, receiving (not sending) mavlink
+
+QGC can receive via holybro telem radio link from jnano.
+Have not figured out how to send (is it possible) using py script via qgc?
+That functionality once existed i think, but now gone.
+
+See [flatpak_install_v02_24.0615](flatpak_install_v02_24.0615)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/deda7733-713e-44b7-bbea-d4a42ff78ce6)
+
+
+<br>
+
+## 24.0613,0614 morning Rabbit holes, rabbit holes....
+
+Just when i thought i had it all completed... PX4 throws me a curve ball.
+
+Cant get a heartbeat from Jnano on ttl-usb or telem2, telem3. 
+tried different connectors. 
+tried various settings in mavlink (screenshot: win11 qgc via tele radio).
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/504241f3-8796-462a-a054-e0da005de187)
+
+also tried using pi5. 
+same problem.. no heartbeat.
+used various cables, usb, ftdi adapters.
+no luck. 
 
 <br>
 
