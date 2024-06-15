@@ -1,6 +1,9 @@
 
 <br>
 
+*("Latest progress" is not only for site visitors to read, but its also a good way for me to keep "lab notes")*
+
+
 ## After 7 months, I've almost reached my main goal :)
 
 In late 2023, I started with drones by doing [total simulation](Part-1-Total-simulation) (it was winter). The key part of that youtube tutorial was the [object recognition mission](1.3a-Sim-AP-AI-yolo-obj-recog), in which the sim copter recognized a person and landed to give the person assistance. 
@@ -21,6 +24,10 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 ## 24.0615 evening: Will try with ethernet adapter / telem3
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c51fb63-6ad2-4733-a7e1-d52f1f5640e1)
+
+If this does not work, them maybe try to start from 0... reinstall PX4. clean.
+
+
 
 
 ## 24.0614 evening QGC running on Jnano, receiving (not sending) mavlink
