@@ -25,6 +25,23 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
+## 24.0616 Look for solution in Matlab??
+
+
+[Custom MavLink Packets with Simulink + Connect Multiple instances of Drones to QGroundControl](https://www.youtube.com/watch?v=rtTuKkhyDWM&t=27s)
+
+@13:30 He sets up heartbeat emission
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cbba71f4-67a6-4856-bdb9-9d9820bb6dbd)
+
+@17:30
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0e0b4d5d-e374-4c17-a5bc-3f0a6b5cd0b0)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/17cade00-61fa-49dd-bb3e-f10dbcc0df02)
+
+
+
+<br>
+
 ## 24.0615 progress on heartbeat problem
 
 Seems like getting a heartbeat error. I posted in [px4 forum about this](https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261).
@@ -524,6 +541,7 @@ with a unique definition of AI for the the ZiptieAI project.
 - *24.0422 Installed PX4 on Pixhawk 6c and completed "kitchen table flight test". See [4b.5 Pixhawk 6c config](https://github.com/terrytaylorbonn/auxdrone/wiki/4b.5-Pixhawk-6c-config).*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5edb83ca-52c7-4f23-99f4-18741ee2286c)
+
 
 
 
