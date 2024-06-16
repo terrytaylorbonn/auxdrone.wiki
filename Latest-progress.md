@@ -22,10 +22,16 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ------------------
 
+<br>
+
+## 24.0616 16:30  Will this brick fly? :)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42222a0a-9533-4da1-8f72-a1bda8715ee2)
+
 
 <br>
 
-## 24.0616 Look for solution in Matlab??
+## 24.0616 09:00 Look for solution in Matlab??
 
 [Custom MavLink Packets with Simulink + Connect Multiple instances of Drones to QGroundControl](https://www.youtube.com/watch?v=rtTuKkhyDWM&t=27s)
 
