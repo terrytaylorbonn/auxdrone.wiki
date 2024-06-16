@@ -32,9 +32,11 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 what i really need is to know what qgc is doing to always get heartbeat. this video shows how to create a simulated drone and setup the heartbeat. 
 
 @13:30 He sets up heartbeat emission
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cbba71f4-67a6-4856-bdb9-9d9820bb6dbd)
 
-@17:30
+@17:30 he is running the sim against qgc. i think the heartbeat part is in the red box.
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0e0b4d5d-e374-4c17-a5bc-3f0a6b5cd0b0)
 
 what i want is to open his example code, and see what matlab generates for the heartbeat. but need to beg for a trial license extension for matlab (again). :)  this is why i added months ago section [3.3 HITL Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-HITL-Matlab).. i think much of the code for this stuff in px4 was generated in matlab (seems like much of the px4 software was generated.. it has that "generated" look and feel). need to study this in more detail eventually... this is the key (i think) to creating customized FC firmware (bloggers like to boast about creating their custom firmware, but never get into the details).
