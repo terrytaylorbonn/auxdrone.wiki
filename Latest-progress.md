@@ -26,8 +26,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0616 16:30  Will this brick fly? :)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/42222a0a-9533-4da1-8f72-a1bda8715ee2)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d37ce62-bc22-44a1-9353-bf075711d049)
 
 <br>
 
