@@ -1,7 +1,7 @@
 **[Home](Home)** 
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
-- [Latest progress](Latest-progress)
+- [Latest progress (blog)](Latest-progress)
 - [Project web sites](Project-sites)
 - **[Wiki organization](Wiki-organization)**
 - [Why ZiptieAI?](Why-ZiptieAI)
