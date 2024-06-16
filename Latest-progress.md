@@ -27,14 +27,17 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0616 Look for solution in Matlab??
 
-
 [Custom MavLink Packets with Simulink + Connect Multiple instances of Drones to QGroundControl](https://www.youtube.com/watch?v=rtTuKkhyDWM&t=27s)
+
+what i really need is to know what qgc is doing to always get heartbeat. this video shows how to create a simulated drone and setup the heartbeat. 
 
 @13:30 He sets up heartbeat emission
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cbba71f4-67a6-4856-bdb9-9d9820bb6dbd)
 
 @17:30
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0e0b4d5d-e374-4c17-a5bc-3f0a6b5cd0b0)
+
+what i want is to open his example code, and see what matlab generates for the heartbeat. but need to beg for a trial license extension for matlab (again). :)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/17cade00-61fa-49dd-bb3e-f10dbcc0df02)
 
