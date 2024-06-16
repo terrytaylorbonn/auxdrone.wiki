@@ -61,7 +61,9 @@ setup
 
 
 
-evening: Will try with ethernet adapter / telem3
+#### ethernet adapter / telem3
+
+i ordered this ... thought about connecting via ethernet.. maybe try later.. been wanting to set this up and try.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c51fb63-6ad2-4733-a7e1-d52f1f5640e1)
 
