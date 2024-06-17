@@ -1,5 +1,10 @@
 As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP (= about 9 weeks).
 
+
+#### Work laptop
+
+(sometimes installing unsigned SW; powerful Win11/Ubuntu)
+
 #### Pre-build/fly studies
 
 - 0a Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone.
@@ -9,9 +14,6 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
   - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
 
 
-#### Work laptop
-
-(sometimes installing unsigned SW; powerful Win11/Ubuntu)
 
 #### Work area 
 
