@@ -26,7 +26,7 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
-#### Why not put AI on the FPV?  (put this also in the wiki organization page)
+#### Question: Why not put AI on the FPV?  (put this also in the wiki organization page)
 
 - too small for CC.
 - does not have mavlink, etc (explain in more detail).
