@@ -1,8 +1,18 @@
 As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP (= about 9 weeks).
 
+#### Pre-build/fly studies
+
+- 0a Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours flying simulation before trying to fly your drone.
+- 0b (0) Glance overview the [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
+  - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)
+  - [Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)
+  - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files)
+
+
+
+
 #### (Epic 1 / 3 weeks) To build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 
-- 0 Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours flying simulation before trying to fly your drone.
 - 1 Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 Build and fly the FPV copter as described in part [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
