@@ -3,7 +3,7 @@
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Latest progress (blog)](Latest-progress)
 - [Project web sites](Project-sites)
-- **[Wiki organization](Wiki-organization)**
+- **[Wiki organization (4 epics)](Wiki-organization)**
 - [Why ZiptieAI?](Why-ZiptieAI)
   - [Chinese brand components](Chinese-brand-components)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
