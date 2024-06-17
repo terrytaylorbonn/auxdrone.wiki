@@ -9,7 +9,9 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
   - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
 
 
+#### Work area 
 
+(WIP)
 
 #### (Epic 1 / 3 weeks) To build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 
