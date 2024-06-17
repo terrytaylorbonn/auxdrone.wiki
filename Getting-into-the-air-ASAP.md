@@ -54,7 +54,52 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 ### PS: Then what?
 
+(8) [FC HITL (sim) (3)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
 
+[3.1 HITL PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-HITL-PX4) 24.0320
+xx[3.2 HITL Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/3.2-HITL-Ardupilot)
+[3.3 HITL Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-HITL-Matlab)
+(9) [Total simulation (1)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)
+
+[1.1 Sim AP Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1-Sim-AP-core)
+[1.2 Sim AP C++ mission as ROS node](https://github.com/terrytaylorbonn/auxdrone/wiki/1.2-Sim-AP-cpp-mission-as-ROS-node)
+[1.3a Sim AP AI Yolo obj recog](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3a-Sim-AP-AI-yolo-obj-recog)
+[1.3b Sim AP Lidar obj avoid](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3b-Sim-AP-lidar-obj-avoid)
+[1.4 Sim AP Drone swarm](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Sim-AP-swarm)
+[1.5 Sim AP Flight planners](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-Sim-AP-flight-planners)
+[1.6 Sim PX4 Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.6-Sim-PX4-core) 24.0219
+[1.7 Sim PX4 Matlab UAV toolbox](https://github.com/terrytaylorbonn/auxdrone/wiki/1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
+[1.8 Sim PX4 Matlab AI sim](https://github.com/terrytaylorbonn/auxdrone/wiki/1.8-Sim-Matlab-AI) 24.0225
+(10) [Firmware/APIs (5)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Firmware-ROS-dev)
+
+[5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
+[5.2 FC firmware dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2-FC-firmware-dev) 24.0512
+[4.4 Firmware build](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Firmware-build)
+[5.3 FC firmware APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/5.3-FC-firmware-APIs)
+(11) [ROS ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/5.4-ROS)
+
+(all ROS stuff)
+(12) [CC AI (2)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
+
+[2.1 AI Ubuntu](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AI-Ubuntu)
+[2.2 AI PI4](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AI-PI4)
+[2.3 AI Jetson Nano](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-AI-Jetson-Nano)
+[2.4 AI STM](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AI-STM) 24.0430
+[2.5 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AI-study)
+EPIC 4 - Advanced platforms
+
+(13) [Mission platforms (6b)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6b-Mission-platforms) 24.0508
+
+[6b.0a (FPV) Minefield mapping](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.0a-Minefield-mapping)
+[6b.0b (FPV) Stealth drone (burst comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.0b-Stealth-drone-burst-comms)
+[6b.1 (AI) Mine clearance](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.1-Mine-clearance)
+[6b.2 (AI) Target lockon](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.2-Target-lockon)
+(14) [Special projects](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-X-Special-projects) 24.0602
+
+[X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth) (crsf arduino)
+[5.5 TxRx dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.5-TxRx-dev) 24.0512
+[X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar)
+[X.3 OFlow, lidar, rangefinder](https://github.com/terrytaylorbonn/auxdrone/wiki/X.3-Optical-flow-lidar-range-finder)
 
 
 <!--
