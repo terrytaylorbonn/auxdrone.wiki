@@ -26,7 +26,8 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 #### (Epic 3 / 3 weeks) To add AI to the Pixhawk drone ASAP
 
 
-- 5 Follow the directions in (WIP) part [2c: Pix6c/Px4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI) to add AI components (a companion computer and extra software components).
+- 5 Buy components
+- 6 Follow the directions in (WIP) part [2c: Pix6c/Px4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI) to add AI components (a companion computer and extra software components).
 
 
 
