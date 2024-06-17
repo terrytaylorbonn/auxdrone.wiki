@@ -9,6 +9,10 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
   - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
 
 
+#### Work laptop
+
+(sometimes installing unsigned SW; powerful Win11/Ubuntu)
+
 #### Work area 
 
 (WIP) (show pic of my area... and keeping things organized)
