@@ -1,5 +1,5 @@
-ZiptieAI provides a lot of detailed instructions (shows you what I did) and conceptual guidance for building AI drones *(ZiptieAI is a work-in-progress (WIP) that I started 6 months ago)*. ZiptieAI provides detailed step-by-step hands-on instructions to
-- Build/fly your first 2 drones (**reference implementations** of a small FPV drone and a larger AI drone)
+ZiptieAI provides a lot of detailed instructions (shows you what I did) and conceptual guidance for building AI drones *(ZiptieAI is a work-in-progress (WIP) that I started 6 months ago)*. ZiptieAI provides detailed step-by-step hands-on **reference implementations** instructions to
+- Build/fly your first 2 drones ( of a small FPV drone and a larger AI drone)
 - Add AI to the larger drone
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
