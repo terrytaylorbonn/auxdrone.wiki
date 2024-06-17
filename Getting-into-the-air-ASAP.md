@@ -2,11 +2,11 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 #### Pre-build/fly studies
 
-- 0a Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours flying simulation before trying to fly your drone.
+- 0a Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone.
 - 0b (0) Glance overview the [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
   - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)
-  - [Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes)
-  - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files)
+  - [Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Explanation (practical, detailed) of the tech details behind copter aspects.
+  - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
 
 
 
