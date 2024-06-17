@@ -1,16 +1,20 @@
 As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP.
 
-#### To build and fly an FPV drone ASAP (recommended before trying to build an AI drone)
+#### To build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 
 - 1 Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 Build and fly the FPV copter as described in part [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
-#### To build an AI drone ASAP
+#### To build/fly a Pixhawk (large) drone ASAP
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). 
+
+#### To add AI to the Pixhawk drone ASAP
+
+
 - 5 Follow the directions in (WIP) part [2c: Pix6c/Px4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI) to add AI components (a companion computer and extra software components).
 
 
