@@ -24,6 +24,12 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
+
+
+https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261
+
+<br>
+
 ## 24.0616 16:30  Will this brick fly? :)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/25aa7b33-c0b7-4334-b9a3-c41fb4a37c15)
