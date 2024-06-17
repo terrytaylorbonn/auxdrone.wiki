@@ -29,7 +29,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 The rest of the wiki is organized into 4 "epics":
 
 - **[Epic 1: Ziptied FPVs](Wiki-organization#epic-1-ziptied-fpvs)**. Build/fly a basic FPV drone (the best platform to learn the basics). These are cheaper, simpler drones that are not used as AI platforms. *You could compare an FPV to a Linux computer.*
-- **[Epic 2: Ziptied Pixhawks](Wiki-organization#epic-2-ziptied-pixhawks)**. Build/fly a Pixhawk drone (that will be used for AI). *You could compare a Pixhawk to a Windows computer.*
+- **[Epic 2: Ziptied Pixhawks](Wiki-organization#epic-2-ziptied-pixhawks)**. Build/fly a Pixhawk drone (that will be used for AI). *You could compare a Pixhawk to a **(open source)** Windows computer.*
 - **[Epic 3: Pixhawk AI](Wiki-organization#epic-3-pixhawk-ai)**. Add AI to the Pixhawk drone.
 - **[Epic 4: Advanced platforms, total sim](Wiki-organization#epic-4-advanced-platforms-total-sim)**. Build/fly drones for real-world mission platforms and run total simulations.
 
