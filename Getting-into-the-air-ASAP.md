@@ -26,6 +26,13 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
+#### Why not put AI on the FPV?  (put this also in the 
+
+- too small for CC.
+- does not have mavlink, etc (explain in more detail).
+
+
+
 #### (Epic 2 / 3 weeks) To build/fly a Pixhawk (large) drone ASAP
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
