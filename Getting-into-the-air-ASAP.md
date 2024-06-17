@@ -2,6 +2,7 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 #### (Epic 1) To build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 
+- 0 Learn to fly 
 - 1 Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 Build and fly the FPV copter as described in part [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
