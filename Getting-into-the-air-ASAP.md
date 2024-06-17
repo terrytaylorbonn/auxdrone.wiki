@@ -52,6 +52,8 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2732b651-4697-4c3e-a746-9bfcc3e86171)
 
+### PS: Then what?
+
 
 
 
