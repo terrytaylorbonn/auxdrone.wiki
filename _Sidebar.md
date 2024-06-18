@@ -184,7 +184,8 @@
 
 
 
-[Incoming](Part-7-Incoming)
+- [Notes 24.0618](Notes2)
+- [Incoming](Part-7-Incoming)
 <!--
 - [5.1 STM32 tools](5.1-STM32-tools)  
 - [Project demos](Project-demos)
@@ -200,4 +201,3 @@
 
 -->
 
-[Notes 24.0618](Notes2)
