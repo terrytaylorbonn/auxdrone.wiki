@@ -184,7 +184,7 @@
 
 
 
-**[Incoming](Part-7-Incoming)**
+[Incoming](Part-7-Incoming)
 <!--
 - [5.1 STM32 tools](5.1-STM32-tools)  
 - [Project demos](Project-demos)
@@ -199,3 +199,5 @@
 - [Partial sim with gesture control](https://github.com/terrytaylorbonn/auxdrone/wiki/Partial-sim-with-gesture-control)
 
 -->
+
+[Notes 24.0618](Notes2)
