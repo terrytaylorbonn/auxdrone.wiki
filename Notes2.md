@@ -1,4 +1,7 @@
 
+Offboard Mode (Generic/All Frames) 
+https://docs.px4.io/main/en/flight_modes/offboard.html#developer-resources
+
 
 # ghaderi
 
@@ -60,6 +63,12 @@ https://diydrones.com/forum/topics/no-heatbeats-from-mavlink-the-saga-continues-
 - https://forums.developer.nvidia.com/t/jetson-nano-auto-log-in-account-when-poweron-without-need-to-press-enter/198340 
 - https://forums.developer.nvidia.com/t/how-to-run-a-python-program-as-soon-as-power-is-turned-on-jetson-nano-jetpack/168757/8 
 
+- How to Run a Script on Startup for Raspberry Pi // EASY   https://www.youtube.com/watch?v=Gl9HS7-H0mI
+
+- MY POST [Pymavlink script not getting heartbeat from pixhawk 6c (sometimes)](https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261) 
+
+- [Connecting a pixhawk 2.4.8 to Nvidia Jetson Nano](https://discuss.px4.io/t/connecting-a-pixhawk-2-4-8-to-nvidia-jetson-nano/14166)
+
 # CUDA nano
 
 https://jetsonhacks.com/2024/01/15/cuda-programming-in-python-with-numba/
@@ -87,7 +96,7 @@ https://www.adafruit.com/product/70?gad_source=1&gclid=Cj0KCQjwsaqzBhDdARIsAK2gq
 
 # NANO RPI CC
 
-https://docs.px4.io/main/ko/companion_computer/pixhawk_rpi.html
-
+- https://docs.px4.io/main/ko/companion_computer/pixhawk_rpi.html
+- https://discuss.ardupilot.org/t/pixhawk-6c-to-rpi-4-connection/104768/16
 
 
