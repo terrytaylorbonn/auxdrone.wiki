@@ -8,6 +8,8 @@
 - MAVSDK Introduction + GCS GUI App example using Python Tkinter  https://www.youtube.com/watch?v=SM0WtREzqqE
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/22cafa04-db8e-42eb-9285-ccc3a075486a)
 
+Advanced 12 Drone Swarm Multiple Leader/Follower using PX4 and MAVSDK Dockerized Demo | Episode 6
+https://www.youtube.com/watch?v=VTyb1E_ueIk 
 
 # px4 ethernet
 
@@ -35,6 +37,15 @@ https://www.speedybee.com/speedybee-f405-bls-50a-30x30-4-in-1-esc/
 - https://mavlink.io/en/mavgen_python/#connection_string CONNECTION STRINGs
 - https://github.com/ArduPilot/pymavlink/blob/master/mavutil.py MAVUTIL
 
+https://www.ardusub.com/developers/pymavlink.html#autopilot-eg-pixhawk-connected-to-the-computer-via-serial 
+
+[Mavlink Connection Awaits](https://discuss.px4.io/t/mavlink-connection-awaits/35473)
+
+https://diydrones.com/forum/topics/no-heatbeats-from-mavlink-the-saga-continues-now-w-pixhawk
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0427620f-5011-43bf-875a-e4314749a87c)
+
+
+
 # custom mavlink messages
 
 - [Sending custom MAVLink commands with QGC](https://discuss.bluerobotics.com/t/sending-custom-mavlink-commands-with-qgc/17070) https://discuss.bluerobotics.com/t/sending-custom-mavlink-commands-with-qgc/17070
@@ -48,3 +59,35 @@ https://www.speedybee.com/speedybee-f405-bls-50a-30x30-4-in-1-esc/
 
 - https://forums.developer.nvidia.com/t/jetson-nano-auto-log-in-account-when-poweron-without-need-to-press-enter/198340 
 - https://forums.developer.nvidia.com/t/how-to-run-a-python-program-as-soon-as-power-is-turned-on-jetson-nano-jetpack/168757/8 
+
+# CUDA nano
+
+https://jetsonhacks.com/2024/01/15/cuda-programming-in-python-with-numba/
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/df7b1df9-0172-4f61-97aa-7a710ec9f918)
+
+# INAV MODES
+
+https://www.youtube.com/watch?v=ottfm4GpcV8   INAV🌟How ALT Hold ➡️ Works
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6b8b9c47-2bd7-462e-9c54-55ab6f2ab6ce)
+
+# NANO J41
+
+https://jetsonhacks.com/2019/10/10/jetson-nano-uart/#google_vignette 
+
+UART on GPIO HEADER - Jetson Nano   https://www.youtube.com/watch?v=fInhTJhVi5M&t=24s
+
+
+# FTDI
+
+FTDI USB to Serial Adapter Demo
+https://www.youtube.com/watch?v=7yhgYJe2ShM
+
+https://www.adafruit.com/product/70?gad_source=1&gclid=Cj0KCQjwsaqzBhDdARIsAK2gqndPY-ug4Jk8oZmGZvhSTofV1LWCDK_8D0mIBBnrOygJMc8JhCq_CLoaAp4cEALw_wcB    
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/999e2109-5a2d-4cab-b9d7-d46102a02135)
+
+# NANO RPI CC
+
+https://docs.px4.io/main/ko/companion_computer/pixhawk_rpi.html
+
+
+
