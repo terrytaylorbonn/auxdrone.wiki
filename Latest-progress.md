@@ -24,7 +24,15 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
+## 24.0619 !!! first successful AI object recognition (person) kitchen test !!!
 
+https://drive.google.com/file/d/1zaa8GGAGs7Igj6Eood6cUzoleBEdxOTT/view?usp=drive_link
+
+<br>
+
+## 24.0617-0618 endless problems getting py script to recognize port AND get heartbeat (finally got a hack to work)
+
+xxxxxxxxxxxxxxx
 
 https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261
 
