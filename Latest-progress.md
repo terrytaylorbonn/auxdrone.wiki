@@ -24,7 +24,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
-## 24.0619 !!! first successful AI object recognition (person) kitchen test !!!
+## 24.0619 !!! first successful AI object recognition (person) / CC forces land / kitchen test !!!
 
 [Video](https://drive.google.com/file/d/1zaa8GGAGs7Igj6Eood6cUzoleBEdxOTT).
 
