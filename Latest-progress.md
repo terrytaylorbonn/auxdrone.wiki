@@ -32,6 +32,8 @@ For details
 - [7.2 JNano](https://github.com/terrytaylorbonn/auxdrone/wiki/2c.1b-Add-JNano-and-camera) 24.0612
   - [7.2.1 Kitchen build test](https://github.com/terrytaylorbonn/auxdrone/wiki/7.2.1-Pix6c-PX4-AI-JNano-kitchen-build-test)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0edd9d5a-2a1a-401d-95a2-64fc2d47644b)
+
 
 <br>
 
