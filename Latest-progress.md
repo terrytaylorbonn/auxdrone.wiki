@@ -39,8 +39,6 @@ For details
 
 ## 24.0617-0618 endless problems getting py script to recognize port AND get heartbeat (finally got a hack to work)
 
-xxxxxxxxxxxxxxx
-
 https://discuss.px4.io/t/pymavlink-script-not-getting-heartbeat-from-pixhawk-6c-sometimes/39261
 
 <br>
