@@ -26,6 +26,10 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0619 !!! first successful AI object recognition (person) kitchen test !!!
 
+For details
+- [7.2 JNano](https://github.com/terrytaylorbonn/auxdrone/wiki/2c.1b-Add-JNano-and-camera) 24.0612
+  - [7.2.1 Kitchen build test](https://github.com/terrytaylorbonn/auxdrone/wiki/7.2.1-Pix6c-PX4-AI-JNano-kitchen-build-test)
+
 https://drive.google.com/file/d/1zaa8GGAGs7Igj6Eood6cUzoleBEdxOTT/view?usp=drive_link
 
 <br>
