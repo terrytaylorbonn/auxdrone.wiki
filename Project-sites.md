@@ -52,22 +52,17 @@ I was in Ukraine in late 2023 and noticed all the drone activity. So I started d
 But building/flying the drones have taken much longer than expected. And by the end of phase 2 (Sep 2024) I will have been unemployed for a full year. 
 
 
-The author of the "Intelligent drone simulation" 1_total_sim author said he stopped for a while because he ran out of money. 
-Drones were not a profession in the past, but a hobby.
-i am starting to see why... 
-it really difficult to produce anything unless you are deep into it, a real pro.
-AI is much more complex, but the AI APIs are well done.
-by contrast much of the drone tech is 
-- open source
+The author of the "Intelligent drone simulation" ([Total simulation (1)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)) said (5 years ago) that he stopped for working with drones for a while because he ran out of money. Drones were not a profession in the past. Just a hobby. And I am starting to see why. Its really difficult to get things working unless you are really deep into the tech. AI is much more complex, but the AI APIs are well done. By contrast much of the drone tech is 
+- Open source with
 - Chinese components
 
-activities past half year were Drone 80%, AI 20% focus
+My activities for the first half of 2024 were were 80% drone and 20% AI.
 
-I am just like the bloggers, youtubers... I am doing this site for mys own profit. 
-But not directly money, but personal accomplishment and a job.
-but my hope i could still find a place in a compnay.
-- maybe one way is to focus on the documentation (get a tech writer job)
-- another to get prodcut manager/owner job (by showing what I have done with ziptieai)
+### 4 I need a job
+
+Its been my hope that with the help of what I have learned and the ZiptieAI sites I could land a job (preferably with drones) as a 
+- Tech writer
+- Product manager/owner
 
 
 <br> 
