@@ -2,7 +2,7 @@
 
 
 
-ZiptieAI (a work-in-progress that I started 6 months ago) provides detailed instructions and conceptual guidance for building AI drones. This wiki describes in detail (WIP) what I did (without assistance).
+ZiptieAI (a work-in-progress that I started 6 months ago) provides detailed instructions and conceptual guidance for building AI drones. This wiki (WIP) describes in detail what I did (without assistance).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
 
