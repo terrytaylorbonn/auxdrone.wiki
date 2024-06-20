@@ -64,6 +64,8 @@ Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red)
 <!-- OLD 24.0528 - 4 Follow the directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) to add AI components (a companion computer and extra software components).  -->
 
 
+<!--
+
 ### PS: Then what?
 
 (8) [FC HITL (sim) (3)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-3-Real-FC-HITL)
@@ -114,7 +116,7 @@ EPIC 4 - Advanced platforms
 [X.3 OFlow, lidar, rangefinder](https://github.com/terrytaylorbonn/auxdrone/wiki/X.3-Optical-flow-lidar-range-finder)
 
 
-<!--
+
 #### Caution
 
 1. Always wear safety glass when near a copter with rotors and a battery.<br>
