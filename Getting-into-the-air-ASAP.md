@@ -27,6 +27,9 @@ You need space. Clean space. If you lose one little component, you might not be 
 - 1 Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 Build and fly the FPV copter as described in part [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aa087f2c-2356-40e7-ac70-a4575960eff3)
+
+
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
 #### Question: Why not put AI on the FPV?  (put this also in the wiki organization page)
