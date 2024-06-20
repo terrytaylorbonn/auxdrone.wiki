@@ -1,4 +1,4 @@
-*[Blog](https://github.com/terrytaylorbonn/auxdrone/wiki/Latest-progress): 24.0619 First successful AI object recognition (person) flight test [(video)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo).*
+*[Blog](https://github.com/terrytaylorbonn/auxdrone/wiki/Latest-progress): 24.0619 First successful AI object recognition (of a person) flight test [(video)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo).*
 
 
 
