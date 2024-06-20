@@ -73,30 +73,27 @@ Its been my hope that with the help of what I have learned and the ZiptieAI site
 The ZiptieAI project (build/test, wiki, gdrive docs, and www sites) has 3 phases. I am near the end of phase 1 (24.0620).
 
 
-#### Phase 1 basic build/fly/document for core platforms 2023.11-2024.06
+#### Phase 1: Basic build/fly/document for at least 1 of each core platform 2024.01-06
 
-but missing so many details to build the drones. The youtubes, websites looked great, until you actually tried to do something.
+What was originally the first part of this wiki (what I worked on in late 2023) is now epic 3 content. I made this mistake because I followed the instructional material of the very few experts who provide the critical details you needed to actually build/flyl. 
 
-what was originally the first part of the wiki (what I worked on in late 2023) is now epic 3 content. I did this because I was led to believe this is how you should do things. Nothing farther from the truth.
-
-The result: this wiki was a mess. has been WIP for half a year. I would find anything in the internet i could get to work, do it, document, and as i leraned more and more I understood the real concepts. and how to organize things. it was a long process (but the typical process for projects that do not have a good conceptual / documentation (realistic) already worked out).
+I have reorganized the wiki probably once a month for the first half of 2024. I would find anything in the internet I could get to work, document my steps, and eventually I started to understand the big picture concepts. And how to organize this wiki. It was a long process.
 
 
-#### Phase 2 clean up the docs (especially wiki/gdrive_docxs) 2023.06-2024.09
+#### Phase 2: Clean up the docs (especially wiki/gdrive_docx's) 2023.06-2024.09
 
-- update concepts (concepts can only be really finished only after you have the hands on experience)
+- Update concepts (you have to have hands-on experience to write the concepts)
+- Clean up references (concepts, tech refs, etc)
 
-- also clean up references (concepts, tech refs, etc.)
 
+#### Phase 3: Basic build/fly/document for core platforms (long term starting late 2024)
 
-#### Phase 3 basic build/fly/document for core platforms (long term starting late 2024)
+Do all the missing parts.
 
-do missing parts.
-
-- AP
-- advanced (mission platforms, special projects)
+- Ardupilot
+- Mission platforms, special projects
 - ROS
-- focus on AI (learn AI algo's, video)
+- AI
 - FC APIs (mavlink, mavsdk, python, c, c++, etc)
 
 
