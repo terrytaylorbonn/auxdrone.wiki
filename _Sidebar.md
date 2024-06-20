@@ -3,7 +3,7 @@
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Why ZiptieAI)?](Why-ZiptieAI)
 - [Web sites](Project-sites)
-- [WIP (work in progress) phases (current dev process (24.06))](Dev-process-current)
+- [WIP (work in progress) phases](Dev-process-current)
 - **[Wiki organization (4 epics)](Wiki-organization)**
 - [Latest progress (blog)](Latest-progress)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
