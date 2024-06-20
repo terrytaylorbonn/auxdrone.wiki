@@ -61,13 +61,6 @@ Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red)
 
 
 
-*The FPV drone (small) and Pixhawk drone (large, for AI)*
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2732b651-4697-4c3e-a746-9bfcc3e86171)
-
-
-
-
 <!-- OLD 24.0528 - 4 Follow the directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) to add AI components (a companion computer and extra software components).  -->
 
 
