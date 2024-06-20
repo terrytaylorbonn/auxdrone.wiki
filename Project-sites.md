@@ -14,7 +14,7 @@ There are 4 main sites for the ZiptieAI project:
 
 ## Project history, phases
 
-### Original plan: AI focus
+### 1 Original plan: AI focus (career change)
 
 I started out focusing on AI. 
 
@@ -23,11 +23,7 @@ I have nothing to show the past few years of employment, because none of it was 
 so i studied AI, though interesting.
 Hopiing i can use this to get a job.
 
-#### GET A JOB in AI drones
-
-
-I am just like the bloggers, youtubers... I am doing this site for mys own profit. 
-But not directly money, but personal accomplishment and a job.
+### 2 GET A JOB in AI drones
 
 
 I was in Ukraine and noticed all the drone activity. 
@@ -52,17 +48,17 @@ by contrast much of the drone tech is
 
 activities past half year were Drone 80%, AI 20% focus
 
-
+I am just like the bloggers, youtubers... I am doing this site for mys own profit. 
+But not directly money, but personal accomplishment and a job.
 but my hope i could still find a place in a compnay.
 - maybe one way is to focus on the documentation (get a tech writer job)
 - another to get prodcut manager/owner job (by showing what I have done with ziptieai)
 
 
-### 3 project phases (at the end of phase 1, begin phase 2 24.0620
-
-
+### The 3 ZiptieAI project phases (currently at the end of phase 1, begin phase 2 24.0620)
 
 to get all this (wiki, gdrive docs, and www sites) done, there are 3 phases and i am near the end of phase 1 (24.0620).
+
 
 #### Phase 1 basic build/fly/document for core platforms 2023.11-2024.06
 
