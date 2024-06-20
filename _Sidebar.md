@@ -31,7 +31,7 @@
 
 
 **[Reference](Part-7-Reference)**
-- [Drone/AI Concepts](Concepts) 24.0620 <<<
+- [Drone/AI Concepts](Concepts) 24.0620
 - [Shopping list](Shopping-list) 
 - [Tech overviews](7a-Tech-notes)
 - [Config files](Part-7-Config-files)
