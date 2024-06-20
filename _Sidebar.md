@@ -6,7 +6,7 @@
 - [Web sites](Project-sites)
 - **[Wiki organization (4 epics)](Wiki-organization)**
 - [Wiki WIP (work in progress) phases](Dev-process-current)
-- [Latest progress (blog)](Latest-progress)
+- [Build/test progress (blog)](Latest-progress)
 <!--  - [Chinese brand components](Chinese-brand-components)  -->
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
