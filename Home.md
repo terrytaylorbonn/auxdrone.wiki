@@ -12,9 +12,12 @@ If you want to skip all the intro stuff, and get started right now building your
 
 The following is a quick intro to ZiptieAI and this wiki: 
 
-<!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
-- [Why ZiptieAI?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-ZiptieAI)
+<!-- 
+  - [The ZiptieAI project](The-ZiptieAI-project) 
   - [Why the name ZiptieAI?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-the-name-ZiptieAI)
+
+-->
+- [Why ZiptieAI?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-ZiptieAI)
 - [Sites (wiki, Gdrive, web)](https://github.com/terrytaylorbonn/auxdrone/wiki/Project-sites)
 - [Wiki organization (4 epics)](https://github.com/terrytaylorbonn/auxdrone/wiki/Wiki-organization)
   - [Initial dev process (24.01)](https://github.com/terrytaylorbonn/auxdrone/wiki/Development-process)
