@@ -1,6 +1,9 @@
 0620
 
 This section describes the core ZiptieAI concepts
+- Ziptie drones
+- Drone AI
+- AI drone dev process (for pros)
 
 <!--
 - [Platform build goals](Mission-platforms)
