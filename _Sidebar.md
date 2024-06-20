@@ -6,7 +6,7 @@
 -->
 
 - [Why ZiptieAI?](Why-ZiptieAI)
-- [ZiptieAI sites (wiki, Gdrive, web)](Project-sites) <<<
+- [ZiptieAI sites (and phases)](Project-sites) <<<
 - [Wiki organization (4 epics)](Wiki-organization)
 - [Blog (build/test progress)](Latest-progress)
 <!--  
