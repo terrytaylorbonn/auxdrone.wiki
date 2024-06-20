@@ -12,7 +12,7 @@ There are 4 main sites for the ZiptieAI project:
 
 ---------------
 
-# Wiki / Gdrive docx development phases
+## Wiki / Gdrive docx development phases
 
 6 months ago I thought that building and flying drones would be the easy part . During the past 6 months I have probably reorganized this wiki a dozen times as I better understand how things work. The last major reorg was on 24.0529 (maybe I got it right this time).
 
