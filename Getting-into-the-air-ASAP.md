@@ -4,11 +4,10 @@ You will need the following:
 - 1 Buy Work laptop (maybe)
 - 2 Buy Work tools (constant activity)
 - 3 Organize Work area
-- 4 Train in flight simulator
-- 5 Train in flight Simulator
-- 6 build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
-- 7 build/fly a Pixhawk (large) drone ASAP
-- 8 add AI to the Pixhawk drone ASAP
+- 4 Train in flight Simulator
+- 5 build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
+- 6 build/fly a Pixhawk (large) drone ASAP
+- 7 add AI to the Pixhawk drone ASAP
 
 
 #### 1 Get a Work laptop (maybe)
@@ -52,7 +51,7 @@ You need space. Clean space. If you lose one little component, you might not be 
 
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
-**Question: Why not put AI on the FPV?  (put this also in the wiki organization page)**
+PS: Why you cant put AI on the FPV (put this also in the wiki organization page)
 
 - FPV is too small for the extra required AI components (companion computer (jetson nano), battery for the nano, and camera; see screenshot at the bottom of this page).
 - FPV firware does not have the required APIs (softwate such as mavlink, mavsdk, etc) required for an AI copter.
