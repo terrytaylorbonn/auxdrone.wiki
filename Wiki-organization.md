@@ -5,7 +5,8 @@ How the ZiptieAI wiki (and Gdrive docs) got started:
 - I (surprisingly) never found a complete guide to getting started building/flying drones. So I searched the internet for any demo I could get working. 
 - I created this wiki (which I have probably reorg'd 100 times) and the Gdrive docx files as the primary documentation.
 
-This wiki (a work in progress) starts out with
+### This wiki (a work in progress) starts out with
+- **[Home](https://github.com/terrytaylorbonn/auxdrone/wiki/Home)**
 - **[Getting into the air ASAP](Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
 - **[Reference](Part-7-Reference)**. 
   - [Drone/AI Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) 24.0620
@@ -33,7 +34,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
 ====================================== -->
 
-The rest of the wiki is organized into 4 "epics":
+### The rest of the wiki is organized into 4 "epics":
 
 - **[Epic 1: Ziptied FPVs](Wiki-organization#epic-1-ziptied-fpvs)**. Build/fly a basic FPV drone (the best platform to learn the basics). These are cheaper, simpler drones that are not used as AI platforms. *You could compare an FPV to a Linux computer.*
 
