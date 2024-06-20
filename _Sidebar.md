@@ -57,6 +57,7 @@
   - [1a.3d SBee VTX tests 24.0603](1a.3d-SBee-VTX-tests)
 - [1a.4 Flight 4 (carbon frame)](1a.4-SBee-INAV-carbon-frame)
 - [1a.5 Flight 5 (missions / flight modes)](1a.5-SBee-INAV-tuning-missions)
+- **[1a.6 Repair](1a.6-SBee-repair) 24.0620**
 <!-- https://www.youtube.com/watch?v=5TFfkJmNmhY Mr.D uses HITL to fly mission .. MAKE SURE RTH WORKS!! -->
 
 <!--
