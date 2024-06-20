@@ -1,5 +1,7 @@
 (24.0603 WIP)
 
+*"The key thing about open source, the developers are volunteers, so treat them with kid gloves".*
+
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
 - [Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
 - [The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
