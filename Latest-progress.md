@@ -1,8 +1,6 @@
 
 <br>
 
-*("Latest progress" is not only for site visitors to read, but its also a good way for me to keep "lab notes")*
-
 
 ## After 7 months, I've almost reached my main goal :)
 
