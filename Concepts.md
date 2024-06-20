@@ -7,6 +7,7 @@ This section describes the core ZiptieAI concepts
 - [Initial dev process (24.01)](Development-process)
 - [Current dev process (24.06)](Dev-process-current)
 
+# Ziptie
 
 There are basically 2 aspects to the ziptie concept.
 
@@ -27,6 +28,8 @@ And your future drones should always be built designed for modifications. For ex
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/84615938-84df-4f44-86c0-4ed21bcad54f) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d1389fab-6570-4d77-8ebb-0f61740a3bbe)
 
+
+# AI
 
 AI (object detect / recog) started out as the core focus of my ZiptieAI project (the drone was just the AI carrier). And it still is.
 
