@@ -24,6 +24,12 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
+## 24.0619 evening !!! first successful AI object recognition (person) / CC forces land / OUTDOOR test !!!
+
+In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) i put the copter into loiter (hold) mode and then walked around in front of the camera... the nano ai recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me :)
+
+<br>
+
 ## 24.0619 !!! first successful AI object recognition (person) / CC forces land / kitchen test !!!
 
 [Video](https://drive.google.com/file/d/1zaa8GGAGs7Igj6Eood6cUzoleBEdxOTT).
