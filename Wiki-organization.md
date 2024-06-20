@@ -38,10 +38,13 @@ The rest of the wiki is organized into 4 "epics":
 
 
 - **[Epic 2: Ziptied Pixhawks](Wiki-organization#epic-2-ziptied-pixhawks)**. Build/fly a Pixhawk drone (that will be used for AI). *You could compare a Pixhawk to a **(open source)** Windows computer.*
+
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c80e5f6a-445b-4101-a909-bcf4195521b2) 
+
 - **[Epic 3: Pixhawk AI](Wiki-organization#epic-3-pixhawk-ai)**. Add AI to the Pixhawk drone.
 
 - 2 To build a Pixhawk drone with AI ([2c: Pix6c/PX4 + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI))<br> 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c80e5f6a-445b-4101-a909-bcf4195521b2)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
+ ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
 
 
 
