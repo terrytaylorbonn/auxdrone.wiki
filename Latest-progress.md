@@ -31,7 +31,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 [7.2.2 Flight build test in outdoors](https://github.com/terrytaylorbonn/auxdrone/wiki/7.2.2-Pix6c-PX4-AI-JNano-flight-build-test-in-outdoors)
 
-In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) i put the copter into loiter (hold) mode and then walked around in front of the camera... the nano ai recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me :)
+In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) (note the load motor noise from the struggle to keep all that extra weight in the air) I put the copter into loiter (hold) mode and then walked around in front of the camera... the nano AI recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me. :)
 
 My first test flight AI object recog with this Pixhawk PX4 copter, and it worked. I am having great luck with this copter. 
 
@@ -47,6 +47,8 @@ Note: I did not use a laptop. I just brought the copter to the field, powered on
 1. (THe Nano sends command to copter to go into land mode). 
 
 Next test will be with mission flight. But tonight I preferred to fly the copter in a slightly different location, so flying the saved in eeprom mission was not possible (dont need a mission to verify the functinality anyway).
+
+Note: I put the Nano+battery at the bottom because I was afraid that the copter leg design was not strong enough to hold the weight on land. The problem is its not easy to fly with the weight at the bottom. But it worked good enough.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b47871e5-da5f-443e-90fd-3176aa1f09cf)
 
