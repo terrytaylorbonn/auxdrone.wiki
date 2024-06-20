@@ -9,7 +9,6 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 - [Mainland Chinese components](Why-ZiptieAI#Mainland-Chinese-components)
 - [Summary](Why-ZiptieAI#summary)
 
-*Note: See also a summary of the issues with [Chinese brand components](https://github.com/terrytaylorbonn/auxdrone/wiki/Chinese-brand-components).*
 
 ## Why its so difficult to get started in the quadcopter world
 
