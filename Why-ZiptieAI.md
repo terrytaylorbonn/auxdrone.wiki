@@ -10,6 +10,16 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 - [Summary](Why-ZiptieAI#summary)
 
 
+## The name says it all
+
+  - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission. <br><br> *A zip tie drone on the cover of [The Economist](https://www.economist.com/leaders/2024/02/08/killer-drones-pioneered-in-ukraine-are-the-weapons-of-the-future)*.<br><br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cc9e76ef-51dc-4329-9b4a-17bc3940b1b3) <br><br>
+  - **AI**: Lost connection to the drone pilot? Carry on without him. Want to swarm the target? No problem, send an intelligent group of drones to do the job. You implement the AI routines on a companion computer (a PI4/5 or Nvidia Jetson mounted on the drone that sends flight commands to the drone flight controller). <br><br>*Below: AI object recognition running in a simulator (part [1 Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) shows how to this step-by-step).*<br><br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/88673061-7217-4c55-8f94-13de23110606)
+
+
+
+
 ## Why its so difficult to get started in the quadcopter world
 
 - The combination of open-source no-ownership software (*"developers are volunteers" who hate writing documentation for "newbies"*)and mainland Chinese manufacturers results in a very complex environment for new users. 
