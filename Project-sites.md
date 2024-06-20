@@ -10,10 +10,12 @@ There are 4 main sites for the ZiptieAI project:
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/05190550-6572-468f-96de-1b2ad15de92e)  
 -->
 
-
-Building and flying drones (what I thought 6 months ago) is NOT the easy part. During the past 6 months I have probably reorganized this wiki a dozen times as I better understand how things work. The last major reorg was on 24.0529 (maybe I got it right this time).
-
 ---------------
+
+# Wiki / Gdrive docx development phases
+
+6 months ago I thought that building and flying drones would be the easy part . During the past 6 months I have probably reorganized this wiki a dozen times as I better understand how things work. The last major reorg was on 24.0529 (maybe I got it right this time).
+
 
 The current dev process ("dev" means your personal development) follows closely the wiki structure
 - 1 Learn how to shop for components and tools.<br>
