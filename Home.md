@@ -16,7 +16,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 - [Why ZiptieAI?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-ZiptieAI)
 - [Why the name ZiptieAI?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-the-name-ZiptieAI)
 - [Sites (wiki, Gdrive, web)](https://github.com/terrytaylorbonn/auxdrone/wiki/Project-sites)
-- [Wiki organization (4 epics)](https://github.com/terrytaylorbonn/auxdrone/wiki/Wiki-organization)
+- **[Wiki organization (4 epics)](https://github.com/terrytaylorbonn/auxdrone/wiki/Wiki-organization)**
 - [Blog (build/test progress)](https://github.com/terrytaylorbonn/auxdrone/wiki/Latest-progress)
 
 
