@@ -9,3 +9,38 @@ There are 4 main sites for the ZiptieAI project:
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/05190550-6572-468f-96de-1b2ad15de92e)  
 -->
+
+
+Building and flying drones (what I thought 6 months ago) is NOT the easy part. During the past 6 months I have probably reorganized this wiki a dozen times as I better understand how things work. The last major reorg was on 24.0529 (maybe I got it right this time).
+
+---------------
+
+The current dev process ("dev" means your personal development) follows closely the wiki structure
+- 1 Learn how to shop for components and tools.<br>
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/368422b1-a674-4962-b540-db4627941a08)
+- 1b During the build/fly process, refer to the [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference) material ([Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes) and [Config files].(https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files)). These (will) provide a lot of background info. Understand the inner workings of the main drone tech.<br>
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/77921f94-c18b-458c-b715-73cc82938a92)
+
+
+
+## Epic 1: Build/fly FPV drone
+
+- 1c Learn how to fly quadcopter using [FPV simulators](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Learning to fly a copter is nothing like a fixed wing, and learning to fly will be like learing to ride a bike or drive a car (it will take time).<br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/836a3eea-f795-439a-9310-abaebc1d98dd)
+- 3 Build an FPV drone (INAV or BF).<br>
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aef1e6-506a-4244-94de-b31f1c65a90f)
+
+## Epic 2: Build/fly Pixhawk drone with AI
+
+- 4 Build a Pixhawk drone (PX4) with basic AI capability (maybe object dectection, recognition, tracking).<br>
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fa721c08-924c-408e-be61-45cdca2916df)
+
+## Epic 3: Missions
+
+After finishing the above, then comes the really the really interesting stuff:
+- 5 Build mission platforms.<br>
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f2d7b0ec-760b-4875-90a7-66fbcac29bd0)
+- 6 Explore advanced topics.<br>
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3a0c6f47-c823-4525-84b8-3cf4cb41ea98)
+
+
