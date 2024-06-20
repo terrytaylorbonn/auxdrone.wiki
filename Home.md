@@ -1,4 +1,4 @@
-*24.0619 First successful AI object recognition (of a person) flight test [(video)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) ([blog](Latest-progress#240619-evening--first-successful-ai-object-recognition-person--cc-forces-land--outdoor-test-)).*
+*24.0619 First successful AI object recognition (of a person) flight test [(video)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) ([blog](Latest-progress#240619-evening--first-successful-ai-object-recognition-person--cc-forces-land--outdoor-test-)) ([wiki page](7.2.2-Pix6c-PX4-AI-JNano-flight-build-test-in-outdoors)).*
 
 
 
