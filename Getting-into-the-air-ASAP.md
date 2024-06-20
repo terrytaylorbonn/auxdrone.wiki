@@ -1,23 +1,37 @@
-As a newcomer to the field, you probably want to get hands-on experience, to get your own drone in the air. ASAP (= about 9 weeks).
+As a newcomer to the field, you probably want to get hands-on experience, to get your own AI drone in the air. ASAP (= about 9 weeks minimum).
+
+You will need the following:
+- 1 Buy Work laptop (maybe)
+- 2 Buy Work tools (constant activity)
+- 3 Organize Work area
+- 4 Train in flight simulator
+- 5 Train in flight Simulator
+- 6 build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
+- 7 build/fly a Pixhawk (large) drone ASAP
+- 8 add AI to the Pixhawk drone ASAP
 
 
-#### Work laptop
+#### 1 Get a Work laptop (maybe)
 
-(sometimes installing unsigned SW; powerful Win11/Ubuntu)
+You need to get a laptop just for working on drones if
+- You are concerned about installing unsigned SW (open source)
+- Your current PC is not powerful enough 
+- You dont have Win11 and Ubuntu.
 
-#### Work tools 
+#### 2 Buy required Work tools 
 
-Solder gun, hex screwdrivers, shrink wrap, etc. If you are a newbie, you will need lots of little tools.
+If you have something like Amazon prime, then you can get most stuff you need in 1-2 days. You will need to buy stuff lie
+- Solder gun, hex screwdrivers, shrink wrap, etc. If you are a newbie, you will need lots of little tools.
 
 
-#### Work area 
+#### 3 Work area 
 
 You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have something like Amazon.com delivery).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f3d8b5d-1102-406c-bd22-996c888ebc67)
 
 
-#### Simulator training 
+#### 4 Train in flight Simulator
 
 - 0a Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone.
 
@@ -28,7 +42,7 @@ You need space. Clean space. If you lose one little component, you might not be 
   - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
 -->
 
-#### (Epic 1 / 3 weeks) To build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
+#### 5 (Epic 1) build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 
 - 1 Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 Build and fly the FPV copter as described in part [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build).
@@ -38,14 +52,14 @@ You need space. Clean space. If you lose one little component, you might not be 
 
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
-#### Question: Why not put AI on the FPV?  (put this also in the wiki organization page)
+**Question: Why not put AI on the FPV?  (put this also in the wiki organization page)**
 
 - FPV is too small for the extra required AI components (companion computer (jetson nano), battery for the nano, and camera; see screenshot at the bottom of this page).
 - FPV firware does not have the required APIs (softwate such as mavlink, mavsdk, etc) required for an AI copter.
 
 
 
-#### (Epic 2 / 3 weeks) To build/fly a Pixhawk (large) drone ASAP
+#### 6 (Epic 2) build/fly a Pixhawk (large) drone ASAP
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). 
@@ -56,7 +70,7 @@ You need space. Clean space. If you lose one little component, you might not be 
 
 
 
-#### (Epic 3 / 3 weeks) To add AI to the Pixhawk drone ASAP
+#### 7 (Epic 3) add AI to the Pixhawk drone ASAP
 
 
 - 5 Buy components
