@@ -24,7 +24,6 @@
 
 <!--
 **[Drone/AI Concepts](Concepts)** 24.0620
-  - [Initial dev process (24.01)](Development-process)
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
 - [Platform build goals](Mission-platforms)
@@ -33,6 +32,7 @@
 
 **[Reference](Part-7-Reference)**
 - [Drone/AI Concepts](Concepts) 24.0620
+  - [Initial dev process (24.01)](Development-process)
 - [Shopping list](Shopping-list) 
 - [Tech overviews](7a-Tech-notes)
 - [Config files](Part-7-Config-files)
