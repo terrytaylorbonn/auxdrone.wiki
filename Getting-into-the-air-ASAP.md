@@ -38,10 +38,17 @@ You need space. Clean space. If you lose one little component, you might not be 
 - does not have mavlink, etc (explain in more detail).
 
 
+
 #### (Epic 2 / 3 weeks) To build/fly a Pixhawk (large) drone ASAP
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). 
+
+*The FPV drone (small) and Pixhawk drone (large, for AI)*
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c1ccb9e-d28c-4d17-9590-0a02e960fc87)
+
+
 
 #### (Epic 3 / 3 weeks) To add AI to the Pixhawk drone ASAP
 
@@ -49,14 +56,21 @@ You need space. Clean space. If you lose one little component, you might not be 
 - 5 Buy components
 - 6 Follow the directions in (WIP) part [2c: Pix6c/Px4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI) to add AI components (a companion computer and extra software components).
 
+Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red) Logitech 920s camera. 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0fa33ca-922a-4add-9f28-a12686c0dc5c)
 
-<!-- OLD 24.0528 - 4 Follow the directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) to add AI components (a companion computer and extra software components).  -->
 
 
 *The FPV drone (small) and Pixhawk drone (large, for AI)*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2732b651-4697-4c3e-a746-9bfcc3e86171)
+
+
+
+
+<!-- OLD 24.0528 - 4 Follow the directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) to add AI components (a companion computer and extra software components).  -->
+
 
 ### PS: Then what?
 
