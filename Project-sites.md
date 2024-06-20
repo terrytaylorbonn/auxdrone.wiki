@@ -1,6 +1,6 @@
 ZiptieAI overview
 - Sites
-- Motivation (my motivation for creating this)
+- Motivation (for creating ZiptieAI). I lost my job.
 - Phases (3 phases of this project)
 
 
@@ -20,9 +20,9 @@ There are 4 main sites for the ZiptieAI project:
 
 <br>
 
-# Motivation (I lost my job)
+# Motivation (for creating ZiptieAI)
 
-My motivation to do this? I lost my job.
+Quite simple. I lost my job.
 
 
 ### 1 Original plan: AI focus (career change)
