@@ -49,12 +49,10 @@ I was in Ukraine in late 2023 and noticed all the drone activity. So I started d
 
 ### 3 Not so fast....
 
-
-but the drones have taken much longer than expected. 
-By the end of phase 2 I will have been unemployed for a full year. 
+But building/flying the drones have taken much longer than expected. And by the end of phase 2 (Sep 2024) I will have been unemployed for a full year. 
 
 
-1_total_sim author said he stopped for a while because he ran out of money. 
+The author of the "Intelligent drone simulation" 1_total_sim author said he stopped for a while because he ran out of money. 
 Drones were not a profession in the past, but a hobby.
 i am starting to see why... 
 it really difficult to produce anything unless you are deep into it, a real pro.
