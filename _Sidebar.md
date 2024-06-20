@@ -1,12 +1,12 @@
 **[Home](Home)** 
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
+- [Why ZiptieAI?](Why-ZiptieAI)
 - [Latest progress (blog)](Latest-progress)
 - [Project web sites](Project-sites)
 - **[Wiki organization (4 epics)](Wiki-organization)**
-- [Why ZiptieAI?](Why-ZiptieAI)
-<!--  - [Chinese brand components](Chinese-brand-components)  -->
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
+<!--  - [Chinese brand components](Chinese-brand-components)  -->
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
 
