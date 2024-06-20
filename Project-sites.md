@@ -16,7 +16,12 @@ There are 4 main sites for the ZiptieAI project:
 
 In late 2023 I started out with drones by doing the [Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) Youtube series tutorials, which I put at the start of this wiki. I thought after that I could just slap together some quadcopter that would carry my AI companion computer. I had no idea what I was getting into. 6 months later [Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) was near the end of this wiki.
 
-During the past 6 months I have probably reorganized this wiki a dozen times as I better understand how things work. The last major reorg was on 24.0529 (maybe I got it right this time). **But I still have a lot of work to do**. 
+During the past 6 months I have probably reorganized this wiki a dozen times as I better understand how things work. The last major reorg was on 24.0529 (maybe I got it right this time). **But I still have a lot of work to do**. I also have a lot of cleaning up to do with the docx files on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). Its hard enough to document this stuff when you are an expert already, but I was also learning the basics. So the docx's are at times more like lab notes.
+
+So its a long process to get things done.  
+
+
+
 
 
 The current dev process ("dev" means your personal development) follows closely the wiki structure
