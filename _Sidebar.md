@@ -1,7 +1,7 @@
 **[Home](Home)** 
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
-- [Why ZiptieAI)?](Why-ZiptieAI)
+- [Why ZiptieAI?](Why-ZiptieAI)
 - [Web sites](Project-sites)
 - [WIP (work in progress) phases](Dev-process-current)
 - **[Wiki organization (4 epics)](Wiki-organization)**
