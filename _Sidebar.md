@@ -5,7 +5,7 @@
   - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 -->
 
-- [Why ZiptieAI?](Why-ZiptieAI)
+- [Why (you need) ZiptieAI](Why-ZiptieAI)
 - [ZiptieAI overview (sites/history/phases)](Project-sites) <<<
 - [Wiki organization (4 epics)](Wiki-organization)
 - [Blog (build/test progress)](Latest-progress)
