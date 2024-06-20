@@ -6,9 +6,13 @@ ZiptieAI (a work-in-progress that I started 6 months ago) provides a lot of deta
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
 
-If you want to skip all this wiki "Home" intro stuff, and get started right now building your first drone, then go to **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)** for detailed step-by-step instructions to
+If you want to skip all this wiki "Home" intro stuff, and get started right now building your first drone, then go to **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**.
+
+<!--
+ for detailed step-by-step instructions to
 - Build/fly your first 2 drones (reference implmentations of a small FPV drone and a larger AI drone)
 - Add AI to the larger drone
+-->
 
 The following is a quick intro to ZiptieAI and this wiki: 
 
