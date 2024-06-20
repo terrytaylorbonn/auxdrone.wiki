@@ -1,6 +1,6 @@
 ZiptieAI overview
 - Sites
-- Motivation (for creating ZiptieAI). I lost my job.
+- Motivation (for creating ZiptieAI)
 - Phases (3 phases of this project)
 
 <br> 
