@@ -5,7 +5,7 @@
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 - [Sites (wiki, Gdrive, web)](Project-sites)
 - **[Wiki organization (4 epics)](Wiki-organization)**
-- [Build/test progress (blog)](Latest-progress)
+- [Blog (build/test progress)](Latest-progress)
 <!--  
 - [Wiki WIP (work in progress) phases](Dev-process-current)
 - [Chinese brand components](Chinese-brand-components)  
