@@ -19,8 +19,7 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have something like Amazon.com delivery).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1f070e1d-2a74-4bc6-9325-0546264abed6)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f3d8b5d-1102-406c-bd22-996c888ebc67)
 
 #### (Epic 1 / 3 weeks) To build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 
