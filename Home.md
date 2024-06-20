@@ -13,16 +13,27 @@ If you want to skip all the intro stuff, and get started right now building your
 The following is a quick intro to ZiptieAI and this wiki: 
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
+- [Why ZiptieAI?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-ZiptieAI)
+- [Why the name ZiptieAI?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-the-name-ZiptieAI)
+- [Sites (wiki, Gdrive, web)](https://github.com/terrytaylorbonn/auxdrone/wiki/Project-sites)
+- [Wiki organization (4 epics)](https://github.com/terrytaylorbonn/auxdrone/wiki/Wiki-organization)
+- [Blog (build/test progress)](https://github.com/terrytaylorbonn/auxdrone/wiki/Latest-progress)
+
+
+
+
+*I have rearranged the Git topics several times. So you may notice page headings that dont match the "TOC" on the right. I'll fix this later (page name changes are problematic).*
+
+
+<!-- 
+
 - [Latest progress](Latest-progress) (this is basically my personal blog)
 - [Project sites](Project-sites)
 - **[Wiki organization](Wiki-organization)** 
 - [Why ZiptieAI?](Why-ZiptieAI)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 
-*I have rearranged the Git topics several times. So you may notice page headings that dont match the "TOC" on the right. I'll fix this later (page name changes are problematic).*
 
-
-<!-- 
 *One of the main goals ZiptieAI is to avoid [the rabbit holes of getting started with drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0). Note that the linked youtube is fun to watch, and provides a lot of great general advice. But it provides no detailed documentation, no specific path to take (typical of youtube videos), and the last 2/3 is about racing. When you really start to build/fly, you don't need entertaining videos (especially about racing), but rather dry straight-to-the-point step-by-step guidance that enables you to get into the air ASAP. That is truly exciting. That is ZiptieAI (WIP).*  -->
 
 <!-- (note the link to [Radiomaster TX16S Beginner's How To Series](https://www.youtube.com/playlist?list=PL1fGEpsCNIpYLt6lJq8HiRf6XE5-t0mST)) -->
