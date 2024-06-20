@@ -28,6 +28,9 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) i put the copter into loiter (hold) mode and then walked around in front of the camera... the nano ai recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me :)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7b99ded-85f6-46a9-a306-13c13c97ce1c)
+
+
 <br>
 
 ## 24.0619 !!! first successful AI object recognition (person) / CC forces land / kitchen test !!!
