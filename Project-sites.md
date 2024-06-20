@@ -45,18 +45,22 @@ By the end of phase 2 I will have been unemployed for a full year.
 Drones were not a profession in the past, but a hobby.
 i am starting to see why... 
 it really difficult to produce anything unless you are deep into it, a real pro.
-but my hope i could still find a place in a compnay.
-
-
-
-
-
-### Current activities: Drone 80%, AI 20% focus
-
 AI is much more complex, but the AI APIs are well done.
 by contrast much of the drone tech is 
 - open source
 - Chinese components
+
+activities past half year were Drone 80%, AI 20% focus
+
+
+but my hope i could still find a place in a compnay.
+- maybe one way is to focus on the documentation (get a tech writer job)
+- another to get prodcut manager/owner job (by showing what I have done with ziptieai)
+
+
+### 3 project phases (at the end of phase 1, begin phase 2 24.0620
+
+
 
 to get all this (wiki, gdrive docs, and www sites) done, there are 3 phases and i am near the end of phase 1 (24.0620).
 
