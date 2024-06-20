@@ -29,32 +29,13 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 The rest of the wiki is organized into 4 "epics":
 
 - **[Epic 1: Ziptied FPVs](Wiki-organization#epic-1-ziptied-fpvs)**. Build/fly a basic FPV drone (the best platform to learn the basics). These are cheaper, simpler drones that are not used as AI platforms. *You could compare an FPV to a Linux computer.*
-
-- 1 To build an FPV drone (one of the following):
-  - [1a: SBeeF405/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Basic-platform-build) 
-  - [1b: SBeeF405/BF](https://github.com/terrytaylorbonn/auxdrone/wiki/4a-2-Platform-1b-SBeeF405-Betaflight)<br>
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d2f9194-a097-45ab-b1cd-3026eaba1cb3)
-- 2 To build a Pixhawk drone with AI ([2c: Pix6c/PX4 + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-
-
-
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d2f9194-a097-45ab-b1cd-3026eaba1cb3)
 - **[Epic 2: Ziptied Pixhawks](Wiki-organization#epic-2-ziptied-pixhawks)**. Build/fly a Pixhawk drone (that will be used for AI). *You could compare a Pixhawk to a **(open source)** Windows computer.*
-
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c80e5f6a-445b-4101-a909-bcf4195521b2) 
-
 - **[Epic 3: Pixhawk AI](Wiki-organization#epic-3-pixhawk-ai)**. Add AI to the Pixhawk drone.
-
-- 2 To build a Pixhawk drone with AI ([2c: Pix6c/PX4 + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Platform-3-Pixhawk6c-PX4-with-AI))<br> 
- ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
-
-
-
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
 - **[Epic 4: Advanced platforms, total sim](Wiki-organization#epic-4-advanced-platforms-total-sim)**. Build/fly drones for real-world mission platforms and run total simulations.
-
-
-
-
-- 3 To build [mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6b-Mission-platforms) based on FPV or Pixhawk+AI<br>
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1785b61-5ca9-4f12-9467-82912d24c284)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1785b61-5ca9-4f12-9467-82912d24c284)
 
 
 
