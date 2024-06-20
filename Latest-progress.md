@@ -36,11 +36,11 @@ In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUG
 My first test flight AI object recog with this Pixhawk PX4 copter, and it worked. I am having great luck with this copter. 
 
 Note: I did not use a laptop. I just brought the copter to the field, powered on and tested. This was the process:
+1. Stand behind the camera.
 1. Open camera lid. 
 1. Turn on TX-12 RC.
 1. COnnect Pixhawk 6c FC to 4s battery.
 1. Connect Nano to its phone charger battery. 
-1. Stand behind the camera.
 1. Use RC to take off in stabilize.
 1. Flick switch to go into loiter mode.
 1. (where video starts) Walk in front of camera (which was pointing down slightly).
