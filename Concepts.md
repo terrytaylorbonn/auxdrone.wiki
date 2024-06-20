@@ -1,3 +1,5 @@
+
+0620: add maybe "initial dev process"
 This section describes the core ZiptieAI concepts
 - [Platform build goals](Mission-platforms)
 - [The "Ziptie" part](The-Ziptie-part)
