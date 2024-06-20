@@ -81,9 +81,9 @@ but my hope i could still find a place in a compnay.
 <br> 
 
 
-# The 3 Phases of the ZiptieAI project development
+# Phases (3)
 
-to get all this (wiki, gdrive docs, and www sites) done, there are 3 phases and i am near the end of phase 1 (24.0620).
+The ZiptieAI project (build/test, wiki, gdrive docs, and www sites) has 3 phases. I am near the end of phase 1 (24.0620).
 
 
 #### Phase 1 basic build/fly/document for core platforms 2023.11-2024.06
