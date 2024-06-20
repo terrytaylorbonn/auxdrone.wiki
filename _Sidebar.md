@@ -20,7 +20,7 @@
   - [Platform 2: Pixhawk (part 4b)](Platform-2-Pixhawk) 
   - [Platform 3: Pixhawk + AI (part 5)](Platform-3-Pixhawk-AI) -->
 
-**[Concepts](Concepts)** 24.0529
+**[Drone/AI Concepts](Concepts)** 24.0620
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
 
