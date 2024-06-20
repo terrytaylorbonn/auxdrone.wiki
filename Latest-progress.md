@@ -27,6 +27,8 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0619 evening !!! first successful AI object recognition (person) / CC forces land / OUTDOOR test !!!
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7b99ded-85f6-46a9-a306-13c13c97ce1c)
+
 In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) i put the copter into loiter (hold) mode and then walked around in front of the camera... the nano ai recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me :)
 
 My first test flight AI object recog with this Pixhawk PX4 copter, and it worked. I am having great luck with this copter. 
@@ -44,7 +46,7 @@ Note: I did not use a laptop. I just brought the copter to the field, powered on
 
 Next test will be with mission flight. But tonight I preferred to fly the copter in a slightly different location, so flying the saved in eeprom mission was not possible (dont need a mission to verify the functinality anyway).
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7b99ded-85f6-46a9-a306-13c13c97ce1c)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b47871e5-da5f-443e-90fd-3176aa1f09cf)
 
 
 <br>
