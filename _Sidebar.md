@@ -21,10 +21,10 @@
   - [Platform 3: Pixhawk + AI (part 5)](Platform-3-Pixhawk-AI) -->
 
 **[Drone/AI Concepts](Concepts)** 24.0620
-- [The "Ziptie" part](The-Ziptie-part)
-- [The "AI" part](The-AI-part)
 
 <!--
+- [The "Ziptie" part](The-Ziptie-part)
+- [The "AI" part](The-AI-part)
 - [Platform build goals](Mission-platforms)
 -->
 
