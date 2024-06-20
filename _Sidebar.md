@@ -1,8 +1,11 @@
 **[Home](Home)** 
 
-<!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
-- [Why ZiptieAI?](Why-ZiptieAI)
+<!-- 
+  - [The ZiptieAI project](The-ZiptieAI-project) 
   - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
+-->
+
+- [Why ZiptieAI?](Why-ZiptieAI)
 - [ZiptieAI sites (wiki, Gdrive, web)](Project-sites)
 - [Wiki organization (4 epics)](Wiki-organization)
   - [Initial dev process (24.01)](Development-process)
