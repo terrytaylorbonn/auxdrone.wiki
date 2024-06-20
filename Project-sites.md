@@ -1,3 +1,5 @@
+# Sites
+
 There are 4 main sites for the ZiptieAI project:
 
 - **[This wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)**.  The most up-to-date info.
@@ -12,7 +14,7 @@ There are 4 main sites for the ZiptieAI project:
 
 ---------------
 
-## Project history, phases
+# Project history, phases
 
 ### 1 Original plan: AI focus (career change)
 
@@ -55,7 +57,7 @@ but my hope i could still find a place in a compnay.
 - another to get prodcut manager/owner job (by showing what I have done with ziptieai)
 
 
-### The 3 ZiptieAI project phases (currently at the end of phase 1, begin phase 2 24.0620)
+# The 3 ZiptieAI project phases (currently at the end of phase 1, begin phase 2 24.0620)
 
 to get all this (wiki, gdrive docs, and www sites) done, there are 3 phases and i am near the end of phase 1 (24.0620).
 
@@ -74,7 +76,6 @@ The result: this wiki was a mess. has been WIP for half a year. I would find any
 - update concepts (concepts can only be really finished only after you have the hands on experience)
 
 - also clean up references (concepts, tech refs, etc.)
-
 
 
 #### Phase 3 basic build/fly/document for core platforms 2023.11-2024.06
