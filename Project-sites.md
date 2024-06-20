@@ -18,6 +18,12 @@ There are 4 main sites for the ZiptieAI project:
 
 I started out focusing on AI (and drone simulation). I assumed the drone building would be the easy part. (wrong)
 
+### Current activities: Drone 80%, AI 20% focus
+
+AI is much more complex, but the AI APIs are well done.
+by contrast much of the drone tech is 
+- open source
+- Chinese components
 
 to get all this (wiki, gdrive docs, and www sites) done, there are 3 phases and i am near the end of phase 1 (24.0620).
 
