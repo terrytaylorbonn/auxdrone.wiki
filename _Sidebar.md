@@ -1,7 +1,7 @@
 **[Home](Home)** 
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
-- [Why ZiptieAI?](Why-ZiptieAI)
+- [Why ZiptieAI (ZAI)?](Why-ZiptieAI)
 - [ZAI web sites](Project-sites)
 - [ZAI phases (current dev process (24.06))](Dev-process-current)
 - **[Wiki organization (4 epics)](Wiki-organization)**
