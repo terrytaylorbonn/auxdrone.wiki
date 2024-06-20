@@ -3,7 +3,7 @@
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Why ZiptieAI?](Why-ZiptieAI)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
-- [Sites (wiki, Gdrive, web sites)](Project-sites)
+- [Sites (wiki, Gdrive, web)](Project-sites)
 - **[Wiki organization (4 epics)](Wiki-organization)**
 - [Build/test progress (blog)](Latest-progress)
 <!--  
