@@ -16,7 +16,40 @@ There are 4 main sites for the ZiptieAI project:
 
 ### Original plan: AI focus
 
-I started out focusing on AI (and drone simulation). I assumed the drone building would be the easy part. (wrong)
+I started out focusing on AI. 
+
+I lsot a great job because of Biden covid rules. Then several great projects with really stranbge direct management. 
+I have nothing to show the past few years of employment, because none of it was managed by me.
+so i studied AI, though interesting.
+Hopiing i can use this to get a job.
+
+#### GET A JOB in AI drones
+
+
+I am just like the bloggers, youtubers... I am doing this site for mys own profit. 
+But not directly money, but personal accomplishment and a job.
+
+
+I was in Ukraine and noticed all the drone activity. 
+so drone simulation.
+I assumed the drone building would be the easy part. (wrong)
+then i could just drop AI components on the drone. 
+and with all the AI drone revolution, maybe get a job.
+
+
+but the drones have taken much longer than expected. 
+By the end of phase 2 I will have been unemployed for a full year. 
+
+
+1_total_sim author said he stopped for a while because he ran out of money. 
+Drones were not a profession in the past, but a hobby.
+i am starting to see why... 
+it really difficult to produce anything unless you are deep into it, a real pro.
+but my hope i could still find a place in a compnay.
+
+
+
+
 
 ### Current activities: Drone 80%, AI 20% focus
 
@@ -42,23 +75,7 @@ The result: this wiki was a mess. has been WIP for half a year. I would find any
 
 - also clean up references (concepts, tech refs, etc.)
 
-#### GET A JOB
 
-By the end of phase 2 I will have been unemployed for a full year. 
-
-
-1_total_sim author said he stopped for a while because he ran out of money. 
-Drones were not a profession in the past, but a hobby.
-i am hoping i coudl turn it into a profession.
-
-
-I am just like the bloggers, youtubers... I am doing this site for mys own profit. 
-But not directly money, but personal accomplishment and a job.
-
-I lsot a great job because of Biden covid rules. Then several great projects with really stranbge direct management. 
-I have nothing to show the past few years of employment, because none of it was managed by me.
-so this project.
-Hopiing i can use this to get a job.
 
 #### Phase 3 basic build/fly/document for core platforms 2023.11-2024.06
 
