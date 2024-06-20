@@ -20,7 +20,7 @@ There are 4 main sites for the ZiptieAI project:
 
 <br>
 
-# Project history, phases
+# History
 
 ### 1 Original plan: AI focus (career change)
 
@@ -65,7 +65,7 @@ but my hope i could still find a place in a compnay.
 <br>
 
 
-# The 3 ZiptieAI project phases (currently at the end of phase 1, begin phase 2 24.0620)
+# Phases (3) 
 
 to get all this (wiki, gdrive docs, and www sites) done, there are 3 phases and i am near the end of phase 1 (24.0620).
 
