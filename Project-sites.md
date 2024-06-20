@@ -51,7 +51,7 @@ and with all the AI drone revolution, maybe get a job.
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/88673061-7217-4c55-8f94-13de23110606)
 
 
-### Not so fast....
+### 3 Not so fast....
 
 
 but the drones have taken much longer than expected. 
@@ -78,7 +78,7 @@ but my hope i could still find a place in a compnay.
 <br>
 
 
-# Phases (3) 
+# The 3 Phases of the ZiptieAI project development
 
 to get all this (wiki, gdrive docs, and www sites) done, there are 3 phases and i am near the end of phase 1 (24.0620).
 
@@ -99,7 +99,7 @@ The result: this wiki was a mess. has been WIP for half a year. I would find any
 - also clean up references (concepts, tech refs, etc.)
 
 
-#### Phase 3 basic build/fly/document for core platforms 2023.11-2024.06
+#### Phase 3 basic build/fly/document for core platforms (long term starting late 2024)
 
 do missing parts.
 
@@ -108,12 +108,6 @@ do missing parts.
 - ROS
 - focus on AI (learn AI algo's, video)
 - FC APIs (mavlink, mavsdk, python, c, c++, etc)
-
-
-
-
-
-
 
 
 ---------------
