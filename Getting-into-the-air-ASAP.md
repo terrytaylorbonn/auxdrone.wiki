@@ -33,8 +33,8 @@ You need space. Clean space. If you lose one little component, you might not be 
 
 #### Question: Why not put AI on the FPV?  (put this also in the wiki organization page)
 
-- too small for CC.
-- does not have mavlink, etc (explain in more detail).
+- FPV is too small for the extra required AI components (companion computer (jetson nano), battery for the nano, and camera; see screenshot at the bottom of this page).
+- FPV firware does not have the required APIs (softwate such as mavlink, mavsdk, etc) required for an AI copter.
 
 
 
