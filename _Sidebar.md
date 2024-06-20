@@ -6,7 +6,7 @@
 -->
 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
-- [ZiptieAI overview (sites/history/phases)](Project-sites) <<<
+- [ZiptieAI overview (sites/motivation/phases)](Project-sites)
 - [Wiki organization (4 epics)](Wiki-organization)
 - [Blog (build/test progress)](Latest-progress)
 <!--  
