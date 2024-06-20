@@ -12,6 +12,30 @@ There are 4 main sites for the ZiptieAI project:
 
 ---------------
 
+## Project history, phases
+
+### Original plan: AI focus
+
+I started out focusing on AI (and drone simulation). I assumed the drone building would be the easy part. (wrong)
+but missing so many details to build the drones. The youtubes, websites looked great, until you actually tried to do something.
+what was originally the first part of the wiki (what I worked on in late 2023) is now epic 3 content.
+
+The result: this wiki was a mess. has been WIP for half a year. 
+there are 3 phases and i am near the end of phase 1 (24.0620).
+
+
+
+
+
+
+
+
+
+
+
+
+---------------
+
 ## Wiki / docx (Gdrive) development phases
 
 In late 2023 I started out with drones by doing the [Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) Youtube series tutorials, which I put at the start of this wiki. I thought after that I could just slap together some quadcopter that would carry my AI companion computer. I had no idea what I was getting into. 6 months later [Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation) was near the end of this wiki.
