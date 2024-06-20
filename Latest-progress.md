@@ -8,17 +8,6 @@
 
 In late 2023, I started with drones by doing [total simulation](Part-1-Total-simulation) (it was winter). The key part of that youtube tutorial was the [object recognition mission](1.3a-Sim-AP-AI-yolo-obj-recog), in which the sim copter recognized a person and landed to give the person assistance. 
 
-Note: I did not use a laptop. I just brought the copter to the field, powered on and tested. This was the process:
-1. Open camera lid. 
-1. Turn on TX-12 RC.
-1. COnnect Pixhawk 6c FC to 4s battery.
-1. Connect Nano to its phone charger battery. 
-1. Stand behind the camera.
-1. Use RC to take off in stabilize.
-1. Flick switch to go into loiter mode.
-1. (where video starts) Walk in front of camera (which was pointing down slightly).
-1. (THe Nano sends command to copter to go into land mode). 
-
 
 
 
@@ -43,6 +32,18 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) i put the copter into loiter (hold) mode and then walked around in front of the camera... the nano ai recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me :)
 
 My first test flight AI object recog with this Pixhawk PX4 copter, and it worked. I am having great luck with this copter. 
+
+Note: I did not use a laptop. I just brought the copter to the field, powered on and tested. This was the process:
+1. Open camera lid. 
+1. Turn on TX-12 RC.
+1. COnnect Pixhawk 6c FC to 4s battery.
+1. Connect Nano to its phone charger battery. 
+1. Stand behind the camera.
+1. Use RC to take off in stabilize.
+1. Flick switch to go into loiter mode.
+1. (where video starts) Walk in front of camera (which was pointing down slightly).
+1. (THe Nano sends command to copter to go into land mode). 
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7b99ded-85f6-46a9-a306-13c13c97ce1c)
 
