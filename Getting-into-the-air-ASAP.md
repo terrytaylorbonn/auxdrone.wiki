@@ -25,7 +25,7 @@ If you have something like Amazon prime, then you can get most stuff you need in
 
 #### 3 Work area 
 
-You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have something like Amazon.com delivery). **Most parts are delivery with no extra screws or jumpers. **
+You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have something like Amazon.com delivery). **Most major parts are delivered with not a single extra screw, bolt, nut, or jumper.**
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f3d8b5d-1102-406c-bd22-996c888ebc67)
 
