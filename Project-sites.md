@@ -110,7 +110,7 @@ do missing parts.
 - FC APIs (mavlink, mavsdk, python, c, c++, etc)
 
 
----------------
+<!--
 
 ## Wiki / docx (Gdrive) development phases
 
@@ -152,4 +152,5 @@ After finishing the above, then comes the really the really interesting stuff:
 - 6 Explore advanced topics.<br>
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3a0c6f47-c823-4525-84b8-3cf4cb41ea98)
 
+-->
 
