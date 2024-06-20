@@ -3,6 +3,7 @@
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves".*
 
 This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
+- The goal (AI on a ziptie'd quadcopter)
 - [Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
 - [The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
 - [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
@@ -10,7 +11,7 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 - [Summary](Why-ZiptieAI#summary)
 
 
-## The name says it all
+## The goal (AI on a ziptie'd quadcopter)
 
   - **Zip tie**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission. <br><br> *A zip tie drone on the cover of [The Economist](https://www.economist.com/leaders/2024/02/08/killer-drones-pioneered-in-ukraine-are-the-weapons-of-the-future)*.<br><br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cc9e76ef-51dc-4329-9b4a-17bc3940b1b3) <br><br>
