@@ -5,6 +5,7 @@
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 - [Sites (wiki, Gdrive, web)](Project-sites)
 - **[Wiki organization (4 epics)](Wiki-organization)**
+  - [Initial dev process (24.01)](Development-process)
 - [Blog (build/test progress)](Latest-progress)
 <!--  
 - [Wiki WIP (work in progress) phases](Dev-process-current)
@@ -22,7 +23,6 @@
 **[Concepts](Concepts)** 24.0529
 - [The "Ziptie" part](The-Ziptie-part)
 - [The "AI" part](The-AI-part)
-- [Initial dev process (24.01)](Development-process)
 
 <!--
 - [Platform build goals](Mission-platforms)
