@@ -4,8 +4,8 @@
 - [Why ZiptieAI?](Why-ZiptieAI)
 - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 - [Web sites](Project-sites)
-- [WIP (work in progress) phases](Dev-process-current)
 - **[Wiki organization (4 epics)](Wiki-organization)**
+- [Wiki WIP (work in progress) phases](Dev-process-current)
 - [Latest progress (blog)](Latest-progress)
 <!--  - [Chinese brand components](Chinese-brand-components)  -->
 
