@@ -29,7 +29,7 @@
 -->
 
 
-**(0) [Reference](Part-7-Reference)**
+**[Reference](Part-7-Reference)**
 - [Shopping list](Shopping-list) 
 - [Tech overviews](7a-Tech-notes)
 - [Config files](Part-7-Config-files)
