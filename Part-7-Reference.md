@@ -1,5 +1,6 @@
 References for the 3 platform builds
 
+  - [Drone/AI Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts) 24.0620
   - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list). Describes what I bought (WIP).<br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/05252207-d41f-42a2-84d4-bbbc170e1a91)
   - [7a Tech notes](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Eventually about 10 tech overview docs that describe the core 10 subsystems that you need to setup to get a full-featured working drone (I will write these docs becuause I have never found docs with a good understandable overview).<br>
