@@ -29,21 +29,15 @@ Quite simple. I lost my job.
 
 ### 1 Original plan: AI focus (career change)
 
-I started out focusing on AI. 
+I started out in October 2023 focusing on AI. 
 
-I lsot a great job because of Biden covid rules. Then several great projects with really stranbge direct management. 
-I have nothing to show the past few years of employment, because none of it was managed by me.
-so i studied AI, though interesting.
-Hoping i can use this to get a job.
+I lost a great job because of DoD experimental mRNA jab rules. I then worked for 2 great companies that hired a new manager to micromanage what I was doing into mediocrity. I had nothing to show for the past few years of employment, because I would not claim the result as my work. 
 
-### 2 GET A JOB in AI drones (AI on a ziptie'd quadcopter)
+So I started exploring. After a month I ended up exploring AI. I was impressed with some of the API's that made it possible to "easily" use some very complex algorithms (that worked). 
 
+### 2 AI drones (AI on a ziptie'd quadcopter)
 
-I was in Ukraine and noticed all the drone activity. 
-so drone simulation.
-I assumed the drone building would be the easy part. (wrong)
-then i could just drop AI components on the drone. 
-and with all the AI drone revolution, maybe get a job.
+I was in Ukraine in late 2023 and noticed all the drone activity. So I started drone simulation. I assumed the drone building would be the easy part (wrong). Then I could just drop AI components on a drone. And with all the AI drone revolution maybe get a job.
 
 
 
