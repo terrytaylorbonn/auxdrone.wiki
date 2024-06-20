@@ -5,14 +5,9 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 
 (sometimes installing unsigned SW; powerful Win11/Ubuntu)
 
-#### Pre-build/fly studies
+#### Work tools 
 
-- 0a Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone.
-- 0b (0) Glance overview the [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
-  - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list). You will need Amazon (I hate having to support Amazon myself).
-  - [Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Explanation (practical, detailed) of the tech details behind copter aspects.
-  - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
-
+Solder gun, hex screwdrivers, shrink wrap, etc. If you are a newbie, you will need lots of little tools.
 
 
 #### Work area 
@@ -20,6 +15,18 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have something like Amazon.com delivery).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f3d8b5d-1102-406c-bd22-996c888ebc67)
+
+
+#### Simulator training 
+
+- 0a Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone.
+
+<!-- 
+- 0b (0) Glance overview the [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
+  - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list). You will need Amazon (I hate having to support Amazon myself).
+  - [Tech overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/7a-Tech-notes). Explanation (practical, detailed) of the tech details behind copter aspects.
+  - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
+-->
 
 #### (Epic 1 / 3 weeks) To build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 
