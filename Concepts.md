@@ -112,11 +112,12 @@ An autonomous AI drone can
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d6fcb077-6611-425b-b2aa-c0e9e0672ef2)
 
 
-# Initial dev process (wrong , but conceptually interesting)
+# Dev process (for pros)
 
 This page shows how I originally (24 Jan) planned to do things. Based on what I read, I thought that building flying drones was the easy part. So I focused first on simulation and AI (major efforts). 
 
--------------------------------------------------
+This is for pros, not beginners. But I think a beginner can get some benefit from these concepts.
+
 
 This project defines 6 development stages:
 
