@@ -1,3 +1,9 @@
+ZiptieAI overview
+- Sites
+- History
+- Phases
+
+
 # Sites
 
 There are 4 main sites for the ZiptieAI project:
