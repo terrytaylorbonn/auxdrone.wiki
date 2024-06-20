@@ -2,9 +2,9 @@
 
 <!-- - [The ZiptieAI project](The-ZiptieAI-project) -->
 - [Why ZiptieAI?](Why-ZiptieAI)
-- [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
+  - [Why the name ZiptieAI?](Why-the-name-ZiptieAI)
 - [ZiptieAI sites (wiki, Gdrive, web)](Project-sites)
-- **[Wiki organization (4 epics)](Wiki-organization)**
+- [Wiki organization (4 epics)](Wiki-organization)
   - [Initial dev process (24.01)](Development-process)
 - [Blog (build/test progress)](Latest-progress)
 <!--  
