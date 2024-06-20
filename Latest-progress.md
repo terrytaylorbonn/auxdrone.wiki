@@ -44,6 +44,7 @@ Note: I did not use a laptop. I just brought the copter to the field, powered on
 1. (where video starts) Walk in front of camera (which was pointing down slightly).
 1. (THe Nano sends command to copter to go into land mode). 
 
+Next test will be with mission flight. But tonight I preferred to fly the copter in a slightly different location, so flying the saved in eeprom mission was not possible (dont need a mission to verify the functinality anyway).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7b99ded-85f6-46a9-a306-13c13c97ce1c)
 
