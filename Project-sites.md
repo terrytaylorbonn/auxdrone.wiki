@@ -18,7 +18,7 @@ There are 4 main sites for the ZiptieAI project:
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/05190550-6572-468f-96de-1b2ad15de92e)  
 -->
 
-<br>
+
 
 # Motivation (for creating ZiptieAI)
 
@@ -75,7 +75,7 @@ but my hope i could still find a place in a compnay.
 - maybe one way is to focus on the documentation (get a tech writer job)
 - another to get prodcut manager/owner job (by showing what I have done with ziptieai)
 
-<br>
+
 
 
 # The 3 Phases of the ZiptieAI project development
