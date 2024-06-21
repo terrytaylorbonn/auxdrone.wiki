@@ -80,13 +80,20 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b829181a-67f0-4f6d-837f-78b5808539fa)
 
-#### Phase 2: Clean up the docs (especially wiki/gdrive_docx's) 2023.06-2024.09
+#### Phase 2: Clean up the docs 023.06-2024.09
 
+- Clean up the step-by-step directions in the Gdrive docx's (take what are sometimes basically messy lab notes and distill into clean docx's)
 - Update concepts (you have to have hands-on experience to write the concepts)
 - Clean up references (concepts, tech refs, etc)
 
 
-#### Phase 3: Basic build/fly/document for core platforms (long term starting late 2024)
+
+#### Phase 3: Ardupilot 
+#### Phase 4: ROS + AI + SITL/HITL   
+#### Phase 5: Firmware / (Pixhawk) APIs
+#### Phase 6: Mission platforms / special projects
+
+Basic build/fly/document for core platforms (long term starting late 2024)
 
 Do all the missing parts.
 
