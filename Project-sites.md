@@ -57,9 +57,7 @@ The author of the excellent "Intelligent drone simulation" video series ([Total 
 
 The reason for that is probably because most professional applications of drones require a lot of re-development of many of the open source components. There was a period during the early stages of Ukraine war where there was a big market for "ziptied" drones, but that period will soon be over. The Ukrainians have formed private companies that are doing what western companies did ~5 years ago, namely switching to more customized development. 
 
-Which leaves me where? 
-
-Its my hope that with the help of what I have learned and the ZiptieAI sites I could land a job (preferably with drones) as a 
+Which leaves me where? Its my hope that with the help of what I have learned and the ZiptieAI sites I could land a job (preferably with drones) as a 
 - Tech writer
 - Product manager/owner
 
