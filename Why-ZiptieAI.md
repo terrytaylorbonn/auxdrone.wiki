@@ -15,7 +15,7 @@ This wiki page explains why you need ZiptieAI (basically for the same reason I h
 
 
 
-## Why its so difficult to get started in the quadcopter world
+## 1 Why its so difficult to get started in the quadcopter world
 
 - Open-source software (developers are volunteers who dont like to write documentation).
 - Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
@@ -58,23 +58,16 @@ In May 2024, I watched what was for me a very inspiring drone video: [Understand
 
 
 
-## 4 I am still not sure of what the EdgeTx components are
+## 4 Example: An expert's oversimplified "definitive guide" for RC/receiver config
 
-I have never seen a clear explanation of the EdgeTx components are. Never. 
-
-From Edgetx.org: "EdgeTX is an open-source firmware for remote control transmitters used in hobbyist RC (radio-controlled) flying and other activities. It is highly customizable, allowing users to configure their transmitters and adjust settings to suit their individual preferences and specific needs."
-
-The Google "What is EdgeTX" AI generated overview is the the best explanation I have found: "EdgeTX is open-source firmware for remote control (RC) transmitters used in hobbyist activities like flying. It's a customizable platform that supports many RC protocols and is compatible with a variety of transmitters from different manufacturers."
-
-## 5 Example: An expert's oversimplified "definitive guide" for RC/receiver config
-
-[ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s).
-This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
+[ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
 - No overview of what we need to do.
 - No system diagrams.
 
+<!-- 
 He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video. They just wanted something that showed how to do the basics (those lazy viewers just want to see how to get things working). He then talks about all the basics he wont cover in this video. :)
+-->
 
 
 
@@ -83,8 +76,7 @@ He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.you
 
 
 
-
-## Mainland Chinese components
+## 5 Mainland Chinese components
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
@@ -94,24 +86,23 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
   - F405 ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long. 
   - T-800 VTX was junk. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800).  
 
-
-
-
-## 5 A big help: Amazon.com reviews and return notices
+## 6 A big help: Amazon.com reviews and return notices
 
 Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon.
 
-*Note: When I mentioned the SBee quality problems in some forum (Ardupilot I think), the "experts" mocked me for saying the the SBee FC was low quality. Until I posted the Amazon warning. They probably knew about the problems already, but did not want to admit it.*
+*Note: When I mentioned the SBee quality problems in some forum (Ardupilot I think), the "experts" mocked me for saying the the SBee FC was low quality. Until I posted the Amazon warning.*
 
 
-## Summary
+## 7 Summary
 
+<!--
 - There is nobody running the shop. Its a lot of Chinese components and open-source software with little real documentation (especially for beginners). 
 - The Youtubers are probably your best source of info. But their presentations are often out of date, unorganized, and incomplete.
 - **Wiki + docx's is the best doc format**. A drone is a very complex flying machine. All config details matter. Wiki + docx's can
   - Provide an global, organized big-picture view of the drone world. The blogger videos by comparison are at most organized into a bunch of playlists. There is no structured organization of their content.
   - Guide you step-by-step through complex startups.
   - Be maintained and updated easily (not possible with Youtube videos).
+-->
 
 *If you want to succeed in drones, I highly recommend the following:*
 - Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
