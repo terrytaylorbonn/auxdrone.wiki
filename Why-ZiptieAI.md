@@ -94,7 +94,7 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
 
 Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon.
 
-*Note: When I mentioned the SBee quality problems in some forum (Ardupilot I think), the "experts" mocked me for saying the the SBee FC was low quality. Until I posted the Amazon warning.*
+*Note: When I mentioned the SBee quality problems in some forum (Ardupilot I think), the experts laughed at me for saying the the SBee FC was low quality (until I posted the Amazon warning).*
 
 
 ## 4 Summary
