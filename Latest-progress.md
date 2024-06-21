@@ -613,11 +613,23 @@ with a unique definition of AI for the the ZiptieAI project.
 
 ## 24.0621 mission test new
 
+mission start 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2866607f-bd1b-4aac-abc7-1221f4c4207d)
+
+takeoff
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6afa33bb-8082-43d3-bde3-a16f4a528f77)
+
+waypoint (3)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4ebe15ad-00a1-4501-92d5-7b9dd84be454)
 
+waypoint (5)
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69abcf3b-aefb-4ab3-b7c2-de13efa9f75c)
+
+land
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2cd61d84-96f4-4df6-a1bd-84da0f6bc7df)
 
