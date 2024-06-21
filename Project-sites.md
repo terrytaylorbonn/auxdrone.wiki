@@ -95,9 +95,7 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 #### Phase 4 (epic 3): ROS + AI + SITL/HITL 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d5141346-7bc3-4156-93c4-536ba5156546)
-
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4143d67a-7d95-496d-b79b-ff43d72e074a)
 
   
 #### Phase 5: Firmware / (Pixhawk) APIs
