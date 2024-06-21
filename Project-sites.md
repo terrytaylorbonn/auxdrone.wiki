@@ -3,7 +3,7 @@
 ZiptieAI overview
 - Sites
 - Motivation (for creating ZiptieAI)
-- Phases (3 phases of this project)
+- Phases (~6 phases of this project)
 
 <br> 
 
@@ -65,7 +65,9 @@ Which leaves me where? Its my hope that (with ZiptieAI as a personal project tha
 <br> 
 
 
-# Phases (3)
+# Phases (~6)
+
+(just a rough plan; the future phases will undoubtedly differ from this plan)
 
 I have reorganized the wiki probably once a month for the first half of 2024. I would find something in the internet I could get to work, document my steps, and as a result I understood one more piece of the puzzle that was the big picture concepts. And how to organize this wiki. It was a long process.
 
