@@ -57,7 +57,7 @@ AI on a quadcopter typically runs on the
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/99561035-1089-49f8-804a-e73ed75e2069)
 -->
 
-What is (small cheap drone) AI? **
+What is (small cheap drone) AI?
 - Performed by FC:
   - 1 Fly by wire (similar to modern jets).
   - 2 Mission automation 
@@ -66,7 +66,6 @@ What is (small cheap drone) AI? **
   - 4 Pilot assistance (similar to driver assistance in modern cars).
   - 5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
 
-** In reality, all of the above (including object recog and AI in general) have nothing to do with real intelligence. I use the blanket term "AI" for the sake of simplicity.
 
 #### 1 Fly by wire (FC)
 
