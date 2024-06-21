@@ -51,7 +51,7 @@ The following diagram summarizes the complete config required (see the docx for 
 
 
 
-## 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
+## 3 An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
@@ -63,13 +63,13 @@ He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.you
 -->
 
 
-## 4 Finally: One honest expert that admits he almost gave up on OpenTX
+## 4 One honest expert that admits he almost gave up on OpenTX
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
 
 
-## 5 Example: Mainland Chinese components
+## 5 An example of mainland Chinese component quality
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
@@ -77,9 +77,9 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
 - Bad components that you hear nothing bad about. SpeedyBee products are all the rage lately. Good advertising, cheap prices. Their F405 FC/ESC combination is kind of a standard. But I had some real problems with the SBee components:
   - F405 FC connectors were crap. I had to cut up the plastic on one to get the connection to work. 1+ days of effort. I wasted another day before I could even find the source of the problem. I almost bought a different FC.
   - F405 ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long. 
-  - T-800 VTX was junk. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800).  
+  - T-800 VTX was junk. It literally fell into 2 pieces when I took it out of the packaging (the same happened to some expert in a vidoe; he said it was no big deal). My T-800 stopped working after a few flights. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800).  
 
-## 6 A big help: Amazon.com reviews and return notices
+## 6 Amazon.com reviews and return notices are a huge help
 
 Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon.
 
@@ -90,10 +90,9 @@ Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/
 
 
 *If you want to succeed in drones, I highly recommend the following:*
-- Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
-- Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later.
-- Expect to spend a lot more time than you expected. Learn how to use forums and web search sites. Become a patreon subscriber of a few experts (that will help to get some answers). Never give up. 
-- Join a local drone club, remotely if physically is not possible.
+- Expect to spend a lot more time than you expected. Learn how to use forums and web search sites. Become a patreon subscriber of a few experts (that will help to get some answers). Join a local drone club, remotely if physically is not possible.
+- Look for specific instructions for specific harware. Buy hardware to fit the instructions. **ZiptieAI provides such info (WIP).**
+- Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later. **You can use ZiptieAI docx's as a template.**
 - Have the **Ziptie mentality. If something doesnt work, then ziptie in something that does.** I spent several weeks trying to get Ardupilot running on both the FPV (small) and Pixhawk (large) drones (I got everything installed, but could not get the motors to turn). Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
 
 
