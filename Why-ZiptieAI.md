@@ -1,6 +1,6 @@
 24.0621
 
-This wiki page explains why you need ZiptieAI (basically for the same reason I had to create a ZiptieAI wiki + docx's for myself; only later did I decide to make it public project). This is a short version of ["\_why_ziptieai_.docx" on the Gdrive](https://docs.google.com/document/d/15QElFxGJC0jYxZGnSixpfFmCMudS4r1h). 
+This wiki page explains why you need ZiptieAI (basically for the same reason I had to create a ZiptieAI wiki + docx's for myself; only later did I decide to make it public project). This is a short version of [\_why_ziptieai_.docx on the Gdrive](https://docs.google.com/document/d/15QElFxGJC0jYxZGnSixpfFmCMudS4r1h). 
 
 
 
