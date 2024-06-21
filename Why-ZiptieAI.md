@@ -9,7 +9,7 @@ This wiki page explains why you need ZiptieAI (basically for the same reason I h
 
 
 - 1 Why its so difficult to get started in the quadcopter world
-- 2 The arduous process I went through to setup an RC/receiver
+- 2 Example: The arduous process I went through to setup an RC/receiver
   - An expert's oversimplified "definitive guide" for RC/receiver config
   - An honest expert admits he almost gave up on OpenTX
 - 3 An example of mainland Chinese component quality
@@ -48,7 +48,7 @@ The ensuing confusion is good for sales: You end up buying RX's until you get so
 
 
 
-## 2 The arduous process I went through to setup an RC/receiver
+## 2 Example: The arduous process I went through to setup an RC/receiver
 
 A great example of what I mean is my experience setting up an RC/receiver.  It took me 2 full days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
