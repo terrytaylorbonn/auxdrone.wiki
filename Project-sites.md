@@ -73,7 +73,7 @@ I have reorganized the wiki probably once a month for the first half of 2024. I 
 
 But as of June 2024, the wiki reorg was more or less complete. It was then I started to focus on phases. I came up with 3 main phases for the ZiptieAI project. Phase 1 is nearing completion right now (24.0621).
 
-#### Phase 1: Basic build/fly/document at least 1 platform variant for epics 1-3 (2024.01-06)
+#### Phase 1 (epics 1-3): Basic build/fly/document at least 1 platform variant for epics 1-3 (2024.01-06)
 
 What was originally the first part (phase 1) of this wiki (what I worked on in late 2023) is shown below in grey boxes (what is now epic 3 content). This happened because 
 - I could not get my original plan target systems to work.
@@ -90,7 +90,7 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 
 
-#### Phase 3 (epics 1,2): Ardupilot (and Betaflight again) (other firmware?)
+#### Phase 3 (epics 1-3): Ardupilot (and Betaflight again) (other firmware?)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aa99da-e879-4082-a0be-27cef8300c98)
 
@@ -100,11 +100,11 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4143d67a-7d95-496d-b79b-ff43d72e074a)
 
   
-#### Phase 5: Firmware / (Pixhawk) APIs
+#### Phase 5 (epic 3): Firmware / (Pixhawk) APIs
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e54f1d49-3b32-456f-a8e1-d51300f679ca)
 
-#### Phase 6: Mission platforms / special projects
+#### Phase 6 (epic 4): Mission platforms / special projects
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5e2e4977-9f4a-40f3-a7dd-781eb13bbb52)
 
