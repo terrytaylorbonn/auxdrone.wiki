@@ -88,7 +88,11 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 
 
-#### Phase 3: Ardupilot 
+#### Phase 3: Ardupilot (and Betaflight again) (other firmware?)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aa99da-e879-4082-a0be-27cef8300c98)
+
+
 #### Phase 4: ROS + AI + SITL/HITL   
 #### Phase 5: Firmware / (Pixhawk) APIs
 #### Phase 6: Mission platforms / special projects
