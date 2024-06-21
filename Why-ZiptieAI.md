@@ -62,7 +62,7 @@ The following diagram summarizes the complete config required (see the docx for 
 
 
 
-### An expert's oversimplified "definitive guide" for RC/receiver config
+#### An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
@@ -74,7 +74,7 @@ He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.you
 -->
 
 
-### An honest expert admits he almost gave up on OpenTX
+#### An honest expert admits he almost gave up on OpenTX
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
@@ -90,7 +90,7 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
   - F405 ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long. 
   - T-800 VTX was junk. It literally fell into 2 pieces when I took it out of the packaging (the same happened to some expert in a vidoe; he said it was no big deal). My T-800 stopped working after a few flights. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800).  
 
-### Amazon.com reviews and return notices are a huge help
+#### Amazon.com reviews and return notices are a huge help
 
 Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon.
 
