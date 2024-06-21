@@ -1,9 +1,11 @@
 
 # Liftoff simulator for drone beginners.. A MUST 24.0604
 
-I was working (for free) for some American NGO (remotely) in late 2024 in Ukraine. The NGO boss wanted me to take drone flight training at some center in Kyiv. Of course, corrupt. They changed the prices and wanted payment to some person paypal account (thats Ukraine, the land of freedom.. to steal). The NGO boss was probably trying to do a favor for a friend by ripping me off for $400. Anyway, what I really needed was this simulator training. Cheap, always available. I will document my person thoughts and theory (I have not read comparable thoughts elsewhere) about this in this wiki in the near future.
+I was working (for free) for some American NGO (remotely) in late 2024 in Ukraine. The NGO boss wanted me to take drone flight training at some center in Kyiv. The training center changed the prices and wanted payment to some personal paypal account. The NGO boss was probably trying to do a favor for a friend by ripping me off for $400. 
 
-This explains how to setup and get started.
+Anyway, I did not need to spend money on such training. What a peron with no flight experience really needs is training on these common simulators (like Liftoff). There are 2 sticks, each with 2 direction of movement. Basically you have 4 differenet inputs (power, azimuth (direction copter is pointing), roll (left, right) and pitch (up, down). Getting the basic instincts for use these takes days of training (a week). You do this initial training on Liftoff (for $20). 
+
+This page explains how to setup and get started. Note that my favorie mode in Liftoff appears to be a bug in the current version (I am still not exactly sure how I get the simulator into that mode :) ).
 
 #### 0 Download install Steam / Liftoff
 
