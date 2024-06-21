@@ -3,7 +3,7 @@
 
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
 
-This wiki page explains why you need ZiptieAI. This is a short version of **\_why_ziptieai_.docx** on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
+This wiki page explains why you need ZiptieAI. This is a shortened version of **\_why_ziptieai_.docx** on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
 
 
 
