@@ -11,7 +11,7 @@ This wiki page explains why you need ZiptieAI (basically for the same reason I h
 - 1 Why its so difficult to get started in the quadcopter world
 - 2 The arduous process I went through to setup an RC/receiver
 - 3 An expert's oversimplified "definitive guide" for RC/receiver config
-- 4 One honest expert that admits he almost gave up on OpenTX
+- 4 An honest expert admits he almost gave up on OpenTX
 - 5 An example of mainland Chinese component quality
 - 6 Amazon.com reviews and return notices are a huge help
 - 7 Summary
@@ -90,7 +90,7 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
   - F405 ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long. 
   - T-800 VTX was junk. It literally fell into 2 pieces when I took it out of the packaging (the same happened to some expert in a vidoe; he said it was no big deal). My T-800 stopped working after a few flights. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800).  
 
-## 6 Amazon.com reviews and return notices are a huge help
+### Note: Amazon.com reviews and return notices are a huge help
 
 Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon.
 
