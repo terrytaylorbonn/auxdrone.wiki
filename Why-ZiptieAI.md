@@ -100,7 +100,7 @@ Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/
 ## 4 Summary
 
 
-*If you want to succeed in drones, I highly recommend the following:*
+If you want to succeed in drones:
 - Expect to spend a lot more time than you expected. Learn how to use forums and web search sites. Become a patreon subscriber of a few experts (that will help to get some answers). Join a local drone club, remotely if physically is not possible.
 - Look for specific instructions for specific harware. Buy hardware to fit the instructions. **ZiptieAI provides such info (WIP).**
 - Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later. **You can use ZiptieAI docx's as a template.**
