@@ -1,3 +1,5 @@
+24.0621
+
 ZiptieAI overview
 - Sites
 - Motivation (for creating ZiptieAI)
@@ -24,16 +26,11 @@ There are 4 main sites for the ZiptieAI project:
 
 # Motivation (for creating ZiptieAI)
 
-Quite simple. I lost my job.
+### 1 New career focus on AI
 
+I had to change jobs a few years ago because of the DoD "vaccination" mandate. I then worked on 2 6-month contracts (both extended to a year) for 2 different companies where my work was slowly micromanaged into something I could not claim as my own work. 
 
-### 1 Original plan: AI focus (career change)
-
-I started out in October 2023 focusing on AI. 
-
-I lost a great job because of DoD experimental mRNA jab rules. I then worked for 2 great companies that hired a new manager to micromanage what I was doing into mediocrity. I had nothing to show for the past few years of employment, because I would not claim the result as my work. 
-
-So I started exploring. After a month I ended up exploring AI. I was impressed with some of the API's that made it possible to "easily" use some very complex algorithms (that worked). 
+I needed a change. I started focusing on AI in October 2023. I was impressed with API's that made it possible to "easily" use some very complex algorithms (that worked amazingly well). 
 
 ### 2 AI drones (AI on a ziptie'd quadcopter)
 
