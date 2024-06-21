@@ -10,10 +10,10 @@ This wiki page explains why you need ZiptieAI (basically for the same reason I h
 
 - 1 Why its so difficult to get started in the quadcopter world
 - 2 The arduous process I went through to setup an RC/receiver
-- 3 An expert's oversimplified "definitive guide" for RC/receiver config
-- 4 An honest expert admits he almost gave up on OpenTX
--  An example of mainland Chinese component quality
-- 6 Amazon.com reviews and return notices are a huge help
+  - An expert's oversimplified "definitive guide" for RC/receiver config
+  - An honest expert admits he almost gave up on OpenTX
+- 3 An example of mainland Chinese component quality
+  - Amazon.com reviews and return notices are a huge help
 - 4 Summary
 
 <!-- 
