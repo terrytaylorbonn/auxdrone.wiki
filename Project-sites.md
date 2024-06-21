@@ -88,24 +88,25 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 
 
-#### Phase 3: Ardupilot (and Betaflight again) (other firmware?)
+#### Phase 3 (epics 1,2): Ardupilot (and Betaflight again) (other firmware?)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aa99da-e879-4082-a0be-27cef8300c98)
 
 
-#### Phase 4: ROS + AI + SITL/HITL   
+#### Phase 4 (epic 3): ROS + AI + SITL/HITL 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d5141346-7bc3-4156-93c4-536ba5156546)
+
+
+
+  
 #### Phase 5: Firmware / (Pixhawk) APIs
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e54f1d49-3b32-456f-a8e1-d51300f679ca)
+
 #### Phase 6: Mission platforms / special projects
 
-Basic build/fly/document for core platforms (long term starting late 2024)
-
-Do all the missing parts.
-
-- Ardupilot
-- Mission platforms, special projects
-- ROS
-- AI
-- FC APIs (mavlink, mavsdk, python, c, c++, etc)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5e2e4977-9f4a-40f3-a7dd-781eb13bbb52)
 
 
 <!--
