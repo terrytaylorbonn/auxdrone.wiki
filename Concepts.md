@@ -109,7 +109,7 @@ An autonomous AI drone can
 - Fly the drone (continue the mission or return home) if the connection with the operator is lost.
 - React to unexpected situations. For example, in the pic below, at X something occurs (maybe a special object was recognized) that causes the CC to send commmands to the FC to  
   - (1) take special action then 
-  - (2) return to launch.
+  - (2) return to home (H).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d6fcb077-6611-425b-b2aa-c0e9e0672ef2)
 
