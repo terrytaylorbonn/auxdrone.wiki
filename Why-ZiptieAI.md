@@ -12,9 +12,9 @@ This wiki page explains why you need ZiptieAI (basically for the same reason I h
 - 2 The arduous process I went through to setup an RC/receiver
 - 3 An expert's oversimplified "definitive guide" for RC/receiver config
 - 4 An honest expert admits he almost gave up on OpenTX
-- 5 An example of mainland Chinese component quality
+-  An example of mainland Chinese component quality
 - 6 Amazon.com reviews and return notices are a huge help
-- 7 Summary
+- 4 Summary
 
 <!-- 
 - [1 Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
@@ -62,7 +62,7 @@ The following diagram summarizes the complete config required (see the docx for 
 
 
 
-## 3 An expert's oversimplified "definitive guide" for RC/receiver config
+### An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
@@ -74,13 +74,13 @@ He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.you
 -->
 
 
-## 4 One honest expert that admits he almost gave up on OpenTX
+### An honest expert admits he almost gave up on OpenTX
 
 In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
 
 
-## 5 An example of mainland Chinese component quality
+## 3 An example of mainland Chinese component quality
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
@@ -90,14 +90,14 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
   - F405 ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long. 
   - T-800 VTX was junk. It literally fell into 2 pieces when I took it out of the packaging (the same happened to some expert in a vidoe; he said it was no big deal). My T-800 stopped working after a few flights. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800).  
 
-### Note: Amazon.com reviews and return notices are a huge help
+### Amazon.com reviews and return notices are a huge help
 
 Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon.
 
 *Note: When I mentioned the SBee quality problems in some forum (Ardupilot I think), the "experts" mocked me for saying the the SBee FC was low quality. Until I posted the Amazon warning.*
 
 
-## 7 Summary
+## 4 Summary
 
 
 *If you want to succeed in drones, I highly recommend the following:*
