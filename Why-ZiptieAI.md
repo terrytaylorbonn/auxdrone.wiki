@@ -1,4 +1,6 @@
-(24.0603,0620 WIP)
+24.0621 (shortened; [full doc](https://docs.google.com/document/d/15QElFxGJC0jYxZGnSixpfFmCMudS4r1h))
+
+
 
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves".*
 
