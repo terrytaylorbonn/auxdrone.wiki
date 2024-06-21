@@ -1,17 +1,28 @@
 24.0621
 
+
+*"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
+
 This wiki page explains why you need ZiptieAI (basically for the same reason I had to create a ZiptieAI wiki + docx's for myself; only later did I decide to make it public project). This is a short version of [\_why_ziptieai_.docx on the Gdrive](https://docs.google.com/document/d/15QElFxGJC0jYxZGnSixpfFmCMudS4r1h). 
 
 
 
-*"The key thing about open source, the developers are volunteers, so treat them with kid gloves".* 
 
+- 1 Why its so difficult to get started in the quadcopter world
+- 2 The arduous process I went through to setup an RC/receiver
+- 3 An expert's oversimplified "definitive guide" for RC/receiver config
+- 4 One honest expert that admits he almost gave up on OpenTX
+- 5 An example of mainland Chinese component quality
+- 6 Amazon.com reviews and return notices are a huge help
+- 7 Summary
+
+<!-- 
 - [1 Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
 - [2 The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
 - [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
 - [Mainland Chinese components](Why-ZiptieAI#Mainland-Chinese-components)
 - [Summary](Why-ZiptieAI#summary)
-
+-->
 
 
 
