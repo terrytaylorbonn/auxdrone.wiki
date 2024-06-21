@@ -1,10 +1,11 @@
-24.0621 (shortened; [full doc](https://docs.google.com/document/d/15QElFxGJC0jYxZGnSixpfFmCMudS4r1h))
+24.0621
+
+This wiki page explains why you need ZiptieAI (basically for the same reason I had to create a ZiptieAI wiki + docx's for myself; only later did I decide to make it public project). This is a short version of [_why_ziptieai_.docx on the Gdrive](https://docs.google.com/document/d/15QElFxGJC0jYxZGnSixpfFmCMudS4r1h). 
 
 
 
-*"The key thing about open source, the developers are volunteers, so treat them with kid gloves".*
+*"The key thing about open source, the developers are volunteers, so treat them with kid gloves".* 
 
-This is a long Wiki page, but worth the read if you are a newcomer to the drone world (as I was 6 months ago).
 - [Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
 - [The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
 - [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
@@ -16,10 +17,9 @@ This is a long Wiki page, but worth the read if you are a newcomer to the drone 
 
 ## Why its so difficult to get started in the quadcopter world
 
-- The combination of open-source no-ownership software (*"developers are volunteers" who hate writing documentation for "newbies"*) and mainland Chinese manufacturers results in a very complex environment for new users. 
-- The professional Youtube video bloggers are a great help, but they are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff). They never never provide parameter files or a complete description of their final setup. 
-- The expert programmers who work on open source projects are great people who work for free. But they have limited interest in explaining to "newbies" how to use their product.
-- Expert drone builders/fliers are not interested in the really time-consuming task of creating videos that really show you all the (very important) details you need to get started.
+- Open-source software (developers are volunteers who dont like to write documentation).
+- Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
+- Mainland Chinese manufacturers. I have been astounded by the low quality of some of the key components I bought.
 
 
 #### *Example: A "getting started" with drones video (with no details)*
