@@ -6,8 +6,8 @@ This wiki page explains why you need ZiptieAI (basically for the same reason I h
 
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves".* 
 
-- [Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
-- [The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
+- [1 Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
+- [2 The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
 - [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
 - [Mainland Chinese components](Why-ZiptieAI#Mainland-Chinese-components)
 - [Summary](Why-ZiptieAI#summary)
@@ -23,7 +23,7 @@ This wiki page explains why you need ZiptieAI (basically for the same reason I h
 
 <!-- -------------------------------------------------------------------------
 
-#### *Example: A "getting started" with drones video (with no details)*
+#### *1 Example: A "getting started" with drones video (with no details)*
 
 The video [Watch these 56 minutes if you want to start flying FPV drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0) is from one of my favorite bloggers/pilots. He has created some really great videos. But I spent an hour watching this video, and got little from it. Its fun to watch, and provides a lot of great general advice. But it provides no detailed documentation, no specific path to take (typical of youtube videos), and the last 2/3 is about racing. When you really start to build/fly, you don't need entertaining videos (especially about racing), but rather dry straight-to-the-point step-by-step guidance that enables you to get into the air ASAP. That is truly exciting. That is ZiptieAI (WIP).* 
 
@@ -37,83 +37,19 @@ The ensuing confusion is good for sales: You end up buying RX's until you get so
 
 
 
-## The arduous process I went through to setup an RC/receiver
+## 2 The arduous process I went through to setup an RC/receiver
 
-A great example of what I mean is my experience setting up an RC/receiver. The following summarizes:
-
-
-
-- *[0 The task](Why-ZiptieAI#0-the-task)*
-- *[1 The rocket science required to setup radio controllers: What did I have to do?](Why-ZiptieAI#1-the-rocket-science-required-to-setup-radio-controllers-what-did-i-have-to-do)*
-- *[2 My best guess: An EdgeTX/ELRS functional overview](Why-ZiptieAI#2-my-best-guess-an-edgetxelrs-functional-overview)*
-- *[3 What exactly is EdgeTX and ELRS? (I am still not sure) (I am still not sure)](Why-ZiptieAI#3-what-exactly-is-edgetx-and-elrs-i-am-still-not-sure)*
-- *[4 Finally: One honest expert that admits he almost gave up on OpenTX](Why-ZiptieAI#4-finally-one-honest-expert-that-admits-he-almost-gave-up-on-opentx)*
-<!--
-- [4 The Youtube blogger business model is to sell stuff](Why-ZiptieAI#4-the-youtube-blogger-business-model-is-to-sell-stuff) 
-- [5 An example from one of my favorite expert bloggers](Why-ZiptieAI#5-an-example-from-one-of-my-favorite-expert-bloggers) -->
-
-### *0 The task* 
-
-It took me 2 full days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
-- (1) TX (aka transmitter, RC, radio, radio controller) that, in response to the movements of its sticks/switches, sends wireless radio signals to the 
-- (2) RX (aka receiver), which basically translates the radio signals into flight commands that are sent to the 
-- (3) Flight controller (FC) that then modifies the rotor motor speed to implement the flight movements / modes the pilot requested (by moving the sticks / switches on the RC). 
+A great example of what I mean is my experience setting up an RC/receiver.  It took me 2 full days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
+I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps". It took me 2 full days to get things running (I had to downgrade Python to 3.11, config the RP1 and RC with an old ELRS version first, and then upgrade to the latest version). The process is chaotic and complex. **I now understand why the bloggers always conveniently avoid ELRS configuration in their videos.**
 
-### *1 The rocket science required to setup radio controllers: What did I have to do?*
+The following diagram summarizes the complete config required (see the docx for more detail):
 
-I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps".
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
-Summary (this required 2 full days)
-- Had to figure out what Tx/RX to buy. NOT EASY.
-- Docs for the RX was a laughable little note. Basically nothing.
-- Setting up ELRS
-    1. Python downgrade! I had to downgrade to 3.11. See section 1.3.
-    2. Configure the RP1 (version 2.5.2).
-    3. Configure the RC (version 2.5.2; I just wanted to see if it works; it did not) 
-    4. Upgrade both to 3.3.2 (works).
-
-
-
-### *2 My best guess: An EdgeTX/ELRS functional overview*
-
-The following is my best guess at how all the components work together *(you probably dont want to read through this, but it shows how complex the inner workings are, and anyone planning to do the configuration needs to understand this))*.
-
-#### (1) RC/TX components
-
-A very rough first draft. 
-
-- EdgeTX (TX/RX firmware, basically like OS)
-  - (O1) PC makes connection to TX via wifi and Edgetx (edgetx implements wifi on tx).
-  - (O2) Click SYS button on TX to access edgetx settings (?).
-  - (O3) Edgetx has access to ELRS (??)
-  - (O4,O5) same on receiver. 
-    
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/60e42cc2-e7b5-4486-a12c-985aae50a2ca)
-
-
-- ELRS (radio tranmission flow, basically like low-level OS network drivers)
-  - Sticks and buttons (T1) on the RC are inputs to model.
-  - model outputs (T2) go to (T3) ELRS firmware which sends out via radio HW to the RX via (T4) ELRS radio protocol.
-  - (T5) RX Hw receives and ELRS FW extracts commands.
-  - (T6) RX outputs via CRSF or SBUS protocol the FC (T7).
-
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f9adfb39-00ca-4372-9717-e6f76496f782)
-
-- LUA scripts (kind of like Contro Panel in Windows (??))
-  - (L1) download ELRS scripts to PC, then from PC to TX (L2). 
-  - the edgetx OS can run the compiled lua scripts, giving access to internal functionality.
-  - (L3) this allows to use lua provided options on screen to modify (L3) ELRS radio settings, such as "limit max power".
-
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/546d971c-f145-4924-b816-2348b0d99bf0)
-
-#### (2) Configuration process
-
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
-
-
+----
 
 ### *3 What exactly is EdgeTX and ELRS? (I am still not sure)*
 
