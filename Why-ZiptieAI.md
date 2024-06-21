@@ -56,7 +56,7 @@ A great example of what I mean is my experience setting up an RC/receiver.  It t
 
 I documented my steps in [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B) doc 4.3-1_TxRx_(SBEE)_tx12-rp1_v22_24.0401. Search for "Main steps". It took me 2 full days to get things running (I had to downgrade Python to 3.11, config the RP1 and RC with an old ELRS version first, and then upgrade to the latest version). The process is chaotic and complex. **I now understand why the bloggers always conveniently avoid ELRS configuration in their videos.**
 
-I created the following diagram that summarizes the complete config required (see the docx for more detail; I have never seen any other diagram for this setup):
+I created the following diagram that summarizes the complete config required (see the docx for more detail; my diagram is the only such diagram I have ever seen):
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
