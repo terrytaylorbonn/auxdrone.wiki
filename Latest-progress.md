@@ -787,6 +787,12 @@ with a unique definition of AI for the the ZiptieAI project.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2f15abb5-f7da-4e2f-b70d-d439b28f400a)
 
+uploaded
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4b4cb27a-b507-4d26-8528-fc48332c73b7)
+
+
+
 #### mission_24.0607_1838pm.plan
 
 {
