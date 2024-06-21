@@ -605,9 +605,17 @@ with a unique definition of AI for the the ZiptieAI project.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5edb83ca-52c7-4f23-99f4-18741ee2286c)
 
+<br>
 
+------------------
 
+<br>
 
+## 24.0621 mission test
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/197e053e-9e03-4b57-b976-5db1baa666d5)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2f15abb5-f7da-4e2f-b70d-d439b28f400a)
 
 
 
