@@ -75,8 +75,7 @@ But as of June 2024, the wiki reorg was more or less complete. It was then I sta
 
 What was originally the first part of this wiki (what I worked on in late 2023) is now epic 3 content. I made this mistake because I followed the instructional material of the very few experts who provide the critical details you needed to actually build/flyl. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/715c903d-4ee8-4c40-b968-f8127bb8e0aa)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b829181a-67f0-4f6d-837f-78b5808539fa)
 
 #### Phase 2: Clean up the docs (especially wiki/gdrive_docx's) 2023.06-2024.09
 
