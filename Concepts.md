@@ -116,10 +116,11 @@ An autonomous AI drone can
 
 # AI drone dev process (for pros)
 
-This page shows how I originally (24 Jan) planned to do things. Based on what I read, I thought that building flying drones was the easy part. So I focused first on simulation and AI (major efforts). 
+This section shows how I originally (24 Jan) planned to approach building AI drones. Based on what I read, I thought that building flying drones was the easy part. So I focused first on simulation and AI (major efforts). 
 
-This is for pros, not beginners. But I think a beginner can get some benefit from these concepts.
+I was wrong. The process shown below is more for pros. However, I still think a beginner can get some benefit from these concepts.
 
+-----
 
 This project defines 6 development stages:
 
