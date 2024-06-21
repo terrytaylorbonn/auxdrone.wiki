@@ -46,16 +46,18 @@ I was in Ukraine in late 2023 and was impressed by Ukrainian drone development. 
 
 ### 3 Not so fast....
 
-But building/flying the drones have taken much longer than expected. And by the end of phase 2 (Sep 2024) I will have been unemployed for a full year. 
-
-
-The author of the "Intelligent drone simulation" ([Total simulation (1)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)) said (5 years ago) that he stopped for working with drones for a while because he ran out of money. Drones were not a profession in the past. Just a hobby. And I am starting to see why. Its really difficult to get things working unless you are really deep into the tech. AI is much more complex, but the AI APIs are well done. By contrast much of the drone tech is 
+But building/flying the drones has taken much longer than expected. Its really difficult to get things working unless you are really deep into the tech. AI is much more complex, but the AI APIs are well done. By contrast much of the drone tech is 
 - Open source with
 - Chinese components
 
 My activities for the first half of 2024 were were 80% drone and 20% AI.
 
 ### 4 I need a job
+
+The author of the excellent "Intelligent drone simulation" video series ([Total simulation](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-1-Total-simulation)) said (5 years ago) that he stopped for working with drones for a while because he ran out of money. Apparently there was not a lot of money to be made in open-source drones (drones were not a profession, just a hobby). 
+
+
+
 
 Its been my hope that with the help of what I have learned and the ZiptieAI sites I could land a job (preferably with drones) as a 
 - Tech writer
