@@ -49,16 +49,9 @@ The following diagram summarizes the complete config required (see the docx for 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
-----
 
 
-## 3 Finally: One honest expert that admits he almost gave up on OpenTX
-
-In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
-
-
-
-## 4 Example: An expert's oversimplified "definitive guide" for RC/receiver config
+## 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
@@ -70,13 +63,13 @@ He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.you
 -->
 
 
+## 4 Finally: One honest expert that admits he almost gave up on OpenTX
+
+In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee. "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. 
 
 
 
-
-
-
-## 5 Mainland Chinese components
+## 5 Example: Mainland Chinese components
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
@@ -95,6 +88,15 @@ Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/
 
 ## 7 Summary
 
+
+*If you want to succeed in drones, I highly recommend the following:*
+- Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
+- Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later.
+- Expect to spend a lot more time than you expected. Learn how to use forums and web search sites. Become a patreon subscriber of a few experts (that will help to get some answers). Never give up. 
+- Join a local drone club, remotely if physically is not possible.
+- Have the **Ziptie mentality. If something doesnt work, then ziptie in something that does.** I spent several weeks trying to get Ardupilot running on both the FPV (small) and Pixhawk (large) drones (I got everything installed, but could not get the motors to turn). Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
+
+
 <!--
 - There is nobody running the shop. Its a lot of Chinese components and open-source software with little real documentation (especially for beginners). 
 - The Youtubers are probably your best source of info. But their presentations are often out of date, unorganized, and incomplete.
@@ -103,13 +105,6 @@ Amazon warned me about the Speedybee FC (see [Shopping list](https://github.com/
   - Guide you step-by-step through complex startups.
   - Be maintained and updated easily (not possible with Youtube videos).
 -->
-
-*If you want to succeed in drones, I highly recommend the following:*
-- Look for specific instructions for specific harware. **Buy hardware to fit the instructions**. ZiptieAI will provide such info (WIP).
-- Document if you do anything special. You will need to know the details when something goes wrong or when you have to repeat something a few months later.
-- Expect to spend a lot more time than you expected. Learn how to use forums and web search sites. Become a patreon subscriber of a few experts (that will help to get some answers). Never give up. 
-- Join a local drone club, remotely if physically is not possible.
-- Have the **Ziptie mentality. If something doesnt work, then ziptie in something that does.** I spent several weeks trying to get Ardupilot running on both the FPV (small) and Pixhawk (large) drones (I got everything installed, but could not get the motors to turn). Everywhere I read that AP was better for beginners. I switched to PX4 (instead of AP) and things just worked. 
 
 
 
