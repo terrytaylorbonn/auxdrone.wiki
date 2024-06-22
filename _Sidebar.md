@@ -1,3 +1,4 @@
+
 **[Home](Home)** 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
 - [ZiptieAI overview (sites/motivation/phases)](ZiptieAI-overview)
@@ -19,14 +20,14 @@
 **(1) [FPV simulators](FPV-simulators)** (inav notes 0608)
 
 **(2) [SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV)** (24.0529)
-- [1a Technical overviews (MODES; config?)](2.0-Tech-overviews)
-- [1a.1 Flight 1 (indoor test)](2.1-Stage-1-MVP)
-- [1a.2 Flight 2 (GPS / flight modes)](2.2-Stage-2-GPS)
-- [1a.3 Flight 3 (video)](2.3-Stage-3-Video)
-- [1a.4 Flight 4 (carbon frame)](2.4-Stage-4-Carbon-frame)
-- [1a.5 Flight 5 (missions / flight modes)](2.5-Stage-5-Missions)
+- [2.0 Technical overviews](2.0-Tech-overviews)
+- [2.1 MVP](2.1-Stage-1-MVP)
+- [2.2 GPS](2.2-Stage-2-GPS)
+- [2.3 Video](2.3-Stage-3-Video)
+- [2.4 Carbon frame](2.4-Stage-4-Carbon-frame)
+- [2.5 Missions](2.5-Stage-5-Missions)
 - [2.6 Tuning (new)](2.6-Tuning) 
-- **[1a.6 Repair](2.7-Post-crash-rebuild) 24.0620**
+- **[2.7 Post-crash rebuild](2.7-Post-crash-rebuild) 24.0620**
 
 **(3) [SBeeF405/BF (1b)](Part-3-SBeeF405-BF)**
 
