@@ -41,10 +41,11 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - **[Epic 2: Ziptied Pixhawks](Wiki-organization#epic-2-ziptied-pixhawks)**. Build/fly a Pixhawk drone (that will be used for AI). *You could compare a Pixhawk to a **(open source)** Windows computer.*
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c80e5f6a-445b-4101-a909-bcf4195521b2) 
-- **[Epic 3: Pixhawk AI](Wiki-organization#epic-3-pixhawk-ai)**. Add AI to the Pixhawk drone.
+- **[Epic 3: Pixhawk AI basic](Wiki-organization#epic-3-pixhawk-ai-basic)**. Add AI to the Pixhawk drone.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
-- **[Epic 4: Advanced platforms, total sim](Wiki-organization#epic-4-advanced-platforms-total-sim)**. Build/fly drones for real-world mission platforms and run total simulations.
+- **[Epic 4: AI advanced](Wiki-organization#epic-4-ai-advanced)**.
+- **[Epic 5: Advanced platforms](Wiki-organization#epic-5-advanced-platforms)**. Build/fly drones for real-world mission platforms and run total simulations.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1785b61-5ca9-4f12-9467-82912d24c284)
 
@@ -90,7 +91,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 ----------------------------------------------------------------------------------------------
 <!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
-### Epic 3: Pixhawk AI 
+### Epic 3: Pixhawk AI basic
 
 *The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC (basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC))*.
 
@@ -101,6 +102,13 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - [(7) AI basic examples (Pix6c/PX4) (2c)](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
+
+
+----------------------------------------------------------------------------------------------
+<!-- 44444444444444444444444444444444444444 -->
+
+### Epic 4: AI advanced
+
 
 - [(8) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
  
@@ -154,9 +162,9 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
 
 ----------------------------------------------------------------------------------------------
-<!-- 444444444444444444444444444444444444444444444444444444444444444444444 -->
+<!-- 55555555555555555555555555555555555555555555 -->
 
-### Epic 4: Advanced platforms, total sim 
+### Epic 5: Advanced platforms 
 
 *Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone), and total simulation (my updated and simplified version of a sim tutorial from Intelligent Quads). I got my start in drones doing the IQ tutorial series, which, other than ZiptieAI, is the only complete drone intro that I know of (the IQ tutorial only covers simulation).*
 
