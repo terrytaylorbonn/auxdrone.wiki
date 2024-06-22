@@ -1,4 +1,7 @@
 
+<!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
+
+
 **[Home](Home)** 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
 - [ZiptieAI overview (sites/motivation/phases)](ZiptieAI-overview)
@@ -54,7 +57,7 @@
   - [7.2.1 Kitchen flight test](7.2-Flight-1-kitchen-test)
   - [7.2.2 Field flight test](7.3-Flight-2-field-test)
 
-**(8) [PI5 (7.1)](Part-8-PI5) (TODO) **
+**(8) [PI5 (7.1)](Part-8-PI5) (TODO)**
 
 ---------------------
 
