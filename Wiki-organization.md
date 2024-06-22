@@ -66,13 +66,13 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f5525aa3-c531-4e8e-99b0-5a7eac7c19aa)
 
-- [(2) SBeeF405/INAV (1a)](Part-4-Basic-platform-build) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SpeedyBee is the FC (flight controller) manufacturer. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but it (or SBee/Betaflight) is the best FC/firmware to start out with.  
+- [(2) SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV) ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)). The entire build process from charging batteries to outdoor flight testing. SpeedyBee is the FC (flight controller) manufacturer. INAV is the firmware (the code the FC runs to keep the copter stable). SBee/INAV is not really suitable for AI, but it (or SBee/Betaflight) is the best FC/firmware to start out with.  
    
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1d635a95-94f2-4940-b556-d6186b0d5017) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca9cbd63-b045-4f0c-9375-6273cb6e3ef1)
 
-- [(3) SBeeF405/BF (1b)](4a-2-Platform-1b-SBeeF405-Betaflight) ([Gdrive](https://drive.google.com/drive/folders/16cQvZeg9Tn5vi9HwBhBT6V1BLeBhnLTC)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
+- [(3) SBeeF405/BF (1b)](Part-3-SBeeF405-BF) ([Gdrive](https://drive.google.com/drive/folders/16cQvZeg9Tn5vi9HwBhBT6V1BLeBhnLTC)). Simply switch the previous SBee/INAV copter firmware to BF. How to backup platform 1 INAV then replace with Betaflight with minimal disruption/effort.
 
-- [(4) SBeeF405/AP (Ardupilot) (1c)](4a-3-Platform-1c-SBeeF405-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1AShzYk7a4CeFIJlZP-QnlX20ecRZrdSW)). Not recommended, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee AP-based drone.
+- [(4) SBeeF405/AP (Ardupilot) (1c)](Part-4-SBeeF405-AP) ([Gdrive](https://drive.google.com/drive/folders/1AShzYk7a4CeFIJlZP-QnlX20ecRZrdSW)). Not recommended, but I got to work partially. AP is normally used on Pixhawk drones, but it might make it possible to add AI to a SBee AP-based drone.
 
 
 ----------------------------------------------------------------------------------------------
@@ -82,11 +82,11 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
 *Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pixhawk FCs have more advanced functionality that makes them the best choice for drones with a companion computer (CC).*
 
-- [(5) Pix6c/PX4 (2a)](Part-4b-Basic-platform-build-6c) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
+- [(5) Pix6c/PX4 (2a)](Part-5-Pix6c-PX4) ([Gdrive](https://drive.google.com/drive/folders/104pkLrftQQUlhyl-oLAbFuMGUx39IbgD)). This is the best platform for an AI drone. The Pixhawk 6c FC and the PX4 firmware have the required functionality to support AI (and the copter frame is much bigger, making it possible to carry AI companion computers).
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/388ee5cc-d458-4bf1-bac5-8f826076852c)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/54327a4c-606a-4016-9bc8-8759ed4febaf)
 
-- [(6) Pix6c/AP (2b)](4b-2-Platform-2b-Pixhawk6c-Ardupilot) ([Gdrive](https://drive.google.com/drive/folders/1b7l00ONJXZ8_1NaKlu4GMcoe3LMnnh7f)). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
+- [(6) Pix6c/AP (2b)](Part-6-Pix6c-AP) ([Gdrive](https://drive.google.com/drive/folders/1b7l00ONJXZ8_1NaKlu4GMcoe3LMnnh7f)). My experiences with Ardupilot have been less than positive. I spent a lot of time on it, and could not get the motors to work. In in any case, I documented my efforts (and I will figure out the motor problem eventually).
 
 ----------------------------------------------------------------------------------------------
 <!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
@@ -95,11 +95,15 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
 *The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC (basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC))*.
 
+Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
+
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6805ee0-09c6-4f1a-bb01-55fdb5269d67)
 
 
 
-- [(7) AI basic examples (Pix6c/PX4) (2c)](6-Platform-3-Pixhawk6c-PX4-with-AI) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). Build/fly a drone with basic AI functionality: The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
+- [(7) [AI JNano (7.2)](Part-7-AI-Jnano) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
+- [(8) [AI PI5 (7.1)](Part-8-AI-PI5) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
+
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
