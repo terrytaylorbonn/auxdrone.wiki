@@ -1,9 +1,21 @@
-(reorganized 24.0520,0523,0528,0529)
+(reorganized 24.0520,0523,0528,0529,0622)
 
-24.0528 page names are not all correct.. but i think links all work, structure is correct.
-test flight later today.
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
+
+24.0622 new
+- [2.0 Technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/2.0-Tech-overviews)
+- [2.1 MVP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-MVP)
+- [2.2 GPS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-GPS)
+- [2.3 Video](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-Video)
+- [2.4 Carbon frame](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-Carbon-frame)
+- [2.5 Missions](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-Missions)
+- [2.6 Tuning (new)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.6-Tuning)
+- [2.7 Post-crash rebuild](https://github.com/terrytaylorbonn/auxdrone/wiki/2.7-Post-crash-rebuild) 24.0620
+
+<!--
+24.0528 page names are not all correct.. but i think links all work, structure is correct.
+test flight later today.
 
 24.0529 new
 - [FPV technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
@@ -14,7 +26,7 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 - [1a.4 Flight 4 (carbon frame)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.4-SBee-INAV-carbon-frame)
 - [1a.5 Flight 5 (tuning, missions)](https://github.com/terrytaylorbonn/auxdrone/wiki/1a.5-SBee-INAV-tuning-missions)
 
-
+-->
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/147a8e4e-3767-4c77-b612-97ccdb5dce56)
 
