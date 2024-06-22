@@ -634,6 +634,11 @@ with a unique definition of AI for the the ZiptieAI project.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e8eb99c6-5b42-4e3a-a03d-d074a23263f5)
 
+download from vehicle
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/73da8fbf-4729-42b6-adf3-a98bc4d2a48d)
+
+
 
 {
     "fileType": "Plan",
