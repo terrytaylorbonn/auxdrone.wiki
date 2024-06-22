@@ -95,7 +95,7 @@
 
 **EPIC 5 – Advanced platforms**
   
-**(14) [Firmware/APIs (5)](Part-14-FW-dev)** 
+**(14) [Firmware dev (5)](Part-14-FW-dev)** 
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)** 24.0508
 
