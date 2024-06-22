@@ -21,11 +21,11 @@
 
 **(2) [SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV)** (24.0529)
 - [2.0 Technical overviews](2.0-Tech-overviews)
-- [2.1 MVP](2.1-Stage-1-MVP)
-- [2.2 GPS](2.2-Stage-2-GPS)
-- [2.3 Video](2.3-Stage-3-Video)
-- [2.4 Carbon frame](2.4-Stage-4-Carbon-frame)
-- [2.5 Missions](2.5-Stage-5-Missions)
+- [2.1 MVP](2.1-MVP)
+- [2.2 GPS](2.2-GPS)
+- [2.3 Video](2.3-Video)
+- [2.4 Carbon frame](2.4-Carbon-frame)
+- [2.5 Missions](2.5-Missions)
 - [2.6 Tuning (new)](2.6-Tuning) 
 - **[2.7 Post-crash rebuild](2.7-Post-crash-rebuild) 24.0620**
 
