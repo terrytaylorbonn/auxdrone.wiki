@@ -1,0 +1,120 @@
+In this part describe the construction of specific mission build platforms ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
+
+- [6b.0a (FPV) Minefield mapping](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.0a-Minefield-mapping)
+- [6b.0b (FPV) Stealth drone (burst comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.0b-Stealth-drone-burst-comms)
+- [6b.1 (AI) Mine clearance](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.1-Mine-clearance)
+- [6b.2 (AI) Target lockon](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.2-Target-lockon)
+
+
+
+
+OLD 
+
+
+This would use the tech intro'd in
+
+- [Part 2 Real AI HW](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
+- [Part 4 Basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build)
+- Any required extra [advanced platform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) (in this case infrared)
+
+(These are just skeleton examples for now)
+- [6b.1 Mine clearance](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.1-Mine-clearance)
+- [6b.2 Target lockon](https://github.com/terrytaylorbonn/auxdrone/wiki/6b.2-Target-lockon)
+
+---------------
+
+- MERGE  - [6b.0a (FPV) Minefield mapping](6b.0a-Minefield-mapping)  
+- MERGE  - [6b.0b (FPV) Stealth drone (burst comms)](6b.0b-Stealth-drone-burst-comms)  
+- MERGE  - [6b.1 (AI) Mine clearance](6b.1-Mine-clearance)  
+- MERGE  - [6b.2 (AI) Target lockon](6b.2-Target-lockon)  
+
+------------------------
+
+# 6b.0a Minefield mapping
+
+Use INAV missions to fly over a mine field.
+
+Camera (infrared, thermal) takes pictures.
+
+Something like that... something you do without a companion computer. 
+
+### 24.0617 from militarny.. drone with detectors on it
+
+https://youtu.be/6gnIvz4b7Qk 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/358b2e76-9a95-46f7-9314-d23076ec202c)
+
+------------------------
+
+# 6b.0b Stealth drone burst comms
+
+24.0529
+
+I was thinking about something like this:
+
+Rather than a troublesome, cumbersome fiber link, you simply limited comms to small bursts.
+
+This could maybe do with FPV? not sure...
+
+----------------------------
+
+24.0508 TERRY
+
+here describe a mine clearance platform (a specific config that will be built).
+
+A specific build.
+
+This would use the tech intro'd in 
+- [real ai hw](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
+- [basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build)
+- any required extra [advanced plaform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) (in this case infrared)
+
+
+===========================================
+
+#  6b.1 Mine clearance
+
+A real build for something like the following.
+
+Feb 2024 one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I wanted to learn to do with an AI drone. 
+
+https://www.youtube.com/watch?v=L0LLey8mILc 
+
+During the first 5 mins he focuses on drones in Ukraine. The following screenshot shows how mines give off heat at night more than earth (the FLIR image bright spots are mines). **The key requirements for this mission** are 
+  - CC and camera (FLIR) that have the best price/performance (power usage needs to be within the limits of the drone/battery)
+  - AI algorithm that provides best detection for this specific scenario with the limitations of the CC/camera (my need to try several at the field) 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a9d87f34-cecf-4889-a101-e14d2df32d15)
+
+In the screenshot below note the red square. This is the mission map from the mission planner the soldier is using. This shows the flight path the drone will take.  
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d96ad39-6838-42bd-a79e-11adbde492d9)
+
+An AI drone would
+  - Detect warm objects (object detection) 
+  - Recognize which objects are mines (object recognition)
+  - Take any required action (autonomously) 
+   
+------------------------------
+
+# 6b.2 Target lockon
+
+TERRY: somethign that would lock on a target and pursue
+(without requiring pilot).
+
+A specific build.
+
+This would use the tech intro'd in 
+- [real ai hw](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
+- [basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build)
+- any required extra [advanced plaform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8461814e-a763-45ce-9a50-e89e7761ecd2)
+
+
+
+
+
+
+
+
