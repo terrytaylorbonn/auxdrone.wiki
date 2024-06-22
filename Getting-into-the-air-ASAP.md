@@ -61,7 +61,7 @@ PS: Why you cant put AI on the FPV (put this also in the wiki organization page)
 #### 6 (Epic 2) build/fly a Pixhawk (large) drone ASAP
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](Shopping-list).
-- 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [(5) Pix6c/PX4 (2a)](Part-5-Pix6c-PX4). 
+- 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [(6) Pix6c/PX4 (2a)](Part-6-Pix6c-AP). 
 
 *The FPV drone (small) and Pixhawk drone (large, for AI)*
 
@@ -73,7 +73,7 @@ PS: Why you cant put AI on the FPV (put this also in the wiki organization page)
 
 
 - 5 Buy components
-- 6 Follow the directions in (WIP) part [2c: Pix6c/Px4 + AI](6-Platform-3-Pixhawk6c-PX4-with-AI) to add AI components (a companion computer and extra software components).
+- 6 Follow the directions in (WIP) part [(7) AI JNano (7.2)](Part-7-AI-Jnano) to add AI components (a companion computer and extra software components).
 
 Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red) Logitech 920s camera. 
 
@@ -81,7 +81,26 @@ Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red)
 
 
 
-<!-- OLD 24.0528 - 4 Follow the directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) to add AI components (a companion computer and extra software components).  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ==========================================================================================
+==================================================================================================
+
+
+OLD 24.0528 - 4 Follow the directions in (WIP) [part "5 Platform 3: Pixhawk6c/PX4 with AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build) to add AI components (a companion computer and extra software components).  -->
 
 
 <!--
