@@ -48,12 +48,12 @@
 
 **EPIC 3 - AI basic**
 
-- **(7) [7.2 JNano](Part-7-Jnano) 24.0612**
+**(7) [7.2 JNano](Part-7-Jnano) 24.0612**
   - [7.2.1 Config object recognition](7.1-Config-object-recog)
   - [7.2.1 Kitchen build test](7.2-Flight-1-kitchen-test)
   - [7.2.2 Flight build test in outdoors](7.3-Flight-2-field-test)
 
-- **(8) [7.1 PI5](Part-8-PI5) (TODO) **
+**(8) [7.1 PI5](Part-8-PI5) (TODO) **
 
 ---------------------
 
