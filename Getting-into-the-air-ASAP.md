@@ -60,8 +60,8 @@ PS: Why you cant put AI on the FPV (put this also in the wiki organization page)
 
 #### 6 (Epic 2) build/fly a Pixhawk (large) drone ASAP
 
-- 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
-- 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [2a: Pix6c/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4b-Basic-platform-build-6c). 
+- 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](Shopping-list).
+- 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [(5) Pix6c/PX4 (2a)](Part-5-Pix6c-PX4). 
 
 *The FPV drone (small) and Pixhawk drone (large, for AI)*
 
