@@ -1,4 +1,3 @@
-
 **[Home](Home)** 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
 - [ZiptieAI overview (sites/motivation/phases)](ZiptieAI-overview)
@@ -97,3 +96,8 @@
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)** 24.0508
 
 **(16) [Special projects](Part-16-Special-projects)** 24.0602
+
+-------------------------
+
+- [Notes 24.0618](Notes2)
+- [Incoming](Part-7-Incoming)
