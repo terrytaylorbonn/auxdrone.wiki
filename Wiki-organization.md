@@ -109,35 +109,35 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
 
 
 ----------------------------------------------------------------------------------------------
-<!-- 44444444444444444444444444444444444444 -->
+<!-- 44444444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
 
 ### Epic 4: AI advanced
 
 
-- [(8) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
+- [(9) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-9-AI-advanced) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL). This allows testing of the AI flight algorithms safely before the first real flight.
  
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
-- [(9) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-1-Total-simulation) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
+- [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
  
 
 
 
-- [(10) Firmware/APIs (Pix6c/PX4) (5)](Part-5-Firmware-ROS-dev) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). Explore the FC firmware ecosystem (STM32 tools, firmware dev, firmware APIs (MavLink, MavSDK, etc)) to understand what FC functionality is available to the CC.
+- [(11) FC firmware APIs (Pix6c/PX4) (5)](Part-11-FC-FW-APIs) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). Explore the FC firmware APIs (MavLink, MavSDK, etc) to understand what FC functionality is available to the CC.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d7631c7-0316-452f-ad14-e077cc0d8751)
 
-- [(11) ROS ecosystem (Pix6c/PX4)](5.4-ROS) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
+- [(12) ROS ecosystem (Pix6c/PX4)](Part-12-ROS) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69192cf2-f77a-490e-a7ff-158d8d19c606)
 
 <!--   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4)  -->
 
 
-- [(12) CC AI (Pix6c/PX4) (2)](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). 
+- [(13) CC AI (Pix6c/PX4) (2)](Part-13-AI-CC) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). 
   - Create the 
     - AI program (that performs, for example, object recognition) and the 
     - C++/Python program (that, based on AI program outputs, sends flight commands to the FC). 
@@ -173,11 +173,13 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 *Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone), and total simulation (my updated and simplified version of a sim tutorial from Intelligent Quads). I got my start in drones doing the IQ tutorial series, which, other than ZiptieAI, is the only complete drone intro that I know of (the IQ tutorial only covers simulation).*
 
 
-- [(13) Mission platforms (6b)](Part-6b-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
+**(14) [Firmware dev (5)](Part-14-FW-dev)** 
+
+- [(15) Mission platforms (6b)](Part-15-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
-- [(14) Special (drone) projects](Part-X-Special-projects) ([Gdrive](https://drive.google.com/drive/folders/1xBfN6KBiBVqFI86-ckxt-OuqaRzE2iqg)) 24.0602
+- [(16) Special (drone) projects](Part-16-Special-projects) ([Gdrive](https://drive.google.com/drive/folders/1xBfN6KBiBVqFI86-ckxt-OuqaRzE2iqg)) 24.0602
 This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth) and [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar).
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfbe1f6b-570a-4a34-a731-d68fa4c83bc4)
