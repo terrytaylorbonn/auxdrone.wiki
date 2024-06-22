@@ -101,8 +101,8 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
 
 
 
-- [(7) [AI JNano (7.2)](Part-7-AI-Jnano) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
-- [(8) [AI PI5 (7.1)](Part-8-AI-PI5) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
+- [(7) AI JNano (7.2)](Part-7-AI-Jnano)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
+- [(8) AI PI5 (7.1)](Part-8-AI-PI5)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
 
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
