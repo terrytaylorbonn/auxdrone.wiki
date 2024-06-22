@@ -173,14 +173,14 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 *Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone), and total simulation (my updated and simplified version of a sim tutorial from Intelligent Quads). I got my start in drones doing the IQ tutorial series, which, other than ZiptieAI, is the only complete drone intro that I know of (the IQ tutorial only covers simulation).*
 
 
-**(14) [Firmware dev (5)](Part-14-FW-dev)** 
+- (14) [Firmware dev (5)](Part-14-FW-dev)
 
 - [(15) Mission platforms (6b)](Part-15-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
 
 - [(16) Special (drone) projects](Part-16-Special-projects) ([Gdrive](https://drive.google.com/drive/folders/1xBfN6KBiBVqFI86-ckxt-OuqaRzE2iqg)) 24.0602
-This section (created 24.0602) is for "special" projects, such as [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth) and [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar).
+This section (created 24.0602) is for "special" projects, such as Stealth (wired comms), ESP32 Radar, etc.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfbe1f6b-570a-4a34-a731-d68fa4c83bc4)
 
