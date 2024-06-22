@@ -74,7 +74,7 @@
 - [1.7 Sim PX4 Matlab UAV toolbox](10.8-SITL-Matlab-UAV-toolbox) 24.0222
 - [1.8 Sim PX4 Matlab AI sim](10.9-SITL-Matlab-AI) 24.0225
 
-- [5.3 FC firmware APIs](Part-11-FC-FW-APIs)  
+**[5.3 FC firmware APIs](Part-11-FC-FW-APIs)**  
 
 **(11) [ROS ecosystem](Part-12-ROS)** 
 
