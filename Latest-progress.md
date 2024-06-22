@@ -609,6 +609,190 @@ with a unique definition of AI for the the ZiptieAI project.
 
 ------------------
 
+
+<br>
+
+## 24.0622 mission test #2
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5f0946b9-8656-465a-babb-22dd93bbf757)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f205f909-bafe-4232-9015-36b525ac8211)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1c08d748-c020-4c29-bf79-d511624279b1)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1638e824-a8e7-48ae-bfff-905772c98983)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c8d16e9-0105-4add-857c-ee17d7b38c79)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2db0df23-b51e-4011-9d7d-b73ab23adf4d)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5054d1a6-2965-4347-989b-7d968a4b9875)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9b7b3eb0-3cca-4ac9-a2c6-069d0c6a70f5)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ad718b3e-f628-4cf9-92fe-82f8eaf8858e)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e8eb99c6-5b42-4e3a-a03d-d074a23263f5)
+
+
+{
+    "fileType": "Plan",
+    "geoFence": {
+        "circles": [
+        ],
+        "polygons": [
+        ],
+        "version": 2
+    },
+    "groundStation": "QGroundControl",
+    "mission": {
+        "cruiseSpeed": 15,
+        "firmwareType": 12,
+        "globalPlanAltitudeMode": 1,
+        "hoverSpeed": 5,
+        "items": [
+            {
+                "autoContinue": true,
+                "command": 178,
+                "doJumpId": 1,
+                "frame": 2,
+                "params": [
+                    1,
+                    1.34112,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "type": "SimpleItem"
+            },
+            {
+                "AMSLAltAboveTerrain": null,
+                "Altitude": 3.07848,
+                "AltitudeMode": 1,
+                "autoContinue": true,
+                "command": 22,
+                "doJumpId": 2,
+                "frame": 3,
+                "params": [
+                    0,
+                    0,
+                    0,
+                    null,
+                    39.2906189,
+                    -85.21254549999999,
+                    3.07848
+                ],
+                "type": "SimpleItem"
+            },
+            {
+                "AMSLAltAboveTerrain": null,
+                "Altitude": 3.1089599999999997,
+                "AltitudeMode": 1,
+                "autoContinue": true,
+                "command": 16,
+                "doJumpId": 3,
+                "frame": 3,
+                "params": [
+                    5,
+                    0,
+                    0,
+                    null,
+                    39.290677441725286,
+                    -85.21242845493745,
+                    3.1089599999999997
+                ],
+                "type": "SimpleItem"
+            },
+            {
+                "autoContinue": true,
+                "command": 178,
+                "doJumpId": 4,
+                "frame": 2,
+                "params": [
+                    1,
+                    1.430528,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "type": "SimpleItem"
+            },
+            {
+                "AMSLAltAboveTerrain": null,
+                "Altitude": 3.1394400000000005,
+                "AltitudeMode": 1,
+                "autoContinue": true,
+                "command": 16,
+                "doJumpId": 5,
+                "frame": 3,
+                "params": [
+                    5,
+                    0,
+                    0,
+                    null,
+                    39.29051529181098,
+                    -85.2124325814585,
+                    3.1394400000000005
+                ],
+                "type": "SimpleItem"
+            },
+            {
+                "autoContinue": true,
+                "command": 178,
+                "doJumpId": 6,
+                "frame": 2,
+                "params": [
+                    1,
+                    1.4752319999999999,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "type": "SimpleItem"
+            },
+            {
+                "AMSLAltAboveTerrain": null,
+                "Altitude": 0,
+                "AltitudeMode": 1,
+                "autoContinue": true,
+                "command": 21,
+                "doJumpId": 7,
+                "frame": 3,
+                "params": [
+                    0,
+                    0,
+                    0,
+                    null,
+                    39.290568,
+                    -85.2125471,
+                    0
+                ],
+                "type": "SimpleItem"
+            }
+        ],
+        "plannedHomePosition": [
+            39.29059337396191,
+            -85.21254665630224,
+            297
+        ],
+        "vehicleType": 2,
+        "version": 2
+    },
+    "rallyPoints": {
+        "points": [
+        ],
+        "version": 2
+    },
+    "version": 1
+}
+
+
 <br>
 
 ## 24.0621 mission test new
