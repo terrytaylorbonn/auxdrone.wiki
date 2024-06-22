@@ -1,3 +1,4 @@
+
 **[Home](Home)** 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
 - [ZiptieAI overview (sites/motivation/phases)](ZiptieAI-overview)
@@ -48,7 +49,7 @@
 
 **EPIC 3 - AI basic**
 
-– [7.2 JNano](Part-7-Jnano) 24.0612 
+- [7.2 JNano](Part-7-Jnano) 24.0612 
   - [7.2.1 Config object recognition](7.1-Config-object-recog)
   - [7.2.1 Kitchen build test](7.2-Flight-1-kitchen-test)
   - [7.2.2 Flight build test in outdoors](7.3-Flight-2-field-test)
@@ -74,7 +75,7 @@
 - [1.7 Sim PX4 Matlab UAV toolbox](10.8-SITL-Matlab-UAV-toolbox) 24.0222
 - [1.8 Sim PX4 Matlab AI sim](10.9-SITL-Matlab-AI) 24.0225
 
-**[5.3 FC firmware APIs](Part-11-FC-FW-APIs)**  
+**(10) [5.3 FC firmware APIs](Part-11-FC-FW-APIs)**  
 
 **(11) [ROS ecosystem](Part-12-ROS)** 
 
@@ -91,5 +92,7 @@
 **EPIC 5 – Advanced platforms**
   
 **(10) [Firmware/APIs (5)](Part-14-FW-dev)** 
+
 **(13) [Mission platforms (6b)](Part-15-Mission-platforms)** 24.0508
+
 **(14) [Special projects](Part-16-Special-projects)** 24.0602
