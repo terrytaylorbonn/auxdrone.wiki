@@ -9,7 +9,7 @@
 - You needed a lot more tech expertise. I imagine many critical components like GPS, IMU, receivers/transmitters, were much less capable, larger, and very complicated to set up.
 - Very importantly: No Youtube or Youtube AI search. No stackoverflow or similar sites. 
 
-But in 2024 you have all of the above. But you still missing, rather surprisingly, one major thing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
+In 2024 you have all of the above. But you still missing, rather surprisingly, one major thing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
 
 This wiki page explains why you need ZiptieAI. This is a shortened version of **\_why_ziptieai_.docx** on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
 
