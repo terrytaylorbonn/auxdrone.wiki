@@ -100,11 +100,20 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/16610db4-85c5-493b-98b6-5a33ae4a8fe6)
   
 
-#### Phase 5 (epic 5): Mission platforms / special projects
+#### Phase 5 (epic 5): Advanced platforms
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/397977ef-00fb-4107-aad8-249b2942b404)
 
-<!--
+
+
+
+
+
+
+
+
+
+<!-- ================================================================================
 
 #### Phase 5 (epic 3): Firmware / (Pixhawk) APIs
 
