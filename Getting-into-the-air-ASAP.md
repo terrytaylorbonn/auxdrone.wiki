@@ -7,9 +7,11 @@ This is the workflow:
 - 2 Buy Work tools (constant activity)
 - 3 Organize a work area
 - 4 Train in flight Simulator
-- 5 build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
-- 6 build/fly a Pixhawk (large) drone ASAP
-- 7 add AI to the Pixhawk drone ASAP
+- 5 (Epic 1) Build/fly an FPV (small) drone (recommended before trying to build an AI drone)
+- 6 (Epic 2) Build/fly a Pixhawk (large) drone
+- 7 (Epic 3) Add AI to the Pixhawk drone 
+
+PS: Why do I use the word "Epic" above? Because if you dont have experience and are not careful, you can go down a rabbit hole or hit the wall (run into an error you cant solve). So those first 3 epics are each a big deal, and a major accomplishment for any newbie.
 
 
 #### 1 Get a work laptop (optional)
