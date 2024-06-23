@@ -1,9 +1,11 @@
 24.0623 *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki structure right)*
 
+<!--
 How the ZiptieAI wiki (and Gdrive docs) got started:
 - I wanted to learn how to build intelligent drones.
 - I (surprisingly) never found a complete guide to getting started building/flying drones. So I searched the internet for any demo I could get working. 
 - I created this wiki (which I have probably reorg'd 100 times) and the Gdrive docx files as the primary documentation.
+-->
 
 ### This wiki (a work in progress) starts out with
 - **[Home](https://github.com/terrytaylorbonn/auxdrone/wiki/Home)**
