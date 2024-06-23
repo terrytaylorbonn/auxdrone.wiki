@@ -11,7 +11,7 @@
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
 
 **(0) [Reference](Reference)**
-- [Drone/AI Concepts](Concepts)
+- [0.1 Drone/AI Concepts](Concepts)
 - [0.1 Shopping list](Shopping-list) 
 - [0.2 Tech overviews](Tech-overviews)
 - [0.3 Config files](Config-files)
