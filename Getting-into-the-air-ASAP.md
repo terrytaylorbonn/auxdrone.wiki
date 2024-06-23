@@ -44,13 +44,7 @@ The most difficult part is acquiring the instincts for how to move the RC sticks
 
 The simulator does not have to be perfect. What you need is to get the instincts for how to move the sticks. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfa6b9bd-a716-4e55-a031-1165cfaa9afa)  
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6d0a899-c813-4388-9c73-337bc2fc4135)
-
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9721cd6a-f560-46cf-b1bb-89c2d4e608a9) 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/44122324-cced-4fca-bf6c-b0933fec4d15)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfa6b9bd-a716-4e55-a031-1165cfaa9afa)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6d0a899-c813-4388-9c73-337bc2fc4135) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/44122324-cced-4fca-bf6c-b0933fec4d15)
 
 
  
