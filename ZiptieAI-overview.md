@@ -1,4 +1,4 @@
-24.0621
+24.0623
 
 ZiptieAI overview
 - Sites (this wiki, Gdrive, websites)
@@ -75,7 +75,9 @@ But as of June 2024, the wiki reorg was more or less complete. It was then I sta
 
 #### Phase 1 (epics 1-3): Basic build/fly/document at least 1 platform variant for epics 1-3 (2024.01-06)
 
-What was originally the first part (phase 1) of this wiki (what I worked on in late 2023) is shown below in grey boxes (most of it is now epic 4 content). This happened because 
+Phase 1 is to get the content for the [Getting into the air ASAP](Getting-into-the-air-ASAP) in good shape. 
+
+Note: What was originally the first part (phase 1) of this wiki (what I worked on in late 2023) is shown below in grey boxes (most of it is now epic 4 content). This happened because 
 - I could not get my original plan target systems to work (parts (3) and (6) in diagram below).
 - I understood better what a newcomer needs to focus on (FPV simulators and actually flying FPV drone, NOT total simulation (SITL, Gazebo and ROS)).
 
@@ -87,18 +89,22 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 - Update concepts (you have to have hands-on experience to write the concepts)
 - Clean up references (concepts, tech refs, etc)
 
-
-
 #### Phase 3 (epics 1-3): Ardupilot (and Betaflight again) (other firmware?)
+
+Get the content in good shape (or create missing content) for doing what was done in [Getting into the air ASAP](Getting-into-the-air-ASAP) on other platforms (BF, AP). 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/68624cdc-6109-4cff-8aef-4b84d7afd2a2)
 
-#### Phase 4 (epic 4): AI advanced 
+#### Phase 4 (epic 4): AI advanced (the big focus)
+
+Advanced AI requires simulation (HITL, SITL), usage of various FC-resident API's (MavSDK, etc), ROS messaging, and AI algorithms. In phase 4 update/create the required content. I hope this will become my major focus before the end of 2024.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/16610db4-85c5-493b-98b6-5a33ae4a8fe6)
   
 
 #### Phase 5 (epic 5): Advanced platforms
+
+Not sure I would ever get into advanced platforms. For a one-man show like ZiptieAI that might be a bit too much. But I might try, and in any case I'd like to collect study material and ideas.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/397977ef-00fb-4107-aad8-249b2942b404)
 
