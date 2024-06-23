@@ -11,7 +11,7 @@
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
 
 **[Reference](Reference)**
-- [Drone/AI Concepts](Concepts) 24.0620
+- [Drone/AI Concepts](Concepts)
 - [Shopping list](Shopping-list) 
 - [Tech overviews](Tech-overviews)
 - [Config files](Config-files)
