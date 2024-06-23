@@ -1,9 +1,11 @@
-(24.0519) Surprisingly I have seen almost no focus on config files in documentation and youtube videos. Understanding these files and keeping backups of successful configs (I would think) are very important. Not sure yet... this is a WIP.
+24.0623 (24.0519) 
+
+Surprisingly I have seen almost no focus on config files in documentation and youtube videos. Understanding these files and keeping backups of successful configs (I would think) are very important. Not sure yet... this is a WIP.
 
 The goal of this part is to
 - Explain what all the possible config files are (my best guess is below)
 - Collect files for SBEE F405 and Pixhawk 6c (diagram below does not include 6c)
-- Store files regularly on the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) (these files may be referenced through the wiki docx's, but the idea is to store them centrally; mark them with the date/time)
+- Store files regularly on the [Gdrive]([Gdrive](https://drive.google.com/drive/folders/1-KQZwy69Tk_y4wuR_1ilemEDHWbPM6iR)) (these files may be referenced through the wiki docx's, but the idea is to store them centrally; mark them with the date/time)
 
 <!--
 *It is not the goal of this part to explain how to down/upload, flash, etc these files.*
