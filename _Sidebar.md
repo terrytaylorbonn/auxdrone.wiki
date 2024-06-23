@@ -24,7 +24,7 @@
 
 **(2) [SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV)** (24.0529)
 - [2.0 Technical overviews](2.0-Tech-overviews)
-- [2.1 MVP](2.1-MVP)
+- [2.1 MVP](2.1-MVP) (min viable platform)
 - [2.2 GPS](2.2-GPS)
 - [2.3 Video](2.3-Video)
 - [2.4 Carbon frame](2.4-Carbon-frame)
