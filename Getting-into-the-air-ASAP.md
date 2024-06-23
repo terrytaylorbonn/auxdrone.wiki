@@ -5,7 +5,7 @@ As a newcomer to the field, you probably want to get hands-on experience, to get
 This is the workflow:
 - 1 Get a work laptop (optional)
 - 2 Buy Work tools (constant activity)
-- 3 Organize Work area
+- 3 Organize a work area
 - 4 Train in flight Simulator
 - 5 build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
 - 6 build/fly a Pixhawk (large) drone ASAP
@@ -29,14 +29,14 @@ You need
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/90e4d75d-3f38-453e-b080-639dc2c6dd8b)
 
 
-#### 3 Work area 
+#### 3 Organize a work area 
 
 You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have Amazone prime). **Most major parts are delivered without a single extra screw, bolt, nut, or jumper.**
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f3d8b5d-1102-406c-bd22-996c888ebc67)
 
 
-#### 4 Train in flight Simulator
+#### 4 Train in flight simulator
 
 - Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone. 
 
@@ -44,7 +44,12 @@ The most difficult part is acquiring the instincts for how to move the RC sticks
 
 The simulator does not have to be perfect. What you need is to get the instincts for how to move the sticks. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfa6b9bd-a716-4e55-a031-1165cfaa9afa) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9721cd6a-f560-46cf-b1bb-89c2d4e608a9) 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfa6b9bd-a716-4e55-a031-1165cfaa9afa)  
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6d0a899-c813-4388-9c73-337bc2fc4135)
+
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9721cd6a-f560-46cf-b1bb-89c2d4e608a9) 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/44122324-cced-4fca-bf6c-b0933fec4d15)
 
 
