@@ -30,12 +30,10 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 
 
-
+<!-- 
 
 *I have rearranged the Git topics several times. So you may notice page headings that dont match the "TOC" on the right. I'll fix this later (page name changes are problematic).*
 
-
-<!-- 
 
 - [Latest progress](Latest-progress) (this is basically my personal blog)
 - [Project sites](Project-sites)
