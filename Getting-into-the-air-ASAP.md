@@ -1,3 +1,5 @@
+24.0623
+
 As a newcomer to the field, you probably want to get hands-on experience, to get your own AI drone in the air. ASAP (= about 9 weeks minimum).
 
 You will need the following:
@@ -61,7 +63,7 @@ PS: Why you cant put AI on the FPV (put this also in the wiki organization page)
 #### 6 (Epic 2) build/fly a Pixhawk (large) drone ASAP
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](Shopping-list).
-- 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [(6) Pix6c/PX4 (2a)](Part-6-Pix6c-AP). 
+- 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [(5) Pix6c/PX4 (2a)](Part-5-Pix6c-PX4). 
 
 *The FPV drone (small) and Pixhawk drone (large, for AI)*
 
