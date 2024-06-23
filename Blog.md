@@ -23,6 +23,17 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 ------------------
 ================================================================================================================= -->
 
+
+<br>
+
+## 24.0623 cleaning up wiki pages, gdrive folder names, file names, etc
+
+Needed to do this for a long time... WIP
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e4c95e5f-4c62-412d-bd93-70dd374a754a)
+
+
+
 <br>
 
 ## 24.0619 evening !!! first successful AI object recognition (person) / CC forces land / OUTDOOR test !!!
