@@ -3,7 +3,7 @@
 ZiptieAI overview
 - Sites (this wiki, Gdrive, websites)
 - Motivation (for creating ZiptieAI)
-- Phases (5 phases)
+- Phases (the 5 phases of my work on ZiptieAI)
 
 <br> 
 
