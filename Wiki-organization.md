@@ -48,7 +48,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
 - **[Epic 4: AI advanced](Wiki-organization#epic-4-ai-advanced)**.
 
-    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5a829b67-c845-4225-a9af-fc68e8a24ef1)
+    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f6c643a3-b346-41b4-86ea-dac0892ed69a)
 - **[Epic 5: Advanced platforms](Wiki-organization#epic-5-advanced-platforms)**. Build/fly drones for real-world mission platforms and run total simulations.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1785b61-5ca9-4f12-9467-82912d24c284)
