@@ -11,7 +11,7 @@ This is the workflow:
 - 6 (Epic 2) Build/fly a Pixhawk (large) drone
 - 7 (Epic 3) Add AI to the Pixhawk drone 
 
-PS: Why do I use the word "Epic" above? Because if you dont have experience and are not careful, you can go down a rabbit hole or hit the wall (run into an error you cant solve). So those first 3 epics are each a big deal, and a major accomplishment for any newbie.
+*PS: Why do I use the word "Epic" above? Because if you dont have experience and are not careful, you can go down a rabbit hole or hit the wall (run into an error you cant solve). So those first 3 epics are each a big deal, and a major accomplishment for any newbie.*
 
 
 #### 1 Get a work laptop (optional)
@@ -50,9 +50,6 @@ The simulator does not have to be perfect. What you need is to get the instincts
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1b8a7e5-2ffa-4436-934b-1a067cd9fe55)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fc22d19b-514a-42cb-961e-820b78429bd5) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a040be1f-9538-4104-82db-4f02fd75139e)
 
-
- 
-
 <!-- 
 - 0b (0) Glance overview the [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Reference)
   - [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list). You will need Amazon (I hate having to support Amazon myself).
@@ -60,24 +57,20 @@ The simulator does not have to be perfect. What you need is to get the instincts
   - [Config files](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-7-Config-files). Something that no youtube experts ever share. 
 -->
 
-#### 5 (Epic 1) build/fly an FPV (small) drone ASAP (recommended before trying to build an AI drone)
+#### 5 (Epic 1) Build/fly an FPV (small) drone (recommended before trying to build an AI drone)
 
 - 1 Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
 - 2 Build and fly the FPV copter as described in part [(2) SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aa087f2c-2356-40e7-ac70-a4575960eff3)
 
-
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
-PS: Why you cant put AI on the FPV (put this also in the wiki organization page)
+PS: Why you cant put AI on the FPV drone:
+- Its too small for the extra required AI components (companion computer (Jetson nano), Nano battery and camera; see screenshot at the bottom of this page).
+- FPV firmware does not have the required APIs (software such as Mavlink, Mavsdk, etc) for an AI copter.
 
-- FPV is too small for the extra required AI components (companion computer (jetson nano), battery for the nano, and camera; see screenshot at the bottom of this page).
-- FPV firware does not have the required APIs (softwate such as mavlink, mavsdk, etc) required for an AI copter.
-
-
-
-#### 6 (Epic 2) build/fly a Pixhawk (large) drone ASAP
+#### 6 (Epic 2) Build/fly a Pixhawk (large) drone
 
 - 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](Shopping-list).
 - 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [(5) Pix6c/PX4 (2a)](Part-5-Pix6c-PX4). 
@@ -88,7 +81,7 @@ PS: Why you cant put AI on the FPV (put this also in the wiki organization page)
 
 
 
-#### 7 (Epic 3) add AI to the Pixhawk drone ASAP
+#### 7 (Epic 3) Add AI to the Pixhawk drone
 
 
 - 5 Buy components
