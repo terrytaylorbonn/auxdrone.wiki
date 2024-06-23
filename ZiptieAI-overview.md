@@ -3,7 +3,7 @@
 ZiptieAI overview
 - Sites
 - Motivation (for creating ZiptieAI)
-- Phases (4 phases)
+- Phases (5 phases)
 
 <br> 
 
@@ -67,7 +67,7 @@ Which leaves me where? Its my hope that (with ZiptieAI as a personal project tha
 <br> 
 
 
-# Phases (4)
+# Phases (5)
 
 (just a rough plan; the future phases will undoubtedly differ from this plan)
 
@@ -95,21 +95,21 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/68624cdc-6109-4cff-8aef-4b84d7afd2a2)
 
-#### Phase 4 (epic 3): ROS + AI + SITL/HITL 
+#### Phase 4 (epic 4): AI advanced 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4143d67a-7d95-496d-b79b-ff43d72e074a)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/16610db4-85c5-493b-98b6-5a33ae4a8fe6)
   
+
+#### Phase 5 (epic 5): Mission platforms / special projects
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/397977ef-00fb-4107-aad8-249b2942b404)
+
+<!--
+
 #### Phase 5 (epic 3): Firmware / (Pixhawk) APIs
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e54f1d49-3b32-456f-a8e1-d51300f679ca)
 
-#### Phase 6 (epic 4): Mission platforms / special projects
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5e2e4977-9f4a-40f3-a7dd-781eb13bbb52)
-
-
-<!--
 
 ## Wiki / docx (Gdrive) development phases
 
