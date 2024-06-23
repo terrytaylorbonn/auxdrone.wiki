@@ -10,11 +10,11 @@
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
 
-**[Reference](Reference)**
+**(0) [Reference](Reference)**
 - [Drone/AI Concepts](Concepts)
-- [Shopping list](Shopping-list) 
-- [Tech overviews](Tech-overviews)
-- [Config files](Config-files)
+- [0.1 Shopping list](Shopping-list) 
+- [0.2 Tech overviews](Tech-overviews)
+- [0.3 Config files](Config-files)
 
 ----------------------
 
