@@ -23,7 +23,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 ------------------
 ================================================================================================================= -->
 
-
+<br>
 
 ## 24.0619 evening !!! first successful AI object recognition (person) / CC forces land / OUTDOOR test !!!
 
