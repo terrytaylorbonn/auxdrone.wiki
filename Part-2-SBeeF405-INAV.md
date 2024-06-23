@@ -1,17 +1,17 @@
-(reorganized 24.0520,0523,0528,0529,0622)
+24.0623 (reorganized 24.0520,0523,0528,0529,0622)
 
 
 Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B)) describes the following:
 
-24.0622 new
-- [2.0 Technical overviews](https://github.com/terrytaylorbonn/auxdrone/wiki/2.0-Tech-overviews)
-- [2.1 MVP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-MVP)
-- [2.2 GPS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-GPS)
-- [2.3 Video](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-Video)
-- [2.4 Carbon frame](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-Carbon-frame)
-- [2.5 Missions](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-Missions)
-- [2.6 Tuning (new)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.6-Tuning)
-- [2.7 Post-crash rebuild](https://github.com/terrytaylorbonn/auxdrone/wiki/2.7-Post-crash-rebuild) 24.0620
+
+- [2.0 Technical overviews](2.0-Tech-overviews)
+- [2.1 MVP(minimal viable platform](2.1-MVP)
+- [2.2 GPS](2.2-GPS)
+- [2.3 Video](2.3-Video)
+- [2.4 Carbon frame](2.4-Carbon-frame)
+- [2.5 Missions](2.5-Missions)
+- [2.6 Tuning (new)](2.6-Tuning)
+- [2.7 Post-crash rebuild](2.7-Post-crash-rebuild) 24.0620
 
 <!--
 24.0528 page names are not all correct.. but i think links all work, structure is correct.
