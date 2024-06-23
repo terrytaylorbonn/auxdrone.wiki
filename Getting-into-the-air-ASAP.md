@@ -2,8 +2,8 @@
 
 As a newcomer to the field, you probably want to get hands-on experience, to get your own AI drone in the air. ASAP (= about 9 weeks minimum).
 
-You will need the following:
-- 1 Buy Work laptop (maybe)
+This is the workflow:
+- 1 Get a work laptop (optional)
 - 2 Buy Work tools (constant activity)
 - 3 Organize Work area
 - 4 Train in flight Simulator
@@ -12,22 +12,26 @@ You will need the following:
 - 7 add AI to the Pixhawk drone ASAP
 
 
-#### 1 Get a Work laptop (maybe)
+#### 1 Get a work laptop (optional)
 
-You need to get a laptop just for working on drones if
-- You are concerned about installing unsigned SW (open source)
-- Your current PC is not powerful enough 
-- You dont have Win11 and Ubuntu.
+You need
+- Win11 and Ubuntu machine (I have been working on a Windows 11 i3 with 8GB ram and an i7 Ubuntu with 32GB). 
+- Possibly a laptop just for working on drones if you are concerned about installing unsigned software (some of the required open source software is not signed, meaning there is no security certificate chain to a root certificate that guarantees who the author is; this is a security risk, albeit minor in this case)
 
-#### 2 Buy required Work tools 
+#### 2 Buy required work tools 
 
-If you have something like Amazon prime, then you can get most stuff you need in 1-2 days. You will need to buy stuff lie
-- Solder gun, hex screwdrivers, shrink wrap, etc. If you are a newbie, you will need lots of little tools.
+- The [shopping list](Shopping-list) lists everything I bought in the first 6 months working on drones. I am not a fan of Amazon.com, but its indespensable for getting what you need. I spent total about $2500 for all the things I needed.
+- You will need to buy stuff like solder gun, hex screwdrivers, shrink wrap, etc. If you are a newbie, you will need lots of little tools. If you are missing one small thing, then you need to order from Amazon.
+- Consider Amazon prime, because you will often need something ASAP. I often made $10 orders, so the $15 monthly Prime membership was worth it. 
+
+*Below: Just a small portion of my Amazon purchases*
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/90e4d75d-3f38-453e-b080-639dc2c6dd8b)
 
 
 #### 3 Work area 
 
-You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have something like Amazon.com delivery). **Most major parts are delivered with not a single extra screw, bolt, nut, or jumper.**
+You need space. Clean space. If you lose one little component, you might not be able to make progress, and buying that component might not be that easy (especially if you dont have Amazone prime). **Most major parts are delivered without a single extra screw, bolt, nut, or jumper.**
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f3d8b5d-1102-406c-bd22-996c888ebc67)
 
