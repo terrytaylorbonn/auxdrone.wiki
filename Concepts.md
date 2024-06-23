@@ -159,12 +159,13 @@ basically you test your AI autonomous program safely on sim drone.
 
 - **[Part 5 Mission platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Mission-platform-build)**. STM32 tools, FC firmware dev and APIs, ROS, and wired comms.
 
+<br>
+<!--
+
 - **[Part 6 Mission platforms](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-6-Mission-platforms)**. Building specific mission platforms, such as for mine clearance of target lockon.
 
 
 
-<br>
-<!--
 *TODO: take simulink concepts from this doc [HAS_HITL_CONCEPTS_ML_8c_ML_Matlab_v24_24.0222.docx](https://drive.google.com/drive/folders/1fVs4uJFO2ZeZR7TNASCsFk_jhQbN-1_7)*
 -->
 
