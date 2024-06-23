@@ -44,7 +44,9 @@ The most difficult part is acquiring the instincts for how to move the RC sticks
 
 The simulator does not have to be perfect. What you need is to get the instincts for how to move the sticks. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1b8a7e5-2ffa-4436-934b-1a067cd9fe55)  ![image]![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fc22d19b-514a-42cb-961e-820b78429bd5) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a040be1f-9538-4104-82db-4f02fd75139e)
+*Below: Mowing wet grass with a drone, the RC (with sticks and switches), and simulator (with stick positions shown)*
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b1b8a7e5-2ffa-4436-934b-1a067cd9fe55)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fc22d19b-514a-42cb-961e-820b78429bd5) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a040be1f-9538-4104-82db-4f02fd75139e)
 
 
  
