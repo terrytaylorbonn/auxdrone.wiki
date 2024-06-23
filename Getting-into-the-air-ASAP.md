@@ -40,11 +40,11 @@ You need space. Clean space. If you lose one little component, you might not be 
 
 #### 4 Train in flight simulator
 
-- Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone. 
+- Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone. The most difficult part is acquiring the instincts for how to move the RC sticks. 
 
-The most difficult part is acquiring the instincts for how to move the RC sticks. I broke my FPV because I was flying on wet ground. I had the terrible habit of always adding throttle whenevever I was losing control of the copter. It got to high and too close to some trees, so I panicked and moved the throttle to 0. But I forgot to cut the engines (I was always getting my switches mixed up). Copter hit the ground and the props were cutting grass. After taking the copter apart and cleaning it up, reassembly, I discovered that the ESC (engine driver) was shot. $50 minimum repair costs. Could have been avoided had I trained more on the simulator. 
+I damaaged my FPV because I was flying on wet ground. I had the terrible habit of always adding throttle whenever I was losing control of the copter. When the copter got too high and too close to some trees, I panicked and moved the throttle to 0. But I forgot to disarm the engines (I was always getting my switches mixed up). The copter hit the ground, flipped over, and the props started cutting wet grass. After taking the copter apart and cleaning it up, reassembling it, I discovered that the ESC (motor driver) was shot. $50 minimum to replace. This could have been avoided had I trained more on the simulator. 
 
-The simulator does not have to be perfect. What you need is to get the instincts for how to move the sticks. 
+The simulator does not have to be perfect. What you need are the instincts for how to move the sticks. 
 
 *Below: Mowing wet grass with a drone, the RC (with sticks and switches), and simulator (with stick positions shown)*
 
