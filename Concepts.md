@@ -1,9 +1,9 @@
 24.0623
 
 This section describes the core ZiptieAI concepts
-- Ziptie drones
-- Drone AI
-- AI drone dev process (for pros)
+- 1 Ziptie drones
+- 2 Drone AI
+- 3 AI drone dev process (for pros)
 
 <!--
 - [Platform build goals](Mission-platforms)
@@ -13,7 +13,7 @@ This section describes the core ZiptieAI concepts
 - [Current dev process (24.06)](Dev-process-current)
 -->
 
-# Ziptie drones
+# 1 Ziptie drones
 
 There are basically 2 aspects to the ziptie concept.
 
@@ -35,7 +35,7 @@ And your future drones should always be built designed for modifications. For ex
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/84615938-84df-4f44-86c0-4ed21bcad54f) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d1389fab-6570-4d77-8ebb-0f61740a3bbe)
 
 
-# Drone AI
+# 2 Drone AI
 
 AI (object detect / recog) started out as the core focus of my ZiptieAI project (the drone was just the AI carrier). And it still is.
 
@@ -59,29 +59,29 @@ AI on a quadcopter typically runs on the
 
 What is (small cheap drone) AI?
 - Performed by FC:
-  - 1 Fly by wire (similar to modern jets).
-  - 2 Mission automation 
+  - 2.1 Fly by wire (similar to modern jets).
+  - 2.2 Mission automation 
 - Performed by CC:
-  - 3 Object detection / recognition
-  - 4 Pilot assistance (similar to driver assistance in modern cars).
-  - 5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
+  - 2.3 Object detection / recognition
+  - 2.4 Pilot assistance (similar to driver assistance in modern cars).
+  - 2.5 Autonomous flight (the drone can fly a pre-determined flight or modify the flight plan in response to external events)
 
 
-#### 1 Fly by wire (FC)
+#### 2.1 Fly by wire (FC)
 
 Just as in a modern fighter jet, the quadcopter pilot does not control the flight control surfaces (the 4 rotors). Instead, the pilot inputs flight commands using an RC. The flight controller (Pixhawk 6c for example) performs all of the complex flight control.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9ae9f3e3-5cbc-40b6-a2be-3be2c25260fe)
 
 
-#### 2 Mission automation
+#### 2.2 Mission automation
 
 Mission software (such as QGroundControl or Mission Planner) is used to create a flight plan that is uploaded to the FC.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/234b08b3-9256-490a-8817-806cbca45873)
 
 
-#### 3 Object detection / recognition
+#### 2.3 Object detection / recognition
 
 <!--
 low power, low cost, low weight, simpler apis
@@ -95,7 +95,7 @@ The AI for this project focuses mainly on object detection and recognition. The 
 
   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e8bb1a0d-a40c-4443-85f1-3c83634354f4)
 
-#### 4 Pilot assistance
+#### 2.4 Pilot assistance
 
 Object detection could be used to alert a pilot of some detected object. This could be really useful when a pilot is flying in a complex environment. This is comparable to collision avoidance and driver alert in modern cars.
 
@@ -103,7 +103,7 @@ Modern AI algorithms running on cheap HW can sometimes do a better job of detect
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/81ea4f2e-e0b0-4bf0-93ed-605524e9bb5b)
 
-#### 5 Autonomous drone control (by CC)
+#### 2.5 Autonomous drone control (by CC)
 
 An autonomous AI drone can
 - Fly the drone (continue the mission or return home) if the connection with the operator is lost.
@@ -114,7 +114,9 @@ An autonomous AI drone can
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d6fcb077-6611-425b-b2aa-c0e9e0672ef2)
 
 
-# AI drone dev process (for pros)
+# 3 AI drone dev process (for pros)
+
+(links below may be out of date; they are not maintained)
 
 This section shows how I originally (24 Jan) planned to approach building AI drones. Based on what I read, I thought that building flying drones was the easy part. So I focused first on simulation and AI (major efforts). 
 
