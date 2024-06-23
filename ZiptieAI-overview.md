@@ -76,8 +76,8 @@ But as of June 2024, the wiki reorg was more or less complete. It was then I sta
 #### Phase 1 (epics 1-3): Basic build/fly/document at least 1 platform variant for epics 1-3 (2024.01-06)
 
 What was originally the first part (phase 1) of this wiki (what I worked on in late 2023) is shown below in grey boxes (most of it is now epic 4 content). This happened because 
-- I could not get my original plan target systems to work.
-- I understood better what a newcomer needs to focus on (for example, FPV simulators and actually flying FPV drone, NOT total simulation (SITL, Gazebo and ROS).
+- I could not get my original plan target systems to work (parts (3) and (6) in diagram below).
+- I understood better what a newcomer needs to focus on (FPV simulators and actually flying FPV drone, NOT total simulation (SITL, Gazebo and ROS)).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c88d02b-8b0d-49a6-84b3-980b792142b8)
 
