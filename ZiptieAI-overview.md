@@ -83,7 +83,7 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c88d02b-8b0d-49a6-84b3-980b792142b8)
 
-#### Phase 2: Clean up the docs 023.06-2024.09
+#### Phase 2: Clean up the docs (2024.06-2024.09)
 
 - Clean up the step-by-step directions in the Gdrive docx's (take what are sometimes basically messy lab notes and distill into clean docx's)
 - Update concepts (you have to have hands-on experience to write the concepts)
@@ -93,8 +93,7 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 
 #### Phase 3 (epics 1-3): Ardupilot (and Betaflight again) (other firmware?)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c1aa99da-e879-4082-a0be-27cef8300c98)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/68624cdc-6109-4cff-8aef-4b84d7afd2a2)
 
 #### Phase 4 (epic 3): ROS + AI + SITL/HITL 
 
