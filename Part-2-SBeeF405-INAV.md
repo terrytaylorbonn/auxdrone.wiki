@@ -5,7 +5,7 @@ Part 4 ([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCX
 
 
 - [2.0 Technical overviews](2.0-Tech-overviews)
-- [2.1 MVP(minimal viable platform](2.1-MVP)
+- [2.1 MVP (minimal viable platform)](2.1-MVP)
 - [2.2 GPS](2.2-GPS)
 - [2.3 Video](2.3-Video)
 - [2.4 Carbon frame](2.4-Carbon-frame)
