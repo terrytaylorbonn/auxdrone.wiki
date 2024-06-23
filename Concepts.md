@@ -1,4 +1,4 @@
-0620
+24.0623
 
 This section describes the core ZiptieAI concepts
 - Ziptie drones
