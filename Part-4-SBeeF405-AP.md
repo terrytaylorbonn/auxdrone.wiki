@@ -1,6 +1,6 @@
-24.0528
+24.0623 (24.0528)
 
-([Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B))
+([Gdrive](https://drive.google.com/drive/folders/1AShzYk7a4CeFIJlZP-QnlX20ecRZrdSW))
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e35ad293-2246-489e-b12f-cd53efa32b20)
 
