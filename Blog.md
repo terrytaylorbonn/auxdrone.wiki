@@ -1,7 +1,7 @@
 
 <br>
 
-
+<!-- ==================================================================================================
 ## After 7 months, I've almost reached my main goal :)
 
 In late 2023, I started with drones by doing [total simulation](Part-1-Total-simulation) (it was winter). The key part of that youtube tutorial was the [object recognition mission](1.3a-Sim-AP-AI-yolo-obj-recog), in which the sim copter recognized a person and landed to give the person assistance. 
@@ -22,6 +22,8 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 <br>
 
 ------------------
+================================================================================================================= ->
+
 
 <br>
 
