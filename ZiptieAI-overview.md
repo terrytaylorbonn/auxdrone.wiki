@@ -3,7 +3,7 @@
 ZiptieAI overview
 - Sites
 - Motivation (for creating ZiptieAI)
-- Phases (~6 phases of this project)
+- Phases (4 phases)
 
 <br> 
 
@@ -67,7 +67,7 @@ Which leaves me where? Its my hope that (with ZiptieAI as a personal project tha
 <br> 
 
 
-# Phases (~6)
+# Phases (4)
 
 (just a rough plan; the future phases will undoubtedly differ from this plan)
 
@@ -81,8 +81,7 @@ What was originally the first part (phase 1) of this wiki (what I worked on in l
 - I could not get my original plan target systems to work.
 - I understood better what a newcomer needs to focus on (for example, FPV simulators and actually flying FPV drone, NOT total simulation (SITL, Gazebo and ROS).
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b829181a-67f0-4f6d-837f-78b5808539fa)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c88d02b-8b0d-49a6-84b3-980b792142b8)
 
 #### Phase 2: Clean up the docs 023.06-2024.09
 
