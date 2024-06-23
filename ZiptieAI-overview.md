@@ -1,7 +1,7 @@
 24.0621
 
 ZiptieAI overview
-- Sites
+- Sites (this wiki, Gdrive, websites)
 - Motivation (for creating ZiptieAI)
 - Phases (5 phases)
 
@@ -28,13 +28,11 @@ There are 4 main sites for the ZiptieAI project:
 
 ### 1 New career focus on AI
 
-I had to change jobs a few years ago because of the DoD "vaccination" mandate. I then worked on 2 6-month contracts (both extended to a year) for 2 different companies where my work was slowly micromanaged into something I could not claim as my own work. 
+I lost a dream job a few years ago because of the DoD "vaccination" mandate. I then worked on 2 6-month contracts (both extended to a year) for 2 different companies. The last job ended when the startup project failed. I wanted to take a break and study some things on my own. I started focusing on AI in October 2023. I was impressed with API's that made it possible to "easily" use some very complex algorithms (that worked amazingly well). 
 
-I needed a change. I started focusing on AI in October 2023. I was impressed with API's that made it possible to "easily" use some very complex algorithms (that worked amazingly well). 
+### 2 The AI drone "distraction" (AI on a ziptie'd quadcopter)
 
-### 2 AI drones (AI on a ziptie'd quadcopter)
-
-I was in Ukraine in late 2023 and was impressed by Ukrainian drone development. I started exploring drone simulation while in Ukraine. I assumed that building an actual drone (back in the USA) would be the easy part (wrong). The basic concept was:
+I was in Ukraine in late 2023 and was impressed by Ukrainian drone development. I started exploring drone simulation while in Ukraine. I assumed that building an actual drone (back in the USA) would be the easy part (wrong). I came up with the following concept for my drone studies:
 
   - **Ziptie drones**: Front-line Ukrainian soldiers often use zip ties to configure a drone package. My focus is on learning the components (HW and SW) that can quickly be  "ziptied" together for any mission. *Below: A zip tie drone on the cover of [The Economist](https://www.economist.com/leaders/2024/02/08/killer-drones-pioneered-in-ukraine-are-the-weapons-of-the-future)*.<br><br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cc9e76ef-51dc-4329-9b4a-17bc3940b1b3) <br><br>
