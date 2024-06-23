@@ -59,8 +59,8 @@ The simulator does not have to be perfect. What you need are the instincts for h
 
 #### 5 (Epic 1) Build/fly an FPV (small) drone (recommended before trying to build an AI drone)
 
-- 1 Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
-- 2 Build and fly the FPV copter as described in part [(2) SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV).
+- Buy the components (and required tools) for platform 1 (SBeeF405) in the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list).
+- Build and fly the FPV copter as described in part [(2) SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV).
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/aa087f2c-2356-40e7-ac70-a4575960eff3)
 
@@ -72,10 +72,15 @@ PS: Why you cant put AI on the FPV drone:
 
 #### 6 (Epic 2) Build/fly a Pixhawk (large) drone
 
-- 3 Buy the components (and required tools) for platform 2 (Pix6c) in the [shopping list](Shopping-list).
-- 4 Build a copter with a Pixhawk FC (which has the extra lifting capability and FC functionality required to support AI). Complete directions are (WIP) in part [(5) Pix6c/PX4 (2a)](Part-5-Pix6c-PX4). 
+A Pixhawk drone has the 
+- Extra lifting capacity
+- Required FC (flight controller) functionality to support AI
 
-*The FPV drone (small) and Pixhawk drone (large, for AI)*
+You need to 
+- Buy the components (and required tools) for the Pixhawk 6c X-500 platform (see the [shopping list](Shopping-list)).
+- Build/fly the copter as describes in part [(5) Pix6c/PX4 (2a)](Part-5-Pix6c-PX4). 
+
+*Below: The FPV drone (small) and Pixhawk drone (large, for AI)*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c1ccb9e-d28c-4d17-9590-0a02e960fc87)
 
