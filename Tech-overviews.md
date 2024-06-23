@@ -1,4 +1,4 @@
-24.0623 (v1 20.0521)
+24.0623 (v1 24.0521)
 
 - [FULL LIST for Sbee/INAV](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-tech-overviews)
 - [Full list for Pixhawk/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/Pix-tech-overviews)
