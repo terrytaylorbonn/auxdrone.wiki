@@ -88,11 +88,10 @@ You need to
 
 #### 7 (Epic 3) Add AI to the Pixhawk drone
 
+- Buy the required components
+- Follow the directions in part [(7) AI JNano (7.2)](Part-7-AI-Jnano) to add AI components (a companion computer and extra software components).
 
-- 5 Buy components
-- 6 Follow the directions in (WIP) part [(7) AI JNano (7.2)](Part-7-AI-Jnano) to add AI components (a companion computer and extra software components).
-
-Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red) Logitech 920s camera. 
+*Below: The Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red) Logitech 920s camera.*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0fa33ca-922a-4add-9f28-a12686c0dc5c)
 
