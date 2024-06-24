@@ -38,7 +38,7 @@ For details see the following docs on my Gdrive [8_eth_drone](https://drive.goog
 
 ----------------------------------
 
-# 5.1 STM32 tools
+# 14.1 (5.1) STM32 tools
 
 The following are my main testing notes for STM tools. ([Gdrive folder](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)):
 
@@ -67,9 +67,9 @@ all builds (px4, BF, ardu, etc) all in one file now 4.4-1_build_fw_(all)_v02_24.
 
 Hello sky, etc... new modules.. this is all in mission platform dev 5.2_ files.
 
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+--------------------------------
 
-# 4.4 Firmware build
+# 14.2 (4.4,5.2) Firmware build
 
 How to build the firmware
 
