@@ -57,6 +57,7 @@ This could maybe do with FPV? not sure...
 
 #  15.3 (6b.1) Mine clearance
 
+24.0508
 
 An AI drone would
   - Detect warm objects (object detection) 
