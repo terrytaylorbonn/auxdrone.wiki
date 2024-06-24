@@ -22,7 +22,7 @@
 
 **(1) [FPV simulators](FPV-simulators)** (inav notes 0608)
 
-**(2) [SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV)** (24.0529)
+**(2) [SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV)**
 - [2.0 Technical overviews](2.0-Tech-overviews)
 - [2.1 MVP](2.1-MVP) (min viable platform)
 - [2.2 GPS](2.2-GPS)
@@ -52,7 +52,7 @@
 
 **EPIC 3 - AI basic**
 
-**(7) [AI JNano (7.2)](Part-7-AI-Jnano) 24.0622**
+**(7) [AI JNano (7.2)](Part-7-AI-Jnano)**
   - [7.1 Config object recog (Jnano+cam)](7.1-Config-object-recog)
   - [7.2 Kitchen build/test](7.2-Flight-1-kitchen-test)
   - [7.3 Field build/test](7.3-Flight-2-field-test)
