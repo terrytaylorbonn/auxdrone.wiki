@@ -76,9 +76,9 @@
 - [10.4 SITL AP Lidar obj avoid](10.4-SITL-Lidar-obj-avoid)
 - [10.5 SITL AP Drone swarm](10.5-SITL-Swarm)
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
-- [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 24.0219
-- [10.8 SITL PX4 Matlab UAV toolbox](10.8-SITL-Matlab-UAV-toolbox) 24.0222
-- [10.8 SITL PX4 Matlab AI sim](10.9-SITL-Matlab-AI) 24.0225
+- [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
+- [10.8 SITL PX4 Matlab UAV toolbox](10.8-SITL-Matlab-UAV-toolbox)
+- [10.9 SITL PX4 Matlab AI sim](10.9-SITL-Matlab-AI) 
 
 **(11) [FC FW APIs (5.3)](Part-11-FC-FW-APIs)**  
 
