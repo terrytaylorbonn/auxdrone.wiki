@@ -1,3 +1,5 @@
+24.0624
+
 In this part 3 ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)) a real Pixhawk (AP/PX4) (below right in red) is used. The rest of the copter components (frame, motors, IMU, GPS, motor control, etc) are all simulated. 
 
    
@@ -6,6 +8,12 @@ In this part 3 ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_
 
 This section describes HITL (hardware in the loop; a real FC) simulation.
 
+- [9.1 HITL PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/9.1-HITL-PX4) 24.0320
+- xx[9.2 HITL Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/9.2-HITL-AP)
+- [9.3 HITL Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/9.3-HITL-Matlab). Matlab is used to simulate the world (sensor inputs, flight dynamics, etc).
+
+<!--
 - [3.1 HITL PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-HITL-PX4) 24.0320
 - [3.2 HITL Ardupilot](https://github.com/terrytaylorbonn/auxdrone/wiki/3.2-HITL-Ardupilot)
 - [3.3 HITL Matlab](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-HITL-Matlab). Matlab is used to simulate the world (sensor inputs, flight dynamics, etc). 
+-->
