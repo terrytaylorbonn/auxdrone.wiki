@@ -48,18 +48,14 @@ The following are my main testing notes for STM tools. ([Gdrive folder](https://
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/24c9b126-c913-477c-a6f6-c3ae97c2a805)
 
 
-------------------------
+--------------------------------
 
-[Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
+# 14.2 (4.4,5.2) Firmware build
 
 How to build the firmware 
 - 4.4-1_BUILD_FW_(overview, notes, theirs, etc)_v01_24.0430.docx
 - 4.4-2_BUILD_PX4_UBU_(mine-works)_v04_24.0512.docx
 - 4.4-X_px4_firmware_reinstall_24.0328.docx
-
-
-
-[Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
 
 24.0517
 
@@ -67,9 +63,7 @@ all builds (px4, BF, ardu, etc) all in one file now 4.4-1_build_fw_(all)_v02_24.
 
 Hello sky, etc... new modules.. this is all in mission platform dev 5.2_ files.
 
---------------------------------
-
-# 14.2 (4.4,5.2) Firmware build
+--
 
 How to build the firmware
 
