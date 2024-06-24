@@ -88,27 +88,24 @@ I was going to have FC FW dev in several sections, but moved it all here
 
 # 14.2b (4.4-2/5.2-1 hello sky) PX4 DEV (WORKS! hello sky)
 
+**14.2b_(5.2-1)_modify_px4_ubu_(mine-works)_v06_24.0513_0624.docx**
 
 24.0508 TERRY: here focus on modifying PX4 firmware. 
-
-<br>
 
 24.0505 got my first px4 (px4 = copter firmware) custom module working 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b6f129fa-d2da-48f9-87ae-d073227965f2)
 
+<!--
 see
 - ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)) 
 5.2-1_MODIFY_PX4_UBU_(mine-works_v04_24.0512.docx (added hello sky)
-
 my goal in new few months is to
 - make more px4 mods (small ones) to understand how it works. 
 - focus on understanding mavlink/mavsdk, uart interfaces, etc
 - goal is (among other things) stealth mode (control drone over a wire, no wireless xmissions)
-
-
  - 5.2b_4.4-1_build_fw_(all)_v02_24.0430_0517.docx
-
+-->
 
 <!--
 this came from 4.4 
