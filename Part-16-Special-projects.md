@@ -1,25 +1,22 @@
-(v01 24.0602) 
+24.0624 (v01 24.0602) 
 
 This part is for anything unusual (not AI related) to add to drone, such as "radar", wired comms, etc.
 
-Right now only contains 2 sections:
-- [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth). The idea is to have a drone that makes no wireless comm emissions.
-- [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar). Not sure about this.. Just discovered today. Seems to be a way to discover those (uavs) around you if they have the same equipment? Or is it like real radar?
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/62ade22b-cc82-4826-97c5-1bca431940b4)
-
-- [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) 
-
----------------------
-
+<!--
 - MERGE  - [X.6 Stealth (wired comms)](5.6-Stealth) (crsf arduino) 
 - MERGE  - [5.5 TxRx dev](5.5-TxRx-dev) 24.0512
 - MERGE  - [X.2 ESP32 Radar](X.2-ESP32-Radar) 
 - MERGE  - [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) 
+-->
 
 -------------------
 
-# 5.6 Stealth
+# 16.1 (5.6) Stealth (wired)
+
+<!-- originally here:
+- [X.6 Stealth (wired comms)](https://github.com/terrytaylorbonn/auxdrone/wiki/5.6-Stealth). The idea is to have a drone that makes no wireless comm emissions. -->
+
 
 This video talks about the importance in the future of operating drones under constant EW (electronic warfare) measures (jamming). The "wired" or "stealth" drone is all about avoiding wireless xmissions to
 - avoid detection
@@ -56,7 +53,7 @@ https://github.com/ZZ-Cat/CRSFforArduino
 
 ------------------------------------
 
-# 5.5 TxRx dev
+# 16.2 (5.5) TxRx dev
 
 Created 24.0512.
 
@@ -68,9 +65,15 @@ Modifying / dev for the TX(RC) RX (Tx12 FW, companion, etc).
 
 --------------------------------
 
-# X.2 ESP32 Radar
+# 16.3 (X.2) ESP32 Radar
 
 (v01 24.0602)
+
+<!-- originally here
+- [X.2 ESP32 Radar](https://github.com/terrytaylorbonn/auxdrone/wiki/X.2-ESP32-Radar). Not sure about this.. Just discovered today. Seems to be a way to discover those (uavs) around you if they have the same equipment? Or is it like real radar?
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/62ade22b-cc82-4826-97c5-1bca431940b4) -->
+
+
 
 
 ## (22.0417 mr.d) Updating and setting up ESP32 Radar, previously iNav Radar 
@@ -107,9 +110,14 @@ Connecting the RCWL-0516 Microwave Radar Proximity Sensor to the ESP32
 
 ----------------------------------
 
-# X.3 Optical flow lidar range finder
+# 16.4 (X.3) Optical flow lidar range finder
 
 (24.0602 added)
+
+<!-- originally here
+- [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) -->
+
+
 
 Google "inav flow"
 
