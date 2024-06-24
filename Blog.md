@@ -28,10 +28,11 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0623 cleaning up wiki pages, gdrive folder names, file names, etc
 
+<!--
 Needed to do this for a long time... WIP
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b11ca923-37bf-4cd3-acbd-f2d6ca3e6ee0)
-
+-->
 
 <br>
 
