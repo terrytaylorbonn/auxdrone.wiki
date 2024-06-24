@@ -1,5 +1,8 @@
 24.0624 (v01 24.0602) 
 
+[gdrive](https://drive.google.com/drive/folders/1xBfN6KBiBVqFI86-ckxt-OuqaRzE2iqg)
+
+
 This part is for anything unusual (not AI related) to add to drone, such as "radar", wired comms, etc.
 
 
@@ -28,7 +31,7 @@ https://youtu.be/OWrkBHWd3gs?t=1908
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4abb8a90-430f-4a16-a7a8-c444a1cb34e9)
 
-The following are my main testing notes for wired (stealth) connections on a drone. ([Gdrive folder](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)):
+The following are my main testing notes for wired (stealth) connections on a drone. :
 
 - 5.6-1_wired_pi5_cam_v14_24.0415.docx
 - 5.6-2a_wired_uart_forward_rc_v03_24.0416.docx 
@@ -58,8 +61,6 @@ https://github.com/ZZ-Cat/CRSFforArduino
 Created 24.0512.
 
 Modifying / dev for the TX(RC) RX (Tx12 FW, companion, etc).
-
-([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP))
 
 - 5.5_build_edgetx_fw+companion+sim+lib_v03_24.0515.docx (was 5.5_build_edgetx_v02_24.0512.docx)
 
