@@ -60,7 +60,7 @@ How to build the firmware
 
 need to move some stuff.
 
-14.2a_(5.2b_4.4-1)\_build_fw_(all)_v03_24.0430_0517_0624 (delimiter \ in markdown)
+**14.2a_(5.2b_4.4-1)\_build_fw_(all)_v03_24.0430_0517_0624** (delimiter \ in markdown)
 
 
 
