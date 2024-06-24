@@ -1,5 +1,7 @@
 24.0624 (v01 24.0602) 
 
+24.0624 "16.1_" and "16.2_" added to gdrive file names.
+
 [gdrive](https://drive.google.com/drive/folders/1xBfN6KBiBVqFI86-ckxt-OuqaRzE2iqg)
 
 
@@ -33,12 +35,12 @@ https://youtu.be/OWrkBHWd3gs?t=1908
 
 The following are my main testing notes for wired (stealth) connections on a drone. :
 
-- 5.6-1_wired_pi5_cam_v14_24.0415.docx
-- 5.6-2a_wired_uart_forward_rc_v03_24.0416.docx 
-- 5.6-2b_wired_decode_uart_crsf_(vincent)_v01_24.0427.docx 
-- 5.6-3_wired_pppd-ros2_v03_24.0420.docx
-- 5.6-4_wired_mavlink_nano_6c_v22_24.0417.docx
-- 5.6-5_wired_tx12_js_mp_sitl_6c_v02_24.0330.docx 
+- 16.1_(5.6)-1_wired_pi5_cam_v14_24.0415.docx
+- 16.1_(5.6)-2a_wired_uart_forward_rc_v03_24.0416.docx 
+- 16.1_(5.6)-2b_wired_decode_uart_crsf_(vincent)_v01_24.0427.docx 
+- 16.1_(5.6)-3_wired_pppd-ros2_v03_24.0420.docx
+- 16.1_(5.6)-4_wired_mavlink_nano_6c_v22_24.0417.docx
+- 16.1_(5.6)-5_wired_tx12_js_mp_sitl_6c_v02_24.0330.docx 
 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fd63616c-963f-4684-970e-78a70f61c08d)
@@ -62,7 +64,7 @@ Created 24.0512.
 
 Modifying / dev for the TX(RC) RX (Tx12 FW, companion, etc).
 
-- 5.5_build_edgetx_fw+companion+sim+lib_v03_24.0515.docx (was 5.5_build_edgetx_v02_24.0512.docx)
+- 16.2_(5.5)_build_edgetx_fw+companion+sim+lib_v03_24.0515.docx (was 5.5_build_edgetx_v02_24.0512.docx)
 
 --------------------------------
 
