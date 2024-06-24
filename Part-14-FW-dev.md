@@ -25,7 +25,7 @@ The following are my main testing notes for STM tools. ([Gdrive folder](https://
 - **1_stm_v03_24.0430.docx**. 
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/63930cae-e1a1-4cb1-ae3f-6c8bb2896a20)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/24c9b126-c913-477c-a6f6-c3ae97c2a805)
 
 MORE STUFF......
 
