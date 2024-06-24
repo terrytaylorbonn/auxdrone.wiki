@@ -53,10 +53,12 @@ My activities for the first half of 2024 were were 80% drone and 20% AI.
 
 My goal is not to make money with ZiptieAI, but to use what I've learned (self-learned) to get a project manager/owner or developer job. 
 
+
+<!--
 The author of the excellent "Intelligent drone simulation" video series (part (10) [SITL (total sim) (1)](Part-10-SITL)) said (5 years ago) that he stopped for working with drones for a while because he ran out of money. Apparently there was not a lot of money to be made in open-source drones (drones were not a profession, just a hobby). 
 
 The reason for that is probably because most professional applications of drones require a lot of re-development of many of the open source components. There was a period during the early stages of Ukraine war where there was a big market for "ziptied" drones, but that period will soon be over. The Ukrainians have formed private companies that are doing what western companies did ~5 years ago, namely switching to more customized development. 
-
+-->
 
 <br> 
 
