@@ -100,7 +100,7 @@
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 
-**(16) [Special projects](Part-16-Special-projects)**
+**(16) [Special projects (5.5,5.6)](Part-16-Special-projects)**
 
 -------------------------
 
