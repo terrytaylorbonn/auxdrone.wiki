@@ -2,12 +2,13 @@
 
 A really complex aspect of building a drone or AI drone is how to buy components, reliable sources, etc. 
 
-I created a Google sheets list of my purchases. 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6cc303ec-423c-4110-b8b8-4d94a5f214ff)
+I created a Google sheets list of my purchases (from downloaded amazon list). 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/58ba873c-50f6-4b54-a300-c8aab983e8e3)
 
 - ASIN = Amazon ID
 - ZAI EPIC = The first epic I needed the component for. "_RC" refers to the TX/RX (RC controller and receiver).
-- Some small items you may not need. 
+- Some small items you may not need.
+- A few items were bought from getfpv.com. 
 
 In the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) there are 3 files
 - 0.2a_shopping_list_OVERVIEW_v01_24.0624.docx (how to download Amazon lists)
