@@ -54,7 +54,7 @@ The following are my main testing notes for STM tools. ([Gdrive folder](https://
 
 How to build the firmware (PX4 fail (see 14.2b), AP, INAV?, BF). need to move some stuff.
 
-14.2a_(5.2b_4.4-1)\_build_fw_(all)_v03_24.0430_0517_0624
+14.2a_(5.2b_4.4-1)\_build_fw_(all)_v03_24.0430_0517_0624 (delimiter \ in markdown)
 
 
 
