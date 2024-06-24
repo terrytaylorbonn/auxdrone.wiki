@@ -50,7 +50,7 @@ The following are my main testing notes for STM tools. ([Gdrive folder](https://
 
 --------------------------------
 
-# 14.2a (4.4-1,5.2b) ALL OTHERS (Firmware build
+# 14.2a (4.4-1,5.2b) BUILD (FW, GCS, etc)
 
 How to build the firmware 
 - 4.4-1_BUILD_FW_(overview, notes, theirs, etc)_v01_24.0430.docx
@@ -85,7 +85,7 @@ i think the idea is all fw dev in one place.
 
 --------------------------------------------------- 
 
-# 14.2b (4.4-2/5.2-1 hello sky) PX4 (ONLY) FC firmware dev
+# 14.2b (4.4-2/5.2-1 hello sky) FW DEV (PX4 ONLY)
 
 
 24.0508 TERRY: here focus on modifying PX4 firmware. 
