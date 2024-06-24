@@ -1,3 +1,5 @@
+24.0624
+
 In this part 1 ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)) all components are simulated (including the world). This kind of simulation is valuable because
 - The flight computer (FC) controls all surfaces (just the rotors). Simple Mavlink commands are sent to FC to fly the copter. Therefore copter reaction to flight commands can be simulated accurately.
 - Ground control stations (QGC, MP) are computer based anyway.
@@ -8,20 +10,21 @@ In this part 1 ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T5
 For Ardupilot
 
 
-- [1.1 Sim AP Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1-Sim-AP-core)
-- [1.2 Sim AP C++ mission as ROS node](https://github.com/terrytaylorbonn/auxdrone/wiki/1.2-Sim-AP-cpp-mission-as-ROS-node)
-- [1.3a Sim AP AI Yolo obj recog](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3a-Sim-AP-AI-yolo-obj-recog)
-- [1.3b Sim AP Lidar obj avoid](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3b-Sim-AP-lidar-obj-avoid)
-- [1.4 Sim AP Drone swarm](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Sim-AP-swarm)
-- [1.5 Sim AP Flight planners](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-Sim-AP-flight-planners)
+- [10.1 SITL AP Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/10.1-SITL-core)
+- [10.2 SITL AP C++ mission as ROS node](https://github.com/terrytaylorbonn/auxdrone/wiki/10.2-SITL-cpp-mission-as-ROS-node)
+- [10.3 SITL AP AI Yolo obj recog](https://github.com/terrytaylorbonn/auxdrone/wiki/10.3-SITL-AI-yolo-obj-recog)
+- [10.4 SITL AP Lidar obj avoid](https://github.com/terrytaylorbonn/auxdrone/wiki/10.4-SITL-Lidar-obj-avoid)
+- [10.5 SITL AP Drone swarm](https://github.com/terrytaylorbonn/auxdrone/wiki/10.5-SITL-Swarm)
+- [10.6 SITL AP Flight planners](https://github.com/terrytaylorbonn/auxdrone/wiki/10.6-SITL-Flight-planners)
+
 
 
 For PX4
 
-- [1.6 Sim PX4 Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.6-Sim-PX4-core) 24.0219
-- [1.7 Sim PX4 Matlab UAV toolbox](https://github.com/terrytaylorbonn/auxdrone/wiki/1.7-Sim-PX4-Matlab-UAV-toolbox) 24.0222
-- [1.8 Sim PX4 Matlab AI sim](https://github.com/terrytaylorbonn/auxdrone/wiki/1.8-Sim-Matlab-AI) 24.0225
-For PX4
+- [10.7 SITL PX4 Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/10.7-SITL-PX4-core) 24.0219
+- [10.8 SITL PX4 Matlab UAV toolbox](https://github.com/terrytaylorbonn/auxdrone/wiki/10.8-SITL-Matlab-UAV-toolbox) 24.0222
+- [10.8 SITL PX4 Matlab AI sim](https://github.com/terrytaylorbonn/auxdrone/wiki/10.9-SITL-Matlab-AI) 24.0225
+
 
 PS1: I include Matlab for one reason because I read that parts of the PX4 code were auto-generated from Matlab.
 
