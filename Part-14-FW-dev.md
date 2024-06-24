@@ -161,6 +161,15 @@ For details see the following docs on my Gdrive [8_eth_drone](https://drive.goog
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5e1d58f7-1043-4429-974f-7d7cb61431f9)
 
+--------------------------------------------
+
+Nothing (there are no Gdrive docs) yet for the following topics (Probably would NOT dev (modify) the FPV FW, but its mentioned here for completeness ).
+
+# 14.3 AP dev (nothing) 
+
+# 14.4 INAV dev (nothing) 
+
+# 14.5 BF dev (nothing) 
 
 
 
