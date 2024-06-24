@@ -1,4 +1,4 @@
-24.0624 (tried to make sense of this chaos... the most important doc is the 4.4-2 = 5.2-1_modify...(mine works) 0513 that has "hello sky" (search "nsh> px4_simple_all"))
+24.0624 *(tried to make sense of this chaos... the most important doc is the 4.4-2 = 5.2-1_modify...(mine works) 0513 that has "hello sky" (search "nsh> px4_simple_all"))*
 
 0622 several of these links no longer belong here.
 
