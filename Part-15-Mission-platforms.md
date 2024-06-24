@@ -57,6 +57,12 @@ This could maybe do with FPV? not sure...
 
 #  15.3 (6b.1) Mine clearance
 
+
+An AI drone would
+  - Detect warm objects (object detection) 
+  - Recognize which objects are mines (object recognition)
+  - Take any required action (autonomously) 
+
 A real build for something like the following.
 
 Feb 2024 one my favorite Taiwanese bloggers (Mark from "Mark Space") posted a (as usual technically excellent) video that kind of sums up the kind of stuff I wanted to learn to do with an AI drone. 
@@ -73,21 +79,6 @@ In the screenshot below note the red square. This is the mission map from the mi
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d96ad39-6838-42bd-a79e-11adbde492d9)
 
-An AI drone would
-  - Detect warm objects (object detection) 
-  - Recognize which objects are mines (object recognition)
-  - Take any required action (autonomously) 
-
-24.0508 TERRY
-
-here describe a mine clearance platform (a specific config that will be built).
-
-A specific build.
-
-This would use the tech intro'd in 
-- [real ai hw](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
-- [basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build)
-- any required extra [advanced plaform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) (in this case infrared)
 
    
 ------------------------------
