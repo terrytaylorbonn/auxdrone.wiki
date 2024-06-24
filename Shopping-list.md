@@ -16,7 +16,7 @@ In the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrS
 - 0.2c_shopping_list_OLD_v10_24.0525.docx (my old manually (cut and paste) created list with screeshots of components)
 
 
-
+<br><br>
 
 ------------
 
