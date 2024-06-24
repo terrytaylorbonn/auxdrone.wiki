@@ -17,8 +17,6 @@ In the [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrS
 
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6032f962-8f84-4524-beaf-1004c40ea219)
-
 
 ------------
 
