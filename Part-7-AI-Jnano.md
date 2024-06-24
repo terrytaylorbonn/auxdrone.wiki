@@ -7,9 +7,9 @@ This is the big goal I have had for 6 months (I had a lot of other goals along t
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1bb8d34b-6472-4ed1-b0dd-490cf14b9ff4)
 
 There are 3 basic stages (there were a lot of small problems, so the docs are perhaps still a bit chaotic):
-- [7.1 Config object recog](7.1-Config-object-recog)
-- [7.2 Kitchen flight test](7.2-Flight-1-kitchen-test)
-- [7.3 Field flight test](7.3-Flight-2-field-test)
+- [7.1 Config object recog (Jnano+cam)](7.1-Config-object-recog)
+- [7.2 Kitchen build/test](7.2-Flight-1-kitchen-test)
+- [7.3 Field build/test](7.3-Flight-2-field-test)
 
 
 
