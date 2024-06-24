@@ -110,28 +110,18 @@ my goal in new few months is to
  - 5.2b_4.4-1_build_fw_(all)_v02_24.0430_0517.docx
 
 
-
-
-<br>
-<br>
-
-#### this came from 4.4 
-
+<!--
+this came from 4.4 
 [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
-
 How to build the firmware
-
 - 4.4-1_BUILD_FW_(overview, notes, theirs, etc)_v01_24.0430.docx
 - 4.4-2_BUILD_PX4_UBU_(mine-works)_v04_24.0512.docx
 - 4.4-X_px4_firmware_reinstall_24.0328.docx
 - [Gdrive](https://drive.google.com/drive/folders/1WlY6zvOpCwWWgh_mhLvZRCXwSPR9WZ7B).
-
 24.0517
-
 all builds (px4, BF, ardu, etc) all in one file now 4.4-1_build_fw_(all)_v02_24.0430_0517.docx
-
 Hello sky, etc... new modules.. this is all in mission platform dev 5.2_ files.
-
+-->
 
 --------------------------------------------
 
