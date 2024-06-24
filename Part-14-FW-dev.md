@@ -2,12 +2,12 @@
 
 [Gdrive](https://drive.google.com/drive/folders/1UB0YYRwvOiypQgdH-G6jRY56FckDb3-2)
 
-This part describes how to dev (modify) the firware ( 
+This part describes how to dev (modify) the firware
 - 14.1 (5.1) STM32 tools
 - 14.2 (4.4,5.2) PX4 build/dev
-- 14.3 AP dev (nothing) ??
+- 14.3 AP dev (nothing) ?? (no Gdrive docs)
 
-Note: Probably would dev the FPV FW, but its mentioned here for completeness (I have no info yet)
+Note: Probably would NOT dev (modify) the FPV FW, but its mentioned here for completeness (there are no Gdrive docs)
 - 14.4 INAV dev (nothing) ??
 - 14.5 BF dev (nothing) ??
 
