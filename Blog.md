@@ -26,7 +26,12 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
-## 24.0623 cleaning up wiki pages, gdrive folder names, file names, etc
+## 24.0623-24 cleaning up wiki pages, gdrive folder names, file names, etc
+
+Updated [shopping list](Shopping-list) added.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/68320da7-4573-4070-95a4-1298e4f34213)
+
 
 <!--
 Needed to do this for a long time... WIP
