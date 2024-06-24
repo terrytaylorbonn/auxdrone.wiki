@@ -13,7 +13,7 @@ When I started, I needed something like ZiptieAI, but never found it. So I decid
 - 3 Document in detail and (most importantly) create a logical explanation of the core concepts. 
 -->
 
-If you want to skip all this wiki "Home" intro stuff, and get started right now building your first drone, then go to **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**.
+If you want to get started right now building your first drone, then skip to **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**.
 
 <!--
  for detailed step-by-step instructions to
