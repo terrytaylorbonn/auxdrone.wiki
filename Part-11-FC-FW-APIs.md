@@ -1,17 +1,16 @@
-24.0508 TERRY:
+24.0624 (24.0508)
 
-describe "apis" for each FW
-(to me, using mavlink is an api to the FC FW)
+TERRY: My understand is that things work like this:
+- There is a mavlink API ("server") on PX4/AP FW's. Upon receiving Mavlink commands, this API executes required commands to FC to carry out the Mavlink request.
+- There are 4 "libraries" that run on a CC that sends Mavlink commands 
+  - 1 Pymavlink. Python to mavlink.
+  - 2 MAVSDK. Various programming languages (python, c, etc) to mavlink.
+  - 3 Dronekit. XX?? to mavlink.
+  - 4 MAVROS. ROS to mavlink.
 
-- ardu
-  - mavproxy, mavlink
-  - ???
-
-- px4 ??
-
-- bf?
-
-- inav ?
+There is no such API on 
+- BF ?
+- INAV ?
 
 ## Drone Programming Libraries 2021 Intelligent Quads
 https://www.youtube.com/watch?v=XpkEi7tFZGc
