@@ -3,6 +3,7 @@
 A really complex aspect of building a drone or AI drone is how to buy components, reliable sources, etc. 
 
 I created a Google sheets list of my purchases (from downloaded amazon list). 
+
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/58ba873c-50f6-4b54-a300-c8aab983e8e3)
 
 - ASIN = Amazon ID
