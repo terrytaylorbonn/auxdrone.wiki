@@ -52,7 +52,7 @@ The following are my main testing notes for STM tools. ([Gdrive folder](https://
 
 # 14.2a (4.4-1,5.2b) BUILD (FW, GCS, etc)
 
-<html>14.2a_(5.2b_4.4-1)_build_fw_(all)_v03_24.0430_0517_0624</html>
+<html>14.2a_(5.2b_4.4-1)_build_fw_(all)_v03_24.0430_0517_0624</html><br>
 
 How to build the firmware with different modules included
 
