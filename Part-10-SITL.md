@@ -17,8 +17,6 @@ For Ardupilot
 - [10.5 SITL AP Drone swarm](https://github.com/terrytaylorbonn/auxdrone/wiki/10.5-SITL-Swarm)
 - [10.6 SITL AP Flight planners](https://github.com/terrytaylorbonn/auxdrone/wiki/10.6-SITL-Flight-planners)
 
-
-
 For PX4
 
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/10.7-SITL-PX4-core) 24.0219
