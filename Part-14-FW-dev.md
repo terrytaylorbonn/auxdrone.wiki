@@ -94,7 +94,7 @@ I was going to have FC FW dev in several sections, but moved it all here
 
 24.0505 got my first px4 (px4 = copter firmware) custom module working 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b6f129fa-d2da-48f9-87ae-d073227965f2)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b640bb1b-c544-4f35-b238-809fa86a23f8)
 
 <!--
 see
