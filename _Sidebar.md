@@ -98,9 +98,9 @@
   
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
 
-**(15) [Mission platforms (6b)](Part-15-Mission-platforms)** 24.0508
+**(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 
-**(16) [Special projects](Part-16-Special-projects)** 24.0602
+**(16) [Special projects](Part-16-Special-projects)**
 
 -------------------------
 
