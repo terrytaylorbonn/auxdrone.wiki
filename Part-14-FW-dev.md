@@ -1,11 +1,10 @@
 24.0624 *(tried to make sense of this chaos... the most important doc is the 4.4-2 = 5.2-1_modify...(mine works) 0513 that has "hello sky" (search "nsh> px4_simple_all"))*
 
-0622 several of these links no longer belong here.
-
 - 14.1 (5.1) STM32 tools
 - 14.2 (4.4,5.2) FW build/dev
 
-<!-- 24.0528,0612
+<!-- 0622 several of these links no longer belong here.
+24.0528,0612
 - ?? [5.1 STM32 tools](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-STM32-tools)
 - [5.2 FC firmware dev](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2-FC-firmware-dev) 24.0512
 - [5.3 FC firmware APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/5.3-FC-firmware-APIs)
