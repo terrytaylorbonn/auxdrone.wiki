@@ -62,6 +62,7 @@ need to move some stuff.
 
 **14.2a_(5.2b_4.4-1)\_build_fw_(all)_v03_24.0430_0517_0624** (delimiter \ in markdown)
 
+*Does this include hello sky? if os, just leave out the "hello sky" stuff... need to modify this doc later to show just building with specified modules, not creating new modules.*
 
 
 24.0528 i wrote *"after i get the copters all flying (sbee -- inav, bf, (AP); pix -- px4, (ap)), then come back to this section to clean all this up. i think the idea is all fw dev in one place."*  CLEANED UP 24.0624
@@ -85,7 +86,7 @@ I was going to have FC FW dev in several sections, but moved it all here
 
 --------------------------------------------------- 
 
-# 14.2b (4.4-2/5.2-1 hello sky) FW DEV (PX4 ONLY)
+# 14.2b (4.4-2/5.2-1 hello sky) PX4 DEV (WORKS! hello sky)
 
 
 24.0508 TERRY: here focus on modifying PX4 firmware. 
@@ -130,14 +131,6 @@ How to build the firmware
 all builds (px4, BF, ardu, etc) all in one file now 4.4-1_build_fw_(all)_v02_24.0430_0517.docx
 
 Hello sky, etc... new modules.. this is all in mission platform dev 5.2_ files.
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
-How to build the firmware
-
-with different modules included First build (this actually includes the "hello sky" custom mod... but just building the firmware would be the same... just leave out the "hello sky" stuff... need to modify this doc later to show just building with specified modules, not creating new modules (not sure if this makes sense :) ) ):
-
-4.4-2_BUILD_PX4_UBU_(mine-works)_v04_24.0512.docx
 
 
 --------------------------------------------
