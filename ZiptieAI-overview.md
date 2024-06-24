@@ -1,4 +1,4 @@
-24.0623
+24.0624
 
 ZiptieAI overview
 - Sites (this wiki, Gdrive, websites)
@@ -77,17 +77,21 @@ But as of June 2024, the wiki reorg was more or less complete. It was then I sta
 
 Phase 1 is to get the content for the [Getting into the air ASAP](Getting-into-the-air-ASAP) in good shape. 
 
+<!--
 Note: What was originally the first part (phase 1) of this wiki (what I worked on in late 2023) is shown below in grey boxes (most of it is now epic 4 content). This happened because 
 - I could not get my original plan target systems to work (parts (3) and (6) in diagram below).
 - I understood better what a newcomer needs to focus on (FPV simulators and actually flying FPV drone, NOT total simulation (SITL, Gazebo and ROS)).
+-->
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7c88d02b-8b0d-49a6-84b3-980b792142b8)
 
 #### Phase 2: Clean up the docs (2024.06-2024.09)
 
+<!--
 - Clean up the step-by-step directions in the Gdrive docx's (take what are sometimes basically messy lab notes and distill into clean docx's)
 - Update concepts (you have to have hands-on experience to write the concepts)
 - Clean up references (concepts, tech refs, etc)
+-->
 
 #### Phase 3 (epics 1-3): Ardupilot (and Betaflight again) (other firmware?)
 
@@ -97,14 +101,14 @@ Get the content in good shape (or create missing content) for doing what was don
 
 #### Phase 4 (epic 4): AI advanced (the big focus)
 
-Advanced AI requires simulation (HITL, SITL), usage of various FC-resident API's (MavSDK, etc), ROS messaging, and AI algorithms. In phase 4 update/create the required content. I hope this will become my major focus before the end of 2024.
+Advanced AI requires simulation (HITL, SITL), usage of various FC-resident API's (MavSDK, etc), ROS messaging, and AI algorithms. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/16610db4-85c5-493b-98b6-5a33ae4a8fe6)
   
 
 #### Phase 5 (epic 5): Advanced platforms
 
-Not sure I would ever get into advanced platforms. For a one-man show like ZiptieAI that might be a bit too much. But I might try, and in any case I'd like to collect study material and ideas.
+Not sure I'd ever get around to doing these, but I'd like to keep track of idea just in case. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/397977ef-00fb-4107-aad8-249b2942b404)
 
