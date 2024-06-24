@@ -28,7 +28,7 @@ There are 4 main sites for the ZiptieAI project:
 
 ### 1 New career focus on AI
 
-I lost a dream job a few years ago because of the DoD "vaccination" mandate. I then worked on a couple of contracts. I wanted to take a break and work on my own thing. I started focusing on AI in October 2023. I was impressed with API's that made it possible to "easily" use some very complex algorithms (that worked amazingly well). 
+I lost a great job a few years ago because of the DoD "vaccination" mandate. I then worked on a couple of contracts. I started working on my own project in late 2023, focusing on AI. I was impressed with API's that made it possible to "easily" use some very complex algorithms (that worked amazingly well). 
 
 ### 2 The AI drone "distraction" (AI on a ziptie'd quadcopter)
 
