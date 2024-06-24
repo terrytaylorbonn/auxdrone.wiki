@@ -140,27 +140,6 @@ with different modules included First build (this actually includes the "hello s
 4.4-2_BUILD_PX4_UBU_(mine-works)_v04_24.0512.docx
 
 
-<br>
-<br>
-
-
-
-#### === clean this up later ==================================
-
-
-ardu?
-
-can you do this for 
-- BF
-- INAV
-
-
-DISTILL THIS >>>>>>>>>>>>>>>>>
-
-For details see the following docs on my Gdrive [8_eth_drone](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY) (these docs became part of a new project 8_eth_drone).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5e1d58f7-1043-4429-974f-7d7cb61431f9)
-
 --------------------------------------------
 
 Nothing (there are no Gdrive docs) yet for the following topics (Probably would NOT dev (modify) the FPV FW, but its mentioned here for completeness ).
