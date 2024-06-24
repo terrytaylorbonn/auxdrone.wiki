@@ -8,7 +8,8 @@ When I started, I needed something like ZiptieAI, but never found it. So I basic
 - 1 Research existing docs.
 - 2 Duplicate any hands-on tutorials that I could get working.
 - 3 Document in detail and (most importantly) create a logical explanation of the core concepts. 
-<br>![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
+<br>
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
 
 If you want to skip all this wiki "Home" intro stuff, and get started right now building your first drone, then go to **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**.
 
