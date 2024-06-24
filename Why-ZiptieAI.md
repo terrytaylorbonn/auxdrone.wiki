@@ -11,7 +11,7 @@
 
 **In 2024** you have all of the above. But one major thing is (rather surprisingly) still missing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
 
-**This wiki page explains why you need ZiptieAI**. This is a shortened version of \_why_ziptieai_.docx on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
+**This wiki page explains why you need ZiptieAI**.  
 
 - 1 Why its so difficult to get started in the quadcopter world
 - 2 Example: The arduous process I went through to setup an RC/receiver
