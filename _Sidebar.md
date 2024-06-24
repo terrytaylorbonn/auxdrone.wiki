@@ -4,7 +4,7 @@
 
 **[Home](Home)** 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
-- [ZiptieAI overview (sites/motivation/phases)](ZiptieAI-overview)
+- [ZiptieAI overview](ZiptieAI-overview)
 - [Wiki organization (5 epics)](Wiki-organization)
 - [Blog (build/test progress)](Blog)
 
