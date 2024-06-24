@@ -52,6 +52,8 @@ The following are my main testing notes for STM tools. ([Gdrive folder](https://
 
 # 14.2a (4.4-1,5.2b) BUILD (FW, GCS, etc)
 
+**14.2a_(5.2b_4.4-1)\_build_fw_(all)_v03_24.0430_0517_0624** (delimiter \ in markdown)
+
 How to build the firmware 
 - PX4 fail (see 14.2b)
 - AP
@@ -59,8 +61,6 @@ How to build the firmware
 - BF
 
 need to move some stuff.
-
-**14.2a_(5.2b_4.4-1)\_build_fw_(all)_v03_24.0430_0517_0624** (delimiter \ in markdown)
 
 *Does this include hello sky? if os, just leave out the "hello sky" stuff... need to modify this doc later to show just building with specified modules, not creating new modules.*
 
