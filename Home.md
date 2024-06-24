@@ -6,11 +6,12 @@ ZiptieAI (**a work-in-progress that I started 6 months ago**) provides detailed 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
 
+<!--
 When I started, I needed something like ZiptieAI, but never found it. So I decided to create it. My approach was to
 - 1 Research existing docs.
 - 2 Duplicate any hands-on tutorials that I could get working.
 - 3 Document in detail and (most importantly) create a logical explanation of the core concepts. 
-   
+-->
 
 If you want to skip all this wiki "Home" intro stuff, and get started right now building your first drone, then go to **[Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)**.
 
