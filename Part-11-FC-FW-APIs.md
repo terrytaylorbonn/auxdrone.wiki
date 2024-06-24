@@ -14,6 +14,10 @@ TERRY: My understand is that things work like this:
   - 3 Dronekit. XX?? to mavlink.
   - 4 MAVROS. ROS to mavlink.
 
+INCLUDE GCS's????
+  - 5 QGC
+  - 6 MP
+
 There is no such API on 
 - BF ?
 - INAV ?
