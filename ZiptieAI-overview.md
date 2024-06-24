@@ -65,11 +65,13 @@ The reason for that is probably because most professional applications of drones
 
 # Phases (5)
 
+<!-- 
 *Just a rough plan; the future phases will undoubtedly differ from this plan.*
 
 I have reorganized the wiki probably once a month for the first half of 2024. I would find something in the internet I could get to work, document my steps, and as a result I understood one more piece of the puzzle that was the big picture concepts. And how to organize this wiki. It was a long process.
 
 But as of June 2024, the wiki reorg was more or less complete. It was then I started to focus on phases. I came up with 3 main phases for the ZiptieAI project. Phase 1 is nearing completion right now (24.0621).
+-->
 
 #### Phase 1 (epics 1-3): Basic build/fly/document at least 1 platform variant for epics 1-3 (2024.01-06)
 
