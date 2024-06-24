@@ -142,7 +142,7 @@ with different modules included First build (this actually includes the "hello s
 
 --------------------------------------------
 
-Nothing (there are no Gdrive docs) yet for the following topics (Probably would NOT dev (modify) the FPV FW, but its mentioned here for completeness ).
+Nothing for 14.3-5 yet (probably would NOT modify INAV/BF).
 
 # 14.3 AP dev (nothing) 
 
