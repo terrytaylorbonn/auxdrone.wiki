@@ -25,6 +25,17 @@ MERGED THE FOLLOWING
 - MERGE  - [5.2 FC firmware dev](5.2-FC-firmware-dev) **24.0512** 
 -->
 
+-----------------------------------
+
+14.0 what about these 8_eth_drone docs??
+
+For details see the following docs on my Gdrive [8_eth_drone](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY) (these docs became part of a new project 8_eth_drone).
+
+<!-- ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/568adccc-e3fb-4d77-84e3-8236b5280e3f) -->
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5eaaae80-f258-4d32-ad3a-e7f9e8c36cca)
+
+
 ----------------------------------
 
 # 5.1 STM32 tools
@@ -36,11 +47,6 @@ The following are my main testing notes for STM tools. ([Gdrive folder](https://
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/24c9b126-c913-477c-a6f6-c3ae97c2a805)
 
-MORE STUFF......
-
-For details see the following docs on my Gdrive [8_eth_drone](https://drive.google.com/drive/folders/1XhYtd5LolvhXh7U9fOOmTGYEgGunSxJY) (these docs became part of a new project 8_eth_drone).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/568adccc-e3fb-4d77-84e3-8236b5280e3f)
 
 ------------------------
 
