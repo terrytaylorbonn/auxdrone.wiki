@@ -3,15 +3,15 @@
 
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
 
-20 years ago building drones without assistance would have been next to impossible or would have required a lot more money and time (some of my comments below are a guess, because I did not try to build drones until early 2024).
+**20 years ago** building drones without assistance would have been next to impossible or would have required a lot more money and time (some of my comments below are a guess, because I did not try to build drones until early 2024).
 - There was no Amazon prime. You need lots of small parts ASAP (see my [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)).
 - Most parts are from China. 20 years ago they were probably a lot harder to get, if they even existed. If you bought western made parts, then the cost was probably much higher.
 - You needed a lot more tech expertise. I imagine many critical components like GPS, IMU, receivers/transmitters, were much less capable, larger, and very complicated to set up.
 - Very importantly: No Youtube or Youtube AI search. No stackoverflow or similar sites. 
 
-In 2024 you have all of the above. But one major thing is (rather surprisingly) still missing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
+**In 2024** you have all of the above. But one major thing is (rather surprisingly) still missing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
 
-This wiki page explains why you need ZiptieAI. This is a shortened version of **\_why_ziptieai_.docx** on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
+**This wiki page explains why you need ZiptieAI**. This is a shortened version of **\_why_ziptieai_.docx** on the [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). 
 
 - 1 Why its so difficult to get started in the quadcopter world
 - 2 Example: The arduous process I went through to setup an RC/receiver
