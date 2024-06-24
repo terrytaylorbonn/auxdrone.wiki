@@ -15,4 +15,4 @@ There is no such API on
 ## Drone Programming Libraries 2021 Intelligent Quads
 https://www.youtube.com/watch?v=XpkEi7tFZGc
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/804a25c1-078b-49e6-aea0-66e9b93f5e87)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/074d6778-fe09-48b6-a84e-97eb2e63ba92)
