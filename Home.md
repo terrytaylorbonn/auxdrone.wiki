@@ -2,7 +2,7 @@
 
 <!-- ZiptieAI (a work-in-progress that I started 6 months ago) provides detailed instructions and conceptual guidance for building AI drones. I worked without assistance and with no prior experience with drones/AI. Therefore this wiki has been modified constantly, but now the organization and concepts are fairly stable.-->
 
-I started the ZiptieAI wiki in early 2024 to organize the detailed instructions and conceptual guidance I was creating for building AI drones (I was updating/rewriting instructions I found in the internet). Since I had no prior experience with drones/AI and I worked without assistance, the wiki has was a very "dynamic" work-in-progress. However, recently the organization and concepts have finally stabilized. <!-- This wiki (WIP) describes in detail what I did (without assistance and no prior experience). -->
+I started the ZiptieAI wiki in early 2024 to organize the detailed instructions and conceptual guidance I was creating for building AI drones (I was updating/rewriting instructions I found in the internet). Since I had no prior experience with drones/AI and I worked without assistance, the wiki has been a very "dynamic" work-in-progress. However, recently the organization and concepts have finally stabilized. <!-- This wiki (WIP) describes in detail what I did (without assistance and no prior experience). -->
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
 
