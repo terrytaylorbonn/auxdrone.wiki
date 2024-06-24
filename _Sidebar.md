@@ -53,7 +53,7 @@
 **EPIC 3 - AI basic**
 
 **(7) [AI JNano (7.2)](Part-7-AI-Jnano) 24.0622**
-  - [7.1 Config object recog](7.1-Config-object-recog)
+  - [7.1 Config object recog (Jnano+cam)](7.1-Config-object-recog)
   - [7.2 Kitchen flight test](7.2-Flight-1-kitchen-test)
   - [7.3 Field flight test](7.3-Flight-2-field-test)
 
