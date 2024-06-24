@@ -1,9 +1,11 @@
+24.0624 (gdrive empty)
+
 In this part describe the construction of specific mission build platforms ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
 
-- 6b.0a (FPV) Minefield mapping
-- 6b.0b (FPV) Stealth drone (burst comms)
-- 6b.1 (AI) Mine clearance
-- 6b.2 (AI) Target lockon
+- 15.1 (6b.0a) (FPV) Minefield mapping
+- 15.2 (6b.0b) (FPV) Stealth drone (burst comms)
+- 15.3 (6b.1) (AI) Mine clearance
+- 15.4 (6b.2) (AI) Target lockon
 
 <!--
 OLD 
@@ -22,10 +24,9 @@ This would use the tech intro'd in
 -->
 
 
-
 ------------------------
 
-# 6b.0a Minefield mapping
+# 15.1 (6b.0a) Minefield mapping
 
 Use INAV missions to fly over a mine field.
 
@@ -41,7 +42,7 @@ https://youtu.be/6gnIvz4b7Qk
 
 ------------------------
 
-# 6b.0b Stealth drone burst comms
+# 15.2 (6b.0b) Stealth drone burst comms
 
 24.0529
 
@@ -51,23 +52,10 @@ Rather than a troublesome, cumbersome fiber link, you simply limited comms to sm
 
 This could maybe do with FPV? not sure...
 
-----------------------------
 
-24.0508 TERRY
+---------------------------
 
-here describe a mine clearance platform (a specific config that will be built).
-
-A specific build.
-
-This would use the tech intro'd in 
-- [real ai hw](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
-- [basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build)
-- any required extra [advanced plaform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) (in this case infrared)
-
-
-===========================================
-
-#  6b.1 Mine clearance
+#  15.3 (6b.1) Mine clearance
 
 A real build for something like the following.
 
@@ -89,10 +77,22 @@ An AI drone would
   - Detect warm objects (object detection) 
   - Recognize which objects are mines (object recognition)
   - Take any required action (autonomously) 
+
+24.0508 TERRY
+
+here describe a mine clearance platform (a specific config that will be built).
+
+A specific build.
+
+This would use the tech intro'd in 
+- [real ai hw](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-2-Real-AI-HW)
+- [basic platform build](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-4-Platform-build)
+- any required extra [advanced plaform tech](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-5-Platform-advanced) (in this case infrared)
+
    
 ------------------------------
 
-# 6b.2 Target lockon
+# 15.4 (6b.2) Target lockon
 
 TERRY: somethign that would lock on a target and pursue
 (without requiring pilot).
