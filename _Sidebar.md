@@ -97,8 +97,8 @@
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
 
 **(14b) [Matlab (added 24.0625)](Part-14b-Matlab)** 
-- [10.8 SITL PX4 Matlab UAV toolbox](10.8-SITL-Matlab-UAV-toolbox)
-- [10.9 SITL PX4 Matlab AI sim](10.9-SITL-Matlab-AI) 
+- [14b.1 (SITL PX4) Matlab UAV toolbox](14b.1-Matlab-UAV-toolbox)
+- [14b.2 (SITL PX4) Matlab AI sim](14b.2-Matlab-AI) 
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 
