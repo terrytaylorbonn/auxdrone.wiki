@@ -1,8 +1,11 @@
-24.0623 (24.0612,0619,0622)
+24.0625 (24.0612,0619,0622)
 
 ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY))
 
 This is the big goal I have had for 6 months (I had a lot of other goals along the way): To get a copter in the air that has a CC that does object recognition and sends a simple command to the copter to land. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/023ec881-4e2c-4125-b2a6-0daadc10a507)
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1bb8d34b-6472-4ed1-b0dd-490cf14b9ff4)
 
