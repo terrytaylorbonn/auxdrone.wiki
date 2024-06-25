@@ -118,7 +118,8 @@ How it works:
 
 - [(9) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-9-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL; use the real drone peripherals such as the RC, Rx, camera, etc). This allows testing of the AI flight algorithms safely before the first real flight. 
  
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c7e503f8-c71d-402e-8070-45fbf3910714) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ea1b108f-9041-411b-b899-165c8a204b36)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/eeb3a5a8-03f2-453b-9200-a73d7c123685)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c7e503f8-c71d-402e-8070-45fbf3910714) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ea1b108f-9041-411b-b899-165c8a204b36)
 
 
 
