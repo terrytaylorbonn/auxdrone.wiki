@@ -32,6 +32,15 @@ I will add the port numbers later.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b0cb83b-61c1-48d4-a39a-af96401902ed) 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4dc83066-c7eb-4509-a5d3-2dd191f09799)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a5d87e6a-5884-4f36-81d2-c8c1f70dd08a)
 
+
+
+There is also good IQuads video fro MavROS. MAVROS (should be called ROSMAV) takes ROS messages and sends out over Mavlink. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1e803fb7-83f3-4f52-bf85-7effa7ad933f)
+
+
+
+
 # 3 From Eduard docs/videos
 
 
@@ -54,10 +63,5 @@ This is a very important topic, but one I avoided early because
 - Complex installation and configuration. ROS2 is a complete rewrite of ROS1! What could go wrong?
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3cf4a06f-77d8-4c5b-9e13-2a7a3e48ba5b)
-
-
-There is also MavROS that links MavLink and ROS. Endless fun with all these new toys (after the basic AI drone has been built).
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1e803fb7-83f3-4f52-bf85-7effa7ad933f)
 
 
