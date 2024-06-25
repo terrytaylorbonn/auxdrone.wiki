@@ -1,4 +1,4 @@
-24.0623 *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
+24.0625 *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
 
 <!--
 How the ZiptieAI wiki (and Gdrive docs) got started:
@@ -123,16 +123,22 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
 
 
-- [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
-
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
- 
-
-
-
-- [(11) FC firmware APIs (Pix6c/PX4) (5)](Part-11-FC-FW-APIs) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). Explore the FC firmware APIs (MavLink, MavSDK, etc) to understand what FC functionality is available to the CC.
+- [(11) FC firmware API (Pix6c/PX4) (5)](Part-11-FC-FW-APIs) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). The Mavlink "server" runs on the FC. Other devices (CC, GCS's, etc) can use the FC Mavlink API (server) to interact with the FC by exchanging Mavlink messages with the FC using the following "local" (not on the FC; on the PC, CC, etc) APIs:
+- PyMavLink
+- MavProxy (??) (can this be used as programmtic API?)
+- MavSDK
+- DroneKit
+- MAVROS
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d7631c7-0316-452f-ad14-e077cc0d8751)
+
+
+## Drone Programming Libraries 2021 Intelligent Quads
+https://www.youtube.com/watch?v=XpkEi7tFZGc
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/074d6778-fe09-48b6-a84e-97eb2e63ba92)
+
+
 
 - [(12) ROS ecosystem (Pix6c/PX4)](Part-12-ROS) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
 
@@ -150,6 +156,13 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
     - (2) real world.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/53cbc096-667c-4c01-87fc-f63844aaa253) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4031da38-3964-41c0-856b-8877a8fab203)
+
+- [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). HITL is probably the preferred simulation, but SITL is in some ways easier and probably accurate enough for simple AI flight algorithms. *Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones.*      
+
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
+ 
+
+
 
 
 <!-- ==============================================================================
