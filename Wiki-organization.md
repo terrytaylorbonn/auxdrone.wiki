@@ -13,7 +13,7 @@ How the ZiptieAI wiki (and Gdrive docs) got started:
 - **[Reference](Reference)**. 
   - [Drone/AI Concepts](Concepts) 24.0620
   - [Shopping list](Shopping-list). shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right parts (with decent quality) and paying safely was a challenge (I worked in China for years).
-  - [Tech overviews](Tech-overviews). Tech overviews + config files for the FPV/AI drone builds. Amazingly none of the Youtube expert videos provide such info.
+  - [Tech overviews](Tech-overviews). Tech overviews + config files for the FPV/AI drone builds. 
   - [Config files](Config-files)
 
 
