@@ -129,7 +129,7 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
   - MavSDK
   - DroneKit
   - MAVROS
-For more info see [Drone Programming Libraries 2021 Intelligent Quads](https://www.youtube.com/watch?v=XpkEi7tFZGc) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/074d6778-fe09-48b6-a84e-97eb2e63ba92)
+  - For more info see [Drone Programming Libraries 2021 Intelligent Quads](https://www.youtube.com/watch?v=XpkEi7tFZGc) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/074d6778-fe09-48b6-a84e-97eb2e63ba92)
 
 
 - [(12) ROS ecosystem (Pix6c/PX4)](Part-12-ROS) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
