@@ -30,30 +30,14 @@ I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use 
 -->
 
 The first 4 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
-- [13.1 AI Ubuntu](https://github.com/terrytaylorbonn/auxdrone/wiki/13.1-AI-CC-Ubuntu) 
-- [13.2 AI PI5](https://github.com/terrytaylorbonn/auxdrone/wiki/13.2-AI-CC-PI5)
-- [13.3 AI PI4](https://github.com/terrytaylorbonn/auxdrone/wiki/13.3-AI-CC-PI4)
-- [13.4 AI Jetson Nano](https://github.com/terrytaylorbonn/auxdrone/wiki/13.4-AI-CC-Jnano)
-- [13.5 AI STM](https://github.com/terrytaylorbonn/auxdrone/wiki/13.5-AI-CC-STM) 24.0430
-- [13.6 AI study](https://github.com/terrytaylorbonn/auxdrone/wiki/13.6-AI-Study)
+- [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu). Haarcascades and mediapipe gestures running on the Ubuntu (documents 2_B1.1,2,3, 23.0122-0131). I started using Ubuntu as the first test platform (instead of PI4/Nano) to avoid issues (such as camera drivers; PI4/Nano used their custom version of 18.04 Ubuntu). 
+- [13.2 AI PI5](13.2-AI-CC-PI5)
+- [13.3 AI PI4](13.3-AI-CC-PI4). Haarcascades, TF-lite, and mediapipe face meshes (document 2_B2, 23.0119-0121).
+- [13.4 AI Jetson Nano](13.4-AI-CC-Jnano). OpenCV, haarcascades (documents 2_B3_2a-1, 2_B3_3a, 23.0110-0118; 2_B3_2a describes Nvidia tutorials, for which I had trouble getting the camera other drivers setup).
+- [13.5 AI STM](13.5-AI-CC-STM). Covers AI implmentations on STM hardware.
 
-
-
-
-
-- **[2.1 AI Ubuntu](2.1-AI-Ubuntu)**. Haarcascades and mediapipe gestures running on the Ubuntu (documents 2_B1.1,2,3, 23.0122-0131). I started using Ubuntu as the first test platform (instead of PI4/Nano) to avoid issues (such as camera drivers; PI4/Nano used their custom version of 18.04 Ubuntu).
-
-
-- **[2.2 AI PI4](2.2-AI-PI4)**. Haarcascades, TF-lite, and mediapipe face meshes (document 2_B2, 23.0119-0121). 
-
-- **[2.3 AI Jetson Nano](2.3-AI-Jetson-Nano)**. OpenCV, haarcascades (documents 2_B3_2a-1, 2_B3_3a, 23.0110-0118; 2_B3_2a describes Nvidia tutorials, for which I had trouble getting the camera other drivers setup).
-
-- **[2.4 AI STM](2.4-AI-STM)**. Covers AI implmentations on STM hardware.
-
-The last section covers:
-
-- [2.5 AI study](2.5-AI-study). This section includes mainly the hands-on demos I did when I first started out studying AI. 
-
+Last section:
+- [13.6 AI study](13.6-AI-Study). This section includes mainly the hands-on demos I did when I first started out studying AI. 
 
 ========================================
 
