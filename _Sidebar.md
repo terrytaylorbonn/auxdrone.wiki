@@ -73,7 +73,7 @@
 
 **(12) [ROS (+ROSMAV)](Part-12-ROS)** 
 
-**(13) [CC AI (2)](Part-13-AI-CC)** 
+**(13) [CC AI (+ Mavlink) (2)](Part-13-AI-CC)** 
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
 - [13.2 AI PI5](13.2-AI-CC-PI5) 
 - [13.3 AI PI4](13.3-AI-CC-PI4) 
