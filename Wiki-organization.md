@@ -130,7 +130,7 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
   - MavProxy (??) (can this be used as programmtic API?)
   - MavSDK
   - DroneKit
-  - MAVROS
+  - MAVROS (covered in next part (12) ROS)
   - For more info see [Drone Programming Libraries 2021 Intelligent Quads](https://www.youtube.com/watch?v=XpkEi7tFZGc) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/074d6778-fe09-48b6-a84e-97eb2e63ba92)
 
 
