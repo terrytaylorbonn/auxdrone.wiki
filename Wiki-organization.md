@@ -173,7 +173,7 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
 ### Epic 5: Advanced platforms 
 
-*Firmware customization, Matlab , Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone). *
+*Firmware customization, Matlab , Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone).*
 
 
 - [(14) Firmware dev (5)](Part-14-FW-dev). MOdify the FC firmware.
