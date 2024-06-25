@@ -77,8 +77,6 @@
 - [10.5 SITL AP Drone swarm](10.5-SITL-Swarm)
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
-- [10.8 SITL PX4 Matlab UAV toolbox](10.8-SITL-Matlab-UAV-toolbox)
-- [10.9 SITL PX4 Matlab AI sim](10.9-SITL-Matlab-AI) 
 
 **(11) [FC FW APIs (5.3)](Part-11-FC-FW-APIs)**  
 
@@ -99,6 +97,8 @@
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
 
 **(14b) [Matlab (temp)](Part-14b-Matlab)** 
+- [10.8 SITL PX4 Matlab UAV toolbox](10.8-SITL-Matlab-UAV-toolbox)
+- [10.9 SITL PX4 Matlab AI sim](10.9-SITL-Matlab-AI) 
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 
