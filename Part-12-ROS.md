@@ -11,9 +11,6 @@
 - 3b_ros_ubuntu_v02_24.0101.docx.
 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/452a264d-1e1a-4843-ae74-d97693dded47)
-<!--![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d92cebe-95f4-48d1-a0a5-db7bb0595bda) -->
-
 
 # 2 From IQuads tutorial
 
@@ -33,8 +30,12 @@ I will add the port numbers later.
 # From Eduard docs/videos
 
 
+
 The robot operating system (ROS, ROS2) is a messaging system that allows components on the drone to communicate via standard messages. 
 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/452a264d-1e1a-4843-ae74-d97693dded47)
+<!--![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d92cebe-95f4-48d1-a0a5-db7bb0595bda) -->
 
 
 The CC would be the ROS master that is the central hub for messaging.
