@@ -69,7 +69,7 @@
 - [9.2 HITL Ardupilot](9.2-HITL-AP)
 - [9.3 HITL Matlab](9.3-HITL-Matlab)
 
-**(11) [FC FW Mavlink API (+ CC APIs) (5.3)](Part-11-FC-FW-APIs)**  
+**(11) [FC FW Mavlink API (+ CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
 
 **(12) [ROS (+ROSMAV)](Part-12-ROS)** 
 
