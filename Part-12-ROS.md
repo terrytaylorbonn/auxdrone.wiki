@@ -10,11 +10,7 @@
 - 3_ros_eduard_v04_23.0101_0207.docx.
 - 3b_ros_ubuntu_v02_24.0101.docx.
 
-I've done a few demos, but would be a good idea to master the basics sometime.
 
-https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dda5441f-e921-46ed-bfcd-128174080175)
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/452a264d-1e1a-4843-ae74-d97693dded47)
 <!--![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d92cebe-95f4-48d1-a0a5-db7bb0595bda) -->
 
