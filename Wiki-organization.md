@@ -124,11 +124,12 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
 
 
 - [(11) FC firmware API (Pix6c/PX4) (5)](Part-11-FC-FW-APIs) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). The Mavlink "server" runs on the FC. Other devices (CC, GCS's, etc) can use the FC Mavlink API (server) to interact with the FC by exchanging Mavlink messages with the FC using the following "local" (not on the FC; on the PC, CC, etc) APIs:
-- PyMavLink
-- MavProxy (??) (can this be used as programmtic API?)
-- MavSDK
-- DroneKit
-- MAVROS
+  - PyMavLink
+  - MavProxy (??) (can this be used as programmtic API?)
+  - MavSDK
+  - DroneKit
+  - MAVROS
+
 For more info see [Drone Programming Libraries 2021 Intelligent Quads](https://www.youtube.com/watch?v=XpkEi7tFZGc) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/074d6778-fe09-48b6-a84e-97eb2e63ba92)
 
 
