@@ -177,9 +177,9 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 *Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone), and total simulation (my updated and simplified version of a sim tutorial from Intelligent Quads). I got my start in drones doing the IQ tutorial series, which, other than ZiptieAI, is the only complete drone intro that I know of (the IQ tutorial only covers simulation).*
 
 
-- (14) [Firmware dev (5)](Part-14-FW-dev)
+- [(14) Firmware dev (5)](Part-14-FW-dev)
 
-- (14b) [Matlab (added 24.0625)](Part-14b-Matlab)
+- [(14b) Matlab (added 24.0625)](Part-14b-Matlab)
 
 
 - [(15) Mission platforms (6b)](Part-15-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
