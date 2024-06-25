@@ -152,26 +152,18 @@ How it works:
 
 - **SKIP** [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). **I dont see the value of SITL for the ZiptieAI goals.** I left it in this wiki for now, however, because its
   - good overview of SITL and copter function in general, and its 
-  - Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones
+  - Total simulation is based on a Youtube series from Intelligent Quads(that I started out with) that is a great complete intro to drones (other than ZiptieAI, its the only complete drone intro that I know of (the IQ tutorial only covers simulation))
   - SITL is in some ways easier and probably accurate enough for simple AI flight algorithms.
   - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
  
 
-
-
 <!-- ==============================================================================
-
 - [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
 This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
-
 - [3 FC (HITL)](Part-3-Real-FC-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Same as part [2 AI HW](Part-2-Real-AI-HW), but with (below right in red) a real FC (Pixhawk 6c) (the rest of the copter (frame, motors, IMU, GPS, motor control, etc) are simulated). 
-
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582)
-
 - [2 AI HW](Part-2-Real-AI-HW) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). Same as part [1 Total simulation](Part-1-Total-simulation), but with (below right) a real companion computer and camera. 
-   
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
-
+      ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/93641216-7793-4312-9f9d-6696520f056c)
 ==============================================================================  -->
 
 
@@ -181,12 +173,12 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
 ### Epic 5: Advanced platforms 
 
-*Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone), and total simulation (my updated and simplified version of a sim tutorial from Intelligent Quads). I got my start in drones doing the IQ tutorial series, which, other than ZiptieAI, is the only complete drone intro that I know of (the IQ tutorial only covers simulation).*
+*Firmware customization, Matlab , Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone). *
 
 
-- [(14) Firmware dev (5)](Part-14-FW-dev)
+- [(14) Firmware dev (5)](Part-14-FW-dev). MOdify the FC firmware.
 
-- [(14b) Matlab (added 24.0625)](Part-14b-Matlab)
+- [(14b) Matlab (added 24.0625)](Part-14b-Matlab). Matlab has a very large and advanced set of capabilites for developing drones. I have only done a few simples. **Matlab is good about giving out demo/student trial licenses.**
 
 
 - [(15) Mission platforms (6b)](Part-15-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
