@@ -120,7 +120,9 @@ Build/fly a drone with basic AI functionality: The (1) camera output is (2) is a
 
 - [(9) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-9-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL; use the real drone peripherals such as the RC, Rx, camera, etc). This allows testing of the AI flight algorithms safely before the first real flight. 
  
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8c9af9ee-d8da-40c6-ac05-d0f80c3b78cd)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8c9af9ee-d8da-40c6-ac05-d0f80c3b78cd) 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b346953c-42ae-4d0c-a21b-51cd4fc04851)
+
 
 
 
