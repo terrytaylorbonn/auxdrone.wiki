@@ -1,16 +1,21 @@
 24.0625 (24.0508 need to combine from "Total sim P2 ROS")
 
+ROS is a big topic. I just experimented, did a few demos. But in the future I plan to spend a lot of time on this. But for begineers its too complicated and not necessary.
 
 
 # 1 ROS messaging platform docs
 
 ([Gdrive folder](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)):
 
+- 12.1_(5.4-1a)_ROS_(sim-robocar)_v10_23.1222.docx (i did "UTRA Roboscooter playlist" demo.. **WORKED!**)
+- 12.2_(5.4-3)_ros_eduard_v04_23.0101_0207.docx (last part: i did "URDF with ROS2" demo, **WORKED!**)
+  - 12.2b_(7)_ros_gazebo_v03_23.0101.docx (this seems to be last part of 12.2, the demo i did)
+- 12.3_(5.4-3b)_ros_ubuntu_v02_24.0101.docx (no demos, just collection of docs)
+
+<!-- xxxxxxxxxxxxxxx
 - 3_1a_ROS_(sim-robocar)_v10_23.1222.docx.
 - 3_ros_eduard_v04_23.0101_0207.docx.
-- 3b_ros_ubuntu_v02_24.0101.docx.
-
-
+- 3b_ros_ubuntu_v02_24.0101.docx. -->
 
 # 2 From IQuads tutorial
 
