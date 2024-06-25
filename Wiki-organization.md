@@ -179,6 +179,9 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
 - (14) [Firmware dev (5)](Part-14-FW-dev)
 
+- (14b) [Matlab (added 24.0625)](Part-14b-Matlab)
+
+
 - [(15) Mission platforms (6b)](Part-15-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2afac865-4fb6-4457-b603-b797acfde605)
