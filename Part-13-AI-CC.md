@@ -30,7 +30,6 @@ I tried quite a few object recognition AI routines on Ubuntu (PI4/Nano both use 
 -->
 
 The first 4 sections of this Part B ([Gdrive folder](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)) describe how I got a few AI routines (I tried quite a few the first time around) running on the following platform HW:
-
 - [13.1 AI Ubuntu](https://github.com/terrytaylorbonn/auxdrone/wiki/13.1-AI-CC-Ubuntu) 
 - [13.2 AI PI5](https://github.com/terrytaylorbonn/auxdrone/wiki/13.2-AI-CC-PI5)
 - [13.3 AI PI4](https://github.com/terrytaylorbonn/auxdrone/wiki/13.3-AI-CC-PI4)
