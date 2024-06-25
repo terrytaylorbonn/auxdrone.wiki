@@ -26,7 +26,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
-## 24.0623-24 cleaning up wiki pages, gdrive folder names, file names, etc
+## 24.0623-25 cleaning up wiki pages, gdrive folder names, file names, etc
 
 Updated [shopping list](Shopping-list) added.
 
