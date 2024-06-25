@@ -1,7 +1,25 @@
 24.0625 (24.0508 need to combine from "Total sim P2 ROS")
 
 
-# From IQuads tutorial
+
+# 1 ROS messaging platform docs
+
+([Gdrive folder](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)):
+
+- 3_1a_ROS_(sim-robocar)_v10_23.1222.docx.
+- 3_ros_eduard_v04_23.0101_0207.docx.
+- 3b_ros_ubuntu_v02_24.0101.docx.
+
+I've done a few demos, but would be a good idea to master the basics sometime.
+
+https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dda5441f-e921-46ed-bfcd-128174080175)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/452a264d-1e1a-4843-ae74-d97693dded47)
+<!--![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d92cebe-95f4-48d1-a0a5-db7bb0595bda) -->
+
+
+# 2 From IQuads tutorial
 
 The Gdrive document 1_sim-all_P2_ros_node_mission_.docx (draft) shows how to write program C++ that becomes a ROS node and sends mission commands to FC via MavROS.
 
@@ -17,26 +35,6 @@ I will add the port numbers later.
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4dc83066-c7eb-4509-a5d3-2dd191f09799)  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a5d87e6a-5884-4f36-81d2-c8c1f70dd08a)
 
 
-# ROS messaging platform docs
-
-([Gdrive folder](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)):
-
-- 3_1a_ROS_(sim-robocar)_v10_23.1222.docx.
-- 3_ros_eduard_v04_23.0101_0207.docx.
-- 3b_ros_ubuntu_v02_24.0101.docx.
-
-I've done a few demos, but would be a good idea to master the basics sometime.
-
-https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dda5441f-e921-46ed-bfcd-128174080175)
-
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/452a264d-1e1a-4843-ae74-d97693dded47)
-<!--![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d92cebe-95f4-48d1-a0a5-db7bb0595bda) -->
-
-----
 
 
 The robot operating system (ROS, ROS2) is a messaging system that allows components on the drone to communicate via standard messages. 
