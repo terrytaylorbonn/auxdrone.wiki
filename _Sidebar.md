@@ -81,7 +81,7 @@
 - [13.5 AI STM](13.5-AI-CC-STM) 24.0430
 - [13.6 AI study](13.6-AI-Study) 
 
-**(10) [SITL (total sim) (1)](Part-10-SITL)**
+**(10) (skip) [SITL (total sim) (1)](Part-10-SITL)**
 - [10.1 SITL AP Core (SITL, Gaz, ROS)](10.1-SITL-core)
 - [10.2 SITL AP C++ mission as ROS node](10.2-SITL-cpp-mission-as-ROS-node)
 - [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog)
