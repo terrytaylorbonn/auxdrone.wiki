@@ -20,8 +20,8 @@ For Ardupilot
 For PX4
 
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](https://github.com/terrytaylorbonn/auxdrone/wiki/10.7-SITL-PX4-core) 24.0219
-- [10.8 SITL PX4 Matlab UAV toolbox](https://github.com/terrytaylorbonn/auxdrone/wiki/10.8-SITL-Matlab-UAV-toolbox) 24.0222
-- [10.9 SITL PX4 Matlab AI sim](https://github.com/terrytaylorbonn/auxdrone/wiki/10.9-SITL-Matlab-AI) 24.0225
+
+24.0625 10.8, 10.9 moved to 14b
 
 
 PS1: I include Matlab for one reason because I read that parts of the PX4 code were auto-generated from Matlab.
