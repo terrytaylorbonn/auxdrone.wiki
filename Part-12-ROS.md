@@ -25,21 +25,21 @@ I will add the port numbers later.
 - 3_ros_eduard_v04_23.0101_0207.docx.
 - 3b_ros_ubuntu_v02_24.0101.docx.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21b48d77-c833-45e0-9dcc-89610911f673)
-
-<!--
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d92cebe-95f4-48d1-a0a5-db7bb0595bda) -->
-
-----
-
-
-The robot operating system (ROS, ROS2) is a messaging system that allows components on the drone to communicate via standard messages. 
-
 I've done a few demos, but would be a good idea to master the basics sometime.
 
 https://drive.google.com/drive/folders/1CkfDvKPW6hg2nCAZjw19lLWQYFIuOu6Q
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/dda5441f-e921-46ed-bfcd-128174080175)
+
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/21b48d77-c833-45e0-9dcc-89610911f673)
+<!--![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5d92cebe-95f4-48d1-a0a5-db7bb0595bda) -->
+
+----
+
+
+The robot operating system (ROS, ROS2) is a messaging system that allows components on the drone to communicate via standard messages. 
 
 
 
