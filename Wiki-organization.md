@@ -176,9 +176,9 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 *Firmware customization, Matlab , Specific mission platforms (such as minefield detection), special projects (such as the "stealth" drone).*
 
 
-- [(14) Firmware dev (5)](Part-14-FW-dev). Modify the FC firmware.
+- [(14) Firmware dev (5)](Part-14-FW-dev) ([Gdrive](https://drive.google.com/drive/folders/1UB0YYRwvOiypQgdH-G6jRY56FckDb3-2)). Modify the FC firmware.
 
-- [(14b) Matlab (added 24.0625)](Part-14b-Matlab). Matlab has a very large and advanced set of capabilites for developing drones. But it has a big learning curve and convoluted, confusing docs. I have only done a few simple examples. **Matlab is good about giving out demo/student trial licenses.**
+- [(14b) Matlab (added 24.0625)](Part-14b-Matlab) ([Gdrive](https://drive.google.com/drive/folders/1pMsWzeVR_GP5C8AD4cPai_ejPkjF6TC6)). Matlab has a very large and advanced set of capabilites for developing drones. But it has a big learning curve and convoluted, confusing docs. I have only done a few simple examples. **Matlab is good about giving out demo/student trial licenses.**
 
 
 - [(15) Mission platforms (6b)](Part-15-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
