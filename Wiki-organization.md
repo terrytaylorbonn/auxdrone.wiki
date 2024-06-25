@@ -154,7 +154,6 @@ How it works:
   - good overview of SITL and copter function in general, and its 
   - Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones
   - SITL is in some ways easier and probably accurate enough for simple AI flight algorithms.
-
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
  
 
