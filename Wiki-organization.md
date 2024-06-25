@@ -150,7 +150,7 @@ How it works:
       - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4031da38-3964-41c0-856b-8877a8fab203)
 <!-- ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/53cbc096-667c-4c01-87fc-f63844aaa253) -->
 
-- SKIP [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). **I dont see the value of SITL for the ZiptieAI goals.** I left it in this wiki for now, however, because its
+- **SKIP** [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). **I dont see the value of SITL for the ZiptieAI goals.** I left it in this wiki for now, however, because its
   - good overview of SITL and copter function in general, and its 
   - Total simulation is based on a Youtube series (that I started out with) that is a great complete intro to drones
   - SITL is in some ways easier and probably accurate enough for simple AI flight algorithms.
