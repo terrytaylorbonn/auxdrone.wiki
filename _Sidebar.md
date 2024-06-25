@@ -85,10 +85,10 @@
 **(13) [CC AI (2)](Part-13-AI-CC)** 
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
 - [13.2 AI PI5](13.2-AI-CC-PI5) 
-- [13.2 AI PI4](13.3-AI-CC-PI4) 
-- [13.3 AI Jetson Nano](13.4-AI-CC-Jnano) 
-- [13.4 AI STM](13.5-AI-CC-STM) 24.0430
-- [13.5 AI study](13.6-AI-Study) 
+- [13.3 AI PI4](13.3-AI-CC-PI4) 
+- [13.4 AI Jetson Nano](13.4-AI-CC-Jnano) 
+- [13.5 AI STM](13.5-AI-CC-STM) 24.0430
+- [13.6 AI study](13.6-AI-Study) 
 
 ----------------------
 
