@@ -71,7 +71,7 @@
 
 **(11) [FC FW API (Mavlink) (5.3)](Part-11-FC-FW-APIs)**  
 
-**(12) [ROS](Part-12-ROS)** 
+**(12) [ROS (+ROSMAV)](Part-12-ROS)** 
 
 **(13) [CC AI (2)](Part-13-AI-CC)** 
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
