@@ -69,15 +69,6 @@
 - [9.2 HITL Ardupilot](9.2-HITL-AP)
 - [9.3 HITL Matlab](9.3-HITL-Matlab)
 
-**(10) [SITL (total sim) (1)](Part-10-SITL)**
-- [10.1 SITL AP Core (SITL, Gaz, ROS)](10.1-SITL-core)
-- [10.2 SITL AP C++ mission as ROS node](10.2-SITL-cpp-mission-as-ROS-node)
-- [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog)
-- [10.4 SITL AP Lidar obj avoid](10.4-SITL-Lidar-obj-avoid)
-- [10.5 SITL AP Drone swarm](10.5-SITL-Swarm)
-- [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
-- [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
-
 **(11) [FC FW API (Mavlink) (5.3)](Part-11-FC-FW-APIs)**  
 
 **(12) [ROS](Part-12-ROS)** 
@@ -89,6 +80,15 @@
 - [13.4 AI Jetson Nano](13.4-AI-CC-Jnano) 
 - [13.5 AI STM](13.5-AI-CC-STM) 24.0430
 - [13.6 AI study](13.6-AI-Study) 
+
+**(10) [SITL (total sim) (1)](Part-10-SITL)**
+- [10.1 SITL AP Core (SITL, Gaz, ROS)](10.1-SITL-core)
+- [10.2 SITL AP C++ mission as ROS node](10.2-SITL-cpp-mission-as-ROS-node)
+- [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog)
+- [10.4 SITL AP Lidar obj avoid](10.4-SITL-Lidar-obj-avoid)
+- [10.5 SITL AP Drone swarm](10.5-SITL-Swarm)
+- [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
+- [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
 
 ----------------------
 
