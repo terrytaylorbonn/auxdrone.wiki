@@ -78,7 +78,7 @@
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
 
-**(11) [FC FW APIs (5.3)](Part-11-FC-FW-APIs)**  
+**(11) [FC FW API (Mavlink) (5.3)](Part-11-FC-FW-APIs)**  
 
 **(12) [ROS](Part-12-ROS)** 
 
