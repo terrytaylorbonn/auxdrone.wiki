@@ -12,7 +12,7 @@ How the ZiptieAI wiki (and Gdrive docs) got started:
 - **[Getting into the air ASAP](Getting-into-the-air-ASAP)**. Focuses on the absolute essentials to get a basic drone into the air within 1-3 weeks (and to get an AI drone into the air within another month). If you want to build a drone ASAP, then click the link (no need to read further on this page).  
 - **[Reference](Reference)**. 
   - [Drone/AI Concepts](Concepts) 24.0620
-  - [Shopping list](Shopping-list). shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right parts (with decent quality) and paying safely was a challenge (I worked in China for years).
+  - [Shopping list](Shopping-list). shows in detail how I ordered the parts I used. Most of the parts are from mainland China, so getting the right parts (with decent quality) and feeling confident about the safety of payment menthods was important.
   - [Tech overviews](Tech-overviews). Tech overviews + config files for the FPV/AI drone builds. 
   - [Config files](Config-files)
 
