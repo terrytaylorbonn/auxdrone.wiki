@@ -99,7 +99,8 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
 *The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC (basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC))*.
 
-- [(7) AI JNano (7.2)](Part-7-AI-Jnano)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
+- [(7) AI JNano (7.2)](Part-7-AI-Jnano)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).
+  - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/32d59743-af0e-48ce-b924-61c5f423394f)
 - [(8) AI PI5 (7.1)](Part-8-AI-PI5)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
 
 How it works:
