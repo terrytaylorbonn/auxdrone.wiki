@@ -1,6 +1,6 @@
 24.0625 (24.0508 need to combine from "Total sim P2 ROS")
 
-ROS is a big topic. I just experimented, did a few demos. But in the future I plan to spend a lot of time on this. But for begineers its too complicated and not necessary.
+ROS is a big topic. I just experimented, did a few demos. But in the future I plan to spend a lot of time on this. But for beginners its too complicated and not necessary.
 
 
 # 1 ROS messaging platform docs
