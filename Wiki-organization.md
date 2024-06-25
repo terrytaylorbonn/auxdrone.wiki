@@ -102,11 +102,9 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - [(7) AI JNano (7.2)](Part-7-AI-Jnano)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
 - [(8) AI PI5 (7.1)](Part-8-AI-PI5)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
 
-The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
-
+How it works:
+- The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6805ee0-09c6-4f1a-bb01-55fdb5269d67)
-
-
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
 
 
