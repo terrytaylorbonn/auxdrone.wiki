@@ -58,7 +58,7 @@ In May 2024, I watched what was for me a very inspiring drone video: [Understand
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
 - For a newbie, a bad component can easily mean a week of effort. You have no idea where the problem could be.
-- Bad components that you hear nothing bad about. 
+- Sometimes you dont get honest info about bad components. 
 
 #### Example: SpeedyBee products
 
