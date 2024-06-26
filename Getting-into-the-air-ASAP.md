@@ -37,8 +37,7 @@ You need space. Clean space. If you lose one little component, you might not be 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9f3d8b5d-1102-406c-bd22-996c888ebc67)
 
-
-#### 4 Train in flight simulator
+#### 4 (Epic 1) Train in flight simulator
 
 - Train to fly a drone in an [FPV simulator](https://github.com/terrytaylorbonn/auxdrone/wiki/FPV-simulators). Flying an FPV drone is like learning to ride a bike without training wheels. Its highly advised to spend at least 10 hours (over the span of a week) flying simulation before trying to fly your drone. The most difficult part is acquiring the instincts for how to move the RC sticks. 
 
