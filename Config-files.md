@@ -11,7 +11,7 @@ The goal of this part is to
 *It is not the goal of this part to explain how to down/upload, flash, etc these files.*
 -->
 
-The following is a list of all possible config files (see diagram below; see _readme file in [Gdrive](https://drive.google.com/drive/folders/1R1ARg4jw0iTMR_6UeNNsEmrSWqSzS_05) for details):
+The following is a list of all possible config files (see diagram below; see _readme file in [Gdrive](https://drive.google.com/drive/folders/1-KQZwy69Tk_y4wuR_1ilemEDHWbPM6iR) for details):
 - 7.1 RC (Tx)
   - 7.1.0 SCREENSHOTS (24.0520)
   - 7.1.1 backup (hex, bin)
