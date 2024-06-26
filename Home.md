@@ -31,7 +31,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
-- [Wiki organization (4 epics)](Wiki-organization)
+- [Wiki organization)](Wiki-organization) (5 epics that contain 18 parts)
 - [Blog](Latest-progress)
 
 ------------
