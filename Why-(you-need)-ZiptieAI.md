@@ -3,13 +3,6 @@
 
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
 
-**20 years ago** building drones without assistance would have been next to impossible or would have required a lot more money and time (some of my comments below are a guess, because I did not try to build drones until early 2024).
-- There was no Amazon prime. You need lots of small parts ASAP (see my [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)).
-- Most parts are from China. 20 years ago they were probably a lot harder to get, if they even existed. If you bought western made parts, then the cost was probably much higher.
-- You needed a lot more tech expertise. I imagine many critical components like GPS, IMU, receivers/transmitters, were much less capable, larger, and very complicated to set up.
-- Very importantly: No Youtube or Youtube AI search. No stackoverflow or similar sites. 
-
-**In 2024** you have all of the above. But one major thing is (rather surprisingly) still missing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
 
 **This wiki page explains why you need ZiptieAI**.  
 
@@ -131,7 +124,18 @@ If you want to succeed in drones:
 After working with Chinese drone parts and open source SW for months, when I first started working with European STM32 products (some test boards and SW tools) a few months ago, I was (quite pleasantly) shocked by the quality of the HW, SW, and docs. 
 
 
-*but their general attitude toward newcomers is sometimes almost hostile (recently I read a complaint from an expert about how he tires of telling newcomers the same things all the time; he did not appreciate my comment that they might consider documenting key required steps when configuring a drone)*. It reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. My colleagues (who were desperate to work under Western management for Western currency), in response to my typically Western claim that you have to make a product easier to user for the customer if you want it to be successful, matter-of-factly responded with the traditional (Soviet) thinking that customers who wanted to use our software had to be willing to spend the time to figure out how to use it.  -->
+*but their general attitude toward newcomers is sometimes almost hostile (recently I read a complaint from an expert about how he tires of telling newcomers the same things all the time; he did not appreciate my comment that they might consider documenting key required steps when configuring a drone)*. It reminds me of my former Russian colleagues in a Western software company I worked at in the mid 1990's in Russia. My colleagues (who were desperate to work under Western management for Western currency), in response to my typically Western claim that you have to make a product easier to user for the customer if you want it to be successful, matter-of-factly responded with the traditional (Soviet) thinking that customers who wanted to use our software had to be willing to spend the time to figure out how to use it.  
+
+
+
+**20 years ago** building drones without assistance would have been next to impossible or would have required a lot more money and time (some of my comments below are a guess, because I did not try to build drones until early 2024).
+- There was no Amazon prime. You need lots of small parts ASAP (see my [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)).
+- Most parts are from China. 20 years ago they were probably a lot harder to get, if they even existed. If you bought western made parts, then the cost was probably much higher.
+- You needed a lot more tech expertise. I imagine many critical components like GPS, IMU, receivers/transmitters, were much less capable, larger, and very complicated to set up.
+- Very importantly: No Youtube or Youtube AI search. No stackoverflow or similar sites. 
+
+**In 2024** you have all of the above. But one major thing is (rather surprisingly) still missing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
+-->
 
 
 
