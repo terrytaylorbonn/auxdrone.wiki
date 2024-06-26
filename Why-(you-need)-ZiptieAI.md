@@ -1,8 +1,6 @@
 24.0626
 
 
-*"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
-
 
 This wiki page explains why you need ZiptieAI.  
 
@@ -24,7 +22,7 @@ This wiki page explains why you need ZiptieAI.
 
 ## 1 Its difficult to get started in the quadcopter world
 
-- Open-source software (developers are volunteers who (understandably) dont like to write documentation).
+- *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* Open-source software (developers are volunteers who (understandably) dont like to write documentation).
 - Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
 - Mainland Chinese manufacturers. I have been astounded by the low quality of some of the key components I bought.
 
