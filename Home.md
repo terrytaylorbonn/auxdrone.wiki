@@ -32,7 +32,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 - [Why (you need) ZiptieAI](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-ZiptieAI)
 - [Why (I created) ZiptieAI](https://github.com/terrytaylorbonn/auxdrone/wiki/Project-sites)
 - [Wiki organization (4 epics)](https://github.com/terrytaylorbonn/auxdrone/wiki/Wiki-organization)
-- [Blog (build/test progress)](https://github.com/terrytaylorbonn/auxdrone/wiki/Latest-progress)
+- [Blog](https://github.com/terrytaylorbonn/auxdrone/wiki/Latest-progress)
 
 
 
