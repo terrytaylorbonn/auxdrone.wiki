@@ -45,6 +45,11 @@ The following are my main testing notes for wired (stealth) connections on a dro
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fd63616c-963f-4684-970e-78a70f61c08d)
 
+<br>
+<br>
+<br>
+
+---------
 
 ## NOTES ########################################
 
