@@ -36,4 +36,3 @@ The following is a list of all possible config files (see diagram below; see _re
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d564972-f2ce-4dfe-b83a-15bb209d24f3)
 
 
-(v01 24.0515)
