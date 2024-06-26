@@ -37,16 +37,16 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
 ### The rest of the wiki is organized into 5 "epics":
 
-- **[Epic 1: Build/fly FPV drone](Wiki-organization#epic-1-ziptied-fpvs)**. Build/fly a basic FPV drone (the best platform to learn the basics). These are cheaper, simpler drones that are not used as AI platforms. *You could compare an FPV to a Linux computer.*
+- **[Epic 1: Build/fly FPV drone](Wiki-organization#epic-1-buildfly-fpv-drone)**. Build/fly a basic FPV drone (the best platform to learn the basics). These are cheaper, simpler drones that are not used as AI platforms. *You could compare an FPV to a Linux computer.*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8d2f9194-a097-45ab-b1cd-3026eaba1cb3)
-- **[Epic 2: Build/fly Pixhawk drone](Wiki-organization#epic-2-ziptied-pixhawks)**. Build/fly a Pixhawk drone (that will be used for AI). *You could compare a Pixhawk to a **(open source)** Windows computer.*
+- **[Epic 2: Build/fly Pixhawk drone](Wiki-organization#epic-2-buildfly-pixhawk-drone)**. Build/fly a Pixhawk drone (that will be used for AI). *You could compare a Pixhawk to a **(open source)** Windows computer.*
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c80e5f6a-445b-4101-a909-bcf4195521b2) 
-- **[Epic 3: Add AI to Pixhawk drone](Wiki-organization#epic-3-pixhawk-ai-basic)**. Add AI to the Pixhawk drone.
+- **[Epic 3: Add AI to Pixhawk drone](Wiki-organization#epic-3-add-ai-to-pixhawk-drone)**. Add AI to the Pixhawk drone.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
-- **[Epic 4: Advanced AI](Wiki-organization#epic-4-ai-advanced)**.
+- **[Epic 4: Advanced AI](Wiki-organization#epic-4-advanced-ai)**.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f6c643a3-b346-41b4-86ea-dac0892ed69a)
 - **[Epic 5: Advanced platforms](Wiki-organization#epic-5-advanced-platforms)**. Build/fly drones for real-world mission platforms and run total simulations.
