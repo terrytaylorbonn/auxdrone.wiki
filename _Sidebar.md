@@ -19,7 +19,7 @@
 
 ----------------------
 
-**EPIC 1 - Ziptie'd FPVs**
+**EPIC 1 - Build/fly FPV drone**
 
 **(1) [FPV simulators](FPV-simulators)** (inav notes 0608)
 
@@ -39,7 +39,7 @@
 
 ----------------------
 
-**EPIC 2 - Ziptie'd Pixhawks**
+**EPIC 2 - Build/fly Pixhawk drone**
 
 **(5) [Pix6c/PX4 (2a)](Part-5-Pix6c-PX4)**
 - [5.0 Tech overviews (config files?)](5.0-Tech-overviews)
@@ -51,7 +51,7 @@
 
 ----------------------
 
-**EPIC 3 - AI basic**
+**EPIC 3 - Add AI to Pixhawk drone**
 
 **(7) [AI JNano (7.2)](Part-7-AI-Jnano)**
   - 7.0 Tech overviews (?)
