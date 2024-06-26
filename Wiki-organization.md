@@ -62,7 +62,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 ----------------------------------------------------------------------------------------------
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
-### Epic 1: Ziptied FPVs
+### Epic 1: Build/fly FPV drone
 
 *What makes building/flying your first drone so difficult are confusing tools, a massive hodgepodge of technologies, components from China, and a surprising lack of basic documentation. Its best to get acquainted with the drone ecosystem by first building a simple FPV drone.*
 
@@ -82,7 +82,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 ----------------------------------------------------------------------------------------------
 <!-- 2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
-### Epic 2: Ziptied Pixhawks
+### Epic 2: Build/fly Pixhawk drone
 
 *Pixhawk is a type of FC that comes in a plastic case (not just a bare metal board). Pixhawk FCs have more advanced functionality that makes them the best choice for drones with a companion computer (CC).*
 
@@ -95,7 +95,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 ----------------------------------------------------------------------------------------------
 <!-- 33333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
-### Epic 3: Pixhawk AI basic
+### Epic 3: Add AI to Pixhawk drone
 
 *The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC (basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC))*.
 
@@ -113,7 +113,7 @@ How it works:
 ----------------------------------------------------------------------------------------------
 <!-- 44444444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
 
-### Epic 4: AI advanced
+### Epic 4: Advanced AI
 
 
 - [(9) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-9-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL; use the real drone peripherals such as the RC, Rx, camera, etc). This allows testing of the AI flight algorithms safely before the first real flight. 
