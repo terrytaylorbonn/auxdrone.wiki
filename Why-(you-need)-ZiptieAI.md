@@ -77,7 +77,7 @@ In May 2024, I watched what was for me a very inspiring drone video: [Understand
 
 
 
-### 3 Example: Component quality issues
+### 4 Example: Component quality issues
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
@@ -96,7 +96,7 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
 Amazon warned me about the Speedybee F405 FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon. When I mentioned the SBee quality problems in some forum (Ardupilot I think), the experts laughed at me for saying the the SBee FC was low quality. Until I posted the Amazon warning.
 
 
-## 4 Summary
+## 5 Summary
 
 
 If you want to succeed in drones:
