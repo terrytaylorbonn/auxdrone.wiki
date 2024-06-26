@@ -63,7 +63,7 @@
 
 ---------------------
 
-**EPIC 4 – AI advanced** 
+**EPIC 4 – Advanced AI** 
 
 **(9) [FC HITL (frame+world sim)](Part-9-HITL)**
 - [9.1 HITL PX4](9.1-HITL-PX4)
