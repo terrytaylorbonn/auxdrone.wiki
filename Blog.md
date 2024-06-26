@@ -23,10 +23,19 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 ------------------
 ================================================================================================================= -->
 
+<br>
+
+## 24.0626 Created a [Youtube playlist for ZiptieAI](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg)
+
+This is the first time I have created Youtube videos, so still learning the basics. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ce6671e6-ec86-4a06-b0c3-dff01018776a)
+
+
 
 <br>
 
-## 24.0623-25 cleaning up wiki pages, gdrive folder names, file names, etc
+## 24.0623-26 cleaning up wiki pages, gdrive folder names, file names, etc
 
 Updated [shopping list](Shopping-list) added.
 
