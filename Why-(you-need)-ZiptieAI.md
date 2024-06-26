@@ -1,44 +1,23 @@
 24.0626
 
-
-
 This wiki page explains why you need ZiptieAI.  
 
-- 1 Its difficult to get started in the quadcopter world
+- 1 Open source software developers dont like to write documentation
 - 2 Example: The arduous process I went through to setup an RC/receiver
 - 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
 - 4 Example: Component quality issues (Amazon.com reviews and return notices are a huge help)
 - 5 How to succeed
 
-<!-- 
-- [1 Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
-- [2 The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
-- [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
-- [Mainland Chinese components](Why-ZiptieAI#Mainland-Chinese-components)
-- [Summary](Why-ZiptieAI#summary)
--->
 
 
 
-## 1 Its difficult to get started in the quadcopter world
 
-- *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* Open-source software (developers are volunteers who (understandably) dont like to write documentation).
-- Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
-- Mainland Chinese manufacturers. I have been astounded by the low quality of some of the key components I bought.
+## 1 Open source software developers dont like to write documentation
 
-<!-- -------------------------------------------------------------------------
+*"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
 
-#### *1 Example: A "getting started" with drones video (with no details)*
+Open-source software (developers are volunteers who (understandably) dont like to write documentation).
 
-The video [Watch these 56 minutes if you want to start flying FPV drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0) is from one of my favorite bloggers/pilots. He has created some really great videos. But I spent an hour watching this video, and got little from it. Its fun to watch, and provides a lot of great general advice. But it provides no detailed documentation, no specific path to take (typical of youtube videos), and the last 2/3 is about racing. When you really start to build/fly, you don't need entertaining videos (especially about racing), but rather dry straight-to-the-point step-by-step guidance that enables you to get into the air ASAP. That is truly exciting. That is ZiptieAI (WIP).* 
-
-## The Youtube blogger business model is to sell stuff
-These youtube vidoes always seem to 
-- Bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
-- Not show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". 
-
-The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
----------------------------------------------------------------- -->
 
 
 
@@ -56,6 +35,9 @@ I created the following diagram that summarizes the complete config required (se
 
 
 ## 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
+
+- Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
+
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
@@ -131,7 +113,26 @@ After working with Chinese drone parts and open source SW for months, when I fir
 
 **In 2024** you have all of the above. But one major thing is (rather surprisingly) still missing. A simple big picture getting started. I was quite surprised to find out how chaotic and unorganized the drone world is. So I put together this wiki. 
 -->
+<!-- 
+- [1 Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
+- [2 The arduous process I went through to setup an RC/receiver](Why-ZiptieAI#the-arduous-process-i-went-through-to-setup-an-rcreceiver)
+- [Example: An expert's oversimplified "definitive guide" for RC/receiver config](Why-ZiptieAI#example-an-experts-oversimplified-definitive-guide-for-rcreceiver-config)
+- [Mainland Chinese components](Why-ZiptieAI#Mainland-Chinese-components)
+- [Summary](Why-ZiptieAI#summary)
+-->
 
+<!-- -------------------------------------------------------------------------
 
+#### *1 Example: A "getting started" with drones video (with no details)*
+
+The video [Watch these 56 minutes if you want to start flying FPV drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0) is from one of my favorite bloggers/pilots. He has created some really great videos. But I spent an hour watching this video, and got little from it. Its fun to watch, and provides a lot of great general advice. But it provides no detailed documentation, no specific path to take (typical of youtube videos), and the last 2/3 is about racing. When you really start to build/fly, you don't need entertaining videos (especially about racing), but rather dry straight-to-the-point step-by-step guidance that enables you to get into the air ASAP. That is truly exciting. That is ZiptieAI (WIP).* 
+
+## The Youtube blogger business model is to sell stuff
+These youtube vidoes always seem to 
+- Bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
+- Not show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". 
+
+The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
+---------------------------------------------------------------- -->
 
 
