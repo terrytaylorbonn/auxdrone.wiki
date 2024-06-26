@@ -2,6 +2,12 @@
 
 I created ZiptieAI for the following reasons. 
 
+- 1 To organize my self-study material
+- 2 To help me get a job
+- 3 To help others build/fly drones
+
+
+
 
 ## 1 To organize my self-study material
 
