@@ -36,7 +36,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 ------------
 
-*Note: There are also 2 websites that are (for now) just placeholders:*
+*Note: There are also 2 websites that are (for now) just (probably out-of-date) placeholders:*
 
 - *[ZiptieAI webpage](https://ziptieai.com/). A short overview page.*
 - *[Docs website](https://docs.ziptieai.com/). Drone/AI process documentation site. For now this is just a skeleton site (its out-of-date).*
