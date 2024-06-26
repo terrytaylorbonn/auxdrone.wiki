@@ -3,10 +3,9 @@
 This wiki page explains why you need ZiptieAI.  
 
 - 1 Open source software developers dont like to write documentation
-- 2 Example: The arduous process I went through to setup an RC/receiver
-- 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
-- 4 Example: Component quality issues (Amazon.com reviews and return notices are a huge help)
-- 5 How to succeed
+- 2 Youtube experts provide oversimplified "definitive guides"
+- 3 Chinese brand components  
+- 4 How to succeed
 
 
 
@@ -18,10 +17,7 @@ This wiki page explains why you need ZiptieAI.
 
 Open-source software (developers are volunteers who (understandably) dont like to write documentation).
 
-
-
-
-## 2 Example: The arduous process I went through to setup an RC/receiver
+This is compounded by how you sometimes have to "ziptie" together disparate components from many sources
 
 A great example of what I mean is my experience setting up an RC/receiver.  It took me 2 full days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
