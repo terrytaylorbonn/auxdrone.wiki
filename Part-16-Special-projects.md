@@ -45,22 +45,6 @@ The following are my main testing notes for wired (stealth) connections on a dro
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fd63616c-963f-4684-970e-78a70f61c08d)
 
-<br>
-<br>
-<br>
-
----------
-
-## NOTES ########################################
-
-#### CRSF for Arduino
-
-https://github.com/ZZ-Cat/CRSFforArduino
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e513fe0f-0f53-427e-b22f-b7410ba07ae5)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/db007822-c904-4774-8efe-211041f47a97)
-
 ------------------------------------
 
 # 16.2 (5.5) TxRx dev
@@ -151,6 +135,22 @@ https://www.youtube.com/watch?v=bEKm-PGRnks
 
 # range finder ??
 
+
+<br>
+<br>
+<br>
+
+---------
+
+## NOTES  for 16.1 stealth ########################################
+
+#### CRSF for Arduino
+
+https://github.com/ZZ-Cat/CRSFforArduino
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e513fe0f-0f53-427e-b22f-b7410ba07ae5)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/db007822-c904-4774-8efe-211041f47a97)
 
 
 
