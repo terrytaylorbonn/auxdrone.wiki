@@ -1,3 +1,5 @@
+[playlist](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg)
+
 
 Offboard Mode (Generic/All Frames) 
 https://docs.px4.io/main/en/flight_modes/offboard.html#developer-resources
