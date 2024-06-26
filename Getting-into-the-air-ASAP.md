@@ -1,4 +1,4 @@
-24.0623
+24.0626
 
 As a newcomer to the field, you probably want to get hands-on experience, to get your own AI drone in the air. ASAP (= about 9 weeks minimum).
 
