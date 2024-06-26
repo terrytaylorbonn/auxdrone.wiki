@@ -3,9 +3,7 @@
 I created ZiptieAI for the following reasons. 
 
 
-## 1 To organize my notes
-
-### 2 The AI drone "distraction" (AI on a ziptie'd quadcopter)
+## 1 To organize my self-study material
 
 I was in Ukraine in late 2023 and was impressed by Ukrainian drone development. I started exploring drone simulation while in Ukraine. I assumed that building an actual drone (back in the USA) would be the easy part (wrong). I came up with the following concept for my drone studies:
 
@@ -14,14 +12,23 @@ I was in Ukraine in late 2023 and was impressed by Ukrainian drone development. 
   - **AI**: Lost connection to the drone pilot? Carry on without him. Want to swarm the target? No problem, send an intelligent group of drones to do the job. You implement the AI routines on a companion computer (a PI4/5 or Nvidia Jetson mounted on the drone that sends flight commands to the drone flight controller). *Below: AI object recognition running in a simulator (part (10) [SITL (total sim) (1)](Part-10-SITL) shows how to this step-by-step).*<br><br>
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/88673061-7217-4c55-8f94-13de23110606)
 
+My interest with time only grew. And so did my lab notes. So I started organizing them into a wiki/gdrive.
 
 
+## 2 To help me get a job
 
-### 2 New career focus on AI
+I lost a great job a few years ago because of the DoD "vaccination" mandate. I then worked on a couple of contracts, and then started on ZiptieAI. I hope my ZiptieAI can help me get a job as a project manager/owner, tech writer, or developer.
 
-I lost a great job a few years ago because of the DoD "vaccination" mandate. I then worked on a couple of contracts. I started working on my own project in late 2023, focusing on AI. I was impressed with API's that made it possible to "easily" use some very complex algorithms (that worked amazingly well). 
+<!--
+My goal is not to make money with ZiptieAI, but to use what I've learned (self-learned) to get a job. 
+I started working on my own project in late 2023, focusing on AI. I was impressed with API's that made it possible to "easily" use some very complex algorithms (that worked amazingly well). -->
+
+## 3 To help others build/fly drones
+
+There's a great drone community out there that I hope to be an active part of in the future. 
 
 
+<!-- ===================================================================
 
 ### 3 Not so fast....
 
@@ -29,14 +36,8 @@ But building/flying the drones has taken much longer than expected. Its really d
 - Open source with
 - Chinese components
 
-My activities for the first half of 2024 were were 80% drone and 20% AI.
-
-### 4 Turning this into a job
-
-My goal is not to make money with ZiptieAI, but to use what I've learned (self-learned) to get a project manager/owner or developer job. 
 
 
-<!-- ===================================================================
 
 The author of the excellent "Intelligent drone simulation" video series (part (10) [SITL (total sim) (1)](Part-10-SITL)) said (5 years ago) that he stopped for working with drones for a while because he ran out of money. Apparently there was not a lot of money to be made in open-source drones (drones were not a profession, just a hobby). 
 
