@@ -30,10 +30,12 @@ I created the following diagram that summarizes the complete config required (se
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
 
-## 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
+## 2 Youtube experts provide oversimplified "definitive guides"
 
-- Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
+Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
 
+
+#### Example: An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
@@ -53,7 +55,7 @@ In May 2024, I watched what was for me a very inspiring drone video: [Understand
 
 
 
-### 4 Example: Component quality issues
+### 3 Chinese brand components
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
@@ -65,14 +67,12 @@ Another aspect of the "Ziptie" philosophy is how to deal with the quality proble
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ef344f1a-944f-4ce0-8c42-4ac164300242)
 
 
-
-
 #### Amazon.com reviews and return notices are a huge help
 
 Amazon warned me about the Speedybee F405 FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon. When I mentioned the SBee quality problems in some forum (Ardupilot I think), the experts laughed at me for saying the the SBee FC was low quality. Until I posted the Amazon warning.
 
 
-## 5 Summary
+## 4 How to succeed
 
 
 If you want to succeed in drones:
