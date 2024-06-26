@@ -8,8 +8,9 @@ This wiki page explains why you need ZiptieAI.
 
 - 1 Its difficult to get started in the quadcopter world
 - 2 Example: The arduous process I went through to setup an RC/receiver
-- 3 Example: Component quality issues (Amazon.com reviews and return notices are a huge help)
-- 4 How to succeed
+- 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
+- 4 Example: Component quality issues (Amazon.com reviews and return notices are a huge help)
+- 5 How to succeed
 
 <!-- 
 - [1 Why its so difficult to get started in the quadcopter world](Why-ZiptieAI#why-its-so-difficult-to-get-started-in-the-quadcopter-world)
@@ -21,7 +22,7 @@ This wiki page explains why you need ZiptieAI.
 
 
 
-## 1 Why its so difficult to get started in the quadcopter world
+## 1 Its difficult to get started in the quadcopter world
 
 - Open-source software (developers are volunteers who dont like to write documentation).
 - Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
@@ -56,8 +57,7 @@ I created the following diagram that summarizes the complete config required (se
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
 
-
-#### An expert's oversimplified "definitive guide" for RC/receiver config
+## 3 Example: An expert's oversimplified "definitive guide" for RC/receiver config
 
 [ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
@@ -77,7 +77,7 @@ In May 2024, I watched what was for me a very inspiring drone video: [Understand
 
 
 
-## 3 An example of mainland Chinese component quality
+### 3 Example: Component quality issues
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
