@@ -4,9 +4,9 @@
 
 **[Home](Home)** 
 - [Why (you need) ZiptieAI](Why-ZiptieAI)
-- [ZiptieAI overview](ZiptieAI-overview)
-- [Blog](Blog)
+- [Why (I created) ZiptieAI](ZiptieAI-overview)
 - [Wiki organization (5 epics)](Wiki-organization)
+- [Blog](Blog)
 
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
