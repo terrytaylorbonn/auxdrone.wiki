@@ -3,8 +3,8 @@
 
 
 **[Home](Home)** 
-- [Why (you need) ZiptieAI](Why-ZiptieAI)
-- [Why (I created) ZiptieAI](ZiptieAI-overview)
+- [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
+- [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
 - [Wiki organization (5 epics)](Wiki-organization)
 - [Blog](Blog)
 
