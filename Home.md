@@ -29,7 +29,7 @@ The following is a quick intro to ZiptieAI and this wiki:
 
 -->
 
-- [Why (you need) ZiptieAI](Why-ZiptieAI)
+- [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
 - [Wiki organization) (5 epics)](Wiki-organization)
 - [Blog](Latest-progress)
