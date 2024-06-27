@@ -107,7 +107,7 @@ You need to
 
 [7.2.2 Flight build test in outdoors](https://github.com/terrytaylorbonn/auxdrone/wiki/7.2.2-Pix6c-PX4-AI-JNano-flight-build-test-in-outdoors)
 
-In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) (note the load motor noise from the struggle to keep all that extra weight in the air) I put the copter into loiter (hold) mode and then walked around in front of the camera... the nano AI recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me. :)
+In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) (note the loud motor noise from the struggle to keep all that extra weight in the air) I put the copter into loiter (hold) mode and then walked around in front of the camera... the nano AI recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me. :)
 
 My first test flight AI object recog with this Pixhawk PX4 copter, and it worked. I am having great luck with this copter. 
 
