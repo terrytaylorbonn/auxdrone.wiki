@@ -1,5 +1,5 @@
 *24.0626 Created a [Youtube playlist for ZiptieAI](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg).*<br>
-*24.0619 First successful AI object recognition (of a person) flight test [(video)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) ([blog](Latest-progress#240619-evening--first-successful-ai-object-recognition-person--cc-forces-land--outdoor-test-)) ([wiki page](7.2.2-Pix6c-PX4-AI-JNano-flight-build-test-in-outdoors)) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).*
+*24.0619 First successful AI object recognition (of a person) flight test [**(video)**](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) ([blog](Latest-progress#240619-evening--first-successful-ai-object-recognition-person--cc-forces-land--outdoor-test-)) ([wiki page](7.2.2-Pix6c-PX4-AI-JNano-flight-build-test-in-outdoors)) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).*
 
 <!-- ZiptieAI (a work-in-progress that I started 6 months ago) provides detailed instructions and conceptual guidance for building AI drones. I worked without assistance and with no prior experience with drones/AI. Therefore this wiki has been modified constantly, but now the organization and concepts are fairly stable.-->
 
