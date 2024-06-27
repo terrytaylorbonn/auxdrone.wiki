@@ -22,7 +22,7 @@ You need
 
 #### 2 Buy required work tools 
 
-- The [shopping list](Shopping-list) lists everything I bought in the first 6 months working on drones. I am not a fan of Amazon.com, but its indespensable for getting what you need. I spent total about $2500 for all the things I needed.
+- The [shopping list](Shopping-list) lists everything I bought in the first 6 months working on drones. I am not a fan of Amazon.com, but its indespensable for getting what you need. I spent total about $2500 for all the things I needed. HOWEVER, you could do epics 1-3 for $1500 (I bought a lot of stuff that I did not need later).
 - You will need to buy stuff like solder gun, hex screwdrivers, shrink wrap, etc. If you are a newbie, you will need lots of little tools. If you are missing one small thing, then you need to order from Amazon.
 - Consider Amazon prime, because you will often need something ASAP. I often made $10 orders, so the $15 monthly Prime membership was worth it. 
 
