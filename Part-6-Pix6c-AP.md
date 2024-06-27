@@ -14,3 +14,22 @@ Sick and tired of AP.. maybe try again later.
 
 
 ![success_flight_x500](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6a9104d2-b1ba-4d15-b0b3-fd3c3f0bcd8b)
+
+<br> <br>
+
+-----------------------
+
+### Notes
+
+ЕТАПИ виробництва ДРОНІВ Luckystrike, якими мають бути дрони бомбери?
+
+[DRONE FIGHT CLUB](https://www.youtube.com/@DRONEFIGHTCLUB)
+
+using ardupilot 
+
+https://youtu.be/nQBN8oW8so0?t=206 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4bbc3287-902e-4a8a-a185-2f9027d258a3)
+
+
+
