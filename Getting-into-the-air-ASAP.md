@@ -65,11 +65,14 @@ The simulator does not have to be perfect. What you need are the instincts for h
 
 <!-- An FPV drone is great. You can fly free style, do acrobatics, and record videos. So you might want to stop at this point and focus on FPV development. -->
 
-PS: Why you cant put AI on the FPV drone:
+
+#### 6 (Epic 2) Build/fly a Pixhawk (large) drone
+
+Building/flying the FPV drone is a great (and required) first step, but...
+You cant put AI on the FPV drone:
 - Its too small for the extra required AI components (companion computer (Jetson nano), Nano battery and camera; see screenshot at the bottom of this page).
 - FPV firmware does not have the required APIs (software such as Mavlink, Mavsdk, etc) for an AI copter.
 
-#### 6 (Epic 2) Build/fly a Pixhawk (large) drone
 
 A Pixhawk drone has the 
 - Extra lifting capacity
