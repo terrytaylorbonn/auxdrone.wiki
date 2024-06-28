@@ -15,7 +15,7 @@ This wiki page explains why you need ZiptieAI.
 
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
 
-*A Youtube expert explains [why open source projects fail](https://youtu.be/mozTuHAu1FE?t=278)*
+*A Youtube expert explains [why open source projects fail](https://youtu.be/mozTuHAu1FE?t=278) (or just die a slow death)*.
 
 
 Open-source software developers are volunteers who (understandably) dont like to write documentation. In particular they dont like to write quick starts, getting starteds, or reference implmenentation guides. The lack of documentation is particularly a problem because you sometimes have to "ziptie" together disparate components from many sources.
