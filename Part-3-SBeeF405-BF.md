@@ -1,6 +1,6 @@
-24.0623 (24.0528)
+24.0628 (24.0528)
 
-doc 3_(4a.5)-01_config_sbee_bf_(brodie)_v07_24.0414.docx
+Doc **3_(4a.5)-01_config_sbee_bf_(brodie)_v07_24.0414.docx**.
 
 ([Gdrive](https://drive.google.com/drive/folders/16cQvZeg9Tn5vi9HwBhBT6V1BLeBhnLTC))
 
