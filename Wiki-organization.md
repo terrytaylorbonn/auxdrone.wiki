@@ -181,6 +181,9 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 
 - [(14) Firmware dev (5)](Part-14-FW-dev) ([Gdrive](https://drive.google.com/drive/folders/1UB0YYRwvOiypQgdH-G6jRY56FckDb3-2)). Modify the FC firmware.
 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b6d4199-2189-4e81-bc9c-62264fc4f628)
+
+
 - [(14b) Matlab (added 24.0625)](Part-14b-Matlab) ([Gdrive](https://drive.google.com/drive/folders/1pMsWzeVR_GP5C8AD4cPai_ejPkjF6TC6)). Matlab has a very large and advanced set of capabilites for developing drones. But it has a big learning curve and convoluted, confusing docs. I have only done a few simple examples. **Matlab is good about giving out demo/student trial licenses.**
 
 
