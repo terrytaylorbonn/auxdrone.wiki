@@ -133,4 +133,8 @@ These youtube vidoes always seem to
 The ensuing confusion is good for sales: You end up buying RX's until you get something that works (and thats good for their sponsors that give them free stuff).
 ---------------------------------------------------------------- -->
 
+----------------
+
+a perfect summary of why open source projects fail p360
+https://youtu.be/mozTuHAu1FE?t=278
 
