@@ -66,7 +66,7 @@ SpeedyBee products are all the rage lately. Good advertising, cheap prices. Thei
   - F405 FC connector was faulty. I had to cut up the plastic on one to get the connection to work. 1+ days of effort. I almost bought a different FC. *The photo below shows the faulty connector (note my thumbnail size). For details about the problem, search for "problem discovered" in doc [3_(4a.5)-01_config_sbee_bf_(brodie)_v07_24.0414.docx](https://drive.google.com/drive/folders/16cQvZeg9Tn5vi9HwBhBT6V1BLeBhnLTC).* 
     - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fdf7c582-0c68-4e11-8870-c48a38bd4950)
   - F405 ESC pad for a wire to a motor came loose from the substrate. Its just hanging there.. still works, not sure how long. 
-  - T-800 VTX was junk. It literally fell into 2 pieces when I took it out of the packaging (the same happened to some expert in a vidoe; he said it was no big deal). My T-800 stopped working after a few flights. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800). *Below: The 2-piece T-800. It gets hot during operation. There was a piece of thermal tape (red square) that fell off. It was meant to absorb the excess heat from one of the chips (on the right).* 
+  - T-800 VTX was junk. It literally fell into 2 pieces when I took it out of the packaging (the same happened to some expert in a video; he said it was no big deal). My T-800 stopped working after a few flights. I swapped in a cheap Zeus, and it worked (and verified that I was not doing anything wrong with the T-800). *Below: The 2-piece T-800. It gets hot during operation. There was a piece of thermal tape (red square) that fell off. It was meant to absorb the excess heat from one of the chips (on the right).* 
     - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ef344f1a-944f-4ce0-8c42-4ac164300242)
 
 
@@ -127,7 +127,7 @@ After working with Chinese drone parts and open source SW for months, when I fir
 The video [Watch these 56 minutes if you want to start flying FPV drones](https://www.youtube.com/watch?v=YFUZN3QIwJ0) is from one of my favorite bloggers/pilots. He has created some really great videos. But I spent an hour watching this video, and got little from it. Its fun to watch, and provides a lot of great general advice. But it provides no detailed documentation, no specific path to take (typical of youtube videos), and the last 2/3 is about racing. When you really start to build/fly, you don't need entertaining videos (especially about racing), but rather dry straight-to-the-point step-by-step guidance that enables you to get into the air ASAP. That is truly exciting. That is ZiptieAI (WIP).* 
 
 ## The Youtube blogger business model is to sell stuff
-These youtube vidoes always seem to 
+These youtube videos always seem to 
 - Bypass the RC<>RX setup.  They just say "I cover that in another video". Then they use some old receiver that works with their old RC. Its because they dont want to bother trying to go through TX/RX config again.
 - Not show the step by step for a single TX/RC.  They might show a bunch of RX's, and say "choose whatever you want". 
 
