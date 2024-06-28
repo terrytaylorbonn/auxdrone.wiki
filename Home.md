@@ -5,7 +5,7 @@
 
 I started the [ZiptieAI wiki](https://github.com/terrytaylorbonn/auxdrone/wiki) (and [Gdrive**](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)) in early 2024 to organize the detailed instructions and conceptual guidance I was creating for building AI drones (I was updating/rewriting instructions I found in the internet). Since I had no prior experience with drones/AI and I worked without assistance, the wiki has been a very "dynamic" work-in-progress. However, recently the organization and concepts have finally stabilized. <!-- This wiki (WIP) describes in detail what I did (without assistance and no prior experience). -->
 
-** *Note that at this stage the Gdrive docx files are mostly my lab notes. I scoured the internet for any demos I could get working, and noted down the (often many) missing details. I still need to clean up these documents (a big job).*
+** *Note that at this stage the Gdrive docx files are mostly my lab notes. I scoured the internet for any demos I could get working (without assistance), and noted down the (often many) missing details. So these files are sometimes a bit chaotic. I still need to clean up these documents (a big job).*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/70e62137-ad06-4ee0-9e8f-01a77ac879d5)
 
