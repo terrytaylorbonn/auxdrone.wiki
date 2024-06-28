@@ -1,4 +1,4 @@
-24.0627
+24.0628
 
 This wiki page explains why you need ZiptieAI.  
 
@@ -17,7 +17,7 @@ This wiki page explains why you need ZiptieAI.
 
 Open-source software developers are volunteers who (understandably) dont like to write documentation. In particular they dont like to write quick starts, getting starteds, or reference implmenentation guides. The lack of documentation is particularly a problem because you sometimes have to "ziptie" together disparate components from many sources.
 
-A great example of what I mean is my experience setting up an RC/receiver.  It took me 2 full days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
+A great example of what I mean is my experience setting up an RC/receiver.  It took me 2+ days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/56a48369-d5a8-4538-a1a9-2fa18a5d7466)
 
