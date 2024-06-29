@@ -41,8 +41,7 @@ PS: Ukrainian "Lucky strike" looks quite similar.
 
 https://youtu.be/nQBN8oW8so0?t=74
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/338bd9ab-6e0e-41d9-b4ce-82f1efd20861)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b990b1db-5fbc-43bc-b69b-48d40b88a81f)
 
 
 
