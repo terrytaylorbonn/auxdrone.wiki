@@ -54,12 +54,12 @@ https://youtu.be/nQBN8oW8so0?t=74
 - Now focusing on doc 7.2.2b_px4_nano_TELEM3-ETH_, getting eth connection between 6c PX4 <> Jnano.
 
 
-PX4 Nano
-- [7.1b_px4_nano_connect_v23_24.0629.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
-- [7b.1b_px4_pi_connect_.docx (todo)](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
+Nano
+- [7.1b_px4_nano_connect_.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
+- [7b.1b_ap_nano_connect_.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
 
-AP/Nano
-- [8.1b_ap_nano_connect_v22_24.0629.docx](https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3)
+PI
+- [8.1b_px4_pi_connect_.docx (todo)](https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3)
 - [8b.1b_ap_pi_connect_.docx (todo)](https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3)
 
 
