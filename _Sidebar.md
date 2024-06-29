@@ -59,11 +59,11 @@
   - [7.2 Kitchen build/test](7.2-Flight-1-kitchen-test)
   - [7.3 Field build/test](7.3-Flight-2-field-test)
 
-**(7b) [AI (AP) JNano](Part-7-AI-AP-Jnano)** (todo)
+**(7b) [AI (AP) JNano](Part-7b-AI-AP-Jnano)** (todo)
 
-**(8) [AI (PX4) PI5 (7.1)](Part-8-AI-PI5)** (todo)
+**(8) [AI (PX4) PI5 (7.1)](Part-8-AI-PX4-PI5)** (todo)
 
-**(8b) [AI (AP) PI5](Part-8-AI-PI5)** (todo)
+**(8b) [AI (AP) PI5](Part-8b-AI-AP-PI5)** (todo)
 
 ---------------------
 
