@@ -61,9 +61,7 @@ https://youtu.be/nQBN8oW8so0?t=74
 
 This is the first time I have created Youtube videos, so still learning the basics. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ce6671e6-ec86-4a06-b0c3-dff01018776a)
-
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2ab45c5f-27b4-4876-8d3a-0e63bb783628)
 
 <br>
 
