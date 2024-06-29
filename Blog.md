@@ -39,6 +39,8 @@ $1500 with Orin all preconfigured.. nice, if it works, if the quality is there. 
 
 PS: Ukrainian "Lucky strike" looks quite similar.
 
+https://youtu.be/nQBN8oW8so0?t=74
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/338bd9ab-6e0e-41d9-b4ce-82f1efd20861)
 
 
