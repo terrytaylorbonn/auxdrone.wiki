@@ -33,6 +33,9 @@ https://youtu.be/BLXh2JWJ3kc?t=251
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d8d33a72-2954-4e42-a914-93f063dfeab9) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7b644956-9c2e-4bef-a156-0a3229fe7114)
 
+$1500 with Orin all preconfigured.. nice, if it works, if the quality is there.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/435438e8-da0f-4bde-8e3f-e26e4600e4b6)
 
 
 
