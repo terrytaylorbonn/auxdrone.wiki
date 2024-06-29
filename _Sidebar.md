@@ -56,7 +56,7 @@
 **(7) [AI (PX4) JNano (7.2)](Part-7-AI-Jnano)**
   - 7.0 Tech overviews (?)
   - [7.1 Config object recog (Jnano+cam)](7.1-Config-object-recog)
-  - [7.1b PX4-Jnano connect](7.1b PX4-Jnano connect)
+  - [7.1b PX4-Jnano connect](xxxxxx)
   - [7.2 Kitchen build/test](7.2-Flight-1-kitchen-test)
   - [7.3 Field build/test](7.3-Flight-2-field-test)
 
