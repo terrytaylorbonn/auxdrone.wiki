@@ -25,6 +25,17 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
+
+## 24.0629 NEW DOCS [7.2 Flight 1 kitchen test](7.2-Flight-1-kitchen-test)
+
+[gdrive)](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY).
+
+- I rearranged the 7.2.2 docs, moved around content.
+- These docs are about the Pixhawk 6c <> Nano/PI5 connection variations. This is a major hassle with the 6c. 
+
+
+<br>
+
 ## 24.0626 Created a [Youtube playlist for ZiptieAI](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg)
 
 This is the first time I have created Youtube videos, so still learning the basics. 
