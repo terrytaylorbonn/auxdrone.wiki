@@ -25,6 +25,17 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
+## 24.0629 xponential 24 holybro pixhawk with jetson **ORIN** nano baseboard
+
+They packaged together what I am trying to do manually with the nano :)
+
+https://youtu.be/BLXh2JWJ3kc?t=251
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d8d33a72-2954-4e42-a914-93f063dfeab9)
+
+
+
+<br>
 
 ## 24.0629 reorg'd docs for [7.2 Flight 1 kitchen test](7.2-Flight-1-kitchen-test)
 
