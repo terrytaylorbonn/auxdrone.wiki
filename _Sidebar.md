@@ -64,10 +64,10 @@
   - [7b.1b Jnano-AP connect/code](7b.1b-AP‐Jnano-connect)
 
 **(8) [AI PI5 PX4 (7.1)](Part-8-AI-PX4-PI5)** (todo)
-  - [8.1b PI5-PX4 connect/code](8.1b-PX4‐PI5-connect)
+  - [8.1b PI5-PX4 connect/code](8.1b-PX4‐PI5-connect) (todo)
 
 **(8b) [AI PI5 AP](Part-8b-AI-AP-PI5)** (todo)
-  - [8b.1b PI5-AP connect/code](8b.1b-AP‐PI5-connect)
+  - [8b.1b PI5-AP connect/code](8b.1b-AP‐PI5-connect) (todo)
 
 ---------------------
 
