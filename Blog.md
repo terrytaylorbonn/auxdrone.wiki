@@ -27,7 +27,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 ## 24.0629 xponential 24 holybro pixhawk with jetson **ORIN** nano baseboard
 
-They packaged together what I am trying to do manually with the nano :)
+They packaged together the jetson **ORIN** nano ($500) .. thats wwhat I am trying to do manually with the jetson nano ($150) :).
 
 https://youtu.be/BLXh2JWJ3kc?t=251
 
