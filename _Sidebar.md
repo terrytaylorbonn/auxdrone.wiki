@@ -53,13 +53,17 @@
 
 **EPIC 3 - Add AI to Pixhawk drone**
 
-**(7) [AI JNano (7.2)](Part-7-AI-Jnano)**
+**(7) [AI (PX4) JNano (7.2)](Part-7-AI-Jnano)**
   - 7.0 Tech overviews (?)
   - [7.1 Config object recog (Jnano+cam)](7.1-Config-object-recog)
   - [7.2 Kitchen build/test](7.2-Flight-1-kitchen-test)
   - [7.3 Field build/test](7.3-Flight-2-field-test)
 
-**(8) [AI PI5 (7.1)](Part-8-AI-PI5) (TODO)**
+**(7b) [AI (AP) JNano](Part-7-AI-AP-Jnano)** (todo)
+
+**(8) [AI (PX4) PI5 (7.1)](Part-8-AI-PI5)** (todo)
+
+**(8b) [AI (AP) PI5](Part-8-AI-PI5)** (todo)
 
 ---------------------
 
