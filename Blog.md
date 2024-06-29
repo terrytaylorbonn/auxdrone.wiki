@@ -56,7 +56,7 @@ PX4 Nano
 AP/Nano
 - [8.1b_ap_nano_connect_v22_24.0629.docx]()
 
-
+also
 - I rearranged the 7.2.2 docs, moved around content.
 - These docs are about the Pixhawk 6c <> Nano/PI5 connection variations. This is a major hassle with the 6c. 
 - Now focusing on doc 7.2.2b_px4_nano_TELEM3-ETH_, getting eth connection between 6c PX4 <> Jnano.
