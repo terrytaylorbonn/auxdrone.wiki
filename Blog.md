@@ -47,9 +47,15 @@ https://youtu.be/nQBN8oW8so0?t=74
 
 <br>
 
-## 24.0629 reorg'd docs for [7.2 Flight 1 kitchen test](7.2-Flight-1-kitchen-test)
+## 24.0629 split connection docs (was in [7.2 Flight 1 kitchen test](7.2-Flight-1-kitchen-test)) into 4 new sections 
 
-[gdrive)](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY).
+
+PX4 Nano
+- [7.1b_px4_nano_connect_v23_24.0629.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
+
+AP/Nano
+- [8.1b_ap_nano_connect_v22_24.0629.docx]()
+
 
 - I rearranged the 7.2.2 docs, moved around content.
 - These docs are about the Pixhawk 6c <> Nano/PI5 connection variations. This is a major hassle with the 6c. 
