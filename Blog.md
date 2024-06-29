@@ -26,13 +26,13 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 <br>
 
 
-## 24.0629 NEW DOCS [7.2 Flight 1 kitchen test](7.2-Flight-1-kitchen-test)
+## 24.0629 reorg'd docs for [7.2 Flight 1 kitchen test](7.2-Flight-1-kitchen-test)
 
 [gdrive)](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY).
 
 - I rearranged the 7.2.2 docs, moved around content.
 - These docs are about the Pixhawk 6c <> Nano/PI5 connection variations. This is a major hassle with the 6c. 
-
+- Now focusing on doc 7.2.2b_px4_nano_TELEM3-ETH_, getting eth connection between 6c PX4 <> Jnano.
 
 <br>
 
