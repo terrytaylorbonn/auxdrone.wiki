@@ -37,7 +37,7 @@ $1500 with Orin all preconfigured.. nice, if it works, if the quality is there. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/435438e8-da0f-4bde-8e3f-e26e4600e4b6)
 
-PS: Ukrainian "Lucky strike" looks quite similar.
+PS: The following video is about the Ukrainian "Lucky strike" drone. Looks quite similiar to the X-650 (from Holybro, discussed earlier in the video above).
 
 https://youtu.be/nQBN8oW8so0?t=74
 
