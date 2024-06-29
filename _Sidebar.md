@@ -6,7 +6,7 @@
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
 - [Wiki organization (5 epics)](Wiki-organization)
-- [Blog](Blog)
+- **[Blog]**(Blog) (updated almost daily)
 
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
