@@ -98,16 +98,18 @@ You need to
   - AI obj recog
 
 
+##### Configure AI for the Nano-PX4 combination
+- [8a.1 Connect/code](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.1-Nano%E2%80%90PX4-connect-code)
+- [8a.2 Kitchen build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.2-Kitchen-build-test)
+- [8a.3 Field build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test)
+
+
 *Below: The Pixhawk drone with (blue) Jetson Nano dev board, (green) Nano battery, and (red) Logitech 920s camera.*
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e0fa33ca-922a-4add-9f28-a12686c0dc5c)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7b99ded-85f6-46a9-a306-13c13c97ce1c)
 
-##### Configure AI for the Nano-PX4 combination
-- [8a.1 Connect/code](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.1-Nano%E2%80%90PX4-connect-code)
-- [8a.2 Kitchen build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.2-Kitchen-build-test)
-- [8a.3 Field build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test)
 
 In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/view?usp=drive_link) (note the loud motor noise from the struggle to keep all that extra weight in the air) I put the copter into loiter (hold) mode and then walked around in front of the camera... the nano AI recognized me as human, and put the copter into land mode (it overrode the loiter mode). Just a 10 second video, but a big deal for me. :)
 
