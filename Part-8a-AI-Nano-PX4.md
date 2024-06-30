@@ -16,9 +16,7 @@ I still need to add/delete content.
     - 1 USB_ttl
     - 2 Telem2 
     - 3 Telem3 (ETH)
-    - (4 FMU/IO debug ??)
-    - (5 Holybro telem ??)
-    - (etc....) 
+    - (FMU/IO debug, Holybro telem, etc ??)
   - Create (python) script to land copter if person detected (embed obj recog code in the switch to land code).
 - [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
 - [8a.3 Field build/test](8a.3-Field-build-test)
