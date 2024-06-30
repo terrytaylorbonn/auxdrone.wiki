@@ -58,16 +58,16 @@
    [7.1 Nano](xxx)
    [7.2 PI](xxx)
 
-**(8a) [AI Nano PX4](aaa)  
+**(8a) [AI Nano PX4](aaa)**  
    [8a.1 Nano-PX4 connect/code]
    [8a.2 Kitchen build/test]
    [8a.3 Field build/test]
 
-**(8b) [AI Nano AP](bbb)  
+**(8b) [AI Nano AP](bbb)**  
 
-**(8c) [AI PI PX4](bbb)  
+**(8c) [AI PI PX4](bbb)**  
 
-**(8d) [AI PI AP](bbb)  
+**(8d) [AI PI AP](bbb)**  
 
 
 <!--
