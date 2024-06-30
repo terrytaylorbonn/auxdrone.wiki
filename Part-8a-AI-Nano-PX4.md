@@ -11,7 +11,9 @@ I still need to add/delete content.
 
 
 3 steps
-- [8a.1 Connect/code](8a.1-Nano‐PX4-connect-code)
+- [8a.1 Connect/code](8a.1-Nano‐PX4-connect-code). 
+  - Config PX4<>Nano connection. 
+  - Create (python) script to land copter if person detected (embed obj recog code in the switch to land code).
 - [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
 - [8a.3 Field build/test](8a.3-Field-build-test)
 
