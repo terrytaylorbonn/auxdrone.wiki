@@ -1,4 +1,4 @@
-24.0628 *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
+24.0630 *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
 
 <!--
 How the ZiptieAI wiki (and Gdrive docs) got started:
@@ -99,15 +99,25 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
 *The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC (basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC))*.
 
-- [(7) AI JNano (7.2)](Part-7-AI-Jnano)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).
-  - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/32d59743-af0e-48ce-b924-61c5f423394f)
-- [(8) AI PI5 (7.1)](Part-8-AI-PI5)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
+- For part 7 [AI cc + cam](Part-7-AI-cc---cam) you do 
+  - [7.1 Nano](7.1-Nano)
+- Then do part (8a) [AI Nano PX4](Part-8a-AI-Nano-PX4)
+  - [8a.1 Connect/code](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.1-Nano%E2%80%90PX4-connect-code)
+  - [8a.2 Kitchen build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.2-Kitchen-build-test)
+  - [8a.3 Field build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test)
+
 
 How it works:
 - The (1) camera output is (2) is analyzed (object recognition) by the CC which then (3) sends mission flight control messages to the flight controller. *Note: The AI commands to the FC (3) are very basic and can be tested without HITL or SITL simulation (which are complicated to setup). But future AI programs will be more complex, and should be tested with HITL/SITL (the next topics).*
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6805ee0-09c6-4f1a-bb01-55fdb5269d67)
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6b976b4-216e-4b25-8897-e96eff42f111)
+
+<!-- 
+  - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/32d59743-af0e-48ce-b924-61c5f423394f)
+- [(7) AI JNano (7.2)](Part-7-AI-Jnano)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).
+- [(8) AI PI5 (7.1)](Part-8-AI-PI5)([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)). 
+-->
 
 
 ----------------------------------------------------------------------------------------------
