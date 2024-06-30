@@ -20,8 +20,13 @@ I still need to add/delete content.
 
 
 7.2.2a_px4_nano_USB-TTL_v22_24.0615_0628
+
 24.0628
+
 copied from 
+
 7.2.2_px4_nano_etc_v22_24.0417_0628.docx.docx
+
 need to save only content that is  for 
+
 px4_nano_USB-telem
