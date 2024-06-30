@@ -3,7 +3,7 @@
 Setup the 
 - CC (nano or pi5/4)
 - cam (probably 2 options: usb cam (920s) or picam)
-- obj recog 
+- obj recog (for nano: dusty 10 lines) 
 - qgc (if possible (flatpack for nano))
 - startup script
 
