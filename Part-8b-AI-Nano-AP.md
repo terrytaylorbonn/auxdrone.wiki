@@ -12,7 +12,7 @@ I still need to add/delete content.
 
 -------------------
 
-#### doc history
+#### doc history notes
 
 7b.2.2_ap_nano_connections_etc_v22_24.0417_0628.docx
 (pix6c)_Ardupilot to Nano connections (etc = all not in separate file)
