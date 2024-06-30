@@ -1,3 +1,12 @@
-asdf
+24.0630
 
-https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3
+Setup the 
+- CC (nano or pi5/4)
+- cam
+- obj recog 
+- qgc (if possible (flatpack for nano))
+- startup script
+
+for one of the following 
+- [7.1 Nano](7.1-Nano)
+- [7.2 PI](7.2-PI)
