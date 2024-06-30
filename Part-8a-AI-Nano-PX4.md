@@ -10,6 +10,7 @@ I still need to add/delete content.
 [8a_nano_px4_connect_.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
 
 
+3 steps
 - [8a.1 Connect/code](8a.1-Nano‐PX4-connect-code)
 - [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
 - [8a.3 Field build/test](8a.3-Field-build-test)
