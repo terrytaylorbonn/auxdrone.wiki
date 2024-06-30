@@ -54,14 +54,14 @@
 **EPIC 3 - Add AI to Pixhawk drone**
 
 
-**(7) [AI cc + cam](Part)**
-- [7.1 Nano](xxx)
-- [7.2 PI](xxx)
+**(7) [AI cc + cam](Part-7-AI-cc---cam)**
+- [7.1 Nano](7.1-Nano)
+- [7.2 PI](7.2-PI)
 
 **(8a) [AI Nano PX4](Part-8a-AI-Nano-PX4)**  
-- [8a.1 Nano-PX4 connect/code](aaa)
-- [8a.2 Kitchen build/test](aaa)
-- [8a.3 Field build/test](aaa)
+- [8a.1 Nano-PX4 connect/code](8a.1-Nano‐PX4-connect-code)
+- [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
+- [8a.3 Field build/test](8a.3-Field-build-test)
 
 **(8b) [AI Nano AP](Part-8b-AI-Nano-AP)**  
 
