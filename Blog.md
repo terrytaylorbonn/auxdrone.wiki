@@ -25,6 +25,36 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 <br>
 
+
+## 24.0630 reorg'd EPIC 3 "add AI to pixhawk drone" docs
+
+I think the org below makes sense:
+- part 7: setup the cc (nano or pi5/4), cam. also: qgc/startup scripts
+- part 8: setup connect/code, then kitchen/field test. for one of 4 combinations
+  - NANO <> PX4
+  - NANO <> AP
+  - PI <> PX4
+  - PI <> AP
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/29c05486-5349-4261-a375-e47e9e80388e)
+
+<!-- 
+- I rearranged the 7.2.2 docs, moved around content.
+- These docs are about the Pixhawk 6c <> Nano/PI5 connection variations. This is a major hassle with the 6c. 
+- Now focusing on doc 7.2.2b_px4_nano_TELEM3-ETH_, getting eth connection between 6c PX4 <> Jnano.
+Nano
+- [7.1b_nano_px4_connect_.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
+- [7b.1b_nano_ap_connect_.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
+PI
+- [8.1b_pi_px4_connect_.docx (todo)](https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3)
+- [8b.1b_pi_ap_connect_.docx (todo)](https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3)
+-->
+
+<br>
+
+
+
+
 ## 24.0629 xponential 24 holybro pixhawk with jetson **ORIN** nano baseboard ($400)
 
 They packaged together the jetson **ORIN** nano ($500) .. thats wwhat I am trying to do manually with the jetson nano ($150) :).
@@ -37,30 +67,12 @@ $1500 with Orin all preconfigured.. nice, if it works, if the quality is there. 
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/435438e8-da0f-4bde-8e3f-e26e4600e4b6)
 
-PS: The following video is about the Ukrainian "Lucky strike" drone. Looks quite similiar to the X-650 (from Holybro, discussed earlier in the video above). Lucky Strike users Ardupilot! 
+PS: The following video is about the Ukrainian "Lucky strike" drone. Looks quite similiar to the X-650 (from Holybro, discussed earlier in the video above). Lucky Strike uses Ardupilot! 
 
 https://youtu.be/nQBN8oW8so0?t=74
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b990b1db-5fbc-43bc-b69b-48d40b88a81f)
 
-
-
-<br>
-
-## 24.0629 split connection docs (was in [7.2 Flight 1 kitchen test](7.2-Flight-1-kitchen-test)) into 4 new sections 
-
-- I rearranged the 7.2.2 docs, moved around content.
-- These docs are about the Pixhawk 6c <> Nano/PI5 connection variations. This is a major hassle with the 6c. 
-- Now focusing on doc 7.2.2b_px4_nano_TELEM3-ETH_, getting eth connection between 6c PX4 <> Jnano.
-
-
-Nano
-- [7.1b_nano_px4_connect_.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
-- [7b.1b_nano_ap_connect_.docx](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)
-
-PI
-- [8.1b_pi_px4_connect_.docx (todo)](https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3)
-- [8b.1b_pi_ap_connect_.docx (todo)](https://drive.google.com/drive/folders/1LyXbEugF1KwE3rFLVQY5uZ9PHoQO-il3)
 
 
 <br>
