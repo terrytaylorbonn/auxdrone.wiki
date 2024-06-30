@@ -1,4 +1,4 @@
-24.0630 *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
+24.0630 (epic 3 reorg'd) *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
 
 <!--
 How the ZiptieAI wiki (and Gdrive docs) got started:
