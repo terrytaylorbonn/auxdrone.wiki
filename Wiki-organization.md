@@ -100,12 +100,12 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 *The CC (companion computer) makes the drone "intelligent" by (1) gathering input from external sensors, (2) performing AI (such as object detection/recognition), and (3) sending (text-based) flight commands to the FC (basically the CC does what the pilot normally does with the sticks and switches on a radio controller (RC))*.
 
 - For part 7 [AI cc + cam](Part-7-AI-cc---cam) you do 
-  - [7.1 Nano](7.1-Nano)
+  - [7.1 Nano](7.1-Nano). Config the nano/cam, get obj recog running, install qgc (with flatpak), config startup)
 - Then do part (8a) [AI Nano PX4](Part-8a-AI-Nano-PX4)
-  - [8a.1 Connect/code](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.1-Nano%E2%80%90PX4-connect-code)
-  - [8a.2 Kitchen build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.2-Kitchen-build-test)
+  - [8a.1 Connect/code](8a.1-Nano%E2%80%90PX4-connect-code)
+  - [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
     - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c6fa13e4-7238-4a35-8f92-c276168e627a)
-  - [8a.3 Field build/test](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test)
+  - [8a.3 Field build/test](8a.3-Field-build-test)
     - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/65d6d7a5-9cd8-46c4-8442-e3dd5892a7fb)
 
 
