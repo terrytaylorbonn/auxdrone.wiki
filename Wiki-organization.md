@@ -102,9 +102,10 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - For part 7 [AI cc + cam](Part-7-AI-cc---cam) you do 
   - [7.1 Nano](7.1-Nano). Config the nano/cam, get obj recog running, install qgc (with flatpak), config startup)
 - Then do part (8a) [AI Nano PX4](Part-8a-AI-Nano-PX4)
-  - [8a.1 Connect/code](8a.1-Nano%E2%80%90PX4-connect-code)
+  - [8a.1 Connect/code](8a.1-Nano%E2%80%90PX4-connect-code) 
+    - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b65594b5-b75f-4956-b81a-6f0f41b782b3)
   - [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
-    - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/c6fa13e4-7238-4a35-8f92-c276168e627a)
+    - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fd09b93a-5ec1-4eb9-b15b-e01f82cc57c1)
   - [8a.3 Field build/test](8a.3-Field-build-test)
     - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/65d6d7a5-9cd8-46c4-8442-e3dd5892a7fb)
 
