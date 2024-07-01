@@ -27,7 +27,7 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 <br>
 
 
-## 24.0701 successful test of ETH connection nano<>6c (kitchen test of "land" command to fc
+## 24.0701 successful test of ETH connection nano<>6c (kitchen test of "land" command to fc)
 
 Need this so that can run HITL (I need to use the USB for HITL, so run NANO<>6c via telem2 or telem3/eth).
 
