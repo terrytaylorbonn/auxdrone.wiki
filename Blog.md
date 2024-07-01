@@ -2,6 +2,22 @@
 <br>
 
 
+## 24.0701 
+
+
+[9.0_HITL_SIH_px4_nano_ETH_v04_24.0701.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)
+is very sparse text with many pics description of tests with HITL/SIH. 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca418c32-c197-40b4-9873-4d529f965abf)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/efc8cfcb-304c-4947-87a5-bd01b7958934)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f3bef6d8-3028-4bee-890f-ec73bc9cfbec)
+
+
+<br>
+
+
 ## 24.0701 successful test of telem3/ETH connection nano<>6c (kitchen test of "land" command to fc)
 
 Need this so that can run HITL (I need to use the USB for HITL, so run NANO<>6c via telem2 or telem3/eth).
