@@ -1,33 +1,8 @@
 
-
-<!-- ==================================================================================================
-## After 7 months, I've almost reached my main goal :)
-
-In late 2023, I started with drones by doing [total simulation](Part-1-Total-simulation) (it was winter). The key part of that youtube tutorial was the [object recognition mission](1.3a-Sim-AP-AI-yolo-obj-recog), in which the sim copter recognized a person and landed to give the person assistance. 
-
-
-
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b4062ac-4a24-4ea1-8f61-fe6ed403ea0f)
-
-- It took me a long time to get that tutorial series running (that tutorial back then was at the beginning of this wiki; now its at the end). But it was part of the inspiration to name my project ZiptieAI (it was the "AI" part; the "Ziptie" part was from Ukrainian drones). 
-- And that tutorial was key to reach my main goal: (1) To build a ("intelligent", "autonomous") drone that would fly a mission (a pre-defined path) until it object-recognized a person and landed. And with the latest progress on 24.0609-10, I am almost there. 
-- I spent the last 5 months working my way to that goal slowly, step by step, because I had two other goals along the way:
-  - (2) Figure out (and document) the entire "tech journey" required to reach goal (1). The details, step by step, so that I could easily replicate.
-  - (3) To build a conceptual summary of the entire process (that, surprisingly, I never found during my drone studies). 
-
-I will visit Ukraine in early July, so I am trying to get goal (1) accomplished before then. The real challenge right now is figuring out how to power the Jetson Nano. 
-
-<br>
-
-------------------
-================================================================================================================= -->
-
-
 <br>
 
 
-## 24.0701 successful test of ETH connection nano<>6c (kitchen test of "land" command to fc)
+## 24.0701 successful test of telem3/ETH connection nano<>6c (kitchen test of "land" command to fc)
 
 Need this so that can run HITL (I need to use the USB for HITL, so run NANO<>6c via telem2 or telem3/eth).
 
@@ -1271,5 +1246,39 @@ uploaded
     },
     "version": 1
 }
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ==================================================================================================
+## After 7 months, I've almost reached my main goal :)
+
+In late 2023, I started with drones by doing [total simulation](Part-1-Total-simulation) (it was winter). The key part of that youtube tutorial was the [object recognition mission](1.3a-Sim-AP-AI-yolo-obj-recog), in which the sim copter recognized a person and landed to give the person assistance. 
+
+
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/2b4062ac-4a24-4ea1-8f61-fe6ed403ea0f)
+
+- It took me a long time to get that tutorial series running (that tutorial back then was at the beginning of this wiki; now its at the end). But it was part of the inspiration to name my project ZiptieAI (it was the "AI" part; the "Ziptie" part was from Ukrainian drones). 
+- And that tutorial was key to reach my main goal: (1) To build a ("intelligent", "autonomous") drone that would fly a mission (a pre-defined path) until it object-recognized a person and landed. And with the latest progress on 24.0609-10, I am almost there. 
+- I spent the last 5 months working my way to that goal slowly, step by step, because I had two other goals along the way:
+  - (2) Figure out (and document) the entire "tech journey" required to reach goal (1). The details, step by step, so that I could easily replicate.
+  - (3) To build a conceptual summary of the entire process (that, surprisingly, I never found during my drone studies). 
+
+I will visit Ukraine in early July, so I am trying to get goal (1) accomplished before then. The real challenge right now is figuring out how to power the Jetson Nano. 
+
+<br>
+
+------------------
+================================================================================================================= -->
 
 
