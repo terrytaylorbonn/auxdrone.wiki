@@ -10,6 +10,9 @@ is very sparse text with many pics description of tests with HITL/SIH.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d181563d-1f40-458c-a9ed-38b22d754525)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b7f1de6d-a314-43f6-87b9-ddfcf803d6a5)
+
+
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e182fb98-28fb-4317-8750-0a95e0aea9fe)
 
