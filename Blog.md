@@ -23,6 +23,18 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 ------------------
 ================================================================================================================= -->
 
+
+<br>
+
+
+## 24.0701 successful test of ETH connection nano<>6c (kitchen test of "land" command to fc
+
+
+
+
+
+
+
 <br>
 
 
