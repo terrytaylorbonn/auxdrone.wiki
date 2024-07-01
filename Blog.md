@@ -32,7 +32,9 @@ I will visit Ukraine in early July, so I am trying to get goal (1) accomplished 
 
 See [8a.1 Connect/code](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.1-Nano%E2%80%90PX4-connect-code)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b4a3de2c-21b1-4021-81bc-02880dcc5edf)
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4b5119d5-aaf8-4c15-bcf4-8523b0b0ff65)
 
 
 <br>
