@@ -8,7 +8,7 @@
 [9.0_HITL_SIH_px4_nano_ETH_v04_24.0701.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)
 is very sparse text with many pics description of tests with HITL/SIH. 
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca418c32-c197-40b4-9873-4d529f965abf)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e182fb98-28fb-4317-8750-0a95e0aea9fe)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/efc8cfcb-304c-4947-87a5-bd01b7958934)
 
