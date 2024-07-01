@@ -33,9 +33,7 @@ Need this so that can run HITL (I need to use the USB for HITL, so run NANO<>6c 
 
 See [8a.1 Connect/code](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.1-Nano%E2%80%90PX4-connect-code)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b975159-90f5-437b-a151-1460e97c97bd)
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7a541420-d777-46ab-b89d-169243509893)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b975159-90f5-437b-a151-1460e97c97bd) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7a541420-d777-46ab-b89d-169243509893)
 
 <br>
 
