@@ -2,7 +2,7 @@
 <br>
 
 
-## 24.0701 HITL (failed) / SIH (promising) tests
+## 24.0701 HITL (partially worked) / SIH (promising) tests
 
 
 [9.0_HITL_SIH_px4_nano_ETH_v04_24.0701.docx](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)
