@@ -35,8 +35,7 @@ See [8a.1 Connect/code](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.1-Na
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b975159-90f5-437b-a151-1460e97c97bd)
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4b5119d5-aaf8-4c15-bcf4-8523b0b0ff65)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7a541420-d777-46ab-b89d-169243509893)
 
 <br>
 
