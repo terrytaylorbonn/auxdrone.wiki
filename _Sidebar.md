@@ -94,8 +94,8 @@
 
 **EPIC 4 – Advanced AI** 
 
-**(9) [FC HITL (frame+world sim)](Part-9-HITL)**
-- [9.1 HITL PX4](9.1-HITL-PX4)
+**(9) [FC HITL/SIH (frame+world sim)](Part-9-HITL)**
+- [9.1 HITL/SIH PX4](9.1-HITL-PX4) 24.0702
 - [9.2 HITL Ardupilot](9.2-HITL-AP)
 - [9.3 HITL Matlab](9.3-HITL-Matlab)
 
