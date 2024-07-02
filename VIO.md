@@ -1,5 +1,23 @@
 
 
+
+### watts 
+
+https://wattsinnovations.com/pages/prismsky
+
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fcdfb31e-2f00-4adf-94f4-1afe23def369)
+
+
+How PX4 and Open Standards Radically Changed my Business
+
+[PX4 Autopilot - Open Source Flight](https://www.youtube.com/@PX4Autopilot)
+
+https://www.youtube.com/watch?v=aMFgLdnFXSc
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3aa7812f-d0bd-47f5-9d1b-befcaf81590b)
+
+
 ### PX4 VIO Setup with Jetson Nano and Intel T265 - Auterion VIO Fork
 
 [Dennis Baldwin](https://www.youtube.com/@dennisbaldwin)
