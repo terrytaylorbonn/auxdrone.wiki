@@ -15,6 +15,14 @@ How PX4 and Open Standards Radically Changed my Business
 
 https://www.youtube.com/watch?v=aMFgLdnFXSc
 
+
+
+1,131 views  Nov 10, 2022
+In this clip from Dronecode's Behind the Tech interview with Bobby Watts, he shares how adopting open standards solved a critical business issue for him. Many of his clients were requesting non-DJI hardware and from that need Bobby and his team at Watts Innovation went down the open source rabbit hole and came out true believers. 
+
+When building drones for clients that require entereprise-grade reliability, you need to be able to trust the hardware you are running so you can focus on feature development. Bobby talks about how the open hardware standards in the PX4 ecosystem allow Watts Innovation to build drones their drones with confidence for clients as large as DroneUp and its Walmart delivery drones.
+
+
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3aa7812f-d0bd-47f5-9d1b-befcaf81590b)
 
 
