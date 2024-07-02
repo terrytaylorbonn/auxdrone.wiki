@@ -1,4 +1,4 @@
-24.0624 (24.0508)
+24.0701 (24.0508)
 
 [Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)
 
@@ -7,7 +7,7 @@ This is currently only doc:
 
 
 TERRY: My understanding is that things work like this:
-- There is a mavlink API ("server") on PX4/AP FW's. Upon receiving Mavlink commands, this API executes required commands to FC to carry out the Mavlink request.
+- There is a mavlink API ("server") on PX4/AP FW's. Upon receiving Mavlink commands, this API executes required commands to FC to carry out the Mavlink request (this is probably a module of the FW). 
 - There are 4 "libraries" that run on a CC that sends Mavlink commands 
   - 1 Pymavlink. Python to mavlink.
   - 2 MAVSDK. Various programming languages (python, c, etc) to mavlink.
