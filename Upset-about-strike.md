@@ -8,5 +8,4 @@ https://www.youtube.com/watch?v=X1QzsBslK5A
 
 Sad to see this guy freak out. Another peace-nik drone hobbyist. 
 
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e7ab6503-875c-4703-a0e9-949cba184489)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b9b24307-19ce-4906-b027-eaeccf77f1d1)
