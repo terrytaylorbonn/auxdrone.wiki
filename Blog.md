@@ -1,4 +1,40 @@
 
+
+<br>
+
+
+## 24.0703 SIH + object detection + mission interrupt working !! (big milestone)
+
+
+The doc [9.0_SIH_nano_px4_ETH_v07_](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t) shows how how I (somehow, magically) got SIH + object detection + mission interrupt working (simulation test)
+- SIH (sw in hw)
+- nano-px4 connection via ETH (telem3)
+- obj recognition interrupts mission and lands copter when nano sees human 
+
+This is an important milestone. HITL demanded too many resources, and I saw no value from using jmavsim. SIH seems to be a practical way to test the logic of python programs on the CC (Nano) that are to be used to make the copter do (potentially complex) maneuvers in response to the Nano AI detecting something. This logic needs to be simulation tested before trying in the field. 
+
+Note: I have not seen any other demo like this one that includes the actual setup details. The details for this demo are still a little bit rough. I wanted to get this working (and posted on the wiki before july 4th and before my impending summer (working) vacation that starts 6th july. Never thought I would actually get a demo of this all working before 6th july!
+
+##### Demo summary 
+
+Person recognized (my fingers) when i opened camera shutter (copter is already flying SIH mission)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/71055bc8-eb82-431e-bd2e-0b411425de43)
+
+ 
+Nano switches (pymavlink) copter mission mode to land // copter lands.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/089e9d0f-29dd-4d89-8e80-8df6b9e25038)
+
+
+ 
+test setup (everything running on pixhawk 6c and nano)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fe54edb2-8892-4b96-8a15-1fb499c56e6d)
+
+
+
+
 <br>
 
 
