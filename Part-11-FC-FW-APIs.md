@@ -2,8 +2,9 @@
 
 [Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)
 
-This is currently only doc:
-- 11_(5.3-X)_mavlink_speedybee405_v01_24.0502.docx
+24.0703 added **11.0_apis_overview_v01_24.0703.docx**.
+
+This is junk.. move content 11_(5.3-X)_mavlink_speedybee405_v01_24.0502.docx.
 
 
 TERRY: My understanding is that things work like this:
