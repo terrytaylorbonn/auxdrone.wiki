@@ -17,7 +17,7 @@ TERRY: My understanding is that things work like this:
 
 INCLUDE GCS's????
   - 5 QGC
-  - 6 MP
+  - 6 MP **(need to add this)**
 
 There is no such API on 
 - BF ?
