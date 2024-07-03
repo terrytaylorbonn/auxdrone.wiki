@@ -137,7 +137,7 @@
 
 -------------------------
 
-- [Upset about strike](Upset about strike)
+- [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
 - [Notes 24.0618](Notes2)
 - [Incoming](Part-7-Incoming)
