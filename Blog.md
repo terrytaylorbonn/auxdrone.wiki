@@ -8,7 +8,7 @@
 
 The doc [9.0_SIH_nano_px4_ETH_v07_](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t) shows how how I (somehow, magically) got SIH + object detection + mission interrupt working (simulation test)
 - SIH (sw in hw)
-- nano-px4 connection via ETH (telem3)
+- nano-px4 connection via ETH (ethernet on telem3)
 - obj recognition interrupts mission and lands copter when nano sees human 
 
 This is an important milestone *(just a few days before my trip to Lviv/Kyiv)*. HITL demanded too many resources, and I saw no value from using jmavsim. SIH seems to be a practical way to test the logic of python programs on the CC (Nano) that are to be used to make the copter do (potentially complex) maneuvers in response to the Nano AI detecting something. This logic needs to be simulation tested before trying in the field. 
