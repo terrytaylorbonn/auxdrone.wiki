@@ -15,7 +15,7 @@ This is an important milestone. HITL demanded too many resources, and I saw no v
 
 Note: I have not seen any other demo like this one that includes the actual setup details. The details for this demo are still a little bit rough. I wanted to get this working (and posted on the wiki before july 4th and before my impending summer (working) vacation that starts 6th july. Never thought I would actually get a demo of this all working before 6th july!
 
-PS: New [wiki page: 9.0 SIH NANO/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/9.0-SIH-NANO-PX4))). 
+PS: New [wiki page: 9.0 SIH NANO/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/9.0-SIH-NANO-PX4). 
 
 ##### Demo summary 
 
