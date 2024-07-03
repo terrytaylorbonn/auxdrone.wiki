@@ -6,7 +6,7 @@
 ## 24.0703 SIH + object detection + mission interrupt working !! (big milestone)
 
 
-The doc [9.0_SIH_nano_px4_ETH_v07_](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t) shows how how I (somehow, magically) got SIH + object detection + mission interrupt working (simulation test)
+The doc [9.0_SIH_nano_px4_ETH_v07_](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t) ([wiki page: 9.0 SIH NANO/PX4](https://github.com/terrytaylorbonn/auxdrone/wiki/9.0-SIH-NANO-PX4))) shows how how I (somehow, magically) got SIH + object detection + mission interrupt working (simulation test)
 - SIH (sw in hw)
 - nano-px4 connection via ETH (telem3)
 - obj recognition interrupts mission and lands copter when nano sees human 
