@@ -1,5 +1,11 @@
 24.0624 (renamed from Part-9-AI-advanced to Part-9-HITL)
 
+## SIH 24.0703 added
+
+- **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4) 24.0703 (WORKS!)**
+
+## HITL 
+
 In this part ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)) a real Pixhawk (AP/PX4) (below right in red) is used. The rest of the copter components (frame, motors, IMU, GPS, motor control, etc) are all simulated. 
 
    
