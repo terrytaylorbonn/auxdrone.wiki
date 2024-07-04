@@ -17,7 +17,7 @@ In particular for each PITS item:
 - **ROS**. With all its crazy versioning complexity (and the silly version names with the silly turtles, rather than just using version numbers). And 
 - **SITL/ROS**. How to get these running on JNano and functioning realistically while running AI routines... what a rabbit hole. Seems that all the Youtube demos/tutorials are either 
   - (1) custom hardware you can buy (ROS), 
-  - (2) running on a Linux machine, or 
+  - (2) running on a Linux machine (a clean machine with a specific version), or 
   - (3) using simulation (convenient; but going from simulation to real HW?). 
 - **Matlab**. Good chance I am wrong about this (exploring Matlab more is near term focus). I need to study more. But again for ZiptieAI purposes, seems to me that:
   - Proprietary. Very. You might need quite a few modules to do anything.
