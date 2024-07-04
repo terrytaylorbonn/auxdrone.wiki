@@ -45,3 +45,30 @@ The following diagrams shows where the CC fits in the drone physically and funct
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1ab00d8-4f72-4445-a64d-fbaf6f3c64f9)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7d3169c1-1ccb-40cc-9591-5681fd45652c)
+
+<br>
+<br>
+<br>
+<br>
+
+-------------------------------------------------
+
+## NOTES
+
+##### Using AI and ML for Indoor Navigation and Position Planning using Markov... - Farhang Naderi
+
+[PX4 Autopilot - Open Source Flight Control.](https://www.youtube.com/@PX4Autopilot)
+
+https://www.youtube.com/watch?v=LufaBry92EA
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7aa5ffd-f793-4a61-93e0-b60d52f23cf6)
+
+1,647 views  Sep 22, 2021  [2021 PX4 Developer Summit](https://www.youtube.com/playlist?list=PLYy2pGCdhu7xlnSL29qYUfIBaiQZR3LCC)
+Using AI and ML for Indoor Navigation and Position Planning using Markov localization Algorithm - Farhang Naderi, Eastern Mediterranean University
+Speakers: Farhang Naderi
+Indoor localization for drones is one of the challenging tasks in industry. As the indoor environment do not have access to GPS signal, other sources to provide velocity information are compulsory. In the proposed method, the drone will do localization using Machine Learning algorithm from a series of specific patterns on the ground. A camera is monuted horizontally under the drone' to capture frames on the ground in real-time and to process. Each specific pattern has been trained by ML algorithm to be recognized. The ML algorithm is processed by Google Coral TPU. The drone starts from a random place and moves over the patterns to update its initial random guess of the position. Using Markov algorithm these guesses' confidence is update over each new pattern. After 3 or 4 patterns, the drone is localized. The drone's stability is assured by using a vision sensor (Intel Realsense camera here) giving data through MAVROS to Pixhawk running PX4-Autopilot software on it. There is and additional camera that takes care of capturing the frames on the ground real time and to process. The work has lready been done amd the hardware is set up.
+
+
+
+
+
