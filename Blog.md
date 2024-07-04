@@ -5,7 +5,7 @@
 
 ## 24.0704 Yet another reorg :) 
 
-I am really big on organization and concepts. I reorg'd the last epics 4/5 into epics 4-6. Time to redo (yet again) the [Wiki organization (5 epics)](Wiki-organization) and the [Youtube playlist](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg). :)  
+I am really big on organization and concepts. I reorg'd the last epics 4/5 into epics 4-6 (see diagram below). Time to redo (yet again) the [Wiki organization (5 epics)](Wiki-organization) and the [Youtube playlist](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg). :)  
 
 The change was motivated by a better understanding (I think its better) of what **HITL, SITL, Matlab, and ROS are (now epic 6)**. For ZiptieAI drone purposes, basically PITS "Pie in the sky". PITS means
 - Too complex. You require an entire dev team to integrate. Especially with the AI routines *(AI is a core focus of ZiptieAI)*. Since I am learning this stuff on my own, a big focus is avoid rabbit holes and PITS.
