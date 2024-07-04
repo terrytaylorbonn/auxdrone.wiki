@@ -94,15 +94,10 @@
 
 **EPIC 4 – Advanced AI** 
 
-**(9) [FC HITL/SIH (frame+world sim)](Part-9-HITL)**
+**(9) [SIH (frame+world sim)](Part-9-HITL)**
 - **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4) 24.0703 (WORKS!)**
-- [9.1 HITL PX4](9.1-HITL-PX4)
-- [9.2 HITL Ardupilot](9.2-HITL-AP)
-- [9.3 HITL Matlab](9.3-HITL-Matlab)
 
 **(11) [FC FW Mavlink API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
-
-**(12) [ROS (+ROSMAV)](Part-12-ROS)** 
 
 **(13) [CC AI (+ Mavlink) (2)](Part-13-AI-CC)** 
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
@@ -112,7 +107,25 @@
 - [13.5 AI STM](13.5-AI-CC-STM) 24.0430
 - [13.6 AI study](13.6-AI-Study) 
 
-**(10) (skip) [SITL (total sim) (1)](Part-10-SITL)**
+----------------------
+
+**EPIC 5 – Advanced platforms**
+  
+**(14) [Firmware dev (5)](Part-14-FW-dev)** 
+
+**(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
+
+**(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
+
+-------------------------
+
+**EPIC 6 – PITS (Pie in the sky)**
+
+**(9) [HITL (frame+world sim)](Part-9-HITL)**
+- [9.1 HITL PX4](9.1-HITL-PX4)
+- [9.2 HITL Ardupilot](9.2-HITL-AP)
+
+**(10) (skip) [SITL (total sim) (1)](Part-10-SITL)** (was E4)
 - [10.1 SITL AP Core (SITL, Gaz, ROS)](10.1-SITL-core)
 - [10.2 SITL AP C++ mission as ROS node](10.2-SITL-cpp-mission-as-ROS-node)
 - [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog)
@@ -120,22 +133,15 @@
 - [10.5 SITL AP Drone swarm](10.5-SITL-Swarm)
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
-
-----------------------
-
-**EPIC 5 – Advanced platforms**
-  
-**(14) [Firmware dev (5)](Part-14-FW-dev)** 
-
-**(14b) [Matlab (added 24.0625)](Part-14b-Matlab)** 
-- [14b.1 (SITL PX4) Matlab UAV toolbox](14b.1-Matlab-UAV-toolbox)
+ 
+**(14b) [Matlab](Part-14b-Matlab)** (was E5/4(HITL))
+- [9.3 HITL Matlab](9.3-HITL-Matlab)
+- [14b.1 (SITL/ROS PX4) Matlab UAV toolbox](14b.1-Matlab-UAV-toolbox)
 - [14b.2 (SITL PX4) Matlab AI sim](14b.2-Matlab-AI) 
 
-**(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
+**(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
 
-**(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
-
--------------------------
+------------------------
 
 - [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
