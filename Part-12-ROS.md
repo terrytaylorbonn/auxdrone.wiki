@@ -84,6 +84,12 @@ This is a very important topic, but one I avoided early because
 ## NOTES
 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/275216ec-c174-46cb-acc6-f903725f8347)
+
+
+
+
+
 #### ROS Tutorials - ROS Noetic For Beginners
 
 [Robotics Back-End](https://www.youtube.com/@RoboticsBackEnd)
