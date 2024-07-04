@@ -64,7 +64,19 @@ This is a very important topic, but one I avoided early because
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3cf4a06f-77d8-4c5b-9e13-2a7a3e48ba5b)
 
-<br><br>
+<br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 --------------------------------
@@ -102,6 +114,15 @@ https://www.google.com/search?sca_esv=7a99a8d09b8de3b7&biw=1544&bih=1107&tbm=vid
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0d138f5a-26d2-4f53-85ec-3dae5677879e)
 
+
+#### ROS camera sensor and understanding its properties
+
+Muhammad Luqman
+17 Dec 2022
+
+https://www.google.com/search?q=simple+ros+camera+demo&oq=simple+ros+camera+demo&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigAdIBCDM4MjJqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:2f0c8d0b,vid:mG0FHhhfmw8,st:0
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a7550a96-29b4-45a4-bb6e-88046ef34aea)
 
 
 
