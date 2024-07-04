@@ -3,6 +3,16 @@
 <br>
 
 
+## 24.0704 Yet another reorg :) 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3118db5c-6227-41e1-b409-074cb9153c62)
+
+
+
+
+<br>
+
+
 ## 24.0703 SIH + object detection + mission interrupt working !! (big milestone)
 
 
