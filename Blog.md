@@ -5,7 +5,9 @@
 
 ## 24.0704 Yet another reorg :) 
 
-I am really big on organization and concepts. I reorg'd the last epics 4/5 into epics 4-6. The change was motivated by my better understanding (I think its better) of what HITL, SITL, Matlab, and ROS are. For ZiptieAI drone purposes, basically PITS "Pie in the sky". PITS means
+I am really big on organization and concepts. I reorg'd the last epics 4/5 into epics 4-6. 
+
+The change was motivated by a better understanding (I think its better) of what **HITL, SITL, Matlab, and ROS are (now epic 6)**. For ZiptieAI drone purposes, basically PITS "Pie in the sky". PITS means
 - Too complex. You require an entire dev team to integrate. Especially with the AI routines *(AI is a core focus of ZiptieAI)*.
 - Whats the point? Sure if you are building customized proprietary drones with a big dev team, then fine. But that's not the ZiptieAI focus *(ziptie'ing components is a core focus on ZiptieAI).* 
 
@@ -13,8 +15,13 @@ In particular for each PITS item:
 - **HITL**. Takes too much PC power, slow, and dont need the fancy 3d graphics. The objective is to "sanity-check" AI routines. Just use SIH. It works, gets the job done.
 - **SITL**. I got my start with SITL with an Intelligent Quads tutorial. But he stayed totally on simulation, and I think I am starting to understand why (more below).
 - **ROS**. With all its crazy versioning complexity (and the silly version names with the silly turtles, rather than just using version numbers). And 
-- **SITL/ROS tutorials demos all use simulation. Convenient.** But how to get this running on JNano and functioning realistically while running AI routines... what a rabbit hole. Seems that all the Youtube demos/tutorials are either (1) custom hardware you can buy, (2) running on a Linux machine, or (3) using simulation (convenient; but going from simulation to real HW?). 
-
+- **SITL/ROS tutorials demos all use simulation. Convenient.** But how to get this running on JNano and functioning realistically while running AI routines... what a rabbit hole. Seems that all the Youtube demos/tutorials are either 
+  - (1) custom hardware you can buy (ROS), 
+  - (2) running on a Linux machine, or 
+  - (3) using simulation (convenient; but going from simulation to real HW?). 
+- **Matlab**. Good chance I am wrong about this (exploring Matlab more is near term focus). I need to study more. But again for ZiptieAI purposes, seems to me that:
+  - Proprietary. Very. You might need quite a few modules to do anything.
+  - Whats the value for ZiptieAI?
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3118db5c-6227-41e1-b409-074cb9153c62)
 
