@@ -83,6 +83,29 @@ This is a very important topic, but one I avoided early because
 
 ## NOTES
 
+
+#### ROS Tutorials - ROS Noetic For Beginners
+
+[Robotics Back-End](https://www.youtube.com/@RoboticsBackEnd)
+
+https://www.youtube.com/playlist?list=PLLSegLrePWgIbIrA4iehUQ-impvIXdd9Q
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ace3e7dc-8991-4ee8-92d7-9602c1f2c7a7)
+
+
+#### ROS Tutorial (ROS1) - ROS Noetic 2H30 [Crash Course]
+
+https://www.youtube.com/watch?v=wfDJAYTMTdk
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6fa6255-90b2-4e75-8099-a8cda603f699)
+
+
+
+
+
+
+
+
 #### google "Simple ros camera demo tutorial"
 
 #### nepi (proprietary)
