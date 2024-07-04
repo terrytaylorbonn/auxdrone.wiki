@@ -8,7 +8,7 @@
 I am really big on organization and concepts. I reorg'd the last epics 4/5 into epics 4-6. 
 
 The change was motivated by a better understanding (I think its better) of what **HITL, SITL, Matlab, and ROS are (now epic 6)**. For ZiptieAI drone purposes, basically PITS "Pie in the sky". PITS means
-- Too complex. You require an entire dev team to integrate. Especially with the AI routines *(AI is a core focus of ZiptieAI)*.
+- Too complex. You require an entire dev team to integrate. Especially with the AI routines *(AI is a core focus of ZiptieAI)*. Since I am learning this stuff on my own, a big focus is avoid rabbit holes and PITS.
 - Whats the point? Sure if you are building customized proprietary drones with a big dev team, then fine. But that's not the ZiptieAI focus *(ziptie'ing components is a core focus on ZiptieAI).* 
 
 In particular for each PITS item:
