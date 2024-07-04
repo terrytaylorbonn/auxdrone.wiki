@@ -15,7 +15,7 @@ In particular for each PITS item:
 - **HITL**. Takes too much PC power, slow, and dont need the fancy 3d graphics. The objective is to "sanity-check" AI routines. Just use SIH. It works, gets the job done.
 - **SITL**. I got my start with SITL with an Intelligent Quads tutorial. But he stayed totally on simulation, and I think I am starting to understand why (more below).
 - **ROS**. With all its crazy versioning complexity (and the silly version names with the silly turtles, rather than just using version numbers). And 
-- **SITL/ROS tutorials demos all use simulation. Convenient.** But how to get this running on JNano and functioning realistically while running AI routines... what a rabbit hole. Seems that all the Youtube demos/tutorials are either 
+- **SITL/ROS**. How to get these running on JNano and functioning realistically while running AI routines... what a rabbit hole. Seems that all the Youtube demos/tutorials are either 
   - (1) custom hardware you can buy (ROS), 
   - (2) running on a Linux machine, or 
   - (3) using simulation (convenient; but going from simulation to real HW?). 
