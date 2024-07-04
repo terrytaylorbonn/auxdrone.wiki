@@ -23,9 +23,7 @@ In particular for each PITS item:
   - Proprietary. Very. You might need quite a few modules to do anything.
   - Whats the value for ZiptieAI?
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3118db5c-6227-41e1-b409-074cb9153c62)
-
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1d368122-40eb-4771-8577-7bf33c2228ba)
 
 
 <br>
