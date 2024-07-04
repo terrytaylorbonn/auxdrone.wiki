@@ -64,4 +64,50 @@ This is a very important topic, but one I avoided early because
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3cf4a06f-77d8-4c5b-9e13-2a7a3e48ba5b)
 
+<br><br>
+
+
+--------------------------------
+
+## NOTES
+
+#### google "Simple ros camera demo tutorial"
+
+#### nepi (proprietary)
+
+https://nepi.com/software-nepi-engine/
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/387d204f-045a-4092-88f1-4a7356b9c4e1)
+
+
+#### Kimate Richards 
+
+https://www.youtube.com/channel/UCjxJg-gzycB-_JIXnEeLX8w/videos
+
+I am interested and currently working in the areas of spatial computing and robotics. I develop iOS, C#, OBJ-C, C++ and Python apps, control systems and IoT. ROS2, ROS, ISAAC, Realsense, MoveIT, OpenVINO, Micro-ROS and **NVIDIA Jetson** products. I work for Amazon (AWS) but this channel is my personal musings.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1f067a46-892d-47c3-8c52-2fbaaeb31b0b)
+
+
+#### (GIT) How to use Webcam or IP address video feed in ROS2? 
+[Pratik Phadte](https://www.youtube.com/@pratikphadte)
+https://www.youtube.com/watch?v=wu7xzIoHlFE
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/48c6f5ca-3e28-4df6-aaad-fb354920c052)
+
+
+#### SLAM
+
+https://www.google.com/search?sca_esv=7a99a8d09b8de3b7&biw=1544&bih=1107&tbm=vid&sxsrf=ADLYWILqO6fyhrId7saVxJX3izGYmcDh3A:1720061317786&q=SLAM+Robotics+tutorial&sa=X&ved=2ahUKEwiZptrer4yHAxUg_7sIHQBuBSYQ1QJ6BAgSEAE
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0d138f5a-26d2-4f53-85ec-3dae5677879e)
+
+
+
+
+
+
+
+
+
 
