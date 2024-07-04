@@ -104,7 +104,8 @@ First make sure you have gcc-10 and g++-10 activated:
 sudo update-alternatives --config gcc
 sudo update-alternatives --config g++
 
-.............................................
+#### 
+
 
 
 #### ROS Tutorials - ROS Noetic For Beginners
@@ -123,8 +124,15 @@ https://www.youtube.com/watch?v=wfDJAYTMTdk
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a6fa6255-90b2-4e75-8099-a8cda603f699)
 
 
+#### ROS Developers LIVE Class #79: Using NVIDIA Jetson Nano with ROS
 
+seems like custom hw have to buy.
 
+[The Construct](https://www.youtube.com/@TheConstruct)
+
+https://www.youtube.com/watch?v=-5CeeMZx3jQ
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8817a0f1-b5cc-4e3f-bd8d-104e877da15a)
 
 
 
