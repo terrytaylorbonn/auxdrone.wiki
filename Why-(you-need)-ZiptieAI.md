@@ -2,14 +2,14 @@
 
 This wiki page explains why you need ZiptieAI.  
 
-- 1 The big picture
+- 1 The missing big picture demo series
 - 2 Open source software often means chaos
 - 3 Youtube experts provide limited info
 - 4 Chinese brand components are a challenge
 - 5 How to succeed
 
 
-## 1 The big picture
+## 1 The missing big picture demo series
 
 When I started out exploring drone building, I could not find a "big picture" Youtube series or website that just showed me step-by-step how to get started with drones. The closest thing I found was the excellent ["Intelligent Drone System Overview" Youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). I spent almost 2 months finally getting through that series (and [documenting what I did](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL)).
 
