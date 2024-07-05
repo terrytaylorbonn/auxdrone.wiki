@@ -20,7 +20,8 @@ In particular for each PITS item:
   - (2) running on a Linux machine (a clean machine with a specific version), or 
   - (3) using simulation (convenient; but going from simulation to real HW?). 
 - **Matlab**. Good chance I am wrong about this (exploring Matlab more is near term focus). I need to study more. But again for ZiptieAI purposes, seems to me that:
-  - Proprietary. Very. You might need quite a few modules to do anything.
+  - Proprietary. Very. Probably expensive. You might need quite a few modules to do anything.
+  - Outdated, chaotic docs. 
   - Whats the value for ZiptieAI?
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/1d368122-40eb-4771-8577-7bf33c2228ba)
