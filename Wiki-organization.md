@@ -52,7 +52,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - **[Epic 5: Advanced platforms](Wiki-organization#epic-5-advanced-platforms)**. Build/fly drones for real-world mission platforms and run total simulations.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1785b61-5ca9-4f12-9467-82912d24c284)
-- **[Epic 6: Pie in the sky](Wiki-organization#epic-6-pie-in-the-sky)**. HITL, SITL, Matlab, and ROS. Great (?) tools that (based on my limited understanding) are more trouble than they are worth for the purposes of ZiptieAI.
+- **[Epic 6: Pie in the sky](Wiki-organization#epic-6-pie-in-the-sky)**. HITL, SITL, Matlab, and ROS. Great (?) tools that (based on my limited understanding) are more trouble than they are worth for the purposes of ZiptieAI. I spent a lot of time on them because a lot of videos convinced me they were needed.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8eab5a6a-92ea-48b7-bc27-f3adb6c85c8e)
 
