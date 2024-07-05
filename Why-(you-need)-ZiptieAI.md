@@ -2,12 +2,16 @@
 
 This wiki page explains why you need ZiptieAI.  
 
-- 1 Open source software developers dont like to write documentation
-- 2 Youtube experts provide oversimplified "definitive guides"
-- 3 Chinese brand components  
-- 4 How to succeed
+- 1 The big picture
+- 2 Open source software developers dont like to write documentation
+- 3 Youtube experts provide oversimplified "definitive guides"
+- 4 Chinese brand components  
+- 5 How to succeed
 
 
+## 1 The big picture
+
+When I started out exploring drone building, I could find a "big picture" website Youtbute series or website that just showed me step-by-step how to get started with drones. The closest thing I found was the excellent ["Intelligent Drone System Overview" Youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). I spent almost 2 months finally getting through that series (and [documenting what I did](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL)).
 
 
 
