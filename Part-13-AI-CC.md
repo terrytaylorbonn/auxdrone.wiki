@@ -10,8 +10,11 @@ CC AI (+ Mavlink) (Pix6c/PX4) (2) ([Gdrive](https://drive.google.com/drive/folde
   - Flight test in the
     - (1) simulated world (HITL, part (9)), ensuring that the Mavlink commands are safe, and then the  
     - (2) real world (field test).
-      - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4031da38-3964-41c0-856b-8877a8fab203)
-<!-- ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/53cbc096-667c-4c01-87fc-f63844aaa253) -->
+      - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/7b9ac11a-d7ec-4c73-8dcf-80cbe4093ba7)
+
+<!-- 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4031da38-3964-41c0-856b-8877a8fab203)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/53cbc096-667c-4c01-87fc-f63844aaa253) -->
 
 
 <!-- 24.0625   
