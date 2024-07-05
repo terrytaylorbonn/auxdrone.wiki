@@ -3,7 +3,7 @@
 This wiki page explains why you need ZiptieAI.  
 
 - 1 The big picture
-- 2 Open source software developers dont like to write documentation
+- 2 Open source software often means chaos
 - 3 Youtube experts provide limited info
 - 4 Chinese brand components are a challenge
 - 5 How to succeed
@@ -20,14 +20,12 @@ So I scoured the internet for any examples I could replicate, and then start col
 -->
 
 
-## 2 Open source software developers dont like to write documentation
+## 2 Open source software often means chaos
 
-*"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
+- *A Youtube expert explains [why open source projects fail](https://youtu.be/mozTuHAu1FE?t=278) (or just die a slow death)*.
+- *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
 
-*A Youtube expert explains [why open source projects fail](https://youtu.be/mozTuHAu1FE?t=278) (or just die a slow death)*.
-
-
-Open-source software developers are volunteers who (understandably) dont like to write documentation. In particular they dont like to write quick starts, getting starteds, or reference implmenentation guides. The lack of documentation is particularly a problem because you sometimes have to "ziptie" together disparate components from many sources.
+Open-source software developers are volunteers who (understandably) dont like to write documentation. In particular they dont like to write quick starts, getting started's, or reference implmenentation guides. The lack of documentation is particularly a problem because you sometimes have to "ziptie" together disparate components from many sources.
 
 A great example of what I mean is my experience setting up an RC/receiver.  It took me 2+ days to setup an RC/RX. Nowhere have i seen overview diagram of the RC/TX components and the config process. I get the impression that the Youtube experts dont know. Below is my best guess.
 
@@ -42,24 +40,22 @@ I created the following diagram that summarizes the complete config required (se
 
 ## 3 Youtube experts provide limited info
 
-Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
+Professional drone youtube video bloggers are of limited help. Their job is to keep happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
 
-
-#### Example: An expert's oversimplified "definitive guide" for RC/receiver config
-
-[ExpressLRS definitive getting started guide](https://www.youtube.com/watch?v=J3Hg2f7RL1A&t=0s). This expert is pure gold. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get thigns running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
+<!-- 
+For example, a famous expert create a "definitive" guide to RC/receiver configuration. He really helped me get an idea of what needs to be done. But his videos rarely provide the complete info I need to get things running. The following is a summary of his "definitive" "getting started" guide to setting up the RC/TX (the quotes are not exact). Note that
 - Steps are not numbered.
 - No overview of what we need to do.
 - No system diagrams.
-
-<!-- 
 He has another video [Easiest Way To Flash and Bind ExpressLRS!](https://www.youtube.com/watch?v=MFFUsN9ZHSU&t=89s). He says he made this shorter video because viewers were complaining about the previous 40 min video. They just wanted something that showed how to do the basics (those lazy viewers just want to see how to get things working). He then talks about all the basics he wont cover in this video. :)
 -->
 
 
 #### An honest expert admits he almost gave up on OpenTX
 
-In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee! 
+In May 2024, I watched what was for me a very inspiring drone video: [Understanding OpenTX - What helped me the most](https://www.youtube.com/watch?v=w33syhcWsHM). During the first 3 minutes the author gives an honest summary of his (initially) very negative experience trying to configure OpenTX (the OS for the RC stick controller you use to control a drone). **He talks about how he almost gave up on tryhing to configure OpenTX.** 
+
+After spending untold hours watching incomplete videos about OpenTx, and 2+ days configuring my own (with frustrating errors and confusing docs), I was so happy to hear an honest assessment of OpenTX (EdgeTX) that I bought him a $5 coffee! 
 
 <!-- "Honest"? Spend enough time watching Youtube videos from drone experts who get the latest gadgets from the drone manufacturers for free, and you'll start to understand what I mean. -->
 
