@@ -8,7 +8,8 @@
 Will start travelling tomorrow. Tested my travel setup, seems everything is working :)
 
 Powered up, ran object recog test, and the copter (just the FC) went into land mode. :)
-- 
+- Red: FC with ETH adapter (Nano commands to FC via ethernet)
+- Blue: Nano.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/65493a7f-5ad9-4987-885b-2ea0acb7e46c)
 
