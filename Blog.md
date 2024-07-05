@@ -11,6 +11,12 @@ Powered up, ran object recog test, and the copter (just the FC) went into land m
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/65493a7f-5ad9-4987-885b-2ea0acb7e46c)
 
+Started QGC (on Nano) to check status. Note "Land" in yellow box.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e9b94419-18c6-47d8-97cd-2176c26e7ada)
+
+
+
 The stand for the monitor is too heavy, so use the travel fan. :)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e88e4fd6-1363-471a-af7c-ee245b41ad5b)
@@ -18,10 +24,6 @@ The stand for the monitor is too heavy, so use the travel fan. :)
 Note enough USB ports on Nano, but the extension works. Might need to use USB sticks on travel.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6329b2ee-07b4-4e72-89db-f81c726da87c)
-
-Note "Land" in yellow box.
-
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e9b94419-18c6-47d8-97cd-2176c26e7ada)
 
 
 
