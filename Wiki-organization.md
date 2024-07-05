@@ -133,6 +133,15 @@ How it works:
 ### Epic 4: Advanced AI
 
 
+- [(9a) SIH (Software in hardware simulation) (Pix6c/PX4) (3)](Part-9-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (using SIH; use the real drone peripherals such as the RC, Rx, camera, etc). This allows testing of the AI flight algorithms safely before the first real flight. 
+ 
+   
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f460ba2e-d6d4-4543-9ced-e3a14cb4b9b6)
+
+
+
+
+
 - [(11) FC firmware API (Pix6c/PX4) (5)](Part-11-FC-FW-APIs) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). The Mavlink "server" runs on the FC. Other devices (CC, GCS's, etc) can use the FC Mavlink API (server) to interact with the FC by exchanging Mavlink messages with the FC using the following "local" (not on the FC; on the PC, CC, etc) "APIs":
   - PyMavLink
   - MavProxy (??) (can this be used as programmtic API?)
