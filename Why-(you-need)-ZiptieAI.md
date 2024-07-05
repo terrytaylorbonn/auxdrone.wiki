@@ -13,9 +13,13 @@ This wiki page explains why you need ZiptieAI.
 
 When I started out exploring drone building, I could find a "big picture" website Youtbute series or website that just showed me step-by-step how to get started with drones. The closest thing I found was the excellent ["Intelligent Drone System Overview" Youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). I spent almost 2 months finally getting through that series (and [documenting what I did](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL)).
 
+But that series was kind of dated, and it focused on simulation only. I wanted to start flying intelligent drones. So I scoured the internet for any examples I could replicate, and then start collecting my notes into word .docx files and this wiki. 
+
+As time proggressed, and I understood more, I started to focused on creating my own big picture and concept. Thus ZiptieAI was born.
 
 
-## 1 Open source software developers dont like to write documentation
+
+## 2 Open source software developers dont like to write documentation
 
 *"The key thing about open source, the developers are volunteers, so treat them with kid gloves". A quote from a tutorial video.* 
 
@@ -35,7 +39,7 @@ I created the following diagram that summarizes the complete config required (se
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5fd3c552-4650-40ff-8f18-6a6378484e86)
 
 
-## 2 Youtube experts provide oversimplified "definitive guides"
+## 3 Youtube experts provide oversimplified "definitive guides"
 
 Professional drone youtube video bloggers are of limited help. They are primarily focused on keeping happy those manufacturers who send them free stuff and give them free expert advice. When you try to replicate what they did in a video, you discover that a lot of important details are missing (but they did get you to buy their sponsors drone stuff).  
 
@@ -60,7 +64,7 @@ In May 2024, I watched what was for me a very inspiring drone video: [Understand
 
 
 
-### 3 Chinese brand components
+### 4 Chinese brand components
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
@@ -82,7 +86,7 @@ SpeedyBee products are all the rage lately. Good advertising, cheap prices. Thei
 Amazon warned me about the Speedybee F405 FC (see [Shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list)). I bought it anyway because its kind of the defacto standard. But in general you want to read product reviews on Amazon. When I mentioned the SBee quality problems in some forum (Ardupilot I think), the experts laughed at me for saying the the SBee FC was low quality. Until I posted the Amazon warning.
 
 
-## 4 How to succeed
+## 5 How to succeed
 
 
 If you want to succeed in drones:
