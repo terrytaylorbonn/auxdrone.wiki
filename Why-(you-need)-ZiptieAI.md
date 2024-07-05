@@ -11,7 +11,7 @@ This wiki page explains why you need ZiptieAI.
 
 ## 1 The big picture
 
-When I started out exploring drone building, I could find a "big picture" website Youtbute series or website that just showed me step-by-step how to get started with drones. The closest thing I found was the excellent ["Intelligent Drone System Overview" Youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). I spent almost 2 months finally getting through that series (and [documenting what I did](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL)).
+When I started out exploring drone building, I could not find a "big picture" website Youtbute series or website that just showed me step-by-step how to get started with drones. The closest thing I found was the excellent ["Intelligent Drone System Overview" Youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). I spent almost 2 months finally getting through that series (and [documenting what I did](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL)).
 
 But that series was kind of dated, and it focused on simulation only. I wanted to start flying intelligent drones. So I scoured the internet for any examples I could replicate, and then start collecting my notes into word .docx files and this wiki. 
 
