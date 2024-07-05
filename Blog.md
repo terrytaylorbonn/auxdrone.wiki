@@ -3,6 +3,32 @@
 <br>
 
 
+## 24.0705 Testing if my travel configuration works
+
+Will start travelling tomorrow. Tested my travel setup, seems everything is working :)
+
+Powered up, ran object recog test, and the copter (just the FC) went into land mode. :)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/65493a7f-5ad9-4987-885b-2ea0acb7e46c)
+
+The stand for the monitor is too heavy, so use the travel fan. :)
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e88e4fd6-1363-471a-af7c-ee245b41ad5b)
+
+Note enough USB ports on Nano, but the extension works. Might need to use USB sticks on travel.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6329b2ee-07b4-4e72-89db-f81c726da87c)
+
+Note "Land" in yellow box.
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e9b94419-18c6-47d8-97cd-2176c26e7ada)
+
+
+
+
+<br>
+
+
 ## 24.0704 Yet another reorg :) 
 
 I am really big on organization and concepts. I reorg'd the last epics 4/5 into epics 4-6 (see diagram below). Time to redo (yet again) the [Wiki organization (5 epics)](Wiki-organization) and the [Youtube playlist](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg). :)  
