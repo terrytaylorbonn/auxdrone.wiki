@@ -5,7 +5,7 @@
 **[Home](Home)** 
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
-- [Wiki organization (6 epics)](Wiki-organization)
+- **[Wiki organization (6 epics)](Wiki-organization)**
 - **[Blog](Blog) (updated almost daily)**
 
 
