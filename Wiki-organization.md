@@ -1,4 +1,4 @@
-24.0705 (epics 4,5 reorg'd) *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
+24.0705 (epics 4,5 reorg'd into 4,5,6) *(after 6 months of working on this project, I might have finally gotten the core wiki org right)*
 
 <!--
 How the ZiptieAI wiki (and Gdrive docs) got started:
@@ -215,4 +215,13 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
 This section (created 24.0602) is for "special" projects, such as Stealth (wired comms), ESP32 Radar, etc.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/cfbe1f6b-570a-4a34-a731-d68fa4c83bc4)
+
+
+
+----------------------------------------------------------------------------------------------
+<!-- 666666666666666666666666666666666666666 -->
+
+### Epic 6: Pie in the sky 
+
+*xxxx.*
 
