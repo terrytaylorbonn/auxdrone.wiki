@@ -17,8 +17,9 @@ But that series was kind of dated, and it focused on simulation only and only on
 
 There are many videos that claim to do this, but inevitably they leave out lots of details. And details are everything (these are complex flying machines). 
 
+<!--
 So I scoured the internet for any examples I could replicate, and then start collecting my notes into word .docx files and this wiki.  As time progressed, and I understood more, I started to focused on creating my own big picture and concept. Thus ZiptieAI was born.
-
+-->
 
 
 ## 2 Open source software developers dont like to write documentation
