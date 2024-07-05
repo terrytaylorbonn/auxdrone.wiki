@@ -46,7 +46,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - **[Epic 3: Add AI to Pixhawk drone](Wiki-organization#epic-3-add-ai-to-pixhawk-drone)**. Add AI to the Pixhawk drone.
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4336b2af-6489-443f-9460-3afc6aeb93ad)
-- **[Epic 4: Advanced AI](Wiki-organization#epic-4-advanced-ai)**.
+- **[Epic 4: Advanced AI](Wiki-organization#epic-4-advanced-ai)**. This epic is about taking the simple AI example from epic 3 to a new level. Writing (more) advanced Python programs and using advanced AI algorithms to control copter movement (the copter becomes "intelligent" and/or "autonomous"). A very sophisticated example would be a copter that could flight through the gates of a drone racing track (screenshot below).
 
     ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/f6c643a3-b346-41b4-86ea-dac0892ed69a)
 - **[Epic 5: Advanced platforms](Wiki-organization#epic-5-advanced-platforms)**. Build/fly drones for real-world mission platforms and run total simulations.
