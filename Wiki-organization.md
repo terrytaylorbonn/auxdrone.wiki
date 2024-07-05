@@ -133,14 +133,6 @@ How it works:
 ### Epic 4: Advanced AI
 
 
-- [(9) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-9-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL; use the real drone peripherals such as the RC, Rx, camera, etc). This allows testing of the AI flight algorithms safely before the first real flight. 
- 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d2696c5-ac04-4bc3-b72d-74e875e0e745)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c250f76-41a6-4fcc-ad84-b37070e11868) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ea1b108f-9041-411b-b899-165c8a204b36)
-
-
-
-
 - [(11) FC firmware API (Pix6c/PX4) (5)](Part-11-FC-FW-APIs) ([Gdrive](https://drive.google.com/drive/folders/19ndAol4RqISOryg_gOdvO7lopDKXeWjQ)). The Mavlink "server" runs on the FC. Other devices (CC, GCS's, etc) can use the FC Mavlink API (server) to interact with the FC by exchanging Mavlink messages with the FC using the following "local" (not on the FC; on the PC, CC, etc) "APIs":
   - PyMavLink
   - MavProxy (??) (can this be used as programmtic API?)
@@ -150,14 +142,6 @@ How it works:
   - For more info see [Drone Programming Libraries 2021 Intelligent Quads](https://www.youtube.com/watch?v=XpkEi7tFZGc) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/074d6778-fe09-48b6-a84e-97eb2e63ba92)
 
 
-- [(12) ROS ecosystem (Pix6c/PX4)](Part-12-ROS) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
-  - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4) 
-
-
-<!--
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69192cf2-f77a-490e-a7ff-158d8d19c606)
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  
--->
 
 
 - [(13) CC AI (+ Mavlink) (Pix6c/PX4) (2)](Part-13-AI-CC) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). 
@@ -169,13 +153,6 @@ How it works:
     - (2) real world (field test).
       - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4031da38-3964-41c0-856b-8877a8fab203)
 <!-- ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/53cbc096-667c-4c01-87fc-f63844aaa253) -->
-
-- **SKIP** [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). **I dont see the value of SITL for the ZiptieAI goals.** I left it in this wiki for now, however, because its
-  - good overview of SITL and copter function in general, and its 
-  - Total simulation is based on a Youtube series from Intelligent Quads(that I started out with) that is a great complete intro to drones (other than ZiptieAI, its the only complete drone intro that I know of (the IQ tutorial only covers simulation))
-  - SITL is in some ways easier and probably accurate enough for simple AI flight algorithms.
-  - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
- 
 
 <!-- ==============================================================================
 - [5 Firmware/ROS dev](Part-5-Firmware-ROS-dev) 24.0528
@@ -201,11 +178,6 @@ This section (for now) describes , ROS, RC (TxRx), and stealth (wired comms).
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b6d4199-2189-4e81-bc9c-62264fc4f628)
 
 
-- [(14b) Matlab (added 24.0625)](Part-14b-Matlab) ([Gdrive](https://drive.google.com/drive/folders/1pMsWzeVR_GP5C8AD4cPai_ejPkjF6TC6)). Matlab has a very large and advanced set of capabilites for developing drones. But it has a big learning curve and convoluted, confusing docs. I have only done a few simple examples. **Matlab is good about giving out demo/student trial licenses.** *Below: A lidar simulation on my PC that was surprisingly easy to run)*.  
-
-  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/af3832b2-8d34-4bec-8bd2-5244be052b08)
-
-
 
 - [(15) Mission platforms (6b)](Part-15-Mission-platforms) ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)). (future) Describe how to build specific types of intelligent drones for various missions.
 
@@ -224,4 +196,36 @@ This section (created 24.0602) is for "special" projects, such as Stealth (wired
 ### Epic 6: Pie in the sky 
 
 *xxxx.*
+
+
+- [(9) HITL (Partial simulation) (Pix6c/PX4) (3)](Part-9-HITL) ([Gdrive](https://drive.google.com/drive/folders/1p_Nu2yNrNx5v5-_LWFJyY8Qkz2Y951_t)). Simulate the world that the AI drone will fly in (HITL; use the real drone peripherals such as the RC, Rx, camera, etc). This allows testing of the AI flight algorithms safely before the first real flight. 
+ 
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/5ed17020-96ec-4319-a8c9-f45fe64cc582) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/9d2696c5-ac04-4bc3-b72d-74e875e0e745)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3c250f76-41a6-4fcc-ad84-b37070e11868) ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ea1b108f-9041-411b-b899-165c8a204b36)
+
+
+
+- **SKIP** [(10) SITL (Total simulation) (SITL) (Pix6c/PX4) (1)](Part-10-SITL) ([Gdrive](https://drive.google.com/drive/folders/1O9oCog6AdZLO7T58Yyv8QL_9fuow7yXT)). **I dont see the value of SITL for the ZiptieAI goals.** I left it in this wiki for now, however, because its
+  - good overview of SITL and copter function in general, and its 
+  - Total simulation is based on a Youtube series from Intelligent Quads(that I started out with) that is a great complete intro to drones (other than ZiptieAI, its the only complete drone intro that I know of (the IQ tutorial only covers simulation))
+  - SITL is in some ways easier and probably accurate enough for simple AI flight algorithms.
+  - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/ca738f32-6e69-485b-bcaf-e7074b08d8b1)
+ 
+
+
+- [(14b) Matlab (added 24.0625)](Part-14b-Matlab) ([Gdrive](https://drive.google.com/drive/folders/1pMsWzeVR_GP5C8AD4cPai_ejPkjF6TC6)). Matlab has a very large and advanced set of capabilites for developing drones. But it has a big learning curve and convoluted, confusing docs. I have only done a few simple examples. **Matlab is good about giving out demo/student trial licenses.** *Below: A lidar simulation on my PC that was surprisingly easy to run)*.  
+
+  ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/af3832b2-8d34-4bec-8bd2-5244be052b08)
+
+
+
+- [(12) ROS ecosystem (Pix6c/PX4)](Part-12-ROS) ([Gdrive](https://drive.google.com/drive/folders/1D5M0QgHdxAefAlYKGQsw_JuxuggetWDP)). ROS is a messaging software whose node master runs on the CC and slave nodes run on ROS-enabled devices (cameras, lidar, the CC itself, etc). Rather than dealing with complicated drivers or custom interfaces,  ROS nodes used the ROS master to publish messages that other devices can subscribe to. 
+  - ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/d89ca866-6396-47e9-a812-aafbe149e9e4) 
+
+
+<!--
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/69192cf2-f77a-490e-a7ff-158d8d19c606)
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8cde65ab-7fb7-4d66-b4cd-085e571bb184)  
+-->
+
 
