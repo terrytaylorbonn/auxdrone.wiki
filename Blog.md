@@ -15,16 +15,13 @@ Started QGC (on Nano) to check status. Note "Land" in yellow box.
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/e9b94419-18c6-47d8-97cd-2176c26e7ada)
 
-
-
 The stand for the monitor is too heavy, so use the travel fan. :)
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8881b765-673d-4f5a-ace3-803ff0970cf8)
 
 Note enough USB ports on Nano, but the extension works. Might need to use USB sticks on travel.
 
-![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/6329b2ee-07b4-4e72-89db-f81c726da87c)
-
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/0b9dd07c-bba9-4790-92f6-4c3c64f0fc45)
 
 
 
