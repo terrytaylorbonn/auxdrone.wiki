@@ -54,7 +54,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1785b61-5ca9-4f12-9467-82912d24c284)
 - **[Epic 6: Pie in the sky](Wiki-organization#epic-6-pie-in-the-sky)**. xxxx.
 
-   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/01ff9c34-b6ce-4ab0-9bb4-6d2f114ac3fa)
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8eab5a6a-92ea-48b7-bc27-f3adb6c85c8e)
 
 
 
