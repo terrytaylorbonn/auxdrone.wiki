@@ -35,7 +35,7 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 
 ====================================== -->
 
-### The rest of the wiki is organized into 5 "epics":
+### The rest of the wiki is organized into 6 "epics":
 
 - **[Epic 1: Build/fly FPV drone](Wiki-organization#epic-1-buildfly-fpv-drone)**. Build/fly a basic FPV drone (the best platform to learn the basics). These are cheaper, simpler drones that are not used as AI platforms. *You could compare an FPV to a Linux computer.*
 
