@@ -1,4 +1,4 @@
-24.0630 (epic 3 reorg'd) *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
+24.0705 (epics 4,5 reorg'd) *(reorg'd 24.0607,24.0622; after 6 months of working on this project, I might have finally gotten the core wiki org right)*
 
 <!--
 How the ZiptieAI wiki (and Gdrive docs) got started:
@@ -52,6 +52,10 @@ Then the first part (a wiki "part" has several, if not many, large word .docx fi
 - **[Epic 5: Advanced platforms](Wiki-organization#epic-5-advanced-platforms)**. Build/fly drones for real-world mission platforms and run total simulations.
 
    ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/a1785b61-5ca9-4f12-9467-82912d24c284)
+- **[Epic 6: Pie in the sky](Wiki-organization#epic-6-pie-in-the-sky)**. xxxx.
+
+   ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/01ff9c34-b6ce-4ab0-9bb4-6d2f114ac3fa)
+
 
 
 
