@@ -1,7 +1,7 @@
 
 
 
-24.0625
+24.0705 (0625)
 
 CC AI (+ Mavlink) (Pix6c/PX4) (2) ([Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)). 
   - Create the 
