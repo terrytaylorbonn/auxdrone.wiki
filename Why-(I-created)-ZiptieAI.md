@@ -3,7 +3,7 @@
 I created ZiptieAI for the following reasons. 
 
 - 1 To organize my self-study material
-- 2 To help me get a job
+- 2 For the satisfaction of creating a public-facing project that was 100% my own 
 - 3 To help others build/fly drones
 
 
@@ -21,9 +21,14 @@ I was in Ukraine in late 2023 and was impressed by Ukrainian drone development. 
 My interest with time only grew. And so did my lab notes. So I started organizing them into a wiki/gdrive.
 
 
-## 2 To help me get a job
+## 2 For the satisfaction of creating a public-facing project that was 100% my own 
 
-I lost a great job a few years ago because of the DoD "vaccination" mandate. I then worked on a couple of contracts, and then started on ZiptieAI. I hope my ZiptieAI can help me get a job as a project manager/owner, tech writer, or developer.
+For the past 10 years the results of my work have been 
+- (1) Not public facing and/or
+- (2) Something that was micromanaged into something I would never claim as my own
+
+ZiptieAI is still a rough WIP, but its something I enjoy working on and take personal pride in.
+
 
 <!--
 My goal is not to make money with ZiptieAI, but to use what I've learned (self-learned) to get a job. 
