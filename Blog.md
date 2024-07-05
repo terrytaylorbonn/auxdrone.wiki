@@ -32,6 +32,9 @@ Note enough USB ports on Nano, but the extension works. Might need to use USB st
 
 ## 24.0704 Yet another reorg :) 
 
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/09a8e8d2-8002-4d20-a0ae-22d9f331ef0d)
+
+
 I am really big on organization and concepts. I reorg'd the last epics 4/5 into epics 4-6 (see diagram below). Time to redo (yet again) the [Wiki organization (5 epics)](Wiki-organization) and the [Youtube playlist](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg). :)  
 
 The change was motivated by a better understanding (I think its better) of what **HITL, SITL, Matlab, and ROS are (now epic 6)**. For ZiptieAI drone purposes, basically PITS "[Pie in the sky](https://www.britannica.com/dictionary/pie-in-the-sky)". PITS means
