@@ -3,7 +3,7 @@
 <br>
 
 
-## 24.0705 Testing if my travel configuration works
+## 24.0705 Travel configuration works
 
 Will start travelling tomorrow. Tested my travel setup, seems everything is working :)
 
