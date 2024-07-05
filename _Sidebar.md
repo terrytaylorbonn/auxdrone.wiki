@@ -94,7 +94,7 @@
 
 **EPIC 4 – Advanced AI** 
 
-**(9) [SIH (frame+world sim)](Part-9-HITL)**
+**(9a) [SIH (frame+world sim)](Part-9-HITL)**
 - **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4) 24.0703 (WORKS!)**
 
 **(11) [FC FW Mavlink API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
@@ -121,7 +121,7 @@
 
 **EPIC 6 – PITS (Pie in the sky)**
 
-**(9) [HITL (frame+world sim)](Part-9-HITL)**
+**(9b) [HITL (frame+world sim)](Part-9-HITL)**
 - [9.1 HITL PX4](9.1-HITL-PX4)
 - [9.2 HITL Ardupilot](9.2-HITL-AP)
 
