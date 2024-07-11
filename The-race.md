@@ -12,4 +12,4 @@ The ZiptieAI approach to drone dev can be summed up thus:
 - **Focus on mission solutions**, not on tech.
 
 
-<1-- (perhaps a few generations ago assembly level programmers felt the same about the new high level languages) -->
+<!-- (perhaps a few generations ago assembly level programmers felt the same about the new high level languages) -->
