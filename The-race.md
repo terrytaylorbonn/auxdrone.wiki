@@ -1,4 +1,4 @@
-24.0711 WIP (work in progress; rough draft)
+24.0711
 
 ### ... or "The SpaceX school of project management"
 
