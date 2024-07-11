@@ -1,4 +1,4 @@
-24.0705
+24.0711
 
 This wiki page explains why you need ZiptieAI.  
 
@@ -11,7 +11,7 @@ This wiki page explains why you need ZiptieAI.
 
 ## 1 The missing big picture demo series
 
-When I started out exploring drone building, I could not find a "big picture" Youtube series or website that just showed me step-by-step how to get started with drones. The closest thing I found was the excellent ["Intelligent Drone System Overview" Youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). I spent almost 2 months finally getting through that series (and [documenting what I did](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL)).
+When I started out exploring drone building, I could not find a "big picture" Youtube series or website that just showed me step-by-step how to get started with drones. The closest thing I found was the excellent ["Intelligent Drone System Overview" Youtube series from Intelligent Quads](https://www.youtube.com/playlist?list=PLy9nLDKxDN683GqAiJ4IVLquYBod_2oA6). I spent almost 2 months finally getting through that series (the only documentation was the out-of-date vidoes; I [documented in detail the missing/incorrect steps](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL)).
 
 But that series was kind of dated, and it focused on simulation only. I wanted to start flying, not just simulating (and going from simulation to flying is not trivial). I just wanted someone to describe an exact reference implementation, so that I could buy the components they used and get the copter flying. There are many videos that claim to do this, but inevitably they leave out lots of details. And details are everything (these are complex flying machines). 
 
