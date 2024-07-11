@@ -9,7 +9,7 @@ But **AI is nothing new**. Google and Youtube search algorithms have drastically
 The ZiptieAI approach to drone dev tries to embrace the benefits of the new dev paradigms, and can be summed up thus:
 - **AI has made development into a race** (well, maybe it was always a race, but AI merely increased the tempo). You win by not reinventing the wheel, but finding the exact wheel you need using AI search. 
 - **Reach the main goal ASAP**. Design to test. Then go back and refine/embellish. This is what I would call the "SpaceX school of project management".
-- **Focus on mission solutions**, not on tech.
+- **Focus on mission solutions**, not on the tech.
 
 *Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to Google/Youtube search or SW dev (Copilot) AI.*
 
