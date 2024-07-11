@@ -11,7 +11,7 @@ It was probably the same a generation ago when the first Google/Youtube AI searc
 Nowadays its not easy to remember what life was like without internet search. Search algorithms have made possible what was previously unthinkable (indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance).
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dev paradigms, and can be summed up as the following:
-- **AI has hastened the pace of the development/deployment race**. In the markets or in war, the competition never sleeps. You win by balancing
+- **AI has hastened the pace of the development/deployment race**. In the markets (including job markets) or in war, the competition never sleeps. You win by balancing
   - Level of mission customization/innovation (dont reinvent any wheels that you can just buy and use) and 
   - Time constraints / available development resources. 
 - **Reach the main goal ASAP** (and design for test). Then later go back and refine/embellish. This is what I would call the "SpaceX school of project management".
