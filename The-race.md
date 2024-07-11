@@ -4,7 +4,7 @@
 
 About a year ago our software dev team had a meeting about Git Copilot. To me Copilot was merely the latest in a long line of AI SW dev tools developed over many decades (the previous generations of "intelligent" tools included compilers, high-level languages, development environments, auto-completion, etc). But the team viewed Copilot as an existential threat. They were primarily concerned about how this new tool would endanger the value of their low-level expertise. **They viewed the lastet incarnation of AI as a threat**, not as an opportunity (just as the [Luddites](https://en.wikipedia.org/wiki/Luddite) viewed high tech textile machinery as a threat). 
 
-It was probably the same a generation ago when the first Google/Youtube AI search algorithms appeared. The experts in library card catalogs were probably not too enthralled that the value of their expertise evaporated.  
+It was probably the same a generation ago when the first Google/Youtube AI search algorithms appeared. The experts in library card catalogs were probably not happy that the value of their expertise evaporated.  
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35c6034-e8c2-435e-aa9c-a91b9d01c950)
 
