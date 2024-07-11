@@ -4,7 +4,11 @@
 
 About a year ago our software dev team had a meeting about Git Copilot. To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of "intelligent" tools included compilers, high-level languages, development environments, auto-completion, etc). But the team viewed Copilot as an existential threat. They were primarily concerned with how this new tool would endanger the value of their low-level expertise. **They viewed the lastet incarnation of AI as a threat**, not as an opportunity (just as the [Luddites](https://en.wikipedia.org/wiki/Luddite) viewed high tech textile machinery as a threat). 
 
-Google/Youtube AI search have been around for almost a generation, and its not easy to remember what things were like without them.  Google/Youtube search algorithms have made possible what was previously unthinkable. Indeed, without them I never could have developed AI drones in the comfort of my of my own home (without human assistance).
+It was probably the same a generation ago when the first Google/Youtube AI search algorithms appeared. The experts in library card catalogs were probably not too enthralled that the value of their expertise evaporated.  
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35c6034-e8c2-435e-aa9c-a91b9d01c950)
+
+But nowadays its not easy to remember what life was like with internet search. Search algorithms have made possible what was previously unthinkable (indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance).
 
 The ZiptieAI approach to drone dev tries to embrace the benefits of the new dev paradigms, and can be summed up as the following:
 - **AI has made development into a race** (well, maybe it was always a race, but AI merely increased the tempo). You win by not reinventing the wheel, but finding the exact wheel you need using AI search. 
