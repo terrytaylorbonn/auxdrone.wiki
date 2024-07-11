@@ -2,6 +2,13 @@
 
 *I speak Russian/Ukrainian, Chinese, and German. I watch daily blogs about the Russia/Ukraine war and the impending China/Taiwan war in the regional languages. So much of the material (in the future) in this part might be in those languages. Youtube translate to the rescue!*
 
+add? 
+- airspace monitoring
+- mapping 
+- util inspection (ips?)
+- public safety
+
+
 In this part describe the construction of specific mission build platforms ([Gdrive](https://drive.google.com/drive/folders/158_a34is7AVfi7hRweCoC_W-FCPKO1f2)).
 
 - 15.1 (6b.0a) (FPV) Minefield mapping
