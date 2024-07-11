@@ -2,7 +2,7 @@
 
 ### ... or "The SpaceX school of project management"
 
-About a year ago my project's software dev team had a meeting about Git Copilot. To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of "intelligent" tools included compilers, high-level languages, development environments, auto-completion, etc). But they viewed Copilot as an existential threat. They were primarily concerned with how this new tool would endanger the value of their low-level expertise. **They viewed the lastet incarnation of AI as a threat**, not as an opportunity (just as the [Luddites](https://en.wikipedia.org/wiki/Luddite) viewed high tech textile machinery as a threat). 
+About a year ago our software dev team had a meeting about Git Copilot. To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of "intelligent" tools included compilers, high-level languages, development environments, auto-completion, etc). But they viewed Copilot as an existential threat. They were primarily concerned with how this new tool would endanger the value of their low-level expertise. **They viewed the lastet incarnation of AI as a threat**, not as an opportunity (just as the [Luddites](https://en.wikipedia.org/wiki/Luddite) viewed high tech textile machinery as a threat). 
 
 But **AI is nothing new**. Google and Youtube search algorithms have drastically increased the tempo of project development (after a generation of such tools its not easy to remember what things were like without them), making the impossible possible. Indeed, without them I would have required a great deal expert human assistance to complete the ZiptieAI project.
 
