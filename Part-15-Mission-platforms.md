@@ -113,6 +113,17 @@ This would use the tech intro'd in
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8461814e-a763-45ce-9a50-e89e7761ecd2)
 
 
+# other
+
+## uashytech.com missions
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/3d357a5d-090c-44b0-8b14-44de094c85a5)
+
+## inspiredflight
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fa8b06e2-a9b5-46fc-9ed6-cfe8d8ef816e)
+
+
 
 
 
