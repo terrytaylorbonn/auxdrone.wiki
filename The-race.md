@@ -8,7 +8,7 @@ It was probably the same a generation ago when the first Google/Youtube AI searc
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35c6034-e8c2-435e-aa9c-a91b9d01c950)
 
-Nowadays its not easy to remember what life was like with internet search. Search algorithms have made possible what was previously unthinkable (indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance).
+Nowadays its not easy to remember what life was like without internet search. Search algorithms have made possible what was previously unthinkable (indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance).
 
 The ZiptieAI approach to drone dev tries to embrace the benefits of the new dev paradigms, and can be summed up as the following:
 - **AI has made development into a race** (well, maybe it was always a race, but AI merely increased the tempo). You win by not reinventing the wheel, but finding the exact wheel you need using AI search. 
