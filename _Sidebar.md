@@ -3,7 +3,7 @@
 
 
 **[Home](Home)** 
-- [The race](The-race) (WIP) 24.0711
+<!-- - [The race](The-race) (WIP) 24.0711 -->
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
 - **[Wiki organization (6 epics)](Wiki-organization)**
