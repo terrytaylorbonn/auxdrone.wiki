@@ -11,6 +11,6 @@ The ZiptieAI approach to drone dev tries to embrace the benefits of the new dev 
 - **Reach the main goal ASAP**. Design to test. Then go back and refine/embellish. This is what I would call the "SpaceX school of project management".
 - **Focus on mission solutions**, not on tech.
 
-*Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not search or SW dev AI.*
+*Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to search or SW dev AI.*
 
 <!-- (perhaps a few generations ago assembly level programmers felt the same about the new high level languages) -->
