@@ -11,9 +11,9 @@ It was probably the same a generation ago when the first AI web search algorithm
 Nowadays its not easy to remember what life was like without *AI (intelligent)* internet search algorithms. Indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance.
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dev paradigms, and can be summed up as the following:
-- **AI has hastened the pace of the development/deployment race**. In the markets (including job markets) or in war, the competition never sleeps. **You win by balancing** the
-  - Level of mission customization/innovation (you dont reinvent any wheels that you can just buy) with the 
-  - Time constraints and available development resources. 
+- **You win by balancing** the
+  - **Level of mission platform customization/innovation** (you dont reinvent any wheels that you can just buy) with the 
+  - **Time constraints and available development resources**. 
 - **Reach the main goal ASAP** (while designing for test). Update/refine the design later. This is what I would call the "SpaceX school of project management".
 - **Focus on the required mission solutions**. Don't get lost in tech rabbit holes. 
 
@@ -22,4 +22,10 @@ The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dev 
 <!-- 
 limiting what you are willing to develop (you dont reinvent wheels that you'd rather just buy; you find them and figure out how to get them working using AI search). 
 
-(perhaps a few generations ago assembly level programmers felt the same about the new high level languages) -->
+(perhaps a few generations ago assembly level programmers felt the same about the new high level languages) 
+
+- **AI has hastened the pace of the development/deployment race**. In the markets (including job markets) or in war, the competition never sleeps. **You win by balancing** the
+  - Level of mission customization/innovation (you dont reinvent any wheels that you can just buy) with the 
+  - Time constraints and available development resources. 
+
+-->
