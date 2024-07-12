@@ -2,7 +2,10 @@
 
 <!-- ### ... or "The SpaceX school of project management" -->
 
-About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot) (the new AI SW programming assistant). To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of tools included compilers, high-level languages, development environments, "intelligent" auto-completion assistants, etc). But for the team Copilot was primarily a threat to their livelihoods, not unlike what high tech textile machinery was 200 years ago to the [Luddites](https://en.wikipedia.org/wiki/Luddite). 
+About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot) (the new AI SW programming assistant). To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of tools included compilers, high-level languages, development environments, "intelligent" auto-completion assistants, etc). But for the team Copilot was primarily a threat to their livelihoods, not unlike what high tech textile machinery was 200 years ago to the [Luddites](https://en.wikipedia.org/wiki/Luddite).
+
+![image](https://github.com/user-attachments/assets/384eeb44-be40-4539-8ed0-2407da8725d3)
+ 
 
 It was probably the same a generation ago when the first AI web search algorithms appeared. These algorithms were a threat to the livehoods of experts in many businesses and professions. For example, bookstore chains were not happy when ([Amazon.com](https://en.wikipedia.org/wiki/History_of_Amazon)) was on its way to making books vastly more accessible to mankind (with online search and purchasing). Librarians were also undoubtedly not happy when intelligent online search algorithms made their expertise in library card catalogs useless (or that Amazon became the new libary of convenience for the vast majority of the population.
 
