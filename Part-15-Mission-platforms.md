@@ -1,4 +1,4 @@
-24.0711 (gdrive empty)
+24.0712 (gdrive empty)
 
 *I speak Russian/Ukrainian, Chinese, and German. I watch daily blogs about the Russia/Ukraine war and the impending China/Taiwan war in the regional languages. So much of the material (in the future) in this part might be in those languages. Youtube translate to the rescue!*
 
@@ -119,6 +119,7 @@ This would use the tech intro'd in
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/8461814e-a763-45ce-9a50-e89e7761ecd2)
 
+----------------------
 
 # other
 
