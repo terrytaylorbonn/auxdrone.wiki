@@ -8,7 +8,7 @@ It was probably the same a generation ago when the first AI web search algorithm
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35c6034-e8c2-435e-aa9c-a91b9d01c950)
 
-Nowadays its not easy to remember what life was like before *AI (intelligent)* internet search algorithms. Indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance.
+Nowadays its not easy to remember what life was like before AI ("intelligent") internet search algorithms. Indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance.
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dev paradigms, and can be summed up as the following:
 - **Focus on the required mission solutions**. You win by balancing the
