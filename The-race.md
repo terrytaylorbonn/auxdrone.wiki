@@ -16,7 +16,7 @@ AI search (online discussion forums, Stackoverflow, Youtube videos, Amazon.com, 
 
 
 
-The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms, and focuses on the following:
+The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms by focusing on:
 - **Building reference implementations** (epics 1-4) *without personal assistance* that strike the right balance between the 
   - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and the
   - Time constraints and available development resources (drones that a newcomer can reliably build in a kitchen workshop with no personal assistance). 
