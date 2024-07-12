@@ -12,8 +12,8 @@ Nowadays its not easy to remember what life was like without *AI (intelligent)* 
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dev paradigms, and can be summed up as the following:
 - **AI has hastened the pace of the development/deployment race**. In the markets (including job markets) or in war, the competition never sleeps. **You win by balancing** the
-  - Level of mission customization/innovation (dont reinvent any wheels that you can just buy and use) and 
-  - Time constraints / available development resources and tech skills. 
+  - Level of mission customization/innovation (you dont reinvent any wheels that you can just buy) with the 
+  - Time constraints and available development resources. 
 - **Reach the main goal ASAP** (while designing for test). Update/refine the design later. This is what I would call the "SpaceX school of project management".
 - **Focus on the required mission solutions**. Don't get lost in tech rabbit holes. 
 
