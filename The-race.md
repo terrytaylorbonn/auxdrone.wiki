@@ -12,7 +12,7 @@ AI search (online discussion forums, Stackoverflow, Youtube videos, Amazon.com, 
 
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms, and focuses on the following:
-- **Building reference implementations** (epics 1-4) *without personal assistance* that strike the right balance between 
+- **Building reference implementations** (epics 1-4) *without personal assistance* that strike the right balance between the 
   - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and the
   - Time constraints and available development resources (drones that a newcomer can build ASAP with minimal problems). 
 - **Winning future drone dev races** (epic 5). Using the skills developed in epics 1-4 to build mission-oriented drones ASAP by focusing on getting a MVP (minimal viable product) out the door ASAP and updating/refining the design later (what I would call the "SpaceX school of project management").
