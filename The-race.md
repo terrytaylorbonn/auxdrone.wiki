@@ -10,7 +10,7 @@ It was probably the same a generation ago when the first AI web search algorithm
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35c6034-e8c2-435e-aa9c-a91b9d01c950)
 
-AI search (as implemented in online discussion forums, Stackoverflow, Youtube videos, Amazon.com, etc) in a somewhat similar way has disrupted drone development. Indeed, I was able to bypass many of the (very time consuming) traditional aspects of getting up to speed in drone dev (such as joining an RC club so that some revered expert might help me with the endless questions and problems) and start building flight-tested drones from the comfort of my kitchen workshop (I even made the [maiden test "flights" on my kitchen work table](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-MVP#215-4a5-flight-1a)!). 
+AI search (as implemented in online discussion forums, Stackoverflow, Youtube videos, Amazon.com, etc) in a somewhat similar way has disrupted drone development. Indeed, I was able to bypass many of the (very time consuming) traditional aspects of getting up to speed in drone dev (such as joining an RC club so that some revered expert might help me with endless questions and problems) and start building flight-tested drones from the comfort of my kitchen workshop (I even made the [maiden test "flights" on my kitchen work table](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-MVP#215-4a5-flight-1a)!). 
 
 ![image](https://github.com/user-attachments/assets/4ac243ca-04b1-46d3-a31e-0b6e38b8480c)
 
