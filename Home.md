@@ -42,7 +42,8 @@ The following is a quick intro to ZiptieAI and this wiki:
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
 - [Wiki organization) (6 epics)](Wiki-organization)
-- [Blog](Latest-progress)
+- [Blog](Blog)
+
 
 ------------
 
