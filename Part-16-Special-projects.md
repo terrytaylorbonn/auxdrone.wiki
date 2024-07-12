@@ -45,6 +45,16 @@ The following are my main testing notes for wired (stealth) connections on a dro
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/fd63616c-963f-4684-970e-78a70f61c08d)
 
+
+## should have used this?? 24.0712 
+
+https://www.octanewireless.com/products/rf-over-fiber-products/ 
+
+![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/4bdf54c3-fcab-41e9-a765-a7295b0bbb60)
+
+
+
+
 ------------------------------------
 
 # 16.2 (5.5) TxRx dev
