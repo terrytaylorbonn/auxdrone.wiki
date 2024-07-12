@@ -21,7 +21,7 @@ The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dron
 - **Adding (more) advanced AI to the reference builds** (epic 4) that strike the right balance between the 
   - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and 
   - Time constraints and available development resources. 
-- **Winning future mission-oriented drone dev races** (epic 5). Building mission-oriented drones ASAP by focusing on getting a MVP (minimal viable product) out the door quickly and updating/refining the design later (what I would call the "SpaceX school of project management").
+- **Winning future mission-oriented drone dev races** (epic 5). Building mission-oriented drones ASAP by focusing on getting an MVP (minimal viable product) out the door quickly and updating/refining the design later (what I would call the "SpaceX school of project management").
 
 *Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to Google/Youtube search or SW dev (Copilot) AI.*
 
