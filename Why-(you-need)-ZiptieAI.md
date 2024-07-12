@@ -1,6 +1,6 @@
 24.0711
 
-What I wrote on the previous wiki page ("[The race](The-race)") was all fine and good, but there are often quite a few (unexpected) obstacles to racing ahead with with DIY intelligent drones. This wiki page describes the main obstacles and how ZiptieAI can help you deal with them.  
+I wrote on the previous wiki page ("[The race](The-race)") about the new drone dev paradigms, and how they made it possible to build drones in a kitchen workshop without human assistance. But its not easy. There are often quite a few (unexpected) obstacles to racing ahead with DIY intelligent drones. This wiki page describes the main obstacles and how ZiptieAI can help you deal with them.  
 
 - 1 The missing big picture demo series
 - 2 Open source software often means chaos
