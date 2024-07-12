@@ -8,18 +8,26 @@ It was probably the same a generation ago when the first AI web search algorithm
 
 ![image](https://github.com/terrytaylorbonn/auxdrone/assets/20533814/b35c6034-e8c2-435e-aa9c-a91b9d01c950)
 
-AI search in a somewhat similar way has disrupted drone development. Indeed, I was able to bypass many of the (very time consuming) traditional drone dev aspects (joining an RC club so that someone could help me with the endless questions and problems) and start build working drones from the comfort of my kitchen workshop (I even made the [maiden test "flights" on my kitchen work table](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-MVP#215-4a5-flight-1a)!). 
+AI search (online discussion forums, Stackoverflow, Youtube videos, Amazon.com, etc) in a somewhat similar way has disrupted drone development. Indeed, I was able to bypass many of the (very time consuming) traditional drone dev aspects (joining an RC club so that someone could help me with the endless questions and problems) and start build working drones from the comfort of my kitchen workshop (I even made the [maiden test "flights" on my kitchen work table](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-MVP#215-4a5-flight-1a)!). 
 
 
-The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dev paradigms, and can be summed up as the following:
-- **Focus on the required mission solutions**. You win by balancing the
-  - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) with 
-  - Time constraints and available development resources. 
-- **Win the initial race to the main goal**. Update/refine the design later (what I would call the "SpaceX school of project management").
+The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms, and focuses on the following:
+- **Building reference implementations** (epics 1-4) *without personal assistance* that strike the right balance between 
+  - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and the
+  - Time constraints and available development resources (drones that a newcomer can build ASAP with minimal problems). 
+- **Winning future drone dev races** (epic 5). Using the skills developed in epics 1-4 to build mission-oriented drones ASAP by focusing on getting a MVP (minimal viable product) out the door ASAP and updating/refining the design later (what I would call the "SpaceX school of project management").
 
 *Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to Google/Youtube search or SW dev (Copilot) AI.*
 
 <!-- 
+
+- **Determining the required mission goals** and the balance between the
+  - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and the
+  - Time constraints and available development resources. 
+
+
+
+
 limiting what you are willing to develop (you dont reinvent wheels that you'd rather just buy; you find them and figure out how to get them working using AI search). 
 
 (perhaps a few generations ago assembly level programmers felt the same about the new high level languages) 
