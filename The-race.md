@@ -2,7 +2,7 @@
 
 <!-- ### ... or "The SpaceX school of project management" -->
 
-About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot) (the new AI SW programming assistant). To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of tools included compilers, high-level languages, development environments, "intelligent" auto-completion assistants, etc). But for the team Copilot was primarily a threat to their livelihoods, not unlike what high tech textile machinery was 200 years ago to the [Luddites](https://en.wikipedia.org/wiki/Luddite).
+About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot) (the new AI SW dev assistant). To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of tools included compilers, high-level languages, development environments, "intelligent" auto-completion assistants, etc). But for the team Copilot was primarily a threat to their livelihoods, not unlike what high tech textile machinery was 200 years ago to the [Luddites](https://en.wikipedia.org/wiki/Luddite).
 
 ![image](https://github.com/user-attachments/assets/df537d95-12bb-42a4-bec4-020a5a2915ec)
 
