@@ -1,8 +1,8 @@
-24.0711
+24.0712
 
 <!-- ### ... or "The SpaceX school of project management" -->
 
-About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot). To me Copilot was merely the latest in a long line of AI SW dev tools developed over many decades (the previous generations of "intelligent" tools included compilers, high-level languages, development environments, auto-completion, etc). But the team was primarily concerned about how this new tool would endanger the value of their low-level expertise. **They viewed the lastet incarnation of AI as a threat**, not as an opportunity (just as the [Luddites](https://en.wikipedia.org/wiki/Luddite) viewed high tech textile machinery as a threat). 
+About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot). To me Copilot was merely the latest in a long line of AI SW dev tools developed over many decades (the previous generations of "intelligent" tools included compilers, high-level languages, development environments, auto-completion assistants, etc). But the team was primarily concerned about how this new tool would endanger the value of their low-level expertise. **They viewed the lastet incarnation of AI as a threat**, not as an opportunity (just as the [Luddites](https://en.wikipedia.org/wiki/Luddite) viewed high tech textile machinery as a threat). 
 
 It was probably the same a generation ago when the first Google/Youtube AI search algorithms appeared. The experts in library card catalogs were probably not happy that the value of their expertise evaporated (and that fewer and fewer people visited the library for information).  
 
