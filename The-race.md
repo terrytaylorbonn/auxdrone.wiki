@@ -11,11 +11,10 @@ It was probably the same a generation ago when the first AI web search algorithm
 Nowadays its not easy to remember what life was like without *AI (intelligent)* internet search algorithms. Indeed, without them I never could have developed AI drones in the comfort of my of my own home without human assistance.
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dev paradigms, and can be summed up as the following:
-- **You win by balancing** the
-  - **Level of mission platform customization/innovation** (you dont reinvent any wheels that you can just buy) with the 
-  - **Time constraints and available development resources**. 
-- **Reach the main goal ASAP** (while designing for test). Update/refine the design later. This is what I would call the "SpaceX school of project management".
-- **Focus on the required mission solutions**. Don't get lost in tech rabbit holes. 
+- **Focus on the required mission solutions**. Don't get lost in tech rabbit holes. You win by balancing the
+  - *Level of mission platform customization/innovation* (you dont reinvent any wheels that you can just buy) with the 
+  - *Time constraints and available development resources*. 
+- **Race to the main goal**. Update/refine the design later (the "SpaceX school of project management").
 
 *Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to Google/Youtube search or SW dev (Copilot) AI.*
 
