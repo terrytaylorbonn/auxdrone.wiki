@@ -17,14 +17,24 @@ AI search (online discussion forums, Stackoverflow, Youtube videos, Amazon.com, 
 
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms by focusing on:
+- **Getting a barebones AI copter into the air ASAP** (epics 1-3). Bypassing all the hoops you have to normally go through by building reference implementations *in your kitchen workshop without personal assistance* that race you toward basic milestones.
+- **Adding (more) advanced AI to the reference builds** (epic 4) that strike the right balance between the 
+  - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and the
+  - Time constraints and available development resources. 
+- **Winning future mission-oriented drone dev races** (epic 5). Building mission-oriented drones ASAP by focusing on getting a MVP (minimal viable product) out the door quickly and updating/refining the design later (what I would call the "SpaceX school of project management").
+
+*Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to Google/Youtube search or SW dev (Copilot) AI.*
+
+<!-- =======================================================================================
+
+The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms by focusing on:
 - **Building reference implementations** (epics 1-4) *without personal assistance* that strike the right balance between the 
   - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and the
   - Time constraints and available development resources (drones that a newcomer can reliably build in a kitchen workshop with no personal assistance). 
 - **Winning future mission-oriented drone dev races** (epic 5). Building mission-oriented drones ASAP by focusing on getting a MVP (minimal viable product) out the door quickly and updating/refining the design later (what I would call the "SpaceX school of project management").
 
-*Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to Google/Youtube search or SW dev (Copilot) AI.*
 
-<!-- 
+
 
 - **Determining the required mission goals** and the balance between the
   - Level of mission platform customization/innovation (dont reinvent any wheels that you can just buy) and the
