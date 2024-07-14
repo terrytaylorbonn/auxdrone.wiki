@@ -75,8 +75,12 @@ https://youtu.be/dG5gbgknLAY?t=377
 
 ![image](https://github.com/user-attachments/assets/d3661fcf-2fd2-4571-950b-08d8368133e2)
 
+### @9:00 dignitas
 
 
+https://youtu.be/dG5gbgknLAY?t=553
+
+![image](https://github.com/user-attachments/assets/944a5491-81d6-4f95-aac9-46e3b85b6030)
 
 
 ### @10:00 terminal autonomy aq 400 scythe
