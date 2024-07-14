@@ -40,8 +40,7 @@ The Low-Budget Tech That Redefined Ukraine's Fight
 
 [Bloomberg Originals](https://www.youtube.com/@business)
 
-![image](https://github.com/user-attachments/assets/c39ec977-612d-4472-b1e6-e5ecc0bc3b8c)
-
+![image](https://github.com/user-attachments/assets/41b9e743-651e-47af-b510-a88c9a4c7ede)
 
 
 
