@@ -52,6 +52,31 @@ The Low-Budget Tech That Redefined Ukraine's Fight
 ![image](https://github.com/user-attachments/assets/41b9e743-651e-47af-b510-a88c9a4c7ede)
 
 
+### vyriy drones
+
+https://www.facebook.com/vyriy.drone/
+
+https://youtu.be/dG5gbgknLAY?t=237
+
+![image](https://github.com/user-attachments/assets/67bcafd7-2d8b-47a4-a185-93e4caf6b6ce)
+
+
+###  victory-drones.com
+
+![image](https://github.com/user-attachments/assets/ee8c6f22-1f40-4f1b-a2df-40a1d1141aae)
+
+### dronarnia, maxim sheremet
+
+https://youtu.be/dG5gbgknLAY?t=377
+
+
+
+![image](https://github.com/user-attachments/assets/e8bbeb3d-bb72-4b6d-a948-b303297ed8d7)
+
+
+
+
+
 
 ### @10:00 terminal autonomy aq 400 scythe
 
