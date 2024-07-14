@@ -25,6 +25,10 @@ The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dron
 
 *Note: The "AI" in "ZiptieAI" refers to object recognition, classification, etc (running on drone companion computer GPUs), not to Google/Youtube search or SW dev (Copilot) AI.*
 
+<br>
+<br>
+<br>
+<br>
 
 ==========================================================
 
