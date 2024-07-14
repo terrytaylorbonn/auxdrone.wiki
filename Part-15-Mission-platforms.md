@@ -57,6 +57,7 @@ The Low-Budget Tech That Redefined Ukraine's Fight
 
 Francisco Serra-Martins, australia, 
 
+https://youtu.be/dG5gbgknLAY?t=610
 
 https://terminalautonomy.com/aq400-scythe/
 
