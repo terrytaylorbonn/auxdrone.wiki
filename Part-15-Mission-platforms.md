@@ -1,4 +1,4 @@
-24.0712 (gdrive empty)
+24.0714 (gdrive empty)
 
 *I speak Russian/Ukrainian, Chinese, and German. I watch daily blogs about the Russia/Ukraine war and the impending China/Taiwan war in the regional languages. So much of the material (in the future) in this part might be in those languages. Youtube translate to the rescue!*
 
