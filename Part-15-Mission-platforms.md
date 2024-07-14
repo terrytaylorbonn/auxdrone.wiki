@@ -87,6 +87,10 @@ https://youtu.be/dG5gbgknLAY?t=553
 
 Francisco Serra-Martins, australia, 
 
+![image](https://github.com/user-attachments/assets/a32462f4-8cd7-4805-9688-703b00b9d2a8)
+
+
+
 https://youtu.be/dG5gbgknLAY?t=610
 
 https://terminalautonomy.com/aq400-scythe/
