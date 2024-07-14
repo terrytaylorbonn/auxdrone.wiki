@@ -33,6 +33,30 @@ This would use the tech intro'd in
 -->
 
 
+
+<br>
+<br>
+<br>
+<br>
+
+==========================================================
+
+# bloomberg drone video 24.0714
+
+https://www.youtube.com/watch?v=dG5gbgknLAY
+
+The Low-Budget Tech That Redefined Ukraine's Fight
+
+[Bloomberg Originals](https://www.youtube.com/@business)
+
+![image](https://github.com/user-attachments/assets/41b9e743-651e-47af-b510-a88c9a4c7ede)
+
+
+
+
+
+
+
 ------------------------
 
 # 15.0 RF OVER FIBER 24.0711
