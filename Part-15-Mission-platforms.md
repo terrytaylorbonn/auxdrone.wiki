@@ -52,7 +52,19 @@ The Low-Budget Tech That Redefined Ukraine's Fight
 ![image](https://github.com/user-attachments/assets/41b9e743-651e-47af-b510-a88c9a4c7ede)
 
 
-### xxxx
+
+### @10:00 terminal autonomy aq 400 scythe
+
+Francisco Serra-Martins, australia, 
+
+
+https://terminalautonomy.com/aq400-scythe/
+
+![image](https://github.com/user-attachments/assets/6561fb45-484d-4181-b47e-68dd4d6d1edc)
+
+![image](https://github.com/user-attachments/assets/2192eaee-c0dd-42fc-a40e-3cd860c5f782)
+
+
 
 I am an American from Indiana. I will be in Kyiv next week.
 
@@ -67,18 +79,6 @@ Terry Taylor
 ![image](https://github.com/user-attachments/assets/5c98263f-8f04-41d3-a7ba-860f1dc891f2)
 
 ![image](https://github.com/user-attachments/assets/499878cc-7548-4a2a-b2ba-765f6720faa7)
-
-
-### @10:00 terminal autonomy aq 400 scythe
-
-Francisco Serra-Martins, australia, 
-
-
-https://terminalautonomy.com/aq400-scythe/
-
-![image](https://github.com/user-attachments/assets/6561fb45-484d-4181-b47e-68dd4d6d1edc)
-
-![image](https://github.com/user-attachments/assets/2192eaee-c0dd-42fc-a40e-3cd860c5f782)
 
 
 
