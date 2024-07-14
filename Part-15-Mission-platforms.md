@@ -64,8 +64,9 @@ https://terminalautonomy.com/aq400-scythe/
 
 ![image](https://github.com/user-attachments/assets/2192eaee-c0dd-42fc-a40e-3cd860c5f782)
 
+SEE SOURCE FOR BEWERBUNG
 
-
+<!-- 
 I am an American from Indiana. I will be in Kyiv next week.
 
 My AI drone wiki (how I built my own) is @ https://github.com/terrytaylorbonn/auxdrone/wiki
@@ -80,7 +81,7 @@ Terry Taylor
 
 ![image](https://github.com/user-attachments/assets/499878cc-7548-4a2a-b2ba-765f6720faa7)
 
-
+-->
 
 ------------------------
 
