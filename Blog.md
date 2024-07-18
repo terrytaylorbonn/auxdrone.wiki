@@ -5,7 +5,7 @@
 
 ## 24.0718 Roaming power outages in Lviv (Ukraine)
 
-Its 4am, and I am updating this blog. The longest time block with electric that my building block (in Lviv) has is 2-6 am. So having to adjust to when I have electric (no UPS).  Air raid warnings in the evenings, record heat... but the people here in Lviv's tourist hotspot (central old town) are handling things well with humor and small power plants. 
+Its 4am, and I am updating this blog. The longest time block with electric that my building block (in Lviv) has is 2-6 am. So having to adjust to when I have electric (no UPS).  And I was just starting to adjust to the time difference!! Air raid warnings in the evenings, record heat... but the people here in Lviv's tourist hotspot (central old town) are handling things well with humor and small power plants. 
 
 No visible police presence all evening. Yet relaxed atmosphere. 
 
