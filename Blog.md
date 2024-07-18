@@ -7,6 +7,7 @@
 
 Its 4am, and I am updating this blog. The longest time block that my building block (in Lviv) is 2-6 am. So having to adjust to when I have electric (no UPS).  Air raid warnings in the evenings, record heat... but the people here in Lviv's tourist hotspot (central old town) are handling things well with humor and small power plants. Nothing like getting a little bit close to where the action is to motivate working harder on the AI drone stuff once I am back in the USA. 
 
+The worst part: Lost my mouse. Working with touchpads on my PCs!!!
 
 
 <br>
