@@ -5,7 +5,7 @@
 
 ## 24.0722 Ukrainian drone developers will soon be making drones "with AI"
 
-After 4 days of rolling blackout chaos in Lviv, I finally setup my little home office (screenshot below). Not easy to focus on work in such conditions.
+After 4 days of rolling blackout chaos in Lviv, I finally setup my little home office (screenshot below). Not easy to focus on work in such conditions. Right now just reviewing, studying previous material I wrote (hope to get a good "long-term" setup in Kyiv soon).
 
 Ukrainian military media has recently been talking about the upcoming Ukrainian drones that will have AI built-in to attack targets without human intervention. They talk having small force of drones hovering in a region, ready to attack (without human input) basically anything that moves. They would use the same level of tech that ZiptieAI has focused on (I am re-studying material I studied half a year ago so that I can start to implement upon my return to the USA). 
 
