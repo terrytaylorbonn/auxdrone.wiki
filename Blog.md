@@ -5,13 +5,13 @@
 
 ## 24.0722 Ukrainian drone developers will soon be making drones "with AI"
 
-After 4 days of rolling blackout chaos in Lviv, I finally setup my little home office (screenshot below). Not easy to focus on work in such conditions. Right now just reviewing, studying previous material I wrote (hope to get a good "long-term" setup in Kyiv soon).
+After 4 days of rolling blackouts in Lviv, I finally setup my little home office (screenshot below). Not easy to focus on work in such conditions. Right now just reviewing, studying previous material I wrote (hope to get a good "long-term" setup in Kyiv soon).
 
 Ukrainian military media has recently been talking about the upcoming Ukrainian drones that will have AI built-in to attack targets without human intervention. They talk having small force of drones hovering in a region, ready to attack (without human input) basically anything that moves. They would use the same level of tech that ZiptieAI has focused on (I am re-studying material I studied half a year ago so that I can start to implement upon my return to the USA). 
 
-I had (somewhat unrealistic) hopes of somehow getting a job (actually more like an internship) building drones in Ukraine. But seems like that wont be happening. But I will continue to follow what they do, because their level of sophistication will be fairly low (these are mainly non-government groups building drones financed by donations; the official government is too busy "managing" the big-money military projects), about what my little one-man ZiptieAI show can accomplish. 
+I had (somewhat unrealistic) hopes of somehow getting a job (actually more like an internship) building drones in Ukraine. But seems like that wont be happening. But I will continue to follow what they do, because their level of sophistication will be fairly low (these are mainly non-government groups building drones financed by donations; the official government is too busy managing the big-money military projects), about what my little one-man ZiptieAI show can accomplish. 
 
-*My temp home office in the lastest Airbnb... the monitor is taped to the table... off to Kyiv in a few days...*
+*My temp home office in the my lastest Airbnb (the 4th in 2 weeks; I like to move around)... the monitor is taped to the table... off to Kyiv in a few days*
 
 ![image](https://github.com/user-attachments/assets/30767ac5-3f59-4883-b2f8-4bd94b36c59d)
 
