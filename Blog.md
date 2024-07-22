@@ -1,11 +1,11 @@
 
-
 <br>
 
 
 ## 24.0722 Ukrainian drone developers will soon be making drones "with AI"
 
-After 4 days of rolling blackouts in Lviv, I finally setup my little home office (screenshot below). Not easy to focus on work in such conditions. Right now just reviewing, studying previous material I wrote (hope to get a good "long-term" setup in Kyiv soon). And reviewing quite a bit of the coverage by my favorite Ukrainian/Taiwanese bloggers about the chaos in the USA (the massive failures of the Secret Service and the Democratic party's chaotic attempts to determine their next great leader).  
+After 4 days of rolling blackouts in Lviv (I lost power unexpectedly while updating this page; the lost of power means loss of the internet connection, and because I am in Airbnb's I can't just hook up a UPS to the router; I have to power down my Pc because it doesn't last long on the battery), I finally setup my little home office (screenshot below). Not easy to focus on work in such conditions. Right now just reviewing, studying previous material I wrote (hope to get a good "long-term" setup in Kyiv soon). And reviewing quite a bit of the coverage by my favorite Ukrainian/Taiwanese bloggers about - the massive failures of the Secret Service to provide basic protection for the Republican POTUS candidate and 
+- the incumbent Democratic party's chaotic attempts to determine who their POTUS candidate will be.  
 
 Ukrainian military media has recently been talking about the upcoming Ukrainian drones that will have AI built-in to attack targets without human intervention. They talk having small force of drones hovering in a region, ready to attack (without human input) basically anything that moves. They would use the same level of tech that ZiptieAI has focused on (I am re-studying material I studied half a year ago so that I can start to implement upon my return to the USA). 
 
@@ -33,7 +33,6 @@ The worst part: Lost my mouse. Working with touchpads on my PCs!!!
 *Following shows the daily plan for rolling blackouts... the power companies here are doing a great job in managing a difficult situation*
 
 ![image](https://github.com/user-attachments/assets/711043be-ef26-42a4-b58d-e35e63077ca9)
-
 
 
 <br>
