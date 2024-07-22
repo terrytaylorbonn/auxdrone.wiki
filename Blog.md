@@ -30,6 +30,11 @@ Nothing like getting a little bit close to where the action is to motivate worki
 
 The worst part: Lost my mouse. Working with touchpads on my PCs!!!
 
+*Following shows the daily plan for rolling blackouts... the power companies here are doing a great job in managing a difficult situation*
+
+![image](https://github.com/user-attachments/assets/711043be-ef26-42a4-b58d-e35e63077ca9)
+
+
 
 <br>
 
