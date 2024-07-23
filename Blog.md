@@ -7,8 +7,7 @@
 ## 24.0723 Nano AI / Dusty demos
 
 
-![image](https://github.com/user-attachments/assets/9f8875ae-a81b-43a8-ac5f-78aa88496594)
-
+![image](https://github.com/user-attachments/assets/a7bc5eff-5cb7-46d4-97dd-c74b3bc94404)
 
 <br>
 
