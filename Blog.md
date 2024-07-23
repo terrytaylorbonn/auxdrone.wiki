@@ -9,7 +9,7 @@
 [Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
 
 
-![image](https://github.com/user-attachments/assets/a7bc5eff-5cb7-46d4-97dd-c74b3bc94404)
+![image](https://github.com/user-attachments/assets/8f0ebbc2-84e1-465a-aa33-e2028001b28c)
 
 <br>
 
