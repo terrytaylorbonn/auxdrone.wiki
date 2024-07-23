@@ -8,8 +8,7 @@
 
 [Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
 
-
-![image](https://github.com/user-attachments/assets/8f0ebbc2-84e1-465a-aa33-e2028001b28c)
+![image](https://github.com/user-attachments/assets/09aec2b2-acd5-443e-a0e0-549891b28a3a)
 
 <br>
 
