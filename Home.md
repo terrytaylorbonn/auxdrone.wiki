@@ -2,7 +2,7 @@
 
 
 
-- *24.0722 [(Blog) Working on Nvidia Jetson Nano examples (image classification, object detection, semantic segmentation](Blog#240723-nano-ai--dusty-demos)*.
+- *24.0722 [(Blog) Working on Nvidia Jetson Nano examples (image classification, object detection, semantic segmentation)](Blog#240723-nano-ai--dusty-demos)*.
 - *24.0703 [**(Blog) SIH + object detection + mission interrupt working**](Blog#240703-sih--object-detection--mission-interrupt-working--big-milestone)*.
 - *24.0626 Created a [**Youtube playlist for ZiptieAI**](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg).*<br>
 - *24.0619 First successful AI object recognition (of a person) flight test [**(video)**](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) ([**blog**](https://github.com/terrytaylorbonn/auxdrone/wiki/Blog#240619-evening--first-successful-ai-object-recognition-person--cc-forces-land--outdoor-test-)) ([wiki page](7.2.2-Pix6c-PX4-AI-JNano-flight-build-test-in-outdoors)) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).* 
