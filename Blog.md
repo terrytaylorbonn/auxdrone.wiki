@@ -4,7 +4,7 @@
 <br>
 
 
-## 24.0723 Nano AI / Dusty demos
+## 24.0724 Nano AI / Dusty demos
 
 [Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
 
