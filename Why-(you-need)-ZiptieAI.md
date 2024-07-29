@@ -1,4 +1,4 @@
-24.0712
+24.0729
 
 I wrote on the previous wiki page ("[The race](The-race)") about the new drone dev paradigms, and how they make it possible to build drones in a kitchen workshop without human assistance. But its not easy. There are often quite a few (unexpected) obstacles to racing ahead with DIY intelligent drones. This wiki page describes the main obstacles and how ZiptieAI can help you deal with them.  
 
@@ -61,7 +61,7 @@ After spending untold hours watching incomplete videos about OpenTx, and 2+ days
 
 
 
-### 4 Chinese brand components are a challenge
+## 4 Chinese brand components are a challenge
 
 Another aspect of the "Ziptie" philosophy is how to deal with the quality problems of mainland Chinese brand components in hobbyist drones. 
 
