@@ -12,7 +12,7 @@ Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired
 
 A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!).
 
-![image](https://github.com/user-attachments/assets/372925d9-5537-4edb-b993-290d3bf02a2c)
+![image](https://github.com/user-attachments/assets/8df8bf0d-8615-48ab-ae15-494fe71b7f24)
 
 ![image](https://github.com/user-attachments/assets/5f92c236-474d-417d-bb05-8f27ebc25674)
 
