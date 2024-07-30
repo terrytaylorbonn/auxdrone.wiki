@@ -4,6 +4,30 @@
 <br>
 
 
+## 24.0730 Dusty demos S3E2 – IMAGE CLASSIFICATION Inference works on Nano in Kyiv
+
+[Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
+
+Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired up the Nano today and tried the [Dusty object inference demo](https://youtu.be/QatH8iF0Efk?t=402) and .. it worked :) I am not using the Docker, but rather a local build (that I built months ago; Docker was too slow). So now ready to continue with rest of Dusty demos. Working on 2 computers is a bit of a pain. A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!).
+
+![image](https://github.com/user-attachments/assets/66e9423a-5ea2-4099-9e21-a09c2726133c)
+
+![image](https://github.com/user-attachments/assets/130ebb12-3353-44a0-8d5d-7f8c5491ca07)
+
+![image](https://github.com/user-attachments/assets/ed0c1cc0-20b1-4844-9b78-c74d3a0637ec)
+
+![image](https://github.com/user-attachments/assets/fac37938-72e0-4512-92f8-913dacfeb7dc)
+
+![image](https://github.com/user-attachments/assets/5e347037-d93b-4ff3-b95d-223628b79948)
+
+![image](https://github.com/user-attachments/assets/1642e5c0-acdc-4936-83d8-d4826c5d10e7)
+
+![image](https://github.com/user-attachments/assets/fad5fcb8-dfe3-4f9e-ba7f-86df4a9c407c)
+
+
+<br>
+
+
 ## 24.0724 Nano AI / Dusty demos
 
 [Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
