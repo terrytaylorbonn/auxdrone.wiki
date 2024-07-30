@@ -12,7 +12,7 @@ Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired
 
 The slow (cable) internet, the small table, the mismatch in electrical plugs, etc etc are making this less than pleasant... I miss my home workshop back in Indiana!
 
-#### A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!). 
+#### A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!)
 
 ![image](https://github.com/user-attachments/assets/8df8bf0d-8615-48ab-ae15-494fe71b7f24)
 
