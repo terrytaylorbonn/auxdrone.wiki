@@ -8,7 +8,16 @@
 
 [Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
 
-Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired up the Nano today and tried the [Dusty object inference demo](https://youtu.be/QatH8iF0Efk?t=402) and .. it worked :) I am not using the Docker, but rather a local build (that I built months ago; Docker was too slow). So now ready to continue with rest of Dusty demos. Working on 2 computers is a bit of a pain. A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!).
+Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired up the Nano today and tried the [Dusty object inference demo](https://youtu.be/QatH8iF0Efk?t=402) and .. it worked :) I am not using the Docker, but rather a local build (that I built months ago; Docker was too slow). So now ready to continue with rest of Dusty demos. Working on 2 computers is a bit of a pain. 
+
+A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!).
+
+![image](https://github.com/user-attachments/assets/372925d9-5537-4edb-b993-290d3bf02a2c)
+
+![image](https://github.com/user-attachments/assets/5f92c236-474d-417d-bb05-8f27ebc25674)
+
+
+Pics from the computers.
 
 ![image](https://github.com/user-attachments/assets/66e9423a-5ea2-4099-9e21-a09c2726133c)
 
