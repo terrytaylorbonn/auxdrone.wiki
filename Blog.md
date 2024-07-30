@@ -10,7 +10,7 @@
 
 Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired up the Nano today and tried the [Dusty object inference demo](https://youtu.be/QatH8iF0Efk?t=402) and .. it worked :) I am not using the Docker, but rather a local build (that I built months ago; Docker was too slow). So now ready to continue with rest of Dusty demos. 
 
-The slow (cable) internet, the small table, the mismatch in electrical plugs, *only 1 external monitor*, etc etc are making this less than pleasant... I miss my home workshop back in Indiana!
+The slow (cable) internet, the small table, the mismatch in electrical plugs, *only 1 external monitor*, etc etc are making this less than pleasant... I miss my home workshop back in Indiana! Add to that what is probably a case of the latest strain of Covid (thanks Mr. Fauci) :(
 
 #### A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!)
 
