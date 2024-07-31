@@ -6,19 +6,19 @@
 
 ## 24.0730-0731 Dusty demos S3E2 – IMAGE CLASSIFICATION Inference works on Nano in Kyiv
 
-For details see [13.4-1_ai-nvidia_v17_24.0731.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
+**For details see [13.4-1_ai-nvidia_v17_24.0731.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)**
 
 Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired up the Nano today and tried the [Dusty object inference demo](https://youtu.be/QatH8iF0Efk?t=402) and .. it worked :) I am not using the Docker, but rather a local build (that I built months ago; Docker was too slow). So now ready to continue with rest of Dusty demos. 
 
 The slow (cable) internet, the small table, the mismatch in electrical plugs, *only 1 external monitor*, etc etc are making this less than pleasant... I miss my home workshop back in Indiana! Add to that what is probably a case of the latest strain of Covid (Mr. Fauci + Chicomm bioweapons labs, the gift that keeps giving). 
 
-#### setup in my Kyiv Airbnb (I did not lose anything during the trip!)
+setup in my Kyiv Airbnb (I did not lose anything during the trip!)
 
 
 ![image](https://github.com/user-attachments/assets/5f92c236-474d-417d-bb05-8f27ebc25674)
 
 
-#### Pic from the nano
+Pic from the nano
 
 
 
