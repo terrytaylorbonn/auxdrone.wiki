@@ -4,7 +4,7 @@
 <br>
 
 
-## 24.0730 Dusty demos S3E2 – IMAGE CLASSIFICATION Inference works on Nano in Kyiv
+## 24.0730-0731 Dusty demos S3E2 – IMAGE CLASSIFICATION Inference works on Nano in Kyiv
 
 For details see [13.4-1_ai-nvidia_v17_24.0731.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
 
