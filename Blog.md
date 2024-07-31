@@ -12,26 +12,16 @@ Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired
 
 The slow (cable) internet, the small table, the mismatch in electrical plugs, *only 1 external monitor*, etc etc are making this less than pleasant... I miss my home workshop back in Indiana! Add to that what is probably a case of the latest strain of Covid (Mr. Fauci + Chicomm bioweapons labs, the gift that keeps giving). 
 
-#### A few pics below of the setup in my Kyiv Airbnb (I did not lose anything during the trip!)
+#### setup in my Kyiv Airbnb (I did not lose anything during the trip!)
 
-![image](https://github.com/user-attachments/assets/8df8bf0d-8615-48ab-ae15-494fe71b7f24)
 
 ![image](https://github.com/user-attachments/assets/5f92c236-474d-417d-bb05-8f27ebc25674)
 
 
-#### Pics from the nano
+#### Pic from the nano
 
-![image](https://github.com/user-attachments/assets/66e9423a-5ea2-4099-9e21-a09c2726133c)
 
-![image](https://github.com/user-attachments/assets/130ebb12-3353-44a0-8d5d-7f8c5491ca07)
 
-![image](https://github.com/user-attachments/assets/ed0c1cc0-20b1-4844-9b78-c74d3a0637ec)
-
-![image](https://github.com/user-attachments/assets/fac37938-72e0-4512-92f8-913dacfeb7dc)
-
-![image](https://github.com/user-attachments/assets/5e347037-d93b-4ff3-b95d-223628b79948)
-
-![image](https://github.com/user-attachments/assets/1642e5c0-acdc-4936-83d8-d4826c5d10e7)
 
 ![image](https://github.com/user-attachments/assets/fad5fcb8-dfe3-4f9e-ba7f-86df4a9c407c)
 
