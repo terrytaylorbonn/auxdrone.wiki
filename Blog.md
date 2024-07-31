@@ -6,7 +6,7 @@
 
 ## 24.0730-0731 Dusty demos S3E2 – IMAGE CLASSIFICATION Inference works on Nano in Kyiv
 
-**For details see [13.4-1_ai-nvidia_v17_24.0731.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)**
+**For details see [13.4-1_ai-nvidia_v17_24.0731.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) // search for "S3E2 (TERRY)"**
 
 Amazing.. After 3 weeks of travel, bus/train rides, airbnbs, etc I finally fired up the Nano today and tried the [Dusty object inference demo](https://youtu.be/QatH8iF0Efk?t=402) and .. it worked :) I am not using the Docker, but rather a local build (that I built months ago; Docker was too slow). So now ready to continue with rest of Dusty demos. 
 
