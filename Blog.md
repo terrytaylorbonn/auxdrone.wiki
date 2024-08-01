@@ -16,16 +16,16 @@ The slow (cable) internet, the small table, the mismatch in electrical plugs, *o
 
 setup in my Kyiv Airbnb (I did not lose anything during the trip!)
 
-
 ![image](https://github.com/user-attachments/assets/5f92c236-474d-417d-bb05-8f27ebc25674)
 
-
-Pic from the nano
-
-
-
+Nano processing of images
 
 ![image](https://github.com/user-attachments/assets/fad5fcb8-dfe3-4f9e-ba7f-86df4a9c407c)
+
+Nano processing of video.
+
+![image](https://github.com/user-attachments/assets/6ca94296-cb5f-4e30-a375-1aedab25d007)
+
 
 
 <br>
