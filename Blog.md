@@ -8,6 +8,14 @@ TODO: 13.4-1_.docx @ end of S3E4 dusty: "IN a real app, need frame to frame trac
 <br>
 
 
+## 24.0801 Dusty demos S3E6 - Semantic Segmentation works on Nano in Kyiv
+
+
+![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
+
+
+
+
 ## 24.0730-0731 Dusty demos S3E2 – IMAGE CLASSIFICATION Inference works on Nano in Kyiv
 
 **For details see [13.4-1_ai-nvidia_v17_24.0731.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) // search for "S3E2 (TERRY)"**
