@@ -55,6 +55,8 @@ Nano processing of video.
 -->
 
 
+
+<!--
 <br>
 
 
@@ -71,7 +73,7 @@ I had (somewhat unrealistic) hopes of somehow getting a job (actually more like 
 *My temp home office in the my lastest Airbnb (the 4th in 2 weeks; I like to move around)... the monitor is taped to the table... off to Kyiv in a few days*
 
 ![image](https://github.com/user-attachments/assets/30767ac5-3f59-4883-b2f8-4bd94b36c59d)
-
+-->
 
 
 <br>
