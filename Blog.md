@@ -18,7 +18,7 @@ This docx is a much improved version of the git/youtube content from Nvidia
 -	Shows my tests on my Nano (I added numbered subchapter headings, verified all steps)  
 
 
-![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
+   ![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
 
 
 
