@@ -146,7 +146,7 @@
 
 ------------------------
 
-- [Git/Conf/Jira](Git-Conf-Jira)
+- [Git/Conf/Jira, API](Git-Conf-Jira)
 - [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
 - [Notes 24.0618](Notes2)
