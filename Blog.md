@@ -44,15 +44,16 @@ Nano processing of video.
 ![image](https://github.com/user-attachments/assets/6ca94296-cb5f-4e30-a375-1aedab25d007)
 
 
-
+<!--
 <br>
-
 
 ## 24.0724 Nano AI / Dusty demos
 
 [Gdrive](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)
 
 ![image](https://github.com/user-attachments/assets/09aec2b2-acd5-443e-a0e0-549891b28a3a)
+-->
+
 
 <br>
 
