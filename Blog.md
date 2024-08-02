@@ -13,10 +13,9 @@ so taht there is frame to frame tracking."
 
 **For details see [13.4-1_ai-nvidia_.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) // search for "S3E6 (TERRY)"**
 
-The docx has vastly improved organization of content 
--	Took me over a week to organized the chaotic Nvidia content
--	Shows exactly what to do (Nvidia’s wiki and the youtube videos are hard to match often)
--	Added numbered subchapter headings  
+The docx is a much improved version of the git/youtube content from Nvidia 
+-	Shows reorganized Nvidia content (took me well over a week of effort)
+-	Shows tests on my Nano (added numbered subchapter headings, all steps verified)  
 
 
 ![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
