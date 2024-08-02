@@ -9,7 +9,7 @@ so taht there is frame to frame tracking."
 <br>
 
 
-## 24.0801-0802 My version of Nvidia (Dusty) AI fundamentals course 
+## 24.0730-0802 My version of Nvidia (Dusty) AI fundamentals course 
 
 **For details see [13.4-1_ai-nvidia_.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)**.
 
