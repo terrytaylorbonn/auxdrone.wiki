@@ -147,10 +147,9 @@
 ------------------------
 
 - [Git/Conf/Jira](Git-Conf-Jira)
-<!-- - [SPH Riga 24.0918-19](SPH) -->
 - [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
 - [Notes 24.0618](Notes2)
 - [Incoming](Part-7-Incoming)
 
-<br>
+<!-- - [SPH Riga 24.0918-19](SPH) -->
