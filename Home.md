@@ -2,14 +2,17 @@
 
 
 - *24.0730 [(Blog) Nano object interference works on my home office Kyiv setup](Blog#240730-dusty-demos-s3e2--image-classification-inference-works-on-nano-in-kyiv)*.
-- *24.0724 [(Blog) Working on Nvidia Jetson Nano examples (image classification, object detection, semantic segmentation)](Blog#240723-nano-ai--dusty-demos)*.
 - *24.0703 [**(Blog) SIH + object detection + mission interrupt working**](Blog#240703-sih--object-detection--mission-interrupt-working--big-milestone)*.
 - *24.0626 Created a [**Youtube playlist for ZiptieAI**](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg).*<br>
 - *24.0619 First successful AI object recognition (of a person) flight test [**(video)**](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) ([**blog**](https://github.com/terrytaylorbonn/auxdrone/wiki/Blog#240619-evening--first-successful-ai-object-recognition-person--cc-forces-land--outdoor-test-)) ([wiki page](7.2.2-Pix6c-PX4-AI-JNano-flight-build-test-in-outdoors)) ([Gdrive](https://drive.google.com/drive/folders/1eVXk6uqvKbY8qdOTGVSPfAdQDtaJMwVY)).* 
 
 
 
-<!-- ZiptieAI (a work-in-progress that I started 6 months ago) provides detailed instructions and conceptual guidance for building AI drones. I worked without assistance and with no prior experience with drones/AI. Therefore this wiki has been modified constantly, but now the organization and concepts are fairly stable.-->
+<!-- 
+
+- *24.0724 [(Blog) Working on Nvidia Jetson Nano examples (image classification, object detection, semantic segmentation)](Blog#240723-nano-ai--dusty-demos)*.
+
+ZiptieAI (a work-in-progress that I started 6 months ago) provides detailed instructions and conceptual guidance for building AI drones. I worked without assistance and with no prior experience with drones/AI. Therefore this wiki has been modified constantly, but now the organization and concepts are fairly stable.-->
 
 I started the [ZiptieAI wiki](https://github.com/terrytaylorbonn/auxdrone/wiki) (and [Gdrive**](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)) in early 2024 to organize the detailed instructions and conceptual guidance I was creating for building AI drones (I was updating/rewriting instructions I found in the internet). Since I had no prior experience with drones/AI and I worked without assistance, the wiki has been a very "dynamic" work-in-progress. However, recently the organization and concepts have finally stabilized. <!-- This wiki (WIP) describes in detail what I did (without assistance and no prior experience). -->
 
