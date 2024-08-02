@@ -13,6 +13,11 @@ so taht there is frame to frame tracking."
 
 **For details see [13.4-1_ai-nvidia_.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ) // search for "S3E6 (TERRY)"**
 
+The docx has vastly improved organization of content 
+-	took me over a week to organized the chaotic Nvidia content
+-	my version shows exactly what to do (Nvidia’s wiki and the youtube videos are hard to match often)
+-	I added proper numbered subchapter headings (in example below -0 ... -4)  
+
 
 ![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
 
