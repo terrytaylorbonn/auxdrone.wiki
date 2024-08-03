@@ -1,4 +1,4 @@
-24.0801
+24.0803
 
 TODO: 13.4-1_.docx @ end of S3E4 dusty: "@1700 this is tracking by detections. 
 IN a real app, need temporal based kalman filtering on the results, 
@@ -13,13 +13,15 @@ so taht there is frame to frame tracking."
 
 For details see **[Document 13.4-1 covers Nvidia tutorials (by Nvidia expert Dusty)](https://github.com/terrytaylorbonn/auxdrone/wiki/13.4-AI-CC-Jnano#document-134-1-covers-nvidia-tutorials-by-nvidia-expert-dusty)**.
 
+  ![image](https://github.com/user-attachments/assets/06af61b6-c1c8-40bb-aa39-067e005df535)
+
+
 My version is a much improved version of the git/youtube content from Nvidia 
 - Shows my reorganization of Nvidia content (took me well over a week of effort; I added numbered subchapter headings)
 - Shows my tests on my Nano (I verified all steps)  
 
   ![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
 
-  ![image](https://github.com/user-attachments/assets/06af61b6-c1c8-40bb-aa39-067e005df535)
 
 
 <br>
