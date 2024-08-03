@@ -1,6 +1,8 @@
 *Recommended recent links of interest:*
 
 
+
+- *24.0803 [(Blog) My version of Nvidia (Dusty) AI fundamentals course](Blog#240730-0803-my-version-of-nvidia-dusty-ai-fundamentals-course)*.
 - *24.0730 [(Blog) Nano object interference works on my home office Kyiv setup](Blog#240730-dusty-demos-s3e2--image-classification-inference-works-on-nano-in-kyiv)*.
 - *24.0703 [(Blog) SIH + object detection + mission interrupt working](Blog#240703-sih--object-detection--mission-interrupt-working--big-milestone)*.
 - *24.0626 Created a [Youtube playlist for ZiptieAI](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg).*<br>
