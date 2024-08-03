@@ -17,8 +17,8 @@ For details see **[Document 13.4-1 covers Nvidia tutorials (by Nvidia expert Dus
 
 
 This is a much easier to follow version of the git/youtube content from Nvidia 
-- Shows my reorganization of Nvidia content (took me well over a week of effort; I added numbered subchapter headings)
-- Shows my tests on my Nano (I verified all steps)  
+- Shows reorganization of Nvidia content (took me well over a week of effort; I added numbered subchapter headings).
+- Shows tests on my Nano (I verified all steps).
 
   ![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
 
