@@ -13,7 +13,7 @@ so taht there is frame to frame tracking."
 
 For details see **[Document 13.4-1 covers Nvidia tutorials (by Nvidia expert Dusty)](https://github.com/terrytaylorbonn/auxdrone/wiki/13.4-AI-CC-Jnano#document-134-1-covers-nvidia-tutorials-by-nvidia-expert-dusty)**.
 
-  ![image](https://github.com/user-attachments/assets/06af61b6-c1c8-40bb-aa39-067e005df535)
+   ![image](https://github.com/user-attachments/assets/06af61b6-c1c8-40bb-aa39-067e005df535)
 
 
 My version is a much improved version of the git/youtube content from Nvidia 
