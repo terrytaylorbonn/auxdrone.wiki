@@ -11,9 +11,9 @@ so taht there is frame to frame tracking."
 
 ## 24.0730-0802 My version of Nvidia (Dusty) AI fundamentals course 
 
-**For details see [13.4-1_ai-nvidia_.docx](https://drive.google.com/drive/folders/1zuxBFoaMbzy6Vi3vsCh46byHGPoyA5BQ)**.
+For details see **[13.4 AI Jetson Nano](https://github.com/terrytaylorbonn/auxdrone/wiki/13.4-AI-CC-Jnano) 24.0731**.
 
-This docx is a much improved version of the git/youtube content from Nvidia 
+My version is a much improved version of the git/youtube content from Nvidia 
 - Shows my reorganization of Nvidia content (took me well over a week of effort; I added numbered subchapter headings)
 - Shows my tests on my Nano (I verified all steps)  
 
