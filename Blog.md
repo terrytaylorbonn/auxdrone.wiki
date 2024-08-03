@@ -17,12 +17,9 @@ My version is a much improved version of the git/youtube content from Nvidia
 - Shows my reorganization of Nvidia content (took me well over a week of effort; I added numbered subchapter headings)
 - Shows my tests on my Nano (I verified all steps)  
 
-
-
-
-
-
   ![image](https://github.com/user-attachments/assets/73615d10-75c5-4a63-8c0e-975da2f9f9da)
+
+  ![image](https://github.com/user-attachments/assets/06af61b6-c1c8-40bb-aa39-067e005df535)
 
 
 <br>
