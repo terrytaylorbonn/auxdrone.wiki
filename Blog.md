@@ -9,7 +9,7 @@ so taht there is frame to frame tracking."
 <br>
 
 
-## 24.0730-0803 My version of Nvidia (Dusty) AI fundamentals course 
+## 24.0730-0803 Simplified version of Nvidia (Dusty) AI fundamentals course 
 
 For details see **[Document 13.4-1 covers Nvidia tutorials (by Nvidia expert Dusty)](https://github.com/terrytaylorbonn/auxdrone/wiki/13.4-AI-CC-Jnano#document-134-1-covers-nvidia-tutorials-by-nvidia-expert-dusty)**.
 
