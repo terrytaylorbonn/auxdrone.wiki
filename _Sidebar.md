@@ -97,7 +97,7 @@
 
 ---------------------
 
-**EPIC 4 – Autonomy (AI + API code)** 
+**EPIC 4 – Autonomy (AI + CC/FC_API code)** 
 
 **(11) [FC FW Mavlink API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
 
