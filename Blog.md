@@ -20,7 +20,7 @@ I really focus on the big picture (especially since I find the details challengi
 - EPIC 4 Making the copter autonomous. There are basically 3 things needed for this:
   - (13) CC **AI algorithms** (using various AI api's.. *advanced versions of what did in (7)*)  
   - (11) Using the FC Mavlink "server" API by sending commands from the CC/GCS using the **client side Mavlink APIs**. This controls the copter. *Advanced version of what did in (8)*.
-  - (13c) **NEW CC autonomy algorithms**. Like Kalman filter tracking (I know nothing about this stuff). How to fine-tune control the copter so that it smoothly performs the mission.
+  - (13c) **NEW CC autonomy algorithms**. Like Kalman filter tracking (I know nothing about this stuff). How to fine-tune control the copter so that it smoothly performs the mission. **Got to thinking about this 24.0805 when I saw Russian-language blogger discuss. See [15.1 AI Kamikadze](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze).**
 - EPIC 5 Platforms. Focuses on creating mission ready platforms. 
   - (14) **Firmware dev**. Maybe need to modify the FW for certain missions (not sure about this).
   - (15) **Mission platforms**. This the real final goal. Right now what interests me the most is the autonomous kamikadze mission.
