@@ -72,6 +72,10 @@
 
 **(8d) [AI PI AP](Part-8d-AI-PI-AP)**  
 
+**(9a) [SIH (frame+world sim)](Part-9-HITL)**
+- **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4) 24.0703 (WORKS!)**
+
+
 
 <!--
 
@@ -96,9 +100,6 @@
 ---------------------
 
 **EPIC 4 – Advanced AI** 
-
-**(9a) [SIH (frame+world sim)](Part-9-HITL)**
-- **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4) 24.0703 (WORKS!)**
 
 **(11) [FC FW Mavlink API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
 
