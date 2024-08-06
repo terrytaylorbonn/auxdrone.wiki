@@ -117,6 +117,7 @@
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
+- [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
 
 **(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
 
