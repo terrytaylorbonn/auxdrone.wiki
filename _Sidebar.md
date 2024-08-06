@@ -117,8 +117,6 @@
 
 **EPIC 5 – Advanced platforms**
   
-**(14) [Firmware dev (5)](Part-14-FW-dev)** 
-
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 - [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
 
@@ -127,6 +125,15 @@
 -------------------------
 
 **EPIC 6 – PITS (Pie in the sky)**
+
+**(14) [Firmware dev (5)](Part-14-FW-dev)** 
+
+**(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
+
+**(14b) [Matlab](Part-14b-Matlab)** (was E5/4(HITL))
+- [9.3 HITL Matlab](9.3-HITL-Matlab)
+- [14b.1 (SITL/ROS PX4) Matlab UAV toolbox](14b.1-Matlab-UAV-toolbox)
+- [14b.2 (SITL PX4) Matlab AI sim](14b.2-Matlab-AI) 
 
 **(9b) [HITL (frame+world sim)](Part-9-HITL)**
 - [9.1 HITL PX4](9.1-HITL-PX4)
@@ -141,12 +148,6 @@
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
  
-**(14b) [Matlab](Part-14b-Matlab)** (was E5/4(HITL))
-- [9.3 HITL Matlab](9.3-HITL-Matlab)
-- [14b.1 (SITL/ROS PX4) Matlab UAV toolbox](14b.1-Matlab-UAV-toolbox)
-- [14b.2 (SITL PX4) Matlab AI sim](14b.2-Matlab-AI) 
-
-**(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
 
 ------------------------
 
