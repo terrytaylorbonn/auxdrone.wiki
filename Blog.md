@@ -18,8 +18,8 @@ I really focus on the big picture (especially since I find the details challengi
   - (8) Use the AI to control the copter (very simple use of mavlink API, just land, etc)
   - (9a) Use SIH (SW in HW) to simulate. Basic sim (need this to do anything more advanced). 
 - EPIC 4 Making the copter autonomous. There are basically 3 things needed for this:
-  - (13) CC AI algorithms (using various AI api's.. advanced versions of what did in (7))  
-  - (11) Using the FC Mavlink "server" API by sending commands from the CC/GCS using the client side Mavlink APIs. This controls the copter.
+  - (13) CC AI algorithms (using various AI api's.. *advanced versions of what did in (7)*)  
+  - (11) Using the FC Mavlink "server" API by sending commands from the CC/GCS using the client side Mavlink APIs. This controls the copter. *Advanced version of what did in (8)*.
   - (13c) **NEW CC autonomy algorithms**. Like Kalman filter tracking (I know nothing about this stuff). How to fine-tune control the copter so that it smoothly performs the mission.
 
 
