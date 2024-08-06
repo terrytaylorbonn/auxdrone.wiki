@@ -24,8 +24,7 @@ I really focus on the big picture (especially since I find the details challengi
 - EPIC 5 Making the copter autonomous. There are basically 3 things needed for this:
 
 
-![image](https://github.com/user-attachments/assets/e15e3086-8958-4eed-bf8f-9fab811ee8c7)
-
+![image](https://github.com/user-attachments/assets/337a196f-73b8-4f41-86f8-494f9c59add5)
 
 
 
