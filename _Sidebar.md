@@ -67,10 +67,8 @@
   - [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
   - [8a.3 Field build/test](8a.3-Field-build-test)
 - (8b) [AI Nano AP](Part-8b-AI-Nano-AP)
-
-**(8c) [AI PI PX4](Part-8c-AI-PI-PX4)**  
-
-**(8d) [AI PI AP](Part-8d-AI-PI-AP)**  
+- (8c) [AI PI PX4](Part-8c-AI-PI-PX4)  
+- (8d) [AI PI AP](Part-8d-AI-PI-AP)
 
 **(9a) [SIH (frame+world sim)](Part-9-HITL)**
 - **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4) 24.0703 (WORKS!)**
