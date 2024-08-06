@@ -9,7 +9,7 @@ so taht there is frame to frame tracking."
 
 ## 24.0806 Great blog article.. talks about the future phase of the war. And using AI for long-term warfare.
 
-![image](https://github.com/user-attachments/assets/a0936da7-8596-4a9b-9118-08a5873f4b7f)
+![image](https://github.com/user-attachments/assets/371b360c-b822-42ab-8cbc-15920cac849c)
 
 FPV-Дроны с Машинным Зрением: Будущее Обороны
 
