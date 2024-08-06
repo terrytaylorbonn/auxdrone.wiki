@@ -111,11 +111,11 @@
 
 **(13c) [CC autonomy algorithms](Part-13c-CC-autonomy-algorithms)** 
 
-
-
 ----------------------
 
-**EPIC 5 – Advanced platforms**
+**EPIC 5 – Platforms**
+
+**(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 - [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
@@ -125,8 +125,6 @@
 -------------------------
 
 **EPIC 6 – PITS (Pie in the sky)**
-
-**(14) [Firmware dev (5)](Part-14-FW-dev)** 
 
 **(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
 
