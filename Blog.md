@@ -37,8 +37,7 @@ I really focus on the big picture (especially since I find the details challengi
   - (15) **Mission platforms**. This the real final goal. Right now what interests me the most is the autonomous kamikadze mission.
   - (16) **Special projects**. Such as stealth comms, etc.
 
-![image](https://github.com/user-attachments/assets/7fdd8f3f-5842-410a-86e4-920bb45b4855)
-
+![image](https://github.com/user-attachments/assets/a25a1ea9-eec1-44c1-83b3-728b39ba6749)
 
 
 <br>
