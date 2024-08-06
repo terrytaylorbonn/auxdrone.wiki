@@ -20,7 +20,7 @@ I really focus on the big picture (especially since I find the details challengi
 - EPIC 4 Making the copter autonomous. There are basically 3 things needed for this:
   - (13) CC AI algorithms (using various AI api's.. advanced versions of what did in (7))  
   - (11) Using the FC Mavlink "server" API by sending commands from the CC/GCS using the client side Mavlink APIs. This controls the copter.
-  - (13c) **NEW CC autonomy algoritms". Like Kalman filter tracking (I know nothing about this stuff). How to fine-tune control the copter so that it smoothly performs the mission.
+  - (13c) **NEW CC autonomy algoritms**. Like Kalman filter tracking (I know nothing about this stuff). How to fine-tune control the copter so that it smoothly performs the mission.
 
 
 ![image](https://github.com/user-attachments/assets/e15e3086-8958-4eed-bf8f-9fab811ee8c7)
