@@ -1,4 +1,4 @@
-24.0712 (0624, v01 24.0602) 
+24.0806 24.0712 (0624, v01 24.0602) 
 
 24.0624 "16.1_" and "16.2_" added to gdrive file names.
 
@@ -14,6 +14,16 @@ This part is for anything unusual (not AI related) to add to drone, such as "rad
 - MERGE  - [X.2 ESP32 Radar](X.2-ESP32-Radar) 
 - MERGE  - [X.3 OFlow, lidar, rangefinder](X.3-Optical-flow-lidar-range-finder) 
 -->
+
+-------------------
+
+
+# 16.0 Fiber optic drone
+
+https://www.forbes.com/sites/davidhambling/2024/08/02/german-jam-proof-fiber-optic-drone-testing-in-ukraine
+
+![image](https://github.com/user-attachments/assets/4beab4bd-b7f8-4bd5-a3ea-5a5bb80f563c)
+
 
 -------------------
 
