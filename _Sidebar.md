@@ -99,8 +99,6 @@
 
 **EPIC 4 – Autonomy (AI + FC_API + CC_algo)** 
 
-**(11) [FC FW Mavlink API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
-
 **(13) [CC AI (+ Mavlink) (2)](Part-13-AI-CC)** 
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
 - [13.2 AI PI5](13.2-AI-CC-PI5) 
@@ -108,6 +106,12 @@
 - [13.4 AI Jetson (13.4b Orin) Nano](13.4-AI-CC-Jnano) **24.0805**
 - [13.5 AI STM](13.5-AI-CC-STM) 24.0430
 - [13.6 AI study](13.6-AI-Study) 
+
+**(11) [FC_Mavlink_API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
+
+**(13c) [CC autonomy algorithms](Part-13c-CC-autonomy-algorithms)** 
+
+
 
 ----------------------
 
