@@ -20,9 +20,9 @@ https://www.youtube.com/watch?v=1KKlGFHGG0U
 <br>
 
 
-## 24.0806 Reorg epics 4-6 
+## 24.0806 Reorg epics 3-5
 
-I really focus on the big picture (especially since I find the details challenging :) ), so constantly thinking how to better organize things. I think the following org makes more sense for epics 4-6: 
+I really focus on the big picture (especially since I find the details challenging :) ), so constantly thinking how to better organize things. I think the following org makes more sense for epics 3-5: 
 
 - EPIC 3 adding AI to Pix drone (force drone to do something really simple based on recognized external object)
   - (7) First get **AI running on CC** that uses camera output
