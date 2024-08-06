@@ -1,8 +1,6 @@
 24.0806
 
-
-![image](https://github.com/user-attachments/assets/47f2dd96-82e7-4237-9c47-719df1ecebf6)
-
+![image](https://github.com/user-attachments/assets/40bc2c28-c8e2-43ad-965b-78ccc45ee821)
 
 https://www.mathworks.com/help/vision/ug/using-kalman-filter-for-object-tracking.html
 
