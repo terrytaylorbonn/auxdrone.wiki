@@ -3,7 +3,7 @@
 
 ##  my test (using https://github.com/danielgatis/rembg)
 
-![image](https://github.com/user-attachments/assets/2f3abcb7-5d48-4726-86fb-d7b9eac3fd14)
+![image](https://github.com/user-attachments/assets/c8b852f6-c16e-4efd-b226-17cec21f0275)
 
 ![image](https://github.com/user-attachments/assets/59024d6a-4eca-40a2-825c-6712c0e782cc)
 
