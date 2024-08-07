@@ -3,6 +3,9 @@
 
 ##  my test (using https://github.com/danielgatis/rembg)
 
+![image](https://github.com/user-attachments/assets/b2ceb18d-d6c2-479d-95ee-2e91cb899cf9)
+
+
 ![image](https://github.com/user-attachments/assets/c8b852f6-c16e-4efd-b226-17cec21f0275)
 
 ![image](https://github.com/user-attachments/assets/59024d6a-4eca-40a2-825c-6712c0e782cc)
