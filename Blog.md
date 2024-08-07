@@ -7,10 +7,13 @@ so taht there is frame to frame tracking."
 
 <br>
 
-## 24.0807 the race is on (ai drones)....
+## 24.0807 the race is on (ai autonomous attack drones)....
 
 
 https://www.youtube.com/watch?v=CfUT2fJa6O4
+
+![image](https://github.com/user-attachments/assets/008d3917-73a0-4c05-b95c-f8bd94ca9a68)
+
 
 <br>
 
