@@ -1,7 +1,14 @@
-24.0806
+24.0807
 
 
-###  xxxxxxxxxxxxx
+##  my test (using https://github.com/danielgatis/rembg)
+
+![image](https://github.com/user-attachments/assets/2f3abcb7-5d48-4726-86fb-d7b9eac3fd14)
+
+![image](https://github.com/user-attachments/assets/59024d6a-4eca-40a2-825c-6712c0e782cc)
+
+
+##  tutorial
 
 https://www.youtube.com/watch?v=xgtujvjKIGs
 
@@ -16,7 +23,7 @@ https://www.youtube.com/watch?v=xgtujvjKIGs
 
 -----------------
 
-### roadmap
+## roadmap
 
 Computer Vision Roadmap [UPDATED 2023] | How to become a computer vision engineer
 
