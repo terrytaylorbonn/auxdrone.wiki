@@ -7,6 +7,8 @@ but its aws based, not much good for drones.
 
 ##  my test (using https://github.com/danielgatis/rembg)
 
+i have a detailed doc for this... need to verify nothing sensitive in it before making public...
+
 ![image](https://github.com/user-attachments/assets/b2ceb18d-d6c2-479d-95ee-2e91cb899cf9)
 
 
