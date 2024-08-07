@@ -1,4 +1,4 @@
-24.0803
+24.0807
 
 TODO: 13.4-1_.docx @ end of S3E4 dusty: "@1700 this is tracking by detections. 
 IN a real app, need temporal based kalman filtering on the results, 
@@ -6,6 +6,14 @@ so taht there is frame to frame tracking."
 
 <br>
 
+## 24.0807 aws computer vision demo
+
+[Computer vision engineer](https://github.com/terrytaylorbonn/auxdrone/wiki/Computer-vision-engineer)
+
+![image](https://github.com/user-attachments/assets/aaae8f18-f5ce-4323-8c03-f08d15f1c593)
+
+
+<br>
 
 ## 24.0806 Great blog article.. talks about the future phase of the war. And using AI for long-term warfare.
 
