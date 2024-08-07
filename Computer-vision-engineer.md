@@ -1,5 +1,9 @@
 24.0807
 
+interesting site. good demo of how to setup own api reusing code, for cv apps. 
+
+but its aws based, not much good for drones. 
+
 
 ##  my test (using https://github.com/danielgatis/rembg)
 
