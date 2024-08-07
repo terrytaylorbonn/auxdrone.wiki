@@ -7,8 +7,9 @@ so taht there is frame to frame tracking."
 
 <br>
 
-## 24.0807 the race is on (ai autonomous attack drones)....
+## 24.0807 the ziptie'd ai drone race is on (ai autonomous attack drones)....
 
+from Russia with love...
 
 https://www.youtube.com/watch?v=CfUT2fJa6O4
 
