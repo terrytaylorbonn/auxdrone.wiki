@@ -148,12 +148,11 @@
 
 ------------------------
 
-**General education**
-- [Computer vision engineer (opencv)](Computer-vision-engineer)
+**(21) [General education](General-education)**
+- [CV/AWS/FastApi)](CV-AWS-FastApi)
+- [CVEngineer Roadmap)](Computer-vision-engineer)
 - [Git/Conf/Jira](Git-Conf-Jira)
 - [FastAPI, Swagger, etc](FastApi)
-
-------------------------
 
 **Notes**
 - [Upset about strike](Upset-about-strike)
