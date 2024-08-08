@@ -149,8 +149,16 @@
 
 ------------------------
 
+**General education**
 - [Computer vision engineer (opencv)](Computer-vision-engineer)
-- [Git/Conf/Jira, API](Git-Conf-Jira)
+- [Git/Conf/Jira](Git-Conf-Jira)
+- [FastAPI, Swagger, etc](FastApi)
+
+
+
+
+------------------------
+
 - [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
 - [Notes 24.0618](Notes2)
