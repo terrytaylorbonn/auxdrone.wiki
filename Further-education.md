@@ -9,3 +9,8 @@ Topics
 - 21.1 [CVEngineer Roadmap](Computer-vision-engineer). Nice roadmap with links to demos, tutorials.
 - 21.2 [Git/Conf/Jira](Git-Conf-Jira). My own docs/tutorials/demos.
 - 21.3 [FastAPI, Swagger, etc](FastApi). Will be mostly my own demos.
+- 21.4 Linux, Python, etc certifications 
+
+https://auth.netacad.com/auth/realms/skillsforall/protocol/saml
+
+![image](https://github.com/user-attachments/assets/54b7e3db-d741-427e-8d77-bd75ae3c90f7)
