@@ -154,7 +154,7 @@
 - [Git/Conf/Jira](Git-Conf-Jira)
 - [FastAPI, Swagger, etc](FastApi)
 
-**Notes**
+**(22) Notes**
 - [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
 - [Notes 24.0618](Notes2)
