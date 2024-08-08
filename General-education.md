@@ -1,6 +1,17 @@
 24.0808
 
-This part basically covers "general education", various topics not directly (at least for now) in the pipeline of epics 1-6. 
+This part basically covers "further education", various topics not directly in the "get to the goal ASAP" pipeline of epics 1-6. 
+
+Its my way of filling in some missing gaps in my knowledge for future job interviews. **There are quite a few topics that I need at least basic experience in so that I can say so during an interview.** Just being able to put together drones is not enough. :)
+
+This will be broader topics required for managing drone projects, etc. For example:
+- API creation/docs (fast api, swagger, postman, etc)
+- Project management (confluence/jira)
+- GIT
+- AWS, GCP
+
+21.1 CVEngineer roadmap is a good starting point. For now (24.0808 first version) just thinking this stuff over.
+
 
 For now GDrive is private (until I sanitize the docs).
 
