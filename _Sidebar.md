@@ -148,7 +148,7 @@
 
 ------------------------
 
-**(21) [Further education](General-education)**
+**(21) [Further education](Further-education)**
 - [21.0 CV/AWS/FastApi)](CV-AWS-FastApi)
 - [21.1 CVEngineer Roadmap)](Computer-vision-engineer)
 - [21.2 Git/Conf/Jira](Git-Conf-Jira)
