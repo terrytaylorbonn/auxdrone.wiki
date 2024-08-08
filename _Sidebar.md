@@ -149,10 +149,10 @@
 ------------------------
 
 **(21) [Further education](General-education)**
-- 21.0 [CV/AWS/FastApi)](CV-AWS-FastApi)
-- 21.1 [CVEngineer Roadmap)](Computer-vision-engineer)
-- 21.2 [Git/Conf/Jira](Git-Conf-Jira)
-- 21.3 [FastAPI, Swagger, etc](FastApi)
+- [21.0 CV/AWS/FastApi)](CV-AWS-FastApi)
+- [21.1 CVEngineer Roadmap)](Computer-vision-engineer)
+- [21.2 Git/Conf/Jira](Git-Conf-Jira)
+- [21.3 FastAPI, Swagger, etc](FastApi)
 
 **(22) Notes**
 - [Upset about strike](Upset-about-strike)
