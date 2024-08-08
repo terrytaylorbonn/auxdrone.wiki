@@ -1,5 +1,8 @@
 24.0808 (24.0808 first version) 
 
+![image](https://github.com/user-attachments/assets/c1c89fc9-dded-4a28-8b81-8f22c7d7a317)
+
+
 This part basically covers "further education", various topics not directly in the "get to the goal ASAP" pipeline of epics 1-6. This will be broader topics required for managing drone projects, etc. **For now GDrive is private (until I sanitize the docs).**
 
 Its my way of filling in some missing gaps in my knowledge for future job interviews. **There are quite a few topics that I need at least basic experience in so that I can say so during an interview.** Just being able to put together drones is not enough. :)
