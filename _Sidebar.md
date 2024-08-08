@@ -149,7 +149,7 @@
 
 ------------------------
 
-- [Computer vision engineer](Computer-vision-engineer)
+- [Computer vision engineer (opencv)](Computer-vision-engineer)
 - [Git/Conf/Jira, API](Git-Conf-Jira)
 - [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
