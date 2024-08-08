@@ -153,6 +153,7 @@
 - [21.1 CVEngineer Roadmap)](Computer-vision-engineer)
 - [21.2 Git/Conf/Jira](Git-Conf-Jira)
 - [21.3 FastAPI, Swagger, etc](FastApi)
+- [21.4 Certs (linux, python)](Certifications)
 
 **(22) Notes**
 - [Upset about strike](Upset-about-strike)
