@@ -6,7 +6,7 @@ Its my way of filling in some missing gaps in my knowledge for future job interv
 
 Topics 
 - 21.1 [CVEngineer Roadmap](Computer-vision-engineer). Nice roadmap with links to demos, tutorials. Great demo from cv engineer site. What I especially like is his focus on **"you need to be able to say 'yes I know how to do that' during an interview, or else they will get someone else"**.
-- 21.0 [CV/AWS/FastApi ("end to end pipeline")](CV-AWS-FastApi).  
+- 21.0 [CV/AWS/FastApi ("end to end pipeline")](CV-AWS-FastApi). Works, except that cant store back to bucket. 
 - 21.2 [Git/Conf/Jira](Git-Conf-Jira). My own docs/tutorials/demos.
 - 21.3 [FastAPI, Swagger, etc](FastApi). Will be mostly my own demos.
 - 21.4 Linux, Python, etc certifications 
