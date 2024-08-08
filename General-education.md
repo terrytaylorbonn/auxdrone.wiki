@@ -4,9 +4,7 @@ This part basically covers "general education", various topics not directly (at 
 
 For now GDrive is private (until I sanitize the docs).
 
-- [CV/AWS/FastApi](CV-AWS-FastApi). Great demo from cv engineer site.
-- [CVEngineer Roadmap](Computer-vision-engineer)
-. Nice roadmap with links to demos, tutorials.
-- [Git/Conf/Jira](Git-Conf-Jira)
-. My own docs/tutorials/demos.
-- [FastAPI, Swagger, etc](FastApi). Will be mostly my own demos.
+- 21.0 [CV/AWS/FastApi](CV-AWS-FastApi). Great demo from cv engineer site.
+- 21.1 [CVEngineer Roadmap](Computer-vision-engineer). Nice roadmap with links to demos, tutorials.
+- 21.2 [Git/Conf/Jira](Git-Conf-Jira). My own docs/tutorials/demos.
+- 21.3 [FastAPI, Swagger, etc](FastApi). Will be mostly my own demos.
