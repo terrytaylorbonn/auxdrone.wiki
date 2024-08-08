@@ -3,8 +3,8 @@
 This part basically covers "general education", various topics not directly (at least for now) in the pipeline of epics 1-6. 
 
 
-- [CV/AWS/FastApi)](CV-AWS-FastApi). Great demo from cv engineer site.
-- [CVEngineer Roadmap)](Computer-vision-engineer)
+- [CV/AWS/FastApi](CV-AWS-FastApi). Great demo from cv engineer site.
+- [CVEngineer Roadmap](Computer-vision-engineer)
 . Nice roadmap with links to demos, tutorials.
 - [Git/Conf/Jira](Git-Conf-Jira)
 . My own docs/tutorials/demos.
