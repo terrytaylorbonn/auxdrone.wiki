@@ -1,4 +1,4 @@
-24.0808
+24.0808 (24.0808 first version) 
 
 This part basically covers "further education", various topics not directly in the "get to the goal ASAP" pipeline of epics 1-6. 
 
@@ -10,7 +10,7 @@ This will be broader topics required for managing drone projects, etc. For examp
 - GIT
 - AWS, GCP
 
-21.1 CVEngineer roadmap is a good starting point. For now (24.0808 first version) just thinking this stuff over.
+21.1 CVEngineer roadmap is a good starting point. For now just thinking this stuff over.
 
 
 For now GDrive is private (until I sanitize the docs).
