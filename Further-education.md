@@ -17,7 +17,7 @@ This will be broader topics required for managing drone projects, etc. For examp
 21.1 CVEngineer roadmap is a good starting point. For now just thinking this stuff over.
 
 
-- 21.0 [CV/AWS/FastApi](CV-AWS-FastApi). Great demo from cv engineer site.
+- 21.0 [CV/AWS/FastApi](CV-AWS-FastApi). Great demo from cv engineer site. What I especially like is his focus on **"you need to be able to say 'yes I know how to do that' during an interview, or else they will get someone else"**. 
 - 21.1 [CVEngineer Roadmap](Computer-vision-engineer). Nice roadmap with links to demos, tutorials.
 - 21.2 [Git/Conf/Jira](Git-Conf-Jira). My own docs/tutorials/demos.
 - 21.3 [FastAPI, Swagger, etc](FastApi). Will be mostly my own demos.
