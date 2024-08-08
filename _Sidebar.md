@@ -149,8 +149,8 @@
 ------------------------
 
 **(21) [Further education](Further-education)**
-- [21.0 CV/AWS/FastApi)](CV-AWS-FastApi)
-- [21.1 CVEngineer Roadmap)](Computer-vision-engineer)
+- [21.0 CV/AWS/FastApi](CV-AWS-FastApi)
+- [21.1 CVEngineer Roadmap](Computer-vision-engineer)
 - [21.2 Git/Conf/Jira](Git-Conf-Jira)
 - [21.3 FastAPI, Swagger, etc](FastApi)
 - [21.4 Certs (linux, python)](Certifications)
