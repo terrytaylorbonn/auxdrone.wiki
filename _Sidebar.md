@@ -145,7 +145,6 @@
 - [10.5 SITL AP Drone swarm](10.5-SITL-Swarm)
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
- 
 
 ------------------------
 
@@ -154,11 +153,9 @@
 - [Git/Conf/Jira](Git-Conf-Jira)
 - [FastAPI, Swagger, etc](FastApi)
 
-
-
-
 ------------------------
 
+**Notes**
 - [Upset about strike](Upset-about-strike)
 - [VIO](VIO)
 - [Notes 24.0618](Notes2)
