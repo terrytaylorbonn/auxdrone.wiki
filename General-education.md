@@ -4,6 +4,10 @@ This part basically covers "further education", various topics not directly in t
 
 Its my way of filling in some missing gaps in my knowledge for future job interviews. **There are quite a few topics that I need at least basic experience in so that I can say so during an interview.** Just being able to put together drones is not enough. :)
 
+
+**For now GDrive is private (until I sanitize the docs).**
+
+
 This will be broader topics required for managing drone projects, etc. For example:
 - API creation/docs (fast api, swagger, postman, etc)
 - Project management (confluence/jira)
@@ -12,8 +16,6 @@ This will be broader topics required for managing drone projects, etc. For examp
 
 21.1 CVEngineer roadmap is a good starting point. For now just thinking this stuff over.
 
-
-For now GDrive is private (until I sanitize the docs).
 
 - 21.0 [CV/AWS/FastApi](CV-AWS-FastApi). Great demo from cv engineer site.
 - 21.1 [CVEngineer Roadmap](Computer-vision-engineer). Nice roadmap with links to demos, tutorials.
