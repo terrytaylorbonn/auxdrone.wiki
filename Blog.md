@@ -12,6 +12,8 @@ TODO:
 
 I've been studying (doing hands-on demos) various python (including AI) topics, and will continue for the next few weeks/months. Taking a course this fall at a local uni. Preparing.. need certifcation. I will post my own strategy to cover the topics of interest for an AI drone builder at some point in the future. Right now not posting my working docs because they have personal account notes, etc. Still in Kiev for next month.
 
+Also will try to figure out the basic of creating CC programs for drone autonomous target homing ([CC autonomy algorithms (Kalman track)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-13c-CC-autonomy-algorithms)).
+
 ![image](https://github.com/user-attachments/assets/d02764c3-37c8-4b57-9ee1-bd80369eaecb)
 
 
