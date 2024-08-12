@@ -3,6 +3,8 @@
 TODO: 
 - 13.4-1_.docx @ end of S3E4 dusty: "@1700 this is tracking by detections. IN a real app, need temporal based kalman filtering on the results, so taht there is frame to frame tracking."
 - update wiki overview
+- [best sbc's](https://www.youtube.com/watch?v=Cbr28iZDPFA)
+
 
 <br>
 
