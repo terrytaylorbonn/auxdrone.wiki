@@ -10,7 +10,7 @@ TODO:
 
 ## 24.0812 Studying Python
 
-I've been studying (doing hands-on demos) various python (including AI) topics, and will continue for the next few weeks/months. Taking a course this fall at a local uni. Preparing.. need certifcation. I will post my own strategy to cover the topics of interest for an AI drone builder at some point in the future. Right now not posting my working docs because they have personal account notes, etc. Still in Kiev for next month.
+I've been studying (doing hands-on demos) various python (including AI) topics, and will continue for the next few weeks/months. Taking a course this fall at a local uni. Preparing.. need certifcation. I will post my own strategy to cover the topics of interest for an AI drone builder at some point in the future. Right now not posting my working docs because they have personal account notes, etc. Still in Kyiv for next month.
 
 Also will try to figure out the basic of creating CC programs for drone autonomous target homing (part 13c [CC autonomy algorithms (Kalman track)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-13c-CC-autonomy-algorithms)).
 
