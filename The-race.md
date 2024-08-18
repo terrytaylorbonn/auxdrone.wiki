@@ -29,6 +29,7 @@ AI search (as implemented in online discussion forums, Stackoverflow, Youtube vi
 
 ![image](https://github.com/user-attachments/assets/4ac243ca-04b1-46d3-a31e-0b6e38b8480c)
 
+<!-- =======================================================================================
 
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms by focusing on:
@@ -42,7 +43,6 @@ The ZiptieAI approach to drone dev seeks to embrace the benefits of the new dron
 
 
 
-<!-- =======================================================================================
 
 The ZiptieAI approach to drone dev seeks to embrace the benefits of the new drone dev paradigms by focusing on:
 - **Building reference implementations** (epics 1-4) *without personal assistance* that strike the right balance between the 
