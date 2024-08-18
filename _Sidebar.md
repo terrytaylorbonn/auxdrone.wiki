@@ -119,8 +119,6 @@
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
 **(21) [CV](21-CV)**
-- [21.0 CV](CV-AWS-FastApi)
-- [21.1 CVEngineer Roadmap](Computer-vision-engineer)
 
 **(22) [AI](22-AI)**
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
