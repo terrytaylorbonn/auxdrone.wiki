@@ -1,6 +1,6 @@
 24.0712 (WIP)
 
-<!-- ### ... or "The SpaceX school of project management" -->
+I subscribe to the "The SpaceX school of project management" (not Boeing). You should be in a race to win.
 
 ## Dont waste your time
 
