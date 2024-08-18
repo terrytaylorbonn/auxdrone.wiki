@@ -9,3 +9,55 @@ Using kalman, etc for control. Lots of stuff I dont know anything about right no
 My working files. Some have confidential info.. will maybe published "sanitized" versions later.
 
 ![image](https://github.com/user-attachments/assets/3ed03446-3f4c-4f67-a837-2cb3cc4d9e00)
+
+
+------------------------------
+
+## Kalman
+
+[Play all](https://www.youtube.com/watch?v=X42HqGthOqs&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&pp=iAQB)
+Understanding & Code a Kalman Filter: Python and C++
+[CppMonk](https://www.youtube.com/@cppmonk3731)
+8 videos 59,910 views Last updated on Aug 23, 2020
+https://www.youtube.com/playlist?list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA
+
+![image](https://github.com/user-attachments/assets/0182e2a6-58a3-40af-8933-aca3198e2a20)
+
+
+Visually Explained: Kalman Filters
+[Visually Explained](https://www.youtube.com/@VisuallyExplained)
+https://www.youtube.com/watch?v=IFeCIbljreY
+
+![image](https://github.com/user-attachments/assets/f5822833-bfb9-40e1-b69a-b1038681b6c3)
+
+Kalman Filter for Beginners
+[Augmented AI](https://www.youtube.com/@Augmented_AI)
+https://www.youtube.com/watch?v=bm3cwEP2nUo
+
+![image](https://github.com/user-attachments/assets/ef444d88-244b-4cce-97cf-a7bbf6f9b227)
+
+Kalman Filter for Beginners, Part 1 - Recursive Filters & MATLAB Examples
+[Dr. Shane Ross](https://www.youtube.com/@ProfessorRoss)
+https://www.youtube.com/watch?v=HCd-leV8OkU
+
+![image](https://github.com/user-attachments/assets/fab46118-00f9-41bd-9d2c-7ff6d970b6a0)
+
+Using Kalman Filter to Predict Motion
+[VisualComputer](https://www.youtube.com/@visualcomputer5434)
+https://www.youtube.com/watch?v=VJ-gB9izieU
+
+![image](https://github.com/user-attachments/assets/f11e1e79-0f6d-4f6e-b311-8b8daf5f50cd) 
+![image](https://github.com/user-attachments/assets/0f175d8c-feaf-40af-8d93-361b8337cbd9)
+
+State Estimation and Localization for Self-Driving Cars
+This course is part of [Self-Driving Cars Specialization](https://www.coursera.org/specializations/self-driving-cars)
+
+https://www.coursera.org/learn/state-estimation-localization-self-driving-cars
+![image](https://github.com/user-attachments/assets/12de79df-748d-41a7-abb3-f1ed842e2854)
+
+Designing Kalman Filters
+https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-Designing-Kalman-Filters.ipynb
+
+![image](https://github.com/user-attachments/assets/8b397782-93e7-4c10-a757-314b1bf6e3b5)
+
+
