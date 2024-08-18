@@ -9,4 +9,4 @@ I wasted a lot of time when I started this project (maybe not wasted... I did le
 - The simulation is interesting, but its too complex, and provides little help for flying drones.
 - ROS may be good for robots, but its too complex for most drone builders (drone != robot).
 
-![image](https://github.com/user-attachments/assets/403657a9-1bae-4524-8960-5b2c1b3cdf5e)
+![image](https://github.com/user-attachments/assets/0dfd1425-a033-442a-8c93-79c96ebfc6cb)
