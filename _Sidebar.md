@@ -114,7 +114,7 @@
 
 **EPIC 5 – Advanced Autonomy**
 
-**(20) [Python](20-Python)**
+**(20) [Python (+Kalman)](20-Python)**
 
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
