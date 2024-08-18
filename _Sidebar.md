@@ -111,7 +111,7 @@
 
 ---------------------
 
-EPIC 5 – Advanced Autonomy
+**EPIC 5 – Advanced Autonomy**
 
 Python
 
@@ -128,11 +128,9 @@ CV
 - [21.0 CV](CV-AWS-FastApi)
 - [21.1 CVEngineer Roadmap](Computer-vision-engineer)
 
-
 ----------------------
 
-**EPIC 5 – Platforms**
-
+**EPIC 6 – Mission platforms / special projects**
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 - [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
@@ -141,7 +139,7 @@ CV
 
 -------------------------
 
-**EPIC 6 – PITS (Pie in the sky)**
+**EPIC 7 – PITS (Pie in the sky)**
 
 **(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
 
