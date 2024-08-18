@@ -4,7 +4,7 @@
 
 **[Home](Home)** 
 <!-- [Dont waste your time](Dont-waste-your-time) 24.0818 -->
-- [The race](The-race) 24.0712
+- [The race](The-race) 24.0818
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
 - [Wiki organization (6 epics)](Wiki-organization)
