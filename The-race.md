@@ -2,6 +2,21 @@
 
 <!-- ### ... or "The SpaceX school of project management" -->
 
+## Dont waste your time
+
+The ZiptieAI drone project focuses on what you need for the mission (building autonomous AI drones).
+
+I was working on a project in early 2024 where they wanted a fiber optic drone. No radio signals sent... everything over fiber. Interesing project. I dont know if that project ever became useful on the Ukrainian battlefield, but later ran into a westerner working with Ukrainian drone builders. Someone with experience with the customer. His assessment: Fiber is a total waste of time.
+
+I wasted a lot of time when I started this project (maybe not wasted... I did learn something). The screenshot below shows some of the topics that (mainly ROS and simulation) that I thought were important (because thats what I read). I now see them as a waste of time (at least if you have the same goals as I did). At least when you are starting out.
+
+The simulation is interesting, but its too complex, and provides little help for flying drones.
+ROS may be good for robots, but its too complex for most drone builders (drone != robot).
+
+![image](https://github.com/user-attachments/assets/b24bc312-0be9-43b1-ab93-268f079f79cd)
+
+## Dont let the experts slow you down
+
 About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot) (the new AI SW dev assistant). To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of tools included compilers, high-level languages, development environments, "intelligent" auto-completion assistants, etc). But for the team Copilot was primarily a threat to their livelihoods, not unlike what high tech textile machinery was 200 years ago to the [Luddites](https://en.wikipedia.org/wiki/Luddite).
 
 ![image](https://github.com/user-attachments/assets/df537d95-12bb-42a4-bec4-020a5a2915ec)
