@@ -114,19 +114,18 @@
 **EPIC 5 – Advanced Autonomy**
 
 Python
-
-Kalman
+- Kalman
 
 (14) [Firmware dev (5)](Part-14-FW-dev) 
   
+CV
+- [21.0 CV](CV-AWS-FastApi)
+- [21.1 CVEngineer Roadmap](Computer-vision-engineer)
+
 AI
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
 - [13.5 AI STM](13.5-AI-CC-STM) 24.0430
 - [13.6 AI study](13.6-AI-Study) 
-
-CV
-- [21.0 CV](CV-AWS-FastApi)
-- [21.1 CVEngineer Roadmap](Computer-vision-engineer)
 
 ----------------------
 
