@@ -97,26 +97,41 @@
 
 ---------------------
 
-**EPIC 4 – Autonomy (AI + FC_API + CC_algo)** 
+**EPIC 4 – Basic Autonomy <!-- (AI + FC_API + CC_algo)** -->
 
 **(13) [CC AI (+ Mavlink) (2)](Part-13-AI-CC)** 
-- [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
 - [13.2 AI PI5](13.2-AI-CC-PI5) 
 - [13.3 AI PI4](13.3-AI-CC-PI4) 
 - [13.4 AI Jetson (13.4b Orin) Nano](13.4-AI-CC-Jnano) **24.0805**
-- [13.5 AI STM](13.5-AI-CC-STM) 24.0430
-- [13.6 AI study](13.6-AI-Study) 
 
 **(11) [FC_Mavlink_API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
 
 **(13c) [CC autonomy algorithms (Kalman track)](Part-13c-CC-autonomy-algorithms)** 
 
+
+---------------------
+
+EPIC 5 – Advanced Autonomy
+
+Python
+
+(14) [Firmware dev (5)](Part-14-FW-dev) 
+  
+AI
+- [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
+- [13.5 AI STM](13.5-AI-CC-STM) 24.0430
+- [13.6 AI study](13.6-AI-Study) 
+
+CV
+- [21.0 CV/AWS/FastApi](CV-AWS-FastApi)
+- [21.1 CVEngineer Roadmap](Computer-vision-engineer)
+
+
 ----------------------
 
 **EPIC 5 – Platforms**
 
-**(14) [Firmware dev (5)](Part-14-FW-dev)** 
-  
+
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 - [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
 
@@ -145,6 +160,7 @@
 - [10.5 SITL AP Drone swarm](10.5-SITL-Swarm)
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
+
 
 
 <!--
