@@ -146,6 +146,9 @@
 - [10.6 SITL AP Flight planners](10.6-SITL-Flight-planners)
 - [10.7 SITL PX4 Core (SITL, Gaz, ROS)](10.7-SITL-PX4-core) 
 
+
+<!--
+
 ------------------------
 
 **(21) [Further education](Further-education)**
@@ -161,4 +164,4 @@
 - [Notes 24.0618](Notes2)
 - [Incoming](Part-7-Incoming)
 
-<!-- - [SPH Riga 24.0918-19](SPH) -->
+ - [SPH Riga 24.0918-19](SPH) -->
