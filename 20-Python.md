@@ -7,7 +7,7 @@ Kalman is (I think) the core python algos that I need to understand to create th
 - 1.32_kalman_rlabbe_.docx is a brilliant interactive jupyter book on kalman algorithms.
 - 1.33_kalman_motion_prediction_VC_.doc is a video of example code test (not tried this yet). 
 
-![image](https://github.com/user-attachments/assets/95adcb0d-4611-4432-8f6e-c19015cb8b6c)
+![image](https://github.com/user-attachments/assets/676a3d42-7951-436a-afe6-9d982e84ce49)
 
 ![image](https://github.com/user-attachments/assets/fec91ea6-c7db-4816-876a-2602c54331a7)
 
