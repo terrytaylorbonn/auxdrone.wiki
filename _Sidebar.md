@@ -118,9 +118,8 @@
 
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
-**(21) [CV](21-CV)** (COMBINE w/22)
-
 **(22) [AI](22-AI)**
+- (21) [CV](21-CV)
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
 - [13.5 AI STM](13.5-AI-CC-STM) 24.0430
 - [13.6 AI study](13.6-AI-Study) 
