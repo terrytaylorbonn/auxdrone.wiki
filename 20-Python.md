@@ -2,6 +2,11 @@
 
 ## for now just a few docs in [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)... 
 
+Kalman is (I think) the core python algos that I need to understand to create the final missing autonomous AI drone puzzle piece: The algo that will compute a smooth flight trajectory to a moving target (like a good pilot now does).
+
+- 1.32_kalman_rlabbe_.docx is a brilliant interactive jupyter book on kalman algorithms.
+- 1.33_kalman_motion_prediction_VC_.doc is a video of example code test (not tried this yet). 
+
 ![image](https://github.com/user-attachments/assets/95adcb0d-4611-4432-8f6e-c19015cb8b6c)
 
 ![image](https://github.com/user-attachments/assets/f4fd0667-e278-429d-a518-d6746fa6a9d1)
