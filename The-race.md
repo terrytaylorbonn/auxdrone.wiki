@@ -2,6 +2,8 @@
 
 The ZiptieAI drone project focuses on what you need for the mission (building autonomous AI drones). And ZiptieAI subscribes to the "The SpaceX school of project management" (not Boeing). You should be in a race to win.
 
+To win a race, dont waste your time, dont get bogged down.
+
 ## Dont waste your time
 
 
