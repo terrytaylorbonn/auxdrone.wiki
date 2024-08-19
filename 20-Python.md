@@ -11,6 +11,9 @@ Kalman is (I think; I've not talked with any Kalman guru about this) the core py
 
 ![image](https://github.com/user-attachments/assets/fec91ea6-c7db-4816-876a-2602c54331a7)
 
+![image](https://github.com/user-attachments/assets/b86f5407-34fc-483b-9572-81fb2c39713c)
+
+
 ## other docs (in private dir for now (have passwords, tokens maybe)
 
 My working files. Some have confidential info.. will maybe published "sanitized" versions later.
