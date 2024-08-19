@@ -1,4 +1,10 @@
-24.0818
+24.0819
+
+![image](https://github.com/user-attachments/assets/95adcb0d-4611-4432-8f6e-c19015cb8b6c)
+
+![image](https://github.com/user-attachments/assets/f4fd0667-e278-429d-a518-d6746fa6a9d1)
+
+
 
 deeper python learning.
 
