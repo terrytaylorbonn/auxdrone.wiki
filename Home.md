@@ -2,7 +2,7 @@
 
 
 
-- *24.0818 Epic 5 "Advanced autonomy" added. In (20) [Python (+Kalman)](20-Python) for now there are only 2 core documents about Kalman (the others are in a private dir). Kalman is (I think) the core python algo that I need to understand to create the final missing autonomous AI drone puzzle piece: The algo that will compute a smooth flight trajectory to a moving target (like a good pilot now does).*
+- *24.0818 Epic 5 "Advanced autonomy" added. In (20) [Python (+Kalman)](20-Python) for now there are only 2 core documents about Kalman (the others are in a private dir). Kalman is (I think) the core python algo that I need to understand to create the final missing autonomous AI drone puzzle piece: The algo that will compute a smooth flight trajectory to a moving target (and thus can do what a good drone pilot can do).*
 - *24.0803 [(Blog) Simplified/verified version of Nvidia (Dusty) AI fundamentals course](Blog#240730-0803-simplified-version-of-nvidia-dusty-ai-fundamentals-course)*.
 - *24.0730 [(Blog) Nano object interference works on my home office Kyiv setup](Blog#240730-dusty-demos-s3e2--image-classification-inference-works-on-nano-in-kyiv)*.
 - *24.0703 [(Blog) SIH + object detection + mission interrupt working](Blog#240703-sih--object-detection--mission-interrupt-working--big-milestone)*.
