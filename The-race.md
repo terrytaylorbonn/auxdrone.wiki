@@ -1,4 +1,4 @@
-24.0818 (0712) (WIP)
+24.0819 (0712) (WIP)
 
 The ZiptieAI drone project focuses on what you need for the mission (building autonomous AI drones). And ZiptieAI subscribes to the "The SpaceX school of project management" (not Boeing). You should be in a race to win.
 
@@ -11,9 +11,7 @@ I was working on a project in early 2024 where they wanted a fiber optic drone. 
 
 Interesing project. I dont know if that project ever became useful on the Ukrainian battlefield, but later ran into a westerner working with Ukrainian drone builders. Someone with experience with the customer. His assessment: **Fiber is a total waste of time**.
 
-I wasted a lot of time when I started this project (maybe not wasted... I did learn something). The screenshot below shows some of the topics that (mainly ROS and simulation) that I thought were important (because thats what I read). I now see them as a waste of time (at least if you have the same goals as I did). At least when you are starting out.
-
-The simulation is interesting, but its too complex, and provides little help for flying drones.
+I wasted a lot of time when I started this project (maybe not wasted... I did learn something). The screenshot below shows some of the topics that (mainly ROS and simulation) that I thought were important (because thats what I read). I now see them as a waste of time (at least if you have the same goals as I did). At least when you are starting out. The simulation is interesting, but its too complex, and provides little help for flying drones.
 ROS may be good for robots, but its too complex for most drone builders (drone != robot).
 
 ![image](https://github.com/user-attachments/assets/b24bc312-0be9-43b1-ab93-268f079f79cd)
