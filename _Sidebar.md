@@ -118,7 +118,7 @@
 
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
-**(21) [CV](21-CV)**
+**(21) [CV](21-CV)** (COMBINE w/22)
 
 **(22) [AI](22-AI)**
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
