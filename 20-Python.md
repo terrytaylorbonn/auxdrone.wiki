@@ -1,6 +1,6 @@
 24.0819
 
-## for now just a few docs in [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)... 
+## main docs in [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)... 
 
 Kalman is (I think) the core python algos that I need to understand to create the final missing autonomous AI drone puzzle piece: The algo that will compute a smooth flight trajectory to a moving target (like a good pilot now does).
 
@@ -11,7 +11,7 @@ Kalman is (I think) the core python algos that I need to understand to create th
 
 ![image](https://github.com/user-attachments/assets/fec91ea6-c7db-4816-876a-2602c54331a7)
 
-## others are in private dir for now...
+## other docs (in private dir for now (have passwords, tokens maybe)
 
 My working files. Some have confidential info.. will maybe published "sanitized" versions later.
 
