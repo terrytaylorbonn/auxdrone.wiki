@@ -1,6 +1,6 @@
 24.0819
 
-## for now just a few docs... 
+## for now just a few docs in [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)... 
 
 ![image](https://github.com/user-attachments/assets/95adcb0d-4611-4432-8f6e-c19015cb8b6c)
 
