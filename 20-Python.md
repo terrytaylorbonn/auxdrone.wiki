@@ -8,6 +8,8 @@
 
 ## others are in private dir for now...
 
+My working files. Some have confidential info.. will maybe published "sanitized" versions later.
+
 ![image](https://github.com/user-attachments/assets/4034c8c9-1f1d-4079-b547-0c8d517aeb20)
 
 
@@ -18,9 +20,7 @@ goal is the core python code to guide the copter in response to AI input.
 
 Using kalman, etc for control. Lots of stuff I dont know anything about right now.
 
-My working files. Some have confidential info.. will maybe published "sanitized" versions later.
 
-![image](https://github.com/user-attachments/assets/3ed03446-3f4c-4f67-a837-2cb3cc4d9e00)
 
 
 ------------------------------
