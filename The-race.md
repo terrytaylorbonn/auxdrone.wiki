@@ -25,9 +25,14 @@ ROS may be good for robots, but its too complex for most drone builders (drone !
 
 ## Dont let the experts slow you down
 
-About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot) (the new AI SW dev assistant). To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of tools included compilers, high-level languages, development environments, "intelligent" auto-completion assistants, etc). But for the team Copilot was primarily a threat to their livelihoods, not unlike what high tech textile machinery was 200 years ago to the [Luddites](https://en.wikipedia.org/wiki/Luddite).
+About a year ago the software dev team for the project I was working on had a meeting about [Git Copilot](https://github.com/features/copilot) (the new AI SW dev assistant). To me Copilot was merely the latest in a long line of SW dev tools developed over many decades (the previous generations of tools included compilers, high-level languages, development environments, "intelligent" auto-completion assistants, etc). 
 
 ![image](https://github.com/user-attachments/assets/df537d95-12bb-42a4-bec4-020a5a2915ec)
+
+But for the team Copilot was primarily a threat to their livelihoods, not unlike what high tech textile machinery was 200 years ago to the [Luddites](https://en.wikipedia.org/wiki/Luddite).
+
+![image](https://github.com/user-attachments/assets/3e4aec65-3e2e-48e6-8009-6e60446586ac)
+
 
 It was probably the same a generation ago when the first AI web search algorithms appeared. These algorithms were a threat to the livehoods of the experts in many businesses and professions. For example, bookstore chains were not happy when [Amazon.com](https://en.wikipedia.org/wiki/History_of_Amazon) started making books vastly more accessible to mankind (with online search and purchasing). Librarians were also undoubtedly not happy when intelligent online search algorithms made their expertise in library card catalogs useless (or when Amazon became the new libary of convenience for the vast majority of the population).
 
