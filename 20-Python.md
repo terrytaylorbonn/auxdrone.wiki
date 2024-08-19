@@ -1,12 +1,18 @@
 24.0819
 
+## for now just a few docs... 
+
 ![image](https://github.com/user-attachments/assets/95adcb0d-4611-4432-8f6e-c19015cb8b6c)
 
 ![image](https://github.com/user-attachments/assets/f4fd0667-e278-429d-a518-d6746fa6a9d1)
 
+## others are in private dir for now...
+
+![image](https://github.com/user-attachments/assets/4034c8c9-1f1d-4079-b547-0c8d517aeb20)
 
 
-deeper python learning.
+
+## deeper python learning.
 
 goal is the core python code to guide the copter in response to AI input.
 
