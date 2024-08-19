@@ -1,6 +1,6 @@
 24.0819
 
-## main docs in [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)... 
+## main kalman docs in [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)... 
 
 Kalman is (I think; I've not talked with any Kalman guru about this) the core python algos that I need to understand to create the final missing autonomous AI drone puzzle piece: The algo that will compute a smooth flight trajectory to a moving target (like a good pilot now does). *I think both the Ukrainians/Russians are working on this now.. this is probably the better way (eventually) to do things than using a fiber optic cable and live pilot).*
 
