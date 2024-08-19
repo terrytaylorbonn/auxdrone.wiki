@@ -2,7 +2,7 @@
 
 
 
-- *24.0818 Epic 5 "Advanced autonomy" added*.
+- *24.0818 Epic 5 "Advanced autonomy" added*. In (20) [Python (+Kalman)](20-Python) for now there is only 1 document (the others are in a private dir). 1.32_kalman_rlabbe_.docx is a brilliant interactive jupyter book on kalman algorithms.
 - *24.0803 [(Blog) Simplified/verified version of Nvidia (Dusty) AI fundamentals course](Blog#240730-0803-simplified-version-of-nvidia-dusty-ai-fundamentals-course)*.
 - *24.0730 [(Blog) Nano object interference works on my home office Kyiv setup](Blog#240730-dusty-demos-s3e2--image-classification-inference-works-on-nano-in-kyiv)*.
 - *24.0703 [(Blog) SIH + object detection + mission interrupt working](Blog#240703-sih--object-detection--mission-interrupt-working--big-milestone)*.
