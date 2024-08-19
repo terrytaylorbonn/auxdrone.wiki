@@ -9,7 +9,7 @@ Kalman is (I think) the core python algos that I need to understand to create th
 
 ![image](https://github.com/user-attachments/assets/95adcb0d-4611-4432-8f6e-c19015cb8b6c)
 
-![image](https://github.com/user-attachments/assets/f4fd0667-e278-429d-a518-d6746fa6a9d1)
+![image](https://github.com/user-attachments/assets/fec91ea6-c7db-4816-876a-2602c54331a7)
 
 ## others are in private dir for now...
 
