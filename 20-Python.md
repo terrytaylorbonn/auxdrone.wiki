@@ -24,6 +24,8 @@ For now there are 3 docs that are my working docs (for learning this stuff witho
 
 My working files. Some have confidential info.. will maybe published "sanitized" versions later.
 
+I also have to get some real python skills, so exploring various topics hands-on. I take a course in Python from 24.10-12 in USA. Hope to make good progress, get advice from the prof, get certified.
+
 ![image](https://github.com/user-attachments/assets/4034c8c9-1f1d-4079-b547-0c8d517aeb20)
 
 <br>
