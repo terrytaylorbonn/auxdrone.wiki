@@ -11,6 +11,7 @@ I was (for a short time) working on a drone project for a fiber optic drone for 
 - A jammed (comms to pilot) drone go 100% autonomous.
 - And the copter moves fast (and low) all the time to avoid being in the sites of some "drone-downing gun" for a significant period of time. 
 
+For now there are 3 docs that are my working docs (for learning this stuff without assistance):
 - 1.32_kalman_rlabbe_.docx is a brilliant interactive jupyter book on kalman algorithms.
 - 1.33_kalman_motion_prediction_VC_.doc is a video of example code test (not tried this yet). 
 
