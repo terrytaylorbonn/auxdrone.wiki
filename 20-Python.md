@@ -8,8 +8,11 @@
 Kalman is (I think; I've not talked with any Kalman guru about this) the core python algos that I need to understand to create the final missing autonomous AI drone puzzle piece: The algo that will compute a smooth flight trajectory to a moving target (like a good pilot now does). I think both the Ukrainians/Russians are working on this for kamikadze drones now.
 
 I was (for a short time) working on a drone project for a fiber optic drone for the Ukrainian front. The fiber optics would prevent the drone from being jammed. From what I have heard, there are several reasons why this approach is not worth it. I would think the real solution would be to simply have 
-- A jammed (comms to pilot) drone go 100% autonomous.
-- And the copter moves fast (and low) all the time to avoid being in the sites of some "drone-downing gun" for a significant period of time. 
+- The copter moves fast (and low) all the time to avoid being in the sites of some "drone-downing gun" for a significant period of time. 
+- When jammed (comms to pilot are cut off), the drone go 100% autonomous. **For this it needs a Kalman filter to make a smooth flight pursuit. ** Something like diagram below.
+
+![image](https://github.com/user-attachments/assets/1fa94dc9-f411-42f0-bbe4-1acfb3a96dce)
+
 
 For now there are 3 docs that are my working docs (for learning this stuff without assistance):
 - 1.32_kalman_rlabbe_.docx is a brilliant interactive jupyter book on kalman algorithms.
