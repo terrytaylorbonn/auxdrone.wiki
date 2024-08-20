@@ -17,13 +17,10 @@ Note above: Thats really sophisticated. And the UKR/RU military is for sure doin
 
 
 For now there are 3 docs that are my working docs (for learning this stuff without assistance):
-- 1.32_kalman_rlabbe_.docx is a brilliant interactive jupyter book on kalman algorithms.
-- 1.33_kalman_motion_prediction_VC_.doc is a video of example code test (not tried this yet). 
 
 ![image](https://github.com/user-attachments/assets/676a3d42-7951-436a-afe6-9d982e84ce49)
 
-![image](https://github.com/user-attachments/assets/fec91ea6-c7db-4816-876a-2602c54331a7)
-
+![image](https://github.com/user-attachments/assets/8ced784c-5e40-41c6-85de-7879030f4910)
 
 ## 2 Other docs (in private dir for now (have passwords, tokens maybe)
 
