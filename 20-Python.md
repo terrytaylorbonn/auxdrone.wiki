@@ -1,6 +1,6 @@
 24.0820
 
-## main kalman docs in [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
+## 1 My main kalman working docs in [(click to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
 
 ![image](https://github.com/user-attachments/assets/b86f5407-34fc-483b-9572-81fb2c39713c)
@@ -20,7 +20,7 @@ For now there are 3 docs that are my working docs (for learning this stuff witho
 ![image](https://github.com/user-attachments/assets/fec91ea6-c7db-4816-876a-2602c54331a7)
 
 
-## other docs (in private dir for now (have passwords, tokens maybe)
+## 2 Other docs (in private dir for now (have passwords, tokens maybe)
 
 My working files. Some have confidential info.. will maybe published "sanitized" versions later.
 
@@ -35,7 +35,7 @@ I also have to get some real python skills, so exploring various topics hands-on
 
 -------------------
 
-## Kalman links
+## 3 Various Kalman links
 
 [Play all](https://www.youtube.com/watch?v=X42HqGthOqs&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&pp=iAQB)
 Understanding & Code a Kalman Filter: Python and C++
