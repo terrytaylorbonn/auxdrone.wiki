@@ -9,7 +9,7 @@ Kalman is (I think; I've not talked with any Kalman guru about this) the core py
 
 I was (for a short time) working on a drone project (for an American NGO) for a fiber optic drone for the Ukrainian front. The fiber optics would prevent the drone from being jammed. From what I have heard, there are several reasons why this approach is not worth it. I would think the real solution would be to simply have 
 - The copter moves fast (and low) all the time to avoid being in the sites of some "drone-downing gun" for a significant period of time. 
-- When jammed (comms to pilot are cut off), the drone go 100% autonomous. **For this it needs a Kalman filter to make a smooth flight pursuit. ** Something like diagram below (in this situation, the target (gates) dont move, the copter just computes the flight path).
+- When jammed (comms to pilot are cut off), the drone go 100% autonomous. **For this it needs a Kalman filter to make a smooth flight pursuit. ** Something like diagram below (in this situation, the target (gates) dont move, the copter just computes the flight path; only pic I have on hand, would imagine many concepts are same with Kalman).
 
    ![image](https://github.com/user-attachments/assets/1fa94dc9-f411-42f0-bbe4-1acfb3a96dce)
 
