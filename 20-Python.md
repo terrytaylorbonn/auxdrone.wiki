@@ -47,9 +47,11 @@ My version of The best intro youtube to python kalman (has git). step by step , 
 
 ![image](https://github.com/user-attachments/assets/963724b8-8b24-494d-9e87-90bffbc82d3e)
 
+#### 1.34_kalman_hkust_.docx
 
+Great conceptual overview. Finance. 
 
-
+![image](https://github.com/user-attachments/assets/5b18dcb7-50aa-4734-a26e-e90edb63df62)
 
 
 <br>
