@@ -89,7 +89,7 @@ Using Kalman Filter to Predict Motion
 [VisualComputer](https://www.youtube.com/@visualcomputer5434)
 https://www.youtube.com/watch?v=VJ-gB9izieU
 
-![image](https://github.com/user-attachments/assets/f11e1e79-0f6d-4f6e-b311-8b8daf5f50cd) 
+
 ![image](https://github.com/user-attachments/assets/0f175d8c-feaf-40af-8d93-361b8337cbd9)
 
 State Estimation and Localization for Self-Driving Cars
