@@ -62,6 +62,10 @@ My version of The best intro youtube to python kalman (has git). step by step , 
 
 ![image](https://github.com/user-attachments/assets/963724b8-8b24-494d-9e87-90bffbc82d3e)
 
+Tracking example (@4200)
+
+![image](https://github.com/user-attachments/assets/12ac111f-ef75-474f-b055-02454428f410)
+
 #### 1.32_kalman_rlabbe_.docx
 
 Massive jupyter notebook. All examples work on my pc. For in depth study.
