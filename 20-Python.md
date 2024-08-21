@@ -20,7 +20,7 @@ For now there are 3 docs that are my working docs (for learning this stuff witho
 
 ![image](https://github.com/user-attachments/assets/676a3d42-7951-436a-afe6-9d982e84ce49)
 
-![image](https://github.com/user-attachments/assets/8ced784c-5e40-41c6-85de-7879030f4910)
+![image](https://github.com/user-attachments/assets/89cf349d-fe73-464a-9a48-afc1712b35e6)
 
 ## 2 Other docs (in private dir for now (have passwords, tokens maybe)
 
