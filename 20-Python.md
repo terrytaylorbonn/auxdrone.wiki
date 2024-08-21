@@ -51,8 +51,11 @@ https://www.youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTz
 
 
 
+(NOT KALMAN) Yolov8 object tracking 100% native | Object detection with Python | Computer vision tutorial
+[Computer vision engineer](https://www.youtube.com/@ComputerVisionEngineer)
+https://www.youtube.com/watch?v=uMzOcCNKr5A
 
-
+![image](https://github.com/user-attachments/assets/63fb6de9-d96e-48b9-95f7-d05f93ee0a5e)
 
 
 
