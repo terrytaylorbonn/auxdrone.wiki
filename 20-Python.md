@@ -35,11 +35,20 @@ Note above: Thats really sophisticated. And the UKR/RU military is for sure doin
 ## 2 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
 
-For now there are ~4 docs that are my working docs (for learning this stuff without assistance):
+For now there are ~5 docs that are my working docs (for learning this stuff without assistance):
 
 ![image](https://github.com/user-attachments/assets/676a3d42-7951-436a-afe6-9d982e84ce49)
 
 ![image](https://github.com/user-attachments/assets/89cf349d-fe73-464a-9a48-afc1712b35e6)
+
+
+
+#### 1.33_kalman_motion_prediction_VC_
+
+Great simple demo of tracking a red dot moving in front of 920 camera. No GIT (i typed in what i think is all his code). Runs OK on windows (does nothing; using v4l2). Need to try on JNano.
+
+![image](https://github.com/user-attachments/assets/c800c0e8-71d3-4c50-884a-acec341e2fe6)
+
 
 #### 1.35_kalman_cpp_monk_.docx
 
