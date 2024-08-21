@@ -39,6 +39,25 @@ I also have to get some real python skills, so exploring various topics hands-on
 
 ## 3 Various Kalman links
 
+
+
+Understand & Code a Kalman Filter in Python and C++ [Intro]
+[CppMonk](https://www.youtube.com/@cppmonk3731)
+[Part 2, Python]
+https://www.youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3
+
+![image](https://github.com/user-attachments/assets/8a3a80f9-c56b-47ac-b36a-7c5ac5967d75)
+
+
+
+
+
+
+
+
+
+
+
 [Play all](https://www.youtube.com/watch?v=X42HqGthOqs&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&pp=iAQB)
 Understanding & Code a Kalman Filter: Python and C++
 [CppMonk](https://www.youtube.com/@cppmonk3731)
