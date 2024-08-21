@@ -41,6 +41,13 @@ For now there are ~5 docs that are my working docs (for learning this stuff with
 
 ![image](https://github.com/user-attachments/assets/25df6be2-89bd-4187-aa76-e1db028d0057)
 
+#### 1.34_kalman_hkust_.docx
+
+Great conceptual overview. Finance. 
+
+![image](https://github.com/user-attachments/assets/941c068d-d1fc-43c2-920c-630f4be6869a)
+
+
 
 #### 1.33_kalman_motion_prediction_VC_.docx
 
@@ -54,12 +61,6 @@ Great simple demo of tracking a red dot moving in front of 920 camera. No GIT (i
 My version of The best intro youtube to python kalman (has git). step by step , works. 
 
 ![image](https://github.com/user-attachments/assets/963724b8-8b24-494d-9e87-90bffbc82d3e)
-
-#### 1.34_kalman_hkust_.docx
-
-Great conceptual overview. Finance. 
-
-![image](https://github.com/user-attachments/assets/941c068d-d1fc-43c2-920c-630f4be6869a)
 
 #### 1.32_kalman_rlabbe_.docx
 
