@@ -22,9 +22,9 @@ For now there are ~4 docs that are my working docs (for learning this stuff with
 
 ![image](https://github.com/user-attachments/assets/89cf349d-fe73-464a-9a48-afc1712b35e6)
 
-#### 1.35_kalman_cpp_monk_
+#### 1.35_kalman_cpp_monk_.docx
 
-The best intro to python kalman. step by step , works. 
+My version of The best intro youtube to python kalman (has git). step by step , works. 
 
 ![image](https://github.com/user-attachments/assets/963724b8-8b24-494d-9e87-90bffbc82d3e)
 
