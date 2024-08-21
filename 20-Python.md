@@ -16,7 +16,7 @@ I was (for a short time) working on a drone project (for an American NGO) for a 
 Note above: Thats really sophisticated. And the UKR/RU military is for sure doing some sophisticated stuff. I am, of course, not trying to "compete" with them, not trying to build something to give the Ukrainians (like that American NGO), but rather to learn the basics, taking inspiration from what they are probably doing.
 
 
-For now there are 3 docs that are my working docs (for learning this stuff without assistance):
+For now there are ~4 docs that are my working docs (for learning this stuff without assistance):
 
 ![image](https://github.com/user-attachments/assets/676a3d42-7951-436a-afe6-9d982e84ce49)
 
