@@ -51,7 +51,7 @@ My version of The best intro youtube to python kalman (has git). step by step , 
 
 Great conceptual overview. Finance. 
 
-![image](https://github.com/user-attachments/assets/5b18dcb7-50aa-4734-a26e-e90edb63df62)
+![image](https://github.com/user-attachments/assets/941c068d-d1fc-43c2-920c-630f4be6869a)
 
 
 <br>
