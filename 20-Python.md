@@ -47,7 +47,7 @@ For now there are ~5 docs that are my working docs (for learning this stuff with
 
 Great simple demo of tracking a red dot moving in front of 920 camera. No GIT (i typed in what i think is all his code). Runs OK on windows (does nothing; using v4l2). Need to try on JNano.
 
-![image](https://github.com/user-attachments/assets/c800c0e8-71d3-4c50-884a-acec341e2fe6)
+![image](https://github.com/user-attachments/assets/c58ecf7c-eb80-4ca1-8350-c4b9d1bb0dc8)
 
 
 #### 1.35_kalman_cpp_monk_.docx
