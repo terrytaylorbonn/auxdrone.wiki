@@ -53,6 +53,27 @@ Great conceptual overview. Finance.
 
 ![image](https://github.com/user-attachments/assets/941c068d-d1fc-43c2-920c-630f4be6869a)
 
+#### 1.32_kalman_rlabbe_.docx
+
+Massive jupyter notebook. All examples work on my pc. For in depth study.
+
+![image](https://github.com/user-attachments/assets/092b9abe-6b82-4414-95bf-d4f86a90c06c)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br>
 <br>
