@@ -1,5 +1,15 @@
 24.0821
 
+Content:
+- 1 My main kalman working docs 
+- 2 Other docs (mainly python tutorials (no kalman) in private dir
+- 3 Various Kalman links
+
+
+<br>
+<br>
+<br>
+
 ## 1 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
 
@@ -48,9 +58,7 @@ I also have to get some real python skills, so exploring various topics hands-on
 <br>
 <br>
 <br>
-<br>
 
--------------------
 
 ## 3 Various Kalman links
 
