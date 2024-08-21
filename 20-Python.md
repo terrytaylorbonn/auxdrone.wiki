@@ -1,7 +1,5 @@
 24.0821
 
-Kalman is (I think) the core python algo that I need to understand to create the final missing autonomous AI drone puzzle piece: The algo that will compute a smooth flight trajectory to a moving target (and thus can do what a good drone pilot can do).
-
 Content:
 - 0 Kalman concepts (my best guesses) 
 - 1 My main kalman working docs 
