@@ -42,7 +42,7 @@ For now there are ~5 docs that are my working docs (for learning this stuff with
 ![image](https://github.com/user-attachments/assets/25df6be2-89bd-4187-aa76-e1db028d0057)
 
 
-#### 1.33_kalman_motion_prediction_VC_
+#### 1.33_kalman_motion_prediction_VC_.docx
 
 Great simple demo of tracking a red dot moving in front of 920 camera. No GIT (i typed in what i think is all his code). Runs OK on windows (does nothing; using v4l2). Need to try on JNano.
 
