@@ -3,7 +3,7 @@
 Content:
 - 0 Kalman concepts (my best guesses) 
 - 1 My main kalman working docs 
-- 2 Other docs (mainly python tutorials (no kalman) in private dir
+- 2 Other docs (mainly python tutorials (no kalman) in private dir)
 - 3 Various Kalman links
 
 
