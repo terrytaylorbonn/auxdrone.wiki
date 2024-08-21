@@ -44,7 +44,12 @@ For now there are ~5 docs that are my working docs (for learning this stuff with
 
 #### 1.33_kalman_motion_prediction_VC_.docx
 
-Great simple demo of tracking a red dot moving in front of 920 camera. No GIT (i typed in what i think is all his code). Runs OK on windows (does nothing; using v4l2). Need to try on JNano.
+Great simple demo 
+- tracks a red dot moving in front of 920 camera
+- kalman creates a blue circle that is the predication of next location
+- No GIT (i typed in what i think is all his code)
+- Runs no errors on windows (does nothing; using v4l2)
+- will try on JNano soon
 
 ![image](https://github.com/user-attachments/assets/c58ecf7c-eb80-4ca1-8350-c4b9d1bb0dc8)
 
