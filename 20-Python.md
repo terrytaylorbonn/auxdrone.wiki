@@ -41,13 +41,6 @@ For now there are ~5 docs that are my working docs (for learning this stuff with
 
 ![image](https://github.com/user-attachments/assets/25df6be2-89bd-4187-aa76-e1db028d0057)
 
-#### 1.34_kalman_hkust_.docx
-
-Great conceptual overview. Finance. 
-
-![image](https://github.com/user-attachments/assets/941c068d-d1fc-43c2-920c-630f4be6869a)
-
-
 
 #### 1.33_kalman_motion_prediction_VC_.docx
 
@@ -71,6 +64,15 @@ Tracking example (@4200)
 Massive jupyter notebook. All examples work on my pc. For in depth study.
 
 ![image](https://github.com/user-attachments/assets/092b9abe-6b82-4414-95bf-d4f86a90c06c)
+
+#### 1.34_kalman_hkust_.docx
+
+Great conceptual overview. Finance. 
+
+![image](https://github.com/user-attachments/assets/941c068d-d1fc-43c2-920c-630f4be6869a)
+
+
+
 
 #### 1.31_kalman_toronto_.docx 
 
