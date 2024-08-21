@@ -6,7 +6,7 @@ Content:
 - 3 Various Kalman links
 
 
-<br>
+
 <br>
 <br>
 
@@ -45,7 +45,6 @@ My version of The best intro youtube to python kalman (has git). step by step , 
 
 <br>
 <br>
-<br>
 
 ## 2 Other docs (in private dir for now (have passwords, tokens maybe)
 
@@ -57,7 +56,7 @@ I also have to get some real python skills, so exploring various topics hands-on
 
 <br>
 <br>
-<br>
+
 
 
 ## 3 Various Kalman links
