@@ -1,17 +1,21 @@
 24.0821
 
 Content:
+- 0 Kalman concepts (my best guesses) 
 - 1 My main kalman working docs 
 - 2 Other docs (mainly python tutorials (no kalman) in private dir
 - 3 Various Kalman links
 
 
 
+
+
 <br>
 <br>
 
-## 1 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
+
+## 0 Kalman concepts (my best guesses)
 
 ![image](https://github.com/user-attachments/assets/b86f5407-34fc-483b-9572-81fb2c39713c)
 
@@ -24,6 +28,11 @@ I was (for a short time) working on a drone project (for an American NGO) for a 
    ![image](https://github.com/user-attachments/assets/1fa94dc9-f411-42f0-bbe4-1acfb3a96dce)
 
 Note above: Thats really sophisticated. And the UKR/RU military is for sure doing some sophisticated stuff. I am, of course, not trying to "compete" with them, not trying to build something to give the Ukrainians (like that American NGO), but rather to learn the basics, taking inspiration from what they are probably doing.
+
+<br>
+<br>
+
+## 2 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
 
 For now there are ~4 docs that are my working docs (for learning this stuff without assistance):
