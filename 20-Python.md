@@ -59,6 +59,11 @@ Massive jupyter notebook. All examples work on my pc. For in depth study.
 
 ![image](https://github.com/user-attachments/assets/092b9abe-6b82-4414-95bf-d4f86a90c06c)
 
+#### 1.31_kalman_toronto_.docx 
+
+Coursera course. Can take for free... not tried it yet. self-driving cars.
+
+![image](https://github.com/user-attachments/assets/995a6073-a6aa-4e74-9d18-f4617e03ca73)
 
 
 
