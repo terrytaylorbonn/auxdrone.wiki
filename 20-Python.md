@@ -39,8 +39,7 @@ For now there are ~5 docs that are my working docs (for learning this stuff with
 
 ![image](https://github.com/user-attachments/assets/676a3d42-7951-436a-afe6-9d982e84ce49)
 
-![image](https://github.com/user-attachments/assets/89cf349d-fe73-464a-9a48-afc1712b35e6)
-
+![image](https://github.com/user-attachments/assets/25df6be2-89bd-4187-aa76-e1db028d0057)
 
 
 #### 1.33_kalman_motion_prediction_VC_
