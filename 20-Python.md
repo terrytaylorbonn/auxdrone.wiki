@@ -64,7 +64,7 @@ Tracking example (@4200)
 
 ![image](https://github.com/user-attachments/assets/12ac111f-ef75-474f-b055-02454428f410)
 
-**At the end of docx I compare his equations to wiki versions and explain in simple english what it all means.**
+At the end of docx I compare his equations to wiki versions and explain in simple english what it all means.
 
 ![image](https://github.com/user-attachments/assets/511ad1dd-5a05-44e3-9225-408377e189d2)
 
