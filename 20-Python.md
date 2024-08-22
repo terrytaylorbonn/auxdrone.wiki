@@ -1,4 +1,4 @@
-24.0821
+24.0822
 
 Content:
 - 0 Kalman concepts (my best guesses) 
@@ -122,6 +122,12 @@ I also have to get some real python skills, so exploring various topics hands-on
 
 
 ## 3 Various Kalman links
+
+Master C++ & Linux | Full Course 24.08
+[SavvyNik](https://www.youtube.com/@SavvyNik)
+https://www.youtube.com/watch?v=VXvPpPCF7E0
+
+![image](https://github.com/user-attachments/assets/1a8707f6-3b05-4315-8d29-86172e572a14)
 
 
 
