@@ -1,3 +1,24 @@
+24.0823
+
+
+24.0823 
+
+A great video talking about Liftoff simulator that I recommend below.
+
+Поширені проблеми керування FPV Дроном у новачків.
+
+[Є-Дрон](https://www.youtube.com/@E-Drone)
+
+https://www.youtube.com/watch?v=3ZPLDRFWsD8
+
+![image](https://github.com/user-attachments/assets/16fb4c7d-5e78-4023-a691-9601791b4e46)
+
+
+------------------------------------
+
+<br>
+<br>
+
 
 # Liftoff simulator for drone beginners.. A MUST 24.0604
 
