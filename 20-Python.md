@@ -1,4 +1,11 @@
-24.0822
+24.0829
+
+These 2 files are of most interest. 
+Been making progress with demos, figuring out the kalman math.
+
+![image](https://github.com/user-attachments/assets/bb540f1e-47b6-4fd1-a7f7-d2819f6ae247)
+
+
 
 Content:
 - 0 Kalman concepts (my best guesses) 
@@ -12,6 +19,8 @@ Content:
 
 <br>
 <br>
+
+
 
 
 
