@@ -1,7 +1,7 @@
 24.0829
 
 These 2 files are of most interest. 
-Been making progress with demos, figuring out the kalman math.
+Been making progress with demos (EVEN WITH KYIV BLACKOUTS!!!), figuring out the kalman math.
 
 https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy
 
