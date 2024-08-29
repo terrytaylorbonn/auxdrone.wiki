@@ -8,6 +8,8 @@ https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy
 ![image](https://github.com/user-attachments/assets/bb540f1e-47b6-4fd1-a7f7-d2819f6ae247)
 
 
+<br>
+<br>
 
 Content:
 - 0 Kalman concepts (my best guesses) 
