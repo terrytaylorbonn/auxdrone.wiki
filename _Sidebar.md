@@ -124,23 +124,23 @@
 - [13.5 AI STM](13.5-AI-CC-STM) 24.0430
 - [13.6 AI study](13.6-AI-Study) 
 
-----------------------
-
-**EPIC 6 – Mission platforms / special projects**
-
-**(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
-- [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
-
-**(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
-
 -------------------------
 
-**EPIC 7 – Project management**
+**EPIC 6 – Project management**
 
 - [20a Project docs](20a-Project-docs)
 - [20b End user (+API) docs](20b-End-user-docs) 24.0830  
 - [20c Git](20c-Git) 
 - [20d Confluence/Jira](20d-Confluence-Jira)
+
+----------------------
+
+**EPIC 7 – Mission platforms / special projects**
+
+**(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
+- [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
+
+**(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
 
 -------------------------
 
