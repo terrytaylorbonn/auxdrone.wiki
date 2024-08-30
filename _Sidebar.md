@@ -115,8 +115,6 @@
 **EPIC 5 – Advanced Autonomy**
 
 **(20) [Python (+Kalman)](20-Python)**
-- [20b API docs](20b-Api-docs) 24.0830  
-
 
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
@@ -137,7 +135,15 @@
 
 -------------------------
 
-**EPIC 7 – PITS (Pie in the sky)**
+**EPIC 7 – Project management**
+
+- [20b API docs](20b-Api-docs) 24.0830  
+- Git
+- Confluence/Jira
+
+-------------------------
+
+**EPIC 8 – PITS (Pie in the sky)**
 
 **(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
 
