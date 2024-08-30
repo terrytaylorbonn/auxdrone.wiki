@@ -1,9 +1,13 @@
 24.0830 
 
 maybe move this in future.
+
 create an api (or fork one).
+
 go thru all the swagger gen + doc options.
+
 for python / c#.
+
 
 
 - api + swagger + web
