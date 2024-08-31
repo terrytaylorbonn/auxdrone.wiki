@@ -1,5 +1,7 @@
 24.0831
 
+![image](https://github.com/user-attachments/assets/9440e006-f732-4c8a-8367-0c06c1a9df18)
+
 I started out with drones by doing the [SITL (total sim) (1)](Part-10-SITL) series of simulation tutorials. Great tutorials, but of very minimal use when it came to actually building and flying drones. :) And I spent probably 2 months doing the (outdated) tutorial (and creating updated docs). 
 
 Now its at the end of this wiki. :)
