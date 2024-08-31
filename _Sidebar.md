@@ -143,7 +143,7 @@
 
 -------------------------
 
-**EPIC 8 – PITS (Pie in the sky)**
+**EPIC 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)**
 
 **(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
 
