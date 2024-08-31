@@ -106,7 +106,7 @@
 
 **(11) [FC_Mavlink_API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
 
-**(13c) [CC autonomy algorithms (Kalman track)](Part-13c-CC-autonomy-algorithms)** 
+**(13c) [CC autonomy algorithms](Part-13c-CC-autonomy-algorithms)** 
 
 
 ---------------------
