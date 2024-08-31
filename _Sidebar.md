@@ -7,7 +7,7 @@
 - [The race](The-race) 24.0818
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
-- [Wiki organization (6 epics)](Wiki-organization)
+- [Wiki organization (6 epics)](Wiki-organization) (outdated)
 - [Blog (latest)](Blog)
   - [Blog (old)](Blog-(old))
 - [Conferences](Conferences) 24.0801
