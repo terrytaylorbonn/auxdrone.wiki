@@ -25,8 +25,8 @@ For system without organized existing docs.
 
 ## API doc basic process
 
-create an api (or fork one; https://github.com/rlabbe/filterpy/tree/master). 
-
+run api tests on R. Labbe python repo fork @ https://github.com/rlabbe/filterpy/tree/master. 
+- [20b_1_rlabbe_fork_api_v01_24.0831.docx](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN)
 
 
 go thru all the swagger gen + doc options.
