@@ -1,4 +1,4 @@
-24.0829
+24.0831
 
 These 2 files are of most interest. 
 Been making progress with demos (EVEN WITH KYIV BLACKOUTS!!!), figuring out the kalman math.
@@ -15,7 +15,8 @@ Content:
 - 0 Kalman concepts (my best guesses) 
 - 1 My main kalman working docs 
 - 2 Other docs (mainly python tutorials (no kalman) in private dir)
-- 3 Various Kalman links
+- 3 24.0831 from Epic 4
+- 4 Various Kalman links
 
 
 
