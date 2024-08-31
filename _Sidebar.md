@@ -129,9 +129,9 @@
 **EPIC 6 – [Project management](Epic-6-Project-management)**
 
 - [20a Project docs](20a-Project-docs)
-- [20b End user (+API) docs](20b-End-user-docs) 24.0830  
-- [20c Git](20c-Git) 
 - [20d Confluence/Jira](20d-Confluence-Jira)
+- [20c Git](20c-Git) 
+- [20b End user (+API) docs](20b-End-user-docs) 24.0830  
 
 ----------------------
 
