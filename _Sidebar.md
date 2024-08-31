@@ -43,7 +43,7 @@
 
 ----------------------
 
-**EPIC 2 - Build/fly Pixhawk drone**
+**EPIC 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)**
 
 **(5) [Pix6c/PX4 (2a)](Part-5-Pix6c-PX4)**
 - [5.0 Tech overviews (config files?)](5.0-Tech-overviews)
