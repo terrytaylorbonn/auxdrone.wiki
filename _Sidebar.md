@@ -55,8 +55,7 @@
 
 ----------------------
 
-**EPIC 3 - Add AI to Pixhawk drone**
-
+**EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone)**
 
 **(7) [AI cc + cam](Part-7-AI-cc---cam)**
 - [7.1 Nano](7.1-Nano)
