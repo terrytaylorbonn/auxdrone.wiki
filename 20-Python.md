@@ -1,9 +1,9 @@
 24.0831
 
 
-Been making progress with demos (EVEN WITH KYIV BLACKOUTS!!!), figuring out the kalman math.
+Been making progress with demos ([docx's](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) EVEN WITH KYIV BLACKOUTS!!!, figuring out the kalman math. 
 
-https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy
+
 
 
 <br>
