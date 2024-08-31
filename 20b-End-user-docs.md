@@ -1,4 +1,4 @@
-24.0830 
+24.0831
 
 End user docs
 
@@ -25,7 +25,9 @@ For system without organized existing docs.
 
 ## API doc basic process
 
-create an api (or fork one).
+create an api (or fork one; https://github.com/rlabbe/filterpy/tree/master). 
+
+
 
 go thru all the swagger gen + doc options.
 
