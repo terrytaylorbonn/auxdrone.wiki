@@ -1,4 +1,4 @@
-24.0806
+24.0831 (0806)
 
 The idea here is how to use Mavlink API's to perform basic autonomy algorithms. 
 
