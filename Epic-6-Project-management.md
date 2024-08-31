@@ -1,5 +1,7 @@
 24.0831
 
+![image](https://github.com/user-attachments/assets/4fac3282-ecfb-43d4-a834-7800d2ccf940)
+
 At this point you've 
 - Built and flown a drone
 - Added AI and autonomy
