@@ -134,7 +134,7 @@
 
 ----------------------
 
-**EPIC 7 – Mission platforms / special projects**
+**EPIC 7 – [Mission platforms / special projects](Epic-7-Mission-platforms-and-special-projects)**
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 - [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
