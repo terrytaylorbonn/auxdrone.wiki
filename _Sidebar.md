@@ -23,7 +23,7 @@
 
 ----------------------
 
-**EPIC 1 - Build/fly FPV drone**
+**EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)**
 
 **(1) [FPV simulators](FPV-simulators)** (inav notes 0608)
 
