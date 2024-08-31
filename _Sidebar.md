@@ -97,7 +97,7 @@
 
 ---------------------
 
-**EPIC 4 – Basic Autonomy** <!-- (AI + FC_API + CC_algo)** -->
+**EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy)** <!-- (AI + FC_API + CC_algo)** -->
 
 **(13) [CC AI (+ Mavlink) (2)](Part-13-AI-CC)** 
 - [13.2 AI PI5](13.2-AI-CC-PI5) 
