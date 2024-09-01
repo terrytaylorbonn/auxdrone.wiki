@@ -14,7 +14,10 @@ I plan to describe here
 - My own way of managing content
 - A few CMS's (some that I have used in the past)
 
-## Confluence 
+## Confluence / Jira
+
+![image](https://github.com/user-attachments/assets/2f7ef04d-8719-4837-b4e1-fcd60ca4d162)
+
 
 I started writing a Confluence "Getting Started" that demos Confluence from a perspective that I have never seen. Basically I do the following:
 - get a trial version (cloud)
@@ -24,8 +27,6 @@ I started writing a Confluence "Getting Started" that demos Confluence from a pe
   - initial setup and 
   - day to day tasks 
   - confluence functionality 
-
-## Jira
 
 Basically do the same as with Confluence:
 - several emails.
