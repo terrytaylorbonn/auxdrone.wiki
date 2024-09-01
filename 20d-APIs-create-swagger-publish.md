@@ -11,6 +11,8 @@ I am exploring (doing demos) various ways to create APIs, such as
 - FastAPI
 - VS C# (several methods)
 
+Need to sanitize this doc:
+
 ![image](https://github.com/user-attachments/assets/bab953a8-46c8-4c7c-ac36-e81447bdb6c8)
 
 
