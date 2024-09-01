@@ -1,7 +1,9 @@
 *Recommended recent links of interest:*
 
 
+https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-6-Project-management
 
+- *24.0901 [Epic 6 Project management](Epic-6-Project-management) created.*
 - *24.0825 (20) [Python (+Kalman)](20-Python) doc **1.35_kalman_cpp_monk_.docx [(gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)** verifies the algos/math in the Kalman code (I added extensive notes, concepts; WIP!!).*
 - *24.0821 In (20) [Python (+Kalman)](20-Python) for now there are ~5 core docs about (my tests of) Kalman.*
 - *24.0818 Epic 5 "Advanced autonomy" added.*
