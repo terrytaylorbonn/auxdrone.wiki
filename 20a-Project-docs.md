@@ -16,6 +16,8 @@ I plan to describe here
 
 ## Confluence / Jira
 
+(following docs I will move to public gdrive folder after they have been "sanitized").
+
 ![image](https://github.com/user-attachments/assets/2f7ef04d-8719-4837-b4e1-fcd60ca4d162)
 
 
