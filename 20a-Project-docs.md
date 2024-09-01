@@ -1,5 +1,11 @@
 24.0901 
 
+This section discusses:
+- CMS (content management systems) (and content creation)
+- Confluence
+- Jira
+
+
 ## CMS 
 
 Content management systems. I myself tend to avoid these, preferring to do things my own way (which keeps me productive and avoids mistakes).
