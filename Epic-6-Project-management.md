@@ -16,12 +16,13 @@ Before designing drones for specific missions (the next epic), its perhaps best 
 
 ![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
 
-Note: My convention throughout this wiki is that Epics have multiple parts, each part with its own Gdrive dir. This Epic has everything in one dir, because there is not that much right now. That would probably change in the future (maybe not).
-
 
 ------------------
 
-Following shows PM docs as of 24.0903 (WIP)
+Following shows PM docs as of 24.0903 (WIP).
+
+Note: My convention throughout this wiki is that Epics have multiple parts, each part with its own Gdrive dir. This Epic has everything in one dir, because there is not that much right now. That would probably change in the future (maybe not).
+
 
   ![image](https://github.com/user-attachments/assets/ba649d74-bea3-484e-830e-3e09c3ad771d)
 
