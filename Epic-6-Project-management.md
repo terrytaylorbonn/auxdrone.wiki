@@ -1,6 +1,6 @@
 24.0903
 
-![image](https://github.com/user-attachments/assets/5c9a35f0-bfa4-479a-9dc6-a945966cfcbd)
+![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
 
 At this point you've 
 - Built and flown a drone
