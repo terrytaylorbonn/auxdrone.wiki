@@ -125,12 +125,12 @@
 
 -------------------------
 
-**EPIC 6 – [Project management](Epic-6-Project-management)** 24.0901
+**EPIC 6 – [Project management](Epic-6-Project-management)** 24.0903
 
-- [20a Project docs (cms+conf/jira)](20a-Project-docs)
-- [20c Git](20c-Git) 
-- [20d APIs (create, swagger, publish](20d-APIs-create-swagger-publish)  
-- [20e End user (dev) docs](20e-End-user-docs) 
+- [20.1 Project docs (cms+conf/jira)](20a-Project-docs)
+- [20.2 Git](20c-Git) 
+- [20.3 APIs (create, swagger, publish](20d-APIs-create-swagger-publish)  
+- [20.4 End user (dev) docs](20e-End-user-docs) 
 
 <!-- - [20d Confluence/Jira](20d-Confluence-Jira)  -->
 
