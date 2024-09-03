@@ -1,6 +1,5 @@
 24.0903
 
-![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
 
 At this point you've 
 - Built and flown a drone
@@ -14,6 +13,9 @@ Before designing drones for specific missions (the next epic), its perhaps best 
 - [21.2 Git](21.2-Git). My own approach to understanding GIT.
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs. 
 - [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, but I will try to find something I can post.
+
+![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
+
 
 ------------------
 
