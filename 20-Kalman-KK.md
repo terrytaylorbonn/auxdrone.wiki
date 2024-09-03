@@ -1,8 +1,6 @@
 24.0903
 
-
 Been making progress with demos ([docx's](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) EVEN WITH KYIV BLACKOUTS!!!, figuring out the kalman math. 
-
 
 Content:
 - 0 Kalman concepts (my viewpoint) 
@@ -10,18 +8,7 @@ Content:
 - 2 From Epic 4 24.0831 f
 - 3 NOTES
 
-
-
-
-
-<br>
-<br>
-
-
-
-
-
-## 0 Kalman concepts (my best guesses)
+## 0 Kalman concepts *(I will redo this section soon...)*
 
 ![image](https://github.com/user-attachments/assets/b86f5407-34fc-483b-9572-81fb2c39713c)
 
