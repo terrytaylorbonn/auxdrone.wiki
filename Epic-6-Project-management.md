@@ -13,7 +13,7 @@ Before designing drones for specific missions (the next epic), its perhaps best 
 - [21.1 Project docs (cms+conf/jira)](21.1-Project-docs). Focusing on basic project management tools. 
 - [21.2 Git](21.2-Git). My own approach to understanding GIT.
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs. 
-- [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. 
+- [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, but I will try to find something I can post.
 
 Following shows PM docs as of 24.0903 (WIP)
 
