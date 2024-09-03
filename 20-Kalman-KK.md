@@ -1,4 +1,4 @@
-24.0831
+24.0903
 
 
 Been making progress with demos ([docx's](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) EVEN WITH KYIV BLACKOUTS!!!, figuring out the kalman math. 
@@ -14,7 +14,7 @@ Content:
 - 1 My main kalman working docs 
 - 2 Other docs (mainly python tutorials (no kalman) in private dir)
 - 3 24.0831 from Epic 4
-- 4 Various Kalman links
+- 4 NOTES
 
 
 
@@ -147,8 +147,9 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 
 ![image](https://github.com/user-attachments/assets/176004df-42f6-47e5-9109-a528afb2136d)
 
+-------------------------------------------------------
 
-## 4 Various Kalman links
+## 4 NOTES
 
 Master C++ & Linux | Full Course 24.08
 [SavvyNik](https://www.youtube.com/@SavvyNik)
