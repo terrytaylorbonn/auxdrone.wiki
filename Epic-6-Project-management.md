@@ -15,6 +15,8 @@ Before designing drones for specific missions (the next epic), its perhaps best 
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs. 
 - [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, but I will try to find something I can post.
 
+------------------
+
 Following shows PM docs as of 24.0903 (WIP)
 
   ![image](https://github.com/user-attachments/assets/ba649d74-bea3-484e-830e-3e09c3ad771d)
