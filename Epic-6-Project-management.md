@@ -1,4 +1,4 @@
-24.0902
+24.0903
 
 ![image](https://github.com/user-attachments/assets/5c9a35f0-bfa4-479a-9dc6-a945966cfcbd)
 
@@ -14,3 +14,8 @@ Before designing drones for specific missions (the next epic), its perhaps best 
 - [21.2 Git](21.2-Git). My own approach to understanding GIT.
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs. 
 - [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. 
+
+Following shows PM docs as of 24.0903 (WIP)
+
+  ![image](https://github.com/user-attachments/assets/ba649d74-bea3-484e-830e-3e09c3ad771d)
+
