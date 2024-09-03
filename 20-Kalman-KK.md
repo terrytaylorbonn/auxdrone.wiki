@@ -13,7 +13,7 @@ Content:
 - 0 Kalman concepts (my best guesses) 
 - 1 My main kalman working docs 
 - 2 Other docs (mainly python tutorials (no kalman) in private dir)
-- 3 24.0831 from Epic 4
+- 3 From Epic 4 24.0831 f
 - 4 NOTES
 
 
@@ -134,7 +134,7 @@ I also have to get some real python skills, so exploring various topics hands-on
 <br>
 <br>
 
-## 24.0831 from EPIC 4 
+## 3 From EPIC 4 24.0831 
 
 
 ![image](https://github.com/user-attachments/assets/40bc2c28-c8e2-43ad-965b-78ccc45ee821)
