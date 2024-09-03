@@ -126,7 +126,7 @@ I also have to get some real python skills, so exploring various topics hands-on
 -->
 
 
-## 3 From EPIC 4 24.0831 
+## 2 From EPIC 4 24.0831 
 
 
 ![image](https://github.com/user-attachments/assets/40bc2c28-c8e2-43ad-965b-78ccc45ee821)
@@ -145,7 +145,7 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 
 -------------------------------------------------------
 
-## 4 NOTES
+## 3 NOTES
 
 Master C++ & Linux | Full Course 24.08
 [SavvyNik](https://www.youtube.com/@SavvyNik)
