@@ -43,8 +43,6 @@ Note above: Thats really sophisticated. And the UKR/RU military is for sure doin
 
 For now there are ~5 docs that are my working docs (for learning this stuff without assistance):
 
-![image](https://github.com/user-attachments/assets/676a3d42-7951-436a-afe6-9d982e84ce49)
-
 ![image](https://github.com/user-attachments/assets/25df6be2-89bd-4187-aa76-e1db028d0057)
 
 
