@@ -8,6 +8,9 @@ Content:
 - 2 From Epic 4 24.0831 f
 - 3 NOTES
 
+<br>
+<br>
+
 ## 0 Kalman concepts *(I will redo this section soon...)*
 
 ![image](https://github.com/user-attachments/assets/b86f5407-34fc-483b-9572-81fb2c39713c)
