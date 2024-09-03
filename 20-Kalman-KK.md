@@ -128,16 +128,7 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 <br>
 <br>
 
--------------------------------------------------------
-
 ## 3 NOTES
-
-Master C++ & Linux | Full Course 24.08
-[SavvyNik](https://www.youtube.com/@SavvyNik)
-https://www.youtube.com/watch?v=VXvPpPCF7E0
-
-![image](https://github.com/user-attachments/assets/1a8707f6-3b05-4315-8d29-86172e572a14)
-
 
 
 Understand & Code a Kalman Filter in Python and C++ [Intro]
@@ -146,18 +137,6 @@ Understand & Code a Kalman Filter in Python and C++ [Intro]
 https://www.youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3
 
 ![image](https://github.com/user-attachments/assets/8a3a80f9-c56b-47ac-b36a-7c5ac5967d75)
-
-
-
-
-(NOT KALMAN) Yolov8 object tracking 100% native | Object detection with Python | Computer vision tutorial
-[Computer vision engineer](https://www.youtube.com/@ComputerVisionEngineer)
-https://www.youtube.com/watch?v=uMzOcCNKr5A
-
-![image](https://github.com/user-attachments/assets/63fb6de9-d96e-48b9-95f7-d05f93ee0a5e)
-
-
-
 
 
 [Play all](https://www.youtube.com/watch?v=X42HqGthOqs&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&pp=iAQB)
@@ -204,5 +183,31 @@ Designing Kalman Filters
 https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-Designing-Kalman-Filters.ipynb
 
 ![image](https://github.com/user-attachments/assets/8b397782-93e7-4c10-a757-314b1bf6e3b5)
+
+
+
+
+
+<br>
+<br>
+-------------------------------------------------------
+
+**NOT KALMAN**
+
+Master C++ & Linux | Full Course 24.08
+[SavvyNik](https://www.youtube.com/@SavvyNik)
+https://www.youtube.com/watch?v=VXvPpPCF7E0
+
+![image](https://github.com/user-attachments/assets/1a8707f6-3b05-4315-8d29-86172e572a14)
+
+
+
+(NOT KALMAN) Yolov8 object tracking 100% native | Object detection with Python | Computer vision tutorial
+[Computer vision engineer](https://www.youtube.com/@ComputerVisionEngineer)
+https://www.youtube.com/watch?v=uMzOcCNKr5A
+
+![image](https://github.com/user-attachments/assets/63fb6de9-d96e-48b9-95f7-d05f93ee0a5e)
+
+
 
 
