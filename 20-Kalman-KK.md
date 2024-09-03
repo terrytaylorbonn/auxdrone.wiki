@@ -120,6 +120,7 @@ Coursera course. Can take for free?? not tried it yet. self-driving cars.
 <br>
 <br>
 
+<!-- 
 ## 2 Other docs (in private dir for now (have passwords, tokens maybe)
 
 My working files. Some have confidential info.. will maybe published "sanitized" versions later.
@@ -127,6 +128,8 @@ My working files. Some have confidential info.. will maybe published "sanitized"
 I also have to get some real python skills, so exploring various topics hands-on. I take a course in Python from 24.10-12 in USA. Hope to make good progress, get advice from the prof, get certified.
 
 ![image](https://github.com/user-attachments/assets/4034c8c9-1f1d-4079-b547-0c8d517aeb20)
+
+-->
 
 <br>
 <br>
