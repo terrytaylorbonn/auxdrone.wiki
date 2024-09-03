@@ -5,7 +5,7 @@ Been making progress with demos ([docx's](https://drive.google.com/drive/folders
 Content:
 - 0 Kalman concepts (my viewpoint) 
 - 1 My main kalman working docs 
-- 2 From Epic 4 24.0831 f
+- 2 Matlab kalman (From Epic 4 24.0831)
 - 3 NOTES
 
 <br>
@@ -114,7 +114,7 @@ I also have to get some real python skills, so exploring various topics hands-on
 -->
 
 
-## 2 From EPIC 4 24.0831 
+## 2 Matlab kalman (From Epic 4 24.0831) 
 
 
 ![image](https://github.com/user-attachments/assets/40bc2c28-c8e2-43ad-965b-78ccc45ee821)
