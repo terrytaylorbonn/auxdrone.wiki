@@ -114,7 +114,6 @@
 **EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)**
 
 **(20) [Kalman KK](20-Kalman-KK)**
-- [Python (private)](https://drive.google.com/drive/folders/1KtNj08JEYhRWtaqbK_VhYIbNQV-YuwtQ)
 
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
