@@ -13,4 +13,4 @@ Before designing drones for specific missions (the next epic), its perhaps best 
 - [20a Project docs (cms+conf/jira)](20a-Project-docs). Focusing on basic project management tools. 
 - [20c Git](20c-Git). My own approach to understanding GIT.
 - [20d APIs (create, swagger, publish](20d-APIs-create-swagger-publish). Basic aspects of APIs. 
-- [20b End user (dev) docs](20b-End-user-docs). User Guides, Quick Starts, wikis, etc. 
+- [20e End user (dev) docs](20e-End-user-docs). User Guides, Quick Starts, wikis, etc. 
