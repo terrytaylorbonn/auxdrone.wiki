@@ -197,6 +197,30 @@ https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-D
 
 ![image](https://github.com/user-attachments/assets/8b397782-93e7-4c10-a757-314b1bf6e3b5)
 
+<br>
+<br>
+
+## 4 Python 
+
+- https://www.geeksforgeeks.org/python-design-patterns/?ref=outind
+- https://www.geeksforgeeks.org/software-design-patterns/
+- https://www.geeksforgeeks.org/pandas-tutorial/?ref=outind
+- https://www.geeksforgeeks.org/introduction-to-pandas-in-python/
+- https://www.geeksforgeeks.org/python-pandas-dataframe/
+- https://www.geeksforgeeks.org/introduction-to-pandas-in-python/
+- https://www.geeksforgeeks.org/creational-design-pattern/
+- https://www.geeksforgeeks.org/courses/master-python-complete-beginner-to-advanced?utm_campaign=256_python&utm_medium=shm&utm_source=gfgcontent&ref=shm
+- https://www.geeksforgeeks.org/python-programming-language-tutorial/
+- https://www.learnpython.org/
+
+
+
+
+
+
+
+
+
 
 
 <!--
