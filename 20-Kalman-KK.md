@@ -6,7 +6,7 @@ Content:
 - 0 Kalman concepts (my viewpoint) 
 - 1 My main kalman working docs 
 - 2 Matlab kalman (From Epic 4 24.0831)
-- 3 NOTES
+- 3 NOTES (search NickNair)
 
 <br>
 <br>
@@ -132,6 +132,16 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 <br>
 
 ## 3 NOTES
+
+
+https://colab.research.google.com/drive/1j5PNpZqCpuVx7-zxJMMQfHY8Ucl-jqD2#scrollTo=zIFHayI5EdSm
+
+https://github.com/NickNair/Multiple-Object-Tracking-using-Kalman-Filter?tab=readme-ov-file
+
+![image](https://github.com/user-attachments/assets/e0254900-7108-46e4-a640-f74ca77f9a86)
+
+
+
 
 
 Understand & Code a Kalman Filter in Python and C++ [Intro]
