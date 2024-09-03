@@ -113,7 +113,7 @@
 
 **EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)**
 
-**(20) [Python (+Kalman)](20-Python)**
+**(20) [Kalman KK)](20-Kalman-KK)**
 
 **(14) [Firmware dev (5)](Part-14-FW-dev)** 
   
