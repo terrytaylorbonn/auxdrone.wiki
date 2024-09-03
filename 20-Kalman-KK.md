@@ -5,10 +5,10 @@ Been making progress with demos ([docx's](https://drive.google.com/drive/folders
 
 
 Content:
-- 1 Kalman concepts (my viewpoint) 
-- 2 My main kalman working docs 
-- 3 From Epic 4 24.0831 f
-- 4 NOTES
+- 0 Kalman concepts (my viewpoint) 
+- 1 My main kalman working docs 
+- 2 From Epic 4 24.0831 f
+- 3 NOTES
 
 
 
@@ -38,7 +38,7 @@ Note above: Thats really sophisticated. And the UKR/RU military is for sure doin
 <br>
 <br>
 
-## 2 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
+## 1 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
 
 For now there are ~5 docs that are my working docs (for learning this stuff without assistance):
