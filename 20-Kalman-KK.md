@@ -131,8 +131,6 @@ I also have to get some real python skills, so exploring various topics hands-on
 
 -->
 
-<br>
-<br>
 
 ## 3 From EPIC 4 24.0831 
 
@@ -146,6 +144,10 @@ https://www.mathworks.com/help/vision/ug/using-kalman-filter-for-object-tracking
 https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=CRUX_lftnav
 
 ![image](https://github.com/user-attachments/assets/176004df-42f6-47e5-9109-a528afb2136d)
+
+
+<br>
+<br>
 
 -------------------------------------------------------
 
