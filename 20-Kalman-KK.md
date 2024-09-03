@@ -4,15 +4,9 @@
 Been making progress with demos ([docx's](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) EVEN WITH KYIV BLACKOUTS!!!, figuring out the kalman math. 
 
 
-
-
-<br>
-<br>
-
 Content:
-- 0 Kalman concepts (my best guesses) 
-- 1 My main kalman working docs 
-- 2 Other docs (mainly python tutorials (no kalman) in private dir)
+- 1 Kalman concepts (my viewpoint) 
+- 2 My main kalman working docs 
 - 3 From Epic 4 24.0831 f
 - 4 NOTES
 
