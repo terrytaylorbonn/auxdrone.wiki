@@ -1,14 +1,15 @@
 24.0903
 
 
-At this point you've 
+At this point you've learned the basic skills for building Ziptie AI drones. You've
 - Built and flown a drone
 - Added AI and autonomy
 
+This epic [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN) is different than previous epics. It focuses mainly on basic project management and end customer support topics. These topics are important for any real-world customer project. 
 
 <!-- (I, for one, would like to go into this topic because I've worked writing API docs in the past and probably will in the future). -->
 
-This epic [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN) is different than previous epics. It focuses mainly on basic project management and end customer support topics: 
+This epic focuse on the following topics:
 - [21.1 Project docs (cms+conf/jira)](21.1-Project-docs). Focusing on basic project management tools. 
 - [21.2 Git](21.2-Git). My own approach to learning GIT.
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs. 
