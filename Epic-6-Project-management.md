@@ -8,7 +8,7 @@ At this point you've
 
 <!-- (I, for one, would like to go into this topic because I've worked writing API docs in the past and probably will in the future). -->
 
-This epic [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN) is different than previous epics. It focuses mainly on basic project management topics: 
+This epic [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN) is different than previous epics. It focuses mainly on basic project management and end customer support topics: 
 - [21.1 Project docs (cms+conf/jira)](21.1-Project-docs). Focusing on basic project management tools. 
 - [21.2 Git](21.2-Git). My own approach to learning GIT.
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs. 
