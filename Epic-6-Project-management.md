@@ -9,11 +9,11 @@ This epic [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfi
 
 <!-- (I, for one, would like to go into this topic because I've worked writing API docs in the past and probably will in the future). -->
 
-This epic focuse on the following topics:
-- [21.1 Project docs (cms+conf/jira)](21.1-Project-docs). Focusing on basic project management tools. 
-- [21.2 Git](21.2-Git). My own approach to learning GIT.
-- [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs. 
-- [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, but I will try to find something I can post.
+This epic focuses on the following topics, using my own unique approach to summarizing and demo'ing the core topics:
+- [21.1 Project docs (cms+conf/jira)](21.1-Project-docs). The most widely used project management tools. 
+- [21.2 Git](21.2-Git). 
+- [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important). 
+- [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I can't use my own recent work examples. But I will try to find something I can post.
 
 ![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
 
