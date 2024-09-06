@@ -10,6 +10,8 @@ Content:
 - 4 Python
 - 5 Navigation (vectornav)
 
+https://www.kalmanfilter.net/default.aspx
+
 <br>
 <br>
 
