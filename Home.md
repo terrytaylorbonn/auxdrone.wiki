@@ -1,3 +1,7 @@
+
+![image](https://github.com/user-attachments/assets/3212edab-23a8-41b5-bab0-e8f02db855dc)
+
+
 *Recommended recent links of interest:*
 
 - *24.0901 [Epic 6 Project management](Epic-6-Project-management) created.*
