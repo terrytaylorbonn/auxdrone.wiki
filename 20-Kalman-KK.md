@@ -135,6 +135,9 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 
 ## 3 NOTES
 
+https://github.com/cbecker/kalman_python_cpp
+![image](https://github.com/user-attachments/assets/0216978f-d8bd-4f7c-b0b4-69b6b91bd2a3)
+
 
 https://colab.research.google.com/drive/1j5PNpZqCpuVx7-zxJMMQfHY8Ucl-jqD2#scrollTo=zIFHayI5EdSm
 
