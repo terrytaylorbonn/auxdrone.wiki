@@ -1,5 +1,4 @@
-![image](https://github.com/user-attachments/assets/af966459-85b0-4c89-86d9-15bbfd83055f)<br>
-*From https://www.kalmanfilter.net/default.aspx*
+![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
 
 *Recommended recent links of interest:*
