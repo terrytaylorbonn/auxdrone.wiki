@@ -1,4 +1,4 @@
-24.0903
+24.0906
 
 Been making progress with demos ([docx's](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) EVEN WITH KYIV BLACKOUTS!!!, figuring out the kalman math. 
 
@@ -8,6 +8,7 @@ Content:
 - 2 Matlab kalman (From Epic 4 24.0831)
 - 3 NOTES (search NickNair)
 - 4 Python
+- 5 Navigation (vectornav)
 
 <br>
 <br>
@@ -245,5 +246,9 @@ https://www.youtube.com/watch?v=uMzOcCNKr5A
 ![image](https://github.com/user-attachments/assets/63fb6de9-d96e-48b9-95f7-d05f93ee0a5e)
 
 -->
+
+## 5 Navigation (vectornav)
+
+https://www.vectornav.com/resources/inertial-navigation-primer 
 
 
