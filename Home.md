@@ -1,5 +1,6 @@
 
-![image](https://github.com/user-attachments/assets/3212edab-23a8-41b5-bab0-e8f02db855dc)
+![image](https://github.com/user-attachments/assets/3212edab-23a8-41b5-bab0-e8f02db855dc)<br>
+*From https://www.kalmanfilter.net/default.aspx*
 
 
 *Recommended recent links of interest:*
