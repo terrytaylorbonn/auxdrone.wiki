@@ -135,6 +135,10 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 
 ## 3 NOTES
 
+
+Kalman_filter.pdf on gdrive
+
+
 https://github.com/cbecker/kalman_python_cpp
 ![image](https://github.com/user-attachments/assets/0216978f-d8bd-4f7c-b0b4-69b6b91bd2a3)
 
