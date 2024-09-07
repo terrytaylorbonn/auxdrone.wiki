@@ -16,8 +16,10 @@ https://www.kalmanfilter.net/default.aspx
 https://grpc.io/docs/languages/python/basics/
 
 <br>
+
 -------------------------
 <br>
+
 
 ## 0 Kalman concepts *(I will redo this section soon...)*
 
@@ -173,16 +175,15 @@ Coursera course. Can take for free?? not tried it yet. self-driving cars.
 
 
 <br>
+
 ------------------------
+
 <br>
 
 
 
 
 ## 2 OTHER KALMAN WORKING DOCS
-
-
-<br>
 
 
 ### Visually Explained: Kalman Filters
