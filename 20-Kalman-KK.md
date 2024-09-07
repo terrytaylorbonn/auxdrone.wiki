@@ -36,6 +36,9 @@ I was (for a short time) working on a drone project (for an American NGO) for a 
 Note above: Thats really sophisticated. And the UKR/RU military is for sure doing some sophisticated stuff. I am, of course, not trying to "compete" with them, not trying to build something to give the Ukrainians (like that American NGO), but rather to learn the basics, taking inspiration from what they are probably doing.
 
 <br>
+
+---------------------------
+
 <br>
 
 ## 1 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
@@ -221,7 +224,9 @@ https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-D
 ![image](https://github.com/user-attachments/assets/8b397782-93e7-4c10-a757-314b1bf6e3b5)
 
 <br>
+
 -------------------------
+
 <br>
 
 
@@ -241,7 +246,9 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 
 
 <br>
+
 ---------------------------
+
 <br>
 
 ## 4 Python 
