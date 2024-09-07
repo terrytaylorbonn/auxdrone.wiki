@@ -5,8 +5,8 @@ Been making progress with demos ([docx's](https://drive.google.com/drive/folders
 Content:
 - 0 Kalman concepts (my viewpoint) 
 - 1 My main kalman working docs 
-- 3 OTHER KALMAN WORKING DOCS
-- 2 Matlab kalman (From Epic 4 24.0831)
+- 2 OTHER KALMAN WORKING DOCS
+- 3 Matlab kalman (From Epic 4 24.0831)
 - other
   - 4 Python
   - 5 Navigation (vectornav)
@@ -60,6 +60,7 @@ not done yet, these are more uni type...
 
 
 
+<br>
 
 
 #### #1a 21_33_kalman_motion_prediction_VC_.docx
@@ -81,6 +82,7 @@ https://www.youtube.com/watch?v=VJ-gB9izieU
 ![image](https://github.com/user-attachments/assets/0f175d8c-feaf-40af-8d93-361b8337cbd9)
 
 
+<br>
 
 #### #1b 20.1_33b_(36)_kalman_opencv_demos_v02_24.0830 
 
@@ -93,6 +95,7 @@ https://github.com/NickNair/Multiple-Object-Tracking-using-Kalman-Filter?tab=rea
 ![image](https://github.com/user-attachments/assets/e0254900-7108-46e4-a640-f74ca77f9a86)
 
 
+<br>
 
 
 
@@ -139,6 +142,7 @@ https://github.com/cbecker/kalman_python_cpp
 
 
 
+<br>
 
 
 #### #2b 20.1_32_kalman_rlabbe_.docx
@@ -147,6 +151,9 @@ Massive jupyter notebook. All examples work on my pc. For in depth study.
 
 ![image](https://github.com/user-attachments/assets/092b9abe-6b82-4414-95bf-d4f86a90c06c)
 
+<br>
+
+
 #### #3a 20.1_34_kalman_hkust_.docx
 
 Great conceptual overview. Finance. 
@@ -154,6 +161,7 @@ Great conceptual overview. Finance.
 ![image](https://github.com/user-attachments/assets/941c068d-d1fc-43c2-920c-630f4be6869a)
 
 
+<br>
 
 
 #### #3b 20.1_31_kalman_toronto_.docx 
@@ -161,20 +169,6 @@ Great conceptual overview. Finance.
 Coursera course. Can take for free?? not tried it yet. self-driving cars.
 
 ![image](https://github.com/user-attachments/assets/995a6073-a6aa-4e74-9d18-f4617e03ca73)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <br>
@@ -192,9 +186,10 @@ I also have to get some real python skills, so exploring various topics hands-on
 -->
 
 
-## 3 OTHER KALMAN WORKING DOCS
+## 2 OTHER KALMAN WORKING DOCS
 
 
+<br>
 
 
 ### Visually Explained: Kalman Filters
@@ -202,12 +197,14 @@ I also have to get some real python skills, so exploring various topics hands-on
 https://www.youtube.com/watch?v=IFeCIbljreY
 
 ![image](https://github.com/user-attachments/assets/f5822833-bfb9-40e1-b69a-b1038681b6c3)
+<br>
 
 ### Kalman Filter for Beginners
 [Augmented AI](https://www.youtube.com/@Augmented_AI)
 https://www.youtube.com/watch?v=bm3cwEP2nUo
 
 ![image](https://github.com/user-attachments/assets/ef444d88-244b-4cce-97cf-a7bbf6f9b227)
+<br>
 
 ### shane ross: Kalman Filter for Beginners, Part 1 - Recursive Filters & MATLAB Examples
 [Dr. Shane Ross](https://www.youtube.com/@ProfessorRoss)
@@ -215,12 +212,14 @@ https://www.youtube.com/watch?v=HCd-leV8OkU
 
 ![image](https://github.com/user-attachments/assets/fab46118-00f9-41bd-9d2c-7ff6d970b6a0)
 
+<br>
 
 ### State Estimation and Localization for Self-Driving Cars
 This course is part of [Self-Driving Cars Specialization](https://www.coursera.org/specializations/self-driving-cars)
 
 https://www.coursera.org/learn/state-estimation-localization-self-driving-cars
 ![image](https://github.com/user-attachments/assets/12de79df-748d-41a7-abb3-f1ed842e2854)
+<br>
 
 ### Designing Kalman Filters
 https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-Designing-Kalman-Filters.ipynb
