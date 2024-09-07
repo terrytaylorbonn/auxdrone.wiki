@@ -72,9 +72,27 @@ Great simple demo
 
 ![image](https://github.com/user-attachments/assets/c58ecf7c-eb80-4ca1-8350-c4b9d1bb0dc8)
 
+##### Using Kalman Filter to Predict Motion
+[VisualComputer](https://www.youtube.com/@visualcomputer5434)
+https://www.youtube.com/watch?v=VJ-gB9izieU
+
+
+![image](https://github.com/user-attachments/assets/0f175d8c-feaf-40af-8d93-361b8337cbd9)
+
+
+
 #### #1b 20.1_33b_(36)_kalman_opencv_demos_v02_24.0830 
 
-NICKNAIR
+ nicknair
+
+https://colab.research.google.com/drive/1j5PNpZqCpuVx7-zxJMMQfHY8Ucl-jqD2#scrollTo=zIFHayI5EdSm
+
+https://github.com/NickNair/Multiple-Object-Tracking-using-Kalman-Filter?tab=readme-ov-file
+
+![image](https://github.com/user-attachments/assets/e0254900-7108-46e4-a640-f74ca77f9a86)
+
+
+
 
 
 #### #2a 20.1_35_kalman_cpp_monk_.docx
@@ -90,6 +108,36 @@ Tracking example (@4200)
 At the end of docx I compare his equations to wiki versions and explain in simple english what it all means.
 
 ![image](https://github.com/user-attachments/assets/511ad1dd-5a05-44e3-9225-408377e189d2)
+
+
+
+
+##### cppmonk
+
+Understand & Code a Kalman Filter in Python and C++ [Intro]
+[CppMonk](https://www.youtube.com/@cppmonk3731)
+[Part 2, Python]
+https://www.youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3
+
+![image](https://github.com/user-attachments/assets/8a3a80f9-c56b-47ac-b36a-7c5ac5967d75)
+
+
+[Play all](https://www.youtube.com/watch?v=X42HqGthOqs&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&pp=iAQB)
+Understanding & Code a Kalman Filter: Python and C++
+[CppMonk](https://www.youtube.com/@cppmonk3731)
+8 videos 59,910 views Last updated on Aug 23, 2020
+https://www.youtube.com/playlist?list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA
+
+![image](https://github.com/user-attachments/assets/0182e2a6-58a3-40af-8933-aca3198e2a20)
+
+##### cbecker/kalman_python_cpp (suspicously similar to cppmonk :) )
+
+https://github.com/cbecker/kalman_python_cpp
+![image](https://github.com/user-attachments/assets/0216978f-d8bd-4f7c-b0b4-69b6b91bd2a3)
+
+
+
+
 
 
 #### #2b 20.1_32_kalman_rlabbe_.docx
@@ -163,42 +211,6 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 ## 3 NOTES
 
 
-### Kalman_filter.pdf on gdrive
-
-
-### cbecker/kalman_python_cpp
-
-https://github.com/cbecker/kalman_python_cpp
-![image](https://github.com/user-attachments/assets/0216978f-d8bd-4f7c-b0b4-69b6b91bd2a3)
-
-### nicknair
-
-https://colab.research.google.com/drive/1j5PNpZqCpuVx7-zxJMMQfHY8Ucl-jqD2#scrollTo=zIFHayI5EdSm
-
-https://github.com/NickNair/Multiple-Object-Tracking-using-Kalman-Filter?tab=readme-ov-file
-
-![image](https://github.com/user-attachments/assets/e0254900-7108-46e4-a640-f74ca77f9a86)
-
-
-
-
-### cppmonk
-
-Understand & Code a Kalman Filter in Python and C++ [Intro]
-[CppMonk](https://www.youtube.com/@cppmonk3731)
-[Part 2, Python]
-https://www.youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3
-
-![image](https://github.com/user-attachments/assets/8a3a80f9-c56b-47ac-b36a-7c5ac5967d75)
-
-
-[Play all](https://www.youtube.com/watch?v=X42HqGthOqs&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&pp=iAQB)
-Understanding & Code a Kalman Filter: Python and C++
-[CppMonk](https://www.youtube.com/@cppmonk3731)
-8 videos 59,910 views Last updated on Aug 23, 2020
-https://www.youtube.com/playlist?list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA
-
-![image](https://github.com/user-attachments/assets/0182e2a6-58a3-40af-8933-aca3198e2a20)
 
 
 ### Visually Explained: Kalman Filters
@@ -219,12 +231,6 @@ https://www.youtube.com/watch?v=HCd-leV8OkU
 
 ![image](https://github.com/user-attachments/assets/fab46118-00f9-41bd-9d2c-7ff6d970b6a0)
 
-### Using Kalman Filter to Predict Motion
-[VisualComputer](https://www.youtube.com/@visualcomputer5434)
-https://www.youtube.com/watch?v=VJ-gB9izieU
-
-
-![image](https://github.com/user-attachments/assets/0f175d8c-feaf-40af-8d93-361b8337cbd9)
 
 ### State Estimation and Localization for Self-Driving Cars
 This course is part of [Self-Driving Cars Specialization](https://www.coursera.org/specializations/self-driving-cars)
