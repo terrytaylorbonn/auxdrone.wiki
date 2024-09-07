@@ -36,10 +36,14 @@ Note above: Thats really sophisticated. And the UKR/RU military is for sure doin
 
 ## 1 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
+These 2 docs for the dot tracking algo:
+- visual computer (VC)
+- NickNair
 
-For now there are ~5 docs that are my working docs (for learning this stuff without assistance):
+![image](https://github.com/user-attachments/assets/c35b2e30-f1ff-4b2f-b459-8cc46a461501)
 
-![image](https://github.com/user-attachments/assets/25df6be2-89bd-4187-aa76-e1db028d0057)
+
+
 
 
 #### 1.33_kalman_motion_prediction_VC_.docx
