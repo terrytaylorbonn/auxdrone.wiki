@@ -16,6 +16,7 @@ https://www.kalmanfilter.net/default.aspx
 https://grpc.io/docs/languages/python/basics/
 
 <br>
+-------------------------
 <br>
 
 ## 0 Kalman concepts *(I will redo this section soon...)*
@@ -172,18 +173,10 @@ Coursera course. Can take for free?? not tried it yet. self-driving cars.
 
 
 <br>
+------------------------
 <br>
 
-<!-- 
-## 2 Other docs (in private dir for now (have passwords, tokens maybe)
 
-My working files. Some have confidential info.. will maybe published "sanitized" versions later.
-
-I also have to get some real python skills, so exploring various topics hands-on. I take a course in Python from 24.10-12 in USA. Hope to make good progress, get advice from the prof, get certified.
-
-![image](https://github.com/user-attachments/assets/4034c8c9-1f1d-4079-b547-0c8d517aeb20)
-
--->
 
 
 ## 2 OTHER KALMAN WORKING DOCS
@@ -227,6 +220,7 @@ https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-D
 ![image](https://github.com/user-attachments/assets/8b397782-93e7-4c10-a757-314b1bf6e3b5)
 
 <br>
+-------------------------
 <br>
 
 
@@ -246,6 +240,7 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 
 
 <br>
+---------------------------
 <br>
 
 ## 4 Python 
@@ -261,6 +256,11 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 - https://www.geeksforgeeks.org/python-programming-language-tutorial/
 - https://www.learnpython.org/
 
+<br>
+
+## 5 Navigation (vectornav)
+
+https://www.vectornav.com/resources/inertial-navigation-primer 
 
 
 
@@ -292,9 +292,5 @@ https://www.youtube.com/watch?v=uMzOcCNKr5A
 ![image](https://github.com/user-attachments/assets/63fb6de9-d96e-48b9-95f7-d05f93ee0a5e)
 
 -->
-
-## 5 Navigation (vectornav)
-
-https://www.vectornav.com/resources/inertial-navigation-primer 
 
 
