@@ -42,6 +42,15 @@ These 2 docs for the dot tracking algo:
 
 ![image](https://github.com/user-attachments/assets/c35b2e30-f1ff-4b2f-b459-8cc46a461501)
 
+Hands on great videos
+- cppmonk (vscode)
+- rlabbe (notebook)
+
+![image](https://github.com/user-attachments/assets/57f9edec-91ab-4282-8a67-1179e8370d6c)
+
+
+
+
 
 
 
