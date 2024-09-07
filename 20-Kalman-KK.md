@@ -191,24 +191,7 @@ I also have to get some real python skills, so exploring various topics hands-on
 -->
 
 
-## 2 Matlab kalman (From Epic 4 24.0831) 
-
-
-![image](https://github.com/user-attachments/assets/40bc2c28-c8e2-43ad-965b-78ccc45ee821)
-
-https://www.mathworks.com/help/vision/ug/using-kalman-filter-for-object-tracking.html
-
-![image](https://github.com/user-attachments/assets/dfcc06ba-f8a2-4055-83a7-b671a0232fbf)
-
-https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=CRUX_lftnav
-
-![image](https://github.com/user-attachments/assets/176004df-42f6-47e5-9109-a528afb2136d)
-
-
-<br>
-<br>
-
-## 3 NOTES
+## 3 OTHER KALMAN WORKING DOCS
 
 
 
@@ -242,6 +225,25 @@ https://www.coursera.org/learn/state-estimation-localization-self-driving-cars
 https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-Designing-Kalman-Filters.ipynb
 
 ![image](https://github.com/user-attachments/assets/8b397782-93e7-4c10-a757-314b1bf6e3b5)
+
+<br>
+<br>
+
+
+
+## 2 Matlab kalman (From Epic 4 24.0831) 
+
+
+![image](https://github.com/user-attachments/assets/40bc2c28-c8e2-43ad-965b-78ccc45ee821)
+
+https://www.mathworks.com/help/vision/ug/using-kalman-filter-for-object-tracking.html
+
+![image](https://github.com/user-attachments/assets/dfcc06ba-f8a2-4055-83a7-b671a0232fbf)
+
+https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=CRUX_lftnav
+
+![image](https://github.com/user-attachments/assets/176004df-42f6-47e5-9109-a528afb2136d)
+
 
 <br>
 <br>
