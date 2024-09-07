@@ -48,6 +48,12 @@ Hands on great videos
 
 ![image](https://github.com/user-attachments/assets/57f9edec-91ab-4282-8a67-1179e8370d6c)
 
+not done yet
+- hk
+- toronto
+- (pdf reference)
+
+![image](https://github.com/user-attachments/assets/1320a63d-4b30-4420-a599-6b74ad561c44)
 
 
 
