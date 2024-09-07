@@ -37,21 +37,21 @@ Note above: Thats really sophisticated. And the UKR/RU military is for sure doin
 ## 1 My main kalman working docs in [(click here to view in gdrive)](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
 These 2 docs for the dot tracking algo:
-- visual computer (VC)
-- NickNair
+- #1a visual computer (VC)
+- #1b NickNair
 
 ![image](https://github.com/user-attachments/assets/c35b2e30-f1ff-4b2f-b459-8cc46a461501)
 
 Hands on great videos
-- cppmonk (vscode)
-- rlabbe (notebook)
+- #2a cppmonk (vscode)
+- #2b rlabbe (notebook)
 
 ![image](https://github.com/user-attachments/assets/57f9edec-91ab-4282-8a67-1179e8370d6c)
 
-not done yet
-- hk
-- toronto
-- (pdf reference)
+not done yet, these are more uni type...
+- #3a hk
+- #3b toronto
+- #3c (pdf reference)
 
 ![image](https://github.com/user-attachments/assets/1320a63d-4b30-4420-a599-6b74ad561c44)
 
@@ -61,7 +61,7 @@ not done yet
 
 
 
-#### 1.33_kalman_motion_prediction_VC_.docx
+#### #1a 21_33_kalman_motion_prediction_VC_.docx
 
 Great simple demo 
 - tracks a red dot moving in front of 920 camera
@@ -72,8 +72,12 @@ Great simple demo
 
 ![image](https://github.com/user-attachments/assets/c58ecf7c-eb80-4ca1-8350-c4b9d1bb0dc8)
 
+#### #1b 20.1_33b_(36)_kalman_opencv_demos_v02_24.0830 
 
-#### 1.35_kalman_cpp_monk_.docx
+NICKNAIR
+
+
+#### #2a 20.1_35_kalman_cpp_monk_.docx
 
 My version of The best intro youtube to python kalman (has git). step by step , works. 
 
@@ -88,13 +92,13 @@ At the end of docx I compare his equations to wiki versions and explain in simpl
 ![image](https://github.com/user-attachments/assets/511ad1dd-5a05-44e3-9225-408377e189d2)
 
 
-#### 1.32_kalman_rlabbe_.docx
+#### #2b 20.1_32_kalman_rlabbe_.docx
 
 Massive jupyter notebook. All examples work on my pc. For in depth study.
 
 ![image](https://github.com/user-attachments/assets/092b9abe-6b82-4414-95bf-d4f86a90c06c)
 
-#### 1.34_kalman_hkust_.docx
+#### #3a 20.1_34_kalman_hkust_.docx
 
 Great conceptual overview. Finance. 
 
@@ -103,7 +107,7 @@ Great conceptual overview. Finance.
 
 
 
-#### 1.31_kalman_toronto_.docx 
+#### #3b 20.1_31_kalman_toronto_.docx 
 
 Coursera course. Can take for free?? not tried it yet. self-driving cars.
 
