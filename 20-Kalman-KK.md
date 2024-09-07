@@ -1,4 +1,4 @@
-24.0906
+24.0907
 
 Been making progress with demos ([docx's](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) EVEN WITH KYIV BLACKOUTS!!!, figuring out the kalman math. 
 
@@ -140,12 +140,15 @@ https://www.mathworks.com/help/vision/tracking-and-motion-estimation.html?s_tid=
 ## 3 NOTES
 
 
-Kalman_filter.pdf on gdrive
+### Kalman_filter.pdf on gdrive
 
+
+### cbecker/kalman_python_cpp
 
 https://github.com/cbecker/kalman_python_cpp
 ![image](https://github.com/user-attachments/assets/0216978f-d8bd-4f7c-b0b4-69b6b91bd2a3)
 
+### nicknair
 
 https://colab.research.google.com/drive/1j5PNpZqCpuVx7-zxJMMQfHY8Ucl-jqD2#scrollTo=zIFHayI5EdSm
 
@@ -156,6 +159,7 @@ https://github.com/NickNair/Multiple-Object-Tracking-using-Kalman-Filter?tab=rea
 
 
 
+### cppmonk
 
 Understand & Code a Kalman Filter in Python and C++ [Intro]
 [CppMonk](https://www.youtube.com/@cppmonk3731)
@@ -174,38 +178,38 @@ https://www.youtube.com/playlist?list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA
 ![image](https://github.com/user-attachments/assets/0182e2a6-58a3-40af-8933-aca3198e2a20)
 
 
-Visually Explained: Kalman Filters
+### Visually Explained: Kalman Filters
 [Visually Explained](https://www.youtube.com/@VisuallyExplained)
 https://www.youtube.com/watch?v=IFeCIbljreY
 
 ![image](https://github.com/user-attachments/assets/f5822833-bfb9-40e1-b69a-b1038681b6c3)
 
-Kalman Filter for Beginners
+### Kalman Filter for Beginners
 [Augmented AI](https://www.youtube.com/@Augmented_AI)
 https://www.youtube.com/watch?v=bm3cwEP2nUo
 
 ![image](https://github.com/user-attachments/assets/ef444d88-244b-4cce-97cf-a7bbf6f9b227)
 
-Kalman Filter for Beginners, Part 1 - Recursive Filters & MATLAB Examples
+### shane ross: Kalman Filter for Beginners, Part 1 - Recursive Filters & MATLAB Examples
 [Dr. Shane Ross](https://www.youtube.com/@ProfessorRoss)
 https://www.youtube.com/watch?v=HCd-leV8OkU
 
 ![image](https://github.com/user-attachments/assets/fab46118-00f9-41bd-9d2c-7ff6d970b6a0)
 
-Using Kalman Filter to Predict Motion
+### Using Kalman Filter to Predict Motion
 [VisualComputer](https://www.youtube.com/@visualcomputer5434)
 https://www.youtube.com/watch?v=VJ-gB9izieU
 
 
 ![image](https://github.com/user-attachments/assets/0f175d8c-feaf-40af-8d93-361b8337cbd9)
 
-State Estimation and Localization for Self-Driving Cars
+### State Estimation and Localization for Self-Driving Cars
 This course is part of [Self-Driving Cars Specialization](https://www.coursera.org/specializations/self-driving-cars)
 
 https://www.coursera.org/learn/state-estimation-localization-self-driving-cars
 ![image](https://github.com/user-attachments/assets/12de79df-748d-41a7-abb3-f1ed842e2854)
 
-Designing Kalman Filters
+### Designing Kalman Filters
 https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/08-Designing-Kalman-Filters.ipynb
 
 ![image](https://github.com/user-attachments/assets/8b397782-93e7-4c10-a757-314b1bf6e3b5)
