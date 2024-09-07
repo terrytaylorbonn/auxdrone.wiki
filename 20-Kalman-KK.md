@@ -5,10 +5,11 @@ Been making progress with demos ([docx's](https://drive.google.com/drive/folders
 Content:
 - 0 Kalman concepts (my viewpoint) 
 - 1 My main kalman working docs 
+- 3 OTHER KALMAN WORKING DOCS
 - 2 Matlab kalman (From Epic 4 24.0831)
-- 3 NOTES (search NickNair)
-- 4 Python
-- 5 Navigation (vectornav)
+- other
+  - 4 Python
+  - 5 Navigation (vectornav)
 
 https://www.kalmanfilter.net/default.aspx
 
