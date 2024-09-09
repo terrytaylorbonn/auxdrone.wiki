@@ -1,5 +1,7 @@
 24.0903
 
+NOTE: I am in the process of integrating some of the work I have done on APIs/GIT in the past into this section. THis is a WIP.
+
 
 At this point you've learned the basic skills for building Ziptie AI drones. You've
 - Built and flown a drone
