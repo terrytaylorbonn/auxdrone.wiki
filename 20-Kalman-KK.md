@@ -1,4 +1,4 @@
-24.0907
+24.0910
 
 Been making progress with demos ([docx's](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) EVEN WITH KYIV BLACKOUTS!!!, figuring out the kalman math. 
 
@@ -14,6 +14,10 @@ Content:
 https://www.kalmanfilter.net/default.aspx
 
 https://grpc.io/docs/languages/python/basics/
+
+Kalman Filter Explained With Python Code
+[Robo Code Insights](https://www.youtube.com/@RoboCodeHub)
+https://www.youtube.com/watch?v=jn8vQSEGmuM&t=575s
 
 <br>
 
