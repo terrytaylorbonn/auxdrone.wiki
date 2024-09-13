@@ -2,20 +2,14 @@
 
 <br>
 
-# 1 API basic process
-
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1):
 
 
 
-There are basically 3 phases to APIs:
-- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
-- #2 Generate Swagger (#2a generate from code, #2b manually create)
-- #3 Publish (to web)
 
 <br>
 
-# DOCUMENTED 
+# 1 Documents
 
 ![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
 
@@ -23,11 +17,15 @@ There are basically 3 phases to APIs:
 
 
 
-# TODO 
+# 2 Todo 
+
+The Todo entries are organized by the 3 phases of APIs:
+- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
+- #2 Generate Swagger (#2a generate from code, #2b manually create)
+- #3 Publish (to web)
+
 
 ## #1 Create (API)
-
-![image](https://github.com/user-attachments/assets/b111eb3d-acd1-46f9-9f7e-ec6ee2e79585)
 
 (hard to undrestand, 3 hours)
 FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc)
@@ -100,9 +98,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 - stoplight 
 - mulesoft
 
-<br>
-
-## 4 Web socket APIs ??
+### Web socket APIs ??
 
 - mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
 - amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
@@ -113,7 +109,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 <br>
 
 
-## 6 Notes
+# 3 Notes
 
 
 #### GIT (techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication
