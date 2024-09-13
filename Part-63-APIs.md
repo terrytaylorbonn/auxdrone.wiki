@@ -2,9 +2,7 @@
 
 <br>
 
-I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs are on the [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).
-
-I am still hacking this out, not sure how to organize, but for now like this:
+I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. I am still hacking this out, not sure how to organize, but for now like this:
 - 1 Documents (written so far; lab notes)
 - 2 Todo (URLs to items of interest)
 - 3 Notes 
@@ -15,7 +13,7 @@ I am still hacking this out, not sure how to organize, but for now like this:
 
 # 1 Documents
 
-Docs as of 24.0913.
+WIP docs are on the [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). 
 
 ![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
 
