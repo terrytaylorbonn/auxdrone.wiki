@@ -2,7 +2,7 @@
 
 <br>
 
-[Gdrive (WIP; only a few test docs available for now; needs to be reorg'd)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
+[Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP; only a few test docs available for now; needs to be reorg'd)
 
 <br>
 
