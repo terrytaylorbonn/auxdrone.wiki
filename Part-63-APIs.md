@@ -10,8 +10,8 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
 ![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
 
 There are basically 3 phases to APIs:
-- #1 Create (API). Just the basics. Like FastApi (which 
-- #2 Generate Swagger (generate from code, manually create)
+- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
+- #2 Generate Swagger (#2a generate from code, #2b manually create)
 - #3 Publish (to web)
 
 <br>
