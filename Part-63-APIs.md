@@ -56,9 +56,44 @@ The Todo entries are organized by the 3 phases of APIs:
 
 ## #2 Swagger
 
-### #2a Generate from code
+### #2a-1 Generate from code - SWASHBUCKLE
 
-- Swashbuckle
+
+### #2a-2 Generate from code - SPHINX
+
+- >>(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
+  - https://github.com/RGGH/jubilant-lamp
+  - https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/
+  - ![image](https://github.com/user-attachments/assets/f47b13b3-4ac8-4097-8b2b-d860219978d9)
+
+#### (GIT) Sphinx - How to generate documentation from python doc strings - Five + Minutes on Tips and Tricks
+
+[Learn Programming with Joel](https://www.youtube.com/@learnprogrammingwithjoel5654)
+
+https://www.youtube.com/watch?v=BWIrhgCAae0
+
+![image](https://github.com/user-attachments/assets/25af0965-c535-4c00-8b0f-c352d714bf93)
+
+
+
+
+
+#### $25 Introduction to Sphinx Python Document Generation 
+
+[Real Python](https://www.youtube.com/@realpython)
+
+https://www.youtube.com/watch?v=nZttMg_n_s0
+
+Documenting Python Projects With Sphinx and Read the Docs (Overview)
+
+https://realpython.com/lessons/python-sphinx-overview/
+
+![image](https://github.com/user-attachments/assets/8ac4ed63-5080-413a-828e-8f37201e5c23)
+
+
+
+
+
 
 ### #2b Manually create 
 
@@ -129,48 +164,6 @@ The Todo entries are organized by the 3 phases of APIs:
 
 
 
-
-
-
-
-
-#### >> (GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation
-
-[Python 360](https://www.youtube.com/@python360)
-
-https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/
-
-https://github.com/RGGH/jubilant-lamp
-
-https://www.youtube.com/watch?v=bjUkCCn2VoU
-
-![image](https://github.com/user-attachments/assets/ddcea048-c847-4f5d-bece-9584707ad6ec)
-
-
-
-#### (GIT) Sphinx - How to generate documentation from python doc strings - Five + Minutes on Tips and Tricks
-
-[Learn Programming with Joel](https://www.youtube.com/@learnprogrammingwithjoel5654)
-
-https://www.youtube.com/watch?v=BWIrhgCAae0
-
-![image](https://github.com/user-attachments/assets/25af0965-c535-4c00-8b0f-c352d714bf93)
-
-
-
-
-
-#### $25 Introduction to Sphinx Python Document Generation 
-
-[Real Python](https://www.youtube.com/@realpython)
-
-https://www.youtube.com/watch?v=nZttMg_n_s0
-
-Documenting Python Projects With Sphinx and Read the Docs (Overview)
-
-https://realpython.com/lessons/python-sphinx-overview/
-
-![image](https://github.com/user-attachments/assets/8ac4ed63-5080-413a-828e-8f37201e5c23)
 
 
 
