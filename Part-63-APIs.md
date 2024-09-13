@@ -3,9 +3,9 @@
 <br>
 
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1):
-- 1 Documents
-- 2 Todo 
-- 3 Notes
+- 1 Documents (written so far; lab notes)
+- 2 Todo (URLs to items of interest)
+- 3 Notes 
 
 
 <br>
