@@ -1,4 +1,4 @@
-24.0903
+24.0913
 
 This section discusses draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1QMMUn1t2mQTjbGdW4Fi0zVjKfjsE5_51)
 for:
@@ -17,8 +17,7 @@ I plan to describe here
 
 ## Confluence / Jira
 
-![image](https://github.com/user-attachments/assets/f289e20f-fcd2-4c4a-9389-bd08aef53bf9)
-
+![image](https://github.com/user-attachments/assets/fec2c5a8-947e-47ef-9dc4-e1d5513c4fdf)
 
 I started writing a Confluence "Getting Started" that demos Confluence from a perspective that I have never seen. Basically I do the following:
 - get a trial version (cloud)
