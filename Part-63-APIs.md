@@ -185,7 +185,7 @@ The Todo entries are organized by the 3 phases of APIs:
 <br>
 
 
-# 4 Notes =================================
+# 4 Notes 
 
 #### uvicorn.org/
 
