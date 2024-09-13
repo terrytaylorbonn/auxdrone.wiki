@@ -3,8 +3,27 @@
 <br>
 
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. I am still hacking this out, not sure how to organize, but for now like this:
+
+- #1 Create (API)
+  - #1a REST
+  - #1b GraphQL
+  - #1c Websocket, RPC, etc ??
+- #2 Generate contract 
+  - #2a REST (Swagger)
+    - #2a-1 Generate from code - SWASHBUCKLE
+    - #2a-2 Generate from code - SPHINX
+    - #2a-3 Manually create
+  - #2b graphql (just use schema, or generate something ?) 
+- #3 Publish API docs
+  - #3a Publish REST (to web)
+  - #3b Publish graphql (doc gen) 
+- #4 Testing
+  - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
+ 
+
+OLD
 - 1 Documents (goal is to write these.. mess right now...)
-- 2 Todo (URLs to items of interest)
+- 2 Demos (URLs to items of interest)
   - #1 Create (API)
     - #1a REST
     - #1b GraphQL
@@ -17,7 +36,6 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
   - #3b Publish graphql (doc gen) 
   - #4 Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
 - 3 Notes 
-
 
 <br>
 <br>
