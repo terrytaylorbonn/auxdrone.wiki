@@ -36,7 +36,7 @@ The Todo entries are organized by the 3 phases of APIs:
 
 - (good slow speech, clear) FastAPI - A python framework ([Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)) https://www.youtube.com/watch?v=7t2alSnE2-I 
   
-- How to Use FastAPI: A Detailed Python Tutorial ([ArjanCodes](https://www.youtube.com/@ArjanCodes)) https://www.youtube.com/watch?v=SORiTsvnU28 
+- (GIT) How to Use FastAPI: A Detailed Python Tutorial ([ArjanCodes](https://www.youtube.com/@ArjanCodes)) https://www.youtube.com/watch?v=SORiTsvnU28 
 
 
 
