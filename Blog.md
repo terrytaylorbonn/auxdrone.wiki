@@ -1,10 +1,10 @@
-24.0808
+24.0808, 0913
 
 TODO: 
 - 13.4-1_.docx @ end of S3E4 dusty: "@1700 this is tracking by detections. IN a real app, need temporal based kalman filtering on the results, so taht there is frame to frame tracking."
 - update wiki overview
 - [best sbc's](https://www.youtube.com/watch?v=Cbr28iZDPFA)
-
+- (24.12) https://www.youtube.com/watch?v=yvufK0LV1w0    Object Tracking and Following with a Drone Using Pixhawk and ROS2 w/ XRCE-DDS - Farhang Naderi, URI  [PX4 Autopilot - Open Source Flig](https://www.youtube.com/@PX4Autopilot)
 
 <br>
 
