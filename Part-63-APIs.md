@@ -49,6 +49,9 @@ The Todo entries are organized by the 3 phases of APIs:
 
 - ***(NetNinja, 90mins) GraphQL Course for Beginners [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
 
+- ($2, no Gpay) GraphQL Crash Course https://netninja.dev/p/graphql-crash-course
+
+
 ### #1c Web socket APIs ??
 
 - mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
