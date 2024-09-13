@@ -11,6 +11,7 @@ This part will cover the 3 phases of APIs (as I understand them.. this org is my
 - #2 Generate contract docs (front/back)
 - #3 Publish (to web)
 - #4 Testing
+- X Notes
 
 <br>
 
