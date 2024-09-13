@@ -23,7 +23,7 @@ This epic focuses on the following topics, using my own unique approach for summ
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important). 
 - [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I can't use my own recent work examples. But I will try to find something I can post.
 ![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
--->
+
 
 ------------------
 
@@ -33,4 +33,4 @@ Note: My convention throughout this wiki is that Epics have multiple parts, each
 
 
   ![image](https://github.com/user-attachments/assets/ba649d74-bea3-484e-830e-3e09c3ad771d)
-
+-->
