@@ -31,13 +31,35 @@ The Todo entries are organized by the 3 phases of APIs:
 
 ## #1 Create (API)
 
-- (hard to undrestand, 3 hours) FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc)
+- (hard to undrestand, 3 hours) FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc) https://www.youtube.com/watch?v=7_3TnuQ4EVY
   - [Describly](https://www.youtube.com/@Describly)
-  - https://www.youtube.com/watch?v=7_3TnuQ4EVY
 
-- (good slow speech, clear) FastAPI - A python framework | Full Course
+
+- (good slow speech, clear) FastAPI - A python framework | Full Course https://www.youtube.com/watch?v=7t2alSnE2-I
   - [Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)
-  - https://www.youtube.com/watch?v=7t2alSnE2-I
+  
+- How to Use FastAPI: A Detailed Python Tutorial https://www.youtube.com/watch?v=SORiTsvnU28
+  - [ArjanCodes](https://www.youtube.com/@ArjanCodes)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+How to Use FastAPI: A Detailed Python Tutorial
+
+[ArjanCodes](https://www.youtube.com/@ArjanCodes)
 
 ### Web socket APIs ??
 
