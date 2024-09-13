@@ -96,7 +96,7 @@ OLD
 ### #2a-1 Swashbuckele
 
 
-### #2a-2 SphinxX
+### #2a-2 Sphinx
 
 - ***(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
   - https://github.com/RGGH/jubilant-lamp
