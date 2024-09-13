@@ -5,7 +5,8 @@
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. I am still hacking this out, not sure how to organize, but for now like this:
 - 1 Documents (written so far; lab notes)
 - 2 Todo (URLs to items of interest)
-- 3 Notes 
+- 3 Postman
+- 4 Notes 
 
 
 <br>
