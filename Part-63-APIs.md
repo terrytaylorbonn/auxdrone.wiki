@@ -6,6 +6,11 @@
 
 <br>
 
+The goals of this part include 
+- Collect any personal (non-confidential customer) docs that I might have (Gitbook demos, etc).
+- Research (hands on demos) the latest tools.
+- Provide my own "big picture" conceptual overview (as is my habit :) )
+
 This part will cover the 3 phases (#1-3 below) of APIs (as I understand them; the org of this part is my own):
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
