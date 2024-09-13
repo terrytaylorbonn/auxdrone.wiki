@@ -3,7 +3,7 @@
 <br>
 
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. I am still hacking this out, not sure how to organize, but for now like this:
-- 1 Documents (written so far; lab notes)
+- 1 Documents (goal is to write these.. mess right now...)
 - 2 Todo (URLs to items of interest)
   - #1 Create (API)
     - #1a REST
