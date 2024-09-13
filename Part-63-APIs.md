@@ -5,7 +5,7 @@
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN):
 
 
-![image](https://github.com/user-attachments/assets/c8ee46c4-c257-4a3e-9d73-d78182d7c1eb)
+![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
 
 Later I will reorg the content and present as 3 basic concepts:
 
