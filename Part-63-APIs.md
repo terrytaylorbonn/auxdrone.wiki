@@ -9,22 +9,11 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
     - #1a REST
     - #1b GraphQL
     - #1c Web socket APIs ??
-  - #2 Swagger
+  - #2 Swagger (generate)
     - #2a-1 Generate from code - SWASHBUCKLE
     - #2a-2 Generate from code - SPHINX
     - #2b Manually create
-
-
-
-
-
-
-
-
-
-
-
-
+  - #3 graphql (doc gen) 
 - 3 Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
 - 4 Notes 
 
@@ -160,6 +149,24 @@ The Todo entries are organized by the 3 phases of APIs:
 - soapui (smartbear) https://www.soapui.org/
 - stoplight 
 - mulesoft
+
+<br>
+
+## #3 graphql (doc gen) 
+
+- *docs.github.com/en/graphql/reference/queries
+- nordicapis.com/how-to-autogenerate-graphql-api-documentation/
+  - 1. SpectaQL
+  - 2. Magidoc
+  - 3. DociQL
+  - 4. Graphql-docs
+  - 5. GraphDoc
+  - Learn The GraphQL Schema
+- GraphQL schema itself can include a lot of documentation. You can add descriptions to every field
+- github.com/magidoc-org/magidoc
+- github.com/anvilco/spectaql
+- developer.ibm.com/articles/awb-creating-static-documentation-graphql-apis-using-graphql/
+  - https://register.saas.ibm.com/apic/trial/aws?cm_sp=ibmdev-_-developer-_-trial
 
 <br>
 <br>
