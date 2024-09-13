@@ -41,23 +41,6 @@ The Todo entries are organized by the 3 phases of APIs:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-How to Use FastAPI: A Detailed Python Tutorial
-
-[ArjanCodes](https://www.youtube.com/@ArjanCodes)
-
 ### Web socket APIs ??
 
 - mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
