@@ -112,7 +112,12 @@ The Todo entries are organized by the 3 phases of APIs:
 <br>
 
 
-# 3 Notes
+# 3 Notes =================================
+
+#### uvicorn.org/
+
+![image](https://github.com/user-attachments/assets/64ee27da-6fe1-4da4-bce1-50194260592f)
+
 
 
 #### GIT (techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication
