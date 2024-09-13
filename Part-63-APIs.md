@@ -20,8 +20,8 @@ Details
   - #1c Websocket, RPC, etc ??
 - #2 Generate contract docs 
   - #2a REST (Swagger)
-    - #2a-1 Generate from code - SWASHBUCKLE
-    - #2a-2 Generate from code - SPHINX
+    - #2a-1 Swashbuckle
+    - #2a-2 Sphinx
     - #2a-3 Manually create
   - #2b graphql (just use schema, or generate something ?) 
 - #3 Publish API docs
@@ -93,10 +93,10 @@ OLD
 
 ## #2a REST (swagger) 
 
-### #2a-1 Generate from code - SWASHBUCKLE
+### #2a-1 Swashbuckele
 
 
-### #2a-2 Generate from code - SPHINX
+### #2a-2 SphinxX
 
 - ***(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
   - https://github.com/RGGH/jubilant-lamp
