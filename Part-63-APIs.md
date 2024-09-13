@@ -23,7 +23,7 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
 
 # 1 Documents
 
-WIP docs are on the [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). 
+WIP docs are on the [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Kind of a mess... still experimented around to figure out how to organize all of this...
 
 ![image](https://github.com/user-attachments/assets/322db0fd-2a6f-4f86-b6b1-76db6f2371e3)
 
