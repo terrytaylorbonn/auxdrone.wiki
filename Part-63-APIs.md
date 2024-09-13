@@ -2,7 +2,7 @@
 
 <br>
 
-I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).
+I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs are on the [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).
 
 I am still hacking this out, not sure how to organize, but for now like this:
 - 1 Documents (written so far; lab notes)
