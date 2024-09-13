@@ -1,6 +1,6 @@
 24.0903
 
-This section discusses draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN)
+This section discusses draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1QMMUn1t2mQTjbGdW4Fi0zVjKfjsE5_51)
 for:
 - CMS (content management systems) (and content creation)
 - Confluence
