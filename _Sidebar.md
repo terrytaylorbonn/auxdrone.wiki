@@ -125,12 +125,15 @@
 
 -------------------------
 
-**EPIC 6 – [Project management](Epic-6-Project-management)** 24.0903
+**EPIC 6 – [Project management](Epic-6-Project-management)** 24.0913
 
-- [21.1 Project docs (cms+conf/jira)](21.1-Project-docs)
-- [21.2 Git](21.2-Git) 
-- [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish)  
-- [21.4 End user (dev) docs](21.4-End-user-docs) 
+** (61) Project docs (cms+conf/jira)](Part-61-Project-docs)**
+
+** (62) Git](Part-62-Git)** 
+
+** (63) APIs (create, swagger, publish](Part-63-APIs)**  
+
+** (64) End user (dev) docs](Part-64-End-user-docs)** 
 
 <!-- - [20d Confluence/Jira](20d-Confluence-Jira)  -->
 
