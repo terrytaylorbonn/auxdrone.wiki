@@ -1,6 +1,6 @@
 24.0913
 
-I have used GIT in all recent projects I have worked on. Lately I have been exploring the entired GIT ecosystem, and documenting what I have done. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN):
+I have used GIT in all recent projects I have worked on. Lately I have been exploring the entired GIT ecosystem, and documenting what I have done. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):
 
 ![image](https://github.com/user-attachments/assets/c860f7dc-a29c-468d-8a9b-8cd7b106a4d7)
 
