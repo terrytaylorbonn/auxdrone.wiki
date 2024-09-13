@@ -29,7 +29,8 @@ Details
   - #3b Publish graphql (doc gen) 
 - #4 Testing
   - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
- 
+
+<!-- 
 <br>
 
 OLD
@@ -47,6 +48,7 @@ OLD
   - #3b Publish graphql (doc gen) 
   - #4 Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
 - 3 Notes 
+-->
 
 <br>
 <br>
