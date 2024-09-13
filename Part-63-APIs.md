@@ -32,6 +32,10 @@ The Todo entries are organized by the 3 phases of APIs:
 ## #1 Create (API)
 
 
+- (GIT, 24mins, techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication [Akamai Developer] 
+ (https://www.youtube.com/@AkamaiDeveloper)
+
+
 - (GIT, 20mins, good) How to Use FastAPI: A Detailed Python Tutorial ([ArjanCodes](https://www.youtube.com/@ArjanCodes)) https://www.youtube.com/watch?v=SORiTsvnU28 
 
 - (GIT, 4hrs, good audio) FastAPI - A python framework ([Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)) https://www.youtube.com/watch?v=7t2alSnE2-I 
@@ -121,14 +125,6 @@ The Todo entries are organized by the 3 phases of APIs:
 ![image](https://github.com/user-attachments/assets/64ee27da-6fe1-4da4-bce1-50194260592f)
 
 
-
-#### GIT (techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication
-
-[Akamai Developer](https://www.youtube.com/@AkamaiDeveloper)
-
-https://www.youtube.com/watch?v=5GxQ1rLTwaU
-
-![image](https://github.com/user-attachments/assets/369bcf53-6545-4ebc-997a-80ba74e28231)
 
 
 
