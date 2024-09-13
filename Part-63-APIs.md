@@ -38,7 +38,7 @@ The Todo entries are organized by the 3 phases of APIs:
   
 - (GIT, 3.5 hrs, terrible english) FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc) ([Describly](https://www.youtube.com/@Describly)) https://www.youtube.com/watch?v=7_3TnuQ4EVY 
 
-- (subscribe? music, 23.06) How to build a React + FastAPI application (Full Stack Guide) [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=0zb2kohYZIM
+- (subscribe? 51 mins, music, 23.06) How to build a React + FastAPI application (Full Stack Guide) [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=0zb2kohYZIM  In this step-by-step tutorial on building a full-stack web application. We'll be using React for the frontend, FastAPI for the backend, and SQLite as our database, supported by SQLAlchemy and Pydantic
 
 
 ### Web socket APIs ??
