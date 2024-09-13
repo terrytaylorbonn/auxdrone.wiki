@@ -31,14 +31,20 @@ The Todo entries are organized by the 3 phases of APIs:
 
 ## #1 Create (API)
 
-(hard to undrestand, 3 hours)
-FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc)
-[Describly](https://www.youtube.com/@Describly)
-https://www.youtube.com/watch?v=7_3TnuQ4EVY
+- (hard to undrestand, 3 hours) FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc)
+  - [Describly](https://www.youtube.com/@Describly)
+  - https://www.youtube.com/watch?v=7_3TnuQ4EVY
 
-(good slow speech, clear) FastAPI - A python framework | Full Course
-[Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)
-https://www.youtube.com/watch?v=7t2alSnE2-I
+- (good slow speech, clear) FastAPI - A python framework | Full Course
+  - [Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)
+  - https://www.youtube.com/watch?v=7t2alSnE2-I
+
+### Web socket APIs ??
+
+- mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
+- amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
+- tuturialspoint https://www.tutorialspoint.com/websockets/websockets_api.htm
+- geeks https://www.geeksforgeeks.org/difference-between-rest-api-and-web-socket-api/#
 
 <br>
 
@@ -101,13 +107,6 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 - soapui (smartbear) https://www.soapui.org/
 - stoplight 
 - mulesoft
-
-### Web socket APIs ??
-
-- mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
-- amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
-- tuturialspoint https://www.tutorialspoint.com/websockets/websockets_api.htm
-- geeks https://www.geeksforgeeks.org/difference-between-rest-api-and-web-socket-api/#
 
 <br>
 <br>
