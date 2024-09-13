@@ -1,6 +1,6 @@
-24.0909
+24.0913
 
-**NOTE: I am in the process of integrating some of the work I have done on APIs/GIT in the past into this section. This is a WIP.**
+*I am in the process of integrating some of the work I have done on APIs/GIT in the past into this section. This is a WIP.*
 
 
 At this point you've learned the basic skills for building Ziptie AI drones. You've
@@ -12,6 +12,13 @@ This epic [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfi
 <!-- (I, for one, would like to go into this topic because I've worked writing API docs in the past and probably will in the future). -->
 
 This epic focuses on the following topics, using my own unique approach for summarizing and demo'ing the core topics:
+- (61) [Project docs (cms+conf/jira)](Part-61-Project-docs)
+- (62) [Git](Part-62-Git)
+- (63) [APIs (create, swagger, publish](Part-63-APIs)
+- (64) [End user (dev) docs](Part-64-End-user-docs)
+
+
+
 - [21.1 Project docs (cms+conf/jira)](21.1-Project-docs). The most widely used project management tools. 
 - [21.2 Git](21.2-Git). 
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important). 
