@@ -52,9 +52,9 @@ OLD
 <br>
 
 
-## #1 Create (API)
+# #1 Create (API)
 
-### #1a REST
+## #1a REST
 
 - (GIT, 24mins, techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper)
@@ -68,7 +68,7 @@ OLD
 
 - (subscribe? 51 mins, music, 23.06) How to build a React + FastAPI application (Full Stack Guide) [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=0zb2kohYZIM  In this step-by-step tutorial on building a full-stack web application. We'll be using React for the frontend, FastAPI for the backend, and SQLite as our database, supported by SQLAlchemy and Pydantic
 
-### #1b GraphQL
+## #1b GraphQL
 
 - ***(NetNinja, 90mins) GraphQL Course for Beginners [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
 
@@ -78,7 +78,7 @@ OLD
 
 
 
-### #1c Web socket APIs ??
+## #1c Web socket APIs ??
 
 - mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
 - amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
@@ -87,7 +87,9 @@ OLD
 
 <br>
 
-## #2 Swagger
+# #2 Generate contract docs
+
+## #2a REST (swagger) 
 
 ### #2a-1 Generate from code - SWASHBUCKLE
 
@@ -106,17 +108,22 @@ OLD
   - ![image](https://github.com/user-attachments/assets/68730326-7eee-4d74-a9d5-c610bb8c4d1c)
 
 
-
-
-
-### #2b Manually create 
+### #2a-3 Manually create 
 
 - Swagger editor
 - VSCode
 
+## #2b graphQL (just use schema, or generate something?) 
+
+
+
+
+
 <br>
 
-## #3 Publish REST (to web)
+# #3 Publish API docs
+
+## #3a REST (to web)
 
 
 ### main
@@ -165,7 +172,7 @@ OLD
 
 <br>
 
-## #3b graphql (doc gen) 
+## #3b graphql (publish) 
 
 - *docs.github.com/en/graphql/reference/queries
 - nordicapis.com/how-to-autogenerate-graphql-api-documentation/
@@ -184,7 +191,9 @@ OLD
 <br>
 
 
-## #4 POSTMAN
+# #4 Testing 
+
+## #4a Postman
 
 ![image](https://github.com/user-attachments/assets/48468c02-64df-4c55-b056-1ec416d8bcdf)
 
@@ -196,7 +205,7 @@ OLD
 <br>
 
 
-# 3 Notes 
+# X Notes 
 
 #### uvicorn.org/
 
