@@ -61,7 +61,7 @@ The Todo entries are organized by the 3 phases of APIs:
 
 ### #2a-2 Generate from code - SPHINX
 
-- *(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
+- ***(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
   - https://github.com/RGGH/jubilant-lamp
   - https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/
   - ![image](https://github.com/user-attachments/assets/f47b13b3-4ac8-4097-8b2b-d860219978d9)
