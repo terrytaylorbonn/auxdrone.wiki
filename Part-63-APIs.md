@@ -2,12 +2,11 @@
 
 <br>
 
-## API basic process
+# 1 API basic process
 
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1):
 
 
-![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
 
 There are basically 3 phases to APIs:
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
@@ -15,6 +14,16 @@ There are basically 3 phases to APIs:
 - #3 Publish (to web)
 
 <br>
+
+# DOCUMENTED 
+
+![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
+
+
+
+
+
+# TODO 
 
 ## #1 Create (API)
 
@@ -103,11 +112,8 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 <br>
 <br>
 
---------------------------
 
-<br>
-
-## Notes
+## 6 Notes
 
 
 #### GIT (techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication
