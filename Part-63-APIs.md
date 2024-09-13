@@ -8,7 +8,7 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
   - #1a REST
   - #1b GraphQL
   - #1c Websocket, RPC, etc ??
-- #2 Generate contract 
+- #2 Generate contract docs 
   - #2a REST (Swagger)
     - #2a-1 Generate from code - SWASHBUCKLE
     - #2a-2 Generate from code - SPHINX
