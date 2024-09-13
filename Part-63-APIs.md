@@ -14,8 +14,8 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
     - #2a-2 Generate from code - SPHINX
     - #2b Manually create
   - #3 Publish (to web)
-  - #4 graphql (doc gen) 
-  - #5 Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
+  - #3b publish graphql (doc gen) 
+  - #4 Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
 - 3 Notes 
 
 
@@ -153,7 +153,7 @@ The Todo entries are organized by the 3 phases of APIs:
 
 <br>
 
-## #4 graphql (doc gen) 
+## #3b graphql (doc gen) 
 
 - *docs.github.com/en/graphql/reference/queries
 - nordicapis.com/how-to-autogenerate-graphql-api-documentation/
@@ -172,7 +172,7 @@ The Todo entries are organized by the 3 phases of APIs:
 <br>
 
 
-## #5 POSTMAN
+## #4 POSTMAN
 
 ![image](https://github.com/user-attachments/assets/48468c02-64df-4c55-b056-1ec416d8bcdf)
 
