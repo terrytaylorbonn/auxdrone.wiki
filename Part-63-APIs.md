@@ -2,8 +2,14 @@
 
 <br>
 
-I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. I am still hacking this out, not sure how to organize, but for now like this:
+[(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
 
+This part will cover the 3 phases of APIs (as I understand):
+- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
+- #2 Generate contract docs (front/back)
+- #3 Publish (to web)
+
+Details
 - #1 Create (API)
   - #1a REST
   - #1b GraphQL
@@ -39,23 +45,6 @@ OLD
 
 <br>
 <br>
-
-# 1 Documents
-
-WIP docs are on the [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Kind of a mess... still experimented around to figure out how to organize all of this...
-
-![image](https://github.com/user-attachments/assets/322db0fd-2a6f-4f86-b6b1-76db6f2371e3)
-
-<br>
-<br>
-
-
-# 2 Todo 
-
-The Todo entries are organized by the 3 phases of APIs:
-- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
-- #2 Generate Swagger (#2a generate from code, #2b manually create)
-- #3 Publish (to web)
 
 
 ## #1 Create (API)
