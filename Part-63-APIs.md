@@ -10,13 +10,13 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
 ![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
 
 There are basically 3 phases to APIs:
-- 1 Create (API). Just the basics.
-- 2 Generate Swagger (generate from code, manually create)
-- 3 Publish (to web)
+- #1 Create (API). Just the basics. Like FastApi (which 
+- #2 Generate Swagger (generate from code, manually create)
+- #3 Publish (to web)
 
 <br>
 
-## 1 Create (API)
+## #1 Create (API)
 
 ![image](https://github.com/user-attachments/assets/b111eb3d-acd1-46f9-9f7e-ec6ee2e79585)
 
@@ -31,20 +31,20 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 
 <br>
 
-## 2 Swagger
+## #2 Swagger
 
-### 2a Generate from code
+### #2a Generate from code
 
 - Swashbuckle
 
-### 2b Manually create 
+### #2b Manually create 
 
 - Swagger editor
 - VSCode
 
 <br>
 
-## 3 Publish (to web)
+## #3 Publish (to web)
 
 
 ### main
