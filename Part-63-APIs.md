@@ -14,7 +14,7 @@ Later I will reorg the content and present as 3 basic concepts:
 - 3 Publish (to web)
 
 
-### 1 Create (API)
+## 1 Create (API)
 
 ![image](https://github.com/user-attachments/assets/b111eb3d-acd1-46f9-9f7e-ec6ee2e79585)
 
@@ -28,22 +28,22 @@ https://www.youtube.com/watch?v=7_3TnuQ4EVY
 https://www.youtube.com/watch?v=7t2alSnE2-I
 
 
-### 2 Swagger
+## 2 Swagger
 
-#### 2a Generate from code
+### 2a Generate from code
 
 - Swashbuckle
 
-#### 2b Manually create 
+### 2b Manually create 
 
 - Swagger editor
 - VSCode
 
 
-### 3 Publish (to web)
+## 3 Publish (to web)
 
 
-#### main
+### main
 - about.readthedocs.com (i used this for ziptieai.com.. almost forgot it :) ) 
 - readme.com
 - *tom_johson 2023 https://idratherbewriting.com/learnapidoc/publishingapis.html
@@ -52,7 +52,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 - *theneo.io "stripe like api docs in seconds"
 - sphynx
 
-#### second
+### second
 - Apigee edge. https://docs.apigee.com/api-platform/publish/portal/publish-apis, https://docs.apigee.com/
 - apigee gcp   https://cloud.google.com/apigee/docs/api-platform/publish/portal/publish-apis#what-published
 - oracle https://docs.oracle.com/en/cloud/paas/api-platform-cloud/index.html
@@ -64,12 +64,12 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
   - https://rapidapi.com/hub
   - https://www.geeksforgeeks.org/how-to-publish-any-api-on-rapid-api-platform/#
 
-#### dreamFactory
+### dreamFactory
 - g2  https://www.g2.com/products/dreamfactory/reviews   "Where you go for software"
 - DreamFactory  https://blog.dreamfactory.com/5-best-api-documentation-tools
 - DapperDox
 
-#### document360
+### document360
 - document360 https://document360.com/blog/api-documentation-tools/
 - Stoplight   https://stoplight.io/api-documentation-guide
   - 2023 [API Documentation Best Practices – Full Course](https://www.youtube.com/watch?v=0CSyIBHQy9g)
@@ -77,7 +77,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 - readme.com
 - Redocly https://redocly.com/redoc
 
-#### other
+### other
 - api dog https://apidog.com/help/api-versioning/publish-api-version
 - mulesoft https://docs.mulesoft.com/exchange/to-share-api-asset-to-portal
 - apimatic https://www.apimatic.io/product/publish
@@ -88,7 +88,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 - mulesoft
 
 
-### 4 Web socket APIs ??
+## 4 Web socket APIs ??
 
 - mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
 - amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
@@ -101,7 +101,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 --------------------------
 
 
-### Notes
+## Notes
 
 
 #### GIT (techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication
