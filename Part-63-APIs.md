@@ -15,8 +15,7 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
 
 WIP docs are on the [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). 
 
-![image](https://github.com/user-attachments/assets/56cc32ad-8e70-41c0-b2cc-6111a922b389)
-
+![image](https://github.com/user-attachments/assets/322db0fd-2a6f-4f86-b6b1-76db6f2371e3)
 
 <br>
 <br>
