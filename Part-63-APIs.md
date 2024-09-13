@@ -5,6 +5,26 @@
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. I am still hacking this out, not sure how to organize, but for now like this:
 - 1 Documents (written so far; lab notes)
 - 2 Todo (URLs to items of interest)
+  #1 Create (API)
+     #1a REST
+     #1b GraphQL
+     #1c Web socket APIs ??
+  #2 Swagger
+    #2a-1 Generate from code - SWASHBUCKLE
+    #2a-2 Generate from code - SPHINX
+   #2b Manually create
+
+
+
+
+
+
+
+
+
+
+
+
 - 3 Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
 - 4 Notes 
 
