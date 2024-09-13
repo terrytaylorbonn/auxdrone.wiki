@@ -6,7 +6,7 @@
 
 <br>
 
-This part will cover the 3 phases of APIs (as I understand):
+This part will cover the 3 phases of APIs (as I understand them.. this org is my own):
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - #2 Generate contract docs (front/back)
 - #3 Publish (to web)
