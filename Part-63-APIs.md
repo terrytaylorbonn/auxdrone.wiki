@@ -20,13 +20,13 @@ Details
   - #1a REST
   - #1b GraphQL
   - #1c Websocket, RPC, etc ??
-- #2 Generate contract docs (if this was not auto done in #1)
+- #2 Generate contract docs (if not auto-gen'd in #1)
   - #2a REST (Swagger)
     - #2a-1 Swashbuckle
     - #2a-2 Sphinx
     - #2a-3 Manually create
   - #2b graphql (just use schema, or generate something ?) 
-- #3 Publish API docs
+- #3 Publish API docs (if not auto-pub'd in #1 or #2)
   - #3a Publish REST (to web)
   - #3b Publish graphql (doc gen) 
 - #4 Testing
