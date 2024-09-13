@@ -1,5 +1,7 @@
 24.0913
 
+<br>
+
 ## API basic process
 
 I am updating my knowledge of the whole range of API concepts/tools by doing (various tutorials, examples) and documenting. Current draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1):
@@ -13,6 +15,7 @@ Later I will reorg the content and present as 3 basic concepts:
 - 2 Swagger (generate from code, manually create)
 - 3 Publish (to web)
 
+<br>
 
 ## 1 Create (API)
 
@@ -27,6 +30,7 @@ https://www.youtube.com/watch?v=7_3TnuQ4EVY
 [Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)
 https://www.youtube.com/watch?v=7t2alSnE2-I
 
+<br>
 
 ## 2 Swagger
 
@@ -39,6 +43,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 - Swagger editor
 - VSCode
 
+<br>
 
 ## 3 Publish (to web)
 
@@ -87,6 +92,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 - stoplight 
 - mulesoft
 
+<br>
 
 ## 4 Web socket APIs ??
 
@@ -100,6 +106,7 @@ https://www.youtube.com/watch?v=7t2alSnE2-I
 
 --------------------------
 
+<br>
 
 ## Notes
 
