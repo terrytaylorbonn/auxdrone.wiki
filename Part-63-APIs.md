@@ -4,10 +4,14 @@
 
 [(gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
 
+<br>
+
 This part will cover the 3 phases of APIs (as I understand):
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - #2 Generate contract docs (front/back)
 - #3 Publish (to web)
+
+<br>
 
 Details
 - #1 Create (API)
@@ -26,6 +30,7 @@ Details
 - #4 Testing
   - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
  
+<br>
 
 OLD
 - 1 Documents (goal is to write these.. mess right now...)
