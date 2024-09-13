@@ -74,7 +74,7 @@ OLD
 
 ## #1b GraphQL
 
-- ***(NetNinja, 90mins) GraphQL Course for Beginners [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
+- ***(NetNinja, 90mins) **GraphQL Course for Beginners** [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
 
 - ($2, no Gpay) GraphQL Crash Course https://netninja.dev/p/graphql-crash-course
 
