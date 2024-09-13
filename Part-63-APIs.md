@@ -10,7 +10,7 @@ This part will cover the 3 phases (#1-3 below) of APIs (as I understand them; th
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
 - #3 Publish (to web) (if not auto-pub'd in #1 or #2)
-- #4 Testing
+- #4 Testing (Postman, etc)
 - X Notes
 
 <br>
