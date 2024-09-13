@@ -9,10 +9,9 @@ I am updating my knowledge of the whole range of API concepts/tools by doing (va
 
 ![image](https://github.com/user-attachments/assets/3d1a9331-106f-417c-bd75-d61817bb71d3)
 
-Later I will reorg the content and present as 3 basic concepts:
-
-- 1 Create (API)
-- 2 Swagger (generate from code, manually create)
+There are basically 3 phases to APIs:
+- 1 Create (API). Just the basics.
+- 2 Generate Swagger (generate from code, manually create)
 - 3 Publish (to web)
 
 <br>
