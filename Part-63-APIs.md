@@ -145,41 +145,17 @@ The Todo entries are organized by the 3 phases of APIs:
 
 #### uvicorn.org/
 
-![image](https://github.com/user-attachments/assets/64ee27da-6fe1-4da4-bce1-50194260592f)
-
-
-
-
-
-
-
-
-
 #### strange...
 
 Documentation of a Custom Python Package using Sphinx and Read the Docs | ubml | [‪@UBprogrammer‬](https://www.youtube.com/@UBprogrammer)
-[UBprogrammer](https://www.youtube.com/@UBprogrammer)
-
-https://www.youtube.com/watch?v=oHH40yXI2A8 
-
-![image](https://github.com/user-attachments/assets/acaecbdf-81ba-4db0-9e2a-d5d3eefcbd2d)
+[UBprogrammer](https://www.youtube.com/@UBprogrammer) https://www.youtube.com/watch?v=oHH40yXI2A8 
 
 
+#### POSTMAN
 
-#### GraphQL Course for Beginners
+![image](https://github.com/user-attachments/assets/48468c02-64df-4c55-b056-1ec416d8bcdf)
 
-[freeCodeCamp.org](https://www.youtube.com/@freecodecamp)
-https://www.youtube.com/watch?v=5199E50O7SI
-
-![image](https://github.com/user-attachments/assets/c37d46c1-5dc9-497d-8644-30284170bf50)
-
-
-#### add postman, etc
-
-![image](https://github.com/user-attachments/assets/e5a2fa2e-0fbf-44db-905e-12e3f6101355)
-
-
-#### aaaaaaaaaaaaaaa
+#### other
 
 
 
