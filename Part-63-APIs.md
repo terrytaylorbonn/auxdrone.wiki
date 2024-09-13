@@ -31,6 +31,7 @@ The Todo entries are organized by the 3 phases of APIs:
 
 ## #1 Create (API)
 
+### #1a REST
 
 - (GIT, 24mins, techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper)
@@ -44,12 +45,15 @@ The Todo entries are organized by the 3 phases of APIs:
 
 - (subscribe? 51 mins, music, 23.06) How to build a React + FastAPI application (Full Stack Guide) [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=0zb2kohYZIM  In this step-by-step tutorial on building a full-stack web application. We'll be using React for the frontend, FastAPI for the backend, and SQLite as our database, supported by SQLAlchemy and Pydantic
 
+### #1b GraphQL
 
-### Web socket APIs ??
+- ***(NetNinja, 90mins) GraphQL Course for Beginners [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)
+
+### #1c Web socket APIs ??
 
 - mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
 - amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
-- tuturialspoint https://www.tutorialspoint.com/websockets/websockets_api.htm
+- tutorialspoint https://www.tutorialspoint.com/websockets/websockets_api.htm
 - geeks https://www.geeksforgeeks.org/difference-between-rest-api-and-web-socket-api/#
 
 <br>
