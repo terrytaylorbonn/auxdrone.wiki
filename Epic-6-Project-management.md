@@ -14,18 +14,16 @@ This epic [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfi
 This epic focuses on the following topics, using my own unique approach for summarizing and demo'ing the core topics:
 - (61) [Project docs (cms+conf/jira)](Part-61-Project-docs)
 - (62) [Git](Part-62-Git)
-- (63) [APIs (create, swagger, publish](Part-63-APIs)
-- (64) [End user (dev) docs](Part-64-End-user-docs)
+- (63) [APIs (create, swagger, publish](Part-63-APIs). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important).
+- (64) [End user (dev) docs](Part-64-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I can't use my own recent work examples. But I will try to find something I can post.
 
-asdfdsafds
-
-- [21.1 Project docs (cms+conf/jira)](21.1-Project-docs). The most widely used project management tools. 
+<!--
+- [21.1 Project docs (cms+conf/jira)](21.1-Project-docs).  
 - [21.2 Git](21.2-Git). 
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important). 
 - [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I can't use my own recent work examples. But I will try to find something I can post.
-
 ![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
-
+-->
 
 ------------------
 
