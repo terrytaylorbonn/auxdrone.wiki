@@ -60,7 +60,7 @@ OLD
 
 ## #1a REST
 
-- (GIT, 24mins, techwithtim) Quickly Authenticate Users with FastAPI and Token Authentication [Akamai Developer] 
+- (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper)
 
 
