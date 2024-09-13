@@ -52,6 +52,9 @@ The Todo entries are organized by the 3 phases of APIs:
 
 - ($2, no Gpay) GraphQL Crash Course https://netninja.dev/p/graphql-crash-course
 
+- **(GIT, 3.5hrs) Build and Deploy a GraphQL API using NodeJS (tutorial for beginners) [notJust․dev](https://www.youtube.com/@notjustdev)  https://www.youtube.com/watch?v=UYQSVH6B1k4
+
+
 
 ### #1c Web socket APIs ??
 
@@ -146,6 +149,10 @@ The Todo entries are organized by the 3 phases of APIs:
 # 3 POSTMAN
 
 ![image](https://github.com/user-attachments/assets/48468c02-64df-4c55-b056-1ec416d8bcdf)
+
+- (Despa, 2019) Sending GraphQL Queries in Postman  [Valentin Despa](https://www.youtube.com/@vdespa) In this video, we take a first look at a totally new feature in Postman 7.2 which allows you to send a GraphQL query using Postman.  https://www.youtube.com/watch?v=GLdcIXjkb7k
+
+- tRPC, gRPC, GraphQL or REST: when to use what? [Software Developer Diaries](https://www.youtube.com/@SoftwareDeveloperDiaries) https://www.youtube.com/watch?v=veAb1fSp1Lk
 
 <br>
 <br>
