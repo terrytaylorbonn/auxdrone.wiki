@@ -76,7 +76,7 @@ OLD
 
 - *(NetNinja, 90mins) **GraphQL Course for Beginners** [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
 
-- *(GIT, 3.5hrs) Build and Deploy a GraphQL API using NodeJS (tutorial for beginners) [notJust․dev](https://www.youtube.com/@notjustdev)  https://www.youtube.com/watch?v=UYQSVH6B1k4
+- *(GIT, 3.5hrs) **Build and Deploy a GraphQL API using NodeJS (tutorial for beginners)** [notJust․dev](https://www.youtube.com/@notjustdev)  https://www.youtube.com/watch?v=UYQSVH6B1k4
 
 
 - ($2, no Gpay) GraphQL Crash Course https://netninja.dev/p/graphql-crash-course
