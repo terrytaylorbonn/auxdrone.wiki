@@ -67,11 +67,14 @@ The Todo entries are organized by the 3 phases of APIs:
 
 - ***(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
   - https://github.com/RGGH/jubilant-lamp
-  - https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/  ![image](https://github.com/user-attachments/assets/f47b13b3-4ac8-4097-8b2b-d860219978d9)
+  - https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/  
+  - ![image](https://github.com/user-attachments/assets/f47b13b3-4ac8-4097-8b2b-d860219978d9)
 
-- (GIT) Sphinx - How to generate documentation from python doc strings - Five + Minutes on Tips and Tricks  [Learn Programming with Joel](https://www.youtube.com/@learnprogrammingwithjoel5654)  https://www.youtube.com/watch?v=BWIrhgCAae0 ![image](https://github.com/user-attachments/assets/f2e16830-28f0-4192-92aa-e5416023d349)
+- (GIT) Sphinx - How to generate documentation from python doc strings - Five + Minutes on Tips and Tricks  [Learn Programming with Joel](https://www.youtube.com/@learnprogrammingwithjoel5654)  https://www.youtube.com/watch?v=BWIrhgCAae0 
+  - ![image](https://github.com/user-attachments/assets/f2e16830-28f0-4192-92aa-e5416023d349)
 
-- ($25) Introduction to Sphinx Python Document Generation [Real Python](https://www.youtube.com/@realpython) https://www.youtube.com/watch?v=nZttMg_n_s0 Documenting Python Projects With Sphinx and Read the Docs (Overview) https://realpython.com/lessons/python-sphinx-overview/ ![image](https://github.com/user-attachments/assets/68730326-7eee-4d74-a9d5-c610bb8c4d1c)
+- ($25) Introduction to Sphinx Python Document Generation [Real Python](https://www.youtube.com/@realpython) https://www.youtube.com/watch?v=nZttMg_n_s0 Documenting Python Projects With Sphinx and Read the Docs (Overview) https://realpython.com/lessons/python-sphinx-overview/ 
+  - ![image](https://github.com/user-attachments/assets/68730326-7eee-4d74-a9d5-c610bb8c4d1c)
 
 
 
