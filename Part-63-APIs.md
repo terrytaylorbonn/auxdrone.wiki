@@ -20,7 +20,7 @@ Details
   - #1a REST
   - #1b GraphQL
   - #1c Websocket, RPC, etc ??
-- #2 Generate contract docs 
+- #2 Generate contract docs (if this was not auto done in #1)
   - #2a REST (Swagger)
     - #2a-1 Swashbuckle
     - #2a-2 Sphinx
