@@ -4,6 +4,8 @@
 
 [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
 
+I go into a lot of detail about API documentation (see part (63) #2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.
+
 <!-- <br>
 The goals of this part include 
 - Collect any personal (non-confidential customer) docs that I might have (Gitbook demos, etc).
