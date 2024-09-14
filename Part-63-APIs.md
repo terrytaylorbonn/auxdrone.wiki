@@ -2,18 +2,18 @@
 
 <br>
 
-[Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP; only a few test docs available for now; needs to be reorg'd)
+[Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
 
-<br>
-
+<!-- <br>
 The goals of this part include 
 - Collect any personal (non-confidential customer) docs that I might have (Gitbook demos, etc).
 - Research (hands on demos) the latest tools.
-- Provide my own "big picture" conceptual overview (as is my habit :) )
+- Provide my own "big picture" conceptual overview (as is my habit :) )   
+-->
 
 <br>
 
-This part focuses on the 3 phases (#1-3 below) of APIs (as I understand them; the org of this part is my own idea):
+In this part I intro APIs from my own perspective, focusing on the phases #1-3 below:
 - ___#8 OVERVIEW.docx
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
@@ -23,8 +23,7 @@ This part focuses on the 3 phases (#1-3 below) of APIs (as I understand them; th
 - #5 Create (document) SDK
 - X Notes
 
-<br>
-
+<!-- <br>
 Details
 - ___#8 OVERVIEW.docx
 - #0 Config server (no API)
@@ -44,26 +43,7 @@ Details
   - #3b Publish graphql (doc gen) 
 - #4 Testing
   - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
-- #5 Create (document) SDKs ?? 
-
-<!-- 
-<br>
-
-OLD
-- 1 Documents (goal is to write these.. mess right now...)
-- 2 Demos (URLs to items of interest)
-  - #1 Create (API)
-    - #1a REST
-    - #1b GraphQL
-    - #1c Web socket APIs ??
-  - #2 Swagger (generate)
-    - #2a-1 Generate from code - SWASHBUCKLE
-    - #2a-2 Generate from code - SPHINX
-    - #2b Manually create
-  - #3 Publish REST (to web)
-  - #3b Publish graphql (doc gen) 
-  - #4 Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
-- 3 Notes 
+- #5 Create (document) SDKs ??  
 -->
 
 <br>
