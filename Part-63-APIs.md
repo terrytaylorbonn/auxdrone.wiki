@@ -19,7 +19,7 @@ This part focuses on the 3 phases (#1-3 below) of APIs (as I understand them; th
 - #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
 - #3 Publish (to web) (if not auto-pub'd in #1 or #2)
 - #4 Testing (Postman, etc)
-- #5 Create SDK
+- #5 Create (document) SDK
 - X Notes
 
 <br>
@@ -42,7 +42,7 @@ Details
   - #3b Publish graphql (doc gen) 
 - #4 Testing
   - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
-- #5 SDKs ?? 
+- #5 Create (document) SDKs ?? 
 
 <!-- 
 <br>
@@ -279,7 +279,7 @@ OTHERS
 <br>
 <br>
 
-#5 Create SDK
+#5 Create (document) SDK
 
 63.5 #15 Build a .NET SDK with OpenAPI and NSwag  .NET Conf 2022 (no git)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
