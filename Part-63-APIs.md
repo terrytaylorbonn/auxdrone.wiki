@@ -14,7 +14,7 @@ The goals of this part include
 <br>
 
 In this part I intro APIs from my own perspective, focusing on the phases #1-3 below:
-- List of API doc demo URLs (WIP). The goal is to provide basic demos of various API publishing methods.
+- **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
 - ___#8 OVERVIEW.docx
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
