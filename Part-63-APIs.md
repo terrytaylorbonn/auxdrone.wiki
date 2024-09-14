@@ -19,6 +19,7 @@ This part focuses on the 3 phases (#1-3 below) of APIs (as I understand them; th
 - #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
 - #3 Publish (to web) (if not auto-pub'd in #1 or #2)
 - #4 Testing (Postman, etc)
+- #5 Create SDK
 - X Notes
 
 <br>
@@ -273,6 +274,18 @@ OLD
 - (Despa, 2019) Sending GraphQL Queries in Postman  [Valentin Despa](https://www.youtube.com/@vdespa) In this video, we take a first look at a totally new feature in Postman 7.2 which allows you to send a GraphQL query using Postman.  https://www.youtube.com/watch?v=GLdcIXjkb7k
 
 - tRPC, gRPC, GraphQL or REST: when to use what? [Software Developer Diaries](https://www.youtube.com/@SoftwareDeveloperDiaries) https://www.youtube.com/watch?v=veAb1fSp1Lk
+
+<br>
+<br>
+
+#5 Create SDK
+
+63.5 #15 Build a .NET SDK with OpenAPI and NSwag  .NET Conf 2022 (no git)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+63.5 #16 Writing a Python SDK (git) hedera smart contracts    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+63.5 #22 rlabbe fork 24.0831 (THIS IS FOR CREATING OWN SDK OFF OF THIS)    63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
+
 
 <br>
 <br>
