@@ -16,7 +16,7 @@ The goals of this part include
 
 In this part (63) I describe the basics of creating/documenting APIs (and SDKs) from my own perspective. *I go into a lot of detail about API documentation (#2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs (the tools are constantly evolving, so its good to regularly try out the latest versions / new tools).*
 
-#### TOC
+### Contents
 - **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
 - Overview/concepts
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
