@@ -75,7 +75,7 @@ OLD
 List here the URLs for all the demo API docs published to the web (ziptieai.com/org, app.gitbook.com, etc).
 
 
-- [Simple Gitbook demo](https://app.gitbook.com/o/OV5YPijgd9nlQoigCn3M/s/Ssa2RXaNYKk1GBiH7q0X/)
+- [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/)
 
 <br>
