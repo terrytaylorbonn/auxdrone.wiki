@@ -1,4 +1,4 @@
-24.0913
+24.0914
 
 <br>
 
@@ -12,6 +12,7 @@ The goals of this part include
 - Provide my own "big picture" conceptual overview (as is my habit :) )
 
 This part will cover the 3 phases (#1-3 below) of APIs (as I understand them; the org of this part is my own):
+- #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
 - #3 Publish (to web) (if not auto-pub'd in #1 or #2)
@@ -21,7 +22,8 @@ This part will cover the 3 phases (#1-3 below) of APIs (as I understand them; th
 <br>
 
 Details
-- #1 Create (API)
+- #0 Config server (no API)
+- #1 Create (config server + API)
   - #1a REST
   - #1b GraphQL
   - #1c Websocket, RPC, etc ??
@@ -60,6 +62,21 @@ OLD
 <br>
 <br>
 
+
+# #0 Config server (no API)
+
+
+
+
+
+
+
+
+
+
+
+
+<br>
 
 # #1 Create (API)
 
