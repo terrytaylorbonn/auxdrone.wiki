@@ -194,6 +194,7 @@ OLD
 
 ## #3a REST (to web)
 
+63.3a #21  _(3.0)_flask_rest_api_tutorial_DaveGray_v02_24.0811_0903.docx
 
 ### main
 - about.readthedocs.com (i used this for ziptieai.com.. almost forgot it :) ) 
