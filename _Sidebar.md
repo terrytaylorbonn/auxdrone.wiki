@@ -131,7 +131,7 @@
 
 **(62) [Git](Part-62-Git)** (dev env already setup) 
 
-**(63) [APIs / SDKs](Part-63-APIs) 24.0913**  
+**(63) [API/SDK docs](Part-63-APIs) 24.0913**  
 
 **(64) [End user (dev) docs](Part-64-End-user-docs)** 
 
