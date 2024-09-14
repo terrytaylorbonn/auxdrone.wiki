@@ -19,7 +19,7 @@ This epic focuses on the following topics:
   - Storing on Git. 
   - Versioning (branches, merge).
   - Teamwork (Github).
-- **(63) [APIs / SDKs](Part-63-APIs)**. 
+- **(63) [APIs / SDKs](Part-63-APIs)**.  *********************
   - #0 Configure API server platform and #1 Build API. The basics of creating APIs and using ("consuming") APIs. 
   - **#2 Generate front/backend "contract" docs (swagger, graphQL schema)**. Documenting how to use an API.
   - **#3 Publish "contract" docs (Swagger, API description to web)**. Publishing the API docs to a web server.
