@@ -10,7 +10,9 @@ The goals of this part include
 - Collect any personal (non-confidential customer) docs that I might have (Gitbook demos, etc).
 - Research (hands on demos) the latest tools.
 - Provide my own "big picture" conceptual overview (as is my habit :) )
+
 <br>
+
 This part focuses on the 3 phases (#1-3 below) of APIs (as I understand them; the org of this part is my own idea):
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
