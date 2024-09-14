@@ -75,8 +75,6 @@ OLD
 
 # #0 Config server (no API)
 
-63.0 #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
@@ -85,6 +83,8 @@ OLD
 # #1 Create (API)
 
 ## #1a REST
+
+63.1a #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
 63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
