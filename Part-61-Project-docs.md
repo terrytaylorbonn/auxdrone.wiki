@@ -1,4 +1,4 @@
-24.0913
+24.0914
 
 This section discusses draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1QMMUn1t2mQTjbGdW4Fi0zVjKfjsE5_51)
 for:
@@ -19,7 +19,7 @@ I plan to describe here
 
 ![image](https://github.com/user-attachments/assets/fec2c5a8-947e-47ef-9dc4-e1d5513c4fdf)
 
-I started writing a Confluence "Getting Started" that demos Confluence from a perspective that I have never seen. Basically I do the following:
+I started writing a Confluence "Getting Started" that demos setting up / using your own installation (cloud) of Confluence. Basically I do the following:
 - get a trial version (cloud)
 - setup confluence with several emails
 - manage a mock project using the 3 emails
@@ -28,7 +28,7 @@ I started writing a Confluence "Getting Started" that demos Confluence from a pe
   - day to day tasks 
   - confluence functionality 
 
-Basically do the same as with Confluence:
+Basically do the same as with Jira:
 - several emails.
 - focus on touching on all functional aspects
 
