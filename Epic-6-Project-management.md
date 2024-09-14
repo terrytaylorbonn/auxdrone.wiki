@@ -11,19 +11,20 @@ This epic 6 [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCd
 <!-- (I, for one, would like to go into this topic because I've worked writing API docs in the past and probably will in the future). -->
 
 This epic focuses on the following topics:
-- (61) [Project docs (cms+conf/jira)](Part-61-Project-docs).  
+- **(61) [Project docs (cms+conf/jira)](Part-61-Project-docs)**.  
   - Writing basic project plan docs (for a specific mission platform).
   - Using a CMS (content management system).
   - Using Conflluence/Jira. 
-- (62) [Git](Part-62-Git).
+- **(62) [Git](Part-62-Git)**.
   - Storing on Git. 
-  - Managing versioning with Git.
-- (63) [APIs / SDKs](Part-63-APIs). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important).
+  - Versioning (branches, merge).
+  - Teamwork (Github).
+- **(63) [APIs / SDKs](Part-63-APIs)**. Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important).
   - #0 Configure server. 
   - #1 Build API.
-  - #2 Generate front/backend "contract" docs (swagger, graphQL schema)
-  - #3 Publish "contract" docs (swagger, API description to web)
-  - #4 Test (using Postman, Swagger, etc.)
+  - **#2 Generate front/backend "contract" docs (swagger, graphQL schema)**.
+  - **#3 Publish "contract" docs (swagger, API description to web)**.
+  - **#4 Test (using Postman, Swagger, etc.)**.
   - #5 Create / document SDKs. 
 - (64) [End user (dev) docs](Part-64-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I will post basic examples/templates.
 
