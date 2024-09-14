@@ -59,7 +59,7 @@ List here the URLs for all the demo API docs published to the web (ziptieai.com/
 
 
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
-- [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). No API demo yet.. hope to get something setup soon.
+- [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
 
 <br>
 
