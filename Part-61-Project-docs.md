@@ -1,11 +1,15 @@
 24.0914
 
-This section discusses draft WIP docs [(gdrive)](https://drive.google.com/drive/folders/1QMMUn1t2mQTjbGdW4Fi0zVjKfjsE5_51)
-for:
+This section discusses draft project management docs [(gdrive)](https://drive.google.com/drive/folders/1QMMUn1t2mQTjbGdW4Fi0zVjKfjsE5_51):
+- Project docs (for proposals, project def, etc... )
 - CMS (content management systems) (and content creation)
 - Confluence
 - Jira
 
+
+## Project docs
+
+proposals, project def, etc
 
 ## CMS 
 
