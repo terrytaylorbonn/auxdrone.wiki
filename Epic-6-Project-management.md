@@ -8,7 +8,7 @@ At this point you've learned the basic skills for building Ziptie AI drones. You
 
 This epic 6 [(Gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN) differs from epics 1-5 in that it focuses mainly on project management and end customer support topics. I describe these topics from my own conceptual framework of how they fit in with ZiptieAI drone building. 
 
-*I go into a lot of detail about API documentation (see #3 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.*
+*I go into a lot of detail about API documentation (see part (63) #3 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.*
 
 This epic focuses on the following topics:
 - (61) [Project docs (cms+conf/jira)](Part-61-Project-docs).  
