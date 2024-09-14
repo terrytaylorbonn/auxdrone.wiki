@@ -20,9 +20,9 @@ This epic focuses on the following topics:
   - Versioning (branches, merge).
   - Teamwork (Github).
 - **(63) [APIs / SDKs](Part-63-APIs)**. 
-  - #0 Configure API server platform and #1 Build API. The basics of creating APIs. 
+  - #0 Configure API server platform and #1 Build API. The basics of creating APIs and using ("consuming") APIs. 
   - **#2 Generate front/backend "contract" docs (swagger, graphQL schema)**. Documenting how to use an API.
-  - **#3 Publish "contract" docs (swagger, API description to web)**. Publishing the docs to web server.
+  - **#3 Publish "contract" docs (Swagger, API description to web)**. Publishing the API docs to a web server.
   - **#4 Test (using Postman, Swagger, etc.)**.
   - #5 Create / document SDKs. 
 - (64) [End user (dev) docs](Part-64-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I will post basic examples/templates.
