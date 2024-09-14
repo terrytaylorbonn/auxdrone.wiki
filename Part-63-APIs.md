@@ -12,7 +12,7 @@ The goals of this part include
 - Provide my own "big picture" conceptual overview (as is my habit :) )   
 -->
 
-<br>
+
 
 In this part (63) I describe the basics of creating/documenting APIs from my own perspective. *I go into a lot of detail about API documentation (#2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.*
 - **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
