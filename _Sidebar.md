@@ -129,7 +129,7 @@
 
 **(61) [Project docs (cms+conf/jira)](Part-61-Project-docs)**
 
-**(62) [Git](Part-62-Git)** 
+**(62) [Git](Part-62-Git)** (dev env already setup) 
 
 **(63) [APIs (create, swagger, publish](Part-63-APIs) 24.0913**  
 
