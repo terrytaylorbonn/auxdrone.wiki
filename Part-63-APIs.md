@@ -143,9 +143,23 @@ OLD
 
 ## #2a REST (swagger) 
 
+63.2a #23 rlabbe fork 24.0831 (THIS IS FOR CREATING ADD SWAGGER ETC)   63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
+
+
+
+
 ### #2a.1 Swashbuckele
 
+63.2a.1,2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+
 ### #2a.2 Nswag
+
+63.2a.1,2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+63.2a.2 #6 3 How to Generate C# Http Client in NSwag Swagger codegen Swashbuckle  Logan Dunning   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.2a.2 #17 How To Use Nswag With ASP.NET Core And Generate Client Code With Nswag Studio   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
 ### #2a.5 Sphinx
@@ -227,6 +241,11 @@ OLD
 <br>
 
 ## #3b graphql (publish) 
+
+63.3b #14a [5] documenting graphQL api stepzen   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+63.3b #14b [5] documenting graphQL api spectraQL   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
 
 - *docs.github.com/en/graphql/reference/queries
 - nordicapis.com/how-to-autogenerate-graphql-api-documentation/
