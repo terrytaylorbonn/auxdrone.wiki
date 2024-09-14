@@ -75,6 +75,8 @@ OLD
 
 # #0 Config server (no API)
 
+63.0 #4 Create A Python API in 12 Minutes Tech With Tim   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
@@ -84,17 +86,15 @@ OLD
 
 ## #1a REST
 
-63.1a #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.1a #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
 63.1a #3 [6] How To Create a Python API With FastAPI - Full Tutorial Tech With Tim  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.1a #4 Create A Python API in 12 Minutes Tech With Tim   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 63.1a #5 [7] SAFRS  2018 Pollett SPOTLIGHT   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.1a #7 Quick way to build rest api in python (Swagger  OpenAPI) Daniel Persson   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+63.1a #7 (ERROR) Quick way to build rest api in python (Swagger  OpenAPI) Daniel Persson   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
 63.1a #9 [1] FastAPI Beyond CRUD Full Course - A FastAPI Course  Ssali (long winded) 24.0909   63.1a-1_api_create_v04_24.0913.docx
 
@@ -151,12 +151,12 @@ OLD
 
 ### #2a.1 Swashbuckele
 
-63.2a.1,2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+63.2a.1 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
 ### #2a.2 Nswag
 
-63.2a.1,2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+63.2a.2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 63.2a.2 #6 3 How to Generate C# Http Client in NSwag Swagger codegen Swashbuckle  Logan Dunning   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
@@ -248,7 +248,7 @@ OLD
 
 63.3b #14b [5] documenting graphQL api spectraQL   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-
+OTHERS 
 - *docs.github.com/en/graphql/reference/queries
 - nordicapis.com/how-to-autogenerate-graphql-api-documentation/
   - 1. SpectaQL
