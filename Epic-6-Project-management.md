@@ -11,10 +11,10 @@ This epic 6 [(gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCd
 <!-- (I, for one, would like to go into this topic because I've worked writing API docs in the past and probably will in the future). -->
 
 This epic focuses on the following topics:
-- **(61) [Project docs (cms+conf/jira)](Part-61-Project-docs)**.  
+- (61) [Project docs (cms+conf/jira)](Part-61-Project-docs).  
   - Writing basic project plan docs (for a specific mission platform).
   - Using a CMS (content management system).
-  - Using Conflluence/Jira. 
+  - **Using Conflluence/Jira**. 
 - **(62) [Git](Part-62-Git)**.
   - Storing on Git. 
   - Versioning (branches, merge).
