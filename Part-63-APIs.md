@@ -74,12 +74,30 @@ OLD
 
 # #0 Config server (no API)
 
+63.0 #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
 
 <br>
 
 # #1 Create (API)
 
 ## #1a REST
+
+63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.1a #3 [6] How To Create a Python API With FastAPI - Full Tutorial Tech With Tim  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.1a #4 Create A Python API in 12 Minutes Tech With Tim   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.1a #5 [7] SAFRS  2018 Pollett SPOTLIGHT   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.1a #7 Quick way to build rest api in python (Swagger  OpenAPI) Daniel Persson   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+
+63.1a #9 [1] FastAPI Beyond CRUD Full Course - A FastAPI Course  Ssali (long winded) 24.0909   63.1a-1_api_create_v04_24.0913.docx
+
+
 
 - (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper)
@@ -94,6 +112,14 @@ OLD
 - (subscribe? 51 mins, music, 23.06) How to build a React + FastAPI application (Full Stack Guide) [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=0zb2kohYZIM  In this step-by-step tutorial on building a full-stack web application. We'll be using React for the frontend, FastAPI for the backend, and SQLite as our database, supported by SQLAlchemy and Pydantic
 
 ## #1b GraphQL
+
+63.1b #13 [4] graphql examples (potpourri)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+63.1b #19  httpswww.digitalocean.comcommunitytutorialsq=apollo   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+63.1b #20 hasura.iolearngraphqlintro-graphqlgraphql-mutations    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+
+
 
 - *(NetNinja, 90mins) **GraphQL Course for Beginners** [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
 
