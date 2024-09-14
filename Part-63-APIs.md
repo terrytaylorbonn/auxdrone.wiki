@@ -70,6 +70,13 @@ OLD
 <br>
 
 
+# List of API doc demo URLs (future)
+
+List here the URLs for all the demo API docs published to the web (ziptieai.com/org, app.gitbook.com, etc).
+
+- [Simple Gitbook demo](https://app.gitbook.com/o/OV5YPijgd9nlQoigCn3M/s/Ssa2RXaNYKk1GBiH7q0X/)
+
+
 # __OVERVIEW/CONCEPTS
 
 ___#8 OVERVIEW.docx
