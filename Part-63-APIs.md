@@ -20,9 +20,9 @@ In this part (63) I describe the basics of creating/documenting APIs from my own
 - Overview/concepts
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
-- #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
-- #3 Publish (to web) (if not auto-pub'd in #1 or #2)
-- #4 Testing (Postman, etc)
+- **#2 Generate contract docs (front/back)** (if not auto-gen'd in #1)
+- **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
+- **#4 Testing** (Postman, etc)
 - #5 Create (document) SDK
 - X Notes
 
