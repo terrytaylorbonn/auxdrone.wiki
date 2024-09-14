@@ -11,7 +11,7 @@ This epic 6 [(Gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCd
 *I go into a lot of detail about API documentation (see part (63) #2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.*
 
 This epic focuses on the following topics:
-- (61) [Project docs (cms+conf/jira)](Part-61-Project-docs).  
+- (61) [Project planning/docs (cms+conf/jira)](Part-61-Project-docs).  
   - Writing basic project plan docs (for a specific mission platform).
   - Using a CMS (content management system).
   - **Using Conflluence/Jira**. 
