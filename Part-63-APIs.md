@@ -4,7 +4,7 @@
 
 [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
 
-I go into a lot of detail about API documentation (see part (63) #2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.
+
 
 <!-- <br>
 The goals of this part include 
@@ -15,7 +15,7 @@ The goals of this part include
 
 <br>
 
-In this part I intro APIs from my own perspective, focusing on the phases #1-3 below:
+In this part (63) I describe the basics of creating/documenting APIs from my own perspective. *I go into a lot of detail about API documentation (#2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.*
 - **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
 - Overview/concepts
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
