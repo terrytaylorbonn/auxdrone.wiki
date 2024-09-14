@@ -15,7 +15,7 @@ The goals of this part include
 
 In this part I intro APIs from my own perspective, focusing on the phases #1-3 below:
 - **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
-- ___#8 OVERVIEW.docx
+- Overview/concepts
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
@@ -61,9 +61,9 @@ List here the URLs for all the demo API docs published to the web (ziptieai.com/
 
 <br>
 
-# __OVERVIEW/CONCEPTS
+# Overview / concepts
 
-___#8 OVERVIEW.docx
+WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)).
 
 <br>
 
