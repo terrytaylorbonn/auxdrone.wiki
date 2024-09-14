@@ -14,6 +14,7 @@ The goals of this part include
 <br>
 
 This part focuses on the 3 phases (#1-3 below) of APIs (as I understand them; the org of this part is my own idea):
+- ___#8 OVERVIEW.docx
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - #2 Generate contract docs (front/back) (if not auto-gen'd in #1)
@@ -25,6 +26,7 @@ This part focuses on the 3 phases (#1-3 below) of APIs (as I understand them; th
 <br>
 
 Details
+- ___#8 OVERVIEW.docx
 - #0 Config server (no API)
 - #1 Create (config server + API)
   - #1a REST
@@ -70,6 +72,7 @@ OLD
 
 # __OVERVIEW/CONCEPTS
 
+___#8 OVERVIEW.docx
 
 <br>
 
