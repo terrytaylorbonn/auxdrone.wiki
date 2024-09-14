@@ -48,7 +48,6 @@ Details
 -->
 
 <br>
-<br>
 
 
 # List of API doc demo URLs (WIP)
