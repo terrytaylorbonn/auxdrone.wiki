@@ -1,6 +1,5 @@
 24.0914
 
-<br>
 
 [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
 
