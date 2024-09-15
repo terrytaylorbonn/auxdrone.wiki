@@ -10,7 +10,7 @@ In this part 63 I systematically
 
 <br>
 
-I've done a lot API documentation in the past. Workflow was typically something like this:
+Documenting APIs might be a part of a drone project, but I created this part mainly to help me get a job documenting API projects. I've done a lot API documentation in the past. Workflow was typically something like this:
 1. Collect the existing erratic incorrect API docs (what little existed).
 1. Learn the API hands on (using Postman/Swagger) with minimal assistance.
 1. Make my work available internally (usually via simple tool like Github wiki).
