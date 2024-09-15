@@ -24,8 +24,8 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 - Evaluate tools, make recommendations.
 
 ### Contents
-- **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
-- Overview/concepts
+- **0a List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
+- 0b Overview/concepts
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - **#2 Generate contract docs (front/back)** (if not auto-gen'd in #1)
 - **#4 Testing** (Postman, etc)
@@ -36,7 +36,7 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 
 <br>
 
-# List of API doc demo URLs (WIP)
+# 0a List of API doc demo URLs (WIP)
 
 List here the URLs for all the demo API docs published to the web (ziptieai.com/org, app.gitbook.com, etc). The goal is to have 10-20 demos.
 
@@ -45,7 +45,7 @@ List here the URLs for all the demo API docs published to the web (ziptieai.com/
 
 <br>
 
-# Overview / concepts
+# 0b Overview / concepts
 
 WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)).
 
