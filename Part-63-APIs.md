@@ -45,36 +45,21 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 ## #1a REST
 
 - 63.1_#4_Create_A_Python_API_in_12_Minutes_Tech_With_Tim_v01_24.0915.docx
-
 - Python REST API Tutorial - Building a Flask REST API [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=GMppyAPbLYk
-
 - Python FAST API Tutorial [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
-
 - https://www.dreamfactory.com/features
-
 - REST API Crash Course - Introduction + Full Python API Tutorial [Caleb Curry](https://www.youtube.com/@codebreakthrough)   https://www.youtube.com/watch?v=qbLc5a9jdXo
-
 - 63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 - 63.1a #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 - 63.1a #3 [6] How To Create a Python API With FastAPI - Full Tutorial Tech With Tim  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 - 63.1a #5 [7] SAFRS  2018 Pollett SPOTLIGHT   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 - 63.1a #7 (ERROR) Quick way to build rest api in python (Swagger  OpenAPI) Daniel Persson   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 - 63.1a #9 [1] FastAPI Beyond CRUD Full Course - A FastAPI Course  Ssali (long winded) 24.0909   63.1a-1_api_create_v04_24.0913.docx
-
 - (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper)
-
 - (GIT, 20mins, good) How to Use FastAPI: A Detailed Python Tutorial ([ArjanCodes](https://www.youtube.com/@ArjanCodes)) https://www.youtube.com/watch?v=SORiTsvnU28 
-
 - (GIT, 4hrs, good audio) FastAPI - A python framework ([Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)) https://www.youtube.com/watch?v=7t2alSnE2-I 
-  
 - (GIT, 3.5 hrs, terrible english) FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc) ([Describly](https://www.youtube.com/@Describly)) https://www.youtube.com/watch?v=7_3TnuQ4EVY 
-
 - (subscribe? 51 mins, music, 23.06) How to build a React + FastAPI application (Full Stack Guide) [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=0zb2kohYZIM  In this step-by-step tutorial on building a full-stack web application. We'll be using React for the frontend, FastAPI for the backend, and SQLite as our database, supported by SQLAlchemy and Pydantic
 
 ## #1b GraphQL
