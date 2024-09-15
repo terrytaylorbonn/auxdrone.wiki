@@ -1,18 +1,6 @@
 24.0915
 
-
 [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
-
-
-
-<!-- <br>
-The goals of this part include 
-- Collect any personal (non-confidential customer) docs that I might have (Gitbook demos, etc).
-- Research (hands on demos) the latest tools.
-- Provide my own "big picture" conceptual overview (as is my habit :) )   
--->
-
-
 
 In this part (63) I describe the basics of creating/documenting APIs (and SDKs) from my own perspective. *I go into a lot of detail about API documentation (#2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs (the tools are constantly evolving, so its good to regularly try out the latest versions / new tools).*
 
@@ -27,36 +15,11 @@ In this part (63) I describe the basics of creating/documenting APIs (and SDKs) 
 - #5 Create (document) SDK
 - X Notes
 
-<!-- <br>
-Details
-- ___#8 OVERVIEW.docx
-- #0 Config server (no API)
-- #1 Create (config server + API)
-  - #1a REST
-  - #1b GraphQL
-  - #1c Websocket, RPC, etc ??
-- #2 Generate contract docs (if not auto-gen'd in #1)
-  - #2a REST (Swagger)
-    - #2a.1 Swashbuckle
-    - #2a.2 NSwag
-    - #2a.5 Sphinx
-    - #2a.7 Manually create
-  - #2b graphql (just use schema, or generate something ?) 
-- #3 Publish API docs (if not auto-pub'd in #1 or #2)
-  - #3a Publish REST (to web)
-  - #3b Publish graphql (doc gen) 
-- #4 Testing
-  - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
-- #5 Create (document) SDKs ??  
--->
-
 <br>
-
 
 # List of API doc demo URLs (WIP)
 
 List here the URLs for all the demo API docs published to the web (ziptieai.com/org, app.gitbook.com, etc). The goal is to have 10-20 demos.
-
 
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
@@ -311,3 +274,27 @@ for python / c#.
     - import swagger into
       - gitbook
   - c# 
+
+
+<!-- <br>
+Details
+- ___#8 OVERVIEW.docx
+- #0 Config server (no API)
+- #1 Create (config server + API)
+  - #1a REST
+  - #1b GraphQL
+  - #1c Websocket, RPC, etc ??
+- #2 Generate contract docs (if not auto-gen'd in #1)
+  - #2a REST (Swagger)
+    - #2a.1 Swashbuckle
+    - #2a.2 NSwag
+    - #2a.5 Sphinx
+    - #2a.7 Manually create
+  - #2b graphql (just use schema, or generate something ?) 
+- #3 Publish API docs (if not auto-pub'd in #1 or #2)
+  - #3a Publish REST (to web)
+  - #3b Publish graphql (doc gen) 
+- #4 Testing
+  - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
+- #5 Create (document) SDKs ??  
+-->
