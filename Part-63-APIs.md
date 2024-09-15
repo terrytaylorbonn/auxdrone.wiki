@@ -10,8 +10,8 @@ In this part (63) I describe the basics of creating/documenting APIs (and SDKs) 
 - #0 Config server (I added this section because there are some very good tutorials for server config (with flask, etc) that dont go into building an API).
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
 - **#2 Generate contract docs (front/back)** (if not auto-gen'd in #1)
-- **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
 - **#4 Testing** (Postman, etc)
+- **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
 - #5 Create (document) SDK
 - X Notes
 
@@ -33,7 +33,6 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 <br>
 
 # #0 Config server (no API)
-
 
 - 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
@@ -65,17 +64,11 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 ## #1b GraphQL
 
 - 63.1b #13 [4] graphql examples (potpourri)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
 - 63.1b #19  httpswww.digitalocean.comcommunitytutorialsq=apollo   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
 - 63.1b #20 hasura.iolearngraphqlintro-graphqlgraphql-mutations    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
 - *(NetNinja, 90mins) **GraphQL Course for Beginners** [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
-
 - *(GIT, 3.5hrs) **Build and Deploy a GraphQL API using NodeJS (tutorial for beginners)** [notJust․dev](https://www.youtube.com/@notjustdev)  https://www.youtube.com/watch?v=UYQSVH6B1k4
-
 - ($2, no Gpay) GraphQL Crash Course https://netninja.dev/p/graphql-crash-course
-
 
 ## #1c Web socket APIs ??
 
@@ -101,11 +94,8 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 ### #2a.2 Nswag
 
 - 63.2a.2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
 - 63.2a.2 #6 3 How to Generate C# Http Client in NSwag Swagger codegen Swashbuckle  Logan Dunning   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
-
 - 63.2a.2 #17 How To Use Nswag With ASP.NET Core And Generate Client Code With Nswag Studio   
-
 - 63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
@@ -115,10 +105,8 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
   - https://github.com/RGGH/jubilant-lamp
   - https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/  
   - ![image](https://github.com/user-attachments/assets/f47b13b3-4ac8-4097-8b2b-d860219978d9)
-
 - (GIT) Sphinx - How to generate documentation from python doc strings - Five + Minutes on Tips and Tricks  [Learn Programming with Joel](https://www.youtube.com/@learnprogrammingwithjoel5654)  https://www.youtube.com/watch?v=BWIrhgCAae0 
   - ![image](https://github.com/user-attachments/assets/f2e16830-28f0-4192-92aa-e5416023d349)
-
 - ($25) Introduction to Sphinx Python Document Generation [Real Python](https://www.youtube.com/@realpython) https://www.youtube.com/watch?v=nZttMg_n_s0 Documenting Python Projects With Sphinx and Read the Docs (Overview) https://realpython.com/lessons/python-sphinx-overview/ 
   - ![image](https://github.com/user-attachments/assets/68730326-7eee-4d74-a9d5-c610bb8c4d1c)
 
@@ -131,6 +119,21 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 ## #2b graphQL (just use schema, or generate something?) 
 
 <br>
+
+# #4 Testing 
+
+## #4a Postman
+
+![image](https://github.com/user-attachments/assets/48468c02-64df-4c55-b056-1ec416d8bcdf)
+
+- (Despa, 2019) Sending GraphQL Queries in Postman  [Valentin Despa](https://www.youtube.com/@vdespa) In this video, we take a first look at a totally new feature in Postman 7.2 which allows you to send a GraphQL query using Postman.  https://www.youtube.com/watch?v=GLdcIXjkb7k
+- tRPC, gRPC, GraphQL or REST: when to use what? [Software Developer Diaries](https://www.youtube.com/@SoftwareDeveloperDiaries) https://www.youtube.com/watch?v=veAb1fSp1Lk
+
+<br>
+
+
+
+
 
 # #3 Publish API docs
 
@@ -187,7 +190,6 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 ## #3b graphql (publish) 
 
 - 63.3b #14a [5] documenting graphQL api stepzen   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
 - 63.3b #14b [5] documenting graphQL api spectraQL   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 ### OTHERS 
@@ -208,25 +210,10 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 <br>
 
 
-# #4 Testing 
-
-## #4a Postman
-
-![image](https://github.com/user-attachments/assets/48468c02-64df-4c55-b056-1ec416d8bcdf)
-
-- (Despa, 2019) Sending GraphQL Queries in Postman  [Valentin Despa](https://www.youtube.com/@vdespa) In this video, we take a first look at a totally new feature in Postman 7.2 which allows you to send a GraphQL query using Postman.  https://www.youtube.com/watch?v=GLdcIXjkb7k
-
-- tRPC, gRPC, GraphQL or REST: when to use what? [Software Developer Diaries](https://www.youtube.com/@SoftwareDeveloperDiaries) https://www.youtube.com/watch?v=veAb1fSp1Lk
-
-<br>
-<br>
-
 # #5 Create (document) SDK
 
 - 63.5 #15 Build a .NET SDK with OpenAPI and NSwag  .NET Conf 2022 (no git)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
 - 63.5 #16 Writing a Python SDK (git) hedera smart contracts    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
 - 63.5 #22 rlabbe fork 24.0831 (THIS IS FOR CREATING OWN SDK OFF OF THIS)    63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
 
 
