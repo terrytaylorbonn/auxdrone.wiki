@@ -11,14 +11,14 @@ I've done a lot API documentation in the past. Workflow was typically something 
 1. Create sanitized/obfuscated version of API (generate from code or (my preference) edit swagger file directly).
 1. Publish the API (first internally, then externally) in something like Gitbook, some React app, etc.
 
-My projects were, unfortunately, 
-- Published only to customers (not public) or for a product that failed.
-- Docs were confidential. 
-And I did not keep good records of what I did. So I am left with nothing to show for some really great work I did.
+Unfortunately for my projects
+- Published output was only made available to customers (not public) or the product failed.
+- My working docs were the confidential property of the client.  
+- I did not record the details of what I did. That last day on the project always came much quicker than I expected.
 
 Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 - Research (do demos) of the latest tools (get acquainted with whats out there). 
-  - This includes creating and documenting APIs (and SDKs).
+  - This includes both creating and documenting APIs (and SDKs).
 - Describe the API doc concepts from my own perspective.
 - Publish demos (right now just one Gitbook example).
 - Evaluate tools, make recommendations.
