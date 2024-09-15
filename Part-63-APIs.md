@@ -43,11 +43,14 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ## #1a REST
 
+### no swagger
+
 #### worked
 - 63.1_#4_Create_A_Python_API_in_12_Minutes_Tech_With_Tim_v01_24.0915.docx
 - 63.1_#24_Python_REST_API_Tutorial-Building_a_Flask_REST_API_Tech_With_Tim_v01_24.0915.docx // youtube.com/watch?v=GMppyAPbLYk
   - 20.07, 70mins, sqlalchemy db, copilot guessed much of it
-#### todo
+
+### todo
 - Python FAST API Tutorial [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
 - https://www.dreamfactory.com/features
 - REST API Crash Course - Introduction + Full Python API Tutorial [Caleb Curry](https://www.youtube.com/@codebreakthrough)   https://www.youtube.com/watch?v=qbLc5a9jdXo
