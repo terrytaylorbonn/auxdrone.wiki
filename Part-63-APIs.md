@@ -78,7 +78,7 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
   - 20.07, 70mins, sqlalchemy db, copilot guessed much of it
 - (ERROR) 63.1_#25_Python_FAST_API_Tutorial_Tech_With_Tim_v01_24.0915.docx [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
   - pic blocking code, he never says a thing :)
-- 63.1_#26_Quickly_Authenticate_Users_with_FastAPI_and_Token_Authentication_akamai_Tech_With_Tim_v01_24.0915.docx  (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
+- (NEGATIVE COMMENTS.. NOTHING FROM TIM.. MAYBE TRY LATER) 63.1_#26_Quickly_Authenticate_Users_with_FastAPI_and_Token_Authentication_akamai_Tech_With_Tim_v01_24.0915.docx  (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper) https://www.youtube.com/watch?v=5GxQ1rLTwaU&t=694s0
 
 
