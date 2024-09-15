@@ -11,7 +11,12 @@ I've done a lot API documentation in the past. Workflow was typically something 
 1. Create sanitized/obfuscated version of API (generate from code or (my preference) edit swagger file directly).
 1. Publish the API (first internally, then externally) in something like Gitbook, some React app, etc.
 
+My projects were, unfortunately, 
+- Published only to customers (not public) or for a product that failed.
+- Docs were confidential. 
+And I did not keep good records of what I did. So I am left with nothing to show for some really great work I did.
 
+Therefore, I created this Part 63 APIs/SDKs.  
 
 
 In this part (63) I describe the basics of creating/documenting APIs (and SDKs) from my own perspective. 
