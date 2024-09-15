@@ -55,7 +55,7 @@ Details
 
 # List of API doc demo URLs (WIP)
 
-List here the URLs for all the demo API docs published to the web (ziptieai.com/org, app.gitbook.com, etc).
+List here the URLs for all the demo API docs published to the web (ziptieai.com/org, app.gitbook.com, etc). The goal is to have 10-20 demos.
 
 
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
