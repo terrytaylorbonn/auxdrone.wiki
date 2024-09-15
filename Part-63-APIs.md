@@ -23,7 +23,7 @@ I've done a lot API documentation in the past. Workflow was typically something 
 1. Create sanitized/obfuscated version of API (generate from code or (my preference) edit swagger file directly).
 1. Publish the API (first internally, then externally) in something like Gitbook, some React app, etc.
 
-All projec were successful. However
+All projects were successful. However
 - Published output was only made available to customers (not public) or the product failed.
 - My working docs were the confidential property of the client.  
 - I did not record the details of what I did. That last day on the project always came much quicker than I expected.
