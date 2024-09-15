@@ -2,6 +2,10 @@
 
 [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
 
+In this part 63 I systematically
+- Create APIs (basic)
+- Document APIs (Swagger file and websites)
+
 I've done a lot API documentation in the past. Workflow was typically something like this:
 1. Collect the existing erratic incorrect API docs (what little existed).
 1. Learn the API hands on (using Postman/Swagger) with minimal assistance.
