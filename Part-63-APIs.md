@@ -16,14 +16,12 @@ My projects were, unfortunately,
 - Docs were confidential. 
 And I did not keep good records of what I did. So I am left with nothing to show for some really great work I did.
 
-Therefore, I created this Part 63 APIs/SDKs.  
-
-
-In this part (63) I describe the basics of creating/documenting APIs (and SDKs) from my own perspective. 
-
-
-
-*I go into a lot of detail about API documentation (#2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs (the tools are constantly evolving, so its good to regularly try out the latest versions / new tools).*
+Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
+- Research (do demos) of the latest tools (get acquainted with whats out there). 
+  - This includes creating and documenting APIs (and SDKs).
+- Describe the API doc concepts from my own perspective.
+- Publish demos (right now just one Gitbook example).
+- Evaluate tools, make recommendations.
 
 ### Contents
 - **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
