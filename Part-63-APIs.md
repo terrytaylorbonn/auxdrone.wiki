@@ -55,6 +55,7 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 - xxxxxxxxxxx
 
 ### todo
+- (24.01,50mins) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - Python FAST API Tutorial [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
 - https://www.dreamfactory.com/features
 - REST API Crash Course - Introduction + Full Python API Tutorial [Caleb Curry](https://www.youtube.com/@codebreakthrough)   https://www.youtube.com/watch?v=qbLc5a9jdXo
