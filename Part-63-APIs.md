@@ -71,9 +71,9 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 # #0 Config server (no API)
 
-63.0 #4 Create A Python API in 12 Minutes Tech With Tim   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.0 #4 Create A Python API in 12 Minutes Tech With Tim   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
 <br>
@@ -82,23 +82,20 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ## #1a REST
 
-63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.1a #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.1a #2 [5] geeks flask  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.1a #3 [6] How To Create a Python API With FastAPI - Full Tutorial Tech With Tim  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.1a #3 [6] How To Create a Python API With FastAPI - Full Tutorial Tech With Tim  63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.1a #5 [7] SAFRS  2018 Pollett SPOTLIGHT   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.1a #5 [7] SAFRS  2018 Pollett SPOTLIGHT   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.1a #7 (ERROR) Quick way to build rest api in python (Swagger  OpenAPI) Daniel Persson   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.1a #7 (ERROR) Quick way to build rest api in python (Swagger  OpenAPI) Daniel Persson   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.1a #9 [1] FastAPI Beyond CRUD Full Course - A FastAPI Course  Ssali (long winded) 24.0909   63.1a-1_api_create_v04_24.0913.docx
-
-
+- 63.1a #9 [1] FastAPI Beyond CRUD Full Course - A FastAPI Course  Ssali (long winded) 24.0909   63.1a-1_api_create_v04_24.0913.docx
 
 - (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper)
-
 
 - (GIT, 20mins, good) How to Use FastAPI: A Detailed Python Tutorial ([ArjanCodes](https://www.youtube.com/@ArjanCodes)) https://www.youtube.com/watch?v=SORiTsvnU28 
 
@@ -110,21 +107,17 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ## #1b GraphQL
 
-63.1b #13 [4] graphql examples (potpourri)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.1b #13 [4] graphql examples (potpourri)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-63.1b #19  httpswww.digitalocean.comcommunitytutorialsq=apollo   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.1b #19  httpswww.digitalocean.comcommunitytutorialsq=apollo   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-63.1b #20 hasura.iolearngraphqlintro-graphqlgraphql-mutations    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-
-
+- 63.1b #20 hasura.iolearngraphqlintro-graphqlgraphql-mutations    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 - *(NetNinja, 90mins) **GraphQL Course for Beginners** [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
 
 - *(GIT, 3.5hrs) **Build and Deploy a GraphQL API using NodeJS (tutorial for beginners)** [notJust․dev](https://www.youtube.com/@notjustdev)  https://www.youtube.com/watch?v=UYQSVH6B1k4
 
-
 - ($2, no Gpay) GraphQL Crash Course https://netninja.dev/p/graphql-crash-course
-
 
 
 ## #1c Web socket APIs ??
@@ -140,23 +133,23 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ## #2a REST (swagger) 
 
-63.2a #23 rlabbe fork 24.0831 (THIS IS FOR CREATING ADD SWAGGER ETC)   63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
-
-
+- 63.2a #23 rlabbe fork 24.0831 (THIS IS FOR CREATING ADD SWAGGER ETC)   63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
 
 
 ### #2a.1 Swashbuckele
 
-63.2a.1 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.2a.1 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
 ### #2a.2 Nswag
 
-63.2a.2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.2a.2 #12  [1] microsoft (.NET + APIs + SwashbuckleNSwag)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-63.2a.2 #6 3 How to Generate C# Http Client in NSwag Swagger codegen Swashbuckle  Logan Dunning   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.2a.2 #6 3 How to Generate C# Http Client in NSwag Swagger codegen Swashbuckle  Logan Dunning   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 
-63.2a.2 #17 How To Use Nswag With ASP.NET Core And Generate Client Code With Nswag Studio   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.2a.2 #17 How To Use Nswag With ASP.NET Core And Generate Client Code With Nswag Studio   
+
+- 63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
 
 ### #2a.5 Sphinx
@@ -180,17 +173,13 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ## #2b graphQL (just use schema, or generate something?) 
 
-
-
-
-
 <br>
 
 # #3 Publish API docs
 
 ## #3a REST (to web)
 
-63.3a #21  _(3.0)_flask_rest_api_tutorial_DaveGray_v02_24.0811_0903.docx
+- 63.3a #21  _(3.0)_flask_rest_api_tutorial_DaveGray_v02_24.0811_0903.docx
 
 ### main
 - about.readthedocs.com (i used this for ziptieai.com.. almost forgot it :) ) 
@@ -240,11 +229,11 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ## #3b graphql (publish) 
 
-63.3b #14a [5] documenting graphQL api stepzen   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.3b #14a [5] documenting graphQL api stepzen   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-63.3b #14b [5] documenting graphQL api spectraQL   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.3b #14b [5] documenting graphQL api spectraQL   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-OTHERS 
+### OTHERS 
 - *docs.github.com/en/graphql/reference/queries
 - nordicapis.com/how-to-autogenerate-graphql-api-documentation/
   - 1. SpectaQL
@@ -277,11 +266,11 @@ OTHERS
 
 #5 Create (document) SDK
 
-63.5 #15 Build a .NET SDK with OpenAPI and NSwag  .NET Conf 2022 (no git)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.5 #15 Build a .NET SDK with OpenAPI and NSwag  .NET Conf 2022 (no git)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-63.5 #16 Writing a Python SDK (git) hedera smart contracts    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- 63.5 #16 Writing a Python SDK (git) hedera smart contracts    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
-63.5 #22 rlabbe fork 24.0831 (THIS IS FOR CREATING OWN SDK OFF OF THIS)    63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
+- 63.5 #22 rlabbe fork 24.0831 (THIS IS FOR CREATING OWN SDK OFF OF THIS)    63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
 
 
 <br>
