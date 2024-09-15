@@ -2,14 +2,17 @@
 
 [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
 
-I've done a lot API documentation in the past. Workflow was typically like this:
+I've done a lot API documentation in the past. Workflow was typically something like this:
 1. Collect the existing erratic incorrect API docs (what little existed).
 1. Learn the API hands on (using Postman/Swagger) with minimal assistance.
 1. Make my work available internally (usually via simple tool like Github wiki).
 1. Create hands-on quick start / getting started docs (with examples, examples, examples). 
 1. Create conceptual explanation of the big picture.
 1. Create sanitized/obfuscated version of API (generate from code or (my preference) edit swagger file directly).
-1. xxx
+1. Publish the API (first internally, then externally) in something like Gitbook, some React app, etc.
+
+
+
 
 In this part (63) I describe the basics of creating/documenting APIs (and SDKs) from my own perspective. 
 
