@@ -34,7 +34,7 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 # #0 Config server (no API)
 
-- 63.0 #4 Create A Python API in 12 Minutes Tech With Tim   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
+- 63.0_#4_Create_A_Python_API_in_12_Minutes_Tech_With_Tim_v01_24.0915.docx
 
 - 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
