@@ -79,6 +79,8 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 - (ERROR) 63.1_#25_Python_FAST_API_Tutorial_Tech_With_Tim_v01_24.0915.docx [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
   - pic blocking code, he never says a thing :)
 
+- 63.1_#26_Quickly_Authenticate_Users_with_FastAPI_and_Token_Authentication_akamai_Tech_With_Tim_v01_24.0915.docx  (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
+ (https://www.youtube.com/@AkamaiDeveloper) https://www.youtube.com/watch?v=5GxQ1rLTwaU&t=694s0
 
 
 ### with swagger
@@ -99,8 +101,6 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 - 63.1a #5 [7] SAFRS  2018 Pollett SPOTLIGHT   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 - 63.1a #7 (ERROR) Quick way to build rest api in python (Swagger  OpenAPI) Daniel Persson   63.1_api_swagger-gen_web-publish_v04_24.0908.docx
 - 63.1a #9 [1] FastAPI Beyond CRUD Full Course - A FastAPI Course  Ssali (long winded) 24.0909   63.1a-1_api_create_v04_24.0913.docx
-- (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
- (https://www.youtube.com/@AkamaiDeveloper)
 - (GIT, 20mins, good) How to Use FastAPI: A Detailed Python Tutorial ([ArjanCodes](https://www.youtube.com/@ArjanCodes)) https://www.youtube.com/watch?v=SORiTsvnU28 
 - (GIT, 4hrs, good audio) FastAPI - A python framework ([Bitfumes - AI & LLMs](https://www.youtube.com/@Bitfumes)) https://www.youtube.com/watch?v=7t2alSnE2-I 
 - (GIT, 3.5 hrs, terrible english) FastAPI - JWT Auth - (Register, Account Verification, Login, Refresh Token, Forgot Password etc) ([Describly](https://www.youtube.com/@Describly)) https://www.youtube.com/watch?v=7_3TnuQ4EVY 
