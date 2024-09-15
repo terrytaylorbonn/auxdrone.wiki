@@ -9,8 +9,9 @@
 <br>
 
 This goal of this part 63 is to create tech demos that systematically explain how to
-- Create APIs (basic)
-- Document APIs (Swagger file and websites)
+- Create APIs
+- Document APIs (Swagger file)
+- Publish API docs (websites)
 
 
 I've done a lot API documentation in the past. Workflow was typically something like this:
