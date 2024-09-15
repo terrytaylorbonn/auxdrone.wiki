@@ -6,6 +6,8 @@
 
 **Documenting APIs might be a part of a drone project, but I created this part mainly to help me get a job documenting API projects**. 
 
+<br>
+
 This goal of this part 63 is to create tech demos that systematically explain how to
 - Create APIs (basic)
 - Document APIs (Swagger file and websites)
