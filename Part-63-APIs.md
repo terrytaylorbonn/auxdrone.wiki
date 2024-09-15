@@ -2,7 +2,20 @@
 
 [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (WIP)
 
-In this part (63) I describe the basics of creating/documenting APIs (and SDKs) from my own perspective. *I go into a lot of detail about API documentation (#2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs (the tools are constantly evolving, so its good to regularly try out the latest versions / new tools).*
+I've done a lot API documentation in the past. Workflow was typically like this:
+1. Collect the existing erratic incorrect API docs (what little existed).
+1. Learn the API hands on (using Postman/Swagger) with minimal assistance.
+1. Make my work available internally (usually via simple tool like Github wiki).
+1. Create hands-on quick start / getting started docs (with examples, examples, examples). 
+1. Create conceptual explanation of the big picture.
+1. Create sanitized/obfuscated version of API (generate from code or (my preference) edit swagger file directly).
+1. xxx
+
+In this part (63) I describe the basics of creating/documenting APIs (and SDKs) from my own perspective. 
+
+
+
+*I go into a lot of detail about API documentation (#2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs (the tools are constantly evolving, so its good to regularly try out the latest versions / new tools).*
 
 ### Contents
 - **List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
