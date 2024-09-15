@@ -67,7 +67,10 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 - xxxxxxxxxxx
 
-### TODO (I've done some of these before I had this organized wiki page; need to redo them again)
+### TODO 
+
+*I've done some of these before I had this organized wiki page; need to redo them again.*
+
 - (24.01,50mins) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - (23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw
 - Python FAST API Tutorial [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
