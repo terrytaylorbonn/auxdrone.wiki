@@ -9,7 +9,7 @@
 <br>
 
 This goal of this part 63 is to create tech demos that systematically explain how to
-- Create APIs
+- Create (basic) APIs
 - Document APIs (Swagger file)
 - Publish API docs (websites)
 
