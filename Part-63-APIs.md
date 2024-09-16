@@ -70,25 +70,34 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ## #1a REST
 
-### no swagger
+### No swagger
 
-#### done
+#### Done
+
+*Note: "Done" means I tried to replicate. My goal is to do a quick sampling of what's out there... if I run into a problem, I dont want to spend a lot time debugging. So I might just drop it ("XXX").*
+
 - 63.1_#4_Create_A_Python_API_in_12_Minutes_Tech_With_Tim_v01_24.0915.docx
 - 63.1_#24_Python_REST_API_Tutorial-Building_a_Flask_REST_API_Tech_With_Tim_v01_24.0915.docx // youtube.com/watch?v=GMppyAPbLYk
   - 20.07, 70mins, sqlalchemy db, copilot guessed much of it
-- (ERROR) 63.1_#25_Python_FAST_API_Tutorial_Tech_With_Tim_v01_24.0915.docx [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
+- XXX (ERROR) 63.1_#25_Python_FAST_API_Tutorial_Tech_With_Tim_v01_24.0915.docx [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
   - pic blocking code, he never says a thing :)
-- (NEGATIVE COMMENTS.. NOTHING FROM TIM.. MAYBE TRY LATER) 63.1_#26_Quickly_Authenticate_Users_with_FastAPI_and_Token_Authentication_akamai_Tech_With_Tim_v01_24.0915.docx  (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
+- XXX (NEGATIVE READER COMMENTS.. NOTHING FROM TIM.. MAYBE TRY LATER) 63.1_#26_Quickly_Authenticate_Users_with_FastAPI_and_Token_Authentication_akamai_Tech_With_Tim_v01_24.0915.docx  (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper) https://www.youtube.com/watch?v=5GxQ1rLTwaU&t=694s0
 
-
-### with swagger
+### With swagger
 
 - xxxxxxxxxxx
 
 ### TODO 
 
 *I've done some of these before I had this organized wiki page; need to redo them again.*
+
+MONDAY
+
+- Python FastAPI Tutorial: Build a REST API in 15 Minutes [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=iWS9ogMPOI0
+- FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
+
+....
 
 - (24.01,50mins) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - (23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw
