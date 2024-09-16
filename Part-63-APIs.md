@@ -60,7 +60,9 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 
 # 0a List of API doc demo URLs (WIP)
 
-List here the URLs for all the demo API docs published to the web (ziptieai.com/org, app.gitbook.com, etc). The goal is to have 10-20 demos.
+I can show some previous API work via video conference (I can not send give the docs to third parties). 
+
+In this section I will (WIP) list URL's for test deployments of different types of API docs in the near future. 
 
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
