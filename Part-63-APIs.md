@@ -33,6 +33,8 @@ In this section I will (WIP) list URL's for test deployments of different types 
 <br>
 
 
+# 0b API concepts
+
 <br>
 
 ### The goal of this part
@@ -71,9 +73,7 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 
 <br>
 
-
-
-# 0b Overview / concepts
+### Apps
 
 My focus is on the the following 
 
