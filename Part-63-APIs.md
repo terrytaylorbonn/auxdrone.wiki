@@ -45,7 +45,7 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 ### Contents
 - **0a List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
 - 0b Overview/concepts
-- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3)
+- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3). This has not been a part of my previous API doc jobs, but I think its important to undertand the basics. 
 - **#2 Generate contract docs (front/back)** (if not auto-gen'd in #1)
 - **#4 Testing** (Postman, etc)
 - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
