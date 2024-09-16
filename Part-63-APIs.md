@@ -84,9 +84,9 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 - flask
 - c#
 
-- comparisons (not c#)
-  - FastAPI, Flask or Django - Which Should You Use? [Tech With Tim](https://www.youtube.com/@TechWithTim)  https://www.youtube.com/watch?v=cNlJCQHSmbE
-  - FastAPI vs. **Django REST Framework**: Which One Should You Choose? [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=bGw9An9rI18
+comparisons (not c#)
+- FastAPI, Flask or Django - Which Should You Use? [Tech With Tim](https://www.youtube.com/@TechWithTim)  https://www.youtube.com/watch?v=cNlJCQHSmbE
+- FastAPI vs. **Django REST Framework**: Which One Should You Choose? [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=bGw9An9rI18
 
 
 ## #1a REST
