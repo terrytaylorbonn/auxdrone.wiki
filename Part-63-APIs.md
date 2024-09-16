@@ -12,7 +12,7 @@
 is to create tech demos that systematically explain how to
 - **Create (basic) APIs**. This is normally not part of API documentation. I include mainly as a convenience for creating simple demos for documenting APIs (next bullet). 
 - **Create API definitions / schemas** (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
-- **Document API usage and workflows**. TODO. I focused a lot of effort on this aspect of API documentation. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
+- **Document API usage and workflows**. TODO. I focused a lot of effort on this aspect of API documentation on previous customer projects. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
 - **Publish API docs** (websites, documents, etc).
 
 <br>
