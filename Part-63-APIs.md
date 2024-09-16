@@ -1,6 +1,6 @@
-24.0915 (WIP; page created 24.0908)
+24.0916 (WIP; page created 24.0908)
 
-*All working docs are availabe on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
+*All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
 
 <br>
 
