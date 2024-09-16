@@ -5,6 +5,33 @@
 *Last edit 24.0916. This page was created 24.0908 (its a work in progress). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
 
 
+# Contents
+- **0a List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
+- 0b Overview/concepts
+- #0c Config server (good examples that dont build an API)
+- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3). This has not been a part of my previous API doc jobs, but I think its important to undertand the basics. 
+- **#1D Deploy API server**
+- **#2 Generate contract docs** (if not auto-gen'd in #1)
+- **#4 Testing** (Postman, etc)
+- **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
+- #5 Create (document) SDK
+- X Notes
+
+<br>
+
+# 0a List of API doc demo URLs (WIP)
+
+I can show some previous API work via video conference (I can not send give the docs to third parties). 
+
+In this section I will (WIP) list URL's for test deployments of different types of API docs in the near future. 
+
+- [5000 line Swagger file](5000-line-Swagger-file)
+- [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
+- [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
+
+<br>
+
+
 <br>
 
 ### The goal of this part
@@ -43,31 +70,7 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 
 <br>
 
-### Contents
-- **0a List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
-- 0b Overview/concepts
-- #0c Config server (good examples that dont build an API)
-- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3). This has not been a part of my previous API doc jobs, but I think its important to undertand the basics. 
-- **#1D Deploy API server**
-- **#2 Generate contract docs** (if not auto-gen'd in #1)
-- **#4 Testing** (Postman, etc)
-- **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
-- #5 Create (document) SDK
-- X Notes
 
-<br>
-
-# 0a List of API doc demo URLs (WIP)
-
-I can show some previous API work via video conference (I can not send give the docs to third parties). 
-
-In this section I will (WIP) list URL's for test deployments of different types of API docs in the near future. 
-
-- [5000 line Swagger file](5000-line-Swagger-file)
-- [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
-- [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
-
-<br>
 
 # 0b Overview / concepts
 
