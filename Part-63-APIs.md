@@ -20,7 +20,7 @@
 
 <br>
 
-# API demos
+# Demos
 
 - [5000 line Swagger file](5000-line-Swagger-file)
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
@@ -29,7 +29,7 @@
 <br>
 
 
-# API concepts
+# Concepts
 
 <br>
 
@@ -42,7 +42,7 @@ is to create API test demos that systematically explain how to
 
 <br>
 
-### My previous work experience
+### The reality (My previous work experience)
 
 I've created a lot API documentation in the past. The workflow was typically something like this:
 1. Collect the existing erratic incorrect API docs (what little existed).
