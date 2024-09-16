@@ -1,6 +1,6 @@
 I ran extensive Postman tests, and then created (by hand using the Swagger editor) a 5000-line Swagger file.
 
-I demonstrated how I could generate from the C# code using Swashbuckle, but the changes to the code were not permitted. a
+I demonstrated how I could generate from the C# code using Swashbuckle, but the changes to the code were not permitted. 
 
 Note: I worked on my own personal PC. I have all the documentation for all of the files for this project. Although I can not send them to anyone, I could show them during a video interview.
 
