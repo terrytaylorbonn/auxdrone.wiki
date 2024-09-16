@@ -184,6 +184,11 @@ Examples that add swagger creation to existing code.
 - Swagger editor
 - VSCode
 
+
+- (20.11) NO GIT (manual create with swagger) OpenAPI 3.0 Tutorial| Swagger Tutorial For Beginners | Design REST API Using Swagger Editor  [Tutorials Pedia](https://www.youtube.com/@TutorialsPediaVideos)  https://www.youtube.com/watch?v=mViFmjcDOoA
+
+
+
 ## #2b graphQL (just use schema, or generate something?) 
 
 <br>
