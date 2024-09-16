@@ -86,6 +86,7 @@ My focus is on the the following
 - Java (Spring)
 - Swagger editor, Postman
 - Deployment
+- GraphQL
 
 
 #### comparisons (not c#)
