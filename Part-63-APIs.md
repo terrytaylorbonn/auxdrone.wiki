@@ -1,6 +1,6 @@
 ###
 
-#### **Documenting APIs could be a part of a drone project. But my real focus in this section is a technical overview (from my perspective) of various API technologies with test demos.**
+#### **This part of the ZiptieAI drone wiki focuses on APIs.** 
 
 *Last edit 24.0916. This page was created 24.0908 (its a work in progress). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
 
