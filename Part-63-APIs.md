@@ -98,6 +98,17 @@ See also ___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/
 
 <br>
 
+# #0 Config server (no API)
+
+- 63.0_#28_1.1_DJANGO_DaveGray_v03_24.0814_0916.docx  https://www.youtube.com/watch?v=Rp5vd34d-z4 
+- 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- FLASK WEBSITE deployment page has good server info
+  - https://flask.palletsprojects.com/en/3.0.x/quickstart/
+  - https://flask.palletsprojects.com/en/3.0.x/tutorial/
+  - **https://flask.palletsprojects.com/en/3.0.x/deploying/
+
+<br>
+
 
 # #1 Create (API)
 
@@ -322,18 +333,8 @@ Examples that add swagger creation to existing code.
 - developer.ibm.com/articles/awb-creating-static-documentation-graphql-apis-using-graphql/
   - https://register.saas.ibm.com/apic/trial/aws?cm_sp=ibmdev-_-developer-_-trial
 
-<br>
+<br>0
 
-# #0 Config server (no API)
-
-- 63.0_#28_1.1_DJANGO_DaveGray_v03_24.0814_0916.docx  https://www.youtube.com/watch?v=Rp5vd34d-z4 
-- 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-- FLASK WEBSITE deployment page has good server info
-  - https://flask.palletsprojects.com/en/3.0.x/quickstart/
-  - https://flask.palletsprojects.com/en/3.0.x/tutorial/
-  - **https://flask.palletsprojects.com/en/3.0.x/deploying/
-
-<br>
 
 # #5 Create (document) SDK
 
