@@ -2,6 +2,13 @@
 
 #### **This part of the ZiptieAI drone wiki focuses on APIs.** 
 
+I created this Part 63 APIs/SDKs where I **(WIP)**
+- Research (do demos) of the latest tools (get acquainted with whats out there). 
+  - This includes both creating and documenting APIs (and SDKs).
+- Describe the API doc concepts from my own perspective.
+- Evaluate tools, make recommendations.
+- **Publish demos (0a)** (right now just one Gitbook example).
+
 *Last edit 24.0916. This page was created 24.0908 (its a work in progress). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
 
 <br>
@@ -60,12 +67,7 @@ All projects were successful. However
 - My working docs were the confidential property of the client.  
 - I did not record the details of what I did. That last day on the project always came much quicker than I expected.
 
-Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
-- Research (do demos) of the latest tools (get acquainted with whats out there). 
-  - This includes both creating and documenting APIs (and SDKs).
-- Describe the API doc concepts from my own perspective.
-- Evaluate tools, make recommendations.
-- **Publish demos (0a)** (right now just one Gitbook example).
+
 
 <br>
 
