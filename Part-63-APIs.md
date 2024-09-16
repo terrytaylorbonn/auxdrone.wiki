@@ -8,7 +8,7 @@
 
 <br>
 
-### The goal of this part 63 
+### The goal of this part
 is to create tech demos that systematically explain how to
 - **Create (basic) APIs**. This is normally not part of API documentation. I include mainly as a convenience for creating simple demos for documenting APIs (next bullet). 
 - **Create API definition / schema** (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
