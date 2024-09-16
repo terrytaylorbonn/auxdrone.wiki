@@ -46,13 +46,13 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 ### Contents
 - **0a List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
 - 0b Overview/concepts
+- #0c Config server (good examples that dont build an API)
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3). This has not been a part of my previous API doc jobs, but I think its important to undertand the basics. 
 - **#1D Deploy API server**
 - **#2 Generate contract docs (front/back)** (if not auto-gen'd in #1)
 - **#4 Testing** (Postman, etc)
 - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
 - #5 Create (document) SDK
-- #0 Config server (good examples that dont build an API)
 - X Notes
 
 <br>
@@ -98,7 +98,7 @@ See also ___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/
 
 <br>
 
-# #0 Config server (no API)
+# #0c Config server (no API)
 
 - 63.0_#28_1.1_DJANGO_DaveGray_v03_24.0814_0916.docx  https://www.youtube.com/watch?v=Rp5vd34d-z4 
 - 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
