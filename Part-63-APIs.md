@@ -13,7 +13,7 @@ is to create API test demos that systematically explain how to
 - **Create (basic) APIs**. This is normally not part of API documentation. I include mainly as a convenience for creating simple demos for documenting APIs (next bullet). 
 - **Create API definitions / schemas** (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
 - **Document API usage and workflows**. TODO. I focused a lot of effort on this aspect of API documentation on previous customer projects. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
-- **Publish API docs** (websites, documents, etc).
+- **Publish API docs** (hosting sites, Railway, AWS, Gitbook, etc).
 
 <br>
 
@@ -72,6 +72,7 @@ In this section I will (WIP) list URL's for test deployments of different types 
 # 0b Overview / concepts
 
 My focus is on the the following 
+
 - Python
   - fastapi
   - flask
@@ -79,8 +80,12 @@ My focus is on the the following
     - github.com/tfranzel/drf-spectacular
     - drf-yasg.readthedocs.io/en/stable/
     - appliku.com/post/django-rest-framework-swagger-openapi-tutorial/
-- C#
+- C# 
+  - Swashbuckle
+  - NSwag
 - Java (Spring)
+- Swagger editor
+
 
 #### comparisons (not c#)
 - ***I built the same app 3 times | Which Python Framework is best? Django vs Flask vs FastAPI [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=3vfum74ggHE
