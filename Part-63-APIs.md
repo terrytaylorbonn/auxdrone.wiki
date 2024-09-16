@@ -92,7 +92,8 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 ### With swagger
 
-- xxxxxxxxxxx
+- 63.1_#27_Python_FastAPI_Tutorial_Build_a_REST_API_in_15_Minutes_v01_24.0916.docx
+  - Python FastAPI Tutorial: Build a REST API in 15 Minutes [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=iWS9ogMPOI0
 
 ### TODO 
 
@@ -100,7 +101,6 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 MONDAY
 
-- Python FastAPI Tutorial: Build a REST API in 15 Minutes [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=iWS9ogMPOI0
 - FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
 - #2a.1,2 swash, nswag... MOVE -->> #1 ?
   - #6 nswag logan, 
