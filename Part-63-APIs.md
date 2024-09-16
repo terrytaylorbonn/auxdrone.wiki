@@ -20,11 +20,7 @@
 
 <br>
 
-# 0a List of API doc demo URLs (WIP)
-
-I can show some previous API work via video conference (I can not send give the docs to third parties). 
-
-In this section I will (WIP) list URL's for test deployments of different types of API docs in the near future. 
+# 0a API demos (TODO)
 
 - [5000 line Swagger file](5000-line-Swagger-file)
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
