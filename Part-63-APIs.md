@@ -78,6 +78,9 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 - fastapi
 - django
+  - github.com/tfranzel/drf-spectacular
+  - drf-yasg.readthedocs.io/en/stable/
+  - appliku.com/post/django-rest-framework-swagger-openapi-tutorial/
 - flask
 - c#
 
