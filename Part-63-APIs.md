@@ -76,6 +76,12 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 
 # #1 Create (API)
 
+- fastapi
+- django
+- flask
+- c#
+
+
 ## #1a REST
 
 ### No swagger
