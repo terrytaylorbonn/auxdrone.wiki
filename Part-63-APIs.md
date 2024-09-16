@@ -20,7 +20,7 @@
 
 <br>
 
-# 0a API demos (TODO)
+# API demos
 
 - [5000 line Swagger file](5000-line-Swagger-file)
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
@@ -29,11 +29,11 @@
 <br>
 
 
-# 0b API concepts
+# API concepts
 
 <br>
 
-### The goal of this part
+### In a perfect world...
 is to create API test demos that systematically explain how to
 - **Create (basic) APIs**. This is normally not part of API documentation. I include mainly as a convenience for creating simple demos for documenting APIs (next bullet). 
 - **Create API definitions / schemas** (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
