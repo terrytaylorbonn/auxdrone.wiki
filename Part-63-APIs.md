@@ -77,7 +77,7 @@ WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10Dm
 # #1 Create (API)
 
 - fastapi
-- django
+- django. add swagger: 
   - github.com/tfranzel/drf-spectacular
   - drf-yasg.readthedocs.io/en/stable/
   - appliku.com/post/django-rest-framework-swagger-openapi-tutorial/
