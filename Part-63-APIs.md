@@ -145,8 +145,12 @@ MONDAY
 
 # #2 Generate contract docs
 
+Examples that add swagger creation to existing code. 
+
 ## #2a REST (swagger) 
 
+
+- **(5ya, GIT) Add Swagger UI to Python Flask API [SBCODE](https://www.youtube.com/@sbcode) https://www.youtube.com/watch?v=iZ2Tah3IxQc
 - 63.2a #23 rlabbe fork 24.0831 (THIS IS FOR CREATING ADD SWAGGER ETC)   63.9_(20b_1)_api_rlabbe_fork_(+swag+flask)_v02_24.0903.docx
 
 
