@@ -28,6 +28,8 @@ I've created a lot API documentation in the past. The workflow was typically som
 1. Create sanitized/obfuscated version of API (generate from code or (my preference) edit swagger file directly).
 1. Publish the API (first internally, then externally) in something like Gitbook, some React app, etc.
 
+The API docs I created provided details about the options, workflows, and prerequisites for endpoints. Documenting special cases that often are difficult to specify with just a swagger file. 
+
 All projects were successful. However
 - Published output was only made available to customers (not public) or the product failed.
 - My working docs were the confidential property of the client.  
