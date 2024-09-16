@@ -4,7 +4,7 @@
 
 <br>
 
-### **Documenting APIs could be a part of a drone project. In any case, in this part I present API creation/documentation from my own experience / perspective**. 
+### **Documenting APIs could be a part of a drone project. In this part I present API creation/documentation from my own experience / perspective**. 
 
 <br>
 
