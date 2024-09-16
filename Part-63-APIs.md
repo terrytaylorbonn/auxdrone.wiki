@@ -4,7 +4,7 @@
 
 <br>
 
-### **Documenting APIs could be a part of a drone project. But my real focus in this section is a technical overview (from my perspective) of various API technologies with test demos.**. 
+### **Documenting APIs could be a part of a drone project. But my real focus in this section is a technical overview (from my perspective) of various API technologies with test demos.**
 
 <br>
 
