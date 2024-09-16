@@ -37,8 +37,8 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 - Research (do demos) of the latest tools (get acquainted with whats out there). 
   - This includes both creating and documenting APIs (and SDKs).
 - Describe the API doc concepts from my own perspective.
-- Publish demos (right now just one Gitbook example).
 - Evaluate tools, make recommendations.
+- **Publish demos (0a)** (right now just one Gitbook example).
 
 <br>
 
