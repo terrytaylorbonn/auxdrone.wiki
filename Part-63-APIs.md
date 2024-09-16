@@ -96,8 +96,14 @@ MONDAY
 
 - Python FastAPI Tutorial: Build a REST API in 15 Minutes [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=iWS9ogMPOI0
 - FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
+- #2a.1,2 swash, nswag... MOVE -->> #1 ?
+  - #6 nswag logan, 
+  - #12 swash, nswag
+- #2a.5 sphinx.. this is just publishing? 
+  - if so move -->> #3a
 
-....
+
+~~~~~~~~~~~~~~~
 
 - (24.01,50mins) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - (23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw
