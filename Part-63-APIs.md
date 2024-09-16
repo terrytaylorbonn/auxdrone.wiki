@@ -49,7 +49,7 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 - #0c Config server (good examples that dont build an API)
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3). This has not been a part of my previous API doc jobs, but I think its important to undertand the basics. 
 - **#1D Deploy API server**
-- **#2 Generate contract docs (front/back)** (if not auto-gen'd in #1)
+- **#2 Generate contract docs** (if not auto-gen'd in #1)
 - **#4 Testing** (Postman, etc)
 - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
 - #5 Create (document) SDK
