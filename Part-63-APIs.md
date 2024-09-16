@@ -19,7 +19,7 @@ is to create tech demos that systematically explain how to
 
 ### My previous work experience
 
-I've done a lot API documentation in the past. Workflow was typically something like this:
+I've created a lot API documentation in the past. The workflow was typically something like this:
 1. Collect the existing erratic incorrect API docs (what little existed).
 1. Learn the API hands on (using Postman/Swagger) with minimal assistance.
 1. Make my work available internally (usually via simple tool like Github wiki).
