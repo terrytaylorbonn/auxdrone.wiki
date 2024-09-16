@@ -140,6 +140,7 @@ My focus is on the the following
 
 MONDAY
 
+- (24.01,50mins) (PAYWALL... but good overview) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
 - #2a.1,2 swash, nswag... MOVE -->> #1 ?
   - #6 nswag logan, 
@@ -151,7 +152,6 @@ MONDAY
 ----------
 
 - ** (email for code) 20.11 WebAPI Improvements in .NET 5 - OpenAPI, Better F5, and NSwag [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=nY-w9wPFEuY
-- (24.01,50mins) (PAYWALL... but good overview) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - (23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw
 - https://www.dreamfactory.com/features
 - REST API Crash Course - Introduction + Full Python API Tutorial [Caleb Curry](https://www.youtube.com/@codebreakthrough)   https://www.youtube.com/watch?v=qbLc5a9jdXo
