@@ -46,6 +46,7 @@ Therefore, I created this Part 63 APIs/SDKs where I **(WIP)**
 - **0a List of API doc demo URLs (WIP)**. The goal is to provide basic demos of various API publishing methods.
 - 0b Overview/concepts
 - #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3). This has not been a part of my previous API doc jobs, but I think its important to undertand the basics. 
+- **#1D Deploy API server**
 - **#2 Generate contract docs (front/back)** (if not auto-gen'd in #1)
 - **#4 Testing** (Postman, etc)
 - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
@@ -141,6 +142,14 @@ MONDAY
 - amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
 - tutorialspoint https://www.tutorialspoint.com/websockets/websockets_api.htm
 - geeks https://www.geeksforgeeks.org/difference-between-rest-api-and-web-socket-api/#
+
+<br>
+
+
+# #1D Deploy API server (added 24.0916)
+
+- How to Deploy FastAPI on AWS EC2: Quick and Easy Steps! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=SgSnz7kW-Ko
+- Deploy FastAPI on AWS Lambda ⚡ Serverless hosting! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=RGIM4JfsSk0
 
 <br>
 
