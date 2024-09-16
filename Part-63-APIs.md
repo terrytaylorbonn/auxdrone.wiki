@@ -314,6 +314,7 @@ Examples that add swagger creation to existing code.
 
 # #0 Config server (no API)
 
+- 63.0_#28_1.1_DJANGO_DaveGray_v03_24.0814_0916.docx  https://www.youtube.com/watch?v=Rp5vd34d-z4 
 - 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 - FLASK WEBSITE deployment page has good server info
   - https://flask.palletsprojects.com/en/3.0.x/quickstart/
