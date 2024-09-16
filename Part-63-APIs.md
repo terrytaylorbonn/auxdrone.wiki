@@ -84,7 +84,8 @@ My focus is on the the following
   - Swashbuckle
   - NSwag
 - Java (Spring)
-- Swagger editor
+- Swagger editor, Postman
+- Deployment
 
 
 #### comparisons (not c#)
