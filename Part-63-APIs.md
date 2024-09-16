@@ -71,26 +71,29 @@ In this section I will (WIP) list URL's for test deployments of different types 
 
 # 0b Overview / concepts
 
-WIP (___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)).
+My focus is on the the following 
+- Python
+  - fastapi
+  - flask
+  - django. add swagger: 
+    - github.com/tfranzel/drf-spectacular
+    - drf-yasg.readthedocs.io/en/stable/
+    - appliku.com/post/django-rest-framework-swagger-openapi-tutorial/
+- C#
+- Java (Spring)
+
+#### comparisons (not c#)
+- ***I built the same app 3 times | Which Python Framework is best? Django vs Flask vs FastAPI [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=3vfum74ggHE
+- FastAPI, Flask or Django - Which Should You Use? [Tech With Tim](https://www.youtube.com/@TechWithTim)  https://www.youtube.com/watch?v=cNlJCQHSmbE
+- FastAPI vs. **Django REST Framework**: Which One Should You Choose? [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=bGw9An9rI18
+
+See also ___#8 OVERVIEW.docx on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)).
+
 
 <br>
 
 
 # #1 Create (API)
-
-- fastapi
-- django. add swagger: 
-  - github.com/tfranzel/drf-spectacular
-  - drf-yasg.readthedocs.io/en/stable/
-  - appliku.com/post/django-rest-framework-swagger-openapi-tutorial/
-- flask
-- c#
-
-comparisons (not c#)
-- ***I built the same app 3 times | Which Python Framework is best? Django vs Flask vs FastAPI [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=3vfum74ggHE
-- FastAPI, Flask or Django - Which Should You Use? [Tech With Tim](https://www.youtube.com/@TechWithTim)  https://www.youtube.com/watch?v=cNlJCQHSmbE
-- FastAPI vs. **Django REST Framework**: Which One Should You Choose? [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=bGw9An9rI18
-
 
 ## #1a REST
 
