@@ -104,6 +104,9 @@ comparisons (not c#)
   - pic blocking code, he never says a thing :)
 - XXX (NEGATIVE READER COMMENTS.. NOTHING FROM TIM.. MAYBE TRY LATER) 63.1_#26_Quickly_Authenticate_Users_with_FastAPI_and_Token_Authentication_akamai_Tech_With_Tim_v01_24.0915.docx  (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
  (https://www.youtube.com/@AkamaiDeveloper) https://www.youtube.com/watch?v=5GxQ1rLTwaU&t=694s0
+- *63.3a_#21_(3.0)_flask_rest_api_tutorial_DaveGray_v02_24.0811_0903_0916.docx
+
+
 
 ### With swagger
 
@@ -237,7 +240,6 @@ Examples that add swagger creation to existing code.
 
 ## #3a REST (to web)
 
-- 63.3a #21  _(3.0)_flask_rest_api_tutorial_DaveGray_v02_24.0811_0903.docx
 
 ### main
 - about.readthedocs.com (i used this for ziptieai.com.. almost forgot it :) ) 
