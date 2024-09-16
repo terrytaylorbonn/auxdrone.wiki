@@ -223,6 +223,9 @@ Examples that add swagger creation to existing code.
 - Gitwiki
 - *theneo.io "stripe like api docs in seconds"
 - sphynx
+- **23.02 (GIT, themes) How To Create STUNNING Code Documentation With MkDocs Material Theme [James Willett](https://www.youtube.com/@james-willett) https://www.youtube.com/watch?v=Q-YA_dA8C20
+
+
 
 ### second
 - Apigee edge. https://docs.apigee.com/api-platform/publish/portal/publish-apis, https://docs.apigee.com/
