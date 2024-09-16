@@ -9,9 +9,10 @@
 <br>
 
 This goal of this part 63 is to create tech demos that systematically explain how to
-- Create (basic) APIs (this is normally not part of API documentation; I include it mainly as a requirement to create simple demos for documenting APIs (next bullet)) 
-- Document APIs (Swagger file)
-- Publish API docs (websites)
+- **Create (basic) APIs**. This is normally not part of API documentation. I include mainly as a convenience for creating simple demos for documenting APIs (next bullet). 
+- **Create API definition / schema** (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
+- **Document API usage and workflows**. 
+- **Publish API docs** (websites, documents, etc).
 
 
 I've done a lot API documentation in the past. Workflow was typically something like this:
