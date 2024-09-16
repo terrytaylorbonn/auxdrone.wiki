@@ -100,6 +100,11 @@ My focus is on the the following
 # #0c Config server (no API)
 
 - 63.0_#28_1.1_DJANGO_DaveGray_v03_24.0814_0916.docx  https://www.youtube.com/watch?v=Rp5vd34d-z4 
+  - for #1 create api try (google "add swagger to django rest framework")
+    - https://django-rest-swagger.readthedocs.io/en/latest/
+    - https://www.django-rest-framework.org/topics/documenting-your-api/
+    - https://www.geeksforgeeks.org/swagger-integration-with-python-django/
+    - Swagger API documentation with Django REST Framework  [Developer Timeline](https://www.youtube.com/@developertimeline) https://www.youtube.com/watch?v=fbIFdWj8PsY
 - FLASK WEBSITE deployment page has good server info
   - https://flask.palletsprojects.com/en/3.0.x/quickstart/
   - https://flask.palletsprojects.com/en/3.0.x/tutorial/
