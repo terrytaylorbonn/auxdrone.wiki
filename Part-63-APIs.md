@@ -19,7 +19,7 @@ This page contains the following:
   - 4 Test (Postman)
   - 5 Publish API docs (to web)
   - 6 Deploy API server
-- SDKs 
+  - 7 SDKs (future)
 - Notes
 
 <!-- 
@@ -216,14 +216,6 @@ MONDAY
 
 <br>
 
-
-# #1D Deploy API server (added 24.0916)
-
-- How to Deploy FastAPI on AWS EC2: Quick and Easy Steps! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=SgSnz7kW-Ko
-- Deploy FastAPI on AWS Lambda ⚡ Serverless hosting! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=RGIM4JfsSk0
-
-<br>
-
 # 3 Create API docs (auto/manually if required)
 
 Examples that add swagger creation to existing code. 
@@ -366,7 +358,17 @@ Examples that add swagger creation to existing code.
 <br>0
 
 
-# #5 Create (document) SDK
+
+# 6 Deploy API server
+
+- How to Deploy FastAPI on AWS EC2: Quick and Easy Steps! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=SgSnz7kW-Ko
+- Deploy FastAPI on AWS Lambda ⚡ Serverless hosting! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=RGIM4JfsSk0
+
+<br>
+
+
+
+# 7 SDKs (future)
 
 - 63.5 #15 Build a .NET SDK with OpenAPI and NSwag  .NET Conf 2022 (no git)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 - 63.5 #16 Writing a Python SDK (git) hedera smart contracts    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
