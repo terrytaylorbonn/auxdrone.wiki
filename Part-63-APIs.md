@@ -102,24 +102,6 @@ All projects were successful. However
 - I did not record the details of what I did. That last day on the project always came much quicker than I expected.
 
 
-### Apps of interest
-
-My focus is on the the following 
-
-- Python
-  - fastapi
-  - flask
-  - django. add swagger: 
-    - github.com/tfranzel/drf-spectacular
-    - drf-yasg.readthedocs.io/en/stable/
-    - appliku.com/post/django-rest-framework-swagger-openapi-tutorial/
-- C# 
-  - Swashbuckle
-  - NSwag
-- Java (Spring)
-- Swagger editor, Postman
-- Deployment
-- GraphQL
 
 
 #### Comparisons (Python)
@@ -410,6 +392,26 @@ FLASK TODO:
     - add stuff to create swagger
     - import swagger into
       - gitbook
+
+### Apps of interest
+
+My focus is on the the following 
+
+- Python
+  - fastapi
+  - flask
+  - django. add swagger: 
+    - github.com/tfranzel/drf-spectacular
+    - drf-yasg.readthedocs.io/en/stable/
+    - appliku.com/post/django-rest-framework-swagger-openapi-tutorial/
+- C# 
+  - Swashbuckle
+  - NSwag
+- Java (Spring)
+- Swagger editor, Postman
+- Deployment
+- GraphQL
+
 
 <!-- =========================================================================
 
