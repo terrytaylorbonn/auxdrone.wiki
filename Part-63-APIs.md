@@ -5,7 +5,7 @@
 This page contains the following:
 - Links to demos of my previous work and hands-on demos of latest tools.
 - Description of API concepts (my own perspective).
-- Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) describing how to setup hands-on demos.
+- Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
 
 <br>
 
