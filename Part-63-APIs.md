@@ -210,6 +210,12 @@ TUESDAY
 
 Examples that add swagger creation to existing code. 
 
+FLASK:
+- **Add Swagger to Flask API project with OpenAPI [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=ayn-I9sV7BU
+
+
+
+
 ## #2a REST (swagger) 
 
 
