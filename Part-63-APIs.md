@@ -78,7 +78,7 @@ See also ___concepts.docx on [Gdrive](https://drive.google.com/drive/folders/10D
 -->
 
 
-### Typical workflows for projects I've worked on 
+### Real-world workflows 
 
 The following is the typical workflow for my recent projects:
 1. Collect the existing erratic incorrect API docs (what little existed).
