@@ -124,7 +124,7 @@ My focus is on the the following
 
 <br>
 
-# #0c Config server (no API)
+# 1 Configure server (no API)
 
 - 63.0_#28_1.1_DJANGO_DaveGray_v03_24.0814_0916.docx  https://www.youtube.com/watch?v=Rp5vd34d-z4 
   - for #1 create api try (google "add swagger to django rest framework")
@@ -140,7 +140,7 @@ My focus is on the the following
 <br>
 
 
-# #1 Create (API)
+# 2 Create API (if required)
 
 ## #1a REST
 
@@ -224,7 +224,7 @@ MONDAY
 
 <br>
 
-# #2 Generate contract docs
+# 3 Create API docs (auto/manually if required)
 
 Examples that add swagger creation to existing code. 
 
@@ -274,7 +274,7 @@ Examples that add swagger creation to existing code.
 
 <br>
 
-# #4 Testing 
+# 4 Test (Postman) 
 
 ## #4a Postman
 
@@ -289,7 +289,7 @@ Examples that add swagger creation to existing code.
 
 
 
-# #3 Publish API docs
+# 5 Publish API docs (to web)
 
 ## #3a REST (to web)
 
