@@ -60,7 +60,7 @@ Eventually this will contain links to hands-on example demos.
 
 # Concepts
 
-- See also ___concepts.docx on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).
+See also ___concepts.docx on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).
 
 
 ### Pie in the sky workflows 
