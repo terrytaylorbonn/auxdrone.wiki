@@ -12,7 +12,7 @@ This page contains the following:
 # Contents
 - Demos (my previous work and hands-on examples)
 - Concepts
-- Hands-on examples for various toolsets (Gdrive docs):
+- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - 1 Config server (no API)
   - 2 Create API (if required)
   - 3 Create API docs (auto/manually if required)
