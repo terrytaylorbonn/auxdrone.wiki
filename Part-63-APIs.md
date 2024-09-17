@@ -34,9 +34,9 @@ This page contains the following:
 
 # Demos
 
-### Previous work (API docs for game development_
+### Previous work
 
-The following are docs I created recently for a proejct. I can only post limited info online (I can go into detail in a video interview).
+The following are docs I created recently for an API doc project. I can only post limited info online (I can go into detail in a video interview).
   - [5000 line Swagger file](5000-line-Swagger-file). I was not allowed to edit the code base, so I create (from scratch) this Swagger file based on a very large Postman collection of API tests.
   - [Complete doc set](Complete-doc-set). Docs I created.
   - [Project doc plan _readmefirst_terry_docs_23.0901_24.0917.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Explains in detail the complete set of documents I created.
