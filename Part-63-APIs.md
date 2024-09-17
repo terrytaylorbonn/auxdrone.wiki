@@ -41,9 +41,9 @@
 
 
 ### Ideal workflows 
-- **Create (basic) APIs**.  
-- **Create API definit-->ions / schemas** from code. 
-- **Publish API docs** (hosting sites, Railway, AWS, Gitbook, Heroku, etc).
+- Create (basic) APIs.  
+- Create API definitions / schemas from code. 
+- Publish API docs (hosting sites, Railway, AWS, Gitbook, Heroku, etc).
 
 <!-- 
 - **Document API usage and workflows**. I focused a lot of effort on this aspect of API documentation on previous customer projects. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
