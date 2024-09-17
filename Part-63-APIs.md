@@ -169,8 +169,6 @@ My focus is on the the following
 
 ### TODO 
 
-*I've done some of these before I had this organized wiki page; need to redo them again.*
-
 TUESDAY
 
 - (24.01,50mins) (PAYWALL... but good overview) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
