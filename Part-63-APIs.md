@@ -169,7 +169,7 @@ TUESDAY
   - #12 swash, nswag
 - #2a.5 sphinx.. this is just publishing? 
   - if so move -->> #3a
-
+- Build your first REST API with Flask and PostgreSQL [teclado](https://www.youtube.com/@tecladocode) https://www.youtube.com/watch?v=DlNIXC9SaF4
 
 ----------
 
