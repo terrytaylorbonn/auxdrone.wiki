@@ -13,14 +13,30 @@ This page contains the following:
 - **Demos**. Demos and some of my previous work.
 - Concepts
 - Hands-on examples for various toolsets:
+  - 1 Config server (no API)
+  - 2 Create API (if required)
+  - 3 Create API docs (auto/manually if required)
+  - 4 Test (Postman)
+  - 5 Publish API docs (to web)
+  - 6 Deploy API server
+- SDKs 
+- Notes
+
+<!-- 
+# Contents
+- **Demos**. Demos and some of my previous work.
+- Concepts
+- Hands-on examples for various toolsets:
   - #0 Config server (no API)
   - #1 Create API (this has not been a part of my previous API doc jobs, but its good to understand the basics).
-  - **#1D Deploy API server**
   - **#2 Generate contract docs** (if not auto-gen'd in #1)
   - **#4 Testing** (Postman, etc)
   - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
+  - **#1D Deploy API server**
 - #5 SDKs ??
 - X Notes
+-->
+
 
 <br>
 
