@@ -2,7 +2,7 @@
 
 
 ### **This part of the ZiptieAI drone wiki focuses on APIs** 
-This page contains the following:
+The objective is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way. This page contains the following:
 - Links to demos of my previous work and hands-on demos of latest tools.
 - Description of API concepts (my own perspective).
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
