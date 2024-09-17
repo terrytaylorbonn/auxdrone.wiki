@@ -1,4 +1,4 @@
-*Last edit 24.0916 (first version created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
+*24.0917 (page created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
 
 
 ### **This part of the ZiptieAI drone wiki focuses on APIs.** 
@@ -26,10 +26,15 @@
 
 # Demos
 
-- API docs for a game/blockchain development platform (I can go into detail about these in a video interview):
+### API docs for a game/blockchain development platform
+
+I can go into detail about these in a video interview):
   - [Project doc plan _readmefirst_terry_docs_23.0901_24.0917.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
   - [Complete doc set](Complete-doc-set)
   - [5000 line Swagger file](5000-line-Swagger-file) (low quality screen shot)
+
+### Other
+
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
 
