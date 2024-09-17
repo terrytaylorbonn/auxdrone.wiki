@@ -41,7 +41,7 @@ The following is some of my previous work. I can post limited info online (I can
 ### Hands-on examples (TODO)
 
 Eventually this will contain links to hands-on example demos.
-- [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
+- [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/) ([config](https://app.gitbook.com/o/OV5YPijgd9nlQoigCn3M/sites/site_ktJdI))
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
 
 <br>
