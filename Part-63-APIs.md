@@ -13,13 +13,13 @@ This page contains the following:
 - Demos (my previous work and hands-on examples)
 - Concepts
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
-  - 1 Config server (no API)
-  - 2 Create API (if required)
-  - 3 Create API docs (auto/manually if required)
-  - 4 Test (Postman)
-  - 5 Publish API docs (to web)
-  - 6 Deploy API server
-  - 7 SDKs (future)
+  - 0 Config server (no API)
+  - 1 Create API (if required)
+  - 2 Create API docs (auto/manually if required)
+  - 3 Test (Postman)
+  - 4 Publish API docs (to web)
+  - 5 Deploy API server
+  - 6 SDKs (future)
 - Notes
 
 <!-- 
@@ -124,7 +124,7 @@ My focus is on the the following
 
 <br>
 
-# 1 Configure server (no API)
+# 0 Configure server (no API)
 
 - 63.0_#28_1.1_DJANGO_DaveGray_v03_24.0814_0916.docx  https://www.youtube.com/watch?v=Rp5vd34d-z4 
   - for #1 create api try (google "add swagger to django rest framework")
@@ -140,7 +140,7 @@ My focus is on the the following
 <br>
 
 
-# 2 Create API (if required)
+# 1 Create API (if required)
 
 ## #1a REST
 
@@ -216,7 +216,7 @@ MONDAY
 
 <br>
 
-# 3 Create API docs (auto/manually if required)
+# 2 Create API docs (auto/manually if required)
 
 Examples that add swagger creation to existing code. 
 
