@@ -10,9 +10,9 @@
 <br>
 
 # Contents
-- **Demos (TODO)**. Demos and some of my previous work.
+- **Demos**. Demos and some of my previous work.
 - Concepts
-- Document hands-on for various tools:
+- Hands-on examples for various toolsets:
   - #0 Config server (no API)
   - #1 Create API (this has not been a part of my previous API doc jobs, but its good to understand the basics).
   - **#1D Deploy API server**
@@ -28,13 +28,14 @@
 
 ### API docs for game development
 
-I can post limited info online. I can go into detail in a video interview.
+The following is some of my previous work. I can post limited info online (I can go into detail in a video interview).
   - [Project doc plan _readmefirst_terry_docs_23.0901_24.0917.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). This document explains in detail the complete set of documents I created.
   - [Complete doc set](Complete-doc-set). Screenshot of all the docs I created.
   - [5000 line Swagger file](5000-line-Swagger-file). I was not allowed to edit the code base, so I create (from scratch) this Swagger file based on a very large Postman collection of API tests.
 
-### Other
+### Hands-on examples (TODO)
 
+Eventually this will contain links to hands-on example demos.
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
 
