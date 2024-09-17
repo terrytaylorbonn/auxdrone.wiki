@@ -11,10 +11,10 @@
 <br>
 
 # Contents
-- **Demos (TODO)**. Some of my previous works and also basic demos of various API publishing methods.
+- **Demos (TODO)**. Demos and some of my previous work.
 - Concepts
-- #0 Config server (good examples that dont build an API)
-- #1 Create (API). Just the basics. Like FastApi (which sometimes does a bit of #2, #3). This has not been a part of my previous API doc jobs, but I think its important to undertand the basics. 
+- #0 Config server (no API)
+- #1 Create API (this has not been a part of my previous API doc jobs, but its good to understand the basics).
 - **#1D Deploy API server**
 - **#2 Generate contract docs** (if not auto-gen'd in #1)
 - **#4 Testing** (Postman, etc)
