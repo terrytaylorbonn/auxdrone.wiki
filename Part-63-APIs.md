@@ -35,12 +35,10 @@
 
 # Concepts
 
-<br>
 
 ### Pie in the sky workflows 
 - Swagger: Design APIs first (no one does this).
 
-<br>
 
 ### Ideal workflows 
 - **Create (basic) APIs**.  
@@ -52,8 +50,6 @@
 - (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
 -->
 
-
-<br>
 
 ### Typical workflows for projects I've worked on 
 
@@ -73,9 +69,6 @@ All projects were successful. However
 - My working docs were the confidential property of the client.  
 - I did not record the details of what I did. That last day on the project always came much quicker than I expected.
 
-
-
-<br>
 
 ### Apps used
 
