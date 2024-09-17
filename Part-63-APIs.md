@@ -266,7 +266,7 @@ Examples that add swagger creation to existing code.
 
 <br>
 
-# 4 Test (Postman) 
+# 3 Test (Postman) 
 
 ## #4a Postman
 
@@ -281,7 +281,7 @@ Examples that add swagger creation to existing code.
 
 
 
-# 5 Publish API docs (to web)
+# 4 Publish API docs (to web)
 
 ## #3a REST (to web)
 
@@ -359,7 +359,7 @@ Examples that add swagger creation to existing code.
 
 
 
-# 6 Deploy API server
+# 5 Deploy API server
 
 - How to Deploy FastAPI on AWS EC2: Quick and Easy Steps! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=SgSnz7kW-Ko
 - Deploy FastAPI on AWS Lambda ⚡ Serverless hosting! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=RGIM4JfsSk0
@@ -368,7 +368,7 @@ Examples that add swagger creation to existing code.
 
 
 
-# 7 SDKs (future)
+# 6 SDKs (future)
 
 - 63.5 #15 Build a .NET SDK with OpenAPI and NSwag  .NET Conf 2022 (no git)   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 - 63.5 #16 Writing a Python SDK (git) hedera smart contracts    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
