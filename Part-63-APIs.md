@@ -168,13 +168,13 @@ TUESDAY
   - if so move -->> #3a
 - Build your first REST API with Flask and PostgreSQL [teclado](https://www.youtube.com/@tecladocode) https://www.youtube.com/watch?v=DlNIXC9SaF4
 - 20.08 GIT FastAPI AWS Lambda Deployment with GitHub Actions Pipeline [Very Academy](https://www.youtube.com/@veryacademy) https://www.youtube.com/watch?v=UauMQGqaxGo
+- ***(23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw // 2 more videos behind paywall.. db, react, .. should be worth it
 
 
 
 ----------
 
 - ** (email for code) 20.11 WebAPI Improvements in .NET 5 - OpenAPI, Better F5, and NSwag [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=nY-w9wPFEuY
-- **(23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw // 2 more videos behind paywall.. db, react, .. should be worth it
 - https://www.dreamfactory.com/features
 - REST API Crash Course - Introduction + Full Python API Tutorial [Caleb Curry](https://www.youtube.com/@codebreakthrough)   https://www.youtube.com/watch?v=qbLc5a9jdXo
 - 63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
