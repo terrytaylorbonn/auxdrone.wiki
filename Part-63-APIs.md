@@ -37,12 +37,21 @@
 
 <br>
 
-### Ideal workflows 
+### Pie in the sky workflows 
 - Swagger: Design APIs first (no one does this).
+
+<br>
+
+### Ideal workflows 
 - **Create (basic) APIs**.  
-- **Create API definitions / schemas** (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
-- **Document API usage and workflows**. I focused a lot of effort on this aspect of API documentation on previous customer projects. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
+- **Create API definit-->ions / schemas** from code. 
 - **Publish API docs** (hosting sites, Railway, AWS, Gitbook, Heroku, etc).
+
+<!-- 
+- **Document API usage and workflows**. I focused a lot of effort on this aspect of API documentation on previous customer projects. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
+- (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
+-->
+
 
 <br>
 
