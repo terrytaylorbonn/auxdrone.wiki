@@ -8,6 +8,12 @@ TODO:
 
 <br>
 
+## CURRENT FOCUS IS ON APIs 24.0917
+
+After getting back from Ukraine, my focus for now has shifted to APIs. See [Part 63 APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs).
+
+<br>
+
 ## 24.0812 Studying Python
 
 I've been studying (doing hands-on demos) various python (including AI) topics, and will continue for the next few weeks/months. Taking a course this fall at a local uni. Preparing.. need certifcation. I will post my own strategy to cover the topics of interest for an AI drone builder at some point in the future. Right now not posting my working docs because they have personal account notes, etc. Still in Kyiv for next month.
