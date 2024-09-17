@@ -14,7 +14,7 @@ This page contains the following:
 # Contents
 - Demos (my previous work and hands-on examples)
 - Concepts
-- **Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
+- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - 0 Config server (no API)
   - 1 Create API (if required)
   - 2 Create API docs (auto/manually if required)
@@ -23,8 +23,6 @@ This page contains the following:
   - 5 Deploy API server
   - 6 SDKs (future)
 - Notes
-
-** *Sections 0-6* 
 
 <br>
 
