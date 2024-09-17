@@ -171,7 +171,7 @@ My focus is on the the following
 
 *I've done some of these before I had this organized wiki page; need to redo them again.*
 
-MONDAY
+TUESDAY
 
 - (24.01,50mins) (PAYWALL... but good overview) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
