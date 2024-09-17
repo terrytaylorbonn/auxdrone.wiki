@@ -55,7 +55,7 @@
 
 <br>
 
-### The reality (My previous work experience)
+### Typical workflows for projects I've worked on 
 
 I've created a lot API documentation in the past. The workflow was typically something like this:
 1. Collect the existing erratic incorrect API docs (what little existed).
