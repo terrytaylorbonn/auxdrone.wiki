@@ -63,10 +63,6 @@ See also ___concepts.docx on [Gdrive](https://drive.google.com/drive/folders/10D
 - Create API definitions / schemas from code. 
 - Publish API docs (hosting sites, Railway, AWS, Gitbook, Heroku, etc).
 
-<!-- 
-- **Document API usage and workflows**. I focused a lot of effort on this aspect of API documentation on previous customer projects. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
-- (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
--->
 
 
 ### Real-world workflows 
@@ -406,7 +402,9 @@ for python / c#.
   - c# 
 
 
-<!-- <br>
+<!-- =========================================================================
+
+<br>
 
 - 63.0 #18 TS digitalocean setting-up-a-node-project-with-typescript WORKS!   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
@@ -447,4 +445,9 @@ Details
   - **#1D Deploy API server**
 - #5 SDKs ??
 - X Notes
+-->
+
+<!-- 
+- **Document API usage and workflows**. I focused a lot of effort on this aspect of API documentation on previous customer projects. Detailed usage examples (variations of endpoint usage). Workflows (how the APIs interact), auth, etc. 
+- (Swagger file or Postman collection, GraphQL schema). The swagger file can be created from code (and comments in code) or manually (editting a swagger file in a text editor such as swagger editor or Visual Studio code). 
 -->
