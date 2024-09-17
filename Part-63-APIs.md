@@ -2,10 +2,10 @@
 
 
 ### **This part of the ZiptieAI drone wiki focuses on APIs** 
-Contains the following:
-- Demos (links) of my previous work and hands-on demos of latest tools.
-- API concepts (my own perspective).
-- Documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) describing how to setup hands-on demos.
+This page contains the following:
+- Links to demos of my previous work and hands-on demos of latest tools.
+- Description of API concepts (my own perspective).
+- Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) describing how to setup hands-on demos.
 
 <br>
 
