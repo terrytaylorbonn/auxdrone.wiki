@@ -1,12 +1,12 @@
-###
+
+*Last edit 24.0916. This page was created 24.0908 (its a work in progress). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
+
 
 #### **This part of the ZiptieAI drone wiki focuses on APIs.** 
 
 - Publish demos.
 - Describe API doc concepts from my own perspective.
 - Document hands-on using latest tools.
-
-*Last edit 24.0916. This page was created 24.0908 (its a work in progress). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
 
 <br>
 
