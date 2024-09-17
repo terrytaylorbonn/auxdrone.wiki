@@ -9,10 +9,12 @@ This page contains the following:
 
 <br>
 
+
+
 # Contents
 - Demos (my previous work and hands-on examples)
 - Concepts
-- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
+- **Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - 0 Config server (no API)
   - 1 Create API (if required)
   - 2 Create API docs (auto/manually if required)
@@ -22,23 +24,12 @@ This page contains the following:
   - 6 SDKs (future)
 - Notes
 
-<!-- 
-# Contents
-- **Demos**. Demos and some of my previous work.
-- Concepts
-- Hands-on examples for various toolsets:
-  - #0 Config server (no API)
-  - #1 Create API (this has not been a part of my previous API doc jobs, but its good to understand the basics).
-  - **#2 Generate contract docs** (if not auto-gen'd in #1)
-  - **#4 Testing** (Postman, etc)
-  - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
-  - **#1D Deploy API server**
-- #5 SDKs ??
-- X Notes
--->
-
+** *Sections 0-6* 
 
 <br>
+
+
+
 
 # Demos
 
@@ -56,6 +47,8 @@ Eventually this will contain links to hands-on example demos.
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
 
 <br>
+
+
 
 
 # Concepts
@@ -437,4 +430,20 @@ Details
 - #4 Testing
   - #4a Postman (http, graphql, gRPC, websocket, socket.io, mqtt)
 - #5 Create (document) SDKs ??  
+-->
+
+
+<!-- 
+# Contents
+- **Demos**. Demos and some of my previous work.
+- Concepts
+- Hands-on examples for various toolsets:
+  - #0 Config server (no API)
+  - #1 Create API (this has not been a part of my previous API doc jobs, but its good to understand the basics).
+  - **#2 Generate contract docs** (if not auto-gen'd in #1)
+  - **#4 Testing** (Postman, etc)
+  - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
+  - **#1D Deploy API server**
+- #5 SDKs ??
+- X Notes
 -->
