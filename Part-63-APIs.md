@@ -368,24 +368,11 @@ Examples that add swagger creation to existing code.
 
 # X Notes 
 
-#### uvicorn.org/
-
-#### strange...
-
-Documentation of a Custom Python Package using Sphinx and Read the Docs | ubml | [‪@UBprogrammer‬](https://www.youtube.com/@UBprogrammer)
+- (strange) Documentation of a Custom Python Package using Sphinx and Read the Docs | ubml | [‪@UBprogrammer‬](https://www.youtube.com/@UBprogrammer)
 [UBprogrammer](https://www.youtube.com/@UBprogrammer) https://www.youtube.com/watch?v=oHH40yXI2A8 
-
-
-#### other
-
-
-
 
 run api tests on R. Labbe python repo fork @ https://github.com/rlabbe/filterpy/tree/master. 
 - [20b_1_rlabbe_fork_api_v01_24.0831.docx](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN)
-
-
-go thru all the swagger gen + doc options.
 
 for python / c#.
 
