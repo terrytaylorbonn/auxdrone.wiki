@@ -80,7 +80,7 @@ See also ___concepts.docx on [Gdrive](https://drive.google.com/drive/folders/10D
 
 ### Typical workflows for projects I've worked on 
 
-I've created a lot API documentation in the past. The workflow was typically something like this:
+The following is the typical workflow for my recent projects:
 1. Collect the existing erratic incorrect API docs (what little existed).
 1. Learn the API hands on (using Postman/Swagger) with minimal assistance.
 1. Make my work available internally (usually via simple tool like Github wiki).
