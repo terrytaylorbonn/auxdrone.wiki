@@ -354,7 +354,7 @@ Examples that add swagger creation to existing code.
 - developer.ibm.com/articles/awb-creating-static-documentation-graphql-apis-using-graphql/
   - https://register.saas.ibm.com/apic/trial/aws?cm_sp=ibmdev-_-developer-_-trial
 
-<br>0
+<br>
 
 
 
