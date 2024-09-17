@@ -269,7 +269,6 @@ Examples that add swagger creation to existing code.
 
 # 3 Test (Postman) 
 
-## #4a Postman
 
 ![image](https://github.com/user-attachments/assets/48468c02-64df-4c55-b056-1ec416d8bcdf)
 
@@ -284,8 +283,7 @@ Examples that add swagger creation to existing code.
 
 # 4 Publish API docs (to web)
 
-## #3a REST (to web)
-
+## 4a REST
 
 ### main
 - about.readthedocs.com (i used this for ziptieai.com.. almost forgot it :) ) 
@@ -336,7 +334,7 @@ Examples that add swagger creation to existing code.
 
 <br>
 
-## #3b graphql (publish) 
+## 4b graphql
 
 - 63.3b #14a [5] documenting graphQL api stepzen   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 - 63.3b #14b [5] documenting graphQL api spectraQL   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
