@@ -158,8 +158,8 @@ My focus is on the the following
 
 TUESDAY
 
+- (24.01,50mins) (PAYWALL... but good overview) 63.1_#29_Build_APIs_with_Flask_the_right_way_01_24.0917 Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - search "stepzen"
-- (24.01,50mins) (PAYWALL... but good overview) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
 - #2a.1,2 swash, nswag... MOVE -->> #1 ?
   - #6 nswag logan, 
