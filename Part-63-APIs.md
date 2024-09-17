@@ -174,7 +174,7 @@ TUESDAY
 ----------
 
 - ** (email for code) 20.11 WebAPI Improvements in .NET 5 - OpenAPI, Better F5, and NSwag [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=nY-w9wPFEuY
-- (23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw
+- **(23.08,21mins,paywall) Why You NEED To Learn FastAPI | Hands On Project [Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=cbASjoZZGIw // 2 more videos behind paywall.. react, etc.. should be worth it
 - https://www.dreamfactory.com/features
 - REST API Crash Course - Introduction + Full Python API Tutorial [Caleb Curry](https://www.youtube.com/@codebreakthrough)   https://www.youtube.com/watch?v=qbLc5a9jdXo
 - 63.1a #1 [3] Tim Corey (NSwag, OpenAPI, Net 63.1_api_swagger-gen_web-publish_v04_24.0908.docx
