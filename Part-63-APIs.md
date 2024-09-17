@@ -26,7 +26,10 @@
 
 # Demos
 
-- [5000 line Swagger file](5000-line-Swagger-file)
+- API docs for a game/blockchain development platform (I can go into detail about these in a video interview):
+  - [Project doc plan](_readmefirst_terry_docs_23.0901_24.0917.docx)
+  - [Complete doc set](Complete-doc-set)
+  - [5000 line Swagger file](5000-line-Swagger-file) (low quality screen shot)
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/)
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
 
