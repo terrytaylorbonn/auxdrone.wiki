@@ -13,13 +13,14 @@
 # Contents
 - **Demos (TODO)**. Demos and some of my previous work.
 - Concepts
-- #0 Config server (no API)
-- #1 Create API (this has not been a part of my previous API doc jobs, but its good to understand the basics).
-- **#1D Deploy API server**
-- **#2 Generate contract docs** (if not auto-gen'd in #1)
-- **#4 Testing** (Postman, etc)
-- **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
-- #5 Create (document) SDK
+- Document hands-on for various tools:
+  - #0 Config server (no API)
+  - #1 Create API (this has not been a part of my previous API doc jobs, but its good to understand the basics).
+  - **#1D Deploy API server**
+  - **#2 Generate contract docs** (if not auto-gen'd in #1)
+  - **#4 Testing** (Postman, etc)
+  - **#3 Publish (to web)** (if not auto-pub'd in #1 or #2)
+- #5 SDKs ??
 - X Notes
 
 <br>
