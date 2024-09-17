@@ -56,7 +56,7 @@ Most of the projects I've worked on recently are confidential (not public and co
   - Config backend
   - Swashbuckle, NSwag
 
-##### Note: Comparisons of the Python platforms
+##### Comparisons of the Python platforms
 - ***I built the same app 3 times | Which Python Framework is best? Django vs Flask vs FastAPI [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=3vfum74ggHE
 - FastAPI, Flask or Django - Which Should You Use? [Tech With Tim](https://www.youtube.com/@TechWithTim)  https://www.youtube.com/watch?v=cNlJCQHSmbE
 - FastAPI vs. **Django REST Framework**: Which One Should You Choose? [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=bGw9An9rI18
