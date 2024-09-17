@@ -31,18 +31,36 @@ This page contains the following:
 
 # Demos
 
-### API docs for game development
+### Previous work (API docs for game development_
 
 The following is some of my previous work. I can post limited info online (I can go into detail in a video interview).
   - [5000 line Swagger file](5000-line-Swagger-file). I was not allowed to edit the code base, so I create (from scratch) this Swagger file based on a very large Postman collection of API tests.
   - [Complete doc set](Complete-doc-set). Docs I created.
   - [Project doc plan _readmefirst_terry_docs_23.0901_24.0917.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Explains in detail the complete set of documents I created.
 
-### Hands-on examples (TODO)
+### Hands-on examples (WIP)
 
+Most of the projects I've worked on recently are confidential (not public and confidential). So I am putting together basically a set of hands-on examples.
+
+- FASTAPI
+  - Config backend with default API
+  - Customize API Swagger
+  - Deploy
+- FLASK
+  - Config backend
+  - Add swagger
+  - Deploy
+- Django
+  - same (do later)
+- C#
+  - Config backend
+  - Swashbuckle, NSwag
+
+<!--
 Eventually this will contain links to hands-on example demos.
 - [Simple Gitbook demo](https://terrytaylorbonn.gitbook.io/demo-api-documentation/) ([config](https://app.gitbook.com/o/OV5YPijgd9nlQoigCn3M/sites/site_ktJdI))
 - [docs.ziptie.com](https://docs.ziptieai.com/en/latest/). Will add some demos in the near future to this site.
+-->
 
 <br>
 
