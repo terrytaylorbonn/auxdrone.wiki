@@ -10,7 +10,7 @@ This page contains the following:
 <br>
 
 # Contents
-- **Demos**. Demos and some of my previous work.
+- Demos (my previous work and hands-on examples)
 - Concepts
 - Hands-on examples for various toolsets:
   - 1 Config server (no API)
