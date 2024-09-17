@@ -158,6 +158,7 @@ My focus is on the the following
 
 TUESDAY
 
+- search "stepzen"
 - (24.01,50mins) (PAYWALL... but good overview) Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw
 - FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
 - #2a.1,2 swash, nswag... MOVE -->> #1 ?
@@ -324,8 +325,10 @@ Examples that add swagger creation to existing code.
 
 ## 4b graphql
 
-- 63.3b #14a [5] documenting graphQL api stepzen   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
-- 63.3b #14b [5] documenting graphQL api spectraQL   63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
+- (22.03) 63.3b #14a [5] documenting graphQL api stepzen (https://www.youtube.com/@StepZen, IBM company)  https://www.youtube.com/watch?v=8Q31P9n0W2Y
+  - https://stepzen.com/developers
+  - **QUICKSTART https://stepzen.com/docs (readthedocs?)
+- 63.3b #14b [5] documenting graphQL api spectraQL (ANVIL, https://github.com/anvilco/spectaql)  DOCUMENT (NO YOUTUBE) https://www.useanvil.com/blog/engineering/autogenerate-graphql-docs-with-spectaql/
 
 ### OTHERS 
 - *docs.github.com/en/graphql/reference/queries
