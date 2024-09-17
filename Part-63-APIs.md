@@ -366,7 +366,7 @@ Examples that add swagger creation to existing code.
 
 
 
-# X Notes 
+# Notes 
 
 - (strange) Documentation of a Custom Python Package using Sphinx and Read the Docs | ubml | [‪@UBprogrammer‬](https://www.youtube.com/@UBprogrammer)
 [UBprogrammer](https://www.youtube.com/@UBprogrammer) https://www.youtube.com/watch?v=oHH40yXI2A8 
