@@ -18,7 +18,7 @@ The objective of this part is to describe and demo the Python/C# API ecosystem i
 - Concepts
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - 0 Config server (no API)
-  - 1 Create API (if required)
+  - 1 Create API (may have Swagger)
   - 2 Create API docs (auto/manually if required)
   - 3 Test (Postman)
   - 4 Publish API docs (to web)
@@ -133,7 +133,7 @@ All projects were successful. However
 <br>
 
 
-# 1 Create API (if required)
+# 1 Create API (may have Swagger)
 
 ## #1a REST
 
