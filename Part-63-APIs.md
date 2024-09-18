@@ -225,7 +225,7 @@ WED
 
 <br>
 
-# 2 Create API docs (if not created in (1))
+# 2 Create API docs (if not created with API (1))
 
 Examples that add swagger creation to existing code. 
 
