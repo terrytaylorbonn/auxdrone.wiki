@@ -284,6 +284,37 @@ FASTAPI:
 
 ## #2c graphQL (just use schema, or generate something?) 
 
+(was 4b graphql (stepzen/anvil))
+
+- (22.03) 63.3b_#14a_documenting_graphQL_api_stepzen.docx (https://www.youtube.com/@StepZen, IBM company)  https://www.youtube.com/watch?v=8Q31P9n0W2Y
+  - Build & Deploy a GraphQL API With StepZen in Minutes [StepZen, an IBM Co](https://www.youtube.com/@StepZen)https://www.youtube.com/watch?v=CHJ9he5KlNs
+  - https://stepzen.com/developers
+  - **QUICKSTART https://stepzen.com/docs (readthedocs?)
+- 63.3b #14b [5] documenting graphQL api spectraQL (ANVIL, https://github.com/anvilco/spectaql)  DOCUMENT (NO YOUTUBE) https://www.useanvil.com/blog/engineering/autogenerate-graphql-docs-with-spectaql/
+
+### OTHERS 
+- *docs.github.com/en/graphql/reference/queries
+- nordicapis.com/how-to-autogenerate-graphql-api-documentation/
+  - 1. SpectaQL
+  - 2. Magidoc
+  - 3. DociQL
+  - 4. Graphql-docs
+  - 5. GraphDoc
+  - Learn The GraphQL Schema
+- GraphQL schema itself can include a lot of documentation. You can add descriptions to every field
+- github.com/magidoc-org/magidoc
+- github.com/anvilco/spectaql
+- developer.ibm.com/articles/awb-creating-static-documentation-graphql-apis-using-graphql/
+  - https://register.saas.ibm.com/apic/trial/aws?cm_sp=ibmdev-_-developer-_-trial
+
+<br>
+
+
+
+
+
+
+
 <br>
 
 # 3 Test (Postman) 
@@ -350,31 +381,6 @@ FASTAPI:
 - soapui (smartbear) https://www.soapui.org/
 - stoplight 
 - mulesoft
-
-<br>
-
-## 4b graphql (stepzen/anvil)
-
-- (22.03) 63.3b_#14a_documenting_graphQL_api_stepzen.docx (https://www.youtube.com/@StepZen, IBM company)  https://www.youtube.com/watch?v=8Q31P9n0W2Y
-  - Build & Deploy a GraphQL API With StepZen in Minutes [StepZen, an IBM Co](https://www.youtube.com/@StepZen)https://www.youtube.com/watch?v=CHJ9he5KlNs
-  - https://stepzen.com/developers
-  - **QUICKSTART https://stepzen.com/docs (readthedocs?)
-- 63.3b #14b [5] documenting graphQL api spectraQL (ANVIL, https://github.com/anvilco/spectaql)  DOCUMENT (NO YOUTUBE) https://www.useanvil.com/blog/engineering/autogenerate-graphql-docs-with-spectaql/
-
-### OTHERS 
-- *docs.github.com/en/graphql/reference/queries
-- nordicapis.com/how-to-autogenerate-graphql-api-documentation/
-  - 1. SpectaQL
-  - 2. Magidoc
-  - 3. DociQL
-  - 4. Graphql-docs
-  - 5. GraphDoc
-  - Learn The GraphQL Schema
-- GraphQL schema itself can include a lot of documentation. You can add descriptions to every field
-- github.com/magidoc-org/magidoc
-- github.com/anvilco/spectaql
-- developer.ibm.com/articles/awb-creating-static-documentation-graphql-apis-using-graphql/
-  - https://register.saas.ibm.com/apic/trial/aws?cm_sp=ibmdev-_-developer-_-trial
 
 <br>
 
