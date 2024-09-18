@@ -1,4 +1,4 @@
-*24.0917 (page created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
+*24.0918 (page created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).* 
 
 
 ### **This part of the ZiptieAI drone wiki focuses on APIs** 
@@ -92,7 +92,7 @@ See also ___concepts.docx on [Gdrive](https://drive.google.com/drive/folders/10D
 
 
 
-### Real-world workflows 
+### Real-world API doc workflows 
 
 The following is the typical workflow for my recent projects:
 1. Collect the existing erratic incorrect API docs (what little existed).
