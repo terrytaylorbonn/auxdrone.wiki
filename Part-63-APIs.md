@@ -222,12 +222,6 @@ WED
 - 63.1b #20 hasura.iolearngraphqlintro-graphqlgraphql-mutations    63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 - *(NetNinja, 90mins) **GraphQL Course for Beginners** [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=5199E50O7SI
 
-## #1c Web socket APIs ??
-
-- mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
-- amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
-- tutorialspoint https://www.tutorialspoint.com/websockets/websockets_api.htm
-- geeks https://www.geeksforgeeks.org/difference-between-rest-api-and-web-socket-api/#
 
 <br>
 
@@ -423,6 +417,15 @@ FASTAPI:
     - add stuff to create swagger
     - import swagger into
       - gitbook
+
+### Web socket APIs ??
+
+- mozilla  The WebSocket API (WebSockets)  https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
+- amazon   https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html
+- tutorialspoint https://www.tutorialspoint.com/websockets/websockets_api.htm
+- geeks https://www.geeksforgeeks.org/difference-between-rest-api-and-web-socket-api/#
+
+
 
 ### Apps of interest
 
