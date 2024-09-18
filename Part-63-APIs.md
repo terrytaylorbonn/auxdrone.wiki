@@ -333,7 +333,7 @@ FASTAPI:
 
 # 4 Publish API docs (to web)
 
-## 4a REST
+(was 4a REST)
 
 ### main
 - about.readthedocs.com (i used this for ziptieai.com.. almost forgot it :) ) 
