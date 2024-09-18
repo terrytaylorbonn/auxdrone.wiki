@@ -139,7 +139,7 @@ All projects were successful. However
 
 ### No swagger
 
-#### Working
+#### Worked
 
 *The following demos worked... details in .docx.*
 - *63.3a_#21_(3.0)_flask_rest_api_tutorial_DaveGray_v02_24.0811_0903_0916.docx
@@ -147,7 +147,9 @@ All projects were successful. However
   - 20.07, 70mins, sqlalchemy db, copilot guessed much of it
 - 63.1_#4_Create_A_Python_API_in_12_Minutes_Tech_With_Tim_v01_24.0915.docx
 
-FAILED *(My goal is to do a quick sampling of what's out there... if I run into a problem, I dont want to spend a lot time debugging. So just drop it)*
+#### Failed
+
+*My goal is to do a quick sampling of what's out there... if I run into a problem, I dont want to spend a lot time debugging. So just drop it.*
 - XXX (ERROR) 63.1_#25_Python_FAST_API_Tutorial_Tech_With_Tim_v01_24.0915.docx [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=-ykeT6kk4bk
   - pic blocking code, he never says a thing :)
 - XXX (NEGATIVE READER COMMENTS.. NOTHING FROM TIM.. MAYBE TRY LATER) 63.1_#26_Quickly_Authenticate_Users_with_FastAPI_and_Token_Authentication_akamai_Tech_With_Tim_v01_24.0915.docx  (GIT, 24mins, techwithtim) **Quickly Authenticate Users with FastAPI and Token Authentication** [Akamai Developer] 
