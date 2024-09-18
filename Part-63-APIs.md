@@ -263,8 +263,17 @@ FASTAPI:
 - 63.2a.2 #17 How To Use Nswag With ASP.NET Core And Generate Client Code With Nswag Studio   
 - 63.2_(1.4)_api_sdk_graphql_v06_23.0901_24.0903_SANITIZED.docx
 
+### #2a.7 Manually create 
 
-### #2a.5 Sphinx
+- Swagger editor
+- VSCode
+
+
+- (20.11) NO GIT (manual create with swagger) OpenAPI 3.0 Tutorial| Swagger Tutorial For Beginners | Design REST API Using Swagger Editor  [Tutorials Pedia](https://www.youtube.com/@TutorialsPediaVideos)  https://www.youtube.com/watch?v=mViFmjcDOoA
+
+
+
+## #2b Sphinx (not Swagger)
 
 - ***(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
   - https://github.com/RGGH/jubilant-lamp
@@ -277,17 +286,9 @@ FASTAPI:
   - ![image](https://github.com/user-attachments/assets/68730326-7eee-4d74-a9d5-c610bb8c4d1c) -->
 
 
-### #2a.7 Manually create 
-
-- Swagger editor
-- VSCode
 
 
-- (20.11) NO GIT (manual create with swagger) OpenAPI 3.0 Tutorial| Swagger Tutorial For Beginners | Design REST API Using Swagger Editor  [Tutorials Pedia](https://www.youtube.com/@TutorialsPediaVideos)  https://www.youtube.com/watch?v=mViFmjcDOoA
-
-
-
-## #2b graphQL (just use schema, or generate something?) 
+## #2c graphQL (just use schema, or generate something?) 
 
 <br>
 
