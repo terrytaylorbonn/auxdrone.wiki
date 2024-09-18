@@ -178,6 +178,8 @@ FLASK
 
 WED
 
+- 20.09 GIT Intro to FastAPI - The Best Way to Create APIs in Python? [Pretty Printed](https://www.youtube.com/@prettyprinted) https://www.youtube.com/watch?v=kCggyi_7pHg
+- 21.01 GIT FastAPI Authentication Example With OAuth2, JSON Web Tokens and Tortoise ORM [Pretty Printed](https://www.youtube.com/@prettyprinted)  https://www.youtube.com/watch?v=6hTRw_HK3Ts
 - search "stepzen"
 - #2a.1,2 swash, nswag... MOVE -->> #1 ?
   - #6 nswag logan, 
@@ -192,6 +194,7 @@ WED
 
 ----------
 
+- 21.08 SWAG GIT Build and Deploy a Complete REST API with Python Flask Tutorial. [Cryce Truly](https://www.youtube.com/@crycetruly) https://www.youtube.com/watch?v=WFzRy8KVcrM
 - ** (email for code) 20.11 WebAPI Improvements in .NET 5 - OpenAPI, Better F5, and NSwag [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=nY-w9wPFEuY
 - https://www.dreamfactory.com/features
 - REST API Crash Course - Introduction + Full Python API Tutorial [Caleb Curry](https://www.youtube.com/@codebreakthrough)   https://www.youtube.com/watch?v=qbLc5a9jdXo
