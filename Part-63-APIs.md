@@ -163,6 +163,7 @@ All projects were successful. However
 
 *The following demos worked... details in .docx.*
 
+- 63.1a_#30_FastAPI_Introduction_Build_Your_First_Web_App_Python_Tutorial_01_24.0918.docx   FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
 - (24.01,50mins) (PAYWALL... but good overview) 63.1_#29_Build_APIs_with_Flask_the_right_way_02_24.0918.docx Build APIs with Flask (the right way) [microapis](https://www.youtube.com/@microapis) https://www.youtube.com/watch?v=mt-0F_5KvQw (NOTE: PUT at the end of demo returned 500.. otherwise all OK)
 - 63.1_#27_Python_FastAPI_Tutorial_Build_a_REST_API_in_15_Minutes_v01_24.0916.docx
   - Python FastAPI Tutorial: Build a REST API in 15 Minutes [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=iWS9ogMPOI0
@@ -172,7 +173,6 @@ All projects were successful. However
 WED
 
 - search "stepzen"
-- FastAPI Introduction - Build Your First Web App - Python Tutorial [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=0RS9W8MtZe4
 - #2a.1,2 swash, nswag... MOVE -->> #1 ?
   - #6 nswag logan, 
   - #12 swash, nswag
