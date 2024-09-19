@@ -142,6 +142,7 @@
   - [63.5 API doc deploy](63.5-API-doc-deploy) 
   - [63.6 API deploy](63.6-API-deploy) 
   - [63.7 SDKs](63.7-SDKs) 
+  - [63.X Notes](63.X-Notes) 
 
 
 **(64) [End user (dev) docs](Part-64-End-user-docs)** 
