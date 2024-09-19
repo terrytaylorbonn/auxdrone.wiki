@@ -29,16 +29,17 @@
 
 <br>
 
-- [63.0a Demos](63.0a-Demos)
-- [63.0b Concepts](63.0b-Concepts)
-- [63.1 Create API](63.1-Create-API)
-- [63.2a REST Swagger](63.2a-REST-Swagger)
-- [63.2b REST other (Sphinx)](63.2b-Sphinx)
-- [63.3 GraphQL](63.3-GraphQL)
-- [63.4 Test (Postman)](63.4-Postman)
-- [63.5 API doc deploy](63.5-API-doc-deploy)
-- [63.6 API deploy](63.6-API-deploy)
-- [63.7 SDKs](63.7-SDKs)
+- [Demos](63.0a-Demos) (my previous work and hands-on examples)
+- [Concepts](63.0b-Concepts)
+- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
+  - Create API (may have docs) [63.1 Create API](63.1-Create-API)
+  - Create API docs (if not created with API) [63.2a REST Swagger](63.2a-REST-Swagger)
+  - Create API docs (if not created with API) [63.2b REST other (Sphinx)](63.2b-Sphinx)
+  - GraphQL [63.3 GraphQL](63.3-GraphQL)
+  - Postman [63.4 Test (Postman)](63.4-Postman)
+  - Publish API docs (to web) [63.5 API doc deploy](63.5-API-doc-deploy)
+  - Deploy API server[63.6 API deploy](63.6-API-deploy)
+  - SDKs (future)[63.7 SDKs](63.7-SDKs)
 - [63.X Notes](63.X-Notes)
 
 
