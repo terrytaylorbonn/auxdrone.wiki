@@ -30,7 +30,17 @@
 <br>
 
 
-
+- [63.0a Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/63.0a-Demos)
+- [63.0b Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/63.0b-Concepts)
+- [63.1 Create API](https://github.com/terrytaylorbonn/auxdrone/wiki/63.1-Create-API)
+- [63.2a REST Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/63.2a-REST-Swagger)
+- [63.2b REST other (Sphinx)](https://github.com/terrytaylorbonn/auxdrone/wiki/63.2b-Sphinx)
+- [63.3 GraphQL](https://github.com/terrytaylorbonn/auxdrone/wiki/63.3-GraphQL)
+- [63.4 Test (Postman)](https://github.com/terrytaylorbonn/auxdrone/wiki/63.4-Postman)
+- [63.5 API doc deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/63.5-API-doc-deploy)
+- [63.6 API deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/63.6-API-deploy)
+- [63.7 SDKs](https://github.com/terrytaylorbonn/auxdrone/wiki/63.7-SDKs)
+- [63.X Notes](https://github.com/terrytaylorbonn/auxdrone/wiki/63.X-Notes)
 
 
 
