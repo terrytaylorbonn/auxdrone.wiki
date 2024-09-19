@@ -274,6 +274,7 @@ WORKS
 
 
 TODO 
+- SPHINX READTHEDOCS (I tried on win11… need to try wsl2) https://sphinx-tutorial.readthedocs.io/start/ 
 - ***(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
   - https://github.com/RGGH/jubilant-lamp
   - https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/  
