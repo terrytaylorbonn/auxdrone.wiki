@@ -1,4 +1,4 @@
-*24.0919 (page created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). This page (a WIP work in progres) will probably be split up into separate pages (for Python, C#, GraphQL, etc) in the future.* 
+*24.0919 (page created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). This page (a WIP work in progress) will probably be split up into separate pages (for Python, C#, GraphQL, etc) in the future.* 
 
 
 ### **This part of the ZiptieAI drone wiki focuses on APIs** 
