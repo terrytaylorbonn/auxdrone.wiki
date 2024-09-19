@@ -7,7 +7,7 @@ The objective of this part is to describe and demo the Python/C# API ecosystem i
 - Description of API concepts (my own birds-eye view).
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
 - FUTURE: Do more advanced (and better quality) tutorials/demos behind the paywalls (Coursera, etc).
-- FUTURE: Make my own versions of demos, focusing on simple examples that demo key functionality (I did this already for the rest of the ZiptieAI wiki).
+- END GOAL: Make my own versions of demos, focusing on simple examples that demo key functionality (I did this already for the rest of the ZiptieAI wiki). *I can't post most of the contract work I have done, so these demos are ersatz examples of my work.*
 
 
 <br>
