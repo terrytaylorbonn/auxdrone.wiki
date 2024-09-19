@@ -2,8 +2,7 @@
 
 
 ### **This part of the ZiptieAI drone wiki focuses on APIs** 
-**Search for "(OK)" for working demos.**
-The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found anywhere in the internet / Youtube). I originally planned to discuss only basic aspects that are enough for most drone apps, but now this page (WIP) contains the following:
+**Search for "(OK)" for working demos.** The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found anywhere in the internet / Youtube). I originally planned to discuss only basic aspects that are enough for most drone apps, but now this page (WIP) contains the following:
 - Links to demos of my previous work and hands-on demos of latest tools.
 - Description of API concepts (my own birds-eye view).
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
@@ -44,7 +43,7 @@ The following are docs I created recently for an API doc project. I can only pos
 
 ### Hands-on examples (WIP)
 
-Most of the projects I've worked on recently are confidential (not public and confidential). So I am (WIP) putting together basically a set of hands-on examples for the following:
+Most of the projects I've worked on recently are confidential (not public and confidential). So I am (WIP) putting together basically a set of hands-on examples for the following **(search for "(OK)" for working demos)**:
 
 - FASTAPI
   - Config backend with default API
