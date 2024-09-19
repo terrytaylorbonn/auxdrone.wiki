@@ -132,15 +132,15 @@
 **(62) [Git](Part-62-Git)** (dev env already setup) 
 
 **(63) [API/SDK docs](Part-63-APIs) 24.0913**  
-  - [63.x Demos](63.xxx-Demos) (placeholder)
-  - [63.x Concepts](63.xxx-Concepts) (placeholder)
-  - [63.1 REST Swagger](63.xxx-Swagger) (placeholder)
-  - [63.2 REST custom (Sphinx)](63.xxx-Sphinx) (placeholder)
-  - [63.3 GraphQL](63.xxx-GraphQL) (placeholder)
-  - [63.4 Test (Postman)](63.xxx-Postman) (placeholder)
-  - [63.5 API doc deploy](63.xxx-API-doc-deploy) (placeholder)
-  - [63.6 API deploy](63.xxx-API-deploy) (placeholder)
-  - [63.7 SDKs](63.xxx-SDKs) (placeholder)
+  - [63.0a Demos](63.0a-Demos) 
+  - [63.0b Concepts](63.0b-Concepts) 
+  - [63.1a REST Swagger](63.1-REST-Swagger) 
+  - [63.2 REST other (Sphinx)](63.2-Sphinx) 
+  - [63.3 GraphQL](63.3-GraphQL) 
+  - [63.4 Test (Postman)](63.4-Postman) 
+  - [63.5 API doc deploy](63.5-API-doc-deploy) 
+  - [63.6 API deploy](63.6-API-deploy) 
+  - [63.7 SDKs](63.7-SDKs) 
 
 
 **(64) [End user (dev) docs](Part-64-End-user-docs)** 
