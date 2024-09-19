@@ -43,7 +43,7 @@ The following are docs I created recently for an API doc project. I can only pos
 
 ### Hands-on examples (WIP)
 
-Most of the projects I've worked on recently are confidential (not public and confidential). So I am (WIP) putting together basically a set of hands-on examples for the following **(search for "(OK)" for working demos)**:
+Most of the projects I've worked on recently are confidential (not public and confidential). So I am (WIP) putting together basically a set of hands-on examples for the following:
 
 - FASTAPI
   - Config backend with default API
