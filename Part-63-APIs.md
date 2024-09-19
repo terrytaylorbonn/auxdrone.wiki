@@ -10,11 +10,7 @@
 - END GOAL: Make my own versions of demos (detailed start-to-finish), focusing on simple examples that demo key functionality (this is what I have done throughout the ZiptieAI wiki). *I can't post most of the contract work I have done, so these demos will be ersatz examples of my work.*
 
 
-<br>
-
-
-
-# Contents
+## Contents
 
 - [Demos](63.0a-Demos) (my previous work and hands-on examples)
 - [Concepts](63.0b-Concepts)
