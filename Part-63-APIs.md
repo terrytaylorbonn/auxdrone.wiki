@@ -15,19 +15,6 @@
 
 
 # Contents
-- Demos (my previous work and hands-on examples)
-- Concepts
-- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
-  - 0 Config server (no API)
-  - 1 Create API (may have docs)
-  - 2 Create API docs (if not created with API (1))
-  - 3 Test (Postman)
-  - 4 Publish API docs (to web)
-  - 5 Deploy API server
-  - 6 SDKs (future)
-- Notes
-
-<br>
 
 - [Demos](63.0a-Demos) (my previous work and hands-on examples)
 - [Concepts](63.0b-Concepts)
@@ -42,8 +29,21 @@
   - SDKs (future)[63.7 SDKs](63.7-SDKs)
 - [63.X Notes](63.X-Notes)
 
+<!--
+- Demos (my previous work and hands-on examples)
+- Concepts
+- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
+  - 0 Config server (no API)
+  - 1 Create API (may have docs)
+  - 2 Create API docs (if not created with API (1))
+  - 3 Test (Postman)
+  - 4 Publish API docs (to web)
+  - 5 Deploy API server
+  - 6 SDKs (future)
+- Notes
 
+<br>
 
-
+-->
 
 
