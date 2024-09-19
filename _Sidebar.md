@@ -132,6 +132,11 @@
 **(62) [Git](Part-62-Git)** (dev env already setup) 
 
 **(63) [API/SDK docs](Part-63-APIs) 24.0913**  
+  - [63.x Swagger](63.x-Swagger) (placeholder)
+  - [63.x Sphinx](63.x-Sphinx) (placeholder)
+  - [63.x GraphQL](63.x-GraphQL) (placeholder)
+  - [63.x SDKs](63.x-SDKs) (placeholder)
+
 
 **(64) [End user (dev) docs](Part-64-End-user-docs)** 
 
