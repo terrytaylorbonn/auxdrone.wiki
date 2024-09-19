@@ -2,7 +2,7 @@
 
 
 ### **This part of the ZiptieAI drone wiki focuses on APIs** 
-**CTRL-F search for "(OK)" for working demos.** The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found anywhere in the internet / Youtube). I originally planned to discuss only basic aspects that are enough for most drone apps, but now this page (WIP) contains the following:
+The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found anywhere in the internet / Youtube). I originally planned to discuss only basic aspects that are enough for most drone apps, but now this page (WIP) contains the following:
 - Links to demos of my previous work and hands-on demos of latest tools.
 - Description of API concepts (my own birds-eye view).
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
@@ -12,7 +12,7 @@
 
 ## Contents
 
-- [Demos](63.0a-Demos) (my previous work and hands-on examples)
+- [Demos](63.0a-Demos) (my previous work and hands-on examples) **CTRL-F search for "(OK)" for working demos.**
 - [Concepts](63.0b-Concepts)
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - Create API (may have docs) [63.1 Create API](63.1-Create-API)
