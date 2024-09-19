@@ -134,8 +134,9 @@
 **(63) [API/SDK docs](Part-63-APIs) 24.0913**  
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
-  - [63.1a REST Swagger](63.1-REST-Swagger) 
-  - [63.2 REST other (Sphinx)](63.2-Sphinx) 
+  - [63.1 Create API](63.1-Create-API) 
+  - [63.2a REST Swagger](63.2a-REST-Swagger) 
+  - [63.2b REST other (Sphinx)](63.2b-Sphinx) 
   - [63.3 GraphQL](63.3-GraphQL) 
   - [63.4 Test (Postman)](63.4-Postman) 
   - [63.5 API doc deploy](63.5-API-doc-deploy) 
