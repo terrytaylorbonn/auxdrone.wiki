@@ -268,6 +268,12 @@ FASTAPI:
 
 ## #2b Sphinx (not Swagger)
 
+WORKS
+
+- (OK) (WSL) 63.2b_#31_zero2hero_sphinx_WSL_01_24.0919.docx zero 2 hero sphinx https://www.youtube.com/playlist?list=PLMQPLA3qF-uuD2p6s7qEjhIawm8pIqYr-
+
+
+TODO 
 - ***(GIT) Automate Python Documentation | Use Sphinx + GitHub actions to publish documentation  [Python 360](https://www.youtube.com/@python360)  https://www.youtube.com/watch?v=bjUkCCn2VoU
   - https://github.com/RGGH/jubilant-lamp
   - https://redandgreen.co.uk/sphinx-to-github-pages-via-github-actions/  
