@@ -12,7 +12,7 @@ The objective of this part is to describe and demo the Python/C# API ecosystem i
 
 ## Contents
 
-- [Demos](63.0a-Demos) (my previous work and hands-on examples) **CTRL-F search for "(OK)" for working demos.**
+- [Demos](63.0a-Demos) (my previous work and hands-on examples) 
 - [Concepts](63.0b-Concepts)
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - Create API (may have docs) [63.1 Create API](63.1-Create-API)
