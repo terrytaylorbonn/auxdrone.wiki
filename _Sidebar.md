@@ -141,7 +141,7 @@
   - [63.4 Test (Postman)](63.4-Postman) 
   - [63.5 API doc deploy](63.5-API-doc-deploy) 
   - [63.6 API deploy](63.6-API-deploy) 
-  - [63.7 SDKs](63.7-SDKs) 
+  - [63.7 OTHER (Pypi, SDKs, etc)](63.7-SDKs) 
   - [63.X Notes](63.X-Notes) 
 
 
