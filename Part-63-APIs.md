@@ -11,11 +11,8 @@ The objective of this part is similar, but for API docs. The objective of this p
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
 - Gradually I will "flesh out" those documents and reorg this Wiki part as the core global concepts become more clear.
 
-## Strategy / goals 
-- Scour the internet for the latest demos. 
-- Organize conceptually.
-- Redo (improve).
-- **USE AI**. In **[63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials. I will try to focus on using Copilot/GPT in the future. 
+## AI 
+Wherever possible I will use AI (here AI = ChatGPT, Copilot, etc; simple Google search is also AI). For example, in **[63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials. I will try to focus on using Copilot/GPT in the future. 
 ![image](https://github.com/user-attachments/assets/e4ed647c-78e1-4879-bda2-b7ff3a726965)
 
 
