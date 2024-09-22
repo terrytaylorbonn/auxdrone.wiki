@@ -6,10 +6,10 @@
 
 This ZiptieAI wiki provides something that I could not find elsewhere in the internet: A comprehensive "getting started" with drones (and AI drones in particular). I did a lot of demos (built AI drones) and reorg'd this wiki probably 100 times. 
 
-The objective of this part is similar, but for API docs. The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found elsewhere in the internet / Youtube):
+The objective of this part is similar, but for API docs. The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found elsewhere in the internet / Youtube) with:
 - Links to demos of my previous work and hands-on demos of latest tools.
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
-- Gradually I will "flesh out" those documents and reorg this Wiki part as the core global concepts become more clear.
+Gradually I will "flesh out" those documents and reorg this Wiki part as the core global concepts become more clear.
 
 ## AI 
 Wherever possible I will use AI (here AI = ChatGPT, Copilot, etc; simple Google search is also AI). For example, in **[63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials. I will try to focus on using Copilot/GPT in the future. 
