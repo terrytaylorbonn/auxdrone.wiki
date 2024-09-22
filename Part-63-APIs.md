@@ -16,7 +16,7 @@ Wherever possible I will use AI (here AI = ChatGPT, Copilot, etc; simple Google 
 ![image](https://github.com/user-attachments/assets/e4ed647c-78e1-4879-bda2-b7ff3a726965)
 
 
-## Contents
+## Wiki pages in this part
 
 - [Demos](63.0a-Demos) (my previous work and hands-on examples) 
 - [Concepts](63.0b-Concepts)
