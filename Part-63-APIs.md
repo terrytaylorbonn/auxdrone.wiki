@@ -9,6 +9,7 @@ This ZiptieAI wiki provides something that I could not find elsewhere in the int
 The objective of this part is similar, but for API docs. The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found elsewhere in the internet / Youtube) with:
 - Links to demos of my previous work and hands-on demos of latest tools.
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
+
 Gradually I will "flesh out" those documents and reorg this Wiki part as the core global concepts become more clear.
 
 ## AI 
