@@ -1,4 +1,4 @@
-*24.0919 (page created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). This page (a WIP work in progress).* 
+*24.0922 (page created 24.0908). All working docs are available on the [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). This page (a WIP work in progress).* 
 
 
 ## **This part of the ZiptieAI drone wiki focuses on APIs** 
@@ -35,7 +35,7 @@ The objective of this part is to describe and demo the Python/C# API ecosystem i
   - 3 Test (Postman)
   - 4 Publish API docs (to web)
   - 5 Deploy API server
-  - 6 SDKs (future)
+  - 6 OTHER (PyPi, SDKs, etc)
 - Notes
 
 <br>
