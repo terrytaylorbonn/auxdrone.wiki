@@ -12,7 +12,7 @@ The objective of this part is to describe and demo the Python/C# API ecosystem i
 - Scour the internet for the latest demos. 
 - Organize conceptually.
 - Redo (improve).
-- **USE AI**. In **63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials. I will try to focus on using Copilot/GPT in the future. 
+- **USE AI**. In **[63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials. I will try to focus on using Copilot/GPT in the future. 
 ![image](https://github.com/user-attachments/assets/e4ed647c-78e1-4879-bda2-b7ff3a726965)
 
 
