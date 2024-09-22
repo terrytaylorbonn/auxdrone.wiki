@@ -4,7 +4,7 @@
 
 ## **This part of the ZiptieAI drone wiki focuses on APIs** 
 
-This ZiptieAI wiki provides something that I could not find elsewhere in the internet: A comprehensive "getting started" with drones and AI drones in particular. It took me quite a while to figure things out. 
+This ZiptieAI wiki provides something that I could not find elsewhere in the internet: A comprehensive "getting started" with drones (and AI drones in particular). I did a lot of demos (built AI drones) and reorg'd this wiki probably 100 times. 
 
 The objective of this part is similar, but for API docs. The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found anywhere in the internet / Youtube):
 - Links to demos of my previous work and hands-on demos of latest tools.
