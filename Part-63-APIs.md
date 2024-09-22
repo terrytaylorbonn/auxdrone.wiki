@@ -21,11 +21,11 @@ The objective of this part is to describe and demo the Python/C# API ecosystem i
   - GraphQL [63.3 GraphQL](63.3-GraphQL)
   - Postman [63.4 Test (Postman)](63.4-Postman)
   - Publish API docs (to web) [63.5 API doc deploy](63.5-API-doc-deploy)
-  - Deploy API server[63.6 API deploy](63.6-API-deploy)
-  - SDKs (future)[63.7 SDKs](63.7-SDKs)
+  - Deploy API server [63.6 API deploy](63.6-API-deploy)
+  - OTHER (PyPi, SDKs, etc) [63.7 SDKs](63.7-SDKs)
 - [63.X Notes](63.X-Notes)
 
-<!--
+<!-- =========================================================================================
 - Demos (my previous work and hands-on examples)
 - Concepts
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
