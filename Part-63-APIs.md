@@ -6,8 +6,13 @@ The objective of this part is to describe and demo the Python/C# API ecosystem i
 - Links to demos of my previous work and hands-on demos of latest tools.
 - Description of API concepts (my own birds-eye view).
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
+
+## Demo goals 
+- NOW: Just scour the internet for the latest demos. Organize conceptually.
 - FUTURE: Do more advanced (and better quality) tutorials/demos behind the paywalls (Coursera, etc).
 - END GOAL: Make my own versions of demos (detailed start-to-finish), focusing on simple examples that demo key functionality (this is what I have done throughout the ZiptieAI wiki). *I can't post most of the contract work I have done, so these demos will be ersatz examples of my work.*
+- USE AI: In **63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials. I will try to focus on using Copilot/GPT in the future. 
+![image](https://github.com/user-attachments/assets/650522f1-14fd-48a9-84b1-7be8a1fd234f)
 
 
 ## Contents
