@@ -30,7 +30,7 @@ Using AI (ChatGPT, Copilot, etc; simple Google search is also AI) is not just a 
   - [63.4 Test (Postman)](63.4-Postman)
   - [63.5 Doc only deploy](63.5-API-doc-deploy)
   - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy)
-  - OTHER (PyPi, SDKs, etc) [63.7 SDKs](63.7-SDKs)
+  - [63.7 OTHER (PyPi, SDKs, etc)](63.7-SDKs)
 - [63.X Notes](63.X-Notes)
 
 
