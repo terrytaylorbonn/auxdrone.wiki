@@ -9,7 +9,7 @@ This ZiptieAI wiki provides something that I could not find elsewhere in the int
 I do the same in this part for API docs. 
 
 A big motivation for this was one my last projects, in which I created the following set of (obfuscated) documents:
-  - [Project doc plan _readmefirst_terry_docs_23.0901_24.0917.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Explains in detail the complete set of documents I created.
+  - Project doc plan [(_readmefirst_terry_docs_23.0901_24.0917.docx)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Explains in detail the complete set of documents I created.
   - [Complete doc set](Complete-doc-set). Docs I created, including API tests, C# algorithm analysis, architecture, etc.
   - [5000 line Swagger file](5000-line-Swagger-file). I was not allowed to edit the code base, so I create (from scratch) this Swagger file based on a very large Postman collection of API tests (I created the collection by experimenting with the API).
  
