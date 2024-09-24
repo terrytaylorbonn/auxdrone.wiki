@@ -33,16 +33,17 @@ AI tools (such as ChatGPT, Copilot, etc; simple Google search is also AI) are al
 - [Demos](63.0a-Demos) (my step-by-step hands-on examples) 
 - [Concepts](63.0b-Concepts)
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
-  - [63.1 API only](63.1-Create-API). These are API server examples that do not include API docs.
+  - **[63.1 API only](63.1-Create-API). These are API server examples that do not include API docs.
   - [63.2a API + (built-in) doc](63.2a-REST-Swagger). Creating API servers that include Swagger.
   - [63.2b Doc only](63.2b-Sphinx). APIs with no API server (Sphinx, etc).
   - [63.3 GraphQL](63.3-GraphQL)
   - [63.4 Test (Postman)](63.4-Postman)
   - [63.5 Doc only deploy](63.5-API-doc-deploy). For example, Swagger to Gitbook, NodeJS with Swagger to Railway.
-  - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy). Deploying API servers (usually with docs).
-  - [63.7 Other (PyPi, SDKs, etc)](63.7-SDKs)
+  - **[63.6 API deploy (maybe + built-in doc)](63.6-API-deploy). Deploying API servers (usually with docs).
+  - **[63.7 Other (PyPi, SDKs, etc)](63.7-SDKs)
 - [63.X Notes](63.X-Notes)
 
+** *API tools (FastAPI, Flask, etc) and SDKs are included in this part although they are not documentation. I will probably move these to a new part in this wiki at some point, but for now just park them here.*
 
 
 
