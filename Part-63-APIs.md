@@ -6,7 +6,7 @@
 
 The ZiptieAI drone wiki provides something that I could not find elsewhere in the internet: A complete basic set of "getting started" docs for the core workflows for building AI drones. This part (63) was originally meant to show only the basics for (creating and) documenting APIs used in drones. 
 
-However, I decided to focus on a comprehensive coverage of API docs, far beyond what is needed for simple drone projects. There are 2 reasons for this:
+However, I decided to focus on a comprehensive coverage of API documentation, far beyond what is needed for simple drone projects. There are 2 reasons for this:
 - My job search now focuses on API documentation projects.
 - I need to demo my API documentation expertise.
 
