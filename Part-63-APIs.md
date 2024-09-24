@@ -4,9 +4,7 @@
 
 ## **The importance of API doc tools** 
 
-This wiki provides something that I could not find elsewhere in the internet: Comprehensive "getting started" docs for building AI drones. I did a lot of hands-on demos and reorg'd this wiki probably 100 times. 
-
-I took the same approach when creating this part (63) for API doc tools. 
+This wiki provides something that I could not find elsewhere in the internet: Comprehensive "getting started" docs for building AI drones. The key to creating this wiki was hands-on research. This wiki part (63) for API doc tools is no exception. 
 
 A big motivation for creating this part (63) was one of my last projects, in which I created a full set of [API documents](Complete-doc-set). Those documents included a [5000 line Swagger file](5000-line-Swagger-file) I created manually (I could not edit the code base) based on a very large Postman collection of API tests.
 
