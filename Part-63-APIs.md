@@ -14,7 +14,7 @@ I need to demo my expertise (and working style) using this site because the deli
 
 The right choice of API doc tools is critical. In this part I
 - [demo](63.0a-Demos) a lot of API doc tools,
-- describe basic API [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/63.0b-Concepts) (my own understanding), and
+- describe (my understanding of) basic API [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/63.0b-Concepts), and
 - (WIP) recommend what to use. 
 
 
