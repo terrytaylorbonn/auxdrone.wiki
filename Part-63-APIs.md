@@ -4,7 +4,7 @@
 
 ## **The importance of API doc tools** 
 
-This wiki provides something that I could not find elsewhere in the internet: A comprehensive "getting started" with drones (and AI drones in particular). In the process, I did a lot of demos (built AI drones) and reorg'd this wiki probably 100 times. 
+This wiki provides something that I could not find elsewhere in the internet: Comprehensive "getting started" docs for building AI drones. I did a lot of hands-on demos and reorg'd this wiki probably 100 times. 
 
 I took the same approach when creating this part (63) for API doc tools. 
 
