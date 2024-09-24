@@ -6,7 +6,7 @@
 
 This wiki provides something that I could not find elsewhere in the internet: A comprehensive "getting started" with drones (and AI drones in particular). In the process, I did a lot of demos (built AI drones) and reorg'd this wiki probably 100 times. 
 
-I took the same approach to creating this part (63) for API doc tools. 
+I took the same approach when creating this part (63) for API doc tools. 
 
 A big motivation for this was one my last projects, in which I created the following set of (obfuscated) documents:
   - Project doc plan [(_readmefirst_terry_docs_23.0901_24.0917.docx)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Explains in detail the complete set of documents I created.
