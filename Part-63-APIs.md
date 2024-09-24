@@ -10,7 +10,7 @@ A big motivation for including this part (63) about API docs was a recent contra
 
 The above should have been the most complex part of the doc project. But the published version of the API was the biggest challenge because Archbee (one of the worst doc tools I have ever used) was selected as the publishing tool for the project. The result was not something I would claim as my own work.
 
-Its not easy choosing the right API doc tools. So in this part 
+The right choice of API doc tools is critical. So in this part 
 - I [demo a lot of API doc tools](63.0a-Demos) and
 - (WIP) recommend what to use. 
 
