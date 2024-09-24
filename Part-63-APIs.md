@@ -8,7 +8,7 @@ This wiki provides something that I could not find elsewhere in the internet: A 
 
 I decided, however, to focus on a comprehensive coverage of API docs. Because the focus goes beyond what is needed just for drones.
 
-A big motivation for doing things this way (not following the general content guidelines for an AI drone wiki) was a recent contract job in which I created a full set of [API documents](Complete-doc-set) for a new SW product. Those documents included a [5000 line Swagger file](5000-line-Swagger-file) that I created manually (I could not edit the code base) based on a large Postman collection of my own API tests. The docs and the Postman tests should have been the most complex part of the doc project. But publishing the API docs was by far the biggest challenge because of the tool selected by the customer (Archbee, one of the worst doc tools I have ever used). The result was not something I would claim as my own work.
+The main reason was a recent contract job in which I created a full set of [API documents](Complete-doc-set) for a new SW product. Those documents included a [5000 line Swagger file](5000-line-Swagger-file) that I created manually (I could not edit the code base) based on a large Postman collection of my own API tests. The docs and the Postman tests should have been the most complex part of the doc project. But publishing the API docs was by far the biggest challenge because of the tool selected by the customer (Archbee, one of the worst doc tools I have ever used). The result was not something I would claim as my own work.
 
 The right choice of API doc tools is critical. In this part I
 - [demo a lot of API doc tools](63.0a-Demos) and
