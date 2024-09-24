@@ -17,8 +17,8 @@ The right choice of API doc tools is critical. In this part I
 - (WIP) recommend what to use. 
 
 
-## AI tools (GPT, CoPilot)
-AI tools (such as ChatGPT, Copilot, etc; simple Google search is also AI) are also critical API doc tools. For example, in **[63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials (simple, numbered steps that show you what do do, a simple task that most official product documentation can't seem to accomplish). 
+## AI tools (GPT, CoPilot) as API doc tools
+AI tools (such as ChatGPT and Copilot) are also important API doc tools. For example, in **[63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials (simple, numbered steps that show you what do do, a simple task that most official product documentation can't seem to accomplish). 
 
 ![image](https://github.com/user-attachments/assets/e4ed647c-78e1-4879-bda2-b7ff3a726965)
 
