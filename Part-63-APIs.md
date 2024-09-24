@@ -8,7 +8,7 @@ This wiki provides something that I could not find elsewhere in the internet: A 
 
 I took the same approach when creating this part (63) for API doc tools. 
 
-A big motivation for creating this part (63) was one of my last projects, in which I created a full set of [API documents](Complete-doc-set). Those documents included a [5000 line Swagger file](5000-line-Swagger-file) created manually (I was not allowed to edit the code base) based on a very large Postman collection of API tests.
+A big motivation for creating this part (63) was one of my last projects, in which I created a full set of [API documents](Complete-doc-set). Those documents included a [5000 line Swagger file](5000-line-Swagger-file) I created manually (I could not edit the code base) based on a very large Postman collection of API tests.
 
 The above should have been the most complex part of the doc project. But the published version of the API was the real challenge. Without asking my opinion (I was a contractor), the customer chose Archbee (a Gitbook knockoff), one of the worst doc tools I have ever used (it might be better now). I would never post the result in this wiki.
 
