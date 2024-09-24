@@ -32,7 +32,7 @@ Using AI (ChatGPT, Copilot, etc; simple Google search is also AI) is not just a 
 
 ## Wiki pages in this part
 
-- [Demos](63.0a-Demos) (my previous work and hands-on examples) 
+- [Demos](63.0a-Demos) (my hands-on examples) 
 - [Concepts](63.0b-Concepts)
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - [63.1 API only](63.1-Create-API). These are API server examples that do not include API docs.
