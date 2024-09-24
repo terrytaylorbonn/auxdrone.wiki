@@ -7,7 +7,7 @@
 The ZiptieAI drone wiki provides something that I could not find elsewhere in the internet: A complete basic set of "getting started" docs for the core workflows for building AI drones. This part (63) was originally meant to show only the basics for (creating and) documenting APIs used in drones. 
 
 However, I decided to try to create more comprehensive coverage of API documentation, far beyond what is needed for simple drone projects. There are 2 reasons for this:
-- My job search now focuses on API doc projects.
+- My job search focuses on API doc projects.
 - I need to demo my API doc expertise.
 
 I need to demo my expertise (and working style) using this site because the deliverables for contract jobs I recently worked on (1) were not made public and (2) were not examples of my own work. For example, in a recent contract job I created a full set of [API documents](Complete-doc-set) for a new SW product. Those documents included a [5000 line Swagger file](5000-line-Swagger-file) that I created manually (I could not edit the code base) based on a large Postman collection of my own extensive API tests. The docs and the Postman tests should have been the most complex part of the doc project. But by far the biggest challenge was working with Archbee, the API doc publishing tool the customer selected (Archbee is not in the list of docs tools on this wiki). The resulting API docs were not an example of my work.
