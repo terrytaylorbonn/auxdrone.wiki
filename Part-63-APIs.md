@@ -4,9 +4,9 @@
 
 ## **The importance of API doc tools** 
 
-This wiki provides something that I could not find elsewhere in the internet: A complete basic set of "getting started" docs for the core workflows for building AI drones. This part (63) was originally meant to show only the basics for (creating and) documenting APIs used in drones. 
+This wiki provides something that I could not find elsewhere in the internet: A complete basic set of "getting started" docs for the core workflows for building AI drones. 
 
-I decided, however, to focus on a comprehensive coverage of API docs. Because the focus goes beyond what is needed just for drones.
+This part (63) was originally meant to show only the basics for (creating and) documenting APIs used in drones. I decided, however, to focus on a comprehensive coverage of API docs. Because the focus goes beyond what is needed just for drones.
 
 The main reason was a recent contract job in which I created a full set of [API documents](Complete-doc-set) for a new SW product. Those documents included a [5000 line Swagger file](5000-line-Swagger-file) that I created manually (I could not edit the code base) based on a large Postman collection of my own extensive API tests. The docs and the Postman tests should have been the most complex part of the doc project. But by far the biggest challeng was working with Archbee, the API doc publishing tool the customer selected (Archbee is one of the worst doc tools I have ever used). The result API docs were something I would never claim as my own work.
 
