@@ -6,7 +6,7 @@
 
 This ZiptieAI wiki provides something that I could not find elsewhere in the internet: A comprehensive "getting started" with drones (and AI drones in particular). In the process, I did a lot of demos (built AI drones) and reorg'd this wiki probably 100 times. 
 
-The objective of this part is similar, but for API docs. 
+I do the same in this part for API docs. 
 
 A big motivation for this was one my last projects, 
 I created the following set of documents:
