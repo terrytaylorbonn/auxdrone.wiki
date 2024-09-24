@@ -13,9 +13,9 @@ A big motivation for this was one my last projects, in which I created the follo
   - [Complete doc set](Complete-doc-set). Docs I created, including API tests, C# algorithm analysis, architecture, etc.
   - [5000 line Swagger file](5000-line-Swagger-file). I was not allowed to edit the code base, so I create (from scratch) this Swagger file based on a very large Postman collection of API tests (I created the collection by experimenting with the API).
  
-The above is supposed to be the most complex part of the doc project. But, in this, the published version of the API was the real challenge. Without even asking my opinion (I was a contractor), the customer chose Archbee (a Gitbook knockoff), one of the worst doc tools I have ever used (it might be better now). I would never post the result (even if it was made public) as my work.
+The above should have been the most complex part of the doc project. But the published version of the API was the real challenge. Without asking my opinion (I was a contractor), the customer chose Archbee (a Gitbook knockoff), one of the worst doc tools I have ever used (it might be better now). I would never post the result in this wiki.
 
-I've run into such problems before. So in this part, 
+Its not easy choosing the right API doc tools. So in this part 
 - I [demo a lot of API doc tools](63.0a-Demos) and
 - (WIP) recommend what to use. 
 
