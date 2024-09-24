@@ -6,11 +6,29 @@
 
 This ZiptieAI wiki provides something that I could not find elsewhere in the internet: A comprehensive "getting started" with drones (and AI drones in particular). In the process, I did a lot of demos (built AI drones) and reorg'd this wiki probably 100 times. 
 
-The objective of this part is similar, but for API docs. The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found elsewhere in the internet / Youtube) with:
+The objective of this part is similar, but for API docs. 
+
+A big motivation for this was one my last projects, 
+I created the following set of documents:
+ (obfuscated) 
+ (I can go into detail in a video interview).
+  - [Project doc plan _readmefirst_terry_docs_23.0901_24.0917.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Explains in detail the complete set of documents I created.
+  - [Complete doc set](Complete-doc-set). Docs I created.
+  - [5000 line Swagger file](5000-line-Swagger-file). I was not allowed to edit the code base, so I create (from scratch) this Swagger file based on a very large Postman collection of API tests (I created the collection by experimenting with the API).
+ 
+The above is supposed to be the most complex part of the doc project. But, in this, the published version of the API was the real challenge. Without even asking my opinion (I was a contractor), the customer chose Archbee (a Gitbook knockoff), one of the worst doc tools I have ever used (it might be better now). I would never post the result (even if it was made public) as my work.
+
+I've run into such problems before. So in this part, 
+- I [demo a lot of API doc tools](63.0a-Demos) and
+- (WIP) recommend what to use. 
+
+<!-- 
+The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found elsewhere in the internet / Youtube) with:
 - Links to (a few) demos of my previous work and hands-on demos of latest tools *(I can post almost nothing from my previous API docs contract jobs, so these demos will be ersatz examples of my work)*.
 - Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
 
 Gradually I will "flesh out" those documents and reorg this Wiki part as the core global concepts become more clear.
+-->
 
 ## AI (GPT, CoPilot)
 Using AI (ChatGPT, Copilot, etc; simple Google search is also AI) is not just a tool, but a focus of this part. For example, in **[63.1_#45_nodejs_swagger_gpt_codemify_v01_24.0922](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)** I used GPT (ChatGPT) to create NPM demos with Swagger. It worked great. Better than most tutorials. 
