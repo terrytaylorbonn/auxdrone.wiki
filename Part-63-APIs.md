@@ -6,7 +6,7 @@
 
 This wiki provides something that I could not find elsewhere in the internet: Comprehensive "getting started" docs for building AI drones. The key to creating this wiki was hands-on research. 
 
-A big motivation for including this part (63) about API docs was a recent contract job in which I created a full set of [API documents](Complete-doc-set) for a new SW product. Those documents included a [5000 line Swagger file](5000-line-Swagger-file) I created manually (I could not edit the code base) based on a very large Postman collection of API tests.
+A big motivation for including this part (63) about API docs was a recent contract job in which I created a full set of [API documents](Complete-doc-set) for a new SW product. Those documents included a [5000 line Swagger file](5000-line-Swagger-file) that I created manually (I could not edit the code base) based on a large Postman collection of my own API tests.
 
 The above should have been the most complex part of the doc project. But the published version of the API was the real challenge because Archbee (one of the worst doc tools I have ever used) was selected for the project. The result was not something I would claim as my own work.
 
