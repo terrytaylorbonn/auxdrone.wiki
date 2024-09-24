@@ -36,7 +36,7 @@ AI tools (such as ChatGPT, Copilot, etc; simple Google search is also AI) are al
   - **[63.7 Other (PyPi, SDKs, etc)](63.7-SDKs)
 - [63.X Notes](63.X-Notes)
 
-** *API tools (FastAPI, Flask, etc) and SDKs are included in this part although they are not documentation. I will probably move these to a new part in this wiki at some point, but for now just park them here.*
+** *API tools (FastAPI, Flask, etc) and SDKs are included in this part although they are not documentation. I will probably move these to a new part in this wiki at some point in the future.*
 
 
 
