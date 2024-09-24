@@ -4,7 +4,7 @@
 
 ## **The importance of API doc tools** 
 
-This wiki provides something that I could not find elsewhere in the internet: A complete basic set "getting started" docs for the core workflows for building AI drones. This part (63) was (originally) meant to show only the basics for (creating and) documenting APIs used in drones.
+This wiki provides something that I could not find elsewhere in the internet: A complete basic set of "getting started" docs for the core workflows for building AI drones. This part (63) was (originally) meant to show only the basics for (creating and) documenting APIs used in drones.
 
 This part, however, goes beyond presenting a complete set of basic examples, and instead focuses more on a comprehensive coverage of API docs. Because the focus goes beyond what is needed just for drones.
 
