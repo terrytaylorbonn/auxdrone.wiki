@@ -27,7 +27,7 @@ AI tools (such as ChatGPT and Copilot) are also important API doc tools. For exa
 ## Wiki pages in this part
 
 - [Demos](63.0a-Demos) (my step-by-step hands-on examples) 
-- [Concepts](63.0b-Concepts)
+- [Concepts](63.0b-Concepts) (with diagrams)
 - Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
   - **[63.1 API only](63.1-Create-API). These are API server examples that do not include API docs.
   - [63.2a API + (built-in) doc](63.2a-REST-Swagger). Creating API servers that include Swagger.
