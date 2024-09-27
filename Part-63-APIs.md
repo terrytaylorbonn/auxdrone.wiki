@@ -1,4 +1,4 @@
-*24.0924 (created 24.0908) [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
+*24.0927 (created 24.0908) [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
 
 ## Wiki pages in this part
 
@@ -40,7 +40,12 @@ AI tools (such as ChatGPT and Copilot) are also important API doc tools. For exa
 
 ![image](https://github.com/user-attachments/assets/e4ed647c-78e1-4879-bda2-b7ff3a726965)
 
+## (Extra docs)
 
+Getting a bit distracted with some other topics. AWS, networking.
+Not really a part of API docs.
+
+![image](https://github.com/user-attachments/assets/150d0777-fa2d-4dbd-bb64-8deac407f5a9)
 
 
 
