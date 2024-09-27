@@ -45,9 +45,9 @@ AI tools (such as ChatGPT and Copilot) are also important API doc tools. For exa
 Getting a bit distracted with some other topics. AWS, networking.
 Not really a part of API docs.
 
-![image](https://github.com/user-attachments/assets/150d0777-fa2d-4dbd-bb64-8deac407f5a9)
+Filenames are __#1xx_...docx
 
-
+![image](https://github.com/user-attachments/assets/892f869b-6baa-4d5a-bf88-2080c1472d34)
 
 
 
