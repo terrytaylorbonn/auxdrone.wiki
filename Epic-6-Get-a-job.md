@@ -2,8 +2,7 @@
 
 The drone stuff was fun. But its a bit more interesting to have a paying job. :)
 
-FOCUS: API docs while getting some kind of certifications for AWS/Python.
-
+FOCUS: API docs while getting basic certification for AWS/Python.
 - (62) [Cloud/Python](Part-62-Cloud-Python). Focus is on the "basics":
   - AWS certificate (basic)
   - Python certificate (basic)
