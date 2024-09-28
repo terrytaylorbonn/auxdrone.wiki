@@ -10,7 +10,7 @@ Contents of this epic:
   - AWS certificate (basic).
   - Python certificate (basic). Enrolled in local college course that starts mid-Oct 2024.
   - Refresh/explore tools (GIT, Confluence/Jira, IDE's, etc)
-- (63) [API/SDK docs](Part-63-APIs). Focus is on exploring the gamut of tools and tech, demo'ing core functionality. Recent jobs have been API docs.
+- (63) [API/SDK docs](Part-63-APIs). Focus is on exploring the gamut of tools and tech, demo'ing core functionality (jobs during the past few years have been API documentation).
 
 
 
