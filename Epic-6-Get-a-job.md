@@ -2,7 +2,7 @@
 
 The drone stuff was fun. But its a bit more interesting to have a paying job. :)
 
-Focus for the foreseeable future the focus is on:
+FOCUS: API docs while getting some kind of certifications for AWS/Python.
 
 - (62) [Cloud/Python](Part-62-Cloud-Python)
 - (63) [API/SDK docs](Part-63-APIs)
