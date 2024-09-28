@@ -1,9 +1,9 @@
 24.0928
 
 Activities past year:
-- 2023 last quarter: AI, drone simulation.
-- 2024 first half: AI drones (quite successful). The drone stuff was fun. But its a bit more interesting to have a paying job. :)
-- 2024 second half: APIs, Python, cloud (AWS). Real job stuff. :) 
+- 2023 4th quarter: AI, drone simulation.
+- 2024 1st half: AI drones (quite successful). The drone stuff was fun. But its a bit more interesting to have a paying job. :)
+- 2024 2nd half: APIs, Python, cloud (AWS). Real job stuff. :) 
 
 Contents of this epic:
 - (62) [Cloud/Python](Part-62-Cloud-Python). Focus is on the "basics":
