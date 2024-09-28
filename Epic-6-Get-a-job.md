@@ -2,10 +2,10 @@
 
 The drone stuff was fun. But its a bit more interesting to have a paying job. :)
 
-Focus for the foreseeable future:
+Focus for the foreseeable future the focus is on:
 
-- (62) [Cloud/Py](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python)
-- (63) [API/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs) 24.0913
+- (62) [Cloud/Py](Part-62-Cloud-Python)
+- (63) [API/SDK docs](Part-63-APIs)
 
 
 
