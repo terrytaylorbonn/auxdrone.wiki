@@ -125,12 +125,12 @@
 
 -------------------------
 
-**EPIC 6 – [Project management](Epic-6-Project-management)** 24.0913
+**EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
-**(61) [Project docs (cms+conf/jira)](Part-61-Project-docs)**
-
-**(62) [Git](Part-62-Git)** (dev env already setup) 
-
+**(62) [Cloud/Py](Part-62-Cloud-Python)**
+  - [62.1 Cloud (AWS)](62.1-Cloud) 
+  - [62.2 Python](62.2-Python) 
+ 
 **(63) [API/SDK docs](Part-63-APIs) 24.0913**  
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
@@ -143,11 +143,6 @@
   - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
   - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
   - [63.X Notes](63.X-Notes) 
-
-
-**(64) [End user (dev) docs](Part-64-End-user-docs)** 
-
-<!-- - [20d Confluence/Jira](20d-Confluence-Jira)  -->
 
 
 ----------------------
@@ -203,3 +198,14 @@
 - [Incoming](Part-7-Incoming)
 
  - [SPH Riga 24.0918-19](SPH) -->
+
+
+**EPIC 6 – [Project management](Epic-6-Project-management)** 24.0913
+
+**(61) [Project docs (cms+conf/jira)](Part-61-Project-docs)**
+**(62) [Git](Part-62-Git)** (dev env already setup) 
+**(64) [End user (dev) docs](Part-64-End-user-docs)** 
+
+<!-- - [20d Confluence/Jira](20d-Confluence-Jira)  -->
+
+
