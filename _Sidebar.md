@@ -199,13 +199,13 @@
 
  - [SPH Riga 24.0918-19](SPH) -->
 
-
+<!--
 **EPIC 6 – [Project management](Epic-6-Project-management)** 24.0913
 
 **(61) [Project docs (cms+conf/jira)](Part-61-Project-docs)**
 **(62) [Git](Part-62-Git)** (dev env already setup) 
 **(64) [End user (dev) docs](Part-64-End-user-docs)** 
 
-<!-- - [20d Confluence/Jira](20d-Confluence-Jira)  -->
+ - [20d Confluence/Jira](20d-Confluence-Jira)  -->
 
 
