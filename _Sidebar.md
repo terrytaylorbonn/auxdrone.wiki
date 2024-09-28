@@ -127,7 +127,7 @@
 
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
-**(62) [Cloud/Py](Part-62-Cloud-Python)**
+**(62) [Cloud/Python](Part-62-Cloud-Python)**
   - [62.1 Cloud (AWS)](62.1-Cloud) 
   - [62.2 Python](62.2-Python) 
   - [62.3 Other (Git, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
