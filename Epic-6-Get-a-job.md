@@ -4,8 +4,8 @@ The drone stuff was fun. But its a bit more interesting to have a paying job. :)
 
 FOCUS: API docs while getting basic certification for AWS/Python.
 - (62) [Cloud/Python](Part-62-Cloud-Python). Focus is on the "basics":
-  - AWS certificate (basic)
-  - Python certificate (basic)
+  - AWS certificate (basic).
+  - Python certificate (basic). Enrolled in local college course that starts mid-Oct 2024.
   - Refresh/explore tools (GIT, Confluence/Jira, IDE's, etc)
 - (63) [API/SDK docs](Part-63-APIs). What I've done in the recent past (so logically what job focus should be on, but NOT limited to). The focus of this wiki is exploring the gamut of tools and tech, demo'ing core functionality.
 
