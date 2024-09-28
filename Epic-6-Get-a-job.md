@@ -12,10 +12,7 @@ Focus for the foreseeable future:
 
 
 
---------------------------------------
-
-
-
+<!--
 
 *This epic is a WIP.*
 
@@ -44,7 +41,7 @@ This epic focuses on the following topics:
   - #5 Create / document SDKs. 
 - (64) [End user (dev) docs](Part-64-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I will post basic examples/templates.
 
-<!--
+
 - [21.1 Project docs (cms+conf/jira)](21.1-Project-docs).  
 - [21.2 Git](21.2-Git). 
 - [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important). 
