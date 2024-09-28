@@ -4,9 +4,8 @@ The drone stuff was fun. But its time to get a job.
 
 Focus for the foreseeable future:
 
-(62) [Cloud/Py](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python)
-
-(63) [API/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs) 24.0913
+- (62) [Cloud/Py](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python)
+- (63) [API/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs) 24.0913
 
 
 
