@@ -131,7 +131,7 @@
   - [62.1 Cloud (AWS)](62.1-Cloud) 
   - [62.2 Python](62.2-Python) 
  
-**(63) [API/SDK docs](Part-63-APIs) 24.0913**  
+**(63) [API/SDK docs](Part-63-APIs)**  
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
   - [63.1 API only](63.1-Create-API) 
