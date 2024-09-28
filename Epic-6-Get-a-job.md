@@ -1,6 +1,6 @@
 24.0928
 
-The drone stuff was fun. But its time to get a job. 
+The drone stuff was fun. But its a bit more interesting to have a paying job. :)
 
 Focus for the foreseeable future:
 
