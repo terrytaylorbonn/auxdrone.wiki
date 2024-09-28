@@ -1,9 +1,10 @@
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
+<!-- [Epic 6 Project management](Epic-6-Project-management) added (includes **[APIs/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs)**.* -->
 
 *Recommended recent links of interest:*
 
-- *24.0908 [Epic 6 Project management](Epic-6-Project-management) added (includes **[APIs/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs)**.* 
+- *24.0928 Changed EPIC 6 into ["Get a job"](Epic-6-Get-a-job). Drones were fun, but so is a paying job. :) Cloud (AWS), Python, APIs.* 
 - *24.0818 [Epic 5 Advanced autonomy](Epic-5-Advanced-autonomy) added (includes **[Kalman KK](https://github.com/terrytaylorbonn/auxdrone/wiki/20-Kalman-KK)** (KK = Kamikadze)).*
 - *24.0803 [(Blog) Simplified/verified version of Nvidia (Dusty) AI fundamentals course](Blog#240730-0803-simplified-version-of-nvidia-dusty-ai-fundamentals-course)*.
 - *24.0730 [(Blog) Nano object interference works on my home office Kyiv setup](Blog#240730-dusty-demos-s3e2--image-classification-inference-works-on-nano-in-kyiv)*.
