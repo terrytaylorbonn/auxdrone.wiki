@@ -8,4 +8,4 @@
 
 Docs as of 24.0928:
 
-![image](https://github.com/user-attachments/assets/a4080ad6-9d98-47c8-ab1e-6f398e4f9230)
+![image](https://github.com/user-attachments/assets/00f19cde-9693-439e-9b79-3165ad2ba2f1)
