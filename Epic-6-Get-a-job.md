@@ -1,5 +1,22 @@
 24.0928
 
+The drone stuff was fun. But its time to get a job. 
+
+Focus for the foreseeable future:
+
+(62) [Cloud/Py](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python)
+
+(63) [API/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs) 24.0913
+
+
+
+
+
+--------------------------------------
+
+
+
+
 *This epic is a WIP.*
 
 At this point you've learned the basic skills for building Ziptie AI drones. You've
