@@ -1,0 +1,46 @@
+24.0928
+
+*This epic is a WIP.*
+
+At this point you've learned the basic skills for building Ziptie AI drones. You've
+- Built and flown a drone (epics 1-2)
+- Added AI and autonomy (epics 3-5)
+
+This epic 6 [(Gdrive)](https://drive.google.com/drive/folders/1EOvy3oSQ8TnBcoyCdfij9VwrzEvoKKkN) differs from epics 1-5 in that it focuses mainly on project management and end customer support topics. I describe these topics from my own conceptual framework of how they fit in with ZiptieAI drone building. 
+
+*I go into a lot of detail about API documentation (see part (63) #2-4 below) because I've done a lot of API documentation in the past. My previous projects were not public, so here I demo various techniques for creating and publishing API docs.*
+
+This epic focuses on the following topics:
+- (61) [Project planning/docs (cms+conf/jira)](Part-61-Project-docs).  
+  - Writing basic project plan docs (for a specific mission platform).
+  - Using a CMS (content management system).
+  - **Using Conflluence/Jira**. 
+- **(62) [Git](Part-62-Git)**.
+  - Storing on Git. 
+  - Versioning (branches, merge).
+  - Teamwork (Github).
+- **(63) [API/SDK docs](Part-63-APIs)**.  *********************
+  - #0 Configure API server platform and #1 Build API. The basics of creating APIs and using ("consuming") APIs. 
+  - **#2 Generate front/backend "contract" docs (swagger, graphQL schema)**. Documenting how to use an API.
+  - **#3 Publish "contract" docs (Swagger, API description to web)**. Publishing the API docs to a web server.
+  - **#4 Test (using Postman, Swagger, etc.)**.
+  - #5 Create / document SDKs. 
+- (64) [End user (dev) docs](Part-64-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I will post basic examples/templates.
+
+<!--
+- [21.1 Project docs (cms+conf/jira)](21.1-Project-docs).  
+- [21.2 Git](21.2-Git). 
+- [21.3 APIs (create, swagger, publish](21.3-APIs-create-swagger-publish). Basic aspects of APIs (you may not create API's but you might need to document them, and being able to use the basics of the dev tools for this is important). 
+- [21.4 End user (dev) docs](21.4-End-user-docs). User Guides, Quick Starts, wikis, etc. Such docs that I have written in recent years have all been confidential, so I can't use my own recent work examples. But I will try to find something I can post.
+![image](https://github.com/user-attachments/assets/6c70d504-ff05-4e17-8146-5139308a6283)
+
+
+------------------
+
+Following shows PM docs as of 24.0903 (WIP).
+
+Note: My convention throughout this wiki is that Epics have multiple parts, each part with its own Gdrive dir. This Epic has everything in one dir, because there is not that much right now. That would probably change in the future (maybe not).
+
+
+  ![image](https://github.com/user-attachments/assets/ba649d74-bea3-484e-830e-3e09c3ad771d)
+-->
