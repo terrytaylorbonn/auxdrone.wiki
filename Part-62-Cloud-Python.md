@@ -45,6 +45,8 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - (21.12/5500) Create Your First AWS Lambda Function | AWS Tutorial for Beginners [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials)  https://www.youtube.com/watch?v=3Ar1ABlD_Vs <br> ![image](https://github.com/user-attachments/assets/455f2a73-8df3-4814-b7b7-d4bb4b9fc86b) 
 
+- *(23.09/GIT/174) How to Get Started with AWS • Crash Course [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=LFCTFzcMQuA <br> ![image](https://github.com/user-attachments/assets/0d472439-5e53-4707-bdd9-503e47a93fd0)
+
 
 
 
