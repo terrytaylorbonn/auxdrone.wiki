@@ -58,7 +58,14 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 - ($65/22.02/1600) AWS CodePipeline (CI / CD) Tutorial with CDK [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=EVDw0sdxaec <br> ![image](https://github.com/user-attachments/assets/134a18d8-b829-4a8f-b6db-483a485e19f3)
 
 - (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
- 
+
+- Intro to GitHub - Commits, Issues, Pull Requests, Releases, and more [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=g0NBVOiPFWA
+
+- Github + Visual Studio 2022: Basic Workflow For Beginners [The C# Academy](https://www.youtube.com/@thecacademy5376)  https://www.youtube.com/watch?v=oCvb-Q5lXb8
+
+- Learn the new Git User experience in Visual Studio 2019 [Bill Raymond](https://www.youtube.com/@bill-raymond) https://www.youtube.com/watch?v=gkDASVE_Hdg
+
+
 
 
 
