@@ -8,14 +8,14 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 
 
-- (22.09/131/GIT/FASTAPI) Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U <br> ![image](https://github.com/user-attachments/assets/3da971a1-465b-4a8f-a729-c39d49bf376a)
+- *(22.09/131/GIT/FASTAPI) Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U <br> ![image](https://github.com/user-attachments/assets/3da971a1-465b-4a8f-a729-c39d49bf376a)
 
 - (19.04/5100/GIT) AWS CodePipeline tutorial | Build a CI/CD Pipeline on AWS [Block Explorer](https://www.youtube.com/@BlockExplorerMedia) https://www.youtube.com/watch?v=NwzJCSPSPZs <br> ![image](https://github.com/user-attachments/assets/257c42ea-d31a-4ab2-9922-02b9f9ac6cc5)
 
 
 #### other ------------------
 
-Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
+- (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
 
 
 
@@ -28,6 +28,27 @@ Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.
 
 
 ## [62.1 Cloud (AWS)](62.1-Cloud) 
+
+- *(24.04/135) Create an AWS Elastic Beanstalk Application [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=rVYFZ_gCYqw <br> ![image](https://github.com/user-attachments/assets/40008e78-6f73-40b0-81b8-871a53a9ca9a)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## [62.2 Python](62.2-Python) 
