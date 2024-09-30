@@ -68,6 +68,11 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.2 Python](62.2-Python) 
 
+- (22.10/1800/TEST-EP) PyTest • REST API Integration Testing with Python [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=7dgQRVqF1N0 <br> ![image](https://github.com/user-attachments/assets/7f3517a2-5599-4291-aa03-808fd00b1c53)
+ 
+
+
+
 
 
 
