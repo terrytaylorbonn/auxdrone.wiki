@@ -68,6 +68,8 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.1 AWS (cloud)](62.1-Cloud) 
 
+- *(23.05_CODE/8mins/307) Deploy a Node.js application on AWS Elastic Beanstalk [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=dWfng4qJYMU <br> ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
+
 - *(23.05/CODE/82) Deploy a low cost static website on AWS S3 [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=2G9Bo1EYgYc <br>  ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
 
 - *(23.11/246/65mins/GIT) How to deploy a NodeJS app with AWS Elastic Beanstalk [Dev CA](https://www.youtube.com/@devcaand) https://www.youtube.com/watch?v=b4PaZo-fMqk <br>  ![image](https://github.com/user-attachments/assets/6e63a95c-8ca5-42c6-8fec-acc452d5ef16)
