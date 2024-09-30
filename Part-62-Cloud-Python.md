@@ -9,7 +9,10 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.3 Automation/pipeline ("CI/CD") (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
-- 62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929 (git tutorials)
+- 62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx
+
+
+- 62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx (git tutorials)
 
 - (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
 
