@@ -1,19 +1,25 @@
 24.0930 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-My goal is to do hands-on tutorials, document, then create my own content (organized by my understanding of concepts). **Search for "docx" to find current content** (my step by step tests). For now all docx's will be listed on this page.
+My goal is to do hands-on tutorials, document, then create my own content (organized by my understanding of concepts). **Search for "docx" to find current content** (my step by step tests). 
 
 <br>
 
 TOC
-- 62.1 [CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
+- 62.1 CI/CD (AWS/GIT) 
   - 62.1b GCP
   - 62.1c Azure
   - 62.1d Atlassian (also non-automation stuff / KISS)
-- 62.2 [AWS only (not CI/CD)](62.1-Cloud)
+- 62.2 AWS only (not CI/CD)
   - 62.2b GCP
   - 62.2c Azure
 - 62.3 GIT ONLY
-- 62.4 [Python dev](62.2-Python) 
+- 62.4 Python dev 
+
+<!-- - 62.1 [CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
+- 62.2 [AWS only (not CI/CD)](62.1-Cloud)
+- 62.4 [Python dev](62.2-Python)  -->
+
+
 
 <br><br>
 
