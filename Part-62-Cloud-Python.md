@@ -8,11 +8,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
-
 - **(22.03/GIT/42mins) GitHub Actions Crash Course [Laith Academy](https://www.youtube.com/@laithacademy) https://www.youtube.com/watch?v=1oJQRlz1v94 <br> ![image](https://github.com/user-attachments/assets/4421ad0b-282f-4009-9877-75bd751a2420)
-
-
-
 
 - (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
 
@@ -27,10 +23,12 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
 
-
 - (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
 
 - ($65/22.02/1600) AWS CodePipeline (CI / CD) Tutorial with CDK [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=EVDw0sdxaec <br> ![image](https://github.com/user-attachments/assets/134a18d8-b829-4a8f-b6db-483a485e19f3)
+
+- (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
+ 
 
 
 
