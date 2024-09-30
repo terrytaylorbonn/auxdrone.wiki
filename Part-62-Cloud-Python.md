@@ -60,6 +60,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - How GIT works under the HOOD? [Tech With Nikola](https://www.youtube.com/@TechWithNikola) <br> ![image](https://github.com/user-attachments/assets/3f2d541d-1adb-457b-8f87-6bc3ec4d647a)  
 
+- (23.10/90mins) Pytest Tutorial – How to Test Python Code [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=cHYq1MRoyI0 <br> ![image](https://github.com/user-attachments/assets/177e4b69-2af9-4358-802f-2f4ac6a878de)
 
 
 
