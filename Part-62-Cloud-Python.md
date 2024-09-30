@@ -4,7 +4,19 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
-- (22.09/GIT) Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U <br> ![image](https://github.com/user-attachments/assets/3da971a1-465b-4a8f-a729-c39d49bf376a)
+
+
+
+
+- (22.09/131/GIT/FASTAPI) Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U <br> ![image](https://github.com/user-attachments/assets/3da971a1-465b-4a8f-a729-c39d49bf376a)
+
+------------------
+
+- ($65/22.02/1600) AWS CodePipeline (CI / CD) Tutorial with CDK [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=EVDw0sdxaec <br> 
+![image](https://github.com/user-attachments/assets/134a18d8-b829-4a8f-b6db-483a485e19f3)
+
+
+
 
 
 
