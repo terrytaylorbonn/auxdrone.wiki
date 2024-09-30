@@ -4,10 +4,14 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 *[Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining)*
 
+- 62.1 [62.3 Automation/pipeline ("CI/CD") (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
+- 62.2 GIT ONLY
+- 62.3 [62.1 AWS (cloud)](62.1-Cloud)
+- 62.4 [62.2 Python](62.2-Python) 
 
 <br><br>
 
-## [62.3 Automation/pipeline ("CI/CD") (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
+## 62.1 [62.3 Automation/pipeline ("CI/CD") (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
 - 62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx
 
@@ -57,8 +61,9 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 
 <br>
+<br>
 
-### GIT ONLY
+## 62.2 GIT
 
 - *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
 
@@ -76,7 +81,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 <br><br>
 
-## [62.1 AWS (cloud)](62.1-Cloud) 
+## 62.3 [62.1 AWS (cloud)](62.1-Cloud) 
 
 - (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
 
@@ -104,17 +109,9 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 
 
-
-
-
-
-
-
-
-
 <br><br>
 
-## [62.2 Python](62.2-Python) 
+## 62.4 [62.2 Python](62.2-Python) 
 
 - (22.10/1800/TEST-EP) PyTest • REST API Integration Testing with Python [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=7dgQRVqF1N0 <br> ![image](https://github.com/user-attachments/assets/7f3517a2-5599-4291-aa03-808fd00b1c53)
  
