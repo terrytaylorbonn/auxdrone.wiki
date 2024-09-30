@@ -4,6 +4,10 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
+- Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U
+
+
+
 
 ## [62.1 Cloud (AWS)](62.1-Cloud) 
 
