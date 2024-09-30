@@ -12,7 +12,14 @@ Contents of this epic:
   - Refresh/explore tools (GIT, Confluence/Jira, IDE's, etc)
 - (63) [API/SDK docs](Part-63-APIs). Focus is on exploring the gamut of tools and tech, demo'ing core functionality (jobs during the past few years have been API documentation).
 
+https://www.spiceworks.com/tech/devops/articles/what-is-ci-cd/
 
+![image](https://github.com/user-attachments/assets/9139be33-2eb5-40b9-8b6b-01c63fdcd376)
+
+
+https://gblogs.cisco.com/ch-tech/how-to-devops-cloud-agnostic-cicd-pipeline-process-steps/
+
+![image](https://github.com/user-attachments/assets/1caf38e5-3e46-45db-aafe-fb3937a4f7ad)
 
 
 
