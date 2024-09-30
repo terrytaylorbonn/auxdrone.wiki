@@ -8,6 +8,8 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
+- **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
+
 - **(22.03/GIT/42mins) GitHub Actions Crash Course [Laith Academy](https://www.youtube.com/@laithacademy) https://www.youtube.com/watch?v=1oJQRlz1v94 <br> ![image](https://github.com/user-attachments/assets/4421ad0b-282f-4009-9877-75bd751a2420)
 
 - (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
