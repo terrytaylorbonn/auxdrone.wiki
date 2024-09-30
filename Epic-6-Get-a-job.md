@@ -11,7 +11,7 @@ Contents of this epic (organized to fit my focus):
   - [62.2 AWS only (not CI/CD)](62.1-Cloud). Also a bit of 62.2b GCP and 62.2c Azure
   - 62.3 GIT only (not CI/CD).
   - [62.4 Python dev](62.2-Python).
-- (63) [APIs](Part-63-APIs). Tools and tech. Demo core functionality (jobs during the past few years have been API documentation).
+- (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality (jobs during the past few years have been API documentation).
 
 <br>
 <br>
