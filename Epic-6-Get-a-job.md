@@ -22,6 +22,12 @@ https://gblogs.cisco.com/ch-tech/how-to-devops-cloud-agnostic-cicd-pipeline-proc
 ![image](https://github.com/user-attachments/assets/1caf38e5-3e46-45db-aafe-fb3937a4f7ad)
 
 
+https://testrigor.com/blog/what-is-cicd/
+
+![image](https://github.com/user-attachments/assets/3437c94c-d7db-41ce-a2d2-6854ebc6afd8)
+
+![image](https://github.com/user-attachments/assets/67f38ea9-5e6d-4c1c-94bb-2a413be78a41)
+
 
 <!--
 
