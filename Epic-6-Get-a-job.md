@@ -6,10 +6,16 @@ Activities past year:
 - 2024 2nd half: APIs, Python, cloud (AWS). Real job stuff. :) 
 
 Contents of this epic:
-- (62) [Pipeline/Cloud/Python](Part-62-Cloud-Python):
-  - Pipeline (GitHub, Confluence/Jira, etc)
-  - Cloud (AWS (basic certificate), Docker, etc).
-  - Python (basic certificate). Enrolled in a local college course that starts mid-Oct 2024.
+(62) [SW (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
+  - [62.1 CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
+    - 62.1b GCP
+    - 62.1c Azure
+    - 62.1d Atlassian (also non-auto stuff)
+  - [62.2 AWS (cloud, Docker...)](62.1-Cloud) 
+    - 62.2b GCP
+    - 62.2c Azure
+  - 62.3 GIT only
+  - [62.4 Python](62.2-Python)
 - (63) [API/SDK docs](Part-63-APIs). Tools and tech. Demo core functionality (jobs during the past few years have been API documentation).
 
 <br>
