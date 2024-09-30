@@ -2,8 +2,8 @@
 
 Recent activities:
 - 2023 4th quarter: AI, drone simulation.
-- 2024 1st half: AI drones (quite successful). The drone stuff was fun. But its a bit more interesting to have a paying job. :)
-- 2024 2nd half: SW dev basics and APIs (CI/CD, AWS, GIT, Python). Real job stuff. :) 
+- 2024 1st half: AI drones (quite successful). 
+- 2024 2nd half: SW dev basics and APIs (CI/CD, AWS, GIT, Python). Real job stuff. :)  The drone stuff was fun. But its a bit more interesting to have a paying job. :)
 
 Contents of this epic (organized to fit my focus):
 - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
