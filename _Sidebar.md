@@ -127,10 +127,10 @@
 
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
-**(62) [Cloud/Python](Part-62-Cloud-Python)**
+**(62) [Pipeline/cloud/Python](Part-62-Cloud-Python)**
+  - [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
   - [62.1 Cloud (AWS)](62.1-Cloud) 
   - [62.2 Python](62.2-Python) 
-  - [62.3 Other (Git, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
  
 **(63) [API/SDK docs](Part-63-APIs)**  
   - [63.0a Demos](63.0a-Demos) 
