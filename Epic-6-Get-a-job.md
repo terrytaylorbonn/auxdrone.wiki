@@ -6,7 +6,7 @@ Activities past year:
 - 2024 2nd half: APIs, Python, cloud (AWS). Real job stuff. :) 
 
 Contents of this epic:
-(62) [SW (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
+- (62) [SW (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
   - [62.1 CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
     - 62.1b GCP
     - 62.1c Azure
