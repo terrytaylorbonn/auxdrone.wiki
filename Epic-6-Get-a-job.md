@@ -7,15 +7,10 @@ Activities past year:
 
 Contents of this epic:
 - (62) [SW (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
-  - [62.1 CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
-    - 62.1b GCP
-    - 62.1c Azure
-    - 62.1d Atlassian (also non-auto stuff)
-  - [62.2 AWS (cloud, Docker...)](62.1-Cloud) 
-    - 62.2b GCP
-    - 62.2c Azure
-  - 62.3 GIT only
-  - [62.4 Python](62.2-Python)
+  - [62.1 CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc). Focus is AWS/GIT. But also a bit of 62.1b GCP, 62.1c Azure, 62.1d Atlassian (also non-CI/CD stuff).
+  - [62.2 AWS (Cloud, Docker...)](62.1-Cloud). Focus is on AWS. But also a bit of 62.2b GCP and 62.2c Azure
+  - 62.3 GIT only (not to do with CI/CD).
+  - [62.4 Python](62.2-Python). Pyton only dev.
 - (63) [API/SDK docs](Part-63-APIs). Tools and tech. Demo core functionality (jobs during the past few years have been API documentation).
 
 <br>
