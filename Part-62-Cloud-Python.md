@@ -19,11 +19,10 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - (19.04/5100/GIT) AWS CodePipeline tutorial | Build a CI/CD Pipeline on AWS [Block Explorer](https://www.youtube.com/@BlockExplorerMedia) https://www.youtube.com/watch?v=NwzJCSPSPZs <br> ![image](https://github.com/user-attachments/assets/257c42ea-d31a-4ab2-9922-02b9f9ac6cc5)
 
+
 #### other ------------------
 
-- *(23.01/GIT/269) Complete CI/CD with **React** and AWS | Deploy React app to AWS Elastic Beanstalk | DevOps | Cloud [KubeKode](https://www.youtube.com/@kubekode) https://www.youtube.com/watch?v=spA3jJYi6Q4 <br> ![image](https://github.com/user-attachments/assets/27cbcbbf-25b9-4bd2-92c1-106fd379f521)
-
-
+- **(23.01/GIT/269) Complete CI/CD with **React** and AWS | Deploy React app to AWS Elastic Beanstalk | DevOps | Cloud [KubeKode](https://www.youtube.com/@kubekode) https://www.youtube.com/watch?v=spA3jJYi6Q4 <br> ![image](https://github.com/user-attachments/assets/27cbcbbf-25b9-4bd2-92c1-106fd379f521)
 
 - *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
 
