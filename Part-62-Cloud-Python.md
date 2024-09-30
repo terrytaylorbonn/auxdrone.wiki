@@ -4,6 +4,9 @@
 
 Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organize them somehow. Copied all URL from my endless browser tabs to here on 24.0930.
 
+The eventual goal is to 
+- (1) learn from videos then 
+- (2) skim the good stuff to create my own content (not for publishing, just for my own notes).
 
 <br>
 
