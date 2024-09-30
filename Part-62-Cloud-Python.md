@@ -2,22 +2,17 @@
 
 Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organize them somehow. Copied all URL from my endless browser tabs to here on 24.0930.
 
+<br><br>
+
 ## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
-
-
-
-
 
 - *(22.09/131/GIT/FASTAPI) Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U <br> ![image](https://github.com/user-attachments/assets/3da971a1-465b-4a8f-a729-c39d49bf376a)
 
 - (19.04/5100/GIT) AWS CodePipeline tutorial | Build a CI/CD Pipeline on AWS [Block Explorer](https://www.youtube.com/@BlockExplorerMedia) https://www.youtube.com/watch?v=NwzJCSPSPZs <br> ![image](https://github.com/user-attachments/assets/257c42ea-d31a-4ab2-9922-02b9f9ac6cc5)
 
-
 #### other ------------------
 
 - (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
-
-
 
 - ($65/22.02/1600) AWS CodePipeline (CI / CD) Tutorial with CDK [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=EVDw0sdxaec <br> ![image](https://github.com/user-attachments/assets/134a18d8-b829-4a8f-b6db-483a485e19f3)
 
@@ -25,7 +20,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 
 
-
+<br><br>
 
 ## [62.1 Cloud (AWS)](62.1-Cloud) 
 
@@ -50,12 +45,15 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 
 
+<br><br>
 
 ## [62.2 Python](62.2-Python) 
 
 
 
 
+
+<br><br><br>
 
 
 ## OTHER ===========================================
