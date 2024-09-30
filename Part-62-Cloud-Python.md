@@ -98,7 +98,9 @@ TOC
 
 
 
+62.2b GCP
 
+62.2c Azure
 
 
 <br><br>
