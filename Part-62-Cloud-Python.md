@@ -35,6 +35,9 @@ TOC
 - **62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx**
 - **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
 - **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx** <br>  (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
+
+------------
+
 - (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
 - *(23.07/GIT/316) AWS Elastic Beanstalk Tutorial - Mini Project [IAAS Academy](https://www.youtube.com/@awstraining) https://www.youtube.com/watch?v=sAyCmAryjU4 <br> ![image](https://github.com/user-attachments/assets/d19178cc-5c84-45fc-af92-2bbf4e5f9920)
 - (23.06/GIT/453) Hosting Your Resume on AWS EC2 with a CI/CD Setup Using GitHub Actions | AWS Project Demo [A Monk in Cloud](https://www.youtube.com/@amonkincloud) https://www.youtube.com/watch?v=YBjrZZMXNe8 <br> ![image](https://github.com/user-attachments/assets/8c3e772d-f280-4052-98b7-3151592949c9)
