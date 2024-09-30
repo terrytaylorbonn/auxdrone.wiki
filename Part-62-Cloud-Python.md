@@ -2,6 +2,8 @@
 
 Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organize them somehow. Copied all URL from my endless browser tabs to here on 24.0930.
 
+
+
 <br><br>
 
 ## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
@@ -11,6 +13,9 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 - (19.04/5100/GIT) AWS CodePipeline tutorial | Build a CI/CD Pipeline on AWS [Block Explorer](https://www.youtube.com/@BlockExplorerMedia) https://www.youtube.com/watch?v=NwzJCSPSPZs <br> ![image](https://github.com/user-attachments/assets/257c42ea-d31a-4ab2-9922-02b9f9ac6cc5)
 
 #### other ------------------
+
+- *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
+
 
 - (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
 
