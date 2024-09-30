@@ -51,7 +51,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 - (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
 
 
-
+<br>
 
 ### GIT ONLY
 
