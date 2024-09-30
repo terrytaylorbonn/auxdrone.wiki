@@ -7,9 +7,10 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 <br>
 
 TOC
-- 62.1 [62.3 Automation/pipeline ("CI/CD") (.1 Github / .1b Atlassian)](62.3-Other-Git-Conf-Jira-etc) 
+- 62.1 [62.3 Automation/pipeline ("CI/CD") (AWS/Github)](62.3-Other-Git-Conf-Jira-etc) 
   - 62.1b GCP
   - 62.1c Azure
+  - 62.1d Atlassian
 - 62.2 GIT ONLY
 - 62.3 [62.1 AWS (cloud)](62.1-Cloud)
   - 62.3b GCP
