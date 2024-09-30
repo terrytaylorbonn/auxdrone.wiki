@@ -36,31 +36,19 @@ TOC
 - (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
 - *(23.07/GIT/316) AWS Elastic Beanstalk Tutorial - Mini Project [IAAS Academy](https://www.youtube.com/@awstraining) https://www.youtube.com/watch?v=sAyCmAryjU4 <br>  ![image](https://github.com/user-attachments/assets/d19178cc-5c84-45fc-af92-2bbf4e5f9920)
 - (23.06/GIT/453) Hosting Your Resume on AWS EC2 with a CI/CD Setup Using GitHub Actions | AWS Project Demo [A Monk in Cloud](https://www.youtube.com/@amonkincloud) https://www.youtube.com/watch?v=YBjrZZMXNe8 <br> ![image](https://github.com/user-attachments/assets/8c3e772d-f280-4052-98b7-3151592949c9)
-
 - *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-
 - *(21/02/GIT/994) CI/CD from GitHub to AWS Lambda (i.e., automatically update lambda function code) with CodeBuild [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AmHZxULclLQ <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-
 - **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** <br> **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 
 - **(22.03/GIT/42mins) GitHub Actions Crash Course [Laith Academy](https://www.youtube.com/@laithacademy) https://www.youtube.com/watch?v=1oJQRlz1v94 <br> ![image](https://github.com/user-attachments/assets/4421ad0b-282f-4009-9877-75bd751a2420)
-
 - **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx** <br>  (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
-
 - **(22.05/107/GIT) Run Python in GitHub Actions [Alfredo Deza](https://www.youtube.com/@alfredodeza1) https://www.youtube.com/watch?v=o2o_xF6NhD0 <br> ![image](https://github.com/user-attachments/assets/64a037c2-80b6-4b7c-8112-11e8850b0044)
-
 - *(22.09/131/GIT/FASTAPI) Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U <br> ![image](https://github.com/user-attachments/assets/3da971a1-465b-4a8f-a729-c39d49bf376a)
-
 - (19.04!/5100/GIT) AWS CodePipeline tutorial | Build a CI/CD Pipeline on AWS [Block Explorer](https://www.youtube.com/@BlockExplorerMedia) https://www.youtube.com/watch?v=NwzJCSPSPZs <br> ![image](https://github.com/user-attachments/assets/257c42ea-d31a-4ab2-9922-02b9f9ac6cc5)
-
 - (23.04/945/GIT) Full Node.js Deployment to AWS - FREE SSL, NGINX | Node js HTTPS Server [Scale-Up SaaS](https://www.youtube.com/@ScaleUpSaaS) https://www.youtube.com/watch?v=yhiuV6cqkNs <br> ![image](https://github.com/user-attachments/assets/0bf642b7-aa2c-422f-904f-c591f81b7699)
-
 - **(23.01/GIT/269) Complete CI/CD with **React** and AWS | Deploy React app to AWS Elastic Beanstalk | DevOps | Cloud [KubeKode](https://www.youtube.com/@kubekode) https://www.youtube.com/watch?v=spA3jJYi6Q4 <br> ![image](https://github.com/user-attachments/assets/27cbcbbf-25b9-4bd2-92c1-106fd379f521)
-
 - ($65/22.02/1600) AWS CodePipeline (CI / CD) Tutorial with CDK [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=EVDw0sdxaec <br> ![image](https://github.com/user-attachments/assets/134a18d8-b829-4a8f-b6db-483a485e19f3)
-
 - (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
-
 - (23.05/241/UDEMY) AWS CDK CI/CD with CodePipeline - full course [Concise Developer](https://www.youtube.com/@concisedeveloper) https://www.youtube.com/watch?v=Z3YNjMxuN9U <br> 
 ![image](https://github.com/user-attachments/assets/a993eeaf-95ae-4664-b659-faadd1f5b36e)
 
