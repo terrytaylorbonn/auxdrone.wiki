@@ -96,11 +96,11 @@ TOC
 
 - (23.07/UDEMY/601) Amazon S3 - Static Website Hosting with Custom Domain and TLS [Bryan Krausen](https://www.youtube.com/@btkrausen) https://www.youtube.com/watch?v=X9cdkqBgLbs <br> ![image](https://github.com/user-attachments/assets/a3761f6b-257c-49c6-9766-d04ea18ad004)
 
+<br>
 
+### 62.2b GCP
 
-62.2b GCP
-
-62.2c Azure
+### 62.2c Azure
 
 
 <br><br>
