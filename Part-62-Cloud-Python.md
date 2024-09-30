@@ -7,10 +7,10 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 ## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
 
-# [62.1 Cloud (AWS)](62.1-Cloud) 
+## [62.1 Cloud (AWS)](62.1-Cloud) 
 
 
-# [62.2 Python](62.2-Python) 
+## [62.2 Python](62.2-Python) 
 
 
 
