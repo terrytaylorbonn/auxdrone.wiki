@@ -30,7 +30,6 @@ TOC
 <br><br>
 
 ## 62.1 CI/CD (AWS/GIT) 
-
 - **62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx**
 - **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
 - (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
@@ -54,10 +53,6 @@ TOC
 
 
 
-
-
-
-
 <br>
 
 ### 62.1b GCP 
@@ -65,7 +60,6 @@ TOC
 ### 62.1c Azure 
 
 ### 62.1d Atlassian 
-
 - **62.1d_(ms_test)_confluence_v02_24.0805_24.0903.docx**
 - **62.1d_confl-jira_v02_24.0805_24.0903.docx**
 
@@ -75,23 +69,14 @@ TOC
 <br>
 
 ## 62.2 AWS 
-
 - (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
-
 - *(23.05_CODE/8mins/307) Deploy a Node.js application on AWS Elastic Beanstalk [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=dWfng4qJYMU <br> ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
-
 - *(23.05/CODE/82) Deploy a low cost static website on AWS S3 [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=2G9Bo1EYgYc <br>  ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
-
 - *(23.11/246/65mins/GIT) How to deploy a NodeJS app with AWS Elastic Beanstalk [Dev CA](https://www.youtube.com/@devcaand) https://www.youtube.com/watch?v=b4PaZo-fMqk <br>  ![image](https://github.com/user-attachments/assets/6e63a95c-8ca5-42c6-8fec-acc452d5ef16)
-
 - *(24.04/135) Create an AWS Elastic Beanstalk Application [**Digital Cloud Training**](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=rVYFZ_gCYqw <br> ![image](https://github.com/user-attachments/assets/40008e78-6f73-40b0-81b8-871a53a9ca9a)
-
 - (21.12/5500) Create Your First AWS Lambda Function | AWS Tutorial for Beginners [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials)  https://www.youtube.com/watch?v=3Ar1ABlD_Vs <br> ![image](https://github.com/user-attachments/assets/455f2a73-8df3-4814-b7b7-d4bb4b9fc86b) 
-
 - *(23.09/GIT/174) How to Get Started with AWS • Crash Course [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=LFCTFzcMQuA <br> ![image](https://github.com/user-attachments/assets/0d472439-5e53-4707-bdd9-503e47a93fd0)
-
 - (22.10/GIT/648) Deploy NodeJS APP on AWS EC2 Instance | NodeJS on EC2 | Running NodeJS APP on AWS EC2 | AWS Projects A Monk in Cloud https://www.youtube.com/watch?v=S45jZCvd2M8 <br> ![image](https://github.com/user-attachments/assets/6fd0dc7b-e280-4861-8712-98e6351ae47a)
-
 - (23.07/UDEMY/601) Amazon S3 - Static Website Hosting with Custom Domain and TLS [Bryan Krausen](https://www.youtube.com/@btkrausen) https://www.youtube.com/watch?v=X9cdkqBgLbs <br> ![image](https://github.com/user-attachments/assets/a3761f6b-257c-49c6-9766-d04ea18ad004)
 
 <br>
@@ -105,15 +90,10 @@ TOC
 
 
 ## 62.3 GIT
-
 - *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
-
 - Intro to GitHub - Commits, Issues, Pull Requests, Releases, and more [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=g0NBVOiPFWA
-
 - Github + Visual Studio 2022: Basic Workflow For Beginners [The C# Academy](https://www.youtube.com/@thecacademy5376)  https://www.youtube.com/watch?v=oCvb-Q5lXb8
-
 - Learn the new Git User experience in Visual Studio 2019 [Bill Raymond](https://www.youtube.com/@bill-raymond) https://www.youtube.com/watch?v=gkDASVE_Hdg
-
 
 
 
@@ -121,26 +101,15 @@ TOC
 <br><br>
 
 ## 62.4 Python dev 
-
 - (22.10/1800/TEST-EP) PyTest • REST API Integration Testing with Python [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=7dgQRVqF1N0 <br> ![image](https://github.com/user-attachments/assets/7f3517a2-5599-4291-aa03-808fd00b1c53)
- 
 - (23.10/90mins) Pytest Tutorial – How to Test Python Code [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=cHYq1MRoyI0 <br> ![image](https://github.com/user-attachments/assets/177e4b69-2af9-4358-802f-2f4ac6a878de)
-
 - (20.09) Python Programming 85 - Updating and Deleting Books through Console App [Caleb Curry](https://www.youtube.com/@codebreakthrough) https://www.youtube.com/watch?v=bZO0vYC9epE&list=PL_c9BZzLwBRLrHc6MntpdrNPKoC2tJr0z&index=95 <br> ![image](https://github.com/user-attachments/assets/5c4b829e-d1e8-4136-8a50-fe905bbcab5a)
-
-
-
-
-
 
 
 
 <br><br><br>
 
-
 ## OTHER ===========================================
-
-
 - (23.01) 10 Udemy Courses Every Developer SHOULD Own (NOT just coding) Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=hexfXc7-SsU <br> ![image](https://github.com/user-attachments/assets/9e0c4b12-f047-4aa3-906b-25a14a880757)
 - *[Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining)*
 - How GIT works under the HOOD? [Tech With Nikola](https://www.youtube.com/@TechWithNikola) https://www.youtube.com/watch?v=RxHJdapz2p0 <br> ![image](https://github.com/user-attachments/assets/3f2d541d-1adb-457b-8f87-6bc3ec4d647a)  
