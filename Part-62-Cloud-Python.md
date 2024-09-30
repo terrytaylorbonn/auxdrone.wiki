@@ -65,6 +65,11 @@ TOC
 
 - (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
 
+- (23.05/241/UDEMY) AWS CDK CI/CD with CodePipeline - full course [Concise Developer](https://www.youtube.com/@concisedeveloper) https://www.youtube.com/watch?v=Z3YNjMxuN9U <br> 
+![image](https://github.com/user-attachments/assets/a993eeaf-95ae-4664-b659-faadd1f5b36e)
+
+
+
 
 
 
