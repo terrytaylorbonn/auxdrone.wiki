@@ -132,10 +132,10 @@
     - 62.1b GCP
     - 62.1c Azure
     - 62.1d Atlassian (also non-auto stuff)
-  - 62.2 GIT only
-  - [62.3 AWS (cloud)](62.1-Cloud) 
-    - 62.3b GCP
-    - 62.3c Azure
+  - [62.2 AWS (cloud)](62.1-Cloud) 
+    - 62.2b GCP
+    - 62.2c Azure
+  - 62.3 GIT only
   - [62.4 Python](62.2-Python) 
  
 **(63) [APIs](Part-63-APIs)**  
