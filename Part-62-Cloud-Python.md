@@ -103,6 +103,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
  
 - (23.10/90mins) Pytest Tutorial – How to Test Python Code [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=cHYq1MRoyI0 <br> ![image](https://github.com/user-attachments/assets/177e4b69-2af9-4358-802f-2f4ac6a878de)
 
+- (20.09) Python Programming 85 - Updating and Deleting Books through Console App [Caleb Curry](https://www.youtube.com/@codebreakthrough) https://www.youtube.com/watch?v=bZO0vYC9epE&list=PL_c9BZzLwBRLrHc6MntpdrNPKoC2tJr0z&index=95 <br> ![image](https://github.com/user-attachments/assets/5c4b829e-d1e8-4136-8a50-fe905bbcab5a)
 
 
 
