@@ -1,6 +1,6 @@
 24.0930
 
-Activities past year:
+Recent activities:
 - 2023 4th quarter: AI, drone simulation.
 - 2024 1st half: AI drones (quite successful). The drone stuff was fun. But its a bit more interesting to have a paying job. :)
 - 2024 2nd half: SW dev basics and APIs (CI/CD, AWS, GIT, Python). Real job stuff. :) 
