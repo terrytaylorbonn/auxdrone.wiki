@@ -6,7 +6,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 <br><br>
 
-## [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
+## [62.3 Automation/pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
 - **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 
