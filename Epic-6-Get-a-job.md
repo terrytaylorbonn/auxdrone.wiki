@@ -7,7 +7,7 @@ Recent activities:
 
 Contents of this epic (organized to fit my focus):
 - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
-- (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality (jobs during the past few years have been API documentation).
+- (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality (my contracts during the past few years have been API documentation).
 
 <br>
 <br>
