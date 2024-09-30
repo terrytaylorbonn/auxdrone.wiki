@@ -1,6 +1,6 @@
 24.0930 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-**(For now put all the links on this page until somewhat sure of org, then to subpages... all are in the same gdrive dir).** 
+**For now put all the links on this page until somewhat sure of org, then to subpages... all are in the same gdrive dir.** 
 
 Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organize them somehow. Copied all URL from my endless browser tabs to here on 24.0930.
 
