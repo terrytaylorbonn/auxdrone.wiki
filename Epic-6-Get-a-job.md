@@ -8,7 +8,7 @@ Activities past year:
 Contents of this epic:
 - (62) [Pipeline/Cloud/Python](Part-62-Cloud-Python):
   - Pipeline (GitHub, Confluence/Jira, etc)
-  - AWS certificate (basic).
+  - Cloud (AWS (basic certificate), .
   - Python certificate (basic). Enrolled in local college course that starts mid-Oct 2024.
 - (63) [API/SDK docs](Part-63-APIs). Focus is on exploring the gamut of tools and tech, demo'ing core functionality (jobs during the past few years have been API documentation).
 
