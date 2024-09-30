@@ -12,10 +12,10 @@ TOC
   - 62.1b GCP
   - 62.1c Azure
   - 62.1d Atlassian (also non-automation stuff / KISS)
-- 62.2 GIT ONLY
-- 62.3 [62.1 AWS (cloud)](62.1-Cloud)
-  - 62.3b GCP
-  - 62.3c Azure
+- 62.2 [62.1 AWS (cloud)](62.1-Cloud)
+  - 62.2b GCP
+  - 62.2c Azure
+- 62.3 GIT ONLY
 - 62.4 [62.2 Python](62.2-Python) 
 
 <br><br>
@@ -61,6 +61,10 @@ TOC
 
 
 <br>
+
+### 62.1b GCP 
+
+### 62.1c Azure 
 
 ### 62.1d Atlassian 
 
