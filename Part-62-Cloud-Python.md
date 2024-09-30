@@ -31,7 +31,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
  
 
-- **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
+- **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 
 - **(22.03/GIT/42mins) GitHub Actions Crash Course [Laith Academy](https://www.youtube.com/@laithacademy) https://www.youtube.com/watch?v=1oJQRlz1v94 <br> ![image](https://github.com/user-attachments/assets/4421ad0b-282f-4009-9877-75bd751a2420)
 
