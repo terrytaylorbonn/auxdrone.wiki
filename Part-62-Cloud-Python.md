@@ -66,11 +66,9 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 <br><br>
 
-## [62.1 Cloud (AWS)](62.1-Cloud) 
+## [62.1 AWS (cloud)](62.1-Cloud) 
 
 - *(23.11/246/65mins/GIT) How to deploy a NodeJS app with AWS Elastic Beanstalk [Dev CA](https://www.youtube.com/@devcaand) https://www.youtube.com/watch?v=b4PaZo-fMqk <br>  ![image](https://github.com/user-attachments/assets/6e63a95c-8ca5-42c6-8fec-acc452d5ef16)
-
-
 
 - *(24.04/135) Create an AWS Elastic Beanstalk Application [**Digital Cloud Training**](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=rVYFZ_gCYqw <br> ![image](https://github.com/user-attachments/assets/40008e78-6f73-40b0-81b8-871a53a9ca9a)
 
@@ -78,6 +76,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - *(23.09/GIT/174) How to Get Started with AWS • Crash Course [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=LFCTFzcMQuA <br> ![image](https://github.com/user-attachments/assets/0d472439-5e53-4707-bdd9-503e47a93fd0)
 
+- (22.10/GIT/648) Deploy NodeJS APP on AWS EC2 Instance | NodeJS on EC2 | Running NodeJS APP on AWS EC2 | AWS Projects A Monk in Cloud https://www.youtube.com/watch?v=S45jZCvd2M8 <br> ![image](https://github.com/user-attachments/assets/6fd0dc7b-e280-4861-8712-98e6351ae47a)
 
 
 
