@@ -128,15 +128,22 @@
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
 **(62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)**
-  - [62.1 CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
+  - 62.1 CI/CD (AWS/GIT)
     - 62.1b GCP
     - 62.1c Azure
     - 62.1d Atlassian
-  - [62.2 AWS](62.1-Cloud) 
+  - 62.2 AWS
     - 62.2b GCP
     - 62.2c Azure
   - 62.3 GIT
+  - 62.4 Python dev 
+
+<!-- 
+  - [62.1 CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
+  - [62.2 AWS](62.1-Cloud) 
   - [62.4 Python dev](62.2-Python) 
+-->  
+
  
 **(63) [APIs](Part-63-APIs)**  
   - [63.0a Demos](63.0a-Demos) 
