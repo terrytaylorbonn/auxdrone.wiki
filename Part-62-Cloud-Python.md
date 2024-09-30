@@ -72,6 +72,9 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - (22.10/1800/TEST-EP) PyTest • REST API Integration Testing with Python [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=7dgQRVqF1N0 <br> ![image](https://github.com/user-attachments/assets/7f3517a2-5599-4291-aa03-808fd00b1c53)
  
+- (23.10/90mins) Pytest Tutorial – How to Test Python Code [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=cHYq1MRoyI0 <br> ![image](https://github.com/user-attachments/assets/177e4b69-2af9-4358-802f-2f4ac6a878de)
+
+
 
 
 
@@ -85,9 +88,6 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 ## OTHER ===========================================
 
 - How GIT works under the HOOD? [Tech With Nikola](https://www.youtube.com/@TechWithNikola) https://www.youtube.com/watch?v=RxHJdapz2p0 <br> ![image](https://github.com/user-attachments/assets/3f2d541d-1adb-457b-8f87-6bc3ec4d647a)  
-
-- (23.10/90mins) Pytest Tutorial – How to Test Python Code [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=cHYq1MRoyI0 <br> ![image](https://github.com/user-attachments/assets/177e4b69-2af9-4358-802f-2f4ac6a878de)
-
 
 
 
