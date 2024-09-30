@@ -8,6 +8,10 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.3 Automation/pipeline ("CI/CD") (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 
+- [19.04!/5100/GIT) AWS CodePipeline tutorial | Build a CI/CD Pipeline on AWS [Block Explorer](https://www.youtube.com/@BlockExplorerMedia) https://www.youtube.com/watch?v=NwzJCSPSPZs <br> ![image](https://github.com/user-attachments/assets/07c24d17-f549-4ce0-a983-aa82415685d3)
+
+
+
 - **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 
 - **(22.03/GIT/42mins) GitHub Actions Crash Course [Laith Academy](https://www.youtube.com/@laithacademy) https://www.youtube.com/watch?v=1oJQRlz1v94 <br> ![image](https://github.com/user-attachments/assets/4421ad0b-282f-4009-9877-75bd751a2420)
