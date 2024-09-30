@@ -1,6 +1,10 @@
-24.0928
+24.0930
+
+*(For now put all the links on this page until somewhat sure of org)* 
 
 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+
 
   - [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
   - [62.1 Cloud (AWS)](62.1-Cloud) 
