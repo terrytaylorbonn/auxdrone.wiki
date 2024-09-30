@@ -80,6 +80,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - (22.10/GIT/648) Deploy NodeJS APP on AWS EC2 Instance | NodeJS on EC2 | Running NodeJS APP on AWS EC2 | AWS Projects A Monk in Cloud https://www.youtube.com/watch?v=S45jZCvd2M8 <br> ![image](https://github.com/user-attachments/assets/6fd0dc7b-e280-4861-8712-98e6351ae47a)
 
+- (23.07/UDEMY/601) Amazon S3 - Static Website Hosting with Custom Domain and TLS [Bryan Krausen](https://www.youtube.com/@btkrausen) https://www.youtube.com/watch?v=X9cdkqBgLbs <br> ![image](https://github.com/user-attachments/assets/a3761f6b-257c-49c6-9766-d04ea18ad004)
 
 
 
