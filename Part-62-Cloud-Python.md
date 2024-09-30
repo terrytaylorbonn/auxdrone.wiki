@@ -68,6 +68,17 @@ TOC
 - (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
 
 
+
+
+<br>
+
+### 62.1d Jira/Confluence 
+
+- 62.1d_(ms_test)_confluence_v02_24.0805_24.0903.docx
+- 62.1d_confl-jira_v02_24.0805_24.0903.docx
+
+
+
 <br>
 <br>
 
@@ -82,13 +93,6 @@ TOC
 - Learn the new Git User experience in Visual Studio 2019 [Bill Raymond](https://www.youtube.com/@bill-raymond) https://www.youtube.com/watch?v=gkDASVE_Hdg
 
 
-
-<br>
-
-### 62.1d Jira/Confluence 
-
-- 62.1d_(ms_test)_confluence_v02_24.0805_24.0903.docx
-- 62.1d_confl-jira_v02_24.0805_24.0903.docx
 
 
 <br><br>
