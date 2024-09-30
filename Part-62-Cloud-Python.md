@@ -2,6 +2,7 @@
 
 Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organize them somehow. Copied all URL from my endless browser tabs to here on 24.0930.
 
+*[Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining)*
 
 
 <br><br>
