@@ -1,14 +1,12 @@
-24.0930
+24.0930 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-*(For now put all the links on this page until somewhat sure of org)* 
+*(For now put all the links on this page until somewhat sure of org, then to subpages... all are in the same gdrive dir)* 
 
-[(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organize them somehow. Copied all URL from my endless browser tabs to here on 24.0930.
 
-
-
-  - [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
-  - [62.1 Cloud (AWS)](62.1-Cloud) 
-  - [62.2 Python](62.2-Python) 
+- [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
+- [62.1 Cloud (AWS)](62.1-Cloud) 
+- [62.2 Python](62.2-Python) 
 
 
 Docs as of 24.0928:
