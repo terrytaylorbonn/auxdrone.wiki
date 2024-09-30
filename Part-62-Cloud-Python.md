@@ -10,6 +10,7 @@ TOC
 - 62.1 [62.3 Automation/pipeline ("CI/CD") (.1 Github / .1b Atlassian)](62.3-Other-Git-Conf-Jira-etc) 
 - 62.2 GIT ONLY
 - 62.3 [62.1 AWS (cloud)](62.1-Cloud)
+  - 62.3b azure
 - 62.4 [62.2 Python](62.2-Python) 
 
 <br><br>
