@@ -58,6 +58,9 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 
 
+## OTHER ===========================================
+
+- How GIT works under the HOOD? [Tech With Nikola](https://www.youtube.com/@TechWithNikola) <br> ![image](https://github.com/user-attachments/assets/3f2d541d-1adb-457b-8f87-6bc3ec4d647a)  
 
 
 
