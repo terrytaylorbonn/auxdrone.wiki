@@ -6,12 +6,12 @@ Activities past year:
 - 2024 2nd half: APIs, Python, cloud (AWS). Real job stuff. :) 
 
 Contents of this epic (organized to fit my focus):
-- (62) [Basic SW dev (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
+- (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
   - [62.1 CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc). Also a bit of 62.1b GCP, 62.1c Azure, 62.1d Atlassian (also non-CI/CD).
   - [62.2 AWS only (not CI/CD)](62.1-Cloud). Also a bit of 62.2b GCP and 62.2c Azure
   - 62.3 GIT only (not CI/CD).
   - [62.4 Python dev](62.2-Python).
-- (63) [API/SDK docs](Part-63-APIs). Tools and tech. Demo core functionality (jobs during the past few years have been API documentation).
+- (63) [APIs](Part-63-APIs). Tools and tech. Demo core functionality (jobs during the past few years have been API documentation).
 
 <br>
 <br>
