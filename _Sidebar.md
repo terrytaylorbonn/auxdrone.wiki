@@ -138,7 +138,7 @@
     - 62.3c Azure
   - [62.4 Python](62.2-Python) 
  
-**(63) [API/SDK docs](Part-63-APIs)**  
+**(63) [APIs](Part-63-APIs)**  
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
   - [63.1 API only](63.1-Create-API) 
