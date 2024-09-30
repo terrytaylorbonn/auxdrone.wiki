@@ -17,7 +17,13 @@ TOC
 
 <!-- - 62.1 [CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
 - 62.2 [AWS only (not CI/CD)](62.1-Cloud)
-- 62.4 [Python dev](62.2-Python)  -->
+- 62.4 [Python dev](62.2-Python)  
+
+  - 62.1 CI/CD (AWS/GIT). Also a bit of 62.1b GCP, 62.1c Azure, 62.1d Atlassian.
+  - 62.2 AWS only (not CI/CD). Also a bit of 62.2b GCP and 62.2c Azure
+  - 62.3 GIT only (not CI/CD).
+  - 62.4 Python dev.
+-->
 
 
 
