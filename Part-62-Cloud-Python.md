@@ -44,20 +44,18 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - (23.04/945/GIT) Full Node.js Deployment to AWS - FREE SSL, NGINX | Node js HTTPS Server [Scale-Up SaaS](https://www.youtube.com/@ScaleUpSaaS) https://www.youtube.com/watch?v=yhiuV6cqkNs <br> ![image](https://github.com/user-attachments/assets/0bf642b7-aa2c-422f-904f-c591f81b7699)
 
-
-
-
-#### other ------------------
-
 - **(23.01/GIT/269) Complete CI/CD with **React** and AWS | Deploy React app to AWS Elastic Beanstalk | DevOps | Cloud [KubeKode](https://www.youtube.com/@kubekode) https://www.youtube.com/watch?v=spA3jJYi6Q4 <br> ![image](https://github.com/user-attachments/assets/27cbcbbf-25b9-4bd2-92c1-106fd379f521)
-
-- *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
-
-- (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
 
 - ($65/22.02/1600) AWS CodePipeline (CI / CD) Tutorial with CDK [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=EVDw0sdxaec <br> ![image](https://github.com/user-attachments/assets/134a18d8-b829-4a8f-b6db-483a485e19f3)
 
 - (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
+
+
+
+
+#### GIT ONLY ------------------
+
+- *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
 
 - Intro to GitHub - Commits, Issues, Pull Requests, Releases, and more [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=g0NBVOiPFWA
 
@@ -74,6 +72,9 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 <br><br>
 
 ## [62.1 AWS (cloud)](62.1-Cloud) 
+
+- (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
+
 
 - *(23.05_CODE/8mins/307) Deploy a Node.js application on AWS Elastic Beanstalk [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=dWfng4qJYMU <br> ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
 
