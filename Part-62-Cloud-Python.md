@@ -4,7 +4,6 @@
 
 Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organize them somehow. Copied all URL from my endless browser tabs to here on 24.0930.
 
-*[Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining)*
 
 <br>
 
@@ -149,6 +148,7 @@ TOC
 
 ## OTHER ===========================================
 
+- *[Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining)*
 - How GIT works under the HOOD? [Tech With Nikola](https://www.youtube.com/@TechWithNikola) https://www.youtube.com/watch?v=RxHJdapz2p0 <br> ![image](https://github.com/user-attachments/assets/3f2d541d-1adb-457b-8f87-6bc3ec4d647a)  
 
 
