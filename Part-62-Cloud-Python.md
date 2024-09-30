@@ -32,13 +32,9 @@ TOC
 ## 62.1 CI/CD (AWS/GIT) 
 
 - **62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx**
-
 - **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
-
 - (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
-
 - *(23.07/GIT/316) AWS Elastic Beanstalk Tutorial - Mini Project [IAAS Academy](https://www.youtube.com/@awstraining) https://www.youtube.com/watch?v=sAyCmAryjU4 <br>  ![image](https://github.com/user-attachments/assets/d19178cc-5c84-45fc-af92-2bbf4e5f9920)
-
 - (23.06/GIT/453) Hosting Your Resume on AWS EC2 with a CI/CD Setup Using GitHub Actions | AWS Project Demo [A Monk in Cloud](https://www.youtube.com/@amonkincloud) https://www.youtube.com/watch?v=YBjrZZMXNe8 <br> ![image](https://github.com/user-attachments/assets/8c3e772d-f280-4052-98b7-3151592949c9)
 
 - *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
