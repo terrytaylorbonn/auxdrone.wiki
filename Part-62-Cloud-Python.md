@@ -53,7 +53,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 
 
-#### GIT ONLY ------------------
+### GIT ONLY
 
 - *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
 
