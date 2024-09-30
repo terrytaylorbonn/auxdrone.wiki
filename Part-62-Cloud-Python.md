@@ -156,6 +156,8 @@ TOC
 
 ## OTHER ===========================================
 
+
+- (23.01) 10 Udemy Courses Every Developer SHOULD Own (NOT just coding) Travis Media](https://www.youtube.com/@TravisMedia) https://www.youtube.com/watch?v=hexfXc7-SsU <br> ![image](https://github.com/user-attachments/assets/9e0c4b12-f047-4aa3-906b-25a14a880757)
 - *[Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining)*
 - How GIT works under the HOOD? [Tech With Nikola](https://www.youtube.com/@TechWithNikola) https://www.youtube.com/watch?v=RxHJdapz2p0 <br> ![image](https://github.com/user-attachments/assets/3f2d541d-1adb-457b-8f87-6bc3ec4d647a)  
 
