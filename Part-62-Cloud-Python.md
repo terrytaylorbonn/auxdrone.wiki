@@ -36,6 +36,10 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 - (19.04!/5100/GIT) AWS CodePipeline tutorial | Build a CI/CD Pipeline on AWS [Block Explorer](https://www.youtube.com/@BlockExplorerMedia) https://www.youtube.com/watch?v=NwzJCSPSPZs <br> ![image](https://github.com/user-attachments/assets/257c42ea-d31a-4ab2-9922-02b9f9ac6cc5)
 
+- (23.04/945/GIT) Full Node.js Deployment to AWS - FREE SSL, NGINX | Node js HTTPS Server [Scale-Up SaaS](https://www.youtube.com/@ScaleUpSaaS) https://www.youtube.com/watch?v=yhiuV6cqkNs <br> ![image](https://github.com/user-attachments/assets/0bf642b7-aa2c-422f-904f-c591f81b7699)
+
+
+
 
 #### other ------------------
 
