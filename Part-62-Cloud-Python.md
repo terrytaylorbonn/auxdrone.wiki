@@ -1,6 +1,6 @@
 24.0930 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-My goal is to do hands-on tutorials, document, then create my own content (organized by my understanding of concepts). **Search for "docx" to find current content** (my step by step tests). 
+My goal is to do hands-on tutorials, document, then create my own content (organized by my understanding of concepts). **Search for "docx" to find current documents** (of my step by step tests). 
 
 <br>
 
