@@ -4,6 +4,8 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 *[Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining)*
 
+<br>
+
 TOC
 - 62.1 [62.3 Automation/pipeline ("CI/CD") (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
 - 62.2 GIT ONLY
