@@ -127,7 +127,7 @@
 
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
-**(62) [Automation/GIT/cloud/Python](Part-62-Cloud-Python)**
+**(62) [SW (Automation/GIT/cloud/Python)](Part-62-Cloud-Python)**
   - [62.1 Automation ("CI/CD") (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
     - 62.1b GCP
     - 62.1c Azure
