@@ -83,8 +83,12 @@ TOC
 
 
 
+<br>
 
+### 62.1d Jira/Confluence 
 
+- 62.1d_(ms_test)_confluence_v02_24.0805_24.0903.docx
+- 62.1d_confl-jira_v02_24.0805_24.0903.docx
 
 
 <br><br>
