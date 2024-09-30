@@ -20,10 +20,9 @@ TOC
 
 <br><br>
 
-## 62.1 [62.3 Automation/pipeline ("CI/CD") (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
+## 62.1 CI/CD (AWS/GIT) 
 
 - 62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx
-
 
 - 62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx (git tutorials)
 
@@ -31,21 +30,11 @@ TOC
 
 - *(23.07/GIT/316) AWS Elastic Beanstalk Tutorial - Mini Project [IAAS Academy](https://www.youtube.com/@awstraining) https://www.youtube.com/watch?v=sAyCmAryjU4 <br>  ![image](https://github.com/user-attachments/assets/d19178cc-5c84-45fc-af92-2bbf4e5f9920)
 
-
-
-
-
-
 - (23.06/GIT/453) Hosting Your Resume on AWS EC2 with a CI/CD Setup Using GitHub Actions | AWS Project Demo [A Monk in Cloud](https://www.youtube.com/@amonkincloud) https://www.youtube.com/watch?v=YBjrZZMXNe8 <br> ![image](https://github.com/user-attachments/assets/8c3e772d-f280-4052-98b7-3151592949c9)
-
-
 
 - *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 
 - *(21/02/GIT/994) CI/CD from GitHub to AWS Lambda (i.e., automatically update lambda function code) with CodeBuild [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AmHZxULclLQ <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-
-
- 
 
 - **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 
@@ -54,7 +43,6 @@ TOC
 - (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM   62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
 
 - **(22.05/107/GIT) Run Python in GitHub Actions [Alfredo Deza](https://www.youtube.com/@alfredodeza1) https://www.youtube.com/watch?v=o2o_xF6NhD0 <br> ![image](https://github.com/user-attachments/assets/64a037c2-80b6-4b7c-8112-11e8850b0044)
-
 
 - *(22.09/131/GIT/FASTAPI) Github Action to AWS ECR (Docker Image) | Full Hands-on Tutorial [Data Science Garage](https://www.youtube.com/@DataScienceGarage) https://www.youtube.com/watch?v=yv8-Si5AB3U <br> ![image](https://github.com/user-attachments/assets/3da971a1-465b-4a8f-a729-c39d49bf376a)
 
@@ -71,9 +59,10 @@ TOC
 
 
 
+
 <br>
 
-### 62.1d Jira/Confluence 
+### 62.1d Atlassian 
 
 - 62.1d_(ms_test)_confluence_v02_24.0805_24.0903.docx
 - 62.1d_confl-jira_v02_24.0805_24.0903.docx
@@ -83,25 +72,9 @@ TOC
 <br>
 <br>
 
-## 62.2 GIT
-
-- *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
-
-- Intro to GitHub - Commits, Issues, Pull Requests, Releases, and more [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=g0NBVOiPFWA
-
-- Github + Visual Studio 2022: Basic Workflow For Beginners [The C# Academy](https://www.youtube.com/@thecacademy5376)  https://www.youtube.com/watch?v=oCvb-Q5lXb8
-
-- Learn the new Git User experience in Visual Studio 2019 [Bill Raymond](https://www.youtube.com/@bill-raymond) https://www.youtube.com/watch?v=gkDASVE_Hdg
-
-
-
-
-<br><br>
-
-## 62.3 [62.1 AWS (cloud)](62.1-Cloud) 
+## 62.2 AWS 
 
 - (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
-
 
 - *(23.05_CODE/8mins/307) Deploy a Node.js application on AWS Elastic Beanstalk [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=dWfng4qJYMU <br> ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
 
@@ -124,11 +97,26 @@ TOC
 
 
 
+<br><br>
+
+
+## 62.3 GIT
+
+- *(7800) How Git Works: Explained in 4 Minutes [ByteByteGo](https://www.youtube.com/@ByteByteGo)  https://www.youtube.com/watch?v=e9lnsKot_SQ <br> ![image](https://github.com/user-attachments/assets/b41f3459-0ee8-40be-a892-c5787e26e2fa)
+
+- Intro to GitHub - Commits, Issues, Pull Requests, Releases, and more [IAmTimCorey](https://www.youtube.com/@IAmTimCorey) https://www.youtube.com/watch?v=g0NBVOiPFWA
+
+- Github + Visual Studio 2022: Basic Workflow For Beginners [The C# Academy](https://www.youtube.com/@thecacademy5376)  https://www.youtube.com/watch?v=oCvb-Q5lXb8
+
+- Learn the new Git User experience in Visual Studio 2019 [Bill Raymond](https://www.youtube.com/@bill-raymond) https://www.youtube.com/watch?v=gkDASVE_Hdg
+
+
+
 
 
 <br><br>
 
-## 62.4 [62.2 Python](62.2-Python) 
+## 62.4 Python dev 
 
 - (22.10/1800/TEST-EP) PyTest • REST API Integration Testing with Python [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=7dgQRVqF1N0 <br> ![image](https://github.com/user-attachments/assets/7f3517a2-5599-4291-aa03-808fd00b1c53)
  
