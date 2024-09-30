@@ -67,7 +67,7 @@ Some demos are a mix of pipeline, cloud, python.. whatever, i just need to organ
 
 ## [62.1 Cloud (AWS)](62.1-Cloud) 
 
-- *(24.04/135) Create an AWS Elastic Beanstalk Application [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=rVYFZ_gCYqw <br> ![image](https://github.com/user-attachments/assets/40008e78-6f73-40b0-81b8-871a53a9ca9a)
+- *(24.04/135) Create an AWS Elastic Beanstalk Application [**Digital Cloud Training**](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=rVYFZ_gCYqw <br> ![image](https://github.com/user-attachments/assets/40008e78-6f73-40b0-81b8-871a53a9ca9a)
 
 - (21.12/5500) Create Your First AWS Lambda Function | AWS Tutorial for Beginners [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials)  https://www.youtube.com/watch?v=3Ar1ABlD_Vs <br> ![image](https://github.com/user-attachments/assets/455f2a73-8df3-4814-b7b7-d4bb4b9fc86b) 
 
