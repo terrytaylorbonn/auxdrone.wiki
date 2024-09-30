@@ -128,9 +128,15 @@
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
 **(62) [Pipeline/cloud/Python](Part-62-Cloud-Python)**
-  - [62.3 Pipeline (Github, Conf/Jira, etc)](62.3-Other-Git-Conf-Jira-etc) 
-  - [62.1 Cloud (AWS)](62.1-Cloud) 
-  - [62.2 Python](62.2-Python) 
+  - [62.1 Automation/pipeline ("CI/CD") (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
+    - 62.1b GCP
+    - 62.1c Azure
+    - 62.1d Atlassian (also non-auto stuff)
+  - 62.2 GIT only
+  - [62.3 AWS (cloud)](62.1-Cloud) 
+    - 62.3b GCP
+    - 62.3c Azure
+  - [62.4 Python](62.2-Python) 
  
 **(63) [API/SDK docs](Part-63-APIs)**  
   - [63.0a Demos](63.0a-Demos) 
