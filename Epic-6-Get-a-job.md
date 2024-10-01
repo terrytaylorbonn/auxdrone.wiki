@@ -7,7 +7,7 @@ Building AI drones was a rewarding experience. Now I need a real income. :) Time
 - 2024 1st half: AI drones. I successfully built and flew an AI drone without assistance. Along the way I mastered quite a bit of AI/drone tech. 
 - 2024 2nd half (NOW): Focusing on this epic which covers  
   - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python) and 
-  - (63) [APIs](Part-63-APIs). Tools, tech, and docs. The focus of my contracts for the past several years has been API documentation. 
+  - (63) [APIs](Part-63-APIs) (tools, tech, workflows and docs). The focus of my contracts for the past several years has been API documentation. 
 
 ### Concepts
 
