@@ -1,4 +1,4 @@
-24.0930 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1001 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 My goal is to do hands-on tutorials, document, then create my own content (organized by my understanding of concepts). **Search for "docx" to find current documents** (currently 6 total). 
 
@@ -30,7 +30,7 @@ TOC
 <br><br>
 
 ## 62.1 CI/CD (AWS/GIT) 
-- **62.1_(TODO)_#108_aws_cicd_ecs_nodejs_FELIX_v01_24.0930.docx** <br> *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- **62.1_(OK)_#108_aws_cicd_ecs_nodejs_FELIX_v02_24.1001.docx (GREAT VIDEO)** <br> *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** <br> **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 - **62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx**
 - **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
