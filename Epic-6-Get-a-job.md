@@ -15,6 +15,10 @@ Not sure about this yet... but something like this diagram, showing where each o
 
 ![image](https://github.com/user-attachments/assets/330c1152-669b-4859-a5b9-f04570c022a5)
 
+
+
+<!--
+
 <br>
 
 This is also a good one.
@@ -30,8 +34,6 @@ https://testrigor.com/blog/what-is-cicd/
 
 ![image](https://github.com/user-attachments/assets/67f38ea9-5e6d-4c1c-94bb-2a413be78a41)
 
-
-<!--
 
 *This epic is a WIP.*
 
