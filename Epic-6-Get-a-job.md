@@ -11,7 +11,7 @@ Contents of this epic (organized to fit my focus):
 
 #### Concepts
 
-Not sure about this yet... but something like this diagram, showing where each of the tools are used.  As I get more hands on experience, I will be able to come up with realistic (actually useful) diagrams that at least match how I am using things.
+Not sure about this yet... but something like this diagram (my collage), showing where each of the tools are used.  As I get more hands on experience, I will be able to come up with realistic (actually useful) diagrams that at least match how I am using things.
 
 ![image](https://github.com/user-attachments/assets/330c1152-669b-4859-a5b9-f04570c022a5)
 
