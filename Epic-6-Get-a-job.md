@@ -16,6 +16,11 @@ Not sure about this yet... but something like this diagram, showing where each o
 ![image](https://github.com/user-attachments/assets/330c1152-669b-4859-a5b9-f04570c022a5)
 
 <br>
+
+This is also a good one.
+
+![image](https://github.com/user-attachments/assets/0c72080d-d3d6-48b0-914c-8e2742079553)
+
 <br>
 <br>
 <br><br>
