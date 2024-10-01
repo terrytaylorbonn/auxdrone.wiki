@@ -1,6 +1,6 @@
 24.1001
 
-Building AI drones was a rewarding experience. Now I need a real income. :) Time to switch gears.
+Building AI drones was a rewarding experience. Now I need a job. :) Time to switch gears.
 
 ### My recent activities
 - 2023 4th quarter: AI, drone simulation.
