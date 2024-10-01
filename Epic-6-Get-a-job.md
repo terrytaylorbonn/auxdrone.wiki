@@ -9,18 +9,19 @@ Contents of this epic (organized to fit my focus):
 - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
 - (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality (my contracts during the past few years have been for API doc projects).
 
-#### Concepts
+### Concepts
+
+#### Github-centric
 
 The following is a very rough first draft diagram (my collage), showing CI/CD from my perspective (what my focus is).  I will refine this diagram as I get more hands on experience.
 
 ![image](https://github.com/user-attachments/assets/330c1152-669b-4859-a5b9-f04570c022a5)
 
 
+#### AWS-centric
 
 
-<br>
-
-This is also a good one.
+This is also a good one. I'm very interested in AWS pipelines as the center.
 
 ![image](https://github.com/user-attachments/assets/0c72080d-d3d6-48b0-914c-8e2742079553)
 
