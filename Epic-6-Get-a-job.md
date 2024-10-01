@@ -5,13 +5,9 @@ Building AI drones was a rewarding experience. Now I need a real income. :) Time
 #### My recent activities:
 - 2023 4th quarter: AI, drone simulation.
 - 2024 1st half: AI drones. I successfully built and flew an AI drone without assistance. Along the way I mastered quite a bit of AI/drone tech. 
-- 2024 2nd half (NOW): Focusing on 
-  - SW dev basics (CI/CD, AWS, GIT, Python) and 
-  - APIs (the focus of my contracts for the past several years has been API documentation). 
-
-#### Contents of this epic:
-- (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
-- (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality.
+- 2024 2nd half (NOW): Focusing on this epic which covers  
+  - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python) and 
+  - (63) [APIs](Part-63-APIs). Tools, tech, and docs. The focus of my contracts for the past several years has been API documentation. 
 
 ### Concepts
 
