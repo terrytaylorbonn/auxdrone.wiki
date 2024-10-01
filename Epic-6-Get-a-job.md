@@ -9,6 +9,9 @@ Contents of this epic (organized to fit my focus):
 - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
 - (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality (my contracts during the past few years have been for API doc projects).
 
+
+![image](https://github.com/user-attachments/assets/330c1152-669b-4859-a5b9-f04570c022a5)
+
 <br>
 <br>
 <br>
