@@ -25,6 +25,8 @@ This is also a good one. I'm very interested in AWS pipelines as the center.
 
 ![image](https://github.com/user-attachments/assets/0c72080d-d3d6-48b0-914c-8e2742079553)
 
+### OTHER
+
 #### docx #108 Felix diagram
 
 ![image](https://github.com/user-attachments/assets/2c449c9c-0b0a-4445-9bb5-35715a2b37c1)
