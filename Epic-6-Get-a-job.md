@@ -17,7 +17,6 @@ Not sure about this yet... but something like this diagram, showing where each o
 
 
 
-<!--
 
 <br>
 
@@ -25,6 +24,7 @@ This is also a good one.
 
 ![image](https://github.com/user-attachments/assets/0c72080d-d3d6-48b0-914c-8e2742079553)
 
+<!--
 
 The next 2 are the typical silly hyped POTS ("pie in the sky") diagrams.
 
