@@ -1,13 +1,17 @@
 24.1001
 
-#### Contents of this epic:
-- (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
-- (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality (my contracts during the past few years have been for API doc projects).
+Building AI drones was a rewarding experience. Now I need a real income. :) Time to switch gears.
 
 #### My recent activities:
 - 2023 4th quarter: AI, drone simulation.
 - 2024 1st half: AI drones (quite successful). 
-- 2024 2nd half: SW dev basics and APIs (CI/CD, AWS, GIT, Python). The drone stuff was fun. But its a bit more interesting to have a paying job. :)
+- 2024 2nd half (NOW): Focusing on 
+  - SW dev basics (CI/CD, AWS, GIT, Python) and 
+  - APIs (the focus of my contracts for the past several years has been API documentation). 
+
+#### Contents of this epic:
+- (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)
+- (63) [APIs](Part-63-APIs). Tools, tech, and docs. Demo core functionality.
 
 ### Concepts
 
