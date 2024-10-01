@@ -2,7 +2,7 @@
 
 Building AI drones was a rewarding experience. Now I need a real income. :) Time to switch gears.
 
-### My recent activities:
+### My recent activities
 - 2023 4th quarter: AI, drone simulation.
 - 2024 1st half: AI drones. I successfully built and flew an AI drone without assistance. Along the way I mastered quite a bit of AI/drone tech. 
 - 2024 2nd half (NOW): Focusing on this epic which covers  
