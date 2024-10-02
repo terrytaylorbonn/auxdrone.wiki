@@ -40,17 +40,14 @@ This is also a good one. I'm very interested in AWS pipelines as the center.
 
 ### Todo
 
-#### add to #108 Felix
-- NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo
+- add to #108 Felix // NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo
 
 ![image](https://github.com/user-attachments/assets/d8a9cd25-0958-4ed6-a821-d0339dbcd320)
 
+- (check this out) AWS API Gateway, Lambda and DynamoDB | REST API easy explanation and implementation [Binod Suman Academy](https://www.youtube.com/@binodsuman) https://www.youtube.com/watch?v=Lg61ynrYCPw
 
-
-
-
-
-
+- Unit Testing in Python [NeuralNine](https://www.youtube.com/@NeuralNine) https://www.youtube.com/watch?v=UL0opWf3DeM <br>
+![image](https://github.com/user-attachments/assets/592033fe-03f3-4a37-9948-e73cae79b2a3)
 
 
 
