@@ -5,7 +5,7 @@ My goal is to
 - 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
 - 3 Create my own big picture coverage of major concepts
 
-**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~5 total).** 
+**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~5 total).** Part 63 covers Python.
 
 <br>
 
