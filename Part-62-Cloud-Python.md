@@ -1,6 +1,9 @@
 24.1002 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-My goal is to do hands-on tutorials, document, then create my own content (organized by my understanding of concepts). 
+My goal is to 
+- 1 Do hands-on tutorials and document
+- 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
+- 2 Create my own big picture coverage of major concepts
 
 **Search for "(OK)" to find docx's with details of my working demos (currently ~7 total).** 
 
