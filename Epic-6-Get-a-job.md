@@ -9,6 +9,12 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
   - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python) and 
   - (63) [APIs](Part-63-APIs) (tools, tech, workflows and docs). The focus of my contracts for the past several years has been API documentation. 
 
+<br>
+<br>
+<br>
+
+----
+
 ### CI/CD concepts (my focus)
 
 #### Github-centric
