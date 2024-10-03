@@ -73,6 +73,17 @@ TODO2
 
 ------------
 
+FELIX HOST WEBSITES
+
+- Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+
+
+
+
+
+
+------------
+
 TODO3
 
 - (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
