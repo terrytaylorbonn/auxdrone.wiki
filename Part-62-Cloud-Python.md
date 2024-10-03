@@ -49,6 +49,7 @@ TOC
 
 TODO1
 
+- (22.05) Serverless Swagger UI for API Gateway with AWS Cognito By Maciej Radzikowski [Soumil Shah](https://www.youtube.com/@SoumilShah) https://www.youtube.com/watch?v=H7U1lv354AU <br> ![image](https://github.com/user-attachments/assets/bbac7c93-77c8-47bc-896b-88e46884ae67)
 - (23.03) AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)
 - (redo #108 with this) NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo <br> ![image](https://github.com/user-attachments/assets/d141521c-c250-495d-9e59-8f7d66dd8bbd)
 - Add swagger to #109 (python) (not possible??)
@@ -58,6 +59,7 @@ TODO1
 ------------
 
 TODO2
+
 - *(23.07/GIT/316) AWS Elastic Beanstalk Tutorial - Mini Project [IAAS Academy](https://www.youtube.com/@awstraining) https://www.youtube.com/watch?v=sAyCmAryjU4 <br> ![image](https://github.com/user-attachments/assets/d19178cc-5c84-45fc-af92-2bbf4e5f9920)
 - (23.06/GIT/453) Hosting Your Resume on AWS EC2 with a CI/CD Setup Using GitHub Actions | AWS Project Demo [A Monk in Cloud](https://www.youtube.com/@amonkincloud) https://www.youtube.com/watch?v=YBjrZZMXNe8 <br> ![image](https://github.com/user-attachments/assets/8c3e772d-f280-4052-98b7-3151592949c9)
 - *(21/02/GIT/994) CI/CD from GitHub to AWS Lambda (i.e., automatically update lambda function code) with CodeBuild [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AmHZxULclLQ <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
