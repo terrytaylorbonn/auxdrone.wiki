@@ -53,7 +53,6 @@ TODO1
 - (redo #108 with this) NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo <br> ![image](https://github.com/user-attachments/assets/d141521c-c250-495d-9e59-8f7d66dd8bbd)
 - Add swagger to #109 (python) (not possible??)
 - Add swagger to #108 (expressjs) https://medium.com/@techshubhu/simplifying-api-development-with-swagger-integration-in-node-js-and-express-js-ad830747a2e8
-- (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
 
 ------------
 
@@ -69,6 +68,7 @@ TODO2
 
 TODO3
 
+- (23.05/MUSIC/1000) Auto Deploy Nodejs Rest API on AWS EC2 | CI/CD pipeline using GitHub Actions [Web Wizard](https://www.youtube.com/@webwizard8) https://www.youtube.com/watch?v=cgWXQqL-ZU8 <br> ![image](https://github.com/user-attachments/assets/94258363-776e-42b5-b605-2d8e7afb3b48)
 - *(23.07/GIT/316) AWS Elastic Beanstalk Tutorial - Mini Project [IAAS Academy](https://www.youtube.com/@awstraining) https://www.youtube.com/watch?v=sAyCmAryjU4 <br> ![image](https://github.com/user-attachments/assets/d19178cc-5c84-45fc-af92-2bbf4e5f9920)
 - (23.06/GIT/453) Hosting Your Resume on AWS EC2 with a CI/CD Setup Using GitHub Actions | AWS Project Demo [A Monk in Cloud](https://www.youtube.com/@amonkincloud) https://www.youtube.com/watch?v=YBjrZZMXNe8 <br> ![image](https://github.com/user-attachments/assets/8c3e772d-f280-4052-98b7-3151592949c9)
 - *(21/02/GIT/994) CI/CD from GitHub to AWS Lambda (i.e., automatically update lambda function code) with CodeBuild [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AmHZxULclLQ <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
