@@ -43,7 +43,7 @@ TOC
 
 ------------
 
-TODO0
+HALFWAY
 - **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** <br> **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 - **62.1_#105_aws_automate_services_TRAVIS_v03_24.0928.docx**
 - **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
