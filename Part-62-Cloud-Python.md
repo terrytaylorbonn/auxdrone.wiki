@@ -50,6 +50,7 @@ TOC
 TODO1
 
 - (22.05) Serverless Swagger UI for API Gateway with AWS Cognito By Maciej Radzikowski [Soumil Shah](https://www.youtube.com/@SoumilShah) https://www.youtube.com/watch?v=H7U1lv354AU <br> ![image](https://github.com/user-attachments/assets/bbac7c93-77c8-47bc-896b-88e46884ae67)
+  - (20.10) (TS, COMPLEX) https://betterdev.blog/serverless-swagger-ui-for-api-gateway/ <br> ![image](https://github.com/user-attachments/assets/c7200894-ce66-4557-a0e7-ffabf3371121)
 - (23.03) AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)
 - (redo #108 with this) NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo <br> ![image](https://github.com/user-attachments/assets/d141521c-c250-495d-9e59-8f7d66dd8bbd)
 - Add swagger to #109 (python) (not possible??)
