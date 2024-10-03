@@ -48,8 +48,8 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 ------------
 
 HALFWAY
-- **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** <br> **(24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
-- **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx** <br>  (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
+- **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** (24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
+- **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx**   (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
 
 ------------
 
