@@ -35,6 +35,7 @@ TOC
 <br><br>
 
 ## 62.1 CI/CD (AWS/GIT) 
+- **62.1_(OK)_#111_aws_gpt_17mins_FELIX_v01_24.1003.docx (WORKS)** <br> (*24.06*) Build a ChatGPT on AWS in 17 Minutes | Bedrock, Lambda, API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=aMAmD-1SFYQ <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - **62.1_(OK)_#109_aws_crud_serverless_api_FELIX_v01_24.1001.docx (EXCELLENT DEMO)** <br> [Python] Build a CRUD Serverless API with AWS Lambda, API Gateway and a DynamoDB from Scratch
  [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=9eHh946qTIk&list=PLVLP4csKTwDYuaPo83MABH-VQY9xp1Gc4&index=4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
