@@ -56,8 +56,8 @@ TODO1
 
 - (23.03) AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)
 - (redo #108 with this) NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo <br> ![image](https://github.com/user-attachments/assets/d141521c-c250-495d-9e59-8f7d66dd8bbd)
-- Add swagger to #109 (python) (not possible??)
 - Add swagger to #108 (expressjs) https://medium.com/@techshubhu/simplifying-api-development-with-swagger-integration-in-node-js-and-express-js-ad830747a2e8
+- Add swagger to #109 (python) (not possible??)
 
 ------------
 
