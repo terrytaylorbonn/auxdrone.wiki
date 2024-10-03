@@ -42,14 +42,13 @@ TOC
 - **62.1_(OK)_#108_aws_cicd_ecs_nodejs_FELIX_v02_24.1001.docx (GREAT VIDEO)** <br> *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - **62.1_(OK)_#105_aws_automate_services_TRAVIS_v03_24.0928** (23.01) Using Python to Automate AWS Services | Lambda and EC2
 https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/user-attachments/assets/3f7b7c67-b46b-425a-8d48-03f49d48df5d)
-- **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
 
 
 ------------
 
 HALFWAY
+- **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
 - **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** (24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
-- **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx**   (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
 
 ------------
 
@@ -88,6 +87,12 @@ TODO3
 - (21.06/1500/Xgit) Auto Deploy React & Node.js with Github Actions CI/CD [Telmo Sampaio](https://www.youtube.com/@Telmosampaio) https://www.youtube.com/watch?v=6-RtA6FlbgQ <br> ![image](https://github.com/user-attachments/assets/3c2c84d4-dc71-4c48-a19c-fe50266277f9)
 - (23.05/241/UDEMY) AWS CDK CI/CD with CodePipeline - full course [Concise Developer](https://www.youtube.com/@concisedeveloper) https://www.youtube.com/watch?v=Z3YNjMxuN9U <br> 
 ![image](https://github.com/user-attachments/assets/a993eeaf-95ae-4664-b659-faadd1f5b36e)
+
+---------
+
+JUNK
+
+- **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx**   (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
 
 
 
