@@ -63,6 +63,15 @@ TODO1
 
 ------------
 
+FELIX HOST WEBSITES
+
+- Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- CI/CD from GitHub to AWS S3 using CodeBuild (e.g. Angular/React.js App automatic Deployments) [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AMSdM2dj_eI&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+
+
+------------
+
+
 TODO2
 
 - (21.11/GIT/TS) Automatic Documentation - Generate Swagger UI from your Serverless Config [Complete Coding - Master AWS Serverless](https://www.youtube.com/@CompleteCoding) https://www.youtube.com/watch?v=vkTIM9MQ5Wc <br>  ![image](https://github.com/user-attachments/assets/7f8594ec-aad6-4cd1-a95f-2b5da0b29891)
@@ -73,16 +82,6 @@ TODO2
 
 ------------
 
-FELIX HOST WEBSITES
-
-- Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- CI/CD from GitHub to AWS S3 using CodeBuild (e.g. Angular/React.js App automatic Deployments) [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AMSdM2dj_eI&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-
-
-
-
-
-------------
 
 TODO3
 
