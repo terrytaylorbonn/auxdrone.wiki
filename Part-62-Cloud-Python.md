@@ -39,7 +39,7 @@ TOC
 - **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - **62.1_(OK)_#109_aws_crud_serverless_api_FELIX_v01_24.1001.docx (EXCELLENT DEMO)** <br> [Python] Build a CRUD Serverless API with AWS Lambda, API Gateway and a DynamoDB from Scratch
  [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=9eHh946qTIk&list=PLVLP4csKTwDYuaPo83MABH-VQY9xp1Gc4&index=4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- **62.1_(OK)_#108_aws_cicd_ecs_nodejs_FELIX_v02_24.1001.docx (GREAT VIDEO)** <br> *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- **62.1_(OK)_#108_aws_cicd_ecs_nodejs_FELIX_v02_24.1001.docx (GREAT VIDEO)**  *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - **62.1_(OK)_#105_aws_automate_services_TRAVIS_v03_24.0928** (23.01) Using Python to Automate AWS Services | Lambda and EC2
 https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/user-attachments/assets/3f7b7c67-b46b-425a-8d48-03f49d48df5d)
 
@@ -58,6 +58,8 @@ TODO1
 - (redo #108 with this) NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo <br> ![image](https://github.com/user-attachments/assets/d141521c-c250-495d-9e59-8f7d66dd8bbd)
 - Add swagger to #108 (expressjs) https://medium.com/@techshubhu/simplifying-api-development-with-swagger-integration-in-node-js-and-express-js-ad830747a2e8
 - Add swagger to #109 (python) (not possible??)
+- (#109 in JS?) Build a CRUD Serverless API with AWS Lambda, API Gateway and a DynamoDB from Scratch [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Ut5CkSz6NR0 <br> <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+
 
 ------------
 
