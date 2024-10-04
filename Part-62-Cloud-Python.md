@@ -48,13 +48,13 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 ------------
 
 HALFWAY
+- (22.10) **62.1_(ALMOST)_#113_aws_authorizers_cognito_v01_24.1004.docx** Tutorial: How to add security to a REST API using JWT Authorizers and Amazon Cognito | JWT Token [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=5kTO8Uso6hI <br>  ![image](https://github.com/user-attachments/assets/5040b10f-a401-4e18-9514-1c695d4eee37)
 - **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
 
 ------------
 
 TODO1
 
-- (22.10) Tutorial: How to add security to a REST API using JWT Authorizers and Amazon Cognito | JWT Token [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=5kTO8Uso6hI <br>  ![image](https://github.com/user-attachments/assets/5040b10f-a401-4e18-9514-1c695d4eee37)
 - (redo #108 with this) NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo <br> ![image](https://github.com/user-attachments/assets/d141521c-c250-495d-9e59-8f7d66dd8bbd)
 - Add swagger to #108 (expressjs) https://medium.com/@techshubhu/simplifying-api-development-with-swagger-integration-in-node-js-and-express-js-ad830747a2e8
 - Add swagger to #109 (python) (not possible??)
