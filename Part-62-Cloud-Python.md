@@ -49,7 +49,8 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 
 HALFWAY
 - (22.10) **62.1_(ALMOST)_#113_aws_authorizers_cognito_v01_24.1004.docx** Tutorial: How to add security to a REST API using JWT Authorizers and Amazon Cognito | JWT Token [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=5kTO8Uso6hI <br>  ![image](https://github.com/user-attachments/assets/5040b10f-a401-4e18-9514-1c695d4eee37)
-- **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials)
+- **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials) <br> ![image](https://github.com/user-attachments/assets/506c57b3-619f-4b58-89ae-c3b334facf0a)
+
 
 ------------
 
