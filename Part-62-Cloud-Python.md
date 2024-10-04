@@ -63,6 +63,13 @@ TODO1
 - (2ya/TS/8vids) Building a REST API [TomDoesTech](https://www.youtube.com/@TomDoesTech) [8 videos](https://www.youtube.com/playlist?list=PL0iFifR5umclpRsRgWQtOtcgUffblcZgx) <br> ![image](https://github.com/user-attachments/assets/df5e90a3-6109-49db-802f-efff445655fd)
 - (20.10) Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
 
+---
+
+- *** JACKSON YUAN https://www.youtube.com/@jacksonyuan7744 <br> ![image](https://github.com/user-attachments/assets/875f8ff5-f039-47bd-8c84-8ebee7979949)
+- (21.06/GIT) Build a CRUD REST API for DynamoDB w/ AWS Lambda & API Gateway using Node.js AWS-SDK V3 & Serverless https://www.youtube.com/watch?v=hOcbHz4T0Eg <br> ![image](https://github.com/user-attachments/assets/875f8ff5-f039-47bd-8c84-8ebee7979949)
+- (22.09/JS/GIT/SAM) Build a HTTP API using AWS Lambda and API Gateway [Jonathan Davies](https://www.youtube.com/@Jonathan.Davies) https://www.youtube.com/watch?v=7u1p5dieIh8 <br> ![image](https://github.com/user-attachments/assets/8c261c2c-ef1f-45bc-8044-72046f8d7b9e)
+- PYTHOHOLIC https://www.youtube.com/@Pythoholic <br> ![image](https://github.com/user-attachments/assets/65780dca-1f4a-420a-b85c-620ac0e6b040)
+
 
 ------------
 
