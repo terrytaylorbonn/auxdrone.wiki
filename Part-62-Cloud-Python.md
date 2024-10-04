@@ -69,7 +69,9 @@ TODO1
 - (21.06/GIT) Build a CRUD REST API for DynamoDB w/ AWS Lambda & API Gateway using Node.js AWS-SDK V3 & Serverless https://www.youtube.com/watch?v=hOcbHz4T0Eg <br> ![image](https://github.com/user-attachments/assets/875f8ff5-f039-47bd-8c84-8ebee7979949)
 - (22.09/JS/GIT/SAM) Build a HTTP API using AWS Lambda and API Gateway [Jonathan Davies](https://www.youtube.com/@Jonathan.Davies) https://www.youtube.com/watch?v=7u1p5dieIh8 <br> ![image](https://github.com/user-attachments/assets/8c261c2c-ef1f-45bc-8044-72046f8d7b9e)
 - PYTHOHOLIC https://www.youtube.com/@Pythoholic <br> ![image](https://github.com/user-attachments/assets/65780dca-1f4a-420a-b85c-620ac0e6b040)
-
+- (23.02/GIT/TS) How to Build REST APIs LIKE A PRO in 2023 (With Tests) [Tomasz Tarnowski](https://www.youtube.com/@tomasztarnowski4434) https://www.youtube.com/watch?v=Ky-5AVA5o4s <br> ![image](https://github.com/user-attachments/assets/4c47836a-89b7-4cb7-932f-c7fa544457b2)
+How to Build a Serverless REST API with Node.js, TypeScript, and AWS DynamoDB
+- (21.11/GIT/TS) How to Build a Serverless REST API with Node.js, TypeScript, and AWS DynamoDB [Tomasz Tarnowski](https://www.youtube.com/@tomasztarnowski4434) https://www.youtube.com/watch?v=yEJW4V7ddEQ <br> ![image](https://github.com/user-attachments/assets/4c47836a-89b7-4cb7-932f-c7fa544457b2)
 
 ------------
 
