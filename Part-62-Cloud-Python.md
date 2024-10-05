@@ -1,4 +1,4 @@
-24.1004 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1005 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 **Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~9 total).** 
 
@@ -8,7 +8,6 @@ My goal is to
 - 3 Create my own big picture coverage of major concepts
 
 
-<br>
 
 This part 62 covers 
 - 62.1 CI/CD (AWS/GIT) 
