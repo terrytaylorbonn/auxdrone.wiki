@@ -1,15 +1,16 @@
 24.1004 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
+**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~9 total).** 
+
 My goal is to 
 - 1 Do hands-on tutorials and document
 - 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
 - 3 Create my own big picture coverage of major concepts
 
-**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~9 total).** Part 63 covers Python.
 
 <br>
 
-TOC 
+This part 62 covers 
 - 62.1 CI/CD (AWS/GIT) 
   - 62.1b GCP
   - 62.1c Azure
@@ -19,6 +20,9 @@ TOC
   - 62.2c Azure
 - 62.3 GIT ONLY
 - 62.4 Python dev 
+
+Part 63 covers Python.
+
 
 <!-- - 62.1 [CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
 - 62.2 [AWS only (not CI/CD)](62.1-Cloud)
