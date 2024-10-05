@@ -7,7 +7,7 @@ My goal is to
 - 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
 - 3 Create my own big picture coverage of major concepts
 
-
+*But lately considering re-focusing on AWS Certified Developer - Associate (DVA-C01).*
 
 This part 62 covers 
 - 62.1 CI/CD (AWS/GIT) 
