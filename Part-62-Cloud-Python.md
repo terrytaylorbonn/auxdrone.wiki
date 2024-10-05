@@ -141,9 +141,9 @@ JUNK
 
 ## 62.2 AWS 
 
-- **62.2_(OK)_#202_aws_api_gw_cognito_pools_auth_MAJESTIC_v01_24.1005.docx** (23.03) Secure the AWS API Gateway with Cognito User Pools & Cognito Authorizer [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=LI31QxfAgho <br> ![image](https://github.com/user-attachments/assets/3ea2d354-ac44-49d6-a161-ad85be731282)
-- **62.2_(OVERVIEW)_#201_aws_services_dev_should_know_v01_24.1005** The Top AWS services every developer should know [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=182i2ecLBy0 <br> ![image](https://github.com/user-attachments/assets/3ea2d354-ac44-49d6-a161-ad85be731282)
-- (21.07/GIT) Continuous deployments from Github to S3 - Example with React [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=5MMSBgaERyc <br> ![image](https://github.com/user-attachments/assets/3ea2d354-ac44-49d6-a161-ad85be731282)
+- **62.2_(OK)_#202_aws_api_gw_cognito_pools_auth_MAJESTIC_v01_24.1005.docx** (23.03) Secure the AWS API Gateway with Cognito User Pools & Cognito Authorizer [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=LI31QxfAgho <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
+- **62.2_(OVERVIEW)_#201_aws_services_dev_should_know_v01_24.1005** The Top AWS services every developer should know [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=182i2ecLBy0 <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
+- (21.07/GIT) Continuous deployments from Github to S3 - Example with React [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=5MMSBgaERyc <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
 
 -----
 
