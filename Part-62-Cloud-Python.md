@@ -140,6 +140,12 @@ JUNK
 <br>
 
 ## 62.2 AWS 
+
+- The Top AWS services every developer should know [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=182i2ecLBy0 <br> ![image](https://github.com/user-attachments/assets/3ea2d354-ac44-49d6-a161-ad85be731282)
+
+
+-----
+
 - (23.09/58) Deploying NodeJS/Express to Elastic Beanstalk [Professor S](https://www.youtube.com/@ProfessorS) https://www.youtube.com/watch?v=FBYe6SSQ1Uc <br> ![image](https://github.com/user-attachments/assets/1af925a3-3ac2-4ddb-95f6-f52acd4f7385)
 - *(23.05_CODE/8mins/307) Deploy a Node.js application on AWS Elastic Beanstalk [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=dWfng4qJYMU <br> ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
 - *(23.05/CODE/82) Deploy a low cost static website on AWS S3 [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=2G9Bo1EYgYc <br>  ![image](https://github.com/user-attachments/assets/b8e72ab9-7c79-462e-8e22-e2f7255c8ac8)
