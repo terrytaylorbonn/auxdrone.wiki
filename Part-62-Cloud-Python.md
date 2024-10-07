@@ -1,6 +1,7 @@
 24.1007 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~10 total).**  24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days!.
+**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~10 total).**  
+- 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days!.
 
 My goal is to 
 - 1 Do hands-on tutorials and document
