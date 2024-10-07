@@ -72,7 +72,7 @@ TODO1
 - **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** (24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 - (21.11/TS/REPO) Automatically Generate Swagger Docs With ExpressJS & NodeJS [TomDoesTech](https://www.youtube.com/@TomDoesTech) https://www.youtube.com/watch?v=5aryMKiBEKY <br> ![image](https://github.com/user-attachments/assets/df5e90a3-6109-49db-802f-efff445655fd)
 - (2ya/TS/8vids) Building a REST API [TomDoesTech](https://www.youtube.com/@TomDoesTech) [8 videos](https://www.youtube.com/playlist?list=PL0iFifR5umclpRsRgWQtOtcgUffblcZgx) VIDEO1 GIT https://github.com/TomDoesTech/REST-API-Tutorial-Updated/blob/main/README.md <br> ![image](https://github.com/user-attachments/assets/df5e90a3-6109-49db-802f-efff445655fd)
-- (20.10) 62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
+- (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
 
 ---
 
