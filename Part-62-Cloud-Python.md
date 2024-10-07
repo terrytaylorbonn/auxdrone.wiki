@@ -72,7 +72,7 @@ TODO1
 - **62.1_(TODO)_#102_GithubActions_SHAW_v02_24.0928.docx** (24.05/490/GIT) How to Deploy ML Solutions with FastAPI, Docker, & AWS [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi) https://www.youtube.com/watch?v=pJ_nCklQ65w&list=PLz-ep5RbHosWmAt-AMK0MBgh3GeSvbCmL&index=8 <br> ![image](https://github.com/user-attachments/assets/22c8b0bb-8b5a-4556-8a15-75686516d809)
 - (21.11/TS/REPO) Automatically Generate Swagger Docs With ExpressJS & NodeJS [TomDoesTech](https://www.youtube.com/@TomDoesTech) https://www.youtube.com/watch?v=5aryMKiBEKY <br> ![image](https://github.com/user-attachments/assets/df5e90a3-6109-49db-802f-efff445655fd)
 - (2ya/TS/8vids) Building a REST API [TomDoesTech](https://www.youtube.com/@TomDoesTech) [8 videos](https://www.youtube.com/playlist?list=PL0iFifR5umclpRsRgWQtOtcgUffblcZgx) VIDEO1 GIT https://github.com/TomDoesTech/REST-API-Tutorial-Updated/blob/main/README.md <br> ![image](https://github.com/user-attachments/assets/df5e90a3-6109-49db-802f-efff445655fd)
-- (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
+
 
 ---
 
@@ -86,8 +86,9 @@ How to Build a Serverless REST API with Node.js, TypeScript, and AWS DynamoDB
 
 ------------
 
-FELIX HOST WEBSITES
+SWAGGER / FELIX HOST WEBSITES
 
+- (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
 - (OK) **(COMPLETED 7/9 videos, video 9 implemented SWAGGER, start to finish)** NodeJS Express API Project [JacobToftgaard](https://www.youtube.com/@JacobToftgaard) https://www.youtube.com/playlist?list=PLhzvYd8WG2OaLDeCmK1b87gowK7ZYxAgr <br>  ![image](https://github.com/user-attachments/assets/f2ca2b38-6cb4-43c5-9a1b-62a5fb77e7d4)
 - Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - CI/CD from GitHub to AWS S3 using CodeBuild (e.g. Angular/React.js App automatic Deployments) [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AMSdM2dj_eI&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
