@@ -3,6 +3,8 @@
 **Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~10 total).**  
 - 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days!.
 
+<br>
+
 My goal is to 
 - 1 Do hands-on tutorials and document
 - 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
