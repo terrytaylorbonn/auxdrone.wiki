@@ -46,12 +46,18 @@ Part 63 covers Python.
 - How to deploy a Node Express API to AWS EC2 instance [JonathanSanchez](https://www.youtube.com/@Jonathansanchezdev) https://www.youtube.com/watch?v=T-Pum2TraX4 <br> ![image](https://github.com/user-attachments/assets/53ba57a6-dcb5-48bc-ad38-08535f31c363)
 - (21.01/GIT) AWS SAM Tutorial (with a Lambda Example!) [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=MipjLaTp5nA <br>  ![image](https://github.com/user-attachments/assets/b04b7736-9b03-414c-89e5-786ba8ff1303)
 - (24.05/GIT/17m)AWS Certificate Manager Tutorial | Get Free SSL Certificate 2024 [NKT Studios](https://www.youtube.com/@NKTStudios) https://www.youtube.com/watch?v=dGciSbEfx3k <br> ![image](https://github.com/user-attachments/assets/ca17d8a0-0814-4f65-b847-a9af60fa3b2b)
+- (22.04/15m) AWS Load Balancer HTTPS Setup with Route 53 and Certificate Manager & HTTP Redirect to HTTPS [Cloud With Raj](https://www.youtube.com/@cloudwithraj) https://www.youtube.com/watch?v=JQP96EjRM98 <br> ![image](https://github.com/user-attachments/assets/9e36f080-4df9-47f2-be23-e2ef601218c7)
+
+
+
 
 
 
 -------
 
-(GIT/23.01/hack?) How to deploy Express Server on AWS Lambda [Code With Vini](https://www.youtube.com/@codewithvini1644) https://www.youtube.com/watch?v=xUFnPGVs7so <br> ![image](https://github.com/user-attachments/assets/60f6f8fd-4c7b-428f-9c37-c124dc8b2f15)
+- (22.06/26m/FAIL) (need to try again.. but chaotic directions) AWS Project: Architect and Build an End-to-End AWS Web Application from Scratch, Step by Step [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials) https://www.youtube.com/watch?v=7m_q1ldzw0U <br> ![image](https://github.com/user-attachments/assets/91ab0fbc-57a3-4c3a-9d4d-3358f332c73a)
+- (24.09/15m) S3 Static website hosting with Cloudfront, Route53 and ACM by AWS Avinash Reddy [AWS with Avinash Reddy](https://www.youtube.com/@avizway) https://www.youtube.com/watch?v=YEIuuVKIy8U <br> ![image](https://github.com/user-attachments/assets/af70df0a-4bef-4d17-8a52-8ba87e864c5f)
+- (GIT/23.01/hack?) How to deploy Express Server on AWS Lambda [Code With Vini](https://www.youtube.com/@codewithvini1644) https://www.youtube.com/watch?v=xUFnPGVs7so <br> ![image](https://github.com/user-attachments/assets/60f6f8fd-4c7b-428f-9c37-c124dc8b2f15)
 
 
 
