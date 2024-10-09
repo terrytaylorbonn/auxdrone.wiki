@@ -43,8 +43,15 @@ Part 63 covers Python.
 
 ## Incoming 24.1009 
 
-- How to deploy a Node Express API to AWS EC2 instance [JonathanSanchez](https://www.youtube.com/@Jonathansanchezdev) https://www.youtube.com/watch?v=T-Pum2TraX4 <br>
-![image](https://github.com/user-attachments/assets/53ba57a6-dcb5-48bc-ad38-08535f31c363)
+- How to deploy a Node Express API to AWS EC2 instance [JonathanSanchez](https://www.youtube.com/@Jonathansanchezdev) https://www.youtube.com/watch?v=T-Pum2TraX4 <br> ![image](https://github.com/user-attachments/assets/53ba57a6-dcb5-48bc-ad38-08535f31c363)
+- (21.01/GIT) AWS SAM Tutorial (with a Lambda Example!) [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=MipjLaTp5nA <br>  ![image](https://github.com/user-attachments/assets/b04b7736-9b03-414c-89e5-786ba8ff1303)
+- (24.05/GIT/17m)AWS Certificate Manager Tutorial | Get Free SSL Certificate 2024 [NKT Studios](https://www.youtube.com/@NKTStudios) https://www.youtube.com/watch?v=dGciSbEfx3k <br> ![image](https://github.com/user-attachments/assets/ca17d8a0-0814-4f65-b847-a9af60fa3b2b)
+
+
+
+-------
+
+(GIT/23.01/hack?) How to deploy Express Server on AWS Lambda [Code With Vini](https://www.youtube.com/@codewithvini1644) https://www.youtube.com/watch?v=xUFnPGVs7so <br> ![image](https://github.com/user-attachments/assets/60f6f8fd-4c7b-428f-9c37-c124dc8b2f15)
 
 
 
