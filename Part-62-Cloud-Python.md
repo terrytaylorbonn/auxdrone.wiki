@@ -38,6 +38,14 @@ Part 63 covers Python.
   - 62.4 Python dev.
 -->
 
+<br><br>
+
+
+## Incoming 24.1009 
+
+- How to deploy a Node Express API to AWS EC2 instance [JonathanSanchez](https://www.youtube.com/@Jonathansanchezdev) https://www.youtube.com/watch?v=T-Pum2TraX4 <br>
+![image](https://github.com/user-attachments/assets/53ba57a6-dcb5-48bc-ad38-08535f31c363)
+
 
 
 <br><br>
