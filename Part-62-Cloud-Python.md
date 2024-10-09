@@ -112,8 +112,8 @@ SWAGGER / FELIX HOST WEBSITES
 
 - (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
 - (OK) **(COMPLETED 7/9 videos, video 9 implemented SWAGGER, start to finish)** NodeJS Express API Project [JacobToftgaard](https://www.youtube.com/@JacobToftgaard) https://www.youtube.com/playlist?list=PLhzvYd8WG2OaLDeCmK1b87gowK7ZYxAgr <br>  ![image](https://github.com/user-attachments/assets/f2ca2b38-6cb4-43c5-9a1b-62a5fb77e7d4)
-- Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- CI/CD from GitHub to AWS S3 using CodeBuild (e.g. Angular/React.js App automatic Deployments) [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AMSdM2dj_eI&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=3 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- (21.01) **62.1_(FAIL)_#212_aws_s3_codebuild_angular_react_19m_FELIX_v01_24.1009.docx** CI/CD from GitHub to AWS S3 using CodeBuild (e.g. Angular/React.js App automatic Deployments) [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AMSdM2dj_eI&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=2 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 
 
 
