@@ -42,23 +42,24 @@ Part 63 covers Python.
 
 
 ## Incoming 24.1009 
-
+ 
+- (21.03/GIST/35m) React App on AWS S3 with Static Hosting + Cloudfront | Practical AWS Projects #1 [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=mls8tiiI3uc <br>  ![image](https://github.com/user-attachments/assets/4325813d-eafc-4e3e-9b49-e676032e31b3)
+- (22.10/15m) GOOD OVERVIEW Enable HTTPS and a custom domain on you S3 bucket using CloudFront [Endre Synnes](https://www.youtube.com/@EndreSynnes) https://www.youtube.com/watch?v=M0GfSXr75iU <br> ![image](https://github.com/user-attachments/assets/b4b141a3-68d7-4aad-b480-3d6d294524ce)
+- (22.07/25m/CLICKBAIT) (excellent overview, no demos) Amazon Cognito Beginner Guide [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=QEGo6ZoN-ao <br> ![image](https://github.com/user-attachments/assets/ca968f76-888c-4c41-be21-ce51e44d7e99)
 - How to deploy a Node Express API to AWS EC2 instance [JonathanSanchez](https://www.youtube.com/@Jonathansanchezdev) https://www.youtube.com/watch?v=T-Pum2TraX4 <br> ![image](https://github.com/user-attachments/assets/53ba57a6-dcb5-48bc-ad38-08535f31c363)
 - (21.01/GIT) AWS SAM Tutorial (with a Lambda Example!) [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=MipjLaTp5nA <br>  ![image](https://github.com/user-attachments/assets/b04b7736-9b03-414c-89e5-786ba8ff1303)
-- (24.05/GIT/17m)AWS Certificate Manager Tutorial | Get Free SSL Certificate 2024 [NKT Studios](https://www.youtube.com/@NKTStudios) https://www.youtube.com/watch?v=dGciSbEfx3k <br> ![image](https://github.com/user-attachments/assets/ca17d8a0-0814-4f65-b847-a9af60fa3b2b)
+- (24.05/GIT/17m) AWS Certificate Manager Tutorial | Get Free SSL Certificate 2024 [NKT Studios](https://www.youtube.com/@NKTStudios) https://www.youtube.com/watch?v=dGciSbEfx3k <br> ![image](https://github.com/user-attachments/assets/ca17d8a0-0814-4f65-b847-a9af60fa3b2b)
 - (22.04/15m) AWS Load Balancer HTTPS Setup with Route 53 and Certificate Manager & HTTP Redirect to HTTPS [Cloud With Raj](https://www.youtube.com/@cloudwithraj) https://www.youtube.com/watch?v=JQP96EjRM98 <br> ![image](https://github.com/user-attachments/assets/9e36f080-4df9-47f2-be23-e2ef601218c7)
-
-
-
-
-
+- (23.11/GIT/17m) Build a REST API (CRUD) with AWS Lambda, API Gateway & DynamoDB Using Python | Step-by-Step Guide [Tech with Hitch](https://www.youtube.com/@Hitchon) https://www.youtube.com/watch?v=7bgUF6YESxA <br>  ![image](https://github.com/user-attachments/assets/c1dc7819-63f0-4b36-9b7c-6f7fda084a1f)
+- (24.09/GIT/9m) How to Setup an AWS Lambda Function with API Gateway and Cognito [Learn DevOps with Serge](https://www.youtube.com/@LearnDevOpswithSerge) https://www.youtube.com/watch?v=kheoHllI8ec <br> ![image](https://github.com/user-attachments/assets/2526105f-da45-4cbd-8c4b-37d1a1e3bd52)
 
 -------
 
+- (23.03/30m) Secure API Gateway using Cognito Authorizer (NEW) [LoveToCode](https://www.youtube.com/@lovetocode4486) https://www.youtube.com/watch?v=9crTLAT_4uY   <br>  ![image](https://github.com/user-attachments/assets/8226ac86-edf0-471e-93fc-1a5a24761e9d)
+- (23/11/50m) AWS Portfolio Project: Build an End-to-End Web Application with 7 Services | Step-by-Step Tutorial [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials) https://www.youtube.com/watch?v=zuKu0VFiwas <br> ![image](https://github.com/user-attachments/assets/91ab0fbc-57a3-4c3a-9d4d-3358f332c73a)
 - (22.06/26m/FAIL) (need to try again.. but chaotic directions) AWS Project: Architect and Build an End-to-End AWS Web Application from Scratch, Step by Step [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials) https://www.youtube.com/watch?v=7m_q1ldzw0U <br> ![image](https://github.com/user-attachments/assets/91ab0fbc-57a3-4c3a-9d4d-3358f332c73a)
 - (24.09/15m) S3 Static website hosting with Cloudfront, Route53 and ACM by AWS Avinash Reddy [AWS with Avinash Reddy](https://www.youtube.com/@avizway) https://www.youtube.com/watch?v=YEIuuVKIy8U <br> ![image](https://github.com/user-attachments/assets/af70df0a-4bef-4d17-8a52-8ba87e864c5f)
 - (GIT/23.01/hack?) How to deploy Express Server on AWS Lambda [Code With Vini](https://www.youtube.com/@codewithvini1644) https://www.youtube.com/watch?v=xUFnPGVs7so <br> ![image](https://github.com/user-attachments/assets/60f6f8fd-4c7b-428f-9c37-c124dc8b2f15)
-
 
 
 <br><br>
