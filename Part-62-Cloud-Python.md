@@ -1,5 +1,8 @@
 24.1010 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
+- **THIS PAGE LISTS the demos i have done (or almost got done).** 
+- **For those still to do (my bucket list), see [TODO list](Part-62-Cloud-Python-TODO).**
+
 <br>
 
 **Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~12 total).** Search "(FAIL" for what I could not get working. Particular docs of interest:
