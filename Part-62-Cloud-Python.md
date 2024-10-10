@@ -70,16 +70,6 @@ JUNK
 
 
 
-<br>
-
-### 62.1b GCP 
-
-### 62.1c Azure 
-
-### 62.1d Atlassian 
-- **62.1d_(ms_test)_confluence_v02_24.0805_24.0903.docx**
-- **62.1d_confl-jira_v02_24.0805_24.0903.docx**
-
 
 
 <br>
