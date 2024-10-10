@@ -1,6 +1,6 @@
 24.1010 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-- **THIS PAGE LISTS the demos i have done (or almost got done).** 
+- **THIS PAGE LISTS the demos i have done (or almost got done). ~13 total** 
 - **For those still to do (a very big bucket list, stuff i found in internet), see [TODO list](Part-62-Cloud-Python-TODO).**
 
 <br>
