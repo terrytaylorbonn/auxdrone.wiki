@@ -9,29 +9,6 @@ Particular docs of interest:
 - 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...
 - 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days! .
 
-<br>
-
-My goal is to 
-- 1 Do hands-on tutorials and document
-- 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
-- 3 Create my own big picture coverage of major concepts
-
-*But lately considering re-focusing on AWS Certified Developer - Associate (DVA-C01).*
-
-This part 62 covers 
-- 62.1 CI/CD (AWS/GIT) 
-  - 62.1b GCP
-  - 62.1c Azure
-  - 62.1d Atlassian (also non-automation stuff / KISS)
-- 62.2 AWS only (not CI/CD)
-  - 62.2b GCP
-  - 62.2c Azure
-- 62.3 GIT ONLY
-- 62.4 Python dev 
-
-Part 63 covers Python.
-
-
 <br><br>
 
 ## 62.1 CI/CD (AWS/GIT) 
@@ -82,3 +59,34 @@ JUNK
 
 - **62.2_(OK)_#202_aws_api_gw_cognito_pools_auth_MAJESTIC_v01_24.1005.docx** (23.03) Secure the AWS API Gateway with Cognito User Pools & Cognito Authorizer [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=LI31QxfAgho <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
 - **62.2_(OVERVIEW)_#201_aws_services_dev_should_know_v01_24.1005** The Top AWS services every developer should know [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=182i2ecLBy0 <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
+
+
+<br>
+<br>
+<br>
+<br>
+
+--------------------------------------------
+
+My goal is to 
+- 1 Do hands-on tutorials and document
+- 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
+- 3 Create my own big picture coverage of major concepts
+
+*But lately considering re-focusing on AWS Certified Developer - Associate (DVA-C01).*
+
+This part 62 covers 
+- 62.1 CI/CD (AWS/GIT) 
+  - 62.1b GCP
+  - 62.1c Azure
+  - 62.1d Atlassian (also non-automation stuff / KISS)
+- 62.2 AWS only (not CI/CD)
+  - 62.2b GCP
+  - 62.2c Azure
+- 62.3 GIT ONLY
+- 62.4 Python dev 
+
+Part 63 covers Python.
+
+
+
