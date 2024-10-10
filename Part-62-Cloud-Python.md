@@ -1,6 +1,9 @@
 24.1010 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-**GIVE ME HANDS ON NOW!! :)**
+![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
+
+
+## GIVE ME HANDS ON DEMOS NOW!! (not AWS babble) :) 
 
 - **THIS PAGE LISTS the demos i have done (or almost got done). ~13 total** 
 - **For those still to do (a very big bucket list, stuff i found in internet), see [TODO list](Part-62-Cloud-Python-TODO).**
