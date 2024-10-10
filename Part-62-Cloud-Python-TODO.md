@@ -1,9 +1,10 @@
 24.1010 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
+- (23.08) How I Would Learn AWS Today (after 10 years of cloud experience) [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=LTH9m4HkeYY&t=1170s <br> ![image](https://github.com/user-attachments/assets/8ad0f282-96c3-4dbf-bb40-ba058e3a7576)
+- (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 
 
 ## Incoming 24.1010
-
 
 - (22.01) AWS Tutorial - Website hosting with S3, Route 53 & Cloudfront using Namecheap domain [Christopher Phillips](https://www.youtube.com/@ChristopherPhillipsDev) https://www.youtube.com/watch?v=Bmuoqo_JY4g&t=172s <br> ![image](https://github.com/user-attachments/assets/9d4f598d-20b5-462e-9118-9bc41c7d152d)
 - (22.10/SLOW) Enable HTTPS and a custom domain on you S3 bucket using CloudFront [Endre Synnes](https://www.youtube.com/@EndreSynnes) https://www.youtube.com/watch?v=M0GfSXr75iU <br> ![image](https://github.com/user-attachments/assets/dc556074-c806-4c7e-a1e7-72d9fca3ca5c)
