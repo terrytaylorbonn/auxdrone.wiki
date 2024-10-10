@@ -8,7 +8,6 @@
 - **THIS PAGE LISTS the demos i have done (or almost got done). ~13 total** 
 - **For those still to do (a very big bucket list, stuff i found in internet), see [TODO list](Part-62-Cloud-Python-TODO).**
 
-<br>
 
 Particular docs of interest:
 - 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...
