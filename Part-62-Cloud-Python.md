@@ -9,7 +9,7 @@ Particular docs of interest:
 - 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...
 - 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days! .
 
-<br><br>
+<br>
 
 ## 62.1 CI/CD (AWS/GIT) 
 - (23.03) **62.1_(OK)_#112_aws_api_gw_rest_LtoL_v01_24.1003.docx** AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec // OVERVIEW PLAYLIST AWS  https://www.youtube.com/watch?v=QjB5h--LuG8&list=PLLuj64lk0VU7v9TTWPLQ2EePdOQCJSL_D <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)  
