@@ -1,39 +1,6 @@
 24.1010 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 
-My goal is to 
-- 1 Do hands-on tutorials and document
-- 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
-- 3 Create my own big picture coverage of major concepts
-
-*But lately considering re-focusing on AWS Certified Developer - Associate (DVA-C01).*
-
-This part 62 covers 
-- 62.1 CI/CD (AWS/GIT) 
-  - 62.1b GCP
-  - 62.1c Azure
-  - 62.1d Atlassian (also non-automation stuff / KISS)
-- 62.2 AWS only (not CI/CD)
-  - 62.2b GCP
-  - 62.2c Azure
-- 62.3 GIT ONLY
-- 62.4 Python dev 
-
-Part 63 covers Python.
-
-
-<!-- - 62.1 [CI/CD (AWS/GIT)](62.3-Other-Git-Conf-Jira-etc) 
-- 62.2 [AWS only (not CI/CD)](62.1-Cloud)
-- 62.4 [Python dev](62.2-Python)  
-
-  - 62.1 CI/CD (AWS/GIT). Also a bit of 62.1b GCP, 62.1c Azure, 62.1d Atlassian.
-  - 62.2 AWS only (not CI/CD). Also a bit of 62.2b GCP and 62.2c Azure
-  - 62.3 GIT only (not CI/CD).
-  - 62.4 Python dev.
--->
-
-<br><br>
-
 
 ## Incoming 24.1009 
  
