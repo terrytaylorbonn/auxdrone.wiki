@@ -2,9 +2,9 @@
 
 <br>
 
-**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~12 total).** Search "(FAIL" for what I could not get working.  
-- 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days! .
-- 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...
+**Search on this page for "(OK" to find docx's with details of my working (or mostly working) demos (currently ~12 total).** Search "(FAIL" for what I could not get working. Particular docs of interest:
+- 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...- 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days! .
+
 
 <br>
 
