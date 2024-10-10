@@ -11,10 +11,8 @@
 - Tutorial:How to host a static web site on AWS with a custom domain|S3,Route 53,CloudFront,Cert Mgr [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=yBICWgQ1RxA <br>  ![image](https://github.com/user-attachments/assets/317f7fed-0313-4f43-975d-d9de7e5eb8a2)
 - How To Host A Website On Amazon Web Services (AWS) - S3, Route 53, CloudFront, & Certificate Manager [Websplaining](https://www.youtube.com/@Websplaining) https://www.youtube.com/watch?v=lCnymxddies <br> ![image](https://github.com/user-attachments/assets/904287cf-3919-43b7-accc-fb7b6aa56644)
 - (21.08) Static website hosting on Amazon S3 (with CloudFront) without enabling public access. [James Schneider](https://www.youtube.com/@jamesschneider8677) https://www.youtube.com/watch?v=qsJSv7J4s7k&t=498s <br>  ![image](https://github.com/user-attachments/assets/c78c3492-be59-4192-9dec-a24c4de5b933)
-
- 
-
-
+- (22.08) Amazon Route 53 Basics Tutorial | Domain Registration, A Records, CNAME Records, Aliases, Subdomains [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials) https://www.youtube.com/watch?v=JRZiQFVWpi8 <br>  https://www.youtube.com/watch?v=JRZiQFVWpi8
+- (22.02) AWS Route53 - Domain and SSL Certificate using Hosted Zones and ACM [Endre Synnes](https://www.youtube.com/@EndreSynnes) https://www.youtube.com/watch?v=ookzXuMr8eY <br>  https://www.youtube.com/watch?v=ookzXuMr8eY
 
 
 
