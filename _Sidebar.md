@@ -128,6 +128,7 @@
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
 **(62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python)**
+  - [TODO](Part-62-Cloud-Python-TODO)**
   - 62.1 CI/CD (AWS/GIT)
     - 62.1b GCP
     - 62.1c Azure
