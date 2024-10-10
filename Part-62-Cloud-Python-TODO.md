@@ -5,6 +5,17 @@
 ## Incoming 24.1010
 
 
+- (22.01) AWS Tutorial - Website hosting with S3, Route 53 & Cloudfront using Namecheap domain [Christopher Phillips](https://www.youtube.com/@ChristopherPhillipsDev) https://www.youtube.com/watch?v=Bmuoqo_JY4g&t=172s <br> ![image](https://github.com/user-attachments/assets/9d4f598d-20b5-462e-9118-9bc41c7d152d)
+- (22.10/SLOW) Enable HTTPS and a custom domain on you S3 bucket using CloudFront [Endre Synnes](https://www.youtube.com/@EndreSynnes) https://www.youtube.com/watch?v=M0GfSXr75iU <br> ![image](https://github.com/user-attachments/assets/dc556074-c806-4c7e-a1e7-72d9fca3ca5c)
+- (23.07) Amazon S3 - Static Website Hosting with Custom Domain and TLS [Bryan Krausen](https://www.youtube.com/@btkrausen) https://www.youtube.com/watch?v=X9cdkqBgLbs <br> ![image](https://github.com/user-attachments/assets/fb0b721c-850d-446d-89bb-55c8fe687972)
+- Tutorial:How to host a static web site on AWS with a custom domain|S3,Route 53,CloudFront,Cert Mgr [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=yBICWgQ1RxA <br>  ![image](https://github.com/user-attachments/assets/317f7fed-0313-4f43-975d-d9de7e5eb8a2)
+- How To Host A Website On Amazon Web Services (AWS) - S3, Route 53, CloudFront, & Certificate Manager [Websplaining](https://www.youtube.com/@Websplaining) https://www.youtube.com/watch?v=lCnymxddies <br> ![image](https://github.com/user-attachments/assets/904287cf-3919-43b7-accc-fb7b6aa56644)
+- (21.08) Static website hosting on Amazon S3 (with CloudFront) without enabling public access. [James Schneider](https://www.youtube.com/@jamesschneider8677) https://www.youtube.com/watch?v=qsJSv7J4s7k&t=498s <br>  ![image](https://github.com/user-attachments/assets/c78c3492-be59-4192-9dec-a24c4de5b933)
+
+ 
+
+
+
 
 
  
