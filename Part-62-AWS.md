@@ -7,7 +7,7 @@ This part focuses on 3 things:
   - all test topics
   - for each topic, reference which docx (for example #213) has info for that topic.
   - i do it this way because 
-    - need handson videos, but these videos often have examples for multiple subjects
+    - need hands-on videos, but these videos often have examples for multiple subjects
     - need to make sure i get hands for all the cert topics. 
 - [62.2 AWS OK](Part-62-Cloud-Python). AWS youtube demos I have done.
   - have "(OK" in the docx filename. 
