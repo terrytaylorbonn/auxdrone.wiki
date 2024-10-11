@@ -2,14 +2,12 @@
 
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
-My goal is to 
-- 1 Do AWS hands-on tutorials, document details, organize conceptually.
-- 2 Get the AWS Certified Developer - Associate (DVA-C02) cert.
+Goal of this part: Get the AWS Certified Developer - Associate (DVA-C02) cert.
 
-Content 
-- This page: demos i have done (or almost got done). detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213). ~14 total
-- [TODO list](Part-62-Cloud-Python-TODO) is big list of possible future demos to document.
-
+This page has the 
+- demos i have done (or almost got done). 
+- detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
+- ~14 total
 
 docs of interest:
 - 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...
