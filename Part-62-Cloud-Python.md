@@ -7,8 +7,8 @@ My goal is to
 - 2 Get the AWS Certified Developer - Associate (DVA-C01) cert.
 
 Content 
-- THIS PAGE LISTS the demos i have done (or almost got done). detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213). ~14 total
-- For those still to do (a very big bucket list, stuff i found in internet), see [TODO list](Part-62-Cloud-Python-TODO).
+- This page: demos i have done (or almost got done). detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213). ~14 total
+- [TODO list](Part-62-Cloud-Python-TODO) is big list of possible future demos to document.
 
 
 Particular docs of interest:
