@@ -6,7 +6,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 - 2024 4th quarter (NOW): Focusing on this epic which covers  
   - (62)  [AWS](Part-62-AWS). Preparing for DVA-C02 (I need a lot of prep).
-  - (61) [Python)](Part-62b-Python). Take a mid-level uni course Oct-Dec 2024.
+  - (61) [Python](Part-62b-Python). Take a mid-level uni course Oct-Dec 2024.
   - (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. 
 
 ### Recent past activities
