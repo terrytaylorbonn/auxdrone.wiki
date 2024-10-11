@@ -1,7 +1,14 @@
-24.1010 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1011 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 - (23.08) How I Would Learn AWS Today (after 10 years of cloud experience) [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=LTH9m4HkeYY&t=1170s <br> ![image](https://github.com/user-attachments/assets/8ad0f282-96c3-4dbf-bb40-ba058e3a7576)
 - (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
+
+
+## Incoming 24.1011
+
+- (20.03)Sessions with SAM [by Serverless Land](https://www.youtube.com/@ServerlessLand) Playlist 26 videos https://www.youtube.com/playlist?list=PLJo-rJlep0ED198FJnTzhIB5Aut_1vDAd <br>  ![image](https://github.com/user-attachments/assets/6c630d2c-bd7f-48fb-977b-6276571cd1f1)
+
+
 
 
 ## Incoming 24.1010
