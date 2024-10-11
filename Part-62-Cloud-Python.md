@@ -3,10 +3,8 @@
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
 My goal is to 
-- 1 Do hands-on tutorials and document
-- 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
-- 3 Create my own big picture coverage of major concepts
-- 4 Then take AWS Certified Developer - Associate (DVA-C01) cert.
+- 1 Do hands-on tutorials, document details, organize conceptually.
+- 2 Get the AWS Certified Developer - Associate (DVA-C01) cert.
 
 Content 
 - **THIS PAGE LISTS the demos i have done (or almost got done). detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213). ~14 total** 
