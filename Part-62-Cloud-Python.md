@@ -45,6 +45,10 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 - **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx**   (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
 
 
+## 8 networking, websites
+
+- (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+
 
 
 <br>
@@ -74,62 +78,14 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 
 <br>
 
-## 8 networking, websites
 
-- (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-
-
-<!--
-
--------------------------------------
--------------------------------------
--------------------------------------
-
-
+<!-- =========================================================================================
 <br>
 
 ## 62.1 CI/CD (AWS/GIT) 
-
-
-
-
-------------
-
-HALFWAY
-
-
-
-
-
-------------
-
 SWAGGER / FELIX HOST WEBSITES
-
-
-
-
----------
-
 JUNK
-
-
-
-
-
-<br>
-<br>
-
 ## 62.2 AWS 
-
-
-
-
-<br>
-<br>
-<br>
-<br>
-
---------------------------------------------
 
 My goal is to 
 - 1 Do hands-on tutorials and document
