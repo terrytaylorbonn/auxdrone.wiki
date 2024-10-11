@@ -11,26 +11,87 @@ Particular docs of interest:
 - 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...
 - 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days! .
 
+
+<br>
+
+## 1 Certifications (not demos) 
+
+- **62.2_(OVERVIEW)_#201_aws_services_dev_should_know_v01_24.1005** The Top AWS services every developer should know [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=182i2ecLBy0 <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
+
+<br>
+
+## 2 billing 
+
+<br>
+
+## 3 cognito, security, IAM
+
+- (22.10) **62.1_(ALMOST)_#113_aws_authorizers_cognito_v01_24.1004.docx** Tutorial: How to add security to a REST API using JWT Authorizers and Amazon Cognito | JWT Token [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=5kTO8Uso6hI <br>  ![image](https://github.com/user-attachments/assets/5040b10f-a401-4e18-9514-1c695d4eee37)
+- **62.2_(OK)_#202_aws_api_gw_cognito_pools_auth_MAJESTIC_v01_24.1005.docx** (23.03) Secure the AWS API Gateway with Cognito User Pools & Cognito Authorizer [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=LI31QxfAgho <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
+
+<br>
+
+## 4 CICD, actions, codebuild 
+
+- **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials) <br> ![image](https://github.com/user-attachments/assets/1e6416db-6086-4384-961c-59c08d670945)
+- **62.1_(OK)_#108_aws_cicd_ecs_nodejs_FELIX_v02_24.1001.docx (GREAT VIDEO)**  *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- **62.1_(OK)_#105_aws_automate_services_TRAVIS_v03_24.0928** (23.01) Using Python to Automate AWS Services | Lambda and EC2
+https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/user-attachments/assets/3f7b7c67-b46b-425a-8d48-03f49d48df5d)
+- (21.01) **62.1_(FAIL)_#212_aws_s3_codebuild_angular_react_19m_FELIX_v01_24.1009.docx** CI/CD from GitHub to AWS S3 using CodeBuild (e.g. Angular/React.js App automatic Deployments) [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AMSdM2dj_eI&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=2 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx**   (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
+
+
+
+
+<br>
+
+## 5 API, swagger
+
+- (23.03) **62.1_(OK)_#112_aws_api_gw_rest_LtoL_v01_24.1003.docx** AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec // OVERVIEW PLAYLIST AWS  https://www.youtube.com/watch?v=QjB5h--LuG8&list=PLLuj64lk0VU7v9TTWPLQ2EePdOQCJSL_D <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)  
+- **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- **62.1_(OK)_#109_aws_crud_serverless_api_FELIX_v01_24.1001.docx (EXCELLENT DEMO)** <br> [Python] Build a CRUD Serverless API with AWS Lambda, API Gateway and a DynamoDB from Scratch [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=9eHh946qTIk&list=PLVLP4csKTwDYuaPo83MABH-VQY9xp1Gc4&index=4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
+- (OK) **(COMPLETED 7/9 videos, video 9 implemented SWAGGER, start to finish)** NodeJS Express API Project [JacobToftgaard](https://www.youtube.com/@JacobToftgaard) https://www.youtube.com/playlist?list=PLhzvYd8WG2OaLDeCmK1b87gowK7ZYxAgr <br>  ![image](https://github.com/user-attachments/assets/f2ca2b38-6cb4-43c5-9a1b-62a5fb77e7d4)
+
+
+<br>
+
+## 6 SAM
+
+- (21.06) **62.1_(OK)_#214_aws_sam_hello_world_7m_DCT_v02_24.1011.docx** Create Simple Hello-World with AWS Serverless Application Model (SAM) [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=5HvEeAtmiHI <br> ![image](https://github.com/user-attachments/assets/f5cd228a-6011-4f5b-a9f0-b46b4411e03b)
+
+
+<br>
+
+## 7 AI 
+
+- **62.1_(OK)_#111_aws_gpt_17mins_FELIX_v01_24.1003.docx (WORKS)** <br> (*24.06*) Build a ChatGPT on AWS in 17 Minutes | Bedrock, Lambda, API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=aMAmD-1SFYQ <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+
+
+<br>
+
+## 8 networking, websites
+
+- (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+
+
+
+-------------------------------------
+-------------------------------------
+-------------------------------------
+
+
 <br>
 
 ## 62.1 CI/CD (AWS/GIT) 
 
-- (21.06) **62.1_(OK)_#214_aws_sam_hello_world_7m_DCT_v02_24.1011.docx** Create Simple Hello-World with AWS Serverless Application Model (SAM) [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=5HvEeAtmiHI <br> ![image](https://github.com/user-attachments/assets/f5cd228a-6011-4f5b-a9f0-b46b4411e03b)
-- (23.03) **62.1_(OK)_#112_aws_api_gw_rest_LtoL_v01_24.1003.docx** AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec // OVERVIEW PLAYLIST AWS  https://www.youtube.com/watch?v=QjB5h--LuG8&list=PLLuj64lk0VU7v9TTWPLQ2EePdOQCJSL_D <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)  
-- **62.1_(OK)_#111_aws_gpt_17mins_FELIX_v01_24.1003.docx (WORKS)** <br> (*24.06*) Build a ChatGPT on AWS in 17 Minutes | Bedrock, Lambda, API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=aMAmD-1SFYQ <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- **62.1_(OK)_#109_aws_crud_serverless_api_FELIX_v01_24.1001.docx (EXCELLENT DEMO)** <br> [Python] Build a CRUD Serverless API with AWS Lambda, API Gateway and a DynamoDB from Scratch
- [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=9eHh946qTIk&list=PLVLP4csKTwDYuaPo83MABH-VQY9xp1Gc4&index=4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- **62.1_(OK)_#108_aws_cicd_ecs_nodejs_FELIX_v02_24.1001.docx (GREAT VIDEO)**  *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- **62.1_(OK)_#105_aws_automate_services_TRAVIS_v03_24.0928** (23.01) Using Python to Automate AWS Services | Lambda and EC2
-https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/user-attachments/assets/3f7b7c67-b46b-425a-8d48-03f49d48df5d)
+
 
 
 ------------
 
 HALFWAY
-- (22.10) **62.1_(ALMOST)_#113_aws_authorizers_cognito_v01_24.1004.docx** Tutorial: How to add security to a REST API using JWT Authorizers and Amazon Cognito | JWT Token [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=5kTO8Uso6hI <br>  ![image](https://github.com/user-attachments/assets/5040b10f-a401-4e18-9514-1c695d4eee37)
-- **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials) <br> ![image](https://github.com/user-attachments/assets/1e6416db-6086-4384-961c-59c08d670945)
+
 
 
 
@@ -39,18 +100,12 @@ HALFWAY
 
 SWAGGER / FELIX HOST WEBSITES
 
-- (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
-- (OK) **(COMPLETED 7/9 videos, video 9 implemented SWAGGER, start to finish)** NodeJS Express API Project [JacobToftgaard](https://www.youtube.com/@JacobToftgaard) https://www.youtube.com/playlist?list=PLhzvYd8WG2OaLDeCmK1b87gowK7ZYxAgr <br>  ![image](https://github.com/user-attachments/assets/f2ca2b38-6cb4-43c5-9a1b-62a5fb77e7d4)
-- (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- (21.01) **62.1_(FAIL)_#212_aws_s3_codebuild_angular_react_19m_FELIX_v01_24.1009.docx** CI/CD from GitHub to AWS S3 using CodeBuild (e.g. Angular/React.js App automatic Deployments) [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=AMSdM2dj_eI&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=2 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 
 
 
 ---------
 
 JUNK
-
-- **62.1_(OK-JUNK)_#106_GithubActions_PATRICK_v01_24.0929.docx**   (22.07/CODE/FAIL) Schedule Python Scripts with GitHub Actions FOR FREE | Python Automation [Patrick Loeber](https://www.youtube.com/@patloeber) https://www.youtube.com/watch?v=PaGp7Vi5gfM <br>  ![image](https://github.com/user-attachments/assets/0b31e742-0ef9-4289-9776-3845dd0e95ea)
 
 
 
@@ -61,8 +116,7 @@ JUNK
 
 ## 62.2 AWS 
 
-- **62.2_(OK)_#202_aws_api_gw_cognito_pools_auth_MAJESTIC_v01_24.1005.docx** (23.03) Secure the AWS API Gateway with Cognito User Pools & Cognito Authorizer [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=LI31QxfAgho <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
-- **62.2_(OVERVIEW)_#201_aws_services_dev_should_know_v01_24.1005** The Top AWS services every developer should know [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=182i2ecLBy0 <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
+
 
 
 <br>
