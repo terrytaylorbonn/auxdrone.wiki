@@ -26,6 +26,15 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 <br><br>
 <br><br>
 <br>
+<br><br><br>
+<br><br>
+<br>
+<br><br><br>
+<br><br>
+<br>
+<br><br><br>
+<br><br>
+<br>
 <br>
 
 ----
