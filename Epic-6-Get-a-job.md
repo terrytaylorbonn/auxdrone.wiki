@@ -1,22 +1,17 @@
-24.1002
+24.1011
 
 Building AI drones was a rewarding experience. Now I need a job. :) Time to switch gears.
 
-### My recent activities
+### Current activities
+
+- 2024 4th quarter (NOW): Focusing on this epic which covers  
+  - (62)  [AWS](Part-62-Cloud-Python). Preparing for DVA-C02 (I need a lot of prep).
+  - (62b) [Python)](Part-62b-Python). Take a mid-level uni course Oct-Dec 2024.
+  - (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. 
+
+### Recent past activities
 - 2023 4th quarter: AI, drone simulation.
 - 2024 1st half: AI drones. I successfully built and flew an AI drone without assistance. Along the way I mastered quite a bit of AI/drone tech. 
-- 2024 2nd half (NOW): Focusing on this epic which covers  
-  - (62) [SW dev basics (CI/CD,AWS,GIT,Python)](Part-62-Cloud-Python) and 
-  - (63) [APIs](Part-63-APIs) (tools, tech, workflows and docs). The focus of my contracts for the past several years has been API documentation. 
-
-(62) [Cloud (AWS)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python)
-
-[62.1 DVA-C02](https://github.com/terrytaylorbonn/auxdrone/wiki/61.0-DVA-C02)
-[62.2 AWS OK](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python)
-[62.3 AWS TODO](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python-TODO)
-(62b) [Python)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62b-Python)
-
-(63) [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs)
 
 
 <br>
