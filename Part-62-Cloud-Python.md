@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
 
-- **THIS PAGE LISTS the demos i have done (or almost got done). docx's in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc #, such as #213). ~14 total** 
+- **THIS PAGE LISTS the demos i have done (or almost got done). detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213). ~14 total** 
 - **For those still to do (a very big bucket list, stuff i found in internet), see [TODO list](Part-62-Cloud-Python-TODO).**
 
 
