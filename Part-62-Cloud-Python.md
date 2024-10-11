@@ -16,12 +16,6 @@ docs of interest:
 - 24.1007 search "JacobToftgaard" for Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days! .
 
 
-<br>
-
-## 1 Certifications
-- **__DVA-C02_plan_v01_24.1011.docx MY OWN "STUDY PLAN"**
-- AWS Certified Developer Associate Exam Training [by Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) 29 videos https://www.youtube.com/playlist?list=PLzde74P_a04cpN1pEerB0szRAbn38JKWT <br> ![image](https://github.com/user-attachments/assets/f5cd228a-6011-4f5b-a9f0-b46b4411e03b)
-- **62.2_#201_aws_services_dev_should_know_v01_24.1005** The Top AWS services every developer should know [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=182i2ecLBy0 <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
 
 <br>
 
