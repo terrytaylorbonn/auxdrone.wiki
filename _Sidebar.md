@@ -127,7 +127,8 @@
 
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
-**(62) [Cloud (AWS)](Part-62-Cloud-Python)**
+
+**(62) [Cloud (AWS)](Part-62-AWS)**
   - [62.1 DVA-C02](61.0-DVA-C02)
   - [62.2 AWS OK](Part-62-Cloud-Python)
   - [62.3 AWS TODO](Part-62-Cloud-Python-TODO)
