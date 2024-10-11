@@ -2,7 +2,13 @@
 
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
+My goal is to 
+- 1 Do hands-on tutorials and document
+- 2 Create my own material, my own mini-projects (organized into a logical conceptual whole)
+- 3 Create my own big picture coverage of major concepts
+- 4 Then take AWS Certified Developer - Associate (DVA-C01) cert.
 
+Content 
 - **THIS PAGE LISTS the demos i have done (or almost got done). detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213). ~14 total** 
 - **For those still to do (a very big bucket list, stuff i found in internet), see [TODO list](Part-62-Cloud-Python-TODO).**
 
@@ -75,6 +81,7 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 - (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 
 
+<!--
 
 -------------------------------------
 -------------------------------------
@@ -145,6 +152,6 @@ This part 62 covers
 - 62.4 Python dev 
 
 Part 63 covers Python.
-
+-->
 
 
