@@ -4,12 +4,12 @@
 
 # AWS OK
 
-Goal of this part: Get the AWS Certified Developer - Associate (DVA-C02) cert.
+My goal in this part is to get hands-on demos (mainly youtube videos) for all items in the AWS Certified Developer - Associate (DVA-C02) cert test.
 
 This page has the 
 - demos i have done (or almost got done). 
 - detailed docx's of my steps/notes in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
-- ~14 total
+- currently ~14 total
 
 docs of interest:
 - 24.1010 62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx. This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs...
@@ -42,7 +42,7 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 
 ## 8 networking, websites
 
-- (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+- (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)  This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs.
 
 
 
