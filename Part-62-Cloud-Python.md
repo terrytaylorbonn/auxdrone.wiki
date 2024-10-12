@@ -2,9 +2,9 @@
 
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
-
 ![image](https://github.com/user-attachments/assets/6c109240-4f69-42ba-a497-c66e1138b3d1)
 
+https://www.youtube.com/watch?v=TTcyhhH2FWE
 
 # AWS OK (videos)
 
