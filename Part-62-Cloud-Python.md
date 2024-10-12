@@ -7,7 +7,7 @@
 My goal in this part is to 
 - get hands-on demos (mainly youtube videos) for all items in the AWS Certified Developer - Associate (DVA-C02) cert test.
 - the problem is that DVA-C02 has a lot of very granular topics. so organizing videos (that show a complete process) by DVA-C02 is not possible. 
-- so i organize the videos by ~6 topics then
+- so i organize the videos by ~6 topics (on this page) then
 - list in [__DVA-C02_plan_v01_24.1011.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (my DVA-C02 study plan) for each test task statement bullet (there are about ~135 bullets) the video ID #s (for example #213) "** 
 
 This page has the 
