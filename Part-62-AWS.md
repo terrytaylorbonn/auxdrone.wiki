@@ -3,7 +3,7 @@
 This part focuses on 3 things:
 
 
-- [62.1 DVA-C02](61.0-DVA-C02). The certification. There is a master .docx file that describes the following:
+- [62.1 DVA-C02](61.0-DVA-C02). The certification. __DVA-C02_plan_v01_24.1011.docx is the master study plan that describes the following:
   - all test topics
   - for each topic, reference which docx (for example #213) has info for that topic.
   - i do it this way because 
