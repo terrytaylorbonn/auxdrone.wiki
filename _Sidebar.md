@@ -129,9 +129,9 @@
 
 
 **(62) [Cloud (AWS)](Part-62-AWS)**
-  - [62.1 DVA-C02](61.0-DVA-C02)
-  - [62.2 AWS OK](Part-62-Cloud-Python)
-  - [62.3 AWS TODO](Part-62-Cloud-Python-TODO)
+  - [62.1 DVA-C02 (exam guide)](61.0-DVA-C02)
+  - [62.2 AWS OK (videos)](Part-62-Cloud-Python)
+  - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO)
 
 **(61) [Python](Part-62b-Python)**
  
