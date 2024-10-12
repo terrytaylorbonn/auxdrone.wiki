@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
-# DVA-C02
+# AWS OK
 
 Goal of this part: Get the AWS Certified Developer - Associate (DVA-C02) cert.
 
