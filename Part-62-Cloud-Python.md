@@ -36,6 +36,7 @@ My goal in this part is to
 
 ## 4 CICD, actions, codebuild 
 
+- **62.1_(OK)_#216_aws_alb_lambda_11m_KODEDGE_v01_24.1012** AWS Application load balancer & Lambda integration : Hands-On [kodEdge](https://www.youtube.com/@kodedge) https://www.youtube.com/watch?v=w0V28htHYmk&list=PLnRSa-mtH0nhQPULOVLPt4rdtzTxyjBPt <br>  ![image](https://github.com/user-attachments/assets/3146f0fe-8a87-4cd2-afe2-40eeadd62dad)
 - **62.1_(OK_WIP)_#107_GithubActions_git_qs_v01_24.0929.docx** (git tutorials) <br> ![image](https://github.com/user-attachments/assets/1e6416db-6086-4384-961c-59c08d670945)
 - **62.1_(OK)_#108_aws_cicd_ecs_nodejs_FELIX_v02_24.1001.docx (GREAT VIDEO)**  *(21.01/GIT/1500) CI/CD from Github to AWS EC2 Step by Step | Node.js Express Backend API as an Example [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=Buh3GjHPmjo <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - **62.1_(OK)_#105_aws_automate_services_TRAVIS_v03_24.0928** (23.01) Using Python to Automate AWS Services | Lambda and EC2
