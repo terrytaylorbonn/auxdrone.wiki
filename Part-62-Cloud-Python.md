@@ -5,7 +5,7 @@
 ![image](https://github.com/user-attachments/assets/6c109240-4f69-42ba-a497-c66e1138b3d1)
 
 AWS Certified Developer Associate (DVA-C02) Certification Course – Prepare For and Pass the Exam [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://youtu.be/TTcyhhH2FWE?t=1416
-*"in a real job you can not not know how to do these"*... freecodecamp.org good points about the poor quality of DVA-C02_AWS-Certified-Developer-Associate_Exam-Guide.pdf. 
+**"in a real job you can not not know how to do these"**... freecodecamp.org good points about the poor quality of DVA-C02_AWS-Certified-Developer-Associate_Exam-Guide.pdf. 
 
 <br>
 
