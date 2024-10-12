@@ -1,15 +1,15 @@
-24.1011
+24.1012
 
 This part focuses on 3 things:
 
 
-- [62.1 DVA-C02](61.0-DVA-C02). The certification. __DVA-C02_plan_v01_24.1011.docx is the master study plan that describes the following:
+- [62.1 DVA-C02 (exam guide)](61.0-DVA-C02). The certification. __DVA-C02_plan_v01_24.1011.docx is the master study plan that describes the following:
   - all test topics
   - for each topic, reference which video docx (for example #213) has a working demo, part of which covers that topic.
   - i do it this way because 
     - need hands-on videos, but these videos often have examples for multiple subjects
     - need to make sure i get hands-on for all the cert topics. 
-- [62.2 AWS OK](Part-62-Cloud-Python). AWS youtube demos I got running (and documented in docx).
+- [62.2 AWS OK (videos)](Part-62-Cloud-Python). AWS youtube demos I got running (and documented in docx).
   - have "(OK" in the docx filename. 
   - docx filename also has an ID like #213. 
-- [62.3 AWS TODO](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
+- [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
