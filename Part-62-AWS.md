@@ -8,7 +8,7 @@ This part focuses on 3 things:
   - for each topic, reference which video docx (for example #213) has a working demo, part of which covers that topic.
   - i do it this way because 
     - need hands-on videos, but these videos often have examples for multiple subjects
-    - need to make sure i get hands for all the cert topics. 
+    - need to make sure i get hands-on for all the cert topics. 
 - [62.2 AWS OK](Part-62-Cloud-Python). AWS youtube demos I could get running (and documented in docx).
   - have "(OK" in the docx filename. 
   - docx filename also has an ID like #213. 
