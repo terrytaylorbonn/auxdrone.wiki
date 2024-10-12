@@ -5,7 +5,7 @@ This part focuses on 3 things:
 
 - [62.1 DVA-C02](61.0-DVA-C02). The certification. __DVA-C02_plan_v01_24.1011.docx is the master study plan that describes the following:
   - all test topics
-  - for each topic, reference which video docx (for example #213) has a working demo with info for that topic.
+  - for each topic, reference which video docx (for example #213) has a working demo, part of which covers that topic.
   - i do it this way because 
     - need hands-on videos, but these videos often have examples for multiple subjects
     - need to make sure i get hands for all the cert topics. 
