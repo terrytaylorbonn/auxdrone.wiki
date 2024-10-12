@@ -23,6 +23,33 @@
 
 ----------------------
 
+
+**EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
+
+
+**(62) [Cloud (AWS)](Part-62-AWS)**
+  - [62.1 DVA-C02 (exam guide)](61.0-DVA-C02)
+  - [62.2 AWS OK (videos)](Part-62-Cloud-Python)
+  - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO)
+
+**(61) [Python](Part-62b-Python)**
+ 
+**(63) [APIs](Part-63-APIs)**  
+  - [63.0a Demos](63.0a-Demos) 
+  - [63.0b Concepts](63.0b-Concepts) 
+  - [63.1 API only](63.1-Create-API) 
+  - [63.2a API + (built-in) doc](63.2a-REST-Swagger) 
+  - [63.2b Doc only](63.2b-Sphinx) 
+  - [63.3 GraphQL](63.3-GraphQL) 
+  - [63.4 Test (Postman)](63.4-Postman) 
+  - [63.5 Doc only deploy](63.5-API-doc-deploy) 
+  - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
+  - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
+  - [63.X Notes](63.X-Notes) 
+
+
+----------------------
+
 **EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)**
 
 **(1) [FPV simulators](FPV-simulators)** (inav notes 0608)
@@ -124,32 +151,6 @@
 - [13.6 AI study](13.6-AI-Study) 
 
 -------------------------
-
-**EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
-
-
-**(62) [Cloud (AWS)](Part-62-AWS)**
-  - [62.1 DVA-C02 (exam guide)](61.0-DVA-C02)
-  - [62.2 AWS OK (videos)](Part-62-Cloud-Python)
-  - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO)
-
-**(61) [Python](Part-62b-Python)**
- 
-**(63) [APIs](Part-63-APIs)**  
-  - [63.0a Demos](63.0a-Demos) 
-  - [63.0b Concepts](63.0b-Concepts) 
-  - [63.1 API only](63.1-Create-API) 
-  - [63.2a API + (built-in) doc](63.2a-REST-Swagger) 
-  - [63.2b Doc only](63.2b-Sphinx) 
-  - [63.3 GraphQL](63.3-GraphQL) 
-  - [63.4 Test (Postman)](63.4-Postman) 
-  - [63.5 Doc only deploy](63.5-API-doc-deploy) 
-  - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
-  - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
-  - [63.X Notes](63.X-Notes) 
-
-
-----------------------
 
 **EPIC 7 – [Mission platforms / special projects](Epic-7-Mission-platforms-and-special-projects)**
 
