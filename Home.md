@@ -4,7 +4,7 @@
 
 *Recommended recent links of interest:*
 - *24.1011 [Epic 6 "Get a job"](Epic-6-Get-a-job), mainly (62) [AWS](Part-62-AWS) (and (61) [Python](Part-62b-Python) and (63) [APIs](Part-63-APIs)). My focus for the foreseeable future.* 
-- *24.0818 [Epic 5 Advanced autonomy](Epic-5-Advanced-autonomy) added (includes **[Kalman KK](https://github.com/terrytaylorbonn/auxdrone/wiki/20-Kalman-KK)** (KK = Kamikadze)).*
+- *24.0818 [Epic 5 Advanced autonomy](Epic-5-Advanced-autonomy) added (includes [Kalman KK](https://github.com/terrytaylorbonn/auxdrone/wiki/20-Kalman-KK) (KK = Kamikadze)).*
 - *24.0803 [(Blog) Simplified/verified version of Nvidia (Dusty) AI fundamentals course](Blog#240730-0803-simplified-version-of-nvidia-dusty-ai-fundamentals-course)*.
 - *24.0730 [(Blog) Nano object interference works on my home office Kyiv setup](Blog#240730-dusty-demos-s3e2--image-classification-inference-works-on-nano-in-kyiv)*.
 - *24.0703 [(Blog) SIH + object detection + mission interrupt working](Blog#240703-sih--object-detection--mission-interrupt-working--big-milestone)*.
