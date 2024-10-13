@@ -17,14 +17,13 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 ### Why the switch from AI drones
 
-- You can do amazing things quickly in aws (unlike the drone world of chinese quality components and chaotic open source sw0.
-- Getting a job (especially in Ukraine) building drones seems unlikely (too corrupt for one thing).
-- Cant work remotely.
+- You can do amazing things quickly in aws (unlike the drone world of chinese quality components and chaotic open source sw.
 - The big problem with ai for drones is the enormous effort configuring the companion computer.
   - From what i have read, this has only gotten worse with the nvidia orin nano.
-
-Would like to resume as a hobby in the future, but for now its "been there done that".
-
+- Cant work remotely.
+- Could not find a job building drones in 
+  - Ukraine (too corrupt for one thing, no gov financing, and they are losing the war) or in
+  - Western countries (they need someone with more software experience; thus my current focus).  
 
 <br>
 <br><br>
