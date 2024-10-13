@@ -7,7 +7,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 ### Current activities
 
 - 2024 4th quarter (NOW): Focusing on this epic which covers  
-  - (62)  [AWS](Part-62-AWS). Preparing for DVA-C02 (I need a lot of prep). *The initial goal is not actually DVA-C02 (which is a multiple choice test of knowledge), but rather using DVA-C02 as a guide/vehicle for learning AWS (cloud general) core skills (this epic is "get a job", not "AWS").*
+  - (62)  [AWS](Part-62-AWS). Preparing for DVA-C02 (I need a lot of prep). The initial goal is not actually DVA-C02 (which is a multiple choice test of knowledge), but rather using DVA-C02 as a guide/vehicle for learning AWS (cloud general) core skills (this epic is "get a job", not "AWS").
   - (61) [Python](Part-62b-Python). Take a mid-level uni course Oct-Dec 2024.
   - (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. My next job will probably be documenting APIs.
 
