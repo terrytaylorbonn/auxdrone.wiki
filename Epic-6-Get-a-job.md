@@ -15,7 +15,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 - 2023 4th quarter: AI, drone simulation.
 - 2024 1st half: AI drones. I successfully built and flew an AI drone without assistance. Along the way I mastered quite a bit of AI/drone tech. 
 
-### Why the switch from AI drones
+### Why the current focus
 
 - You can do amazing things quickly in aws (unlike the drone world of chinese quality components and chaotic open source sw.
 - The big problem with ai for drones is the enormous effort configuring the companion computer.
