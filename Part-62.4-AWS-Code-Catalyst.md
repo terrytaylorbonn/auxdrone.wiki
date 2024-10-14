@@ -1,4 +1,12 @@
-24.1014
+24.1014 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher. 
 
-24.1012 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+Docs
+- 62.1_(OK)_#401_aws_cc_BLUEPRINTS_v01_24.1013.docx. With no prior experience, I was able to deploy 2 CI/CD pipelines in one day (24.1014).
+  - #1.1 https://main.d3mbdahvm2znu9.amplifyapp.com/ 
+   ![image](https://github.com/user-attachments/assets/19cdcaa8-babf-478f-aa15-195880e65a7f)
+  - #1.2 https://d2liek7873u5gg.cloudfront.net/ 
+   ![image](https://github.com/user-attachments/assets/8a9d3fbe-ec31-48e2-b2e3-9363f68f1bda)
+
+ 
