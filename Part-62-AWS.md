@@ -13,7 +13,7 @@ This part focuses on the following:
   - have "(OK" in the docx filename. 
   - docx filename also has an ID like #213. 
 - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
-- [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher. **With no prior experience, I was able to deploy 2 CI/CD pipelines in one day. Awesome tool.** 
+- [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher.  
 
 
 
