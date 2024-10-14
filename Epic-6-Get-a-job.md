@@ -19,9 +19,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 - You can do amazing things quickly in AWS (unlike the drone world of Chinese quality components and chaotic open source SW).
 - The big problem with AI for drones is the enormous effort required to configure the companion computer. From what i have read, this has only gotten worse with the Nvidia Orin Nano. At least with AWS I can focus on the AI (not the CC).
-- Could not find a job building drones in 
-  - Ukraine (too corrupt, no gov financing, and they are losing the war) or in
-  - Western countries (they needed someone with more software experience; thus my current focus).  
+- Could not find a job building drones (they needed someone with more software experience; thus my current focus).  
 
 <br>
 <br><br>
