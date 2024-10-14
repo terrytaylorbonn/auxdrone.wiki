@@ -14,3 +14,8 @@ This part focuses on 4 things:
   - docx filename also has an ID like #213. 
 - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
 - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). 
+- [62.5 DCT AWS Certified Developer Associate Exam Training playlist](Part-62.5-DCT-playlist). 
+
+
+
+
