@@ -1,4 +1,4 @@
-24.1011
+24.1013
 
 # EPIC 6 – "Get a job"
 
@@ -8,7 +8,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 - 2024 4th quarter (NOW): Focusing on this epic which covers  
   - (62)  [AWS](Part-62-AWS). Prepare for DVA-C02 (a multiple choice test). The intent is to use DVA-C02 as a guide/vehicle for learning AWS (and general cloud) skills.
-  - (61) [Python](Part-62b-Python). Take a mid-level uni course Oct-Dec 2024.
+  - (61) [Python](Part-62b-Python). Taking a mid-level uni course Oct-Dec 2024.
   - (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. My next job will probably be documenting APIs.
 
 ### Recent past activities
