@@ -3,7 +3,7 @@
 CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher. 
 
 Docs
-- 62.1_(OK)_#401_aws_cc_BLUEPRINTS_v01_24.1013.docx. With no prior experience, I was able to deploy 2 CI/CD pipelines in one day (24.1014). <br>
+- **62.1_(OK)_#401_aws_cc_BLUEPRINTS_v01_24.1013.docx**. With no prior experience with CodeCatalyst, I was able to deploy 2 AWS CI/CD pipelines in one day (24.1014). <br>
 
   - #1.1 https://main.d3mbdahvm2znu9.amplifyapp.com/ <br>
 
