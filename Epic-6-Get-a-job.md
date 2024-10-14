@@ -1,6 +1,6 @@
 24.1013
 
-# EPIC 6 – "Get a job"
+<!-- # EPIC 6 – "Get a job" -->
 
 Building AI drones was a rewarding experience. Now I need a job. :) Time to switch gears.
 
