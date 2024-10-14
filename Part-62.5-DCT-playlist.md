@@ -7,3 +7,11 @@ https://www.youtube.com/playlist?list=PLzde74P_a04cpN1pEerB0szRAbn38JKWT
 try for free
 
 https://learn.digitalcloud.training/try-us-for-free
+
+--------------
+
+### others
+
+AWS Certified Developer Associate (DVA-C02) Certification Course – Prepare For and Pass the Exam
+[freeCodeCamp.org](https://www.youtube.com/@freecodecamp)
+https://www.youtube.com/watch?v=TTcyhhH2FWE
