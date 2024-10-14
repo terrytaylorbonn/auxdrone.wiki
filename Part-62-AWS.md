@@ -1,6 +1,6 @@
-24.1012
+24.1014
 
-This part focuses on 3 things:
+This part focuses on 4 things:
 
 
 - [62.1 DVA-C02 (exam guide)](61.0-DVA-C02). The certification. __DVA-C02_plan_v01_24.1011.docx is the master study plan that describes the following:
@@ -13,3 +13,4 @@ This part focuses on 3 things:
   - have "(OK" in the docx filename. 
   - docx filename also has an ID like #213. 
 - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
+- [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). 
