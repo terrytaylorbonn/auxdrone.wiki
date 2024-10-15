@@ -8,13 +8,12 @@
 ## Incoming 24.1014
 
 - 23.07 How to build a REST API with TypeScript & MongoDB [Tom Shaw](https://www.youtube.com/@tom.developer) https://www.youtube.com/watch?v=sYWhyjy1IKc   <br>    ![image](https://github.com/user-attachments/assets/98c6a5d1-4307-4ae1-b182-976d91ababe4)
-
-Getting started With AWS WAF for Beginners | Protect your APIS by blocking certain IP | #1 [Soumil Shah](https://www.youtube.com/@SoumilShah) https://www.youtube.com/watch?v=1_jS4hjlYQw <br>  
-![image](https://github.com/user-attachments/assets/fc0ad800-bcae-42c6-94b7-e04788c8e11d)
-
-
-
+- Getting started With AWS WAF for Beginners | Protect your APIS by blocking certain IP | #1 [Soumil Shah](https://www.youtube.com/@SoumilShah) https://www.youtube.com/watch?v=1_jS4hjlYQw <br>  ![image](https://github.com/user-attachments/assets/fc0ad800-bcae-42c6-94b7-e04788c8e11d)
 - https://www.youtube.com/@cicdonaws <br> ![image](https://github.com/user-attachments/assets/0f359401-ae92-478a-9f80-d8ba2d6ec40b) 
+- 23.04 Basics of CodeStar, Code Pipeline, CodeBuild, Cloud9, CodeCommit, CodeDeploy | AWS for Beginners [Tiny Technical Tutorials](https://www.youtube.com/@TinyTechnicalTutorials) https://www.youtube.com/watch?v=iGCJ-N7bPX0&t=22s <br>  ![image](https://github.com/user-attachments/assets/7222b72c-c9b6-4582-a2b9-05a23a875c10)
+- 22.11 AWS App Runner [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=ycdo9UyNs98 <br>  ![image](https://github.com/user-attachments/assets/20630e2a-6c67-4dc3-9f95-64aac91f143e)
+- xxx21.05 AWS App Runner Explained | Overview and Console Walkthrough [Be A Better Dev](https://www.youtube.com/@BeABetterDev) ttps://www.youtube.com/watch?v=TKirecwhJ2c <br> ![image](https://github.com/user-attachments/assets/fc8a108c-fdc2-479f-a969-65b6875556a3)
+- 20.05 Connecting a Lambda function to a VPC (Virtual Private Cloud) [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=beV1AYyhgYA <br>  ![image](https://github.com/user-attachments/assets/20630e2a-6c67-4dc3-9f95-64aac91f143e)
 
 
 
