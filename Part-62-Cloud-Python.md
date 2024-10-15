@@ -9,7 +9,7 @@
 This page lists the 
 - demos i have done (or almost got done). 
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
-- currently ~15 total
+- currently ~16 total
 
 My goal in this part is to 
 - get hands-on demos (mainly youtube videos) for all items in the AWS Certified Developer - Associate (DVA-C02) cert test.
