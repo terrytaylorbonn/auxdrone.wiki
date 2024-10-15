@@ -1,4 +1,4 @@
-24.1013
+24.1015
 
 <!-- # EPIC 6 – "Get a job" -->
 
@@ -46,6 +46,12 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 <br>
 
 ----
+
+https://youtu.be/FIQTPo359D8?list=PLzde74P_a04d1roElg9DPWm5Bmavhi_97&t=372
+
+![image](https://github.com/user-attachments/assets/8a166942-d2eb-482c-85ce-84588d26ea19)
+
+
 
 ### CI/CD concepts (my focus)
 
