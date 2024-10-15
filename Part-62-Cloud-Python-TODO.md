@@ -9,12 +9,12 @@
 
 - 23.07 How to build a REST API with TypeScript & MongoDB [Tom Shaw](https://www.youtube.com/@tom.developer) https://www.youtube.com/watch?v=sYWhyjy1IKc   <br>    ![image](https://github.com/user-attachments/assets/98c6a5d1-4307-4ae1-b182-976d91ababe4)
 
-Getting started With AWS WAF for Beginners | Protect your APIS by blocking certain IP | #1 [Soumil Shah](https://www.youtube.com/@SoumilShah)
-
-
-
-- https://www.youtube.com/@cicdonaws <br> ![image](https://github.com/user-attachments/assets/0f359401-ae92-478a-9f80-d8ba2d6ec40b) https://www.youtube.com/watch?v=1_jS4hjlYQw <br>  
+Getting started With AWS WAF for Beginners | Protect your APIS by blocking certain IP | #1 [Soumil Shah](https://www.youtube.com/@SoumilShah) https://www.youtube.com/watch?v=1_jS4hjlYQw <br>  
 ![image](https://github.com/user-attachments/assets/fc0ad800-bcae-42c6-94b7-e04788c8e11d)
+
+
+
+- https://www.youtube.com/@cicdonaws <br> ![image](https://github.com/user-attachments/assets/0f359401-ae92-478a-9f80-d8ba2d6ec40b) 
 
 
 
