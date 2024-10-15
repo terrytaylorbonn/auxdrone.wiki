@@ -1,4 +1,4 @@
-24.1014 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1015 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This part focuses on the following:
 
@@ -9,11 +9,11 @@ This part focuses on the following:
   - i do it this way because 
     - need hands-on videos, but these videos often have examples for multiple subjects
     - need to make sure i get hands-on for all the cert topics. 
-- [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher.  
 - [62.2 AWS OK (videos)](Part-62-Cloud-Python). AWS youtube demos I got running (and documented in docx).
   - have "(OK" in the docx filename. 
   - docx filename also has an ID like #213. 
 - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
+- [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher.  
 
 
 
