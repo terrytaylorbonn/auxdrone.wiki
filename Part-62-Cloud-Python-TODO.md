@@ -1,9 +1,17 @@
-24.1011 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1014 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 # AWS TODO (videos)
 
 - (23.08) How I Would Learn AWS Today (after 10 years of cloud experience) [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=LTH9m4HkeYY&t=1170s <br> ![image](https://github.com/user-attachments/assets/8ad0f282-96c3-4dbf-bb40-ba058e3a7576)
 - (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
+
+## Incoming 24.1014
+
+- 23.07 How to build a REST API with TypeScript & MongoDB [Tom Shaw](https://www.youtube.com/@tom.developer) https://www.youtube.com/watch?v=sYWhyjy1IKc   <br>    ![image](https://github.com/user-attachments/assets/98c6a5d1-4307-4ae1-b182-976d91ababe4)
+
+
+
+
 
 
 ## Incoming 24.1011
