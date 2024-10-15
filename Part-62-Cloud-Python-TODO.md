@@ -9,16 +9,28 @@
 
 - 23.07 How to build a REST API with TypeScript & MongoDB [Tom Shaw](https://www.youtube.com/@tom.developer) https://www.youtube.com/watch?v=sYWhyjy1IKc   <br>    ![image](https://github.com/user-attachments/assets/98c6a5d1-4307-4ae1-b182-976d91ababe4)
 
+Getting started With AWS WAF for Beginners | Protect your APIS by blocking certain IP | #1 [Soumil Shah](https://www.youtube.com/@SoumilShah)
 
 
 
+- https://www.youtube.com/@cicdonaws <br> ![image](https://github.com/user-attachments/assets/0f359401-ae92-478a-9f80-d8ba2d6ec40b) https://www.youtube.com/watch?v=1_jS4hjlYQw <br>  
+![image](https://github.com/user-attachments/assets/fc0ad800-bcae-42c6-94b7-e04788c8e11d)
+
+
+
+
+
+
+
+
+<br> 
 
 
 ## Incoming 24.1011
 
 - (20.03)Sessions with SAM [by Serverless Land](https://www.youtube.com/@ServerlessLand) Playlist 26 videos https://www.youtube.com/playlist?list=PLJo-rJlep0ED198FJnTzhIB5Aut_1vDAd <br>  ![image](https://github.com/user-attachments/assets/6c630d2c-bd7f-48fb-977b-6276571cd1f1)
 
-
+<br> 
 
 
 ## Incoming 24.1010
