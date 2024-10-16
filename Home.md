@@ -5,8 +5,8 @@
 *Recommended recent links of interest:*
 - *24.1013 [Epic 6 "Get a job"](Epic-6-Get-a-job). My focus for the foreseeable future.* 
   - *[AWS](Part-62-AWS).*
-    - *[62.2 AWS services OK (videos)](Part-62-Cloud-Python)*
-    - *[62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)*
+    - *[62.2 AWS services OK (videos)](Part-62-Cloud-Python)* (demos on my aws)
+    - *[62.4 AWS CodeCatalyst OK](Part-62.4-AWS-Code-Catalyst)* (awesome CI/CD tools.. Demos worked on my aws)
     - *[62.5 AWS Patterns](Part-62.5-AWS-Patterns)*
   - *[Python](Part-62b-Python) (TODO).*
   - *[APIs](Part-63-APIs).*
