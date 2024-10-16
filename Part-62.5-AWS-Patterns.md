@@ -1,4 +1,4 @@
-24.1015 
+24.1016
 
 Patterns.  Real world simple exmaples that show what the goal is. 
 
