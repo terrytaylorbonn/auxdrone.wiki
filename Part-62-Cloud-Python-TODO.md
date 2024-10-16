@@ -6,33 +6,14 @@
 - (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 
 ## Incoming 24.1016
-
-
-
-
+- **(22.12/6mins) Create an AWS Fargate Cluster** [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=WsvuIxaCQGg&t=46s <br> ![image](https://github.com/user-attachments/assets/14df01aa-be75-483f-8f8d-93c9d2aa7fc1)
+- **(24.04/9mins) Query AWS S3 ALB Access Logs with Amazon Athena** [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=0pMSwpy6CSk&list=PLzde74P_a04d1roElg9DPWm5Bmavhi_97&index=15 <br>  ![image](https://github.com/user-attachments/assets/14df01aa-be75-483f-8f8d-93c9d2aa7fc1)
 - **(24.05/70mins) Introduction to Amazon VPC (with Console Tutorial)** [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=3FumWkHSusY <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
-
-
 - **(23.06/17mins) Keep Your Network Traffic in AWS with VPC Endpoints** | Overview and Tutorial [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=jo3X_aay4Vs <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
-
-
-
 - (24.03/133m!!) **RITUAL ROAST COFFEE WEBSITE** // AWS Fargate Tutorial - AWS Container Tutorial [IAAS Academy](https://www.youtube.com/@awstraining)  https://www.youtube.com/watch?v=C6v1GVHfOow&t=1779s <br> ![image](https://github.com/user-attachments/assets/93980e87-2c2e-4ea2-aa0d-1acbd0559752)
-
 - (24.02/48mins) AWS Project - Deploy Docker Container to AWS ECS Automatically with CI CD Pipeline | Step by Step Scale-Up SaaS https://www.youtube.com/watch?v=knFabwOn1JE&t=808s <br> ![image](https://github.com/user-attachments/assets/3cec80de-e8df-4575-beb4-d587b502b2a6)
-
-
-
 - (22.07/5mins) AWS ECS Fargate Demo | AWS ECS Tutorial | AWS Fargate [S3CloudHub](https://www.youtube.com/@S3CloudHub) https://www.youtube.com/watch?v=C8Z8XrGTicQ <br> ![image](https://github.com/user-attachments/assets/99f1adaf-a9ce-476c-adbb-d94575c24423)
-
-
 - (23.07/5mins/0/0) DEMO SETTING UP ECS CLUSTER WITH AWS FARGATE [Radians](https://www.youtube.com/@radians500) https://www.youtube.com/watch?v=sxrJBzxBtAE \<br> ![image](https://github.com/user-attachments/assets/da9a7daf-2658-4547-9489-605e22b6120c)
-
-
-
-
-
-
 
 
 
