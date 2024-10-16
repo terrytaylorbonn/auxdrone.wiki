@@ -7,7 +7,7 @@
   - *[AWS](Part-62-AWS).*
     - *[62.2 AWS services OK (videos)](Part-62-Cloud-Python) (demos on my aws)*
     - *[62.4 AWS CodeCatalyst OK](Part-62.4-AWS-Code-Catalyst) (awesome CI/CD tool.. 3/3 Demos worked on my aws)*
-    - *[62.5 AWS Patterns](Part-62.5-AWS-Patterns) (My future intro via examples to AWS, after I have learned more ropes...*
+    - *[62.5 AWS Patterns](Part-62.5-AWS-Patterns) (My future intro via examples to AWS, after I have learned more ropes...)*
   - *[Python](Part-62b-Python) (TODO).*
   - *[APIs](Part-63-APIs).*
 
