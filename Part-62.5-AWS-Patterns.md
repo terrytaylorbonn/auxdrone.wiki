@@ -4,6 +4,27 @@ Patterns.  Real world simple examples that show what the goal is.
 
 Something like whats below.
 
+<br><br><br><br><br><br><br><br><br><br>
+
+----- 
+
+projects-to-learn-aws.pdf (be a better dev) 
+
+
+![image](https://github.com/user-attachments/assets/791bffeb-5429-463b-965e-c9e8e8c4bffd)
+
+![image](https://github.com/user-attachments/assets/a9daa8a5-61df-4882-bee8-dd57c27c2e78)
+
+
+![image](https://github.com/user-attachments/assets/17c37917-d451-49c3-9188-4e0792101072)
+
+![image](https://github.com/user-attachments/assets/0f594495-6dbd-41af-ab28-0dbef8f27d00)
+
+
+![image](https://github.com/user-attachments/assets/620202a8-f558-49ab-be23-a992d200026d)
+
+
+
 -------
 
 
