@@ -1,4 +1,4 @@
-24.1016
+24.1016 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 Patterns.  Real world simple examples that show what the goal is. 
 
