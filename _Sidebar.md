@@ -27,12 +27,12 @@
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
 
-**(62) [Cloud (AWS)](Part-62-AWS)**
-  - [62.1 Learning AWS approach](61.0-DVA-C02)
-  - [62.2 AWS demos OK](Part-62-Cloud-Python)
-    - [(62.3 AWS demos TODO)](Part-62-Cloud-Python-TODO)
-  - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
-  - [62.5 My AWS projects](Part-62.5-AWS-Patterns)
+**(62) [AWS](Part-62-AWS)**
+  - [62.1 Learning approach / DVA-C02](61.0-DVA-C02)
+  - [62.2 Completed demos](Part-62-Cloud-Python)
+    - [(62.3 Todo demos)](Part-62-Cloud-Python-TODO)
+  - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
+  - [62.5 My projects](Part-62.5-AWS-Patterns)
 
 **(61) [Python](Part-62b-Python)**
  
