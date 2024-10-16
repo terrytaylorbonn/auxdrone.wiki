@@ -11,6 +11,13 @@
 - (24.03/133m) RITUAL ROAST COFFEE WEBSITE // AWS Fargate Tutorial - AWS Container Tutorial [IAAS Academy](https://www.youtube.com/@awstraining)  https://www.youtube.com/watch?v=C6v1GVHfOow&t=1779s <br> ![image](https://github.com/user-attachments/assets/93980e87-2c2e-4ea2-aa0d-1acbd0559752)
 
 
+- (22.07/5mins) AWS ECS Fargate Demo | AWS ECS Tutorial | AWS Fargate [S3CloudHub](https://www.youtube.com/@S3CloudHub) https://www.youtube.com/watch?v=C8Z8XrGTicQ <br> ![image](https://github.com/user-attachments/assets/99f1adaf-a9ce-476c-adbb-d94575c24423)
+
+
+- (23.07/5mins/0/0) DEMO SETTING UP ECS CLUSTER WITH AWS FARGATE [Radians](https://www.youtube.com/@radians500) https://www.youtube.com/watch?v=sxrJBzxBtAE \<br> ![image](https://github.com/user-attachments/assets/da9a7daf-2658-4547-9489-605e22b6120c)
+
+
+
 
 
 
