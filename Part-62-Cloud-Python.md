@@ -1,4 +1,4 @@
-24.1015 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1016 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
@@ -36,6 +36,7 @@ My goal in this part is to
 
 ## 4 CICD, actions, codebuild 
 
+- **62.1_(OK)_#219_aws_fargate_cluster_ 6m_DCT_v01_24.1016.docx** Create an AWS Fargate Cluster [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=WsvuIxaCQGg&t=46s <br> ![image](https://github.com/user-attachments/assets/6d9d9156-0199-4934-aab9-ceebe08a3ab1)
 - **62.1_(OK)_#218_aws_lambda_docker_13m_PIXEGAMI_v01_24.1015.docx**  How to Run a Python Docker Image on AWS Lambda [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=wbsbXfkv47A <br> ![image](https://github.com/user-attachments/assets/8e5173b7-555d-48d9-93bc-1d81961944dc)
 - **62.1_(OK)_#217_aws_apprunner_11m_DCT_v01_24.1015.docx** AWS App Runner [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=ycdo9UyNs98 <br> ![image](https://github.com/user-attachments/assets/6d9d9156-0199-4934-aab9-ceebe08a3ab1)
 - **62.1_(OK)_#216_aws_alb_lambda_11m_KODEDGE_v01_24.1012** AWS Application load balancer & Lambda integration : Hands-On [kodEdge](https://www.youtube.com/@kodedge) https://www.youtube.com/watch?v=w0V28htHYmk&list=PLnRSa-mtH0nhQPULOVLPt4rdtzTxyjBPt <br>  ![image](https://github.com/user-attachments/assets/3146f0fe-8a87-4cd2-afe2-40eeadd62dad)
