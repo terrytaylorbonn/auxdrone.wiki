@@ -10,6 +10,9 @@
     - [62.5 AWS Patterns](Part-62.5-AWS-Patterns)
   - [Python](Part-62b-Python) (TODO) .
   - [APIs](Part-63-APIs).*
+
+---
+
 - *24.1014 [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). With no prior experience, deployed 2 CI/CD pipelines in one day. Awesome tool.*
 - *24.0818 [Epic 5 Advanced autonomy](Epic-5-Advanced-autonomy) added (includes [Kalman KK](https://github.com/terrytaylorbonn/auxdrone/wiki/20-Kalman-KK) (KK = Kamikadze)).*
 - *24.0803 [(Blog) Simplified/verified version of Nvidia (Dusty) AI fundamentals course](Blog#240730-0803-simplified-version-of-nvidia-dusty-ai-fundamentals-course)*.
