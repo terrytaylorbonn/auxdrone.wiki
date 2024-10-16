@@ -1,8 +1,11 @@
-24.1014 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1016 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher. 
 
 Docs
+
+- **[62.1_(OK)_#402_aws_cc_17m_UNGER_v01_24.1016.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**. Get started with Amazon CodeCatalyst [Wolfgang Unger - Cloud & AWS](https://www.youtube.com/@aws.wolfgangunger) https://www.youtube.com/watch?v=bftyEW62rfI
+
 - **[62.1_(OK)_#401_aws_cc_BLUEPRINTS_v01_24.1013.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**. With no prior experience with CodeCatalyst, I was able to deploy 2 AWS CI/CD pipelines in one day (24.1014). Impressive tool :). <br>
 
   - #1.1 https://main.d3mbdahvm2znu9.amplifyapp.com/ (deleted) <br>
