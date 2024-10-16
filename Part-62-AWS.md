@@ -21,17 +21,6 @@ This part focuses on the following:
 
 - [62.5 DCT AWS Certified Developer Associate Exam Training playlist](Part-62.5-DCT-playlist). 
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
---------
-
-https://youtu.be/bYoSDUkNAaE?t=60
-
-![image](https://github.com/user-attachments/assets/b11a5538-6c57-4e8c-a6e3-8b64b2936490)
-
-
-
-
 
 
 
