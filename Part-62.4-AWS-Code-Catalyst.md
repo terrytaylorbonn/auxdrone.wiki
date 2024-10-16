@@ -2,6 +2,8 @@
 
 CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher. 
 
+"(OK)" in filename = the demo on my aws worked.
+
 Docs
 
 - **[62.1_(OK)_#402_aws_cc_17m_UNGER_v01_24.1016.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**. Get started with Amazon CodeCatalyst [Wolfgang Unger - Cloud & AWS](https://www.youtube.com/@aws.wolfgangunger) https://www.youtube.com/watch?v=bftyEW62rfI
