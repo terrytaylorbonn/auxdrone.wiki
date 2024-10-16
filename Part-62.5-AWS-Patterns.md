@@ -8,7 +8,21 @@ Something like whats below.
 
 ----- 
 
-projects-to-learn-aws.pdf (be a better dev) 
+
+Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
+
+https://youtu.be/bYoSDUkNAaE?t=60
+
+![image](https://github.com/user-attachments/assets/b11a5538-6c57-4e8c-a6e3-8b64b2936490)
+
+
+
+
+
+
+
+
+----------projects-to-learn-aws.pdf (be a better dev) 
 
 
 ![image](https://github.com/user-attachments/assets/791bffeb-5429-463b-965e-c9e8e8c4bffd)
@@ -27,20 +41,6 @@ projects-to-learn-aws.pdf (be a better dev)
 
 -------
 
-Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
-
-https://youtu.be/bYoSDUkNAaE?t=60
-
-![image](https://github.com/user-attachments/assets/b11a5538-6c57-4e8c-a6e3-8b64b2936490)
-
-
-
-
-
-
-
-
-----------
 
 Practical Projects to Learn AWS [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
 
