@@ -27,7 +27,7 @@ projects-to-learn-aws.pdf (be a better dev)
 
 -------
 
-
+Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
 
 https://youtu.be/bYoSDUkNAaE?t=60
 
