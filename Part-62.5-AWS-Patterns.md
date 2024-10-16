@@ -7,6 +7,20 @@ Something like whats below.
 -------
 
 
+
+https://youtu.be/bYoSDUkNAaE?t=60
+
+![image](https://github.com/user-attachments/assets/b11a5538-6c57-4e8c-a6e3-8b64b2936490)
+
+
+
+
+
+
+
+
+----------
+
 Practical Projects to Learn AWS [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
 
 https://www.youtube.com/watch?v=06VgLTqNvU8
