@@ -5,9 +5,11 @@ Patterns.  Real world simple examples that show what the goal is.
 Something like whats below.
 
 <br><br><br><br><br><br><br><br><br><br>
+<br><br><br>
 
 ----- 
 
+<br><br><br>
 
 # Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
 
@@ -17,7 +19,7 @@ https://youtu.be/bYoSDUkNAaE?t=60
 
 
 
-
+<br><br><br>
 
 
 
@@ -38,6 +40,7 @@ https://youtu.be/bYoSDUkNAaE?t=60
 
 ![image](https://github.com/user-attachments/assets/620202a8-f558-49ab-be23-a992d200026d)
 
+<br><br><br>
 
 # Practical Projects to Learn AWS [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
 
