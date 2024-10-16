@@ -1,4 +1,4 @@
-24.1015 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1016 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This part focuses on the following:
 
@@ -14,7 +14,7 @@ This part focuses on the following:
   - docx filename also has an ID like #213. 
 - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
 - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher.  
-
+- [62.5 AWS Patterns](Part-62.5-AWS-Patterns). Realistic examples of AWS implementations (something seems hard to find). Maybe a bit like the Code Catalyst examples, done "manually"?
 
 
 ---------
