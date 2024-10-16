@@ -32,6 +32,7 @@
   - [62.2 AWS services OK (videos)](Part-62-Cloud-Python)
   - [62.3 AWS services TODO (videos)](Part-62-Cloud-Python-TODO)
   - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
+  - [62.5 AWS Patterns](Part-62.5-AWS-Patterns)
 
 **(61) [Python](Part-62b-Python)**
  
