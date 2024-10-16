@@ -1,6 +1,6 @@
 24.1016
 
-Patterns.  Real world simple exmaples that show what the goal is. 
+Patterns.  Real world simple examples that show what the goal is. 
 
 Something like whats below.
 
