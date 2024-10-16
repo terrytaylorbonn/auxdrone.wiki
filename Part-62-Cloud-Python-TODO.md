@@ -8,7 +8,19 @@
 ## Incoming 24.1016
 
 
-- (24.03/133m) RITUAL ROAST COFFEE WEBSITE // AWS Fargate Tutorial - AWS Container Tutorial [IAAS Academy](https://www.youtube.com/@awstraining)  https://www.youtube.com/watch?v=C6v1GVHfOow&t=1779s <br> ![image](https://github.com/user-attachments/assets/93980e87-2c2e-4ea2-aa0d-1acbd0559752)
+
+
+- **(24.05/70mins) Introduction to Amazon VPC (with Console Tutorial)** [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=3FumWkHSusY <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
+
+
+- **(23.06/17mins) Keep Your Network Traffic in AWS with VPC Endpoints** | Overview and Tutorial [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=jo3X_aay4Vs <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
+
+
+
+- (24.03/133m!!) **RITUAL ROAST COFFEE WEBSITE** // AWS Fargate Tutorial - AWS Container Tutorial [IAAS Academy](https://www.youtube.com/@awstraining)  https://www.youtube.com/watch?v=C6v1GVHfOow&t=1779s <br> ![image](https://github.com/user-attachments/assets/93980e87-2c2e-4ea2-aa0d-1acbd0559752)
+
+- (24.02/48mins) AWS Project - Deploy Docker Container to AWS ECS Automatically with CI CD Pipeline | Step by Step Scale-Up SaaS https://www.youtube.com/watch?v=knFabwOn1JE&t=808s <br> ![image](https://github.com/user-attachments/assets/3cec80de-e8df-4575-beb4-d587b502b2a6)
+
 
 
 - (22.07/5mins) AWS ECS Fargate Demo | AWS ECS Tutorial | AWS Fargate [S3CloudHub](https://www.youtube.com/@S3CloudHub) https://www.youtube.com/watch?v=C8Z8XrGTicQ <br> ![image](https://github.com/user-attachments/assets/99f1adaf-a9ce-476c-adbb-d94575c24423)
