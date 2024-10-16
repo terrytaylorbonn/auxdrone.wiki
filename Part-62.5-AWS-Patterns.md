@@ -2,6 +2,9 @@
 
 Patterns.
 
+
+Practical Projects to Learn AWS [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
+
 https://www.youtube.com/watch?v=06VgLTqNvU8
 
 ![image](https://github.com/user-attachments/assets/3d6b5dc0-7233-4184-ba13-dbb0d2e662f5)
