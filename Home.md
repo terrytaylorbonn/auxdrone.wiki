@@ -3,13 +3,13 @@
 <!-- [Epic 6 Project management](Epic-6-Project-management) added (includes **[APIs/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs)**.* -->
 
 *Recommended recent links of interest:*
-- *24.1013 [Epic 6 "Get a job"](Epic-6-Get-a-job). My focus for the foreseeable future. 
-  - [AWS](Part-62-AWS).
-    - [62.2 AWS services OK (videos)](Part-62-Cloud-Python)
-    - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
-    - [62.5 AWS Patterns](Part-62.5-AWS-Patterns)
-  - [Python](Part-62b-Python) (TODO) .
-  - [APIs](Part-63-APIs).*
+- *24.1013 [Epic 6 "Get a job"](Epic-6-Get-a-job). My focus for the foreseeable future.* 
+  - *[AWS](Part-62-AWS).*
+    - *[62.2 AWS services OK (videos)](Part-62-Cloud-Python)*
+    - *[62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)*
+    - *[62.5 AWS Patterns](Part-62.5-AWS-Patterns)*
+  - *[Python](Part-62b-Python) (TODO).*
+  - *[APIs](Part-63-APIs).*
 
 ---
 
