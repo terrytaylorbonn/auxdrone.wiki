@@ -1,6 +1,10 @@
 24.1015 
 
-Patterns.
+Patterns.  Real world simple exmaples that show what the goal is. 
+
+Something like whats below.
+
+-------
 
 
 Practical Projects to Learn AWS [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
