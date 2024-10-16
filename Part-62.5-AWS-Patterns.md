@@ -22,7 +22,9 @@ https://youtu.be/bYoSDUkNAaE?t=60
 
 
 
-----------projects-to-learn-aws.pdf (be a better dev) 
+----------
+
+projects-to-learn-aws.pdf (be a better dev) 
 
 
 ![image](https://github.com/user-attachments/assets/791bffeb-5429-463b-965e-c9e8e8c4bffd)
