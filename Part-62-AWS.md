@@ -3,6 +3,17 @@
 This part focuses on the following:
 
 
+- [62.1 Learning approach / DVA-C02](61.0-DVA-C02)
+- [62.2 Completed demos](Part-62-Cloud-Python)
+  - [(62.3 Todo demos)](Part-62-Cloud-Python-TODO)
+- [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
+- [62.5 My projects](Part-62.5-AWS-Patterns)
+
+
+
+
+
+<!-- 
 - [62.1 DVA-C02 (exam guide)](61.0-DVA-C02). The certification. __DVA-C02_plan_v01_24.1011.docx is the master study plan that describes the following:
   - all test topics
   - for each topic, reference which video docx (for example #213) has a working demo, part of which covers that topic.
@@ -15,12 +26,7 @@ This part focuses on the following:
 - [62.3 AWS TODO (videos)](Part-62-Cloud-Python-TODO). Demos I still need to do (this is just a bucket list).
 - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst). CI/CD dev tool that (basically like AI) raises the programming paradigm a level higher.  
 - [62.5 AWS Patterns](Part-62.5-AWS-Patterns). Realistic examples of AWS implementations (something seems hard to find). Maybe a bit like the Code Catalyst examples, done "manually"?
-
-
----------
-
-- [62.5 DCT AWS Certified Developer Associate Exam Training playlist](Part-62.5-DCT-playlist). 
-
+-->
 
 
 
