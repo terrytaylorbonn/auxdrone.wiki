@@ -7,6 +7,12 @@
 - (23.08) How I Would Learn AWS Today (after 10 years of cloud experience) [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=LTH9m4HkeYY&t=1170s <br> ![image](https://github.com/user-attachments/assets/8ad0f282-96c3-4dbf-bb40-ba058e3a7576)
 - (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 
+## Incoming 24.1017
+
+- (21.03/35mins) React App on AWS S3 with Static Hosting + Cloudfront | Practical AWS Projects #1 [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=mls8tiiI3uc  <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
+- (24.05/27mins) Forget AWS VPN, start using Zero-Trust Network Access [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=o6vO6Z0SJG8 <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
+
+
 ## Incoming 24.1016
 - **(22.12/6mins) Create an AWS Fargate Cluster** [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=WsvuIxaCQGg&t=46s <br> ![image](https://github.com/user-attachments/assets/14df01aa-be75-483f-8f8d-93c9d2aa7fc1)
 - **(24.04/9mins) Query AWS S3 ALB Access Logs with Amazon Athena** [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=0pMSwpy6CSk&list=PLzde74P_a04d1roElg9DPWm5Bmavhi_97&index=15 <br>  ![image](https://github.com/user-attachments/assets/14df01aa-be75-483f-8f8d-93c9d2aa7fc1)
