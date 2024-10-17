@@ -9,7 +9,7 @@
 
 ## Incoming 24.1017
 
-- (21.03/35mins) React App on AWS S3 with Static Hosting + Cloudfront | Practical AWS Projects #1 [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=mls8tiiI3uc  <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
+- (SAME AS #213) (21.03/35mins) React App on AWS S3 with Static Hosting + Cloudfront | Practical AWS Projects #1 [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=mls8tiiI3uc  <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
 - (24.05/27mins) Forget AWS VPN, start using Zero-Trust Network Access [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=o6vO6Z0SJG8 <br> ![image](https://github.com/user-attachments/assets/82ec6772-a027-480e-a03c-fb2f1a7e1f37)
 
 
