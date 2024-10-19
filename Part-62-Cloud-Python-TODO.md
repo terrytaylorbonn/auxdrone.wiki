@@ -28,8 +28,13 @@
 
 - (21.08/GIT) FastAPI AWS Lambda Deployment with GitHub Actions Pipeline [Very Academy](https://www.youtube.com/@veryacademy) https://www.youtube.com/watch?v=UauMQGqaxGo&list=PL_CZEW3OjjoxI5W-s5GsTaVYgWh8U1hOl <br> ![image](https://github.com/user-attachments/assets/8ee098e0-220c-4911-8c2c-1032f9ee96a8)
 
-
 - (23.10/GIT) Hosting a Docker Container on AWS EC2 Free Tier in under 12 minutes [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=qNIniDftAcU <br>  ![image](https://github.com/user-attachments/assets/27ad10cc-69a9-4ecb-a0bf-fa64d116b04c)
+
+- (23.07) Deploy FastAPI on AWS Lambda | In 9 MINUTES [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=7-CvGFJNE_o <br> ![image](https://github.com/user-attachments/assets/a5c0148f-e3ec-46f0-b944-2837588f0a24)
+
+- (24.05/GIT/32mins) Deploying a Flask Web App on AWS EC2 (Gunicorn + Apache w/ SSL Certificate) [Unconventional Coding](https://www.youtube.com/@unconv) https://www.youtube.com/watch?v=_g2cH8woUzs <br> ![image](https://github.com/user-attachments/assets/c0f0cc1d-7dd5-4844-8c02-d1d6594d2d26)
+
+
 
 
 
