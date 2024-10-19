@@ -20,15 +20,16 @@
 
 - (24.02/GIT/47mins) AWS Project - Deploy Docker Container to AWS ECS Automatically with CI CD Pipeline | Step by Step [Scale-Up Saa](https://www.youtube.com/@ScaleUpSaaS) https://www.youtube.com/watch?v=knFabwOn1JE <br> ![image](https://github.com/user-attachments/assets/86b03027-c5fa-443f-ba03-570f04ef4d4f)
 
+- (22.06/22mins) Deploy FastAPI on AWS Lambda ⚡ Serverless hosting! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=RGIM4JfsSk0&t=451s <br> ![image](https://github.com/user-attachments/assets/70253d0c-1147-4083-9707-e7625b34916f)
+
+- (23.10/GIT) Hosting a Docker Container on AWS EC2 Free Tier in under 12 minutes [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=qNIniDftAcU <br>  ![image](https://github.com/user-attachments/assets/27ad10cc-69a9-4ecb-a0bf-fa64d116b04c)
+
+- (23.01/GIT) Deploy FastApi to Aws Lambda for Serverless Hosting! [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=rpVLOVeky6A <br>  ![image](https://github.com/user-attachments/assets/27ad10cc-69a9-4ecb-a0bf-fa64d116b04c)
+
+- (21.08/GIT) FastAPI AWS Lambda Deployment with GitHub Actions Pipeline [Very Academy](https://www.youtube.com/@veryacademy) https://www.youtube.com/watch?v=UauMQGqaxGo&list=PL_CZEW3OjjoxI5W-s5GsTaVYgWh8U1hOl <br> ![image](https://github.com/user-attachments/assets/8ee098e0-220c-4911-8c2c-1032f9ee96a8)
 
 
-
-
-
-
-
-
-
+- (23.10/GIT) Hosting a Docker Container on AWS EC2 Free Tier in under 12 minutes [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=qNIniDftAcU <br>  ![image](https://github.com/user-attachments/assets/27ad10cc-69a9-4ecb-a0bf-fa64d116b04c)
 
 
 
