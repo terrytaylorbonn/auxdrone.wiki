@@ -11,6 +11,14 @@ Something like whats below.
 
 <br><br><br>
 
+# 7 ways to deploy containers on AWS
+
+https://app.eraser.io/workspace/9XoQ8u9WzQsgEVuchk2g
+ 
+![image](https://github.com/user-attachments/assets/9785311f-0426-456b-8b04-58b7d0084149)
+
+
+
 # Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)
 
 https://youtu.be/bYoSDUkNAaE?t=60
