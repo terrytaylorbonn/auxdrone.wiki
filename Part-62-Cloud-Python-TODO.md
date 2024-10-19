@@ -1,4 +1,4 @@
-24.1016 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1019 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 # AWS TODO (videos)
 
@@ -6,6 +6,37 @@
 - (24.04) Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=bYoSDUkNAaE <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 - (23.08) How I Would Learn AWS Today (after 10 years of cloud experience) [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=LTH9m4HkeYY&t=1170s <br> ![image](https://github.com/user-attachments/assets/8ad0f282-96c3-4dbf-bb40-ba058e3a7576)
 - (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
+
+## Incoming 24.1019
+
+
+- (24.07/GIT/SWAGGER) Cómo documentar tus APIs NodeJS con Swagger - [#programacionenespañol](https://www.youtube.com/hashtag/programacionenespa%C3%B1ol) https://www.youtube.com/watch?v=GaxhRurZ26E <br> ![image](https://github.com/user-attachments/assets/dde15764-4464-4733-9672-092931ed1d58)
+
+- (24.04/GPT) How to Create and Test API with Swagger Tutorial - For Dummies [Codemify](https://www.youtube.com/@Codemify) https://www.youtube.com/watch?v=4sR77vaEhy8&t=792s <br> ![image](https://github.com/user-attachments/assets/abd1ea14-1df5-4b44-b7e5-aaa221e524a8)
+
+- (21.12/GIT/OBNOX) How to Deploy a Docker App to AWS ECS [Laith Academy](https://www.youtube.com/@laithacademy) https://www.youtube.com/watch?v=YDNSItBN15w <br> ![image](https://github.com/user-attachments/assets/fe83a4e7-d809-4117-b419-a0276b23a414)
+
+- (22.05/GIT) How to Deploy FastAPI on AWS EC2: Quick and Easy Steps! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=SgSnz7kW-Ko <br> ![image](https://github.com/user-attachments/assets/70253d0c-1147-4083-9707-e7625b34916f)
+
+- (24.02/GIT/47mins) AWS Project - Deploy Docker Container to AWS ECS Automatically with CI CD Pipeline | Step by Step [Scale-Up Saa](https://www.youtube.com/@ScaleUpSaaS) https://www.youtube.com/watch?v=knFabwOn1JE <br> ![image](https://github.com/user-attachments/assets/86b03027-c5fa-443f-ba03-570f04ef4d4f)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Incoming 24.1017
 
