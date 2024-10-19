@@ -2,38 +2,27 @@
 
 # AWS TODO (videos)
 
-## Profession
+## Professional overview
+- app.erase.io
+- (24.04/17mins) 7 Ways to Deploy Containers on AWS [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=vIYSfscsHGQ <br> ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
+- (24.03/37mins) Top AWS Services For Backend Developers [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=UxIpAuIaV1E <br> ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 - (24.04) Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=bYoSDUkNAaE <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 - (23.08) How I Would Learn AWS Today (after 10 years of cloud experience) [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=LTH9m4HkeYY&t=1170s <br> ![image](https://github.com/user-attachments/assets/8ad0f282-96c3-4dbf-bb40-ba058e3a7576)
 - (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 
 ## Incoming 24.1019
-
-
 - (24.07/GIT/SWAGGER) Cómo documentar tus APIs NodeJS con Swagger - [#programacionenespañol](https://www.youtube.com/hashtag/programacionenespa%C3%B1ol) https://www.youtube.com/watch?v=GaxhRurZ26E <br> ![image](https://github.com/user-attachments/assets/dde15764-4464-4733-9672-092931ed1d58)
-
 - (24.04/GPT) How to Create and Test API with Swagger Tutorial - For Dummies [Codemify](https://www.youtube.com/@Codemify) https://www.youtube.com/watch?v=4sR77vaEhy8&t=792s <br> ![image](https://github.com/user-attachments/assets/abd1ea14-1df5-4b44-b7e5-aaa221e524a8)
-
 - (21.12/GIT/OBNOX) How to Deploy a Docker App to AWS ECS [Laith Academy](https://www.youtube.com/@laithacademy) https://www.youtube.com/watch?v=YDNSItBN15w <br> ![image](https://github.com/user-attachments/assets/fe83a4e7-d809-4117-b419-a0276b23a414)
-
 - (22.05/GIT) How to Deploy FastAPI on AWS EC2: Quick and Easy Steps! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=SgSnz7kW-Ko <br> ![image](https://github.com/user-attachments/assets/70253d0c-1147-4083-9707-e7625b34916f)
-
 - (24.02/GIT/47mins) AWS Project - Deploy Docker Container to AWS ECS Automatically with CI CD Pipeline | Step by Step [Scale-Up Saa](https://www.youtube.com/@ScaleUpSaaS) https://www.youtube.com/watch?v=knFabwOn1JE <br> ![image](https://github.com/user-attachments/assets/86b03027-c5fa-443f-ba03-570f04ef4d4f)
-
 - (22.06/22mins) Deploy FastAPI on AWS Lambda ⚡ Serverless hosting! [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=RGIM4JfsSk0&t=451s <br> ![image](https://github.com/user-attachments/assets/70253d0c-1147-4083-9707-e7625b34916f)
-
 - (23.10/GIT) Hosting a Docker Container on AWS EC2 Free Tier in under 12 minutes [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=qNIniDftAcU <br>  ![image](https://github.com/user-attachments/assets/27ad10cc-69a9-4ecb-a0bf-fa64d116b04c)
-
 - (23.01/GIT) Deploy FastApi to Aws Lambda for Serverless Hosting! [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=rpVLOVeky6A <br>  ![image](https://github.com/user-attachments/assets/27ad10cc-69a9-4ecb-a0bf-fa64d116b04c)
-
 - (21.08/GIT) FastAPI AWS Lambda Deployment with GitHub Actions Pipeline [Very Academy](https://www.youtube.com/@veryacademy) https://www.youtube.com/watch?v=UauMQGqaxGo&list=PL_CZEW3OjjoxI5W-s5GsTaVYgWh8U1hOl <br> ![image](https://github.com/user-attachments/assets/8ee098e0-220c-4911-8c2c-1032f9ee96a8)
-
 - (23.10/GIT) Hosting a Docker Container on AWS EC2 Free Tier in under 12 minutes [Vincent Stevenson](https://www.youtube.com/@VincentStevenson) https://www.youtube.com/watch?v=qNIniDftAcU <br>  ![image](https://github.com/user-attachments/assets/27ad10cc-69a9-4ecb-a0bf-fa64d116b04c)
-
 - (23.07) Deploy FastAPI on AWS Lambda | In 9 MINUTES [Eric Roby](https://www.youtube.com/@codingwithroby) https://www.youtube.com/watch?v=7-CvGFJNE_o <br> ![image](https://github.com/user-attachments/assets/a5c0148f-e3ec-46f0-b944-2837588f0a24)
-
 - (24.05/GIT/32mins) Deploying a Flask Web App on AWS EC2 (Gunicorn + Apache w/ SSL Certificate) [Unconventional Coding](https://www.youtube.com/@unconv) https://www.youtube.com/watch?v=_g2cH8woUzs <br> ![image](https://github.com/user-attachments/assets/c0f0cc1d-7dd5-4844-8c02-d1d6594d2d26)
-
 
 
 
