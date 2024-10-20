@@ -53,7 +53,7 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 ## 8 networking, websites
 
 
-- **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx** (mainly GPT and product docs as guide). Setup ziptieai.org (registered on Squarespace) on AWS LightSail with Wordpress.  <br> ![ziptieai_thumbnail](https://github.com/user-attachments/assets/7097baea-f826-412f-9e5d-862ce28b6063)
+- **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx** (mainly GPT and product docs as guide). Setup ziptieai.org (registered on Squarespace) on AWS LightSail with Wordpress.  <br> ![ziptieai_thumbnail2](https://github.com/user-attachments/assets/6a7009b9-3e5c-4060-90da-c490d3b8da18)
 - (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)  This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs.
 
 
