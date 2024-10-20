@@ -22,6 +22,7 @@ My goal in this part is to
 ## 2024.1020 new files (need to sort later) 
 Past several days some challenging examples (and several failures)... not have time to organize them on this page... will do later... only 5/9 were OK...
 - 62.1_(OK)_#229_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
+  - try to put on ziptieai.net (route53) ??
 - **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx**
 - 62.1_(FAIL)_#226_aws_apprunner_swagger_nodejs_GPT_v01_24.1019.docx
 - 62.1_(OK)_#225_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx
