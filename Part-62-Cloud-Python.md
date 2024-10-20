@@ -17,7 +17,7 @@ My goal in this part is to
 - so i organize the videos by ~6 topics (on this page) then
 - list in [__DVA-C02_plan_v01_24.1011.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (my DVA-C02 study plan) for each test task statement bullet (there are about ~135 bullets) the video docx id# (for example #213) "** 
 
-
+<br>
 
 ## 2024.1020 new files (need to sort later) 
 - 62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx
