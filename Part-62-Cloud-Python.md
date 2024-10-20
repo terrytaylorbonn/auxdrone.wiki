@@ -9,7 +9,7 @@
 This page lists the 
 - demos i have done (or almost got done). 
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
-- currently ~18 total
+- currently ~22 OK (working) total
 
 My goal in this part is to 
 - get hands-on demos (mainly youtube videos) for all items in the AWS Certified Developer - Associate (DVA-C02) cert test.
@@ -19,7 +19,15 @@ My goal in this part is to
 
 
 
-
+## 2024.1020 new files (need to sort later) 
+- 62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx
+- 62.1_(FAIL)_#226_aws_apprunner_swagger_nodejs_GPT_v01_24.1019.docx
+- 62.1_(OK)_#225_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx
+- 62.1_(OK)_#224_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx
+- 62.1_(FAIL-HACK)_#223_aws_fastapi_lambda_PIXEGAMI_v01_24.1018.docx
+- 62.1_(FAIL)_#222_aws_fastapi_cloudrun_ST_v01_24.1018.docx
+- 62.1_(OK-TODO)_#221_aws_ec2_flask_VINCENT_v01_24.1017.docx
+- 62.1_(STUCK)_#220_react_app_with swagger_GOOGLE-AI_v01_24.1017.docx
 
 <br>
 
