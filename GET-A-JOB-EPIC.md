@@ -34,15 +34,15 @@ I've been working on (1) API programming (FastAPI, Flask, etc) and (2) auto-gene
 #### 1b [API docs (hosted)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
 I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
-- Git Wiki @ github.com/terrytaylorbonn/auxdrone/wiki
-- Google drive @ drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm
+- Git Wiki @ [github.com/terrytaylorbonn/auxdrone/wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
+- Google drive @ [drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 - Domain 1 (Squarespace) URLs
-  - ziptieai.com (Jekyll)
-  - ziptieai.com/docs (ReadTheDocs (Sphinx)) 
-  - scalar.ziptieai.com/reference (Scalar.com swagger) 
-  - gitbook.ziptieai.com (Gitbook swagger) 
+  - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
+  - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site) (Gitbook swagger; $79/month for custom URL?) 
 - Domain 2 (Squarespace) URLs
-  - ziptieai.org (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
+  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
 - Domain 3 (AWS Route53) 
   - ziptieai.net (not used)
 
