@@ -17,7 +17,7 @@ It'd be nice to have a job again :) So I decided to switch gears.
 
 ## Current activities
 
-Starting 2024 4th quarter, I put together this epic that focues on the following 3 areas. 
+So starting 2024 4th quarter, I put together this epic that focues on the following 3 areas. 
 
 <br>
 
