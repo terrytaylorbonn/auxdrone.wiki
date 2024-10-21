@@ -23,7 +23,7 @@ So I decided to switch gears to a "get a job" epic that focuses on:
 
 #### 1a [APIs (+ generated API docs)](Part-63-APIs)
 
-I decided to "deep dive" into (1) API tech (FastAPI, Flask, etc) and (1) auto-generated API docs. The following diagram summarizes.
+Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) auto-generated API docs. 
 
 ![image](https://github.com/user-attachments/assets/bcca123d-f4fb-4501-9fd6-91262b1e265c)
 
@@ -32,6 +32,7 @@ I decided to "deep dive" into (1) API tech (FastAPI, Flask, etc) and (1) auto-ge
 
 #### 1b [API docs (hosted)](Part-63-APIs)
 
+![image](https://github.com/user-attachments/assets/9228df51-da5c-470e-910e-1cc149d8202e)
 
 
 <br>
