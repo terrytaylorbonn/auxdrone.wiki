@@ -15,14 +15,14 @@ I searched for a job, but no luck. What I needed most was more software experien
 ## Current activities (4th quarter 2024)
 
 So I decided to switch gears to a "get a job" epic that focuses on:
-- **1 APIs / API docs**. I've done a lot of API doc work before (all of which was limited to non-public customer audiences). I am now brushing up on some things, deep diving on others.
+- **1 APIs / API docs** ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). I've done a lot of API doc work before (all of which was limited to non-public customer audiences). I am now brushing up on some things, deep diving on others.
 - **2 AWS (cloud)**. Using AWS to create APIs and API docs, or to quickly configure some complex ecosystems (like AI or CI/CD with CodeCatalyst).  
 - **3 Python / Javascript**. I am taking a college course in Python October-December 2024 (I've only self-studied Python).  Probably need to do also take a Javascript class sometime.
 
 
 <br>
 
-#### 1a [APIs (+ generated API docs)](APIs-and-API-docs)
+#### 1a [APIs (+ generated API docs)](APIs-and-API-docs) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
 I've been working on (1) API programming (FastAPI, Flask, etc) and (2) auto-generated API docs. 
 
@@ -31,7 +31,7 @@ I've been working on (1) API programming (FastAPI, Flask, etc) and (2) auto-gene
 <br>
 
 
-#### 1b [API docs (hosted)](APIs-and-API-docs)
+#### 1b [API docs (hosted)](APIs-and-API-docs) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
 I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
 - Git Wiki @ github.com/terrytaylorbonn/auxdrone/wiki
