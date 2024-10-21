@@ -43,7 +43,8 @@ I am using the AWS Developer Associate certification DVA-C02 docs as a guide/veh
 ![image](https://github.com/user-attachments/assets/8124574b-9612-4fa4-92dd-5a914d06c9b4)
 
 
-![image](https://github.com/user-attachments/assets/3c726761-5f9c-4abf-95d1-136e72934b56)
+![image](https://github.com/user-attachments/assets/fd86c336-b9b5-4b45-bb82-93c78def6291)
+
 
 ![image](https://github.com/user-attachments/assets/324d2f76-6091-41b1-82fb-a029650800dd)
 
