@@ -15,7 +15,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 <br>
 
-(TODO API/AWS DIAGRAM MONDAY)
+(TODO: API/AWS DIAGRAM MONDAY)
 
 <br>
 
