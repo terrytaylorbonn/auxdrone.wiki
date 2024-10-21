@@ -18,12 +18,16 @@ The focus of my contracts for the past several years has been API documentation.
 
 ![image](https://github.com/user-attachments/assets/e38fe607-b0e1-43a2-a55f-e1c3ed9f679d)
 
+
+<br>
+
 #### (62) [AWS](Part-62-AWS)
 
 I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
 
 
 
+<br>
 
 #### (61) [Python / Javascript](Part-62b-Python)
 
