@@ -2,7 +2,10 @@
 
 24.1020
 
-- *24.1013 [Epic 6 "Get a job"](Epic-6-Get-a-job). My focus for the foreseeable future.* 
-- **[AI DRONE OVERVIEW](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)**
+- [Epic 6 "Get a job"](Epic-6-Get-a-job). After having reached my AI drone goals, in September 2024 my focus has been 
+  - AWS
+  - Python / Javascript
+  - APIs / API docs
+- [AI drone overview](AI-drone-overview).  
 
 
