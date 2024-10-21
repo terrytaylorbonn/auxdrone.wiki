@@ -21,7 +21,7 @@ So I decided to switch gears to a "get a job" epic that focuses on:
 
 <br>
 
-#### 1a [APIs (+ generated API docs)](Part-63-APIs)
+#### 1a [APIs (+ generated API docs)](APIs-and-API-docs)
 
 Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) auto-generated API docs. 
 
@@ -30,7 +30,7 @@ Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) a
 <br>
 
 
-#### 1b [API docs (hosted)](Part-63-APIs)
+#### 1b [API docs (hosted)](APIs-and-API-docs)
 
 Past few months I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
 - Git Wiki @ github.com/terrytaylorbonn/auxdrone/wiki
@@ -45,14 +45,11 @@ Past few months I've also been focusing on (1) "manually" publishing an OpenAPI 
 - Domain 3 (AWS Route53) 
   - ziptieai.net (not used)
 
-
-
-
 ![image](https://github.com/user-attachments/assets/942050f6-4de0-424a-9359-eeb1049c14e8)
 
 <br>
 
-#### 2 [AWS](Part-62-AWS)
+#### 2 [AWS](AWS)
 
 I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
 
@@ -74,7 +71,7 @@ I am using the AWS Developer Associate certification DVA-C02 docs as a guide/veh
 
 <br>
 
-#### 3 [Python / Javascript](Part-62b-Python)
+#### 3 [Python / Javascript](Python)
 
 Taking a mid-level uni course Oct-Dec 2024.
 
