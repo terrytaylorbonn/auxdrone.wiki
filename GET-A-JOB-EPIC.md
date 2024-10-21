@@ -24,7 +24,7 @@ So I decided to switch gears to a "get a job" epic that focuses on:
 
 #### 1a [APIs (+ generated API docs)](APIs-and-API-docs)
 
-Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) auto-generated API docs. 
+I've been working on (1) API programming (FastAPI, Flask, etc) and (2) auto-generated API docs. 
 
 ![image](https://github.com/user-attachments/assets/bcca123d-f4fb-4501-9fd6-91262b1e265c)
 
@@ -33,7 +33,7 @@ Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) a
 
 #### 1b [API docs (hosted)](APIs-and-API-docs)
 
-Past few months I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
+I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
 - Git Wiki @ github.com/terrytaylorbonn/auxdrone/wiki
 - Google drive @ drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm
 - Domain 1 (Squarespace) URLs
