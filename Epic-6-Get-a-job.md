@@ -2,7 +2,16 @@
 
 <!-- # EPIC 6 – "Get a job" -->
 
-Building AI drones was a rewarding experience. Now I need a job. :) Time to switch gears.
+Building AI drones was a rewarding experience. But there were challenges 
+- Chinese quality components and chaotic open source SW.
+- The enormous effort required to configure the companion computer. From what i have read, this has only gotten worse with the Nvidia Orin Nano. At least with AWS I can focus on the AI (not the CC).
+- Could not find a job building drones (they needed someone with more software experience; thus my current focus).  
+
+It'd be nice to have a job again :) So I decided to switch gears.
+- APIs / API docs. I've done a lot of this work before. Need to brush up on some things.
+- AWS (cloud). You can do amazing things quickly in AWS, and more easily put together big confiurations (like CI/CI with CodeCatalyst).
+- Python / Javascript. I had a few job possibilities, but they needed someone with more software experience.  
+
 
 <br>
 
@@ -37,11 +46,7 @@ Taking a mid-level uni course Oct-Dec 2024.
 
 <br>
 
-## Why the current focus
 
-- You can do amazing things quickly in AWS (unlike the drone world of Chinese quality components and chaotic open source SW).
-- The big problem with AI for drones is the enormous effort required to configure the companion computer. From what i have read, this has only gotten worse with the Nvidia Orin Nano. At least with AWS I can focus on the AI (not the CC).
-- Could not find a job building drones (they needed someone with more software experience; thus my current focus).  
 
 <br><br>
 <br><br>
