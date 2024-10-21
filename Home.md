@@ -4,11 +4,11 @@
 
 This wiki has 2 main parts. 
 
-- [Epic 6 "Get a job"](Epic-6-Get-a-job). After having reached my AI drone goals, in September 2024 my focus has been 
+- **["Get a job"](Epic-6-Get-a-job)**. After having reached my AI drone goals, in September 2024 my focus has been 
   - AWS
   - Python / Javascript
   - APIs / API docs
-- [AI drone overview](AI-drone-overview). Completed the following projects (and documented):
+- **[AI drone overview](AI-drone-overview) (and epics 1-8)**. Completed the following projects (and documented):
   - AI examples
   - Drone simulation 
   - FPV and Pixhawk drone builds
