@@ -8,7 +8,7 @@
 ------------
 
 
-**["GET A JOB"](Epic-6-Get-a-job)** OVERVIEW
+**["GET A JOB"](Epic-6-Get-a-job)** EPIC
 
 
 **(62) [AWS](Part-62-AWS)**
