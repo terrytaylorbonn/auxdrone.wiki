@@ -10,15 +10,22 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 Starting 2024 4th quarter, I put together this epic that focues on the following 3 areas. 
 
-#### (63)  [APIs](Part-63-APIs). 
+#### (63)  [APIs / API docs](Part-63-APIs)
 
 The focus of my contracts for the past several years has been API documentation. All of those API's were confidential and limited to a custom audience, so I could post anything on my website. So I decided to "deep dive" in all the API tech (FastAPI, etc) and API doc tech (Swagger, Swashbucke, publishing, etc). The following diagram summarizes what I've been doing the past couple of months.
 
 ![image](https://github.com/user-attachments/assets/e38fe607-b0e1-43a2-a55f-e1c3ed9f679d)
 
-#### (62) [AWS](Part-62-AWS). Prepare for DVA-C02 (a multiple choice test). The intent is to use DVA-C02 as a guide/vehicle for learning AWS (and general cloud) skills.
+#### (62) [AWS](Part-62-AWS)
 
-#### (61) [Python](Part-62b-Python). Taking a mid-level uni course Oct-Dec 2024.
+I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
+
+
+
+
+#### (61) [Python / Javascript](Part-62b-Python)
+
+Taking a mid-level uni course Oct-Dec 2024.
 
 <br>
 
