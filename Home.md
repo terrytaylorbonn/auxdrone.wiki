@@ -2,7 +2,7 @@
 
 24.1021
 
-This wiki is organized by epics. Tech details (lab notes) are in the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
+This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
  
 
 - **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024 focusing on: 
