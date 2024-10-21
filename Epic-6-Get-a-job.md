@@ -4,6 +4,9 @@
 
 Building AI drones was a rewarding experience. Now I need a job. :) Time to switch gears.
 
+<br>
+
+
 ### Current activities
 
 - 2024 4th quarter (NOW): Focusing on this epic which covers  
