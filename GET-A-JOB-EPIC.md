@@ -16,7 +16,7 @@ I searched for a job, but no luck. What I needed most was more software experien
 
 So I decided to switch gears to a "get a job" epic that focuses on:
 - **1 APIs / API docs** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). I've done a lot of API doc work before (all of which was limited to non-public customer audiences). I am now brushing up on some things, deep diving on others.
-- **2 AWS (cloud)** ([(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Using AWS to create APIs and API docs, or to quickly configure some complex ecosystems (like AI or CI/CD with CodeCatalyst).  
+- **2 AWS (cloud)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Using AWS to create APIs and API docs, or to quickly configure some complex ecosystems (like AI or CI/CD with CodeCatalyst).  
 - **3 Python / Javascript**. I am taking a college course in Python October-December 2024 (I've only self-studied Python).  Probably need to do also take a Javascript class sometime.
 
 
@@ -50,7 +50,7 @@ I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (
 
 <br>
 
-#### 2 [AWS](AWS) ([(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+#### 2 [AWS](AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
 
