@@ -4,14 +4,11 @@
 
 **[Home](Home)** 
 
-------------
-
-**CURRENT AWS / PYTHON / API PROJECTS**
 
 ------------
 
 
-**EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
+**["GET A JOB - OVERVIEW"](Epic-6-Get-a-job)**
 
 
 **(62) [AWS](Part-62-AWS)**
