@@ -11,9 +11,6 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
   - (61) [Python](Part-62b-Python). Taking a mid-level uni course Oct-Dec 2024.
   - (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. My next job will probably be documenting APIs.
 
-### Recent past activities
-- 2023 4th quarter: AI, drone simulation.
-- 2024 1st half: AI drones. I successfully built and flew an AI drone without assistance. Along the way I mastered quite a bit of AI/drone tech. 
 
 ### Why the current focus
 
@@ -46,6 +43,11 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 <br>
 
 ----
+
+### Recent past activities
+- 2023 4th quarter: AI, drone simulation.
+- 2024 1st half: AI drones. I successfully built and flew an AI drone without assistance. Along the way I mastered quite a bit of AI/drone tech. 
+
 
 <!-- [Epic 6 Project management](Epic-6-Project-management) added (includes **[APIs/SDK docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-63-APIs)**.* -->
 
