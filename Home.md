@@ -6,12 +6,7 @@ This wiki is organized by epics. [gdrive](https://drive.google.com/drive/folders
  
 
 - **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024 focusing on: 
-  - APIs / API docs
-    - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
-    - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
-    - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
-    - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
-    - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
+  - APIs / API docs (example links: [ziptieai.com](https://ziptieai.com/), [docs.ziptieai.com](https://docs.ziptieai.com/), [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference), [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2), [ziptieai.org](https://www.ziptieai.org/)
   - AWS
   - Python / Javascript
 
