@@ -14,7 +14,7 @@ Building AI drones was a rewarding experience. But there were challenges:
 ## Current activities (4th quarter 2024)
 
 So I decided to switch gears to a "get a job" epic that focuses on:
-- **1 APIs / API docs**. I've done a lot of this work before. Now brushing up on some things, deep diving on others.
+- **1 APIs / API docs**. I've done a lot of API doc work before (all of which was limited to customer audiences). Now brushing up on some things, deep diving on others.
 - **2 AWS (cloud)**. Use AWS to create APIs and API docs, or to quickly configure some complex ecosystems (like AI or CI/CD with CodeCatalyst).  
 - **3 Python / Javascript**. Taking a college course in Python October-December 2024 (I've only self-studied Python).  
 
@@ -23,10 +23,9 @@ So I decided to switch gears to a "get a job" epic that focuses on:
 
 #### 1a [APIs (+ generated API docs)](Part-63-APIs)
 
-The focus of my contracts for the past several years has been API documentation. All of those API's were confidential and limited to a customer audience, so I could not post anything on my website. So I decided to "deep dive" in all the API tech (FastAPI, etc) and API doc tech (Swagger, Swashbucke, publishing, etc) and document my efforts and demos. The following diagram summarizes what I've been doing the past couple of months.
+I decided to "deep dive" into (1) API tech (FastAPI, Flask, etc) and (1) auto-generated API docs. The following diagram summarizes.
 
-
-![image](https://github.com/user-attachments/assets/130a6490-044c-4c10-890a-70f818fbcc9f)
+![image](https://github.com/user-attachments/assets/398c347a-b48e-4b5f-95bd-9a2a814a71f8)
 
 <br>
 
