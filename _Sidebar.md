@@ -36,7 +36,7 @@
 
 ----------------------
 
-**ORIGINAL DRONE WIKI**
+**PREVIOUS AI DRONE PROJECTS**
 
 ----------------------
 
