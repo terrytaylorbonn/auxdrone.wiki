@@ -32,7 +32,7 @@ Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) a
 
 #### 1b [API docs (hosted)](Part-63-APIs)
 
-![image](https://github.com/user-attachments/assets/ca1b5067-b0d7-4136-9deb-d5087c55e62c)
+![image](https://github.com/user-attachments/assets/942050f6-4de0-424a-9359-eeb1049c14e8)
 
 <br>
 
