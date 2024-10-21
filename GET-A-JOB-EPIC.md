@@ -2,7 +2,7 @@
 
 <!-- # EPIC 6 – "Get a job" -->
 
-Building AI drones (epics 1-8) was a rewarding experience. But there were challenges: 
+Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
 - Chinese quality components and open source SW (what my budget allowed).
 - The companion computer (Jetson Nano). From what i have read, the Nvidia Orin Nano is more challenging (especially when working alone). 
 
