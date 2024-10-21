@@ -8,7 +8,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 ## Current activities
 
-Starting 2024 4th quarter, focusing on this epic which covers  
+Starting 2024 4th quarter, I put together this epic that focues on the following 3 areas. 
 
 #### (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. My next job will probably be documenting APIs.
 
