@@ -11,7 +11,7 @@
 
 **["GET A JOB"](Epic-6-Get-a-job) EPIC**
 
-**(63) [APIs](Part-63-APIs)**  
+**(63) [APIs / API docs](Part-63-APIs)**  
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
   - [63.1 API only](63.1-Create-API) 
@@ -31,7 +31,7 @@
   - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
   - [62.5 My projects](Part-62.5-AWS-Patterns)
 
-**(61) [Python](Part-62b-Python)**
+**(61) [Python / Javascript](Part-62b-Python)**
  
 
 ----------------------
