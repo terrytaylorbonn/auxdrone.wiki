@@ -40,7 +40,7 @@ I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (
   - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
   - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
-  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site) (Gitbook swagger; $79/month for custom URL?) 
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
 - Domain 2 (Squarespace) URLs
   - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
 - Domain 3 (AWS Route53) 
