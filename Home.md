@@ -8,8 +8,8 @@
     - *[**62.1 Learning approach / DVA-C02**](https://github.com/terrytaylorbonn/auxdrone/wiki/61.0-DVA-C02)*
     - *[62.2 Completed demos (videos)](Part-62-Cloud-Python) (demos I've done on my AWS account)*
     - *[62.4 CodeCatalyst OK](Part-62.4-AWS-Code-Catalyst) (awesome AWS CI/CD tool.. 3/3 demos worked on my aws)*
-  - *[Python](Part-62b-Python) (TODO).*
-  - *[APIs](Part-63-APIs).*
+  - *[Python / Javascript](Part-62b-Python) (TODO).*
+  - *[APIs / API docs](Part-63-APIs).*
 
 <!-- - *[62.5 AWS Patterns](Part-62.5-AWS-Patterns) (My future intro via examples to AWS, after I have learned more ropes...)* -->
 
