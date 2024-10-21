@@ -50,7 +50,7 @@ I am using the AWS Developer Associate certification DVA-C02 docs as a guide/veh
 
 ##### 2.4 For example, setting up a CI/CD pipeline (this has become even easier with CodeCatalyst).
 
-![image](https://github.com/user-attachments/assets/b8b33765-a364-4095-ad63-6d77dba6fff0)
+![image](https://github.com/user-attachments/assets/0a9ea75f-988f-45c9-90b5-7cb223b0504d)
 
 <br>
 
