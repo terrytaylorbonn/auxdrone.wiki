@@ -10,6 +10,8 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 
 Starting 2024 4th quarter, I put together this epic that focues on the following 3 areas. 
 
+<br>
+
 #### (63)  [APIs / API docs](Part-63-APIs)
 
 The focus of my contracts for the past several years has been API documentation. All of those API's were confidential and limited to a custom audience, so I could post anything on my website. So I decided to "deep dive" in all the API tech (FastAPI, etc) and API doc tech (Swagger, Swashbucke, publishing, etc). The following diagram summarizes what I've been doing the past couple of months.
