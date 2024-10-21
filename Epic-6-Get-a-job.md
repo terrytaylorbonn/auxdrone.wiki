@@ -15,7 +15,7 @@ Building AI drones was a rewarding experience. But there were challenges:
 
 So I decided to switch gears to a "get a job" epic that focuses on:
 - **1 APIs / API docs**. I've done a lot of this work before. Now brushing up on some things, deep diving on others.
-- **2 AWS (cloud)**. Use AWS to create APIs and API docs, or just do quickly some previous complex jobs (like AI or CI/CD with CodeCatalyst).  
+- **2 AWS (cloud)**. Use AWS to create APIs and API docs, or to quickly configure some complex environments (like AI or CI/CD with CodeCatalyst).  
 - **3 Python / Javascript**. Taking a college course in Python October-December 2024 (I've only self-studied Python).  
 
 
