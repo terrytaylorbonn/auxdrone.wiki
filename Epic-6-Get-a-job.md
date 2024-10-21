@@ -38,7 +38,7 @@ I am using the AWS Developer Associate certification DVA-C02 docs as a guide/veh
 
 ##### 2.1 AWS is convenient for publishing AI docs.
 
-![image](https://github.com/user-attachments/assets/8124574b-9612-4fa4-92dd-5a914d06c9b4)
+![image](https://github.com/user-attachments/assets/529088b3-7980-463d-bee4-148d595d6a28)
 
 ##### 2.2 And also for publishing the APIs.
 
