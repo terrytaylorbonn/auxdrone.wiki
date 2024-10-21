@@ -5,7 +5,8 @@
 Building AI drones (epics 1-8) was a rewarding experience. But there were challenges: 
 - Chinese quality components and open source SW (what my budget allowed).
 - The companion computer (Jetson Nano). From what i have read, the Nvidia Orin Nano is more challenging (especially when working alone). 
-- I needed more software experience (Python/Javascript).  
+
+I searched for a job, but no luck. What I needed most was more software experience (Python/Javascript).  
 
 
 
@@ -14,9 +15,9 @@ Building AI drones (epics 1-8) was a rewarding experience. But there were challe
 ## Current activities (4th quarter 2024)
 
 So I decided to switch gears to a "get a job" epic that focuses on:
-- **1 APIs / API docs**. I've done a lot of API doc work before (all of which was limited to customer audiences). Now brushing up on some things, deep diving on others.
-- **2 AWS (cloud)**. Use AWS to create APIs and API docs, or to quickly configure some complex ecosystems (like AI or CI/CD with CodeCatalyst).  
-- **3 Python / Javascript**. Taking a college course in Python October-December 2024 (I've only self-studied Python).  
+- **1 APIs / API docs**. I've done a lot of API doc work before (all of which was limited to non-public customer audiences). I am now brushing up on some things, deep diving on others.
+- **2 AWS (cloud)**. Using AWS to create APIs and API docs, or to quickly configure some complex ecosystems (like AI or CI/CD with CodeCatalyst).  
+- **3 Python / Javascript**. I am taking a college course in Python October-December 2024 (I've only self-studied Python).  Probably need to do also take a Javascript class sometime.
 
 
 <br>
