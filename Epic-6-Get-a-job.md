@@ -14,9 +14,9 @@ Building AI drones was a rewarding experience. But there were challenges:
 ## Current activities (4th quarter 2024)
 
 So I decided to switch gears to a "get a job" epic that focuses on:
-- 1 APIs / API docs. I've done a lot of this work before. Now brush up on some things, deep diving on others.
-- 2 AWS (cloud). You can do amazing things quickly in AWS (like AI or CI/CD with CodeCatalyst).  
-- 3 Python / Javascript. Taking a college course in Python October-December 2024 (I've only self-studied Python).  
+- **1 APIs / API docs**. I've done a lot of this work before. Now brush up on some things, deep diving on others.
+- **2 AWS (cloud)**. You can do amazing things quickly in AWS (like AI or CI/CD with CodeCatalyst).  
+- **3 Python / Javascript**. Taking a college course in Python October-December 2024 (I've only self-studied Python).  
 
 
 <br>
