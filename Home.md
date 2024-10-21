@@ -16,4 +16,3 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
   - FPV and Pixhawk drone builds
   - Drone AI (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
 
-Note: The "aux" in "auxdrone" is part of the name of a drone NGO.  
