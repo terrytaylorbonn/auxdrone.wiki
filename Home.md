@@ -4,7 +4,7 @@
 
 This wiki has 2 main parts. 
 
-- **["GET A JOB" EPIC](Epic-6-Get-a-job)**. After having reached my AI drone goals in September 2024, I started this epic that focuses on: 
+- **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. After having reached my AI drone goals in September 2024, I started this epic that focuses on: 
   - APIs / API docs
   - AWS
   - Python / Javascript
