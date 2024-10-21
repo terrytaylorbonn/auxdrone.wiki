@@ -25,7 +25,19 @@ So starting 2024 4th quarter, I put together this "Get a job" epic that focuses 
 
 The focus of my contracts for the past several years has been API documentation. All of those API's were confidential and limited to a custom audience, so I could post anything on my website. So I decided to "deep dive" in all the API tech (FastAPI, etc) and API doc tech (Swagger, Swashbucke, publishing, etc). The following diagram summarizes what I've been doing the past couple of months.
 
+![image](https://github.com/user-attachments/assets/8124574b-9612-4fa4-92dd-5a914d06c9b4)
+
+
+![image](https://github.com/user-attachments/assets/13fd5fe5-4316-43b9-85b4-d4bdbeeedd4e)
+
 ![image](https://github.com/user-attachments/assets/e38fe607-b0e1-43a2-a55f-e1c3ed9f679d)
+
+![image](https://github.com/user-attachments/assets/c50cef31-a4e4-4272-ad01-0d1d901a01a3)
+
+![image](https://github.com/user-attachments/assets/3c726761-5f9c-4abf-95d1-136e72934b56)
+
+![image](https://github.com/user-attachments/assets/324d2f76-6091-41b1-82fb-a029650800dd)
+
 
 
 <br>
