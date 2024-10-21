@@ -4,7 +4,7 @@
 
 Building AI drones was a rewarding experience. Now I need a job. :) Time to switch gears.
 
-
+<br>
 
 ## Current activities
 
