@@ -12,8 +12,7 @@ Starting 2024 4th quarter, focusing on this epic which covers
 
 #### (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. My next job will probably be documenting APIs.
 
-![image](https://github.com/user-attachments/assets/f8317e26-b274-4107-9116-efa96387acab)
-
+![image](https://github.com/user-attachments/assets/e38fe607-b0e1-43a2-a55f-e1c3ed9f679d)
 
 #### (62) [AWS](Part-62-AWS). Prepare for DVA-C02 (a multiple choice test). The intent is to use DVA-C02 as a guide/vehicle for learning AWS (and general cloud) skills.
 
