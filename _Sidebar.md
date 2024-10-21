@@ -8,7 +8,7 @@
 ------------
 
 
-**["GET A JOB - OVERVIEW"](Epic-6-Get-a-job)**
+**["GET A JOB"](Epic-6-Get-a-job)** OVERVIEW
 
 
 **(62) [AWS](Part-62-AWS)**
@@ -33,10 +33,6 @@
   - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
   - [63.X Notes](63.X-Notes) 
 
-
-----------------------
-
-**PREVIOUS AI DRONE PROJECTS**
 
 ----------------------
 
