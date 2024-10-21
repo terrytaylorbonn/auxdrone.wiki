@@ -3,7 +3,7 @@
 24.0930 Add these
 - (19.09!/GIT/2400) Autogenerating Swagger Documentation with Node & Express [Beyond Hello World](https://www.youtube.com/@beyondhelloworld5089) https://www.youtube.com/watch?v=apouPYPh_as
 - (21.01/GIT/2500) NodeJS Swagger API Documentation Tutorial Using Swagger JSDoc [Maksim Ivanov](https://www.youtube.com/@satansdeer1) https://www.youtube.com/watch?v=S8kmHtQeflo <br>  ![image](https://github.com/user-attachments/assets/5605971a-c5a6-4764-9c90-1c56b4df47fa)
-
+- Johson https://tomjohnson1492.gitbooks.io/documenting-rest-apis/content/publishingapis/pubapis_swagger_intro.html
 
 
 ## Wiki pages in this part
