@@ -2,8 +2,11 @@
 <!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
 
 ------------
+
 **CURRENT AWS / PYTHON / API PROJECTS**
+
 ------------
+
 
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
