@@ -11,16 +11,6 @@
 
 **["GET A JOB"](Epic-6-Get-a-job) EPIC**
 
-
-**(62) [AWS](Part-62-AWS)**
-  - [62.1 Learning approach / DVA-C02](61.0-DVA-C02)
-  - [62.2 Completed demos](Part-62-Cloud-Python)
-    - [(62.3 Todo demos)](Part-62-Cloud-Python-TODO)
-  - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
-  - [62.5 My projects](Part-62.5-AWS-Patterns)
-
-**(61) [Python](Part-62b-Python)**
- 
 **(63) [APIs](Part-63-APIs)**  
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
@@ -34,6 +24,15 @@
   - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
   - [63.X Notes](63.X-Notes) 
 
+**(62) [AWS](Part-62-AWS)**
+  - [62.1 Learning approach / DVA-C02](61.0-DVA-C02)
+  - [62.2 Completed demos](Part-62-Cloud-Python)
+    - [(62.3 Todo demos)](Part-62-Cloud-Python-TODO)
+  - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
+  - [62.5 My projects](Part-62.5-AWS-Patterns)
+
+**(61) [Python](Part-62b-Python)**
+ 
 
 ----------------------
 
