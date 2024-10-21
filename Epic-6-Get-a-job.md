@@ -34,6 +34,7 @@ Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) a
 
 Past few months I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
 - Git Wiki @ github.com/terrytaylorbonn/auxdrone/wiki
+- Google drive @ drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm
 - Domain 1 (Squarespace) URLs
   - ziptieai.com (Jekyll)
   - ziptieai.com/docs (ReadTheDocs (Sphinx)) 
