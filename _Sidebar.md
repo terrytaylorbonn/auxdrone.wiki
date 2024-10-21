@@ -2,7 +2,7 @@
 <!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
 
 
-**[Home](Home)** 
+**[Wiki home](Home)** 
 
 
 ------------
