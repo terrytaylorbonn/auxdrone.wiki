@@ -36,13 +36,21 @@ The focus of my contracts for the past several years has been API documentation.
 
 I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
 
+##### 2.1 AWS is convenient for publishing AI docs.
+
 ![image](https://github.com/user-attachments/assets/8124574b-9612-4fa4-92dd-5a914d06c9b4)
+
+##### 2.2 And also for publishing the APIs.
 
 ![image](https://github.com/user-attachments/assets/5be72e57-3bcb-44a8-b102-c52a8e6b8ef5)
 
-![image](https://github.com/user-attachments/assets/ffaaea2b-306c-48ab-86a8-c543c23a2e16)
+##### 2.3 My goal is not only API docs and APIs, but also the AWS toolset (note the AI tools). AWS makes it possible for me working alone to "spin up" some complex configurations.
 
 ![image](https://github.com/user-attachments/assets/324d2f76-6091-41b1-82fb-a029650800dd)
+
+##### 2.4 For example, setting up a CI/CD pipeline. This has become even easier with CodeCatalyst.
+
+![image](https://github.com/user-attachments/assets/ffaaea2b-306c-48ab-86a8-c543c23a2e16)
 
 
 <br>
