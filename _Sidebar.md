@@ -31,7 +31,7 @@
   - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
   - [62.5 My projects](Part-62.5-AWS-Patterns)
 
-**(61) [Python / Javascript](Part-62b-Python)**
+**(61) [Python (Javascript)](Part-62b-Python)**
  
 
 ----------------------
