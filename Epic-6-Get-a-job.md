@@ -3,7 +3,7 @@
 <!-- # EPIC 6 – "Get a job" -->
 
 Building AI drones was a rewarding experience. But there were challenges: 
-- Chinese quality components and open source SW (the best my budget could afford).
+- Chinese quality components and open source SW (what my budget allowed).
 - The companion computer (Jetson Nano). From what i have read, the Nvidia Orin Nano is more challenging (especially when working alone). 
 - The jobs required more software experience.  
 
