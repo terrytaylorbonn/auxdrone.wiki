@@ -3,8 +3,8 @@
 <!-- # EPIC 6 – "Get a job" -->
 
 Building AI drones was a rewarding experience. But there were challenges: 
-- Chinese quality components and open source SW.
-- The companion computer (Jetson Nano). From what i have read, the Nvidia Orin Nano is more challenging. 
+- Chinese quality components and open source SW (that was my budget).
+- The companion computer (Jetson Nano). From what i have read, the Nvidia Orin Nano is more challenging (especially when working alone). 
 - The jobs required more software experience.  
 
 I decided to switch gears, focus on:
@@ -15,9 +15,9 @@ I decided to switch gears, focus on:
 
 <br>
 
-## Current activities
+## Current activities (4th quarter 2024)
 
-So starting 2024 4th quarter, I put together this "Get a job" epic that focuses on the following 3 areas. 
+My current "Get a job" epic focuses on the following 3 areas. 
 
 <br>
 
