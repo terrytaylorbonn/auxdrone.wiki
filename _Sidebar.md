@@ -2,28 +2,6 @@
 <!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
 
 
-**[Home](Home)** 
-<!-- [Dont waste your time](Dont-waste-your-time) 24.0818 -->
-- [The race](The-race)
-- [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
-- [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
-- [Wiki organization (6 epics)](Wiki-organization) (outdated)
-- [Blog (latest)](Blog)
-  - [Blog (old)](Blog-(old))
-- [Conferences](Conferences) 
-
-
-**[Getting into the air ASAP](Getting-into-the-air-ASAP)**
-
-**(0) [Reference](Reference)**
-- [0.1 Drone/AI Concepts](Concepts)
-- [0.2 Shopping list](Shopping-list) 
-- [0.3 Tech overviews](Tech-overviews)
-- [0.4 Config files](Config-files)
-
-----------------------
-
-
 **EPIC 6 – ["Get a job" ](Epic-6-Get-a-job)**
 
 
@@ -51,6 +29,35 @@
 
 
 ----------------------
+
+**ORIGINAL DRONE WIKI**
+
+----------------------
+
+
+
+
+**[Home](Home)** 
+<!-- [Dont waste your time](Dont-waste-your-time) 24.0818 -->
+- [The race](The-race)
+- [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
+- [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
+- [Wiki organization (6 epics)](Wiki-organization) (outdated)
+- [Blog (latest)](Blog)
+  - [Blog (old)](Blog-(old))
+- [Conferences](Conferences) 
+
+
+**[Getting into the air ASAP](Getting-into-the-air-ASAP)**
+
+**(0) [Reference](Reference)**
+- [0.1 Drone/AI Concepts](Concepts)
+- [0.2 Shopping list](Shopping-list) 
+- [0.3 Tech overviews](Tech-overviews)
+- [0.4 Config files](Config-files)
+
+----------------------
+
 
 **EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)**
 
