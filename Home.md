@@ -4,12 +4,12 @@
 
 This wiki has 2 main parts. 
 
-- **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. After having reached my AI drone goals in September 2024, I started this epic that focuses on: 
+- **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024 focusing on: 
   - APIs / API docs
   - AWS
   - Python / Javascript
 
-- **[AI DRONE EPICS](AI-drone-overview)**. Epics 1-8 focus on:
+- **[AI DRONE EPICS](AI-drone-overview)**. I worked on epics 1-8 from Sept 2023 to Sept 2024 focusing on:
   - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
