@@ -7,7 +7,7 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 ### Current activities
 
 - 2024 4th quarter (NOW): Focusing on this epic which covers  
-  - (63)  [APIs](Part-63-APIs) *(see conceptual diagram below)*. The focus of my contracts for the past several years has been API documentation. My next job will probably be documenting APIs.
+  - (63)  [APIs](Part-63-APIs). The focus of my contracts for the past several years has been API documentation. My next job will probably be documenting APIs.
   - (62)  [AWS](Part-62-AWS). Prepare for DVA-C02 (a multiple choice test). The intent is to use DVA-C02 as a guide/vehicle for learning AWS (and general cloud) skills.
   - (61) [Python](Part-62b-Python). Taking a mid-level uni course Oct-Dec 2024.
 
@@ -17,10 +17,6 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 - You can do amazing things quickly in AWS (unlike the drone world of Chinese quality components and chaotic open source SW).
 - The big problem with AI for drones is the enormous effort required to configure the companion computer. From what i have read, this has only gotten worse with the Nvidia Orin Nano. At least with AWS I can focus on the AI (not the CC).
 - Could not find a job building drones (they needed someone with more software experience; thus my current focus).  
-
-### API concepts diagram 
-
-(TODO MONDAY)
 
 <br>
 <br><br>
