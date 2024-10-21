@@ -7,21 +7,21 @@ Building AI drones was a rewarding experience. But there were challenges:
 - The companion computer (Jetson Nano). From what i have read, the Nvidia Orin Nano is more challenging (especially when working alone). 
 - The jobs required more software experience.  
 
-I decided to switch gears, focus on:
-- APIs / API docs. I've done a lot of this work before. Now brush up on some things, deep diving on others.
-- AWS (cloud). You can do amazing things quickly in AWS (like AI or CI/CD with CodeCatalyst).  
-- Python / Javascript. Taking a college course in Python October-December 2024 (I've only self-studied Python).  
 
 
 <br>
 
 ## Current activities (4th quarter 2024)
 
-My current "Get a job" epic focuses on the following 3 areas. 
+So I decided to switch gears to a "get a job" epic that focuses on:
+- 1 APIs / API docs. I've done a lot of this work before. Now brush up on some things, deep diving on others.
+- 2 AWS (cloud). You can do amazing things quickly in AWS (like AI or CI/CD with CodeCatalyst).  
+- 3 Python / Javascript. Taking a college course in Python October-December 2024 (I've only self-studied Python).  
+
 
 <br>
 
-#### (63)  [APIs / API docs](Part-63-APIs)
+#### 1 [APIs / API docs](Part-63-APIs)
 
 The focus of my contracts for the past several years has been API documentation. All of those API's were confidential and limited to a customer audience, so I could not post anything on my website. So I decided to "deep dive" in all the API tech (FastAPI, etc) and API doc tech (Swagger, Swashbucke, publishing, etc) and document my efforts and demos. The following diagram summarizes what I've been doing the past couple of months.
 
@@ -32,7 +32,7 @@ The focus of my contracts for the past several years has been API documentation.
 
 <br>
 
-#### (62) [AWS](Part-62-AWS)
+#### 2 [AWS](Part-62-AWS)
 
 I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
 
@@ -47,7 +47,7 @@ I am using the AWS Developer Associate certification DVA-C02 docs as a guide/veh
 
 <br>
 
-#### (61) [Python / Javascript](Part-62b-Python)
+#### 3 [Python / Javascript](Part-62b-Python)
 
 Taking a mid-level uni course Oct-Dec 2024.
 
