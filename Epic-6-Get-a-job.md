@@ -32,6 +32,21 @@ Past few months I've been exploring (1) API tech (FastAPI, Flask, etc) and (2) a
 
 #### 1b [API docs (hosted)](Part-63-APIs)
 
+Past few months I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
+- Git Wiki @ github.com/terrytaylorbonn/auxdrone/wiki
+- Domain 1 (Squarespace) URLs
+  - ziptieai.com (Jekyll)
+  - ziptieai.com/docs (ReadTheDocs (Sphinx)) 
+  - scalar.ziptieai.com/reference (Scalar.com swagger) 
+  - gitbook.ziptieai.com (Gitbook swagger) 
+- Domain 2 (Squarespace) URLs
+  - ziptieai.org (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
+- Domain 3 (AWS Route53) 
+  - ziptieai.net (not used)
+
+
+
+
 ![image](https://github.com/user-attachments/assets/942050f6-4de0-424a-9359-eeb1049c14e8)
 
 <br>
