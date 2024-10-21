@@ -11,8 +11,11 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
   - (62)  [AWS](Part-62-AWS). Prepare for DVA-C02 (a multiple choice test). The intent is to use DVA-C02 as a guide/vehicle for learning AWS (and general cloud) skills.
   - (61) [Python](Part-62b-Python). Taking a mid-level uni course Oct-Dec 2024.
 
+<br>
+
 (TODO API/AWS DIAGRAM MONDAY)
 
+<br>
 
 ### Why the current focus
 
@@ -20,7 +23,6 @@ Building AI drones was a rewarding experience. Now I need a job. :) Time to swit
 - The big problem with AI for drones is the enormous effort required to configure the companion computer. From what i have read, this has only gotten worse with the Nvidia Orin Nano. At least with AWS I can focus on the AI (not the CC).
 - Could not find a job building drones (they needed someone with more software experience; thus my current focus).  
 
-<br>
 <br><br>
 <br><br>
 <br><br>
