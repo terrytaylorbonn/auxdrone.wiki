@@ -34,6 +34,9 @@ The focus of my contracts for the past several years has been API documentation.
 
 I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
 
+![image](https://github.com/user-attachments/assets/c219b1ac-dc2c-4ddd-90ba-028585eb6e34)
+
+
 
 
 <br>
