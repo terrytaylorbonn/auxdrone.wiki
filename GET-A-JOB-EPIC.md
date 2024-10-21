@@ -64,7 +64,7 @@ I am using the AWS Developer Associate certification DVA-C02 docs as a guide/veh
 
 ##### 2.3 AWS makes it possible for me working alone to "spin up" some complex configurations (not the AI tools).
 
-![image](https://github.com/user-attachments/assets/7aa606dd-6157-47c3-bcc4-8ac0977cbfa7)
+![image](https://github.com/user-attachments/assets/b3f514fc-4830-44ac-91d7-9e835e2b9ddd)
 
 ##### 2.4 For example, setting up a CI/CD pipeline (this has become even easier with CodeCatalyst).
 
