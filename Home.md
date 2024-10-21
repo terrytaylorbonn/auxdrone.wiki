@@ -9,7 +9,7 @@ This wiki has 2 main parts.
   - Python / Javascript
   - APIs / API docs
 
-- **[AI DRONE EPICS](AI-drone-overview)**. Epics 1-8 focused on:
+- **[AI DRONE EPICS](AI-drone-overview)**. Epics 1-8 focus on:
   - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
