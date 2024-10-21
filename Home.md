@@ -2,7 +2,7 @@
 
 24.1021
 
-This wiki has 2 main parts. 
+This wiki is organized by epics.  
 
 - **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024 focusing on: 
   - APIs / API docs
@@ -15,4 +15,4 @@ This wiki has 2 main parts.
   - FPV and Pixhawk drone builds
   - Drone AI (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
 
-
+Note: The "aux" in "auxdrone" is part of the name of a drone NGO.  
