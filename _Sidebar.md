@@ -39,7 +39,7 @@
 
 
 
-**[AI drone epics](AI-drone-overview)** 
+**[AI DRONE EPICS](AI-drone-overview)** 
 <!-- [Dont waste your time](Dont-waste-your-time) 24.0818 -->
 - [The race](The-race)
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
