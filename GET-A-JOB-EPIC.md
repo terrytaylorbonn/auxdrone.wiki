@@ -46,7 +46,7 @@ I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (
 - Domain 3 (AWS Route53) 
   - ziptieai.net (not used)
 
-![image](https://github.com/user-attachments/assets/942050f6-4de0-424a-9359-eeb1049c14e8)
+![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
 <br>
 
