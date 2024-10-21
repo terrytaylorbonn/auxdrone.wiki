@@ -13,6 +13,6 @@ This wiki has 2 main parts.
   - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
-  - Drone AI (I flight tested a Pixhawk drone with Jetson Nano using object recogition and Pymavlink for flight control inputs) 
+  - Drone AI (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
 
 
