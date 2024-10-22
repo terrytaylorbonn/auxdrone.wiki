@@ -26,4 +26,4 @@ After that I (and more importantly Youtube AI algorithms) scoured Youtube for an
 
 But this ecosystem (Youtube demos, docx's, Wiki, along with Youtube/Google AI search and sites like StackOverflow) made it possible for a lone wolf like myself to succeed in getting all of this running. Amazon with its one-day delivery, product rating system, and AI search algorithms was also key. All-in-all it was a lot more of a challenge than you would think just by looking at this rough-draft wiki and gdrive docx's.  
 
-<br> 
+
