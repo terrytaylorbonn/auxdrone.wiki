@@ -183,7 +183,7 @@
 
 **(9b) [HITL (frame+world sim)](Part-9-HITL)**
 - [9.1 HITL PX4](9.1-HITL-PX4)
-- [9.2 HITL Ardupilot](9.2-HITL-AP)
+- [9.2 HITL Ardupilot](9.2-HITL-AP) (TODO)
 
 **(10) (skip) [SITL (total sim) (1)](Part-10-SITL)** 
 - [10.1 SITL AP Core (SITL, Gaz, ROS)](10.1-SITL-core)
