@@ -24,6 +24,6 @@ I've never found a big-picture step-by-step overview of how to get started build
 
 After that I (and more importantly Youtube AI algorithms) scoured Youtube for any demos that I could get working. I documented what I did in the docx's (Word files) and put them in the gdrive. I created this Wiki as a big-picture overview. The low-level hands-on experience was critical for understanding the big picture concepts. I reorganized this Wiki at least 20 times. 
 
-But this ecosystem (Youtube demos, docx's, Wiki, along with Youtube/Google AI search and sites like StackOverflow) made it possible for a lone wolf like myself to succeed in getting all of this running. Amazon with its one-day delivery, product rating system, and AI search algorithms was also key. All-in-all it was a lot more of a challenge than you would think just by looking at this rough-draft wiki and gdrive docx's (that provided very accurate and detailed instructions).  
+But this ecosystem (Youtube demos, docx's, Wiki, along with Youtube/Google AI search and sites like StackOverflow) made it possible for a lone wolf like myself to succeed in getting all of this running. Amazon with its one-day delivery, product rating system, and AI search algorithms was also key. All-in-all it was a lot more of a challenge than you would think just by looking at this rough-draft wiki and gdrive docx's (that provide very accurate and detailed instructions).  
 
 
