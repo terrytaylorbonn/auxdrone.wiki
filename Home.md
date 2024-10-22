@@ -16,6 +16,6 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
   - FPV and Pixhawk drone builds
   - Drone AI / autonomous flight (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
 
-<br> 
+<br> <br> 
 
 **NOTE: Why a wiki with docx's in a gdrive?**. 
