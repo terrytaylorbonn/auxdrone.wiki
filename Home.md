@@ -20,7 +20,7 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
 
 #### Why a wiki with docx's in a gdrive? 
 
-I've never found a big-picture step-by-step overview of how to get started building and flying autonomous AI drones. The closest thing I found was the original Youtube playlist that was the starting point for [SITL (simulation)](Part-10-SITL). It took me almost 2 months to get through that simulation **and document all the details** (the Youtube videos were almost 5 years old; there were a lot of problems). But it was a start. 
+I've never found a big-picture step-by-step overview of how to get started building and flying (autonomous AI) drones. The closest thing I found was the original Youtube playlist that was the starting point for [SITL (simulation)](Part-10-SITL). It took me almost 2 months to get through that simulation **and document all the details** (the Youtube videos were almost 5 years old; there were a lot of problems). But it was a start. 
 
 After that I (and more importantly Youtube AI algorithms) scoured Youtube for any demos that I could get working. I documented what I did in the docx's (Word files) and put them in the gdrive. I created this Wiki as a big-picture overview. The low-level hands-on experience was critical for understanding the big picture concepts. I reorganized this Wiki at least 20 times. 
 
