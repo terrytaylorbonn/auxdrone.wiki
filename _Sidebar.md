@@ -73,7 +73,7 @@
 - [2.4 Carbon frame](2.4-Carbon-frame)
 - [2.5 Missions](2.5-Missions)
 - [2.6 Tuning (new)](2.6-Tuning) 
-- **[2.7 Post-crash rebuild](2.7-Post-crash-rebuild) 24.0620**
+- **[2.7 Post-crash rebuild](2.7-Post-crash-rebuild)**
 
 **(3) [SBeeF405/BF (1b)](Part-3-SBeeF405-BF)**
 
@@ -101,7 +101,7 @@
 
 **(8) [AI CC+FW](Part-8-AI-CC-FW)**  
 - (8a) [AI Nano PX4](Part-8a-AI-Nano-PX4)  
-  - [8a.1 Connect/code](8a.1-Nano‐PX4-connect-code) **24.0701**
+  - [8a.1 Connect/code](8a.1-Nano‐PX4-connect-code)
   - [8a.2 Kitchen build/test](8a.2-Kitchen-build-test)
   - [8a.3 Field build/test](8a.3-Field-build-test)
 - (8b) [AI Nano AP](Part-8b-AI-Nano-AP)
