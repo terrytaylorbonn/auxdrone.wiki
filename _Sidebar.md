@@ -109,7 +109,7 @@
 - (8d) [AI PI AP](Part-8d-AI-PI-AP)
 
 **(9a) [SIH (frame+world sim)](Part-9-HITL)**
-- **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4) 24.0703 (WORKS!)**
+- **[9.0 SIH NANO/PX4](9.0-SIH-NANO-PX4)**
 
 
 
@@ -140,7 +140,7 @@
 **(13) [CC AI (+ Mavlink) (2)](Part-13-AI-CC)** 
 - [13.2 AI PI5](13.2-AI-CC-PI5) 
 - [13.3 AI PI4](13.3-AI-CC-PI4) 
-- [13.4 AI Jetson (13.4b Orin) Nano](13.4-AI-CC-Jnano) **24.0805**
+- [13.4 AI Jetson (13.4b Orin) Nano](13.4-AI-CC-Jnano) 
 
 **(11) [FC_Mavlink_API (via CC/GCS APIs) (5.3)](Part-11-FC-FW-APIs)**  
 
@@ -158,7 +158,7 @@
 **(22) [AI](22-AI)**
 - (21) [CV](21-CV)
 - [13.1 AI Ubuntu](13.1-AI-CC-Ubuntu) 
-- [13.5 AI STM](13.5-AI-CC-STM) 24.0430
+- [13.5 AI STM](13.5-AI-CC-STM) 
 - [13.6 AI study](13.6-AI-Study) 
 
 -------------------------
@@ -166,7 +166,7 @@
 **EPIC 7 – [Mission platforms / special projects](Epic-7-Mission-platforms-and-special-projects)**
 
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
-- [15.1 AI Kamikadze](15.1-AI-Kamikadze) **24.0806**
+- [15.1 AI Kamikadze](15.1-AI-Kamikadze) 
 
 **(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
 
@@ -174,9 +174,9 @@
 
 **EPIC 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)**
 
-**(12) [ROS (+ROSMAV)](Part-12-ROS)** (was E4)
+**(12) [ROS (+ROSMAV)](Part-12-ROS)**
 
-**(14b) [Matlab](Part-14b-Matlab)** (was E5/4(HITL))
+**(14b) [Matlab](Part-14b-Matlab)**
 - [9.3 HITL Matlab](9.3-HITL-Matlab)
 - [14b.1 (SITL/ROS PX4) Matlab UAV toolbox](14b.1-Matlab-UAV-toolbox)
 - [14b.2 (SITL PX4) Matlab AI sim](14b.2-Matlab-AI) 
@@ -185,7 +185,7 @@
 - [9.1 HITL PX4](9.1-HITL-PX4)
 - [9.2 HITL Ardupilot](9.2-HITL-AP)
 
-**(10) (skip) [SITL (total sim) (1)](Part-10-SITL)** (was E4)
+**(10) (skip) [SITL (total sim) (1)](Part-10-SITL)** 
 - [10.1 SITL AP Core (SITL, Gaz, ROS)](10.1-SITL-core)
 - [10.2 SITL AP C++ mission as ROS node](10.2-SITL-cpp-mission-as-ROS-node)
 - [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog)
@@ -216,7 +216,7 @@
  - [SPH Riga 24.0918-19](SPH) -->
 
 <!--
-**EPIC 6 – [Project management](Epic-6-Project-management)** 24.0913
+**EPIC 6 – [Project management](Epic-6-Project-management)**
 
 **(61) [Project docs (cms+conf/jira)](Part-61-Project-docs)**
 **(62) [Git](Part-62-Git)** (dev env already setup) 
