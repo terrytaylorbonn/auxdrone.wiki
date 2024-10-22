@@ -18,6 +18,10 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
 
 <br> <br> 
 
-**NOTE: Why a wiki with docx's in a gdrive?**. 
+#### NOTE: Why a wiki with docx's in a gdrive? 
+
+I've never found a big-picture step-by-step overview of how to get started building and flying AI drones (that's why I created ZiptieAI). The closest thing when I found was the original Youtube demos that were the starting point for [SITL (total sim) (1)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL). It took me almost 2 months to get through that simulation and document all the details (the Youtube videos were almost 5 years old; there were a lot of problems). But it was a start. 
+
+After that I scoured Youtube for any demos that I could get working. 
 
 <br> 
