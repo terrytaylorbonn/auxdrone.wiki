@@ -2,9 +2,6 @@
 
 24.1023
 
-- *[Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial) (restarted this mini-project 24.1022)*
-
-
 This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
  
 
@@ -18,6 +15,9 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
   - Drone simulation 
   - FPV and Pixhawk drone builds
   - Drone AI / autonomous flight (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
+
+- *Mini-project: [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial) (restarted this mini-project 24.1022)*
+
 
 <br> <br> 
 
