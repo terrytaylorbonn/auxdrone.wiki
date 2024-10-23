@@ -13,6 +13,8 @@ Based on demo from
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
 
+(Screenshot from 24.1023)
+
 ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
 ## 2. Theory
