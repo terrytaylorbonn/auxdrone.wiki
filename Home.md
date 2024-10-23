@@ -1,11 +1,13 @@
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
+- *[Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial) (restarted this mini-project 24.1022)*
+
+
 24.1023
 
 This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
  
 
-- **[Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial)** (restarted this mini-project 24.1022)
 - **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024 focusing on: 
   - APIs / API docs *(some example tests using various API doc tools: [ziptieai.com](https://ziptieai.com/), [docs.ziptieai.com](https://docs.ziptieai.com/), [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference), [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2), [ziptieai.org](https://www.ziptieai.org/))*
   - AWS *(docx's of my tests are on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
