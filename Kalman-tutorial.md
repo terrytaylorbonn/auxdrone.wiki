@@ -19,7 +19,9 @@ Based on demo from
 
 ## 2. Theory
 
-Based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (but great modified with many of my own interpretations, especially about why covariance and guassians).
+Based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) but 
+- without the endless equation derivations
+- with my own interpretations (especially about why using covariance and guassians)
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
