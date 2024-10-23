@@ -9,7 +9,7 @@ I am in the process of creating **(WIP)** the following docs (based on materials
 
 ## 1. Hands-on basic demo part 1
 
-Based on demo from 
+Will be based on demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731)
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
@@ -22,7 +22,7 @@ Screenshot from 24.1023.
 
 ## 2. Theory
 
-Based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) but 
+Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) but 
 - without the endless equation derivations
 - with my own interpretations (especially about why using covariance and guassians)
 
@@ -34,7 +34,7 @@ Based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) but
 
 ## 4. Overview of RLabbe python notebook demos 
 
-Based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
+Will be based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
 
 My old doc from 2 months ago: [20.1_32_kalman_rlabbe_v06_24.0902.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
