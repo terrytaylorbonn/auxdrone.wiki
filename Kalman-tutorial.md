@@ -1,12 +1,12 @@
 24.1023 (created)
 
-I am in the process of creating the following docs (based materials from [Kalman KK)](20-Kalman-KK):
-1. Basic demo part 1 
+I am in the process of creating the following docs (based on materials from my other Kalman wiki page [Kalman KK)](20-Kalman-KK):
+1. Hands-on basic demo part 1 
 1. Theory
-1. Basic demo part 2
+1. Hands-on basic demo part 2
 1. Notebook demos 
 
-## 1. Basic demo part 1
+## 1. Hands-on basic demo part 1
 
 Based on demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731)
