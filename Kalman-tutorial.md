@@ -2,7 +2,7 @@
 
 I am in the process of creating **(WIP)** the following docs (based on materials from my old chaotic Kalman wiki page [Kalman KK)](20-Kalman-KK):
 1. Hands-on basic demo part 1 (constant velocity, short time interval)
-1. Theory (my interpretations)
+1. Theory
 1. Hands-on basic demo part 2 (with acceleration, longer time interval)
 1. Overview of RLabbe python notebook demos (excellent material, extensive)
 
@@ -24,7 +24,7 @@ Screenshot from 24.1023.
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
 - without the endless equation derivations
-- with my own interpretations (especially about why using covariance and guassians)
+- referencing results in demo part 1 
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
