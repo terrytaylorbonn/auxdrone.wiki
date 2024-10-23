@@ -15,3 +15,11 @@ Based on demo from
 
 
 ![image](https://github.com/user-attachments/assets/4ecf79ca-1d37-4021-93ef-f501d4579cd2)
+
+## 2. Theory
+
+Based on kalmanfilter.net/kalman1d.html (but great modified with many of my own interpretations, especially about why covariance and guassians).
+
+![image](https://github.com/user-attachments/assets/1c444860-74f0-4a20-9abd-25357e1056dd)
+
+ 
