@@ -4,7 +4,8 @@ I am in the process of creating the following docs (based on materials from my o
 1. Hands-on basic demo part 1 (constant velocity, short time interval)
 1. Theory (my interpretations)
 1. Hands-on basic demo part 2 (with acceleration, longer time interval)
-1. Python notebook demos 
+1. Overview of RLabbe python notebook demos (excellent material, extensive)
+
 
 ## 1. Hands-on basic demo part 1
 
@@ -31,7 +32,7 @@ Based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) but
 
 ![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
 
-## 4. Python notebook demos (excellent material, extensive)
+## 4. Overview of RLabbe python notebook demos 
 
 Based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
 
