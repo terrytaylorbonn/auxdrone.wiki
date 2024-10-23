@@ -1,6 +1,6 @@
 24.1023 (v1)
 
-I am **in the process of creating** the following docs (based on materials from my old chaotic Kalman wiki page [Kalman KK)](20-Kalman-KK):
+I am **in the process of creating** the docs for the following (based on materials from my old chaotic Kalman wiki page [Kalman KK)](20-Kalman-KK):
 1. Hands-on basic demo part 1 (constant velocity, short time interval)
 1. Theory (my interpretations)
 1. Hands-on basic demo part 2 (with acceleration, longer time interval)
