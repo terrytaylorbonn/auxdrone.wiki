@@ -1,4 +1,4 @@
-24.1023 (created)
+24.1023 (v1)
 
 I am in the process of creating the following docs (based on materials from my old chaotic Kalman wiki page [Kalman KK)](20-Kalman-KK):
 1. Hands-on basic demo part 1 (constant velocity, short time interval)
