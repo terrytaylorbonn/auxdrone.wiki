@@ -20,7 +20,7 @@ Based on demo from
 
 Based on kalmanfilter.net/kalman1d.html (but great modified with many of my own interpretations, especially about why covariance and guassians).
 
-![image](https://github.com/user-attachments/assets/1c444860-74f0-4a20-9abd-25357e1056dd)
+![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
 ## 3. Hands-on basic demo part 2
 
