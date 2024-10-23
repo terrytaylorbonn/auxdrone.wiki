@@ -40,5 +40,5 @@ My old doc from 2 months ago: [20.1_32_kalman_rlabbe_v06_24.0902.docx](https://d
 
 ![image](https://github.com/user-attachments/assets/71e4e56a-f00b-4c7c-b740-7d8bcca7f20e)
 
-![image](https://github.com/user-attachments/assets/3eecee07-1361-4045-bd12-811083be4125)
+![image](https://github.com/user-attachments/assets/00a9a1fd-a04d-444a-93d2-422c30090afc)
 
