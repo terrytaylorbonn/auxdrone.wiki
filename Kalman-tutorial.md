@@ -31,8 +31,7 @@ Based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) but
 
 ## 4. Python notebook demos (excellent material, extensive)
 
-Based on 
-- [GIT](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
+Based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
 
 My old doc from 2 months ago: [20.1_32_kalman_rlabbe_v06_24.0902.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
