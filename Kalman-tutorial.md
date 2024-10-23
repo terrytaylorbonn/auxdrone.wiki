@@ -26,3 +26,14 @@ Based on kalmanfilter.net/kalman1d.html (but great modified with many of my own 
 
 ![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
 
+## 4. Python notebook demos (excellent material, extensive)
+
+Based on https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python.
+
+My old doc from 2 months ago: [20.1_32_kalman_rlabbe_v06_24.0902.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
+
+![image](https://github.com/user-attachments/assets/c4fd50bb-daf1-4e63-b537-d67963b7843c)
+
+
+![image](https://github.com/user-attachments/assets/3eecee07-1361-4045-bd12-811083be4125)
+
