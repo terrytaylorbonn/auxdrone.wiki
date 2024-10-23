@@ -7,7 +7,7 @@ I am in the process of creating **(WIP)** the following docs (based on materials
 1. Overview of python notebook demos (excellent material, extensive) (RLabbe )
 
 
-## 1. Hands-on basic demo part 1
+## 1. Hands-on basic demo part 1 (Becker)
 
 Will be based on a demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
@@ -20,7 +20,7 @@ Screenshot from 24.1023.
 
 ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
-## 2. Theory
+## 2. Theory (Becker)
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
 - without the endless equation derivations
@@ -28,11 +28,11 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
-## 3. Hands-on basic demo part 2
+## 3. Hands-on basic demo part 2 (Becker)
 
 ![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
 
-## 4. Overview of RLabbe python notebook demos 
+## 4. Overview of python notebook demos (RLabbe )
 
 Will be based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
 
