@@ -38,7 +38,7 @@ Based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian
 
 My old doc from 2 months ago: [20.1_32_kalman_rlabbe_v06_24.0902.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
-![image](https://github.com/user-attachments/assets/c280d775-fe1f-4b38-96cd-c870545335e9)
+![image](https://github.com/user-attachments/assets/71e4e56a-f00b-4c7c-b740-7d8bcca7f20e)
 
 ![image](https://github.com/user-attachments/assets/3eecee07-1361-4045-bd12-811083be4125)
 
