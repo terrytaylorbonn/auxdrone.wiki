@@ -9,7 +9,7 @@ I am in the process of creating **(WIP)** the following docs (based on materials
 
 ## 1. Hands-on basic demo part 1
 
-Will be based on demo from 
+Will be based on a demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731)
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
