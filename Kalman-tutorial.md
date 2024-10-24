@@ -1,20 +1,17 @@
 24.1024 (all documents mentioned below are on the [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))
 
 I am in the process of creating **(WIP)** the following docs *(based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK) and old doc ([20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))*:
-- **FIRST DRAFT: 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval) (based on Becker).
-- **TODO: 2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker).
-- **TODO: 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
-- **WIP: 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (RLabbe).
+- **(FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval) (based on Becker).
+- **(TODO) 2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker).
+- **(TODO) 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
+- **(WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (RLabbe).
 
-
-## 1_Kalman_demo_1_(Becker)_.docx (24.1024)
+## (FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx (24.1024)
 
 Based on a demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
-
-
 
 This doc discussess 
 
@@ -27,7 +24,7 @@ This doc discussess
 
    ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
-## 2_Kalman_concepts_(Becker)_.docx (24.1023)
+## (TODO) 2_Kalman_concepts_(Becker)_.docx (24.1023)
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
 - without the endless equation derivations
@@ -35,11 +32,11 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
-## 3_Kalman_demo_2_(Becker)_.docx (24.1023)
+## (TODO) 3_Kalman_demo_2_(Becker)_.docx (24.1023)
 
 ![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
 
-## 4_Kalman_python_notebooks_overview_(Labbe)_.docx (24.1023)
+## (WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx (24.1023)
 
 Will be based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
 
