@@ -18,7 +18,7 @@ Based on a demo from
 
 This doc discussess 
 
-- basic concepts (my own understanding/guesses; the main idea is the dots below are measurments and we are seeking the red line)
+- basic concepts (my own understanding/guesses; my main idea is that the dots below are measurements and we are seeking the red line)
 
    ![image](https://github.com/user-attachments/assets/78e726d0-8aeb-4285-93b9-ee6f0bd87b6f)
 
