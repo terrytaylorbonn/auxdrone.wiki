@@ -6,7 +6,7 @@ I am in the process of creating **(WIP)** the following docs:
 - **(TODO) 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
 - **(WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (RLabbe).
 
-*(the docs above are based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK) and old doc ([20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))*
+*(The docs above are based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK) and my old doc [20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))*
 
 <br> 
 
