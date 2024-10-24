@@ -6,6 +6,8 @@ I am in the process of creating **(WIP)** the following docs *(based on material
 - **(TODO) 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
 - **(WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (RLabbe).
 
+<br> 
+
 ## (FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx (24.1024)
 
 Based on a demo from 
@@ -24,6 +26,8 @@ This doc discussess
 
    ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
+<br> 
+
 ## (TODO) 2_Kalman_concepts_(Becker)_.docx (24.1023)
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
@@ -32,9 +36,13 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
+<br> 
+
 ## (TODO) 3_Kalman_demo_2_(Becker)_.docx (24.1023)
 
 ![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
+
+<br> 
 
 ## (WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx (24.1023)
 
