@@ -1,6 +1,6 @@
 24.1024 (all documents mentioned below are on the [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))
 
-I am in the process of creating **(WIP)** the following docs (based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK) and old doc ([20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)):
+I am in the process of creating **(WIP)** the following docs *(based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK) and old doc ([20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))*:
 - **1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval) (based on Becker).
 - **2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker).
 - **3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
