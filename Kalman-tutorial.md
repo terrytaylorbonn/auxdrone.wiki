@@ -2,7 +2,7 @@
 
 I am in the process of creating **(WIP)** the following docs (based on materials from my old chaotic Kalman wiki page [Kalman KK)](20-Kalman-KK):
 1. Hands-on basic demo part 1 (constant velocity, short time interval) (Becker)
-1. Theory (Becker)
+1. Concepts (Becker)
 1. Hands-on basic demo part 2 (with acceleration, longer time interval) (Becker)
 1. Overview of python notebook demos (excellent material, extensive) (RLabbe )
 
@@ -20,7 +20,7 @@ Screenshot from 24.1023.
 
 ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
-## 2. Theory (Becker)
+## 2. Concepts (Becker)
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
 - without the endless equation derivations
