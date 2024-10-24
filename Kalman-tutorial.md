@@ -9,14 +9,20 @@ I am in the process of creating **(WIP)** the following docs (based on materials
 
 ## 1. Hands-on basic demo part 1 (Becker)
 
-Will be based on a demo from 
+Based on a demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
 
 My old doc from 2 months ago: [20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy). In chapter 2 I used Windows calculator to manually do the matrix calculations to verify what's going on.
 
-Screenshot from 24.1023.
+This doc discussess 
+
+#### basic concepts
+
+![image](https://github.com/user-attachments/assets/dc8817ee-3d5d-4c08-8c2f-8377a309fdcc)
+
+#### step-by-step demo (python)
 
 ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
