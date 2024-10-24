@@ -18,13 +18,13 @@ My old doc from 2 months ago: [20.1_35_kalman_cpp_monk_v10_24.0829.docx](https:/
 
 This doc discussess 
 
-#### basic concepts
+- basic concepts (the dots are measurments; we are seeking the red line)
 
-![image](https://github.com/user-attachments/assets/dc8817ee-3d5d-4c08-8c2f-8377a309fdcc)
+   ![image](https://github.com/user-attachments/assets/dc8817ee-3d5d-4c08-8c2f-8377a309fdcc)
 
-#### step-by-step demo (python)
+- step-by-step demo (python)
 
-![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
+   ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
 ## 2. Concepts (Becker)
 
