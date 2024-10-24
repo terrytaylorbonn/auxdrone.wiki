@@ -1,13 +1,13 @@
 24.1024 (all documents mentioned below are on the [gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))
 
 I am in the process of creating **(WIP)** the following docs (based on materials from my old chaotic Kalman wiki page [Kalman KK)](20-Kalman-KK):
-1. **1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval) (based on Becker).
-1. **2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker).
-1. **3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
-1. **4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (RLabbe).
+- **1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval) (based on Becker).
+- **2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker).
+- **3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
+- **4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (RLabbe).
 
 
-## 1. Hands-on basic demo part 1 (Becker)
+## 1_Kalman_demo_1_(Becker)_.docx
 
 Based on a demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
@@ -27,7 +27,7 @@ This doc discussess
 
    ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
-## 2. Concepts (Becker)
+## 2_Kalman_concepts_(Becker)_.docx
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
 - without the endless equation derivations
@@ -35,11 +35,11 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
-## 3. Hands-on basic demo part 2 (Becker)
+## 3_Kalman_demo_2_(Becker)_.docx
 
 ![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
 
-## 4. Overview of python notebook demos (RLabbe )
+## 4_Kalman_python_notebooks_overview_(Labbe)_.docx
 
 Will be based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
 
