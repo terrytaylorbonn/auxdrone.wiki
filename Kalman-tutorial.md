@@ -14,7 +14,7 @@ Based on a demo from
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
 
-My old doc from 2 months ago: [20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy). In chapter 2 I used Windows calculator to manually do the matrix calculations to verify what's going on.
+In chapter 2 of my old doc ([20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) I used Windows calculator to manually do the matrix calculations to verify what's going on.
 
 This doc discussess 
 
