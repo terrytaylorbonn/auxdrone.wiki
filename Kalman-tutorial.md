@@ -43,8 +43,8 @@ Based on a step-by-step demo from
 ## (TODO) 2_Kalman_concepts_(Becker)_.docx (24.1023)
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
-- without the endless equation derivations
-- referencing results from demo part 1 
+- leaves out the many many confusing equation derivations
+- references the results from the doc 1 demo
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
