@@ -60,7 +60,7 @@ Adds more hands-on tests.
 
 ## (WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx (24.1023)
 
-Will be based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python).
+Will be based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python) from R. Labbe.
 
 My old doc from 2 months ago: [20.1_32_kalman_rlabbe_v06_24.0902.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)
 
