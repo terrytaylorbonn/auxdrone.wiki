@@ -9,7 +9,7 @@ I am in the process of creating **(WIP)** the following docs ([gdrive](https://d
 - **(WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (based on Labbe). This worked well on my PC. Its more about using the API.
 
 Note:
-- *The examples used in docs 1 and 2 above are based on a demo and a book from Becker. The demo for some reason does not match the book, and I would have done the example differently. But at least for now I use his demo code and many of his diagrams.*
+- *The examples used in docs 1 and 2 above are based on a demo and a book from Becker. The demo for some reason does not match the book, and I would have done the example differently. But at least for now I use his demo code (I rearranged things a bit and added many comments) and many of his diagrams.*
 - *The docs above are based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK) and my old doc [20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy).*
 
 <br> 
