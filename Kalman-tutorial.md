@@ -52,6 +52,8 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 
 ## (TODO) 3_Kalman_demo_2_(Becker)_.docx (24.1023)
 
+Adds more hands-on tests.
+
 ![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
 
 <br> 
