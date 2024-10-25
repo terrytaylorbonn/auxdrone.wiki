@@ -25,10 +25,10 @@ This doc discussess
 - Ch 3 Code (and plot / console output) analysis
 
 **What's the "gist"?** 
-- The dots below are measurements
-- we are seeking the red line.
-- Y axis is probability of the value, 
-- X axis is the value.
+- Dots below are measurements
+- We are seeking the red line
+- Y axis is probability of the value 
+- X axis is the value
 
 
    ![image](https://github.com/user-attachments/assets/78e726d0-8aeb-4285-93b9-ee6f0bd87b6f)
