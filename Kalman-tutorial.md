@@ -1,10 +1,10 @@
 24.1025 
 
 I am in the process of creating **(WIP)** the following docs ([gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) that attempt to explain from a unique perspective how Kalman filters work (based on my limited understanding):
-- **(FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval) (based on Becker). Basic concepts.
+- **(FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval; based on Becker). Basic concepts.
 - **(TODO) 2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker) focusing more on how the algorithms work. Much of this I still struggle with, not sure of the content.
-- **(TODO) 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
-- **(WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (RLabbe). This worked well on my PC. Its more about using the API.
+- **(TODO) 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval; based on Becker).
+- **(WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (based on Labbe). This worked well on my PC. Its more about using the API.
 
 *(The docs above are based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK) and my old doc [20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy))*
 
