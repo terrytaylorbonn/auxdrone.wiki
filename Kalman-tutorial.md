@@ -27,7 +27,7 @@ This doc discussess
 **What's the "gist"?**
 
 - Dots below are measurements
-- We are seeking the red line
+- We are seeking the red line (most probable value)
 - Y axis is probability of the value 
 - X axis is the value
 
