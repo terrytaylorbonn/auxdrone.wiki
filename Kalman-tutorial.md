@@ -1,6 +1,6 @@
-24.1024 
+24.1025 
 
-I am in the process of creating **(WIP)** the following docs ([gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)):
+I am in the process of creating **(WIP)** the following docs ([gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) that are my attempt to explain how Kalman filters work:
 - **(FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval) (based on Becker). Basic concepts.
 - **(TODO) 2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker) focusing more on how the algorithms work. Much of this I still struggle with, not sure of the content.
 - **(TODO) 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval) (based on Becker).
