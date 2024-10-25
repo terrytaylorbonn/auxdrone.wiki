@@ -24,7 +24,8 @@ This doc discussess
 - Ch 2 Running the Becker demo code 
 - Ch 3 Code (and plot / console output) analysis
 
-The "gist": The dots below are measurements and we are seeking the red line.
+**What's the "gist"?** 
+The dots below are measurements and we are seeking the red line.
 Y axis is probably of the value, X axis is the value.
 
 
