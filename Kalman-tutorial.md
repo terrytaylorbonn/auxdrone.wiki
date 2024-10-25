@@ -48,6 +48,7 @@ Based on a step-by-step demo from
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
 - leaves out the many many confusing equation derivations
 - references the results from the doc 1 demo
+- will try to make an intuitive analysis of the equations
 
 ![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
 
