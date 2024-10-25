@@ -18,9 +18,16 @@ Note:
 
 
 This doc discussess 
+- Ch 0 "Gist of the Kalman filter (my understanding)"
+- Ch 1 "overview / basic concepts"
+- Ch 2 Running the Becker demo code 
+- Ch 3 Code analysis
 
-- basic concepts (my own understanding/guesses; my main idea is that the dots below are measurements and we are seeking the red line)
+The "gist" is dots below are measurements and we are seeking the red line.
+Y axis is probably of the value, X axis is the value.
 
+
+   ![image](https://github.com/user-attachments/assets/78e726d0-8aeb-4285-93b9-ee6f0bd87b6f)
 
 
 Based on a demo from 
@@ -28,8 +35,6 @@ Based on a demo from
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
 
-
-   ![image](https://github.com/user-attachments/assets/78e726d0-8aeb-4285-93b9-ee6f0bd87b6f)
 
 
 - step-by-step demo (python)
