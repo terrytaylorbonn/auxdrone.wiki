@@ -30,14 +30,10 @@ Y axis is probably of the value, X axis is the value.
    ![image](https://github.com/user-attachments/assets/78e726d0-8aeb-4285-93b9-ee6f0bd87b6f)
 
 
-Based on a demo from 
+Based on a step-by-step demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
-
-
-
-- step-by-step demo (python)
 
    ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
 
