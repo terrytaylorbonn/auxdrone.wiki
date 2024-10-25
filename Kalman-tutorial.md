@@ -16,14 +16,18 @@ Note:
 
 ## (FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx (24.1024)
 
+
+This doc discussess 
+
+- basic concepts (my own understanding/guesses; my main idea is that the dots below are measurements and we are seeking the red line)
+
+
+
 Based on a demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
 - [Git](https://github.com/cbecker/kalman_python_cpp) 
 - [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)
 
-This doc discussess 
-
-- basic concepts (my own understanding/guesses; my main idea is that the dots below are measurements and we are seeking the red line)
 
    ![image](https://github.com/user-attachments/assets/78e726d0-8aeb-4285-93b9-ee6f0bd87b6f)
 
