@@ -23,7 +23,7 @@ This doc discussess
 - Ch 2 Running the Becker demo code 
 - Ch 3 Code analysis
 
-The "gist" is dots below are measurements and we are seeking the red line.
+The "gist": The dots below are measurements and we are seeking the red line.
 Y axis is probably of the value, X axis is the value.
 
 
