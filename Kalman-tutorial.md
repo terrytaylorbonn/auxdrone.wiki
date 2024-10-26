@@ -50,7 +50,7 @@ In this demo that curve is wide and starts at
 - x (u) = 0 (a good guess because the real value = 0) and 
 - v = 1.0 (actual is 0.5) (after 10 loops at .1 sec per loop, our guess is that x = 1; its actually .5)
 
-![image](https://github.com/user-attachments/assets/aae6c107-574c-47f7-aafd-948a0358ba98)
+![image](https://github.com/user-attachments/assets/04a3b39d-41fa-4c25-af7a-2b835440c254)
 
 #### blue
 
