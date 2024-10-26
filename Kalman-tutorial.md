@@ -46,6 +46,10 @@ In this demo that green bell curve is very narrow.
   - The real value (center of the curve)
   - Your confidence in that value (with of the curve)
 
+In this demo that curve is wide and starts at 
+- x (u) = 0 (a good guess because the real value = 0) and 
+- v = 0.1 (actual is 0.5)
+
 ![image](https://github.com/user-attachments/assets/619b26f2-67e0-448b-aac4-c9956fff1461)
 
 
