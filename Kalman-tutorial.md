@@ -2,7 +2,7 @@
 
 <br>
 
-*Disclaimer: I am doing this on my own and I am new to Kalman filters usage and theory. In any case, when you start to understand this stuff (or at least think you do), it gets addictive. :)*
+*Disclaimer: I am doing this on my own and I am new to Kalman filters usage and theory. In any case, when you start to understand this stuff (or at least think you do), it gets really interesting (and addictive). :)*
 
 <br>
 
