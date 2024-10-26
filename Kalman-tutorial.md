@@ -72,7 +72,7 @@ In this demo that curve is wide and starts (as time t=0) at
 
 In this demo, the accuracy of the sensory is ~1/20 the width of the orange/blue curves.
 This makes little sense to me, and confused me quite a bit. 
-I think normally the idea is that it takes many measurements to gradually determine the an accurate measurement.
+I think normally the idea is that it takes many measurements to gradually determine accurately the real value.
 In any case, my goal here is to explain what you would do hands-on.
 Maybe i will change this later.
 
