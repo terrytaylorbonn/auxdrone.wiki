@@ -25,6 +25,7 @@ This doc is Based on a step-by-step demo from [CppMonk](https://www.youtube.com/
 - Ch 3 Code (and plot / console output) analysis
 - Ch 4 Tuning the Kalman filter
 
+<!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 **What's the "gist"?**
 
 Note: All of the bell curves below have the same area under the curve (but some are shown with smaller area to avoid taking up too much page space).
@@ -96,13 +97,15 @@ In any case, the demo as it is gets you started.
  You could tweek it to make it more realistic.
 
 
-<!-- - All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**  -->
+- All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target** 
 
 The following shows the x plots over time (x = 10 at 1 sec).
 - left: R=.1 (the narrowness of the green bell curve). default setting for this demo.
 - right: R=.4. For demo 2 (doc 3) I might use R=.7. 
 
 ![image](https://github.com/user-attachments/assets/18855218-2403-401f-a732-3ef71561bdff)
+
+-->
 
 <br> 
 
