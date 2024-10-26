@@ -46,7 +46,7 @@ In this demo that green bell curve is very narrow.
 
 - you start off with a bell curve that is your best guess of 2 things 
   - The real value (center of the curve)
-  - Your confidence in that value (with of the curve)
+  - Your confidence in that value (width of the curve)
 
 In this demo that curve is wide and starts (as time t=0) at 
 - x (u) = 0 (a good guess because the real value = 0) and 
