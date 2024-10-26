@@ -34,7 +34,9 @@ This doc discussess
   - X axis is range of measured values (The lesser the width of the bell curve the more accurate the sensor) and 
   - Y axis is probability of a measured value 
 
-![image](https://github.com/user-attachments/assets/533ebff1-5f90-4a5e-82e0-31df13832d12)
+In this demo that green bell curve is very narrow.
+
+![image](https://github.com/user-attachments/assets/568a33a2-3055-4c39-8ffd-e8ec5ad7b7f2)
 
 - The red Dots represent actual measurements. The problem is When you only have a few of these measurements you dont have enough to determine where the center of the bell curve is (the real value). 
 
