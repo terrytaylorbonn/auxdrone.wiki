@@ -47,11 +47,6 @@ This doc discussess
 ![image](https://github.com/user-attachments/assets/619b26f2-67e0-448b-aac4-c9956fff1461)
 
 
-
-- 
-
-
-
 #### blue
 
 ![image](https://github.com/user-attachments/assets/4885cb01-e1f4-4002-ac6f-2972e4e0d460)
@@ -60,8 +55,6 @@ This doc discussess
 
 
 The problem is figuring out ASAP where the blue line is (the real value). 
--  
-
 
 
 - We are seeking the red line (most probable value)
