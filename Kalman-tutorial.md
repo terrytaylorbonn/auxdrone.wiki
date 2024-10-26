@@ -32,7 +32,7 @@ This doc discussess
 - Dots (in the diagram below) are measurements
 - The lesser the width of the bell curve the more accurate the sensor 
 - We are seeking the red line (most probable value)
-- All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of the bell curve of measurements we should be getting when the red line is on target
+- All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**
 - Y axis is probability of the value 
 - X axis is the value
 
