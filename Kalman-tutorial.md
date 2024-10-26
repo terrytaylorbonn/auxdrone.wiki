@@ -90,7 +90,7 @@ So after the measurement, the blue prediction bell curve looks basically like th
 - Green measurement just about .5 (there is some add simulated noise).
 - Kalman algorithms "nudge" the current estimate from 1 to ~0.7 (the estimate is closer to the measurement in the next measurement at loop 20).
 
-![image](https://github.com/user-attachments/assets/f00075fa-5938-4f4a-aad0-b8cfa2e839d7)
+![image](https://github.com/user-attachments/assets/d87da316-5bce-47c1-a68a-22a5eae49972)
 
 In any case, the demo as it is gets you started.
  You could tweek it to make it more realistic.
