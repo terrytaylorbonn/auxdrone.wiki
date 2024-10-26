@@ -2,7 +2,7 @@
 
 <br>
 
-My primary goal is showing how to approach describing how a basic Kalman filter works. Some of what I write may be incorrect (with more time I will figure this out), but thats not the point. The point is how I figure out (with no assistance) how it works and then describe the core core concepts and how to get started (in the simplest way possible). If a reader gets hands-on experience and understands the core concepts ASAP, then the subject becomes really interesting (and addictive). :)
+My primary goal is showing how to approach describing how a basic Kalman filter works. Some of what I write may be incorrect (with more time I will figure this out; I am doing this with no assistance), but thats not the point. The point is knowing how to create what the reader needs (core concepts and how to get started in the simplest way possible). If a reader gets hands-on experience and understands the core concepts ASAP, then the subject becomes really interesting (and addictive). :)
 
 <br>
 
