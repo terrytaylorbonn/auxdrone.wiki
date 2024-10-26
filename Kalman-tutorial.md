@@ -76,10 +76,12 @@ Maybe i will change this later.
 
 - the width of the sensor relative to orange blue is very narrow. (the area under each graph should be the same... but the green would be too tall and take up a whole page!!).
 
-#### 6 measurement
 
 
 ![image](https://github.com/user-attachments/assets/10bb09ed-f639-439c-9286-f7585a62f0ec)
+
+#### 6 measurement
+
 
 So after the measurement, the blue prediction bell curve looks basically like the green one.
 After a single measurement we are on target. 
