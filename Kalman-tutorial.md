@@ -100,7 +100,7 @@ In any case, the demo as it is gets you started.
 
 The following shows the x plots over time (x = 10 at 1 sec).
 - left: R=.1 (the narrowness of the green bell curve). default setting for this demo.
-- right: R=.4.  
+- right: R=.4. For demo 2 (doc 3) I might use R=.7. 
 
 ![image](https://github.com/user-attachments/assets/18855218-2403-401f-a732-3ef71561bdff)
 
