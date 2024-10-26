@@ -27,7 +27,7 @@ This doc is Based on a step-by-step demo from [CppMonk](https://www.youtube.com/
 
 **What's the "gist"?**
 
-Note: All of the bell curves below would have the same area under the curve.
+Note: All of the bell curves below have the same area under the curve (but some are shown with smaller area to avoid taking up too much page space).
 
 #### 1 Green bell curve (sensor)
 
