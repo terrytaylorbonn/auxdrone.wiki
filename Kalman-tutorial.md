@@ -4,7 +4,7 @@
 
 My primary goal is showing how to approach describing how a basic Kalman filter works. Some of the tech details of what I write are probably incorrect (with more time I will figure this out; I am doing this with no assistance), but thats not the point. The point is knowing how focus on creating what a reader needs (core concepts and how to get started ASAP). If a reader gets hands-on experience and understands the core concepts ASAP, then the subject becomes really interesting (and addictive).
 
-After endless revisions, rewrites, and expert approval, you then create professional graphics, docs, and webpages. 
+After endless revisions, rewrites, and expert approval of the content, I would then create professional text and graphics for publishing. 
 
 ----
 
