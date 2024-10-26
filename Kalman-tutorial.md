@@ -68,7 +68,7 @@ In this demo that curve is wide and starts (as time t=0) at
 
 ![image](https://github.com/user-attachments/assets/747a3217-9329-408a-8aff-b966c0f4957b)
 
-#### 5 Accuracy of the sensor in this demo (way to high!!)
+#### 5 Accuracy of the sensor in this demo (way too high!!)
 
 In this demo, the accuracy of the sensory is ~1/20 the width of the orange/blue curves.
 This makes little sense to me, and confused me quite a bit. 
