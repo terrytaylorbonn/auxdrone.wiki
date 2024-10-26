@@ -33,8 +33,8 @@ Note: All of the bell curves below have the same area under the curve (but some 
 
 - The bell curve is for a sensor. The sensor is not perfect (and/or the conditions the sensor is operating in are not perfect). 
   - if the real value (whatever it happens to be) is in the center (u) then  
-  - X axis is range of measured values (The lesser the width of the bell curve the more accurate the sensor) and 
-  - Y axis is probability of a measured value 
+  - the X axis is the measured values (The lesser the width of the bell curve the more accurate the sensor) and 
+  - the Y axis is probability of a measured value 
 
 In this demo that green bell curve is very narrow.
 
