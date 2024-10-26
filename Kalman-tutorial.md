@@ -60,6 +60,9 @@ In this demo that curve is wide and starts at
 
 ![image](https://github.com/user-attachments/assets/4a9b0569-7ede-4e8b-97ea-412f25b09ce0)
 
+- and its gradually moving at the assumed speed of 1 (the real = .5). so after 10 loops (1 sec) it has moved 1 on x.
+
+![image](https://github.com/user-attachments/assets/747a3217-9329-408a-8aff-b966c0f4957b)
 
 
 The problem is figuring out ASAP where the blue line is (the real value). 
