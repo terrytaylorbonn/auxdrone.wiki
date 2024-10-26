@@ -27,7 +27,7 @@ This doc discussess
 
 **What's the "gist"?**
 
-#### Green bell curve (sensor)
+#### 1 Green bell curve (sensor)
 
 - The bell curve is for a sensor. The sensor is not perfect (or the conditions the sensor is operating in) are not perfect. 
   - if the real value (whatever it happens to be) is in the center (u) then  
@@ -40,7 +40,7 @@ In this demo that green bell curve is very narrow.
 
 - The red Dots represent actual measurements. The problem is When you only have a few of these measurements you dont have enough to determine where the center of the bell curve is (the real value). 
 
-#### Orange bell curve (initial guess)
+#### 2 Orange bell curve (initial guess)
 
 - So you start off with a different bell curve that your best guess of 2 things 
   - The real value (center of the curve)
@@ -52,7 +52,7 @@ In this demo that curve is wide and starts at
 
 ![image](https://github.com/user-attachments/assets/04a3b39d-41fa-4c25-af7a-2b835440c254)
 
-#### blue
+#### 3 blue
 
 - this is our prediction of where x is at every loop (dt= 0.1).
 - calculated for each dt based on several equations
@@ -60,10 +60,28 @@ In this demo that curve is wide and starts at
 
 ![image](https://github.com/user-attachments/assets/4a9b0569-7ede-4e8b-97ea-412f25b09ce0)
 
+#### 4 locations of blue relative to original orange after 10 loops (1 sec)
+
 - and its gradually moving at the assumed speed of 1 (the real = .5). so after 10 loops (1 sec) it has moved 1 on x.
 
 ![image](https://github.com/user-attachments/assets/747a3217-9329-408a-8aff-b966c0f4957b)
 
+#### 5 measurement
+
+In this demo, the accuracy of the sensory is ~1/20 the width of the orange/blue curves.
+This makes little sense to me, and confused me quite a bit. 
+I think normally the idea is that it takes many measurements to gradually determine the an accurate measurement.
+In any, my goal here is to explain what you would do hands-on.
+Maybe i will change this later.
+
+- the width of the sensor relative to orange blue is very narrow.
+
+![image](https://github.com/user-attachments/assets/10bb09ed-f639-439c-9286-f7585a62f0ec)
+
+
+
+
+-----
 
 The problem is figuring out ASAP where the blue line is (the real value). 
 
