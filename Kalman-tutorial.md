@@ -36,7 +36,7 @@ This doc discussess
 
 In this demo that green bell curve is very narrow.
 
-![image](https://github.com/user-attachments/assets/568a33a2-3055-4c39-8ffd-e8ec5ad7b7f2)
+![image](https://github.com/user-attachments/assets/8db2842e-8185-41ce-b689-48faa08d695e)
 
 - The red Dots represent actual measurements. The problem is When you only have a few of these measurements you dont have enough to determine where the center of the bell curve is (the real value). 
 
