@@ -27,6 +27,8 @@ This doc is Based on a step-by-step demo from [CppMonk](https://www.youtube.com/
 
 **What's the "gist"?**
 
+Note: All of the bell curves below would have the same area under the curve.
+
 #### 1 Green bell curve (sensor)
 
 - The bell curve is for a sensor. The sensor is not perfect (or the conditions the sensor is operating in) are not perfect. 
