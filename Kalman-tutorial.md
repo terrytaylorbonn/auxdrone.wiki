@@ -6,7 +6,7 @@ My primary goal is showing how to approach describing how a basic Kalman filter 
 
 After endless revisions, rewrites, and expert approval, then you create fancy graphics and and some fancy docs/webpages.
 
-<br>
+----
 
 I am in the process of creating **(WIP)** the following 4 docs ([gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) that attempt to explain from a unique perspective (and with hands-on examples) how Kalman filters work (based on my limited understanding):
 - **(FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval; based on Becker). Uses the demo to help you grasp the concepts.
