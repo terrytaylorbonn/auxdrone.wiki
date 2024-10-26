@@ -48,7 +48,7 @@ In this demo that green bell curve is very narrow.
   - The real value (center of the curve)
   - Your confidence in that value (with of the curve)
 
-In this demo that curve is wide and starts at 
+In this demo that curve is wide and starts (as time t=0) at 
 - x (u) = 0 (a good guess because the real value = 0) and 
 - v = 1.0 (actual is 0.5) (after 10 loops at .1 sec per loop, our guess is that x = 1; its actually .5)
 
@@ -58,7 +58,7 @@ In this demo that curve is wide and starts at
 
 - this is our prediction of where x is at every loop (dt= 0.1).
 - calculated for each dt based on several equations
-- it gradually gets wider at each loop
+- it starts out about the same as the orange, but gradually gets wider at each loop
 
 ![image](https://github.com/user-attachments/assets/4a9b0569-7ede-4e8b-97ea-412f25b09ce0)
 
@@ -73,7 +73,7 @@ In this demo that curve is wide and starts at
 In this demo, the accuracy of the sensory is ~1/20 the width of the orange/blue curves.
 This makes little sense to me, and confused me quite a bit. 
 I think normally the idea is that it takes many measurements to gradually determine the an accurate measurement.
-In any, my goal here is to explain what you would do hands-on.
+In any case, my goal here is to explain what you would do hands-on.
 Maybe i will change this later.
 
 - the width of the sensor relative to orange blue is very narrow. (the area under each graph should be the same... but the green would be too tall and take up a whole page!!).
@@ -98,9 +98,11 @@ In any case, the demo as it is gets you started.
 
 <!-- - All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**  -->
 
-The follows shows the x/v plots over time (x = 10 at 1 sec)
+The following shows the x plots over time (x = 10 at 1 sec).
+- left: R=.1 (the narrowness of the green bell curve). default setting for this demo.
+- right: R=.4.  
 
-![image](https://github.com/user-attachments/assets/d1bdab0d-6434-4ced-9538-e90c31740844)
+![image](https://github.com/user-attachments/assets/18855218-2403-401f-a732-3ef71561bdff)
 
 <br> 
 
