@@ -21,16 +21,15 @@ Note:
 
 ## (FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx (24.1024)
 
-
 This doc discussess 
-- Ch 0 "Gist of the Kalman filter (my understanding)"
-- Ch 1 "overview / basic concepts"
+- Ch 1 "Gist" of the Kalman filter (my understanding)
 - Ch 2 Running the Becker demo code 
 - Ch 3 Code (and plot / console output) analysis
+- Ch 4 Tuning the Kalman filter
 
 **What's the "gist"?**
 
-- Dots below are measurements
+- Dots (in the diagram below) are measurements
 - The lesser the width of the bell curve the more accurate the sensor 
 - We are seeking the red line (most probable value)
 - All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of the bell curve of measurements we should be getting when the red line is on target
