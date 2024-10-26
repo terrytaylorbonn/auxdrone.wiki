@@ -84,9 +84,9 @@ Maybe i will change this later.
 
 
 So after the measurement, the blue prediction bell curve looks basically like the green one.
-After a single measurement we are on target. 
-I dont think thats an optimal demo. 
-But its a lot more useful than trying to wade through long lists of equations or theoretical discussions.
+- After a single measurement we are on target (I dont think thats an optimal demo.  But its a lot more useful than trying to wade through long lists of equations or theoretical discussions.)
+- Green measurement just about .5 (there is some add simulated noise).
+- Kalman algorithms "nudge" the current estimate from 1 to ~0.7 (the estimate is closer to the measurement in the next measurement at loop 20).
 
 ![image](https://github.com/user-attachments/assets/f00075fa-5938-4f4a-aad0-b8cfa2e839d7)
 
