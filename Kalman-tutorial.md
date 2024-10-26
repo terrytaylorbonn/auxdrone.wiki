@@ -36,7 +36,7 @@ This doc is Based on a step-by-step demo from [CppMonk](https://www.youtube.com/
 
 In this demo that green bell curve is very narrow.
 
-![image](https://github.com/user-attachments/assets/8db2842e-8185-41ce-b689-48faa08d695e)
+![image](https://github.com/user-attachments/assets/39f3293f-ae79-481c-808c-3931684fba79)
 
 - The red Dots represent actual measurements. The problem is When you only have a few of these measurements you dont have enough to determine where the center of the bell curve is (the real value). 
 
