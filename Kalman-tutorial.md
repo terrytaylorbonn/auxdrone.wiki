@@ -48,15 +48,17 @@ In this demo that green bell curve is very narrow.
 
 In this demo that curve is wide and starts at 
 - x (u) = 0 (a good guess because the real value = 0) and 
-- v = 0.1 (actual is 0.5)
+- v = 1.0 (actual is 0.5) (after 10 loops at .1 sec per loop, our guess is that x = 1; its actually .5)
 
-![image](https://github.com/user-attachments/assets/619b26f2-67e0-448b-aac4-c9956fff1461)
-
+![image](https://github.com/user-attachments/assets/aae6c107-574c-47f7-aafd-948a0358ba98)
 
 #### blue
 
-![image](https://github.com/user-attachments/assets/4885cb01-e1f4-4002-ac6f-2972e4e0d460)
+- this is our prediction of where x is at every loop (dt= 0.1).
+- calculated for each dt based on several equations
+- it gradually gets wider at each loop
 
+![image](https://github.com/user-attachments/assets/91f4d752-0b5e-4f65-a4ae-d0e2765587ed)
 
 
 
