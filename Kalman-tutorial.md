@@ -58,7 +58,7 @@ In this demo that curve is wide and starts at
 - calculated for each dt based on several equations
 - it gradually gets wider at each loop
 
-![image](https://github.com/user-attachments/assets/91f4d752-0b5e-4f65-a4ae-d0e2765587ed)
+![image](https://github.com/user-attachments/assets/4a9b0569-7ede-4e8b-97ea-412f25b09ce0)
 
 
 
