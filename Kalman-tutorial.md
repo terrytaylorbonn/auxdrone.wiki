@@ -27,15 +27,19 @@ This doc discussess
 
 **What's the "gist"?**
 
+- The bell curve is for a sensor
+- The sensor is not perfect (or the conditions the sensor is operating in) are not perfect. 
+- The redline represents a per
+  - Y axis is probability of the value 
+  - X axis is the value
+
+
 - Dots (in the diagram below) are measurements
 - The lesser the width of the bell curve the more accurate the sensor 
 - We are seeking the red line (most probable value)
 - All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**
-- Y axis is probability of the value 
-- X axis is the value
 
-![image](https://github.com/user-attachments/assets/78e726d0-8aeb-4285-93b9-ee6f0bd87b6f)
-
+![image](https://github.com/user-attachments/assets/4885cb01-e1f4-4002-ac6f-2972e4e0d460)
 
 Based on a step-by-step demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
