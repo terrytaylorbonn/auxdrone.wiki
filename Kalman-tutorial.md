@@ -27,19 +27,31 @@ This doc discussess
 
 **What's the "gist"?**
 
-- The bell curve is for a sensor
-- The sensor is not perfect (or the conditions the sensor is operating in) are not perfect. 
-- The redline represents a per
-  - Y axis is probability of the value 
-  - X axis is the value
+- The bell curve is for a sensor. The sensor is not perfect (or the conditions the sensor is operating in) are not perfect. 
+  - the real value is in the center (u) 
+  - X axis is range of measured values (The lesser the width of the bell curve the more accurate the sensor)
+  - Y axis is probability of a measured value 
+
+![image](https://github.com/user-attachments/assets/533ebff1-5f90-4a5e-82e0-31df13832d12)
 
 
-- Dots (in the diagram below) are measurements
-- The lesser the width of the bell curve the more accurate the sensor 
+![image](https://github.com/user-attachments/assets/4885cb01-e1f4-4002-ac6f-2972e4e0d460)
+
+- The red Dots represent actual measurements. The problem is When you only have a few of these measurements you dont have enough to determine where the center of the bell curve is (the real value). 
+- So you start off with a different bell curve that your best guess of 2 things 
+  - The real value (center of the curve)
+  - Your confidence in that value (with of the curve)
+   
+
+
+The problem is figuring out ASAP where the blue line is (the real value). 
+-  
+
+
+
 - We are seeking the red line (most probable value)
 - All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**
 
-![image](https://github.com/user-attachments/assets/4885cb01-e1f4-4002-ac6f-2972e4e0d460)
 
 Based on a step-by-step demo from 
 - [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker)
