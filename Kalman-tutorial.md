@@ -74,9 +74,16 @@ I think normally the idea is that it takes many measurements to gradually determ
 In any, my goal here is to explain what you would do hands-on.
 Maybe i will change this later.
 
-- the width of the sensor relative to orange blue is very narrow.
+- the width of the sensor relative to orange blue is very narrow. (the area under each graph should be the same... but the green would be too tall and take up a whole page!!).
 
 ![image](https://github.com/user-attachments/assets/10bb09ed-f639-439c-9286-f7585a62f0ec)
+
+So after the measurement, the blue prediction bell curve looks basically like the green one.
+After a single measurement we are on target. 
+I dont think thats an optimal demo. 
+
+![image](https://github.com/user-attachments/assets/4ecec1a6-b9b5-4f10-a721-b96837dccabd)
+
 
 
 
