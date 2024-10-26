@@ -82,8 +82,7 @@ So after the measurement, the blue prediction bell curve looks basically like th
 After a single measurement we are on target. 
 I dont think thats an optimal demo. 
 
-![image](https://github.com/user-attachments/assets/4ecec1a6-b9b5-4f10-a721-b96837dccabd)
-
+![image](https://github.com/user-attachments/assets/f00075fa-5938-4f4a-aad0-b8cfa2e839d7)
 
 
 
