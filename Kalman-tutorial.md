@@ -44,7 +44,7 @@ In this demo that green bell curve is very narrow.
 
 #### 2 Orange bell curve (initial guess)
 
-- So you start off with a different bell curve that your best guess of 2 things 
+- you start off with a bell curve that is your best guess of 2 things 
   - The real value (center of the curve)
   - Your confidence in that value (with of the curve)
 
