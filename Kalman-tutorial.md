@@ -66,7 +66,7 @@ In this demo that curve is wide and starts at
 
 ![image](https://github.com/user-attachments/assets/747a3217-9329-408a-8aff-b966c0f4957b)
 
-#### 5 measurement
+#### 5 Accuracy of the sensor in this demo (way to high!!)
 
 In this demo, the accuracy of the sensory is ~1/20 the width of the orange/blue curves.
 This makes little sense to me, and confused me quite a bit. 
@@ -76,24 +76,24 @@ Maybe i will change this later.
 
 - the width of the sensor relative to orange blue is very narrow. (the area under each graph should be the same... but the green would be too tall and take up a whole page!!).
 
+#### 6 measurement
+
+
 ![image](https://github.com/user-attachments/assets/10bb09ed-f639-439c-9286-f7585a62f0ec)
 
 So after the measurement, the blue prediction bell curve looks basically like the green one.
 After a single measurement we are on target. 
 I dont think thats an optimal demo. 
+But its a lot more useful than trying to wade through long lists of equations or theoretical discussions.
 
 ![image](https://github.com/user-attachments/assets/f00075fa-5938-4f4a-aad0-b8cfa2e839d7)
 
+In any case, the demo as it is gets you started.
+ You could tweek it to make it more realistic.
 
 
-
------
-
-The problem is figuring out ASAP where the blue line is (the real value). 
-
-
-- We are seeking the red line (most probable value)
-- All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**
+<!-- 
+- All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**  -->
 
 
 Based on a step-by-step demo from 
