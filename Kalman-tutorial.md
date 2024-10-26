@@ -2,7 +2,7 @@
 
 <br>
 
-My primary focus at this point is creating what a reader needs to get started with Kalman filters ASAP.  With a minimum of text and a maximum of useful content. If a reader gets hands-on experience and understands the core concepts ASAP, then the subject becomes really interesting (and addictive). Any mistakes I make about tech details I will figure out with time (I am doing this with no assistance or previous Kalman filter experience). After endless revisions, rewrites, and expert approval of the content, I would then create professional text and graphics for publishing. 
+My primary focus at this point is creating the material a reader needs to get started hands-on with Kalman filters ASAP.  With a minimum of text and a maximum of useful content. If a reader gets hands-on experience and understands the core concepts ASAP, then the subject becomes really interesting (and addictive). Any mistakes I make about tech details I will figure out with time (I am doing this with no assistance or previous Kalman filter experience). After endless revisions, rewrites, and expert approval of the content, I would then create professional text and graphics for publishing. 
 
 I have created **(WIP)** the following 4 docs ([gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) that attempt to explain from a unique perspective (and with hands-on examples) how Kalman filters work (based on my limited understanding):
 - **(FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval; based on Becker). Uses the demo to help you grasp the concepts.
