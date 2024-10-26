@@ -94,12 +94,11 @@ In any case, the demo as it is gets you started.
  You could tweek it to make it more realistic.
 
 
-<!-- 
-- All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**  -->
+<!-- - All measurement values, even the rare ones (sometimes mistakenly referrred as "bad" measurements"), are important, because they are all part of **the bell curve of measurements we should be getting when the red line is on target**  -->
 
+The follows shows the x/v plots over time (x = 10 at 1 sec)
 
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$4
-   ![image](https://github.com/user-attachments/assets/01cda668-7769-4bbf-b669-386e4751f6a6)
+![image](https://github.com/user-attachments/assets/d1bdab0d-6434-4ced-9538-e90c31740844)
 
 <br> 
 
