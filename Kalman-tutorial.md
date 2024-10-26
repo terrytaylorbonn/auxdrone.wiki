@@ -2,7 +2,7 @@
 
 <br>
 
-*Disclaimer: I am doing this on my own and I am new to Kalman filters usage and theory. In any case, when you start to understand this stuff (or at least think you do), it gets really interesting (and addictive). :)*
+*My primary goal is showing how to approach describing how a basic Kalman filter works. Some of what I write may be incorrect (with more time I will figure this out), but thats not the point. The point is how I figure out (with no assistance) how it works and then describe the core core concepts and how to get started (in the simplest way possible). If a reader gets hands-on experience and understands the core concepts ASAP, then the subject becomes really interesting (and addictive). :)*
 
 <br>
 
