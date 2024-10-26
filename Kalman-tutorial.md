@@ -1,4 +1,8 @@
-24.1025 
+24.1026 
+
+<br>
+
+*Disclaimer: I am doing this on my own and I am new to Kalman theories. In any case, when you start to understand this stuff (or at least think you do), it gets addictive. :)*
 
 <br>
 
