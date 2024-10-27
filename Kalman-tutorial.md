@@ -21,7 +21,7 @@ Note:
 
 ## (FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx 
 
-This doc is Based on a step-by-step demo from [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker) ([Git](https://github.com/cbecker/kalman_python_cpp), [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)) which discusses
+This doc is based on a step-by-step demo from [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker) ([Git](https://github.com/cbecker/kalman_python_cpp), [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)) which discusses
 - Ch 1 "Gist" of the Kalman filter (my understanding)
 - Ch 2 Running the Becker demo code 
 - Ch 3 Code (and plot / console output) analysis
