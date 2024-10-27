@@ -131,7 +131,7 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 
 Adds more hands-on tests.
 
-![image](https://github.com/user-attachments/assets/9a9398f5-112a-414f-9352-3c7b24c7e3c0)
+![image](https://github.com/user-attachments/assets/5824e504-bbc1-47bc-b9b1-6f7b46729f58)
 
 <br> 
 
