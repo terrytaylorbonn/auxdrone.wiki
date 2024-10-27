@@ -11,7 +11,7 @@ I have created **(WIP)** the following 4 docs ([gdrive](https://drive.google.com
 - **(WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx**. Overview of python notebook demos (excellent material, extensive) (based on Labbe). This worked well on my PC. Its more about using the API.
 
 Note: 
-- The examples used in doc 1 are based on a demo and a book from Becker. The demo for some reason does not match the book, and I would have done the example differently. But at least for now I use his demo code (I rearranged things a bit and added many comments) and many of his diagrams.
+- The examples used in doc 1 are based on a demo from Carlos Becker and a book from Alex Becker. The demo does not match the book, and I would have done the example differently. But they are the examples I chose to start with.
 - If I was creating this material for a customer, the latest working version would always be available internally (perhaps on a wiki like this one) for constant feedback/review. After many revisions, rewrites, and expert approvals, I would then publish the first public version with professional quality text and graphics.
 
 <!-- - *The docs above are based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK).*
