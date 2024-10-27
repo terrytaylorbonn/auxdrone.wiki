@@ -12,7 +12,7 @@ I have created **(WIP)** the following 4 docs ([gdrive](https://drive.google.com
 
 Note: 
 - The examples used in doc 1 are based on a demo from Carlos Becker and a book from Alex Becker. The demo does not match the book, and I would have done the example differently. But they are the examples I chose to start with.
-- If I was creating this material for a customer, the latest working version would always be available internally (perhaps on a wiki like this one) for constant feedback/review. After many revisions, rewrites, and expert approvals, I would then publish the first public version with professional quality text and graphics.
+- If I was creating this material for a customer, the latest working version would always be available internally (perhaps on a wiki like this one) for constant internal feedback/review. After many revisions, rewrites, and expert approvals, I would then publish the first public version with professional quality text and graphics.
 
 <!-- - *The docs above are based on materials from my old chaotic Kalman wiki page [Kalman KK](20-Kalman-KK).*
  and my old doc [20.1_35_kalman_cpp_monk_v10_24.0829.docx](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy) -->
