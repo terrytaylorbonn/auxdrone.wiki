@@ -123,7 +123,7 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 - references the results from the doc 1 demo
 - will try to make an intuitive analysis of the equations
 
-![image](https://github.com/user-attachments/assets/82830312-e256-4f0c-bccb-656c8fc28449)
+![image](https://github.com/user-attachments/assets/6b568083-5806-4bd9-a855-04217c017903)
 
 <br> 
 
