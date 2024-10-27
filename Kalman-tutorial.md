@@ -19,7 +19,7 @@ Note:
 
 <br> 
 
-## (FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx (24.1023)
+## (FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx 
 
 This doc is Based on a step-by-step demo from [CppMonk](https://www.youtube.com/@cppmonk3731) (Carlos Becker) ([Git](https://github.com/cbecker/kalman_python_cpp), [Video](https://youtube.com/watch?v=m5Bw1m8jJuY&list=PLvKAPIGzFEr8n7WRx8RptZmC1rXeTzYtA&index=3)) which discusses
 - Ch 1 "Gist" of the Kalman filter (my understanding)
@@ -118,7 +118,7 @@ The following shows the x plots over time (x = 10 at 1 sec).
 
 
 
-## (TODO) 2_Kalman_concepts_(Becker)_.docx (24.1023)
+## (TODO) 2_Kalman_concepts_(Becker)_.docx
 
 Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (also from Carlos Becker?) but 
 - leaves out the many many confusing equation derivations
@@ -129,7 +129,7 @@ Will be based on [kalmanfilter.net](https://kalmanfilter.net/kalman1d.html) (als
 
 <br> 
 
-## (TODO) 3_Kalman_demo_2_(Becker)_.docx (24.1023)
+## (TODO) 3_Kalman_demo_2_(Becker)_.docx
 
 Adds more hands-on tests.
 
@@ -137,7 +137,7 @@ Adds more hands-on tests.
 
 <br> 
 
-## (WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx (24.1023)
+## (WIP) 4_Kalman_python_notebooks_overview_(Labbe)_.docx
 
 Will be based on a great [Python notebook](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python) from R. Labbe.
 
