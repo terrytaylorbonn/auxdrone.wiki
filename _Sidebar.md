@@ -5,7 +5,7 @@
 
 **[Wiki home](Home)** 
 
-- [Kalman tutorial (WIP)](Kalman-tutorial) 24.1024
+- [Kalman tutorial (WIP)](Kalman-tutorial) 
 
 
 ------------
