@@ -4,7 +4,7 @@
 
 The goal of this tutorial is to create the material a reader needs to get started hands-on with Kalman filters ASAP.  With a minimum of text and a maximum of useful content. Any mistakes I have made or misconceptions I have about the tech details I will figure out with time (I am doing this with no assistance and no previous Kalman filter experience). If I was creating this material for a customer, the latest working version would always be available internally (perhaps on a wiki like this one) for constant feedback/review. After many revisions, rewrites, and expert approvals, I would then publish the first public version with professional quality text and graphics. 
 
-I have created **(WIP)** the following 4 docs ([gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) that explain based on my understanding (and with hands-on examples) how Kalman filters work:
+I have created **(WIP)** the following 4 docs ([gdrive](https://drive.google.com/drive/folders/1mIe-s-P9aOe31bGsq_tpfvvilDis7_Zy)) that explain (based on my understanding and with hands-on examples) how Kalman filters work:
 - **(FIRST DRAFT) 1_Kalman_demo_1_(Becker)_.docx**. Hands-on basic demo part 1 (constant velocity, short time interval; based on Becker). Uses the demo to help you grasp the concepts.
 - **(TODO) 2_Kalman_concepts_(Becker)_.docx**. Concepts (based on Becker) focusing more on how the algorithms work. Much of this I still struggle with, not sure of the content.
 - **(TODO) 3_Kalman_demo_2_(Becker)_.docx**. Hands-on basic demo part 2 (with acceleration, longer time interval; based on Becker).
