@@ -25,7 +25,7 @@ This doc is Based on a step-by-step demo from [CppMonk](https://www.youtube.com/
 - Ch 3 Code (and plot / console output) analysis
 - Ch 4 Tuning the Kalman filter
 
-![image](https://github.com/user-attachments/assets/8a8b2edc-fff7-4ba6-af82-aa9975374264)
+![image](https://github.com/user-attachments/assets/5c7fbdee-0243-4642-81ad-5a2faae75d7f)
 
 
 <!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
