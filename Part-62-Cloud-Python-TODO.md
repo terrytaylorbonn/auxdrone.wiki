@@ -14,6 +14,9 @@
 - Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=492s
 - Easily Deploy Full Stack Node.js Apps on AWS EC2 | Step-by-Step Tutorial [Sam Meech-Ward](https://www.youtube.com/@SamMeechWard) https://www.youtube.com/watch?v=nQdyiK7-VlQ&t=23s
 
+![image](https://github.com/user-attachments/assets/49a38001-4f9f-4b88-8afa-c0880b117d26)
+
+
 
 ## Incoming 24.1019
 - (24.07/GIT/SWAGGER) Cómo documentar tus APIs NodeJS con Swagger - [#programacionenespañol](https://www.youtube.com/hashtag/programacionenespa%C3%B1ol) https://www.youtube.com/watch?v=GaxhRurZ26E <br> ![image](https://github.com/user-attachments/assets/dde15764-4464-4733-9672-092931ed1d58)
