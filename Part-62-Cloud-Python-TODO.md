@@ -1,4 +1,4 @@
-24.1019 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1028 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 # AWS TODO (videos)
 
@@ -9,6 +9,11 @@
 - (24.04) Top 4 AWS Cloud Career Mistakes You NEED to Avoid [Be A Better Dev](https://www.youtube.com/@BeABetterDev)  https://www.youtube.com/watch?v=bYoSDUkNAaE <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
 - (23.08) How I Would Learn AWS Today (after 10 years of cloud experience) [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=LTH9m4HkeYY&t=1170s <br> ![image](https://github.com/user-attachments/assets/8ad0f282-96c3-4dbf-bb40-ba058e3a7576)
 - (21.01) Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=487s <br>  ![image](https://github.com/user-attachments/assets/9438196e-7396-46a6-a336-d8d42f5126d5)
+
+## Incoming 24.1028
+- Web Hosting Options on AWS - Picking the Right Option for YOU [Be A Better Dev](https://www.youtube.com/@BeABetterDev) https://www.youtube.com/watch?v=8eGRJCYSUsU&t=492s
+- Easily Deploy Full Stack Node.js Apps on AWS EC2 | Step-by-Step Tutorial [Sam Meech-Ward](https://www.youtube.com/@SamMeechWard) https://www.youtube.com/watch?v=nQdyiK7-VlQ&t=23s
+
 
 ## Incoming 24.1019
 - (24.07/GIT/SWAGGER) Cómo documentar tus APIs NodeJS con Swagger - [#programacionenespañol](https://www.youtube.com/hashtag/programacionenespa%C3%B1ol) https://www.youtube.com/watch?v=GaxhRurZ26E <br> ![image](https://github.com/user-attachments/assets/dde15764-4464-4733-9672-092931ed1d58)
