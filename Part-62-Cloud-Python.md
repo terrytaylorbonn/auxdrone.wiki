@@ -9,9 +9,9 @@ This page lists the AWS hosted Web + API_docs
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
 - currently xxxxx~22 OK (working) total
 
-## NOT AWS
+## MOVE to 63
 
-- 63.6? 62.1_(OK)_#229_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
+- 63.5 62.1_(OK)_#229_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
   - try to put on ziptieai.net (route53) ??
 - 63.2a (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
 - 63.2a (OK) **(COMPLETED 7/9 videos, video 9 implemented SWAGGER, start to finish)** NodeJS Express API Project [JacobToftgaard](https://www.youtube.com/@JacobToftgaard) https://www.youtube.com/playlist?list=PLhzvYd8WG2OaLDeCmK1b87gowK7ZYxAgr <br>  ![image](https://github.com/user-attachments/assets/f2ca2b38-6cb4-43c5-9a1b-62a5fb77e7d4) Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days!
