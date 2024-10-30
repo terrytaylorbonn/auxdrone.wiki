@@ -11,7 +11,10 @@ This part focuses on the following:
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) (DVA-C02 content?) -->
 
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br>
+<br><br><br><br><br>
+<br><br><br><br><br>
+<br><br><br><br><br>
 
 -----------
 
