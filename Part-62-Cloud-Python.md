@@ -26,7 +26,7 @@ This page lists the AWS hosted Web + API_docs
 ## 1 Lightsail
 
 - #227b node swagger
-  - **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx**
+  - **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx** (mainly GPT and product docs as guide). Setup ziptieai.org (registered on Squarespace) on AWS LightSail with Wordpress.  <br> ![ziptieai_thumbnail2](https://github.com/user-attachments/assets/6a7009b9-3e5c-4060-90da-c490d3b8da18)
 - #231 node (todo)
 - #232 node react (todo)
 
@@ -102,16 +102,6 @@ This page lists the AWS hosted Web + API_docs
 ## 10 OTHER
 - 62.1_(FAIL)_#222_aws_fastapi_cloudrun_ST_v01_24.1018.docx
 - 62.1_(STUCK)_#220_react_app_with swagger_GOOGLE-AI_v01_24.1017.docx
-
-
--------------
-
-## 8 websites
-
-
-- **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx** (mainly GPT and product docs as guide). Setup ziptieai.org (registered on Squarespace) on AWS LightSail with Wordpress.  <br> ![ziptieai_thumbnail2](https://github.com/user-attachments/assets/6a7009b9-3e5c-4060-90da-c490d3b8da18)
-
-
 
 
 <br>
