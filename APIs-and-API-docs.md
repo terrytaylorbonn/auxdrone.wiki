@@ -27,15 +27,13 @@ The Swagger docs can be created
 
 ![image](https://github.com/user-attachments/assets/89a5285d-5f8c-4f86-bd38-bac6f0464285)
 
-### [63.4 Doc only deploy](63.5-API-doc-deploy)
+### [63.4 Deploy (non-AWS)](63.5-API-doc-deploy)
 
 Swagger docs can be published by sending to a host server that publishes
 - Without app server (for example: Gitbook)
-- With app server (such as NPM) (for example: Railway, AWS) 
+- With app server (such as NPM) (for example: Railway) 
 
 ![image](https://github.com/user-attachments/assets/dc33996e-b350-4e52-b437-b3d099f5fb2e)
-
-### [63.5 API deploy (maybe + built-in doc)](63.6-API-deploy)
 
 Swagger docs can also be published witin the app deployed on an app server. 
 
