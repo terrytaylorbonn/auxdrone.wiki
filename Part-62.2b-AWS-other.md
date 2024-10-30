@@ -37,6 +37,12 @@ My goal in this part is to
 
 ## 4 CICD, actions, codebuild 
 
+24.1030 from 62.2a
+- **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
+
+
+
+
 - **62.1_(OK)_#219_aws_fargate_cluster_ 6m_DCT_v01_24.1016.docx** Create an AWS Fargate Cluster [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=WsvuIxaCQGg&t=46s <br> ![image](https://github.com/user-attachments/assets/6d9d9156-0199-4934-aab9-ceebe08a3ab1)
 - **62.1_(OK)_#218_aws_lambda_docker_13m_PIXEGAMI_v01_24.1015.docx**  How to Run a Python Docker Image on AWS Lambda [pixegami](https://www.youtube.com/@pixegami) https://www.youtube.com/watch?v=wbsbXfkv47A <br> ![image](https://github.com/user-attachments/assets/8e5173b7-555d-48d9-93bc-1d81961944dc)
 - **62.1_(OK)_#217_aws_apprunner_11m_DCT_v01_24.1015.docx** AWS App Runner [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=ycdo9UyNs98 <br> ![image](https://github.com/user-attachments/assets/6d9d9156-0199-4934-aab9-ceebe08a3ab1)
