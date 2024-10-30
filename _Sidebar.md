@@ -15,11 +15,12 @@
 
 **[Demo and sandbox sites](Demo-and-sandbox-sites)**  
 
-**(63) [APIs / API docs](APIs-and-API-docs)**  
-  - [63.1 API only](63.1-Create-API) 
-  - [63.2 API + (built-in) doc](63.2a-REST-Swagger) 
-  - [63.3 Doc only](63.2b-Sphinx) 
-  - [63.4 Deploy (non-AWS)](63.5-API-doc-deploy) 
+<!-- was 63 -->
+**(1) [APIs / API docs](APIs-and-API-docs)**  
+  - [1.1 API only](63.1-Create-API) 
+  - [1.2 API + (built-in) doc](63.2a-REST-Swagger) 
+  - [1.3 Doc only](63.2b-Sphinx) 
+  - [1.4 Deploy (non-AWS)](63.5-API-doc-deploy) 
   - [*(API todo)*](API-todo)
 
 <!-- 
@@ -33,16 +34,18 @@
 
 -->
 
-**(62) [AWS](AWS)**
-  - [62.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
-  - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
-  - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
-  - [62.1 AWS DVA-C02 certification](61.0-DVA-C02)
+<!-- was 62 -->
+**(2) [AWS](AWS)**
+  - [2.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
+  - [2.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
+  - [2.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
+  - [2.1 AWS DVA-C02 certification](61.0-DVA-C02)
   - [*(AWS todo)*](Part-62-Cloud-Python-TODO)
 
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
 
-**(61) [Code examples (Swagger/Python/Javascript](Python)**
+<!-- was 61 -->
+**(3) [Code examples (Swagger/Python/Javascript](Python)**
 
 
 ----------------------
