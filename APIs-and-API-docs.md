@@ -9,7 +9,7 @@ An app contains the code (Fast API, etc) for generating the API (which provides 
 ![image](https://github.com/user-attachments/assets/d06ebdb3-44c9-4947-af58-c124dbf64c1f)
 
 
-### [63.2a API + (built-in) doc](63.2a-REST-Swagger)
+### [63.2 API + (built-in) doc](63.2a-REST-Swagger)
 
 The Swagger file is generated from the
 - API code (inside the app (not shown in this diagram xxxxxxx)) 
@@ -18,7 +18,7 @@ The Swagger file is generated from the
 ![image](https://github.com/user-attachments/assets/432c349f-d94a-4ff7-93da-7f8032df40fc)
 
 
-### [63.2b Doc only](63.2b-Sphinx)
+### [63.3 Doc only](63.2b-Sphinx)
 
 The Swagger docs can be created 
 - manually (diagram below)
@@ -27,7 +27,7 @@ The Swagger docs can be created
 
 ![image](https://github.com/user-attachments/assets/89a5285d-5f8c-4f86-bd38-bac6f0464285)
 
-### [63.5 Doc only deploy](63.5-API-doc-deploy)
+### [63.4 Doc only deploy](63.5-API-doc-deploy)
 
 Swagger docs can be published by sending to a host server that publishes
 - Without app server (for example: Gitbook)
@@ -35,7 +35,7 @@ Swagger docs can be published by sending to a host server that publishes
 
 ![image](https://github.com/user-attachments/assets/dc33996e-b350-4e52-b437-b3d099f5fb2e)
 
-### [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy)
+### [63.5 API deploy (maybe + built-in doc)](63.6-API-deploy)
 
 Swagger docs can also be published witin the app deployed on an app server. 
 
