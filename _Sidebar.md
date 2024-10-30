@@ -13,7 +13,6 @@
 
 **["GET A JOB"](GET-A-JOB-EPIC) EPIC**
 
-*[(notes)](63.X-Notes)*
 
 **(63) [APIs / API docs](APIs-and-API-docs)**  
   - [63.1 API only](63.1-Create-API) 
@@ -42,6 +41,8 @@
 
 **(61) [Code examples (Swagger/Python/Javascript](Python)**
  
+*[(notes)](63.X-Notes)*
+
 
 ----------------------
 
