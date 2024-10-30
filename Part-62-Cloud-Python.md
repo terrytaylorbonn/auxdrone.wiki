@@ -9,26 +9,22 @@ This page lists the AWS hosted Web + API_docs
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
 - currently xxxxx~22 OK (working) total
 
+MOVE THIS TO 63.6?
+- 62.1_(OK)_#229_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
+  - try to put on ziptieai.net (route53) ??
+
+
 <br>
 
 ## 2024.1020 new files (need to sort later) 
 Past several days some challenging examples (and several failures)... not have time to organize them on this page... will do later... only 5/9 were OK...
-- 62.1_(OK)_#229_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
-  - try to put on ziptieai.net (route53) ??
-- **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx**
-- 62.1_(FAIL)_#226_aws_apprunner_swagger_nodejs_GPT_v01_24.1019.docx
-- 62.1_(OK)_#225_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx
-- 62.1_(OK)_#224_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx
-- 62.1_(FAIL-HACK)_#223_aws_fastapi_lambda_PIXEGAMI_v01_24.1018.docx
-- 62.1_(FAIL)_#222_aws_fastapi_cloudrun_ST_v01_24.1018.docx
-- 62.1_(OK-TODO)_#221_aws_ec2_flask_VINCENT_v01_24.1017.docx
-- 62.1_(STUCK)_#220_react_app_with swagger_GOOGLE-AI_v01_24.1017.docx
 
 <br>
 
 ## 1 Lightsail
 
 - #227b node swagger
+  - **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx**
 - #231 node (todo)
 - #232 node react (todo)
 
@@ -56,8 +52,11 @@ Past several days some challenging examples (and several failures)... not have t
 ## 5 EC2
 
 - #224 fastapi
+  - 62.1_(OK)_#224_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx
 - #221 flask
+  - 62.1_(OK-TODO)_#221_aws_ec2_flask_VINCENT_v01_24.1017.docx
 - #225 node swagger 
+  - 62.1_(OK)_#225_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx
 
 <br>
 
@@ -76,14 +75,20 @@ Past several days some challenging examples (and several failures)... not have t
 ## 8 AppRunner
 
 - #226 node swagger (FAIL)
+  - 62.1_(FAIL)_#226_aws_apprunner_swagger_nodejs_GPT_v01_24.1019.docx
 - #217 (TODO)
 
 <br>
 
 ## 9 SAM (?)
 
-
 <br>
+
+## 10 OTHER
+
+- 62.1_(FAIL-HACK)_#223_aws_fastapi_lambda_PIXEGAMI_v01_24.1018.docx
+- 62.1_(FAIL)_#222_aws_fastapi_cloudrun_ST_v01_24.1018.docx
+- 62.1_(STUCK)_#220_react_app_with swagger_GOOGLE-AI_v01_24.1017.docx
 
 
 
