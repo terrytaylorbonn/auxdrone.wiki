@@ -2,4 +2,4 @@
 - [ZiptieAI.com](https://ziptieai.com), [ZiptieAI docs](https://docs.ziptieai.com/), 
 - [ZiptieAI.org](https://ziptieai.org/), 
 - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/), 
-*The author is [looking for a job](https://ziptieai.com/about/)!*
+<!-- *The author is [looking for a job](https://ziptieai.com/about/)!* -->
