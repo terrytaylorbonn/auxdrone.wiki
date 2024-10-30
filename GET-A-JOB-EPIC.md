@@ -29,14 +29,6 @@ This "get a job" epic focuses on:
 
 <br>
 
-#### (1) [APIs and API docs (auto- or manually generated) (deployed locally or non-AWS)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
-
-API programming (FastAPI, Flask, etc) and API docs. 
-
-![image](https://github.com/user-attachments/assets/bcca123d-f4fb-4501-9fd6-91262b1e265c)
-
-<br>
-
 
 #### (2) [AWS](AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
