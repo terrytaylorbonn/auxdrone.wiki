@@ -20,6 +20,7 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
 
 <br> 
 
+New stuff:
 - *24.1029 Sandbox with Swagger, LightSail (AWS), npm, etc ([swagger.ziptieAI.net/api-docs (sandbox) #227b](https://swagger.ziptieai.net/api-docs/)).*
 - *[Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial) (restarted this mini-project 24.1022)*
 
