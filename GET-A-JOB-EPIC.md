@@ -22,7 +22,7 @@ This "get a job" epic focuses on:
   - Preparing for AWS DVA-C02 Certified Developer Associate Exam
   - CodeCatalyst
   - AWS projects   
-- **(4) [Code examples (Swagger/Python/JavaScript](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
+- **(4) [Code examples](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Swagger (OpenAPI spec)
   - Python
   - JavaScript
