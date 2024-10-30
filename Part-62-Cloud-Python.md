@@ -108,16 +108,6 @@ This page lists the AWS hosted Web + API_docs
 
 <br><br><br><br><br><br><br><br><br>
 
----------
-
-## MOVE
-
-
-
-## 62.2b AWS OTHER
-- **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-
-
 
 
 
