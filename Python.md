@@ -1,4 +1,7 @@
-24.1011
+24.1030
 
-This will be the content for the python class.
-dont get book (electronic) until 2 days before class starts.
+Coding
+- Swagger. Coding details.
+- Python
+- JavaScript
+
