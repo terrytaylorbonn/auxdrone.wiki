@@ -14,10 +14,10 @@ This page covers the "other" (more DVA-C02 focused) AWS topics such as
 
 
 
-This page lists the *AWS OTHER*
+<!-- This page lists the *AWS OTHER*
 - demos i have done (or almost got done). 
-- each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
-- currently xxxx~22 OK (working) total
+- each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213). -->
+Currently ~13 (working) demos
 
 My goal in this part is to 
 - get hands-on demos (mainly youtube videos) for all items in the AWS Certified Developer - Associate (DVA-C02) cert test.
