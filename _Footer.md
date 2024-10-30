@@ -3,4 +3,4 @@
 - [ZiptieAI.org](https://ziptieai.org/), 
 - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/), <br>
 
-*[Contact](https://ziptieai.com/about/)* 
+*terrytaylorbonn@gmail.com* 
