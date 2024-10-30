@@ -25,7 +25,7 @@ This "get a job" epic focuses on:
 
 #### 1a [APIs (+ generated API docs)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
-I've been working on (1) API programming (FastAPI, Flask, etc) and (2) auto-generated API docs. 
+(1) API programming (FastAPI, Flask, etc) and (2) auto-generated API docs. 
 
 ![image](https://github.com/user-attachments/assets/bcca123d-f4fb-4501-9fd6-91262b1e265c)
 
@@ -34,7 +34,7 @@ I've been working on (1) API programming (FastAPI, Flask, etc) and (2) auto-gene
 
 #### 1b [API docs (hosted)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
-I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
+(1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
 - Git Wiki @ [github.com/terrytaylorbonn/auxdrone/wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
 - Google drive @ [drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 - Domain 1 (Squarespace) URLs
@@ -53,7 +53,7 @@ I've also been focusing on (1) "manually" publishing an OpenAPI (Swagger) spec (
 
 #### 2 [AWS](AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-I am using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
+Using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
 
 ##### 2.1 AWS is convenient for publishing AI docs.
 
