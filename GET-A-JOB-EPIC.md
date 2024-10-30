@@ -18,7 +18,7 @@ I searched for a job, but no luck. I needed more software experience (Python/Jav
 This "get a job" epic focuses on:
 - **1 [APIs / API docs](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). I've done a lot of API doc work before (all of which was limited to non-public customer audiences). I am now brushing up on some things, deep diving on others.
 - **2 [AWS (cloud)](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Using AWS to create APIs and API docs, or to quickly configure some complex ecosystems (like AI or CI/CD with CodeCatalyst).  
-- **3 [Python](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). I am taking a college course in Python October-December 2024 (I've only self-studied Python).  Probably need to do also take a Javascript class sometime.
+- **3 [Code examples (Swagger/Python/JavaScript](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). I am taking a college course in Python October-December 2024 (I've only self-studied Python).  Probably need to do also take a Javascript class sometime.
 
 
 <br>
@@ -71,7 +71,7 @@ For example, setting up a CI/CD pipeline (this has become even easier with CodeC
 
 <br>
 
-#### 3 [Coding (Swagger/Python/Javascript](Python) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
+#### 3 [Code examples (Swagger/Python/Javascript](Python) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
 
 Programming examples.
 All the quirks of coding a Swagger file.
