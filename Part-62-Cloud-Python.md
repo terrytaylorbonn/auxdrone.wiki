@@ -1,4 +1,4 @@
-24.1020 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1030 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 
 # 62.2a AWS hosted Web + API_docs
@@ -9,7 +9,7 @@ This page lists the AWS hosted Web + API_docs
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
 - currently xxxxx~22 OK (working) total
 
-*([63.5 Doc only deploy](63.5-API-doc-deploy) focues on nodejs, sphinx, local host only stuff.. this page is about hosted)*
+*([63.5 Doc only deploy](63.5-API-doc-deploy) focuses on nodejs, sphinx, local host only stuff.. this page is about hosted)*
 
 <br>
 
