@@ -5,7 +5,7 @@
 Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
 - Chinese quality components (what my budget allowed).
 - Open source SW.
-- Companion (AI) computers (Jetson Nano, Raspberry PI). From what i have read, the Nvidia Orin Nano is more challenging (especially when working alone). 
+- Companion (AI) computers (Jetson Nano, Raspberry PI). From what i have read, the Nvidia Orin Nano is much more challenging. 
 - Finding a drone job.  
 
 
