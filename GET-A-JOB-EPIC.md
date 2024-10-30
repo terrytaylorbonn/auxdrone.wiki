@@ -14,13 +14,12 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 ## Current focus (4th quarter 2024)
 
 This "get a job" epic focuses on:
-- **(1) [APIs / API docs](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
-- **(2) [AWS](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
-  - 2.1 Web APIs / API doc AWS demos
-  - 2.2 General AWS demos
-  - 2.3 Preparation for AWS DVA-C02 Certified Developer Associate Exam
-  - 2.4 CodeCatalyst
-  - 2.5 AWS projects   
+- **(63) [APIs / API docs](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
+- **(62) [AWS](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+  - 62.1 Preparation for AWS DVA-C02 Certified Developer Associate Exam
+  - 62.2a Web APIs / API doc AWS demos
+  - 62.2b General AWS demos
+  - 62.4 CodeCatalyst
 - **(3) [Code examples](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Swagger (OpenAPI spec)
   - Python
