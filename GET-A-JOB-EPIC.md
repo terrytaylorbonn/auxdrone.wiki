@@ -34,7 +34,7 @@ This "get a job" epic focuses on:
 #### (1) Sites and sandboxes (latest links listed in wiki footer)
 <!-- 1b [API docs (hosted)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) -->
 
-(1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
+(1) The following diagram shows:
 - Git Wiki @ [github.com/terrytaylorbonn/auxdrone/wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
 - Google drive @ [drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 - Domain 1 (Squarespace) URLs
