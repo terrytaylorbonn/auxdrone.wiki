@@ -1,4 +1,4 @@
-24.1030
+24.1030  [notes/junk](63.X-Notes))
 
 <!-- # EPIC 6 – "Get a job" -->
 
