@@ -18,7 +18,7 @@
   - [63.2 API + (built-in) doc](63.2a-REST-Swagger) 
   - [63.3 Doc only](63.2b-Sphinx) 
   - [63.4 Deploy (non-AWS)](63.5-API-doc-deploy) 
-  - [63.5 Notes](63.X-Notes) 
+  - [Notes](63.X-Notes) 
 
 <!-- 
   - [63.0a Demos](63.0a-Demos) 
