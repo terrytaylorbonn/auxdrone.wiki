@@ -33,7 +33,7 @@
   - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
   - [62.5 My projects](Part-62.5-AWS-Patterns)
 
-**(61) [Code examples (Swagger, Python, Javascript](Python)**
+**(61) [Code examples (Swagger/Python/Javascript](Python)**
  
 
 ----------------------
