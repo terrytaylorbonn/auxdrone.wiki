@@ -25,7 +25,7 @@ This "get a job" epic focuses on:
   - Swagger (OpenAPI spec)
   - Python
   - JavaScript
-- Organizing all of the above into **(4) demo sites and sandboxes (latest links listed in wiki footer)**. The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites). 
+- Organizing all of the above into **(4) demo sites and sandboxes (latest links listed in wiki footer)**. 
 
 
 <br>
@@ -72,7 +72,7 @@ Programming examples for
 #### (4) Sites and sandboxes (latest links listed in wiki footer)
 <!-- 1b [API docs (hosted)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) -->
 
-The following diagram shows:
+The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites). The following diagram shows:
 - Git Wiki @ [github.com/terrytaylorbonn/auxdrone/wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
 - Google drive @ [drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 - Domain 1 (Squarespace) URLs
