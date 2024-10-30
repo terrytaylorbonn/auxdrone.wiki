@@ -1,14 +1,23 @@
-24.1016 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1030 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This part focuses on the following:
 
+- [62.1 Learning AWS / DVA-C02](61.0-DVA-C02)
+- Demos on AWS
+  - [62.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
+  - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
+  - [(62.2c AWS todo)](Part-62-Cloud-Python-TODO)
+  - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst) (awesome AWS CI/CD tool.. 3/3 demos worked on my aws)
+  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) (DVA-C02 content?)
 
+
+<!--
 - [62.1 Learning approach / DVA-C02](61.0-DVA-C02)
 - [62.2 Completed demos](Part-62-Cloud-Python) (demos I've done on my AWS account)
   - [(62.3 Todo demos)](Part-62-Cloud-Python-TODO)
 - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst) (awesome AWS CI/CD tool.. 3/3 demos worked on my aws)
-- [62.5 My projects](Part-62.5-AWS-Patterns) (future projects that will gently intro the gamut of DVA-C02 content)
-
+- [62.5 My projects](Part-62.5-AWS-Patterns) 
+-->
 
 
 
