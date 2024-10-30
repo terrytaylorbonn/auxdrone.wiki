@@ -18,8 +18,6 @@
   - [63.2 API + (built-in) doc](63.2a-REST-Swagger) 
   - [63.3 Doc only](63.2b-Sphinx) 
   - [63.4 Deploy (non-AWS)](63.5-API-doc-deploy) 
-  - [Notes](63.X-Notes) 
-
 <!-- 
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
@@ -27,6 +25,8 @@
   - [63.4 Test (Postman)](63.4-Postman) 
   - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
   - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
+  - [Notes](63.X-Notes) 
+
 -->
 
 **(62) [AWS](AWS)**
