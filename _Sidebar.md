@@ -35,7 +35,7 @@
 **(62) [AWS](AWS)**
   - [62.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
   - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
-  - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
+  - [62.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
   - [62.1 AWS DVA-C02 certification](61.0-DVA-C02)
   - [*(AWS todo)*](Part-62-Cloud-Python-TODO)
 
