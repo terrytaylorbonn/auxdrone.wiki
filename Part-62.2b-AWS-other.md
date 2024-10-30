@@ -2,6 +2,7 @@
 
 Previous page was [62.2a AWS hosted Web + API_docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python).
 - Focused on API doc topics
+
 This page covers the "other" (more DVA-C02 focused) AWS topics such as
 - 2 billing
 - 3 security / cognito / IAM
