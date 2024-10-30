@@ -6,8 +6,8 @@ Previous page was [62.2a AWS hosted Web + API_docs](https://github.com/terrytayl
 - Focused on API doc topics
 
 This page covers the "other" (more DVA-C02 focused) AWS topics such as
-- 1 billing
-- 2 security / cognito / IAM
+- 1 Billing
+- 2 Security / cognito / IAM
 - 3 CI/CD
 - 4 Networking
 - 5 AI 
@@ -27,18 +27,18 @@ My goal in this part is to
 
 <br>
 
-## 1 billing 
+## 1 Billing 
 
 <br>
 
-## 2 cognito, security, IAM
+## 2 Cognito, security, IAM
 
 - (22.10) **62.1_(ALMOST)_#113_aws_authorizers_cognito_v01_24.1004.docx** Tutorial: How to add security to a REST API using JWT Authorizers and Amazon Cognito | JWT Token [Let's Find Solutions](https://www.youtube.com/@letsfindsolutions) https://www.youtube.com/watch?v=5kTO8Uso6hI <br>  ![image](https://github.com/user-attachments/assets/5040b10f-a401-4e18-9514-1c695d4eee37)
 - **62.2_(OK)_#202_aws_api_gw_cognito_pools_auth_MAJESTIC_v01_24.1005.docx** (23.03) Secure the AWS API Gateway with Cognito User Pools & Cognito Authorizer [Majestic.cloud](https://www.youtube.com/@Majesticcloud) https://www.youtube.com/watch?v=LI31QxfAgho <br> ![image](https://github.com/user-attachments/assets/93a76069-991a-40a1-9860-465dda454de8)
 
 <br>
 
-## 3 CICD, actions, codebuild 
+## 3 CI/CD, actions, codebuild 
 
 24.1030 from 62.2a
 - **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 
 <br>
 
-## 4 networking
+## 4 Networking
 
 
 
