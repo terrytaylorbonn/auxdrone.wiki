@@ -25,7 +25,7 @@ This "get a job" epic focuses on:
   - Swagger (OpenAPI spec)
   - Python
   - JavaScript
-- **(4) Sites and sandboxes (latest links listed in wiki footer)**. The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites). 
+- Organizing all of the above into **(4) demo sites and sandboxes (latest links listed in wiki footer)**. The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites). 
 
 
 <br>
