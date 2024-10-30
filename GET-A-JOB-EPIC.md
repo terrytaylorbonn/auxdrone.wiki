@@ -26,20 +26,8 @@ This "get a job" epic focuses on:
   - JavaScript
 - Organizing all of the above into **demo sites and sandboxes (latest links listed in wiki footer)**. 
 
-
 <br>
 
-
-<br>
-
-#### (3) [Code examples (Swagger/Python/Javascript](Python) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
-
-Programming examples for 
-- Swagger
-- Python
-- Javascript
-
-<br>
 
 
 #### (4) Sites and sandboxes (latest links listed in wiki footer)
