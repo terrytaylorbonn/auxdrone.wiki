@@ -22,9 +22,12 @@
   - [63.3 GraphQL](63.3-GraphQL) 
   - [63.4 Test (Postman)](63.4-Postman) 
   - [63.5 Doc only deploy](63.5-API-doc-deploy) 
+  - [63.5 Notes](63.X-Notes) 
+
+<!-- 
   - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
   - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
-  - [63.X Notes](63.X-Notes) 
+-->
 
 **(62) [AWS](AWS)**
   - [62.1 Learning AWS / DVA-C02](61.0-DVA-C02)
