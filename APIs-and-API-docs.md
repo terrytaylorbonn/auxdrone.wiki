@@ -21,7 +21,7 @@ An app contains the code (Fast API, etc) for generating the API (which provides 
 ### [63.2 API + (built-in) doc](63.2a-REST-Swagger)
 
 The Swagger file is generated from the
-- API code (inside the app (not shown in this diagram xxxxxxx)) 
+- API code (inside the app) 
 - Comments inside the code (API description, etc)
 
 ![image](https://github.com/user-attachments/assets/432c349f-d94a-4ff7-93da-7f8032df40fc)
@@ -31,7 +31,7 @@ The Swagger file is generated from the
 
 The Swagger docs can be created 
 - manually (diagram below)
-- generated from an app like Sphinx (NOT SHOWN IN DIAGRAM XXXXXXXXX)
+- generated from an app like Sphinx 
 
 
 ![image](https://github.com/user-attachments/assets/89a5285d-5f8c-4f86-bd38-bac6f0464285)
