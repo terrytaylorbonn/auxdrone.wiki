@@ -7,7 +7,7 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 - Open source SW.
 - The companion computers (Jetson Nano, Raspberry PI). From what i have read, the Nvidia Orin Nano is more challenging (especially when working alone). 
 
-I searched for a job, but no luck. I needed more software experience (Python/Javascript).  
+Biggest challenge turned out to be finding a drone job.  
 
 
 
