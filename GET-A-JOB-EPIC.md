@@ -23,8 +23,10 @@ This "get a job" epic focuses on:
   - Preparing for AWS DVA-C02 Certified Developer Associate Exam
   - CodeCatalyst
   - AWS projects   
-- **3 [Code examples (Swagger/Python/JavaScript](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). I am taking a college course in Python October-December 2024 (I've only self-studied Python).  Probably need to do also take a Javascript class sometime.
-
+- **3 [Code examples (Swagger/Python/JavaScript](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
+  - Swagger (OpenAPI spec)
+  - Python
+  - JavaScript
 
 <br>
 
