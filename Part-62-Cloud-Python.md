@@ -9,6 +9,19 @@ This page lists the AWS hosted Web + API_docs
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
 - currently xxxxx~22 OK (working) total
 
+## TOC 
+- 1 Lightsail
+- 2 S3 (see pdf project1)
+- 3 Amplify
+- 4 EBS
+- 5 EC2
+- 6 ECS
+- 7 Fargate
+- 8 AppRunner
+- 9 SAM (?)
+- 10 Lambda
+- 11 OTHER
+
 
 <br>
 
