@@ -14,24 +14,62 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 ## Current activities (4th quarter 2024)
 
 This "get a job" epic focuses on:
-- **(1) Sites and sandboxes (latest links listed in wiki footer)**. The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites). 
-- **(2) [APIs / API docs (localhost)](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
-- **(3) [AWS](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+- **(1) [APIs / API docs (localhost)](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
+- **(2) [AWS](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - Creating web APIs / API docs on AWS.
   - Doing general AWS demos
   - Preparing for AWS DVA-C02 Certified Developer Associate Exam
   - CodeCatalyst
   - AWS projects   
-- **(4) [Code examples](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
+- **(3) [Code examples](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Swagger (OpenAPI spec)
   - Python
   - JavaScript
+- **(4) Sites and sandboxes (latest links listed in wiki footer)**. The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites). 
 
 
 <br>
 
+#### (1) [APIs (+ generated API docs)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
-#### (1) Sites and sandboxes (latest links listed in wiki footer)
+API programming (FastAPI, Flask, etc) and API docs. 
+
+![image](https://github.com/user-attachments/assets/bcca123d-f4fb-4501-9fd6-91262b1e265c)
+
+<br>
+
+
+#### (2) [AWS](AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+
+Using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
+
+##### 2.1 AWS is convenient for publishing API docs.
+
+![image](https://github.com/user-attachments/assets/529088b3-7980-463d-bee4-148d595d6a28)
+
+##### 2.2 And also for publishing the APIs.
+
+![image](https://github.com/user-attachments/assets/5be72e57-3bcb-44a8-b102-c52a8e6b8ef5)
+
+##### 2.3 AWS makes it possible for me working alone to "spin up" some complex configurations. 
+
+For example, setting up a CI/CD pipeline (this has become even easier with CodeCatalyst).
+
+![image](https://github.com/user-attachments/assets/0a9ea75f-988f-45c9-90b5-7cb223b0504d)
+
+<br>
+
+#### (3) [Code examples (Swagger/Python/Javascript](Python) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
+
+Programming examples for 
+- Swagger
+- Python
+- Javascript
+
+<br>
+
+
+#### (4) Sites and sandboxes (latest links listed in wiki footer)
 <!-- 1b [API docs (hosted)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) -->
 
 The following diagram shows:
@@ -49,69 +87,29 @@ The following diagram shows:
 
 ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
-<br>
-
-
-
-#### (2) [APIs (+ generated API docs)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
-
-(1) API programming (FastAPI, Flask, etc) and (2) auto-generated API docs. 
-
-![image](https://github.com/user-attachments/assets/bcca123d-f4fb-4501-9fd6-91262b1e265c)
-
-<br>
-
-
-#### (3) [AWS](AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-
-Using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
-
-##### 3.1 AWS is convenient for publishing AI docs.
-
-![image](https://github.com/user-attachments/assets/529088b3-7980-463d-bee4-148d595d6a28)
-
-##### 3.2 And also for publishing the APIs.
-
-![image](https://github.com/user-attachments/assets/5be72e57-3bcb-44a8-b102-c52a8e6b8ef5)
-
-##### 3.3 AWS makes it possible for me working alone to "spin up" some complex configurations. 
-
-For example, setting up a CI/CD pipeline (this has become even easier with CodeCatalyst).
-
-![image](https://github.com/user-attachments/assets/0a9ea75f-988f-45c9-90b5-7cb223b0504d)
-
-<br>
-
-#### (4) [Code examples (Swagger/Python/Javascript](Python) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
-
-Programming examples.
-All the quirks of coding a Swagger file.
-
-<br>
 
 
 <br><br>
 <br><br>
 <br><br>
 <br><br>
-<br><br><br><br>
-<br><br>
-<br><br>
-<br><br><br><br>
 <br><br>
 <br><br>
 <br><br>
-<br>
-<br><br><br>
 <br><br>
-<br>
-<br><br><br>
 <br><br>
-<br>
-<br><br><br>
 <br><br>
-<br>
-<br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
 
 ----
 
