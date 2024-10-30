@@ -1,5 +1,7 @@
 24.1030 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
+# 62.2b AWS other (Sec/CICD/AI)
+
 Previous page was [62.2a AWS hosted Web + API_docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python).
 - Focused on API doc topics
 
