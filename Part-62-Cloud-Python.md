@@ -99,7 +99,7 @@ This page lists the AWS hosted Web + API_docs
 
 <br>
 
-## 10 OTHER
+## 11 OTHER
 - 62.1_(FAIL)_#222_aws_fastapi_cloudrun_ST_v01_24.1018.docx
 - 62.1_(STUCK)_#220_react_app_with swagger_GOOGLE-AI_v01_24.1017.docx
 
