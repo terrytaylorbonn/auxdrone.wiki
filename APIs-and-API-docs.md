@@ -1,4 +1,4 @@
-*24.1030 (0930, created 24.0908) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) and [Notes/junk](63.X-Notes))* 
+*24.1030 (0930, created 24.0908) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) and [notes/junk](63.X-Notes))* 
 
 
 
