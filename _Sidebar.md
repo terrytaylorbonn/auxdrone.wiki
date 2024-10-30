@@ -19,12 +19,12 @@
   - [63.1 API only](63.1-Create-API) 
   - [63.2a API + (built-in) doc](63.2a-REST-Swagger) 
   - [63.2b Doc only](63.2b-Sphinx) 
-  - [63.3 GraphQL](63.3-GraphQL) 
-  - [63.4 Test (Postman)](63.4-Postman) 
   - [63.5 Doc only deploy](63.5-API-doc-deploy) 
   - [63.5 Notes](63.X-Notes) 
 
 <!-- 
+  - [63.3 GraphQL](63.3-GraphQL) 
+  - [63.4 Test (Postman)](63.4-Postman) 
   - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
   - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
 -->
