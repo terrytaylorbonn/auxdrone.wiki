@@ -30,38 +30,6 @@ This "get a job" epic focuses on:
 <br>
 
 
-#### (2) [AWS](AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-
-Using the AWS Developer Associate certification DVA-C02 docs as a guide/vehicle for learning AWS (and general cloud) skills (DVA-C02 is simply a multiple choice test that I am preparing to take). 
-
-##### 62.1 DVA-C02 certification is a guide and goal
-
-##### 62.2a AWS for web/API-docs hosting 
-
-AWS is convenient for building, documenting, and publishing API docs.
-
-![image](https://github.com/user-attachments/assets/529088b3-7980-463d-bee4-148d595d6a28)
-
-![image](https://github.com/user-attachments/assets/5be72e57-3bcb-44a8-b102-c52a8e6b8ef5)
-
-##### 62.2b AWS other (security, CI/CD, AI) 
-
-##### 2.3 AWS makes it possible for me working alone to "spin up" some complex configurations. 
-
-For example, setting up a CI/CD pipeline (this has become even easier with CodeCatalyst).
-
-![image](https://github.com/user-attachments/assets/0a9ea75f-988f-45c9-90b5-7cb223b0504d)
-
-
-
-
-
-
-
-
-
-
-
 <br>
 
 #### (3) [Code examples (Swagger/Python/Javascript](Python) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
