@@ -2,11 +2,11 @@
 
 This part focuses on the following:
 
-- [62.1 Learning AWS / DVA-C02](61.0-DVA-C02)
 - [62.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
 - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
 - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst) (awesome AWS CI/CD tool.. 3/3 demos worked on my aws)
 - [*(AWS todo)*](Part-62-Cloud-Python-TODO)
+- [62.1 AWS DVA-C02 certification](61.0-DVA-C02)
 
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) (DVA-C02 content?) -->
 
