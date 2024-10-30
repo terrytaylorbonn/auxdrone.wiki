@@ -29,8 +29,8 @@
 **(62) [AWS](AWS)**
   - [62.1 Learning approach / DVA-C02](61.0-DVA-C02)
   - [62.2a Web + API_docs](Part-62-Cloud-Python)
-    - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
-    - [62.2c AWS todo](Part-62-Cloud-Python-TODO)
+  - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
+  - [(62.2c AWS todo)](Part-62-Cloud-Python-TODO)
   - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
   - [62.5 My projects](Part-62.5-AWS-Patterns)
 
