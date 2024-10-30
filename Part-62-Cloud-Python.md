@@ -4,10 +4,7 @@
 
 *(63 APIs/API-docs [63.5 Doc only deploy](63.5-API-doc-deploy) focuses on nodejs, sphinx, local host only stuff.. this page is about hosted)*
 
-This page lists the AWS hosted Web + API_docs
-- demos i have done (or almost got done). 
-- each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
-- currently xxxxx~22 OK (working) total
+- ~9 OK (working)
 
 ## TOC 
 - 1 Lightsail
