@@ -16,11 +16,6 @@ MOVE THIS TO 63.6?
 
 <br>
 
-## 2024.1020 new files (need to sort later) 
-Past several days some challenging examples (and several failures)... not have time to organize them on this page... will do later... only 5/9 were OK...
-
-<br>
-
 ## 1 Lightsail
 
 - #227b node swagger
