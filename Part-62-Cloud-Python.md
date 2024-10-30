@@ -1,15 +1,13 @@
 24.1030 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
+# 62.2a AWS hosted Web + API_docs (swagger)
 
-# 62.2a AWS hosted Web + API_docs
-
+*([63.5 Doc only deploy](63.5-API-doc-deploy) focuses on nodejs, sphinx, local host only stuff.. this page is about hosted)*
 
 This page lists the AWS hosted Web + API_docs
 - demos i have done (or almost got done). 
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
 - currently xxxxx~22 OK (working) total
-
-*([63.5 Doc only deploy](63.5-API-doc-deploy) focuses on nodejs, sphinx, local host only stuff.. this page is about hosted)*
 
 <br>
 
@@ -28,8 +26,46 @@ Past several days some challenging examples (and several failures)... not have t
 
 <br>
 
+## 1 Lightsail
 
 <br>
+
+## 2 S3 (see pdf project1)
+
+<br>
+
+## 3 Amplify
+
+<br>
+
+## 4 EBS
+
+<br>
+
+## 5 EC2
+
+<br>
+
+## 6 ECS
+
+<br>
+
+## 7 Fargate
+
+<br>
+
+## 8 AppRunner
+
+<br>
+
+## 9 SAM (?)
+
+
+<br>
+
+
+
+-------------
 
 ## 8 websites
 
