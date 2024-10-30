@@ -11,7 +11,7 @@ The customer projects I have worked on during recent years have not published pu
 - Domain 2 (Squarespace) URLs
   - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
 - Domain 3 (AWS Route53) 
-  - ziptieai.net (not used)
+  - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
 
     ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
