@@ -1,6 +1,6 @@
 24.1030
 
-Coding
+Code examples.
 - Swagger. Coding details.
 - Python
 - JavaScript
