@@ -1,16 +1,6 @@
 *24.1030 (0930, created 24.0908) [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
 
-24.0924
 
-*This page is a WIP (work in progress). See also ___concepts.docx (outdated) on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1).*
-
-This page decribes the main API doc concepts as I understand them (diagrams are my original) 
-- 1 API doc types 
-- 2 API doc workflows
-
-# 1 API doc types
-
-For now just quick "napkin" drawings (created 24.0924). Will redo later.
 
 ### [63.1 API only](63.1-Create-API)
 
