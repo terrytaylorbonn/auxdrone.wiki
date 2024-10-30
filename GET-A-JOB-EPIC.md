@@ -14,6 +14,7 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 ## Current activities (4th quarter 2024)
 
 This "get a job" epic focuses on:
+- **Sites and sandboxes**. My online APIs / API doc demos (WIP). The projects I have worked on during recent years have not published public API's. 
 - **1 [APIs / API docs (localhost)](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
 - **2 [AWS](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - Creating web APIs / API docs on AWS.
@@ -25,9 +26,32 @@ This "get a job" epic focuses on:
   - Swagger (OpenAPI spec)
   - Python
   - JavaScript
-- **4 Sites and sandboxes**
+
 
 <br>
+
+
+#### (4) Sites and sandboxes
+<!-- 1b [API docs (hosted)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) -->
+
+(1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
+- Git Wiki @ [github.com/terrytaylorbonn/auxdrone/wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
+- Google drive @ [drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+- Domain 1 (Squarespace) URLs
+  - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
+  - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
+- Domain 2 (Squarespace) URLs
+  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
+- Domain 3 (AWS Route53) 
+  - ziptieai.net (not used)
+
+![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
+
+<br>
+
+
 
 #### 1a [APIs (+ generated API docs)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
@@ -65,26 +89,6 @@ All the quirks of coding a Swagger file.
 
 <br>
 
-
-#### (4) Sites and sandboxes
-<!-- 1b [API docs (hosted)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) -->
-
-(1) "manually" publishing an OpenAPI (Swagger) spec (json or yaml file). The following diagram shows:
-- Git Wiki @ [github.com/terrytaylorbonn/auxdrone/wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
-- Google drive @ [drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
-- Domain 1 (Squarespace) URLs
-  - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
-  - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
-  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
-  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
-- Domain 2 (Squarespace) URLs
-  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
-- Domain 3 (AWS Route53) 
-  - ziptieai.net (not used)
-
-![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
-
-<br>
 
 <br><br>
 <br><br>
