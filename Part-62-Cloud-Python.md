@@ -28,33 +28,55 @@ Past several days some challenging examples (and several failures)... not have t
 
 ## 1 Lightsail
 
+- #227b node swagger
+- #231 node (todo)
+- #232 node react (todo)
+
 <br>
 
 ## 2 S3 (see pdf project1)
+
+- #213 Felix cloudfront
+- pdf project 1 (todo)
 
 <br>
 
 ## 3 Amplify
 
+- #211 fail
+
 <br>
 
 ## 4 EBS
+
+- xxx
 
 <br>
 
 ## 5 EC2
 
+- #224 fastapi
+- #221 flask
+- #225 node swagger 
+
 <br>
 
 ## 6 ECS
+
+- xxx
 
 <br>
 
 ## 7 Fargate
 
+- #219
+
 <br>
 
 ## 8 AppRunner
+
+- #226 node swagger (FAIL)
+- #217 (TODO)
 
 <br>
 
