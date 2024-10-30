@@ -20,11 +20,11 @@ This "get a job" epic focuses on:
   - 62.2a Web APIs / API doc AWS demos
   - 62.2b General AWS demos
   - 62.4 CodeCatalyst
-- **(3) [Code examples](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
+- **(61) [Code examples](Python)** ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Swagger (OpenAPI spec)
   - Python
   - JavaScript
-- Organizing all of the above into **(4) demo sites and sandboxes (latest links listed in wiki footer)**. 
+- Organizing all of the above into **demo sites and sandboxes (latest links listed in wiki footer)**. 
 
 
 <br>
