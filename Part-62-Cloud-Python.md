@@ -50,7 +50,7 @@ This page lists the AWS hosted Web + API_docs
 
 ## 4 EBS
 
-- xxx
+- (OK) 63.5__#51_nodejs_swagger_to_aws_v01_24.0924.docx, deployed swagger (in nodejs) to aws elastic beanstalk.  
 
 <br>
 
