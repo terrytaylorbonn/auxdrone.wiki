@@ -40,8 +40,6 @@
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
 
 **(61) [Code examples (Swagger/Python/Javascript](Python)**
- 
-*[(notes)](63.X-Notes)*
 
 
 ----------------------
