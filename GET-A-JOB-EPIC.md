@@ -30,7 +30,7 @@ This "get a job" epic focuses on:
 
 <br>
 
-#### (1) [APIs and API docs (auto- or manually generated) on localhost)](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
+#### (1) [APIs and API docs (auto- or manually generated) on localhost](APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 
 API programming (FastAPI, Flask, etc) and API docs. 
 
