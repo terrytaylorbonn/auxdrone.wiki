@@ -14,7 +14,7 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 ## Current activities (4th quarter 2024)
 
 This "get a job" epic focuses on:
-- **(1) Sites and sandboxes (latest links listed in wiki footer)**. My online APIs / API doc demos (WIP). The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around, eventually choosing my favorite tools). 
+- **(1) Sites and sandboxes (latest links listed in wiki footer)**. My online APIs / API doc demos (WIP). The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites). 
 - **(2) [APIs / API docs (localhost)](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
 - **(3) [AWS](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - Creating web APIs / API docs on AWS.
