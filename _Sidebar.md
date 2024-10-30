@@ -35,7 +35,8 @@
   - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
   - [(62.2c AWS todo)](Part-62-Cloud-Python-TODO)
   - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
-  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns)
+
+<!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
 
 **(61) [Code examples (Swagger/Python/Javascript](Python)**
  
