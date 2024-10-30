@@ -13,7 +13,7 @@
 
 **["GET A JOB"](GET-A-JOB-EPIC) EPIC**
 
-**(63) [APIs / API docs (+ deploy on non-AWS)](APIs-and-API-docs)**  
+**(63) [APIs / API docs](APIs-and-API-docs)**  
   - [63.1 API only](63.1-Create-API) 
   - [63.2 API + (built-in) doc](63.2a-REST-Swagger) 
   - [63.3 Doc only](63.2b-Sphinx) 
