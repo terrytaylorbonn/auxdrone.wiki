@@ -1,36 +1,28 @@
-24.1020 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1030 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
+Previous page was [62.2a AWS hosted Web + API_docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-62-Cloud-Python).
+- Focused on API doc topics
+This page covers the "other" (more DVA-C02 focused) AWS topics such as
+- 2 billing
+- 3 security / cognito / IAM
+- 4 CI/CD
+- 7 AD 
+
 
 
 # AWS OK (videos)
 
 
-This page lists the 
+This page lists the *AWS OTHER*
 - demos i have done (or almost got done). 
 - each docx (with steps/notes) for each demo in [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (look for doc#, such as #213).
-- currently ~22 OK (working) total
+- currently xxxx~22 OK (working) total
 
 My goal in this part is to 
 - get hands-on demos (mainly youtube videos) for all items in the AWS Certified Developer - Associate (DVA-C02) cert test.
 - the problem is that DVA-C02 has a lot of very granular topics. so organizing videos (that show a complete process) by DVA-C02 is not possible. 
 - so i organize the videos by ~6 topics (on this page) then
 - list in [__DVA-C02_plan_v01_24.1011.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (my DVA-C02 study plan) for each test task statement bullet (there are about ~135 bullets) the video docx id# (for example #213) "** 
-
-<br>
-
-## 2024.1020 new files (need to sort later) 
-Past several days some challenging examples (and several failures)... not have time to organize them on this page... will do later... only 5/9 were OK...
-- 62.1_(OK)_#229_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
-  - try to put on ziptieai.net (route53) ??
-- **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx**
-- 62.1_(FAIL)_#226_aws_apprunner_swagger_nodejs_GPT_v01_24.1019.docx
-- 62.1_(OK)_#225_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx
-- 62.1_(OK)_#224_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx
-- 62.1_(FAIL-HACK)_#223_aws_fastapi_lambda_PIXEGAMI_v01_24.1018.docx
-- 62.1_(FAIL)_#222_aws_fastapi_cloudrun_ST_v01_24.1018.docx
-- 62.1_(OK-TODO)_#221_aws_ec2_flask_VINCENT_v01_24.1017.docx
-- 62.1_(STUCK)_#220_react_app_with swagger_GOOGLE-AI_v01_24.1017.docx
 
 <br>
 
@@ -61,30 +53,10 @@ https://www.youtube.com/watch?v=3DRiruDUhiA <br>  ![image](https://github.com/us
 
 <br>
 
-## 8 networking, websites
-
-
-- **62.1_(OK)_#227_aws_lightsail_GPT_v02_24.1020.docx** (mainly GPT and product docs as guide). Setup ziptieai.org (registered on Squarespace) on AWS LightSail with Wordpress.  <br> ![ziptieai_thumbnail2](https://github.com/user-attachments/assets/6a7009b9-3e5c-4060-90da-c490d3b8da18)
-- (OK) **62.1_(OK)_#213_aws_host_website_custom_domain_https_21m_FELIX_v02_24.1010.docx** Host a Website on AWS with a Custom Domain and HTTPS | S3, Route 53, CloudFront, Certificate Manager [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=kvlSep7m7Uk&list=PLVLP4csKTwDbhEybIwYk_4pmygVYTA8po&index=1 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)  This is setup for route53... strange errors, seemed like something with aws wrong. his vidoe 4 years old, so dialogs a lot different, but mine finally worked. i reorg'd, added my own good diagrams. aws gets chaotic with the endless dialogs.
+## 8 networking
 
 
 
-<br>
-
-## 5 API, swagger
-
-- (23.03) **62.1_(OK)_#112_aws_api_gw_rest_LtoL_v01_24.1003.docx** AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec // OVERVIEW PLAYLIST AWS  https://www.youtube.com/watch?v=QjB5h--LuG8&list=PLLuj64lk0VU7v9TTWPLQ2EePdOQCJSL_D <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)  
-- **62.1_(OK)_#110_aws_api_gw_auth_api_keys_FELIX_v01_24.1003.docx (GREAT SHORT DEMO)** <br> (21.03) API Authentication via API Keys | AWS API Gateway [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=V-ac_ZvdAW4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- **62.1_(OK)_#109_aws_crud_serverless_api_FELIX_v01_24.1001.docx (EXCELLENT DEMO)** <br> [Python] Build a CRUD Serverless API with AWS Lambda, API Gateway and a DynamoDB from Scratch [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=9eHh946qTIk&list=PLVLP4csKTwDYuaPo83MABH-VQY9xp1Gc4&index=4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
-- (20.10) **62.X_(OK)_#205_node_swagger_expressjs_FOSTER_v01_24.1005.docx** Automatic Swagger Documentation with Node & Express [Kris Foster](https://www.youtube.com/@KrisFoster1) https://www.youtube.com/watch?v=eiSem0cqaN0 <br> ![image](https://github.com/user-attachments/assets/440f3a7e-208c-4850-93b5-bd2f166f32b7)
-- (OK) **(COMPLETED 7/9 videos, video 9 implemented SWAGGER, start to finish)** NodeJS Express API Project [JacobToftgaard](https://www.youtube.com/@JacobToftgaard) https://www.youtube.com/playlist?list=PLhzvYd8WG2OaLDeCmK1b87gowK7ZYxAgr <br>  ![image](https://github.com/user-attachments/assets/f2ca2b38-6cb4-43c5-9a1b-62a5fb77e7d4) Typescript site I built start to finish that included swagger built in.. everything worked, only required 2 days!
-
-
-<br>
-
-## 6 SAM
-
-- (21.06) **62.1_(OK)_#214_aws_sam_hello_world_7m_DCT_v02_24.1011.docx** Create Simple Hello-World with AWS Serverless Application Model (SAM) [Digital Cloud Training](https://www.youtube.com/@DigitalCloudTraining) https://www.youtube.com/watch?v=5HvEeAtmiHI <br> ![image](https://github.com/user-attachments/assets/f5cd228a-6011-4f5b-a9f0-b46b4411e03b)
 
 
 <br>
