@@ -11,11 +11,6 @@ Code examples.
 
 
 
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br><br>
 
 ------------------
 
