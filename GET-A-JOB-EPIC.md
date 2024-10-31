@@ -18,7 +18,8 @@ The goal of this "Get a job" epic (Fall 2024) is to create API doc websites at
 - ["Demo and sandbox sites"](Demo-and-sandbox-sites) (WIP! these are currently rough draft) 
 
 that are based on demos done in:
-- (1) [APIs / API docs](APIs-and-API-docs). 
+
+- [1 APIs / API docs](1-APIs-and-API-docs). 
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
   - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
 - (2) [AWS](AWS).
