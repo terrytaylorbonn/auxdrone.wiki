@@ -14,6 +14,19 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 
 ## Current focus (4th quarter 2024)
 
+The goal of this "Get a job" epic is basically the list of ["Demo and sandbox sites"](Demo-and-sandbox-sites) that were created in parts (1)-(3):
+- (1) [APIs / API docs](APIs-and-API-docs). 
+  - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
+  - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
+- (2) [AWS](AWS).
+  - AWS is the main public platform (for one reason because I want to learn AWS).
+  - Again, the focus is very simple demos that demo the basic mechanics of getting things running.
+  - But this time on my own (ziptieai.xxx) URL.
+- (3) [Code examples (Swagger/Python/Javascript](Python)
+  - Focus on the code (especially Swagger) for a realistic looking doc site. 
+
+
+<!--
 This "get a job" epic focuses on:
 - **[Demo and sandbox sites](Demo-and-sandbox-sites)**
 - **(1) [APIs / API docs](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
@@ -26,7 +39,7 @@ This "get a job" epic focuses on:
   - Swagger (OpenAPI spec)
   - Python
   - JavaScript
-
+-->
 
 
 
