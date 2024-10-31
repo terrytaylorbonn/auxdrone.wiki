@@ -16,7 +16,7 @@
 **[Demo and sandbox sites](Demo-and-sandbox-sites)**  
 
 <!-- was 63 -->
-**(1) [1 APIs / API docs](1-APIs-and-API-docs)**  
+**[1 APIs / API docs](1-APIs-and-API-docs)**  
   - [1.1 API only](1.1-API-only) 
   - [1.2 API + (built-in) doc](1.2-API---(built‐in)-doc) 
   - [1.3 Doc only](1.3-Doc-only) 
@@ -35,7 +35,7 @@
 -->
 
 <!-- was 62 -->
-**(2) [2 AWS](2-AWS)**
+**[2 AWS](2-AWS)**
   - [2.1 AWS hosted web with API docs](2.1-AWS-hosted-web-with-API-docs)
   - [2.2 AWS other](2.2-AWS-other)
   - [2.3 AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
