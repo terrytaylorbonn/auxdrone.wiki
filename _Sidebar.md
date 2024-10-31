@@ -16,12 +16,12 @@
 **[Demo and sandbox sites](Demo-and-sandbox-sites)**  
 
 <!-- was 63 -->
-**(1) [APIs / API docs](APIs-and-API-docs)**  
-  - [1.1 API only](63.1-Create-API) 
-  - [1.2 API + (built-in) doc](63.2a-REST-Swagger) 
-  - [1.3 Doc only](63.2b-Sphinx) 
-  - [1.4 Deploy (non-AWS)](63.5-API-doc-deploy) 
-  - [*(1.5 API todo)*](API-todo)
+**(1) [1 APIs / API docs](1-APIs-and-API-docs)**  
+  - [1.1 API only](1.1-API-only) 
+  - [1.2 API + (built-in) doc](1.2-API---(built‐in)-doc) 
+  - [1.3 Doc only](1.3-Doc-only) 
+  - [1.4 Deploy (non-AWS)](1.4-Deploy-(non‐AWS)) 
+  - [*(1.5 API todo)*](1.5-API-todo)
 
 <!-- 
   - [63.0a Demos](63.0a-Demos) 
