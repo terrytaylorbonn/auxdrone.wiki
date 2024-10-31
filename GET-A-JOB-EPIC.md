@@ -22,7 +22,7 @@ that are based on demos done in:
 - [1 APIs / API docs](1-APIs-and-API-docs). 
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
   - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
-- (2) [AWS](AWS).
+- [2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS).
   - AWS is the main public platform (for one reason because I want to learn AWS).
   - Again, the focus is very simple demos that demo the basic mechanics of getting things running.
   - But this time on my own (ziptieai.xxx) URL.
