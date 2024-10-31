@@ -1,6 +1,6 @@
 24.1030
 
-The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own exploratory demos ("exploratory" = experimenting around with whats out there, eventually choosing my favorites).
+The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own experimental examples (experimenting around with whats out there, eventually choosing my favorite tools).
 
  This is a WIP, but right now the following URLs are available (the examples are absolute basic.. I have not started part (3) yet).
 - ziptieai.com (Squarespace) 
