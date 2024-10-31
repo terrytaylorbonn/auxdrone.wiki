@@ -12,9 +12,9 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 
 <br>
 
-## Current focus (4th quarter 2024)
+## Current focus: "Get a job"
 
-The goal of this "Get a job" epic is basically the list of 
+The goal of this "Get a job" epic (Fall 2024) is basically the list of 
 - ["Demo and sandbox sites"](Demo-and-sandbox-sites) (WIP! these are currently rough draft stage!) 
 
 that are based on demos done in:
