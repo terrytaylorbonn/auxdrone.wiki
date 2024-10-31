@@ -5,10 +5,11 @@ The customer projects I have worked on during recent years have not published pu
 This "get a job" epic has basically 4 parts:
 - (1) [APIs / API docs](APIs-and-API-docs). 
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
-  - Very simple demos (the objective is showing the mechanics of getting things running on localhost).
+  - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
 - (2) [AWS](AWS).
   - AWS is the main public platform (for one reason because I want to learn AWS).
-  - Again, the focus is very simple demos that demo the basic mechanics of getting things running on a custom URL.
+  - Again, the focus is very simple demos that demo the basic mechanics of getting things running.
+  - But this time on my own (ziptieai.xxx) URL.
 - (3) [Code examples (Swagger/Python/Javascript](Python)
   - Focus on the code (especially Swagger) for a realistic looking doc site. 
 
