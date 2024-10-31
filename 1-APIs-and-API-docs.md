@@ -22,7 +22,7 @@ An app contains the code (Fast API, etc) for generating the API (which provides 
 ![image](https://github.com/user-attachments/assets/d06ebdb3-44c9-4947-af58-c124dbf64c1f)
 
 
-### [1.2 API + (built-in) doc](1.2-API---(built%E2%80%90in)-doc)
+### [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc)
 
 The Swagger file is generated from the
 - API code (inside the app) 
