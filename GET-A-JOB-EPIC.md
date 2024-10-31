@@ -12,6 +12,7 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 
 
 
+<br>
 
 
 ## Current epic "Get a job" (Fall 2024)
