@@ -35,12 +35,12 @@
 -->
 
 <!-- was 62 -->
-**(2) [AWS](AWS)**
-  - [2.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
-  - [2.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
-  - [2.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
-  - [2.1 AWS DVA-C02 certification](61.0-DVA-C02)
-  - [*(2.5 AWS todo)*](Part-62-Cloud-Python-TODO)
+**(2) [2 AWS](2-AWS)**
+  - [2.1 AWS hosted web with API docs](2.1-AWS-hosted-web-with-API-docs)
+  - [2.2 AWS other](2.2-AWS-other)
+  - [2.3 AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
+  - [2.4 AWS certification](2.4-AWS-certification)
+  - [*(2.5 AWS todo)*](2.5-AWS-todo)
 
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
 
