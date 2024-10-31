@@ -21,7 +21,7 @@
   - [1.2 API + (built-in) doc](63.2a-REST-Swagger) 
   - [1.3 Doc only](63.2b-Sphinx) 
   - [1.4 Deploy (non-AWS)](63.5-API-doc-deploy) 
-  - [*(API todo)*](API-todo)
+  - [*(1.5 API todo)*](API-todo)
 
 <!-- 
   - [63.0a Demos](63.0a-Demos) 
@@ -40,7 +40,7 @@
   - [2.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
   - [2.4 AWS CodeCatalyst](Part-62.4-AWS-Code-Catalyst)
   - [2.1 AWS DVA-C02 certification](61.0-DVA-C02)
-  - [*(AWS todo)*](Part-62-Cloud-Python-TODO)
+  - [*(2.5 AWS todo)*](Part-62-Cloud-Python-TODO)
 
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
 
