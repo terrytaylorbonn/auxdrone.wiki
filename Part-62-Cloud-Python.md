@@ -95,11 +95,7 @@
 - **62.1_(OK)_#109_aws_crud_serverless_api_FELIX_v01_24.1001.docx (EXCELLENT DEMO)** <br> [Python] Build a CRUD Serverless API with AWS Lambda, API Gateway and a DynamoDB from Scratch [Felix Yu](https://www.youtube.com/@FelixYu) https://www.youtube.com/watch?v=9eHh946qTIk&list=PLVLP4csKTwDYuaPo83MABH-VQY9xp1Gc4&index=4 <br> ![image](https://github.com/user-attachments/assets/4e54686a-bbbf-4223-aa6f-c11e9be3f985)
 - (23.03) **62.1_(OK)_#112_aws_api_gw_rest_LtoL_v01_24.1003.docx** AWS API Gateway | REST API for CRUD operations [ListenToLearn](https://www.youtube.com/@listentolearn2363) https://www.youtube.com/watch?v=mQov1eetSec // OVERVIEW PLAYLIST AWS  https://www.youtube.com/watch?v=QjB5h--LuG8&list=PLLuj64lk0VU7v9TTWPLQ2EePdOQCJSL_D <br> ![image](https://github.com/user-attachments/assets/9ba0ec17-891f-4bff-8ac2-fcbb2a4d1ec2)  
 
-<br>
 
-## 11 OTHER
-- 62.1_(FAIL)_#222_aws_fastapi_cloudrun_ST_v01_24.1018.docx
-- 62.1_(STUCK)_#220_react_app_with swagger_GOOGLE-AI_v01_24.1017.docx
 
 
 
