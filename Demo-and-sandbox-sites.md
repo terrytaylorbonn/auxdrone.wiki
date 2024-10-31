@@ -12,7 +12,7 @@ The customer projects I have worked on during recent years have not published pu
   - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
 - ziptieAI.net (AWS Route53) 
   - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
-- [railway](swaggerrailway-production.up.railway.app/api-docs/) #49
+- [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
 
 
 
