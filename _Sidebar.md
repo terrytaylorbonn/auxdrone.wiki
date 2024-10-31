@@ -45,7 +45,7 @@
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
 
 <!-- was 61 -->
-**(3) [Code examples (Swagger/Python/Javascript](Python)**
+**(3) [Code (Swagger/Python/Javascript](Python)**
 
 
 ----------------------
