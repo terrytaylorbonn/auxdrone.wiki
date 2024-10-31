@@ -11,14 +11,18 @@ API programming (FastAPI, Flask, etc) and API docs.
 
 
 
-### [63.1 API only](63.1-Create-API)
+
+
+### [1.1 API only](1.1-API-only)
+
+
 
 An app contains the code (Fast API, etc) for generating the API (which provides access to app functionality).
 
 ![image](https://github.com/user-attachments/assets/d06ebdb3-44c9-4947-af58-c124dbf64c1f)
 
 
-### [63.2 API + (built-in) doc](63.2a-REST-Swagger)
+### [1.2 API + (built-in) doc](1.2-API---(built%E2%80%90in)-doc)
 
 The Swagger file is generated from the
 - API code (inside the app) 
@@ -27,7 +31,8 @@ The Swagger file is generated from the
 ![image](https://github.com/user-attachments/assets/432c349f-d94a-4ff7-93da-7f8032df40fc)
 
 
-### [63.3 Doc only](63.2b-Sphinx)
+### [1.3 Doc only](1.3-Doc-only)
+
 
 The Swagger docs can be created 
 - manually (diagram below)
@@ -36,7 +41,7 @@ The Swagger docs can be created
 
 ![image](https://github.com/user-attachments/assets/89a5285d-5f8c-4f86-bd38-bac6f0464285)
 
-### [63.4 Deploy (non-AWS)](63.5-API-doc-deploy)
+### [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS))
 
 *(everything AWS is discussed in part 62)*
 
