@@ -23,5 +23,5 @@ Part (4) is basically this page, a list of the demo sites and sandboxes created 
 - ziptieAI.net (AWS Route53) 
   - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
 
-    ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
+![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
