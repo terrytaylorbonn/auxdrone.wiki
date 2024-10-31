@@ -4,8 +4,6 @@
 
 <!-- # EPIC 6 – "Get a job" -->
 
-## Previous epics "AI autonomous drones""
-
 Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
 - Chinese quality components (what my budget allowed).
 - Open source SW.
