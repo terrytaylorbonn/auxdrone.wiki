@@ -2,11 +2,19 @@
 
 This part focuses on the following:
 
+- [2.1 AWS hosted web with API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs)
+- [2.2 AWS other](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other)
+- [2.3 AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-AWS-CodeCatalyst)
+- [2.4 AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
+- [(2.5 AWS todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AWS-todo)
+
+<!--
 - [62.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
 - [62.2b AWS other (Sec/CICD/AI)](Part-62.2b-AWS-other)
 - [62.4 CodeCatalyst](Part-62.4-AWS-Code-Catalyst) (awesome AWS CI/CD tool.. 3/3 demos worked on my aws)
 - [62.1 AWS DVA-C02 certification](61.0-DVA-C02)
 - [*(AWS todo)*](Part-62-Cloud-Python-TODO)
+-->
 
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) (DVA-C02 content?) -->
 
