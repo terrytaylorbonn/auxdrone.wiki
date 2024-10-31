@@ -1,4 +1,4 @@
-24.1030  *[(notes)](63.X-Notes)*
+24.1031  *[(notes)](63.X-Notes)*
 
 
 <!-- # EPIC 6 – "Get a job" -->
@@ -14,7 +14,10 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 
 ## Current focus (4th quarter 2024)
 
-The goal of this "Get a job" epic is basically the list of ["Demo and sandbox sites"](Demo-and-sandbox-sites) that were created in parts (1)-(3) (WIP! I have not started on (3) yet):
+The goal of this "Get a job" epic is basically the list of 
+- ["Demo and sandbox sites"](Demo-and-sandbox-sites) (WIP! these are currently rough draft stage!) 
+
+that are based on demos done in:
 - (1) [APIs / API docs](APIs-and-API-docs). 
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
   - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
