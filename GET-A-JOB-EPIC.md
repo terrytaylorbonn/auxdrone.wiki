@@ -36,7 +36,7 @@ that are based on demos (~47 worked) done in:
 
 <br>
 
-### About Swagger and AI
+### About [Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger) and AI
 
 
 
