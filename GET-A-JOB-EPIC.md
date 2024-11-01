@@ -4,6 +4,13 @@
 
 <!-- # EPIC 6 – "Get a job" -->
 
+A seminal youtube video about the future of tech jobs (AI).
+The Future Of Dev Jobs - Dev Workflow In The AI Age [shawnfromportland](https://www.youtube.com/@shawnfromportland) https://www.youtube.com/watch?v=tCz8h9XSHyk <br> ![image](https://github.com/user-attachments/assets/2e240d6b-919d-4144-b3e8-84bb515d68e7) <br>
+![image](https://github.com/user-attachments/assets/f8924248-c42d-4cbe-bb04-20dca52660b9)
+
+
+
+
 Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
 - Chinese quality components (what my budget allowed).
 - Open source SW.
