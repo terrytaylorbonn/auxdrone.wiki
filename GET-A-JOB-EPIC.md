@@ -34,7 +34,7 @@ that are based on demos (~47 worked) done in:
 - [3 Code (Swagger/Python/Javascript](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
   - Focus on the code (especially Swagger) for a realistic looking doc site. 
   - Generating from [Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger) file using AI? A possibly seminal youtube video about the future of tech jobs (AI). 
-    - The Future Of Dev Jobs - Dev Workflow In The AI Age [shawnfromportland](https://www.youtube.com/@shawnfromportland) https://www.youtube.com/watch?v=tCz8h9XSHyk **Near the end of the video he makes the case for API dev revolving around swagger/openapi file (the green box I added).** <br><br> 
+    - The Future Of Dev Jobs - Dev Workflow In The AI Age [shawnfromportland](https://www.youtube.com/@shawnfromportland) https://www.youtube.com/watch?v=tCz8h9XSHyk **Near the end of the video he makes the case for API dev revolving around swagger/openapi file (the green box I added).** The API engineer designs in Swagger, and AI does the rest (maybe the original Swagger hype about "design first" might finally be realized). :) <br><br> 
 ![image](https://github.com/user-attachments/assets/5e0e0045-c736-410d-8f1d-2e432d4c8568)
 
 
