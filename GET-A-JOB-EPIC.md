@@ -4,11 +4,6 @@
 
 <!-- # EPIC 6 – "Get a job" -->
 
-A seminal youtube video about the future of tech jobs (AI).
-The Future Of Dev Jobs - Dev Workflow In The AI Age [shawnfromportland](https://www.youtube.com/@shawnfromportland) https://www.youtube.com/watch?v=tCz8h9XSHyk **Near the end of the video he makes the case for API dev revolving around swagger/openapi file (the green box I added).** <br> 
-![image](https://github.com/user-attachments/assets/5e0e0045-c736-410d-8f1d-2e432d4c8568)
-
-
 
 
 Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
@@ -38,6 +33,16 @@ that are based on demos (~47 worked) done in:
   - But this time on my own (ziptieai.xxx) URL.
 - [3 Code (Swagger/Python/Javascript](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
   - Focus on the code (especially Swagger) for a realistic looking doc site. 
+
+### About Swagger and AI
+
+
+A seminal youtube video about the future of tech jobs (AI).
+The Future Of Dev Jobs - Dev Workflow In The AI Age [shawnfromportland](https://www.youtube.com/@shawnfromportland) https://www.youtube.com/watch?v=tCz8h9XSHyk **Near the end of the video he makes the case for API dev revolving around swagger/openapi file (the green box I added).** <br> 
+![image](https://github.com/user-attachments/assets/5e0e0045-c736-410d-8f1d-2e432d4c8568)
+
+
+
 
 
 <!--
