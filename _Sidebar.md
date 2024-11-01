@@ -48,7 +48,6 @@
 **[3 Code (Swagger/Python/Javascript](3-Code)**
   - [3.1 Swagger](3.1-Swagger)
   - [3.2 JavaScript/TS](3.2-JavaScript)
-  - [3.1 Swagger](3.1-Swagger)
   - [3.3 Python](3.3-Python)
 
 ----------------------
