@@ -28,9 +28,9 @@ that are based on demos (~47 worked) done in:
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
   - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
 - [2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS)
-  - AWS is the main public platform (for one reason because I want to learn AWS).
-  - Again, the focus is very simple demos that demo the basic mechanics of getting things running.
-  - But this time on my own (ziptieai.xxx) URL.
+  - AWS is the main public platform of interest (for one thing because I want to learn AWS).
+  - The focus is on very simple demos of just getting the basics running.
+  - Published on a ziptieai.xxx URL.
 - [3 Code (Swagger/Python/Javascript](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
   - Focus on the code (especially Swagger) for a realistic looking doc site. 
   - Generating from [Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger) file using AI? A possibly seminal youtube video about the future of tech jobs (AI). 
