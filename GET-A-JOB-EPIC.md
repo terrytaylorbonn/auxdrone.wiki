@@ -41,7 +41,7 @@ that are based on demos (~47 worked) done in:
 
 
 A seminal youtube video about the future of tech jobs (AI).
-The Future Of Dev Jobs - Dev Workflow In The AI Age [shawnfromportland](https://www.youtube.com/@shawnfromportland) https://www.youtube.com/watch?v=tCz8h9XSHyk **Near the end of the video he makes the case for API dev revolving around swagger/openapi file (the green box I added).** <br> 
+The Future Of Dev Jobs - Dev Workflow In The AI Age [shawnfromportland](https://www.youtube.com/@shawnfromportland) https://www.youtube.com/watch?v=tCz8h9XSHyk **Near the end of the video he makes the case for API dev revolving around swagger/openapi file (the green box I added).** <br><br> 
 ![image](https://github.com/user-attachments/assets/5e0e0045-c736-410d-8f1d-2e432d4c8568)
 
 
