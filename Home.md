@@ -22,7 +22,7 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
 <br> 
 
 New stuff:
-- *24.1102 Great nestjs tutorial ([3_#301_(OK)_nestjs_v02_24.1102.docx](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)) from Dave Gray, all worked.*
+- *24.1102 Great nestjs tutorial ([1_#101_(OK)_nestjs_v02_24.1102.docx](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)) from Dave Gray, all worked.*
 - *24.1029 Sandbox with Swagger, LightSail (AWS), npm, etc ([swagger.ziptieAI.net/api-docs (sandbox) #227b](https://swagger.ziptieai.net/api-docs/)).*
 - *24.1022 [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial)*
 
