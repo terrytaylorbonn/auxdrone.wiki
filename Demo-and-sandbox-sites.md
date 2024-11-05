@@ -1,4 +1,6 @@
-24.1030
+24.1105
+
+NOTE: Sometimes AWS nickel-and-dimes you to death, so I might shut down some of the links below.
 
 The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own experimental examples (experimenting around with whats out there, eventually choosing my favorite tools).
 
