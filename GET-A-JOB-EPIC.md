@@ -31,7 +31,7 @@ that are based on demos (~47 worked) done in:
   - AWS is the main public platform of interest (for one thing because I want to learn AWS).
   - The focus is on very simple demos of just getting the basics running.
   - Published on a ziptieai.xxx URL.
-- [3 Code (Swagger/Python/Javascript](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
+- [3 Code (Swagger/Python/Javascript/GIT)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
   - Focus on the code (especially Swagger) for a realistic looking doc site. 
 
 
