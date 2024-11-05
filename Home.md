@@ -8,7 +8,7 @@
 This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
  
 
-- **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024 focusing on: 
+- **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024: 
   - [Demo and sandbox sites](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-and-sandbox-sites)
   - 1 APIs / API docs ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
   - 2 AWS ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
