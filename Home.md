@@ -9,9 +9,10 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
  
 
 - **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024 focusing on: 
-  - APIs / API docs *(sandbox URLs listed in the footer of this wiki)*
-  - AWS *(docx's of my tests are on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
-  - Coding (Swagger file / Python / Javascript)
+  - [Demo and sandbox sites](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-and-sandbox-sites)
+  - APIs / API docs ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
+  - AWS ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+  - Coding (Swagger file / Python / Javascript / GIT) ([Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
 
 - **[AI DRONE EPICS](AI-drone-overview)**. I worked on epics 1-8 from Sept 2023 to Sept 2024 focusing on:
   - General AI
