@@ -23,6 +23,7 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
 <br> 
 
 New stuff:
+- *(WIP) 24.1104 1_#108_()_django_react_TIM_v01_24.1105.docx Django & React Web App Tutorial - Authentication, Databases, Deployment & More... [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=c-QsfbznSXI <br> ![image](https://github.com/user-attachments/assets/ece07a1b-a0a5-4dec-be91-a0b6e8abc365)*
 - *24.1104 Excellent NextJS/React from Traversy ([1_#106_(OK)_nextjs_react_TRAVERSY_v01_24.1104.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)).*
 - *24.1102 Great nestjs tutorial ([1_#101_(OK)_nestjs_v02_24.1102.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) from Dave Gray, all worked.*
 - *24.1029 Sandbox with Swagger, LightSail (AWS), npm, etc ([swagger.ziptieAI.net/api-docs (sandbox) #227b](https://swagger.ziptieai.net/api-docs/)).*
