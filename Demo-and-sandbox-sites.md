@@ -12,7 +12,7 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 ## API/doc sites
 
-Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
+Only demos that worked shown. *Some examples are very basic.*
 
 ![image](https://github.com/user-attachments/assets/ab6cffc6-0057-4a8f-befb-4e4440cfb96a)
 
@@ -27,6 +27,8 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 ### 2.1 AWS 
+*An AWS URL might be shut down to save costs.*
+
 **ZiptieAI subdomains**
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
