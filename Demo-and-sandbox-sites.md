@@ -36,8 +36,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 ### 2.2 Non-API AWS sites
 *Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
 
-![image](https://github.com/user-attachments/assets/4a6a0380-8984-4f5c-8618-e2744f5f88f2)
-
+![image](https://github.com/user-attachments/assets/dee0c3ea-f9a2-4706-8afe-87f84ba6a378)
 
 <br>
 
