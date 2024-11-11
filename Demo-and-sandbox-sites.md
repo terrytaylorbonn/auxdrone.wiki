@@ -21,7 +21,7 @@ URLs *(some examples are very basic; an AWS URL might be shut down to save costs
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
 - 2.1 AWS APIs/docs
-  - [django.ziptieai.net](http://django.ziptieai.net) (EC2; WIP; routes to nginx; use http for now 24.1111)
+  - [django.ziptieai.net](http://django.ziptieai.net) (docx #120; EC2; WIP; routes to nginx; use http for now 24.1111)
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/)
 - 2.x Other AWS (future non-API related)
 
