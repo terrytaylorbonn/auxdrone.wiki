@@ -27,9 +27,12 @@ The following (WIP) are the current URLs (some examples are very basic) organize
 
 
 
-<br>
+<br><br>
 
-This (outdated) image shows the URLs organized by domain/subdomains.
+This (outdated) image shows 
+- URLs organized by domain/subdomains
+- Wiki
+- Gdrive
 
 ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
