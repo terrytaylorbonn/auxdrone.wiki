@@ -5,7 +5,7 @@ This page lists the domains/URLs for various test sites I have created while exp
 ZiptaiAI domains:
 - ziptieai.com (Squarespace) 
 - ziptieai.org (Squarespace) 
-- ziptieAI.net (AWS Route53) 
+- ziptieai.net (AWS Route53) 
 
 Current URLs *(some examples are very basic; an AWS URL might be shut down to save costs)*:
 
