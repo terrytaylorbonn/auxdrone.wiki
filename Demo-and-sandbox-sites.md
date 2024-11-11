@@ -17,7 +17,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
 
-#### 1.4 Non-AWS 
+#### 1.4 Non-AWS URLs
 *Gitbook, Railway, etc.*
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* **IN PAROLI** 
