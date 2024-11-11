@@ -7,7 +7,7 @@ ZiptaiAI domains:
 - ziptieai.org (Squarespace) 
 - ziptieAI.net (AWS Route53) 
 
-The following (WIP) are the current URLs (some examples are very basic). *I might shut down a URL if AWS is nickle-and-diming me to death with it.*
+Current URLs *(some examples are very basic; an AWS URL might be shut down to save costs)*:
 
 ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
