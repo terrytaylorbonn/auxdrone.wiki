@@ -25,10 +25,9 @@ The following (WIP) are the current URLs (some examples are very basic):
 - 2.x Other AWS
   - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (TODO switch to swagger-friendly Django)
 
+------
 
 
-
-<br><br>
 
 This (outdated) image shows 
 - URLs organized by domain/subdomains
