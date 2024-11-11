@@ -14,7 +14,7 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
 
-![image](https://github.com/user-attachments/assets/16e9090f-e8eb-4e1c-9a1f-553165d16d05)
+![image](https://github.com/user-attachments/assets/227a8748-deb5-401c-8cf3-7beb47206f18)
 
 #### 1.4 Non-AWS
 *Gitbook, Railway, etc.*
