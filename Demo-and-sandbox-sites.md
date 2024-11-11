@@ -18,16 +18,20 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 
 #### 1.4 Non-AWS
 *Gitbook, Railway, etc. These are often easy initial test deployments.*
+
+**ZiptieAI subdomains**
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* **IN PAROLI** 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *(docx [#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)* 
+
+**Platform subdomain**
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 #### 2.1 AWS 
-**ZiptieAI subdomains.**
+**ZiptieAI subdomains**
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
-**AWS subdomains/IPs.** *Most of these probably halted/deleted to save costs. In any case, the referenced docx shows the setup.*
+**AWS subdomains/IPs** *Most of these probably halted/deleted to save costs. In any case, the referenced docx shows the setup.*
 - ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *(docx [#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *(docx [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
