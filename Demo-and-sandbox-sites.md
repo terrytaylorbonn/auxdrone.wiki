@@ -8,6 +8,8 @@ This page lists the domains/URLs for various test sites I have created while exp
 - ziptieai.net (AWS Route53) 
 - [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
+---
+
 ### API/docs URLs
 
 Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
@@ -30,6 +32,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 - ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *(docx [#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *(docx [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
+---
 
 ### 2.2 Non-API AWS URLs
 *Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
