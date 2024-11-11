@@ -9,7 +9,7 @@ ZiptaiAI domains (registrar)
 
 The following (WIP) are the current URLs (some examples are very basic):
 
-   ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
+![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
 
 - 0 ZiptaiAI sites
