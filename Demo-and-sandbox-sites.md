@@ -58,19 +58,6 @@ This (outdated) image shows
 <br><br><br><br><br> 
 <br><br><br><br><br> 
 
----------------------
-
-#### NOTES
-
-swagger
-- 1_#45_(OK)_(63.1)_nodejs_swagger_gpt_codemify_v01_24.0922.docx  
-- 1_#49_(OK)_(63.5)_swagger_to_railway_v01_24.0923.docx
-- 1_#50_(OK)_(63.5)_swagger_to_gitbook_v01_24.0923.docx
-- 1_#53_(OK)_(63.5)_nodejs_swagger_to_azure_v02_24.0925.docx
-- **1_#114_(OK)_django_swagger_THEPYLOT_v01_24.1108.docx
-- *1_#205_(OK)_(62.X)_node_swagger_expressjs_FOSTER_v01_24.1005.docx
-- 1_#210_(OK)_(61.2)_nodejs_express_api_swagger_TOFTGAARD_v02_24.1007.docx
-- 1_#229_(OK)_(62.1)_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
 
 
 <!--
