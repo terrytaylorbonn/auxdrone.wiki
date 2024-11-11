@@ -31,7 +31,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 - ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *(docx [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
 
-### 2.2 Other AWS 
+### 2.2 Non-API AWS URLs
 *Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
 
 <br>
