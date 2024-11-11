@@ -1,10 +1,10 @@
-24.1105
-
-NOTE: Sometimes AWS nickel-and-dimes you to death, so I might shut down some of the links below.
+24.1111
 
 The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own experimental examples (experimenting around with whats out there, eventually choosing my favorite tools).
 
- This is a WIP, but right now the following URLs are available (the examples are absolute basic.. I have not started part (3) yet).
+Note: I might have shut down a URL if AWS is nickle-and-diming me to death with it.
+
+The following (WIP) are the current URLs (some examples are very basic) organized by .
 - ziptieai.com (Squarespace) 
   - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
   - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
@@ -16,9 +16,14 @@ The customer projects I have worked on during recent years have not published pu
   - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
 - [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
 
+![image](https://github.com/user-attachments/assets/3ca6116d-e2d7-4aa0-bb33-99664eb2270c)
+
+
 
 
 <br>
+
+This (outdated) image shows the URLs organized by domain/subdomains.
 
 ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
