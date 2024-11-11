@@ -22,3 +22,11 @@ The customer projects I have worked on during recent years have not published pu
 
 ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
+---------------------
+
+#### NOTES
+
+swagger
+![image](https://github.com/user-attachments/assets/5ddda3c7-585a-40a4-be63-569d08f70b07)
+
+
