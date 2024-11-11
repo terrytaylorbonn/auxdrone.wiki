@@ -14,7 +14,7 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
 
-![image](https://github.com/user-attachments/assets/227a8748-deb5-401c-8cf3-7beb47206f18)
+![image](https://github.com/user-attachments/assets/ab6cffc6-0057-4a8f-befb-4e4440cfb96a)
 
 #### 1.4 Non-AWS
 *Gitbook, Railway, etc.*
@@ -35,6 +35,9 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 
 ### 2.2 Non-API AWS sites
 *Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
+
+![image](https://github.com/user-attachments/assets/4a6a0380-8984-4f5c-8618-e2744f5f88f2)
+
 
 <br>
 
