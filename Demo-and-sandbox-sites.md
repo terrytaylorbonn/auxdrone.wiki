@@ -25,6 +25,7 @@ This page lists the domains/URLs for various test sites I have created while exp
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* 
 
 ### 2.1 AWS APIs/docs 
+
 #### ziptieai.xxx URLs
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
