@@ -10,7 +10,7 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 ---
 
-## API/docs sites
+## API/doc sites
 
 Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
 
