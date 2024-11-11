@@ -13,7 +13,7 @@ URLs *(some examples are very basic; an AWS URL might be shut down to save costs
 
 
 - 0 ZiptaiAI sites
-  - [ziptieai.com](https://ziptieai.com/) (AI drones main site; Jekyll, outdated; github ttbiz2) 
+  - [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)* 
   - [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs; ReadTheDocs (Sphinx); github ttbonn) 
   - [ziptieai.org](https://www.ziptieai.org/) (Wordpress on AWS Lightsail (switch to swagger-friendly Django))
 - 1.4 Non-AWS APIs/docs (Gitbook, Railway, etc)
