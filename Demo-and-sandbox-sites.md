@@ -2,39 +2,36 @@
 
 This page lists the domains/URLs for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of API projects I have worked on in recent years because the APIs were not public)*. 
 
-### ZiptaiAI domains:
-- ziptieai.com (Squarespace) 
-- ziptieai.org (Squarespace) 
+### ZiptaiAI domains / sites
+- [ziptieai.com](https://ziptieai.com/) (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
+- [ziptieai.org](https://www.ziptieai.org/) (Squarespace)  *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
 - ziptieai.net (AWS Route53) 
+- [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
-### URLs
+### API/docs URLs
 
 Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
 
 ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
-#### 0 ZiptaiAI sites
-  - [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)* 
-  - [docs.ziptieai.com](https://docs.ziptieai.com/) *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)* 
-  - [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
 
-#### 1.4 Non-AWS APIs/docs 
+#### 1.4 Non-AWS 
 *Gitbook, Railway, etc.*
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* **IN PAROLI** 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *(docx [#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)* 
 
-#### 2.1a AWS APIs/docs: ziptieai.xxx URLs
+#### 2.1a AWS: ziptieai.xxx URLs
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
-#### 2.1b AWS APIs/docs: AWS URLs (tests)
+#### 2.1b AWS: AWS URLs (tests)
 *Most of these probably halted/deleted to save costs. In any case, the referenced docx shows the setup.*
 - ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *(docx [#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *(docx [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
 
-#### 2.2 Other AWS 
+### 2.2 Other AWS 
 *Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
 
 <br>
