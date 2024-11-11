@@ -16,8 +16,7 @@ The following (WIP) are the current URLs (some examples are very basic) organize
   - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
 - [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
 
-![image](https://github.com/user-attachments/assets/3ca6116d-e2d7-4aa0-bb33-99664eb2270c)
-
+![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
 
 
