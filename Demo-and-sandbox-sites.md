@@ -1,6 +1,6 @@
 24.1111
 
-The customer projects I have worked on during recent years have not published public API's, so I am in the process of posting my own experimental examples (experimenting around with whats out there, eventually choosing my favorite tools). *I might shut down a URL if AWS is nickle-and-diming me to death with it.*
+The customer projects I have worked on in recent years have not published public API's, so I am in the process of posting my own experimental examples (experimenting around with whats out there, eventually choosing my favorite tools). *I might shut down a URL if AWS is nickle-and-diming me to death with it.*
 
 ZiptaiAI domains (registrar)
 - ziptieai.com (Squarespace) 
