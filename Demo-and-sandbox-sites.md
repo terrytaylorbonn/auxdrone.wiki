@@ -1,13 +1,13 @@
 24.1111
 
-The customer projects I have worked on in recent years have not published public API's, so I am in the process of posting my own experimental examples (experimenting around with whats out there, eventually choosing my favorite tools). *I might shut down a URL if AWS is nickle-and-diming me to death with it.*
+The customer projects I have worked on in recent years have not published public API's, so I am in the process of posting my own (draft) examples (basically hands-on exploration of the current tools available). 
 
 ZiptaiAI domains (registrar)
 - ziptieai.com (Squarespace) 
 - ziptieai.org (Squarespace) 
 - ziptieAI.net (AWS Route53) 
 
-The following (WIP) are the current URLs (some examples are very basic):
+The following (WIP) are the current URLs (some examples are very basic). *I might shut down a URL if AWS is nickle-and-diming me to death with it.*
 
 ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
