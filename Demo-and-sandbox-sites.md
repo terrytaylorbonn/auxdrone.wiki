@@ -14,20 +14,14 @@ The following (WIP) are the current URLs (some examples are very basic) organize
   - [ziptieai.com](https://ziptieai.com/)
   - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
   - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
-
-
-xxxxx
-  - ziptieai.org (Squarespace) 
-  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
-  - ziptieAI.net (AWS Route53) 
-- 1.4 APIs / API docs deploy on non-AWS (Gitbook, Railway, etc)
-- 2.1 AWS hosted web API docs
-- 2.x Other AWS
+- 1.4 Non-AWS APIs/docs (Gitbook, Railway, etc)
+  - [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
-- ziptieAI.net (AWS Route53) 
+- 2.1 AWS APIs/docs
   - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
-- [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
+- 2.x Other AWS
+  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (TODO switch to swagger-friendly Django)
 
 ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
