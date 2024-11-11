@@ -15,14 +15,14 @@ The following (WIP) are the current URLs (some examples are very basic):
 - 0 ZiptaiAI sites
   - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
   - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
+  - [ziptieai.org](https://www.ziptieai.org/) (Wordpress on AWS Lightsail (TODO switch to swagger-friendly Django)
 - 1.4 Non-AWS APIs/docs (Gitbook, Railway, etc)
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) #49
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
 - 2.1 AWS APIs/docs
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/)
-- 2.x Other AWS
-  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (TODO switch to swagger-friendly Django)
+- 2.x Other AWS (future non-API related)
 
 ------
 
