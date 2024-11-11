@@ -2,7 +2,7 @@
 
 This page lists the domains/subdomains/sites for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of API projects I have worked on in recent years because the APIs were not public)*. 
 
-### ZiptaiAI domains / sites
+## ZiptaiAI domains / sites
 - [ziptieai.com](https://ziptieai.com/) (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
 - [ziptieai.org](https://www.ziptieai.org/) (Squarespace)  *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
 - ziptieai.net (AWS Route53) 
@@ -10,13 +10,13 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 ---
 
-### API/docs sites
+## API/docs sites
 
 Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
 
 ![image](https://github.com/user-attachments/assets/ab6cffc6-0057-4a8f-befb-4e4440cfb96a)
 
-#### 1.4 Non-AWS
+### 1.4 Non-AWS
 *Gitbook, Railway, etc. These are often easy initial test deployments.*
 
 **ZiptieAI subdomains**
@@ -26,7 +26,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 **Platform subdomain**
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
-#### 2.1 AWS 
+### 2.1 AWS 
 **ZiptieAI subdomains**
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
@@ -37,7 +37,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 
 ---
 
-### 2.2 Non-API AWS sites
+## 2.2 Non-API AWS sites
 *Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
 
 ![image](https://github.com/user-attachments/assets/dee0c3ea-f9a2-4706-8afe-87f84ba6a378)
