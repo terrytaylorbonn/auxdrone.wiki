@@ -9,7 +9,11 @@ ZiptaiAI domains (registrar)
 - ziptieai.org (Squarespace) 
 - ziptieAI.net (AWS Route53) 
 
-The following (WIP) are the current URLs (some examples are very basic) organized by .
+The following (WIP) are the current URLs (some examples are very basic):
+
+![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
+
+
 - 0 ZiptaiAI sites
   - [ziptieai.com](https://ziptieai.com/)
   - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
@@ -23,7 +27,6 @@ The following (WIP) are the current URLs (some examples are very basic) organize
 - 2.x Other AWS
   - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (TODO switch to swagger-friendly Django)
 
-   ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
 
 
