@@ -13,19 +13,22 @@ This page lists the domains/URLs for various test sites I have created while exp
 
 ![image](https://github.com/user-attachments/assets/cde991c8-4f9c-42c7-ac7e-00a2eba20cc6)
 
-
 #### 0 ZiptaiAI sites
   - [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)* 
   - [docs.ziptieai.com](https://docs.ziptieai.com/) *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)* 
   - [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+
 #### 1.4 Non-AWS APIs/docs *(Gitbook, Railway, etc)*
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* 
+
 #### 2.1 AWS APIs/docs *(ziptieai.xxx URLs)*
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
+
 #### 2.1 AWS APIs/docs *(AWS URLs (tests))*
+
 #### 2.x Other AWS *(future non-API related)*
 
 <br>
