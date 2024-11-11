@@ -23,7 +23,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* **IN PAROLI** 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *(docx [#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)* 
 
-**Platform subdomain**
+**Platform subdomains**
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 ### 2.1 AWS 
