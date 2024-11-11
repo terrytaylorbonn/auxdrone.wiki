@@ -29,9 +29,11 @@ This page lists the domains/URLs for various test sites I have created while exp
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
-#### 2.1 AWS APIs/docs *(AWS URLs (tests))*
+#### 2.1 AWS APIs/docs 
+*(AWS URLs (tests))*
 
-#### 2.x Other AWS *(future non-API related)*
+#### 2.x Other AWS 
+*(future non-API related)*
 
 <br>
 
