@@ -1,6 +1,6 @@
 24.1111
 
-This page lists the URLs for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of API projects I have worked on in recent years because the APIs were not public)*. 
+This page lists the domains/URLs for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of API projects I have worked on in recent years because the APIs were not public)*. 
 
 ZiptaiAI domains:
 - ziptieai.com (Squarespace) 
