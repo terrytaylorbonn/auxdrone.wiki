@@ -32,7 +32,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
 
 ---
 
-### 2.2 Non-API AWS URLs
+### 2.2 Non-API AWS sites
 *Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
 
 <br>
