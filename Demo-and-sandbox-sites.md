@@ -13,7 +13,6 @@ The following (WIP) are the current URLs (some examples are very basic):
 
 
 - 0 ZiptaiAI sites
-  - [ziptieai.com](https://ziptieai.com/)
   - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
   - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
 - 1.4 Non-AWS APIs/docs (Gitbook, Railway, etc)
