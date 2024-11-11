@@ -28,5 +28,5 @@ The customer projects I have worked on during recent years have not published pu
 
 swagger
 
-![image](https://github.com/user-attachments/assets/811cd548-a220-46a3-a0df-da038c2d3041)
+![image](https://github.com/user-attachments/assets/708c552b-7f0c-4d3f-8c7b-ff1653ed90e5)
 
