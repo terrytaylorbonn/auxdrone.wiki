@@ -32,8 +32,7 @@ This page lists the domains/URLs for various test sites I have created while exp
 
 #### AWS URLs (tests)
 *Most of these probably halted/deleted to save costs. In any case, the referenced docx shows the setup.*
-- xxx 
-![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269)
+- ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *(docx [#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
 
 ### 2.x Other AWS 
