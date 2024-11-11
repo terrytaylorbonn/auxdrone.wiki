@@ -24,7 +24,9 @@ The customer projects I have worked on during recent years have not published pu
 
 
 
-<br><br><br><br><br><br><br><br><br><br> 
+<br><br><br><br><br>
+<br><br><br><br><br> 
+<br><br><br><br><br> 
 
 ---------------------
 
@@ -39,7 +41,18 @@ swagger
 - *1_#205_(OK)_(62.X)_node_swagger_expressjs_FOSTER_v01_24.1005.docx
 - 1_#210_(OK)_(61.2)_nodejs_express_api_swagger_TOFTGAARD_v02_24.1007.docx
 - 1_#229_(OK)_(62.1)_gitbook_no-aws_swagger_GITBOOK_v01_24.1020.docx
-- 
-- 
-- 
 
+
+<!--
+ This is a WIP, but right now the following URLs are available (the examples are absolute basic.. I have not started part (3) yet).
+- ziptieai.com (Squarespace) 
+  - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
+  - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
+- ziptieai.org (Squarespace)
+  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
+- ziptieAI.net (AWS Route53) 
+  - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
+- [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
+-->
