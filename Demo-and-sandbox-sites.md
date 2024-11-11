@@ -2,12 +2,12 @@
 
 This page lists the domains/URLs for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of API projects I have worked on in recent years because the APIs were not public)*. 
 
-## ZiptaiAI domains:
+### ZiptaiAI domains:
 - ziptieai.com (Squarespace) 
 - ziptieai.org (Squarespace) 
 - ziptieai.net (AWS Route53) 
 
-## URLs
+### URLs
 
 Only demos that worked shown. *Some examples are very basic; an AWS URL might be shut down to save costs.*
 
