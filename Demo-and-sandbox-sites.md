@@ -25,9 +25,11 @@ URLs *(some examples are very basic; an AWS URL might be shut down to save costs
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/)
 - 2.x Other AWS *(future non-API related)*
 
+<br>
+
 ------
 
-
+<br>
 
 This (outdated) image shows 
 - URLs organized by domain/subdomains
