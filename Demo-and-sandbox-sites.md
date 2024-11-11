@@ -1,6 +1,6 @@
 24.1111
 
-The customer projects I have worked on in recent years have not published public API's, so I am in the process of posting my own (draft) examples (basically hands-on exploration of the current tools available). 
+This page lists the URLs for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of projects I have worked on in recent years because APIs were not public)*. 
 
 ZiptaiAI domains (registrar)
 - ziptieai.com (Squarespace) 
