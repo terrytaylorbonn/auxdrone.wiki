@@ -28,7 +28,7 @@ Only demos that worked shown. *Some examples are very basic; an AWS URL might be
   - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111)*
   - [swagger.ziptieAI.net/api-docs)](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
-#### 2.1b AWS APIs/docs w/ AWS URLs (tests)
+### 2.1b AWS APIs/docs w/ AWS URLs (tests)
 *Most of these probably halted/deleted to save costs. In any case, the referenced docx shows the setup.*
 - ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *(docx [#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *(docx [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
