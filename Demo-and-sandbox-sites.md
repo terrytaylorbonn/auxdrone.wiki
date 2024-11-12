@@ -4,7 +4,7 @@
 
 This page lists the domains and demo deployments (mostly API-related) for this epic 3 "GET A JOB" (API projects I have worked on in recent years were not public). 
 
-Note: Click on links such as "docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)" to open the Gdrive where the docx file (with "#120" for example in the filename) is stored. 
+Note: Click on links such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)" to open the Gdrive where the docx file (with "#120" for example in the filename) is stored. 
  
 At this stage the primary goal is to test **basic** demos on as many of the current API and API_doc tools as possible (I am exploring a lot of tools I did not have time for in the past). Later I will choose a few demos to "fill out".
 
@@ -39,18 +39,18 @@ Platform subdomains (often first deployment)
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 ZiptieAI subdomains
-  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger) (docx [#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)*
-  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *(docx [#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))* 
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger) ([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)*
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))* 
 
 ## #3 (2.1) AWS 
 
 AWS subdomains/IPs *(usually the initial deployment; most of these probably halted/deleted to save costs; in any case, the referenced docx shows the setup)*
-- ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *(docx [#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
-- ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *(docx [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
+- ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
+- ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
 ZiptieAI subdomains (the end deployment goal)
-  - [django.ziptieai.net](http://django.ziptieai.net) *(docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
-  - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *(docx [#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
+  - [django.ziptieai.net](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
+  - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
 
 
