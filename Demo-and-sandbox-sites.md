@@ -23,7 +23,7 @@ Legacy docs from ZiptaiAI domains
 - [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
 - [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
-Website deploys on AWS (not a priority; API docs are)
+Website deployments on AWS (not a priority; API docs are)
 - [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
 
 ## #2 Non-AWS (1.4) 
