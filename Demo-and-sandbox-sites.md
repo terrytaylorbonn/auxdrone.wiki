@@ -11,6 +11,10 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 ## Demo deployments overview
 
+- #1 Non-API sites (legacy ZiptieAI drone sites or sites not related to APIs)
+- #2 Non-AWS sites (on platform (Railway, etc) or ZiptieAI subdomain) 
+- #3 AWS sites (on platform (AWS) or ZiptieAI subdomain)
+
 ![image](https://github.com/user-attachments/assets/a79433cf-b4cc-474b-acb4-f6cf3bcbf02a)
 
 ## #1 Non-API
