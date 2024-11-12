@@ -1,4 +1,4 @@
-24.1111
+24.1112
 
 # Demo deployments
 
@@ -37,8 +37,9 @@ Platform subdomains (often first deployment)
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 ZiptieAI subdomains
-  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* **IN PAROLI** 
-  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *(docx [#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)* 
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* 
+  - 1_#121_(OK)_swagger_railway_GPT_v01_24.1112.docx *(swagger on scalar) (docx [#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)*
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *(docx [#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))* 
 
 ## #3 AWS (2.1)
 
