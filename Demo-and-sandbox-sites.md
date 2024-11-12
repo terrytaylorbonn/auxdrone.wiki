@@ -1,12 +1,21 @@
 24.1111
 
+# Demo deployments
+
 This page lists the domains/subdomains/sites for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of API projects I have worked on in recent years because the APIs were not public)*. 
 
-## ZiptaiAI domains / sites
-- [ziptieai.com](https://ziptieai.com/) (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
-- [ziptieai.org](https://www.ziptieai.org/) (Squarespace)  *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+## #1 ZiptaiAI domains
+- [ziptieai.com](https://ziptieai.com/) (Squarespace) 
+- [ziptieai.org](https://www.ziptieai.org/)
 - ziptieai.net (AWS Route53) 
+
+## Legacy docs from ZiptaiAI domains
+- [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
 - [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
+
+
+- [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+
 
 ---
 
