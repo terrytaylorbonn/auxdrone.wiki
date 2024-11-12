@@ -4,7 +4,7 @@
 
 This page lists the domains and demo deployments (mostly API-related) for this epic 3 "GET A JOB" (API projects I have worked on in recent years were not public). 
 
-Note: Click on links such as "docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)" to open the Gdrive where the docx file (MS Word file with "#120" in the filename) is stored. 
+Click on links such as "docx [#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)" to open the Gdrive where the docx file (MS Word file with "#120" in the filename) is stored. 
  
 At this stage the primary goal is to test **basic** demos on as many of the current API and API_doc tools as possible (I am exploring a lot of tools I did not have time for in the past). Later I will choose a few demos to "fill out".
 
