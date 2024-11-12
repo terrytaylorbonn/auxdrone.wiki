@@ -4,7 +4,7 @@
 
 This page lists the domains and demo deployments (mostly API-related) for this epic 3 "GET A JOB" (API projects I have worked on in recent years were not public). 
  
-Note that (at this stage) the primary goal is to test **basic** demos on as many of the current API and API_doc tools as possible (I am trying to explore a lot of tools I did not have time for in the past). Later I will choose a few demos to "fill out".
+Note that (at this stage) the primary goal is to test **basic** demos on as many of the current API and API_doc tools as possible (I am exploring a lot of tools I did not have time for in the past). Later I will choose a few demos to "fill out".
 
 ## ZiptaiAI domains
 - [ziptieai.com](https://ziptieai.com/) (Squarespace) 
