@@ -49,10 +49,12 @@ AWS subdomains/IPs *(most of these probably halted/deleted to save costs; in any
 - ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *(docx [#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *(docx [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
+<br><br>
+
 ---
 
 
-<br>
+<br><br>
 
 This (outdated) image shows 
 - URLs organized by domain/subdomains
@@ -62,10 +64,6 @@ This (outdated) image shows
 ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
 
-
-<br><br><br><br><br>
-<br><br><br><br><br> 
-<br><br><br><br><br> 
 
 
 
