@@ -9,7 +9,7 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 - [ziptieai.org](https://www.ziptieai.org/) (Squarespace)
 - [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
 
-## Demo deployments
+## Demo deployments overview
 
 ![image](https://github.com/user-attachments/assets/6ee7ecc4-1257-43bb-b4e7-670977fbaf47)
 
@@ -21,12 +21,6 @@ Legacy docs from ZiptaiAI domains
 
 Website deploys on AWS
 - [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
-
-## #2 API/doc sites
-
-Only demos that worked shown. *Some examples are very basic.*
-
-![image](https://github.com/user-attachments/assets/ab6cffc6-0057-4a8f-befb-4e4440cfb96a)
 
 ## #3 1.4 Non-AWS
 *Gitbook, Railway, etc. These are often easy initial test deployments.*
