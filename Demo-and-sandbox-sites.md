@@ -4,12 +4,17 @@
 
 This page lists the domains/subdomains/sites for various test sites I have created while exploring the latest API/doc tools *(on my resume I do not post URLs of API projects I have worked on in recent years because the APIs were not public)*. 
 
-## #1 ZiptaiAI domains
+## ZiptaiAI domains
 - [ziptieai.com](https://ziptieai.com/) (Squarespace) 
 - [ziptieai.org](https://www.ziptieai.org/) (Squarespace)
 - [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
 
-## #2 Non-API
+## Demo deployments
+
+![image](https://github.com/user-attachments/assets/6f12a332-bcbb-4b0d-bbca-b4083be40525)
+
+
+## #1 Non-API
 
 Legacy docs from ZiptaiAI domains
 - [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
@@ -18,16 +23,13 @@ Legacy docs from ZiptaiAI domains
 Website deploys on AWS
 - [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
 
-
----
-
-## API/doc sites
+## #2 API/doc sites
 
 Only demos that worked shown. *Some examples are very basic.*
 
 ![image](https://github.com/user-attachments/assets/ab6cffc6-0057-4a8f-befb-4e4440cfb96a)
 
-### 1.4 Non-AWS
+## #3 1.4 Non-AWS
 *Gitbook, Railway, etc. These are often easy initial test deployments.*
 
 **ZiptieAI subdomains**
@@ -37,7 +39,7 @@ Only demos that worked shown. *Some examples are very basic.*
 **Platform subdomains**
   - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *(docx [#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
-### 2.1 AWS 
+## #4 2.1 AWS 
 *An AWS URL might be shut down to save costs.*
 
 **ZiptieAI subdomains**
