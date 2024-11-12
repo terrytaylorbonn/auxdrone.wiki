@@ -22,7 +22,7 @@ Legacy docs from ZiptaiAI domains
 Website deploys on AWS (not a priority; API docs are)
 - [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
 
-## #3 Non-AWS (1.4) 
+## #2 Non-AWS (1.4) 
 *Gitbook, Railway, etc. These are often easy initial test deployments.*
 
 Platform subdomains (often first deployment)
@@ -32,7 +32,7 @@ ZiptieAI subdomains
   - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger)* **IN PAROLI** 
   - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *(docx [#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)* 
 
-## #4 AWS (2.1)
+## #3 AWS (2.1)
 *An AWS URL might be shut down to save costs.*
 
 ZiptieAI subdomains
@@ -45,14 +45,6 @@ AWS subdomains/IPs *(most of these probably halted/deleted to save costs; in any
 
 ---
 
-## 2.2 Non-API AWS sites
-*Future non-API related AWS (a core focus of this epic is to learn all things AWS).*
-
-![image](https://github.com/user-attachments/assets/dee0c3ea-f9a2-4706-8afe-87f84ba6a378)
-
-<br>
-
-------
 
 <br>
 
