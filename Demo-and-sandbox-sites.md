@@ -11,8 +11,7 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 ## Demo deployments
 
-![image](https://github.com/user-attachments/assets/6f12a332-bcbb-4b0d-bbca-b4083be40525)
-
+![image](https://github.com/user-attachments/assets/6ee7ecc4-1257-43bb-b4e7-670977fbaf47)
 
 ## #1 Non-API
 
