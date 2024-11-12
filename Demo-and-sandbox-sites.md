@@ -7,7 +7,7 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 ## #1 ZiptaiAI domains
 - [ziptieai.com](https://ziptieai.com/) (Squarespace) 
 - [ziptieai.org](https://www.ziptieai.org/)
-- ziptieai.net (AWS Route53) 
+- [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
 
 ## #2 Non-API
 Legacy docs from ZiptaiAI domains
