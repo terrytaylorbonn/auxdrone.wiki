@@ -13,7 +13,7 @@
 
 **["GET A JOB"](GET-A-JOB-EPIC) EPIC**
 
-**[Site/demo URLs](Demo-and-sandbox-sites)**  
+**[Demo deployments](Demo-and-sandbox-sites)**  
 
 <!-- was 63 -->
 **[1 APIs / API docs](1-APIs-and-API-docs)**  
