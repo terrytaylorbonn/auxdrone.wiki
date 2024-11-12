@@ -6,10 +6,11 @@ This page lists the domains/subdomains/sites for various test sites I have creat
 
 ## #1 ZiptaiAI domains
 - [ziptieai.com](https://ziptieai.com/) (Squarespace) 
-- [ziptieai.org](https://www.ziptieai.org/)
+- [ziptieai.org](https://www.ziptieai.org/) (Squarespace)
 - [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
 
 ## #2 Non-API
+
 Legacy docs from ZiptaiAI domains
 - [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
 - [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
