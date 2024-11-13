@@ -1,4 +1,4 @@
-24.1101  *[(notes)](63.X-Notes)*
+24.1113  *[(notes)](63.X-Notes)*
 
 <br>
 
@@ -19,8 +19,8 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 
 ## Current epic "Get a job" (Fall 2024)
 
-The goal is to create API doc websites (~7 currently work) at 
-- ["Demo and sandbox sites"](Demo-and-sandbox-sites) (WIP! these are currently rough draft) 
+I am creating API doc websites at 
+- ["Demo deployments"](Demo-deployments) (WIP! these are currently rough draft) 
 
 that are based on demos (~47 worked) done in:
 
