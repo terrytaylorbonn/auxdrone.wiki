@@ -26,8 +26,8 @@ This page lists "GET A JOB" epic web/API/doc test deployments. I will gradually 
 - [ziptieai.net](http://www.ziptieai.net/) (AWS Route53; TODO)
 
 ## #2 ZiptaiAI subdomains (most hosted on AWS)
-- **[free.ziptieai.net](https://free.ziptieai.net/) *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1113 (major milestone: a nodejs express site on ec2 with ssl, nginx, and ziptie.net subdomain; step by step demo)***   
-- [django.ziptieai.net (http)](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
+- **(1) [free.ziptieai.net](https://free.ziptieai.net/) *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1113 (major milestone: a nodejs express site on ec2 with ssl, nginx, and ziptie.net subdomain; step by step demo)***   
+- (2) [django.ziptieai.net (http)](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
 - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
 - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
