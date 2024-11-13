@@ -2,7 +2,7 @@
 
 # Demo deployments
 
-This page lists "GET A JOB" epic web/API/doc demo deployments. I will gradually "fill out" these demos. Click on the docx # link (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the docx Gdrive. 
+This page lists "GET A JOB" epic web/API/doc demo deployments (my API doc work at previous employers was not public, so I am creating my own demo sites). I will gradually "fill out" these demos. Click on the docx # link (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the docx Gdrive. 
 
 <!--
 
