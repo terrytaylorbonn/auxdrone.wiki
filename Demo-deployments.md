@@ -1,0 +1,76 @@
+24.1113
+
+# Demo deployments
+
+This page lists "GET A JOB" epic web/API/doc test deployments. I will gradually "fill out" these demos. Click on the docx # link (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the docx Gdrive. 
+
+<!--
+
+## Demo deployments overview
+
+- #1 Non-API sites (legacy ZiptieAI drone sites or sites not related to APIs)
+- #2 Non-AWS sites (on platform (Railway, etc) or ZiptieAI subdomain) 
+- #3 AWS sites (on platform (AWS) or ZiptieAI subdomain)
+
+*Note: The wiki page organization shown below was chosen because a major focus for me is AWS (including certification). I wanted to keep all things AWS in a single group.*
+
+![image](https://github.com/user-attachments/assets/a79433cf-b4cc-474b-acb4-f6cf3bcbf02a)
+
+-->
+
+
+
+## #1 Drone sites 
+- [ziptieai.com](https://ziptieai.com/) (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
+- [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
+- [ziptieai.org](https://www.ziptieai.org/) (Squarespace) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+- [ziptieai.net](http://www.ziptieai.net/) (AWS Route53; TODO)
+
+## #2 ZiptaiAI subdomains (most hosted on AWS)
+- **[free.ziptieai.net](https://free.ziptieai.net/) *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1113 (major milestone: a nodejs express site on ec2 with ssl, nginx, and ziptie.net subdomain; step by step demo)***   
+- [django.ziptieai.net (http)](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
+- [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
+- [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
+- [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
+
+
+## #3 AWS subdomains 
+*(usually initial test deployments)*
+- ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
+- ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
+ZiptieAI subdomains
+
+## #4 Other sites (not AWS, not ZiptieAI)  
+*(Gitbook, Railway, etc; usually initial test deployments)*
+- [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+---
+
+
+
+This (outdated) image shows 
+- URLs organized by domain/subdomains
+- Wiki
+- Gdrive
+
+![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
+
+
+
+
+
+<!--
+ This is a WIP, but right now the following URLs are available (the examples are absolute basic.. I have not started part (3) yet).
+- ziptieai.com (Squarespace) 
+  - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
+  - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
+- ziptieai.org (Squarespace)
+  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
+- ziptieAI.net (AWS Route53) 
+  - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
+- [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
+-->
