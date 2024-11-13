@@ -26,7 +26,7 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 - (WIP) [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
 
 ## #2 ZiptaiAI subdomains 
-(most hosted on AWS)
+*(most hosted on AWS)*
 - **(1) [free.ziptieai.net](https://free.ziptieai.net/) *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1113 (major milestone: a nodejs express site on ec2 with ssl, nginx, and ziptie.net subdomain; step by step demo)***   
 - (2) [django.ziptieai.net (http ONLY)](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
 - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
