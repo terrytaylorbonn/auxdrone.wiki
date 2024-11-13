@@ -2,7 +2,7 @@
 
 # Demo deployments
 
-This page lists the domains and demo deployments for epic 3 "GET A JOB". These are mostly (at this stage) basic examples to test out web/API/doc development (especially tech/tools I did not have time for in the past). Later I will choose a few demos to "fill out". Click on links (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the Gdrive where the docx file (with "#120" for example in the filename) is stored. 
+This page lists web/API/doc test deployments (including tools that I now have the time to learn). I will gradually "fill out" these demos. Click on links (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the Gdrive where the docx file (with "#120" for example in the filename) is stored. 
 
 <!--
 
