@@ -1,47 +1,91 @@
 24.1113
 
-![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
+# Demo deployments
+
+This page lists the domains and demo deployments (mostly API-related) for this epic 3 "GET A JOB" (API projects I have worked on in recent years were not public). Click on links (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the Gdrive where the docx file (with "#120" for example in the filename) is stored. These are (at this stage) mostly basic examples to test out a lot of the current API and API_doc tools (especially those I did not have time for in the past). Later I will choose a few demos to "fill out".
+
+## Demo deployments overview
+
+<!--
+- #1 Non-API sites (legacy ZiptieAI drone sites or sites not related to APIs)
+- #2 Non-AWS sites (on platform (Railway, etc) or ZiptieAI subdomain) 
+- #3 AWS sites (on platform (AWS) or ZiptieAI subdomain)
+
+*Note: The wiki page organization shown below was chosen because a major focus for me is AWS (including certification). I wanted to keep all things AWS in a single group.*
+-->
+
+![image](https://github.com/user-attachments/assets/a79433cf-b4cc-474b-acb4-f6cf3bcbf02a)
+
+## #3 (2.1) AWS 
+
+**ZiptieAI subdomain sites** (the end deployment goal)
 
 
-<br>
+  - [free.ziptieai.net](https://free.ziptieai.net/) [#234] 24.1113 
+  - [django.ziptieai.net (http)](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
+  - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
-This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
- 
-
-- **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024: 
-  - [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-and-sandbox-sites)
-  - [1 APIs / API docs](1-APIs-and-API-docs) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
-  - [2 AWS](2-AWS) ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-  - [3 Code (Swagger/JavaScript/Python/Git)](3-Code) ([Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD))
-
-- **[AI DRONE EPICS](AI-drone-overview)**. I worked on epics 1-8 from Sept 2023 to Sept 2024 focusing on:
-  - General AI
-  - Drone simulation 
-  - FPV and Pixhawk drone builds
-  - Drone AI / autonomous flight (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
-
-<br> 
-
-New stuff:
-
-- *24.1113 [2_#234_(OK)_node_express_api_ec2_ssl_nginx_SCALE-UP-SAAS_v01_24.1113.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) shows how I got **[https://free.ziptieai.net](https://free.ziptieai.net/) up and running** following by an excellent demo from Scale-UP SaaS (now need to use what I learned to fix #108 django website).*
-- *(WIP) 24.1104 1_#108_()_django_react_TIM_v01_24.1105.docx Django & React Web App Tutorial - Authentication, Databases, Deployment & More... [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=c-QsfbznSXI*
-- *24.1105 Excellent NextJS/React from Traversy ([1_#106_(OK)_nextjs_react_TRAVERSY_v01_24.1104.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)).*
-- *24.1102 Great nestjs tutorial ([1_#101_(OK)_nestjs_v02_24.1102.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) from Dave Gray, all worked.*
-- *24.1029 Sandbox with Swagger, LightSail (AWS), npm, etc ([swagger.ziptieAI.net/api-docs (sandbox) #227b](https://swagger.ziptieai.net/api-docs/)).*
-- *24.1022 [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial)*
+AWS subdomains/IPs *(usually the initial deployment; most of these probably halted/deleted to save costs; in any case, the referenced docx shows the setup)*
+- ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
+- ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
 
-<br> <br> 
+## #1 Non-API
+
+Legacy docs from ZiptaiAI domains
+- [ziptieai.com](https://ziptieai.com/) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
+- [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
+
+Website deployments on AWS (not a priority; API docs are)
+- [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+
+
+## ZiptaiAI domains
+- [ziptieai.com](https://ziptieai.com/) (Squarespace) 
+- [ziptieai.org](https://www.ziptieai.org/) (Squarespace)
+- [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
+
+
+
+
+## #2 (1.4) Non-AWS  
+*Gitbook, Railway, etc. These are often easy initial test deployments.*
+
+ZiptieAI subdomains
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *(Scalar.com swagger) ([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??)*
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *(Gitbook swagger; messy URL; $79/month for custom URL ??)* *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))* 
+
+
+Platform subdomains (often first deployment)
+  - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
+
+
 
 ---
 
-#### Why a wiki with docx's on a gdrive? 
 
-I've never found a big-picture step-by-step overview of how to get started building and flying (autonomous AI) drones. The closest thing I found was the original Youtube playlist that was the starting point for [SITL (simulation)](Part-10-SITL). It took me almost 2 months to get through that simulation **and document all the details** (the Youtube videos were almost 5 years old; there were a lot of problems). But it was a start. 
 
-After that I (and more importantly Youtube AI algorithms) scoured Youtube for any **related** demos that I could get working (determining what "related" was was not easy). I documented what I did in the docx's (Word files) and put them on the gdrive. I created this Wiki as a big-picture overview (of the core instructions in the docx's). Low-level hands-on experience was critical for understanding the big picture concepts. I reorganized this Wiki at least 20 times (I use wiki because I can easily reorganize the wiki site and its very easy to use). 
+This (outdated) image shows 
+- URLs organized by domain/subdomains
+- Wiki
+- Gdrive
 
-This ecosystem (Youtube demos, docx's, Wiki, along with Youtube/Google AI search and sites like StackOverflow) made it possible for a lone wolf like myself to succeed in getting all of this running. As for building actual drones, Amazon with its one-day delivery, product rating system, and AI search algorithms was key. All-in-all it was a lot more of a challenge than you would think just by looking at this rough-draft wiki and the gdrive docx's (basically rough lab notes that provide very accurate and detailed instructions).  
+![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
-Note: Lab notes are not user docs. And transforming them into user docs takes time. After hacking away at some strange problem and documenting everything I did in docx lab notes (maybe for several days), separating the wheat (what fixed the problem) from the chaff (without losing a single grain of invaluable wheat) is not simple. This invariably involves replicating the original tests. I have replicated the [core SITL doc (10.1)](10.1-SITL-core) instructions on a clean Linux partition at least 5 times. The effort to replicate the build process for an autonomous AI drone is (at least for now) is currently not planned.
+
+
+
+
+<!--
+ This is a WIP, but right now the following URLs are available (the examples are absolute basic.. I have not started part (3) yet).
+- ziptieai.com (Squarespace) 
+  - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
+  - [docs.ziptieai.com](https://docs.ziptieai.com/) (ReadTheDocs (Sphinx)) 
+  - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) (Scalar.com swagger) 
+  - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) (Gitbook swagger; messy URL; $79/month for custom URL ??) 
+- ziptieai.org (Squarespace)
+  - [ziptieai.org](https://www.ziptieai.org/) (AWS Lightsail + Wordpress (need to switch to swagger-friendly Django)
+- ziptieAI.net (AWS Route53) 
+  - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
+- [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
+-->
