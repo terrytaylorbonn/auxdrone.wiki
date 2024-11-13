@@ -21,7 +21,7 @@ This page lists the domains and demo deployments (mostly API-related) for this e
 **ZiptieAI subdomain sites** (the end deployment goal)
 
 
-  - *24.1113 [2_#234_(OK)_node_express_api_ec2_ssl_nginx_SCALE-UP-SAAS_v01_24.1113.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) shows how I got **[https://free.ziptieai.net](https://free.ziptieai.net/) up and running** following by an excellent demo from Scale-UP SaaS (now need to use what I learned to fix #108 django website).*
+  - 24.1113 [https://free.ziptieai.net](https://free.ziptieai.net/) [#234]
   - [django.ziptieai.net](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
   - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
