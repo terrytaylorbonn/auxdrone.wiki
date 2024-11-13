@@ -35,13 +35,13 @@ This page lists the domains and demo deployments (mostly API-related) for this e
 
 
 ## #3 AWS subdomains (mostly API sites)
-*(usually the initial deployment; most of these probably halted/deleted to save costs; in any case, the referenced docx shows the setup)*
+*(usually initial test deployments)*
 - ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 ZiptieAI subdomains
 
 ## #4 Other sites (not AWS, not ZiptieAI)  
-*Gitbook, Railway, etc. These are often easy initial test deployments.*
+*(Gitbook, Railway, etc; usually initial test deployments)*
 - [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
