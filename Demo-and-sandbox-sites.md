@@ -1,10 +1,12 @@
-24.1113
+24.1113 Page content moved to page [Demo demployments](Demo-deployments).
+
+<!-- 24.1113
 
 # Demo deployments
 
 This page lists "GET A JOB" epic web/API/doc demo deployments (my API doc work at previous employers was not public, so I am creating my own demo sites). I will gradually "fill out" these demos. Click on the docx # link (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the docx Gdrive. 
 
-<!--
+
 
 ## Demo deployments overview
 
@@ -16,7 +18,7 @@ This page lists "GET A JOB" epic web/API/doc demo deployments (my API doc work a
 
 ![image](https://github.com/user-attachments/assets/a79433cf-b4cc-474b-acb4-f6cf3bcbf02a)
 
--->
+
 
 
 
@@ -61,7 +63,7 @@ This (outdated) image shows
 
 
 
-<!--
+
  This is a WIP, but right now the following URLs are available (the examples are absolute basic.. I have not started part (3) yet).
 - ziptieai.com (Squarespace) 
   - [ziptieai.com](https://ziptieai.com/) (Jekyll, outdated) 
