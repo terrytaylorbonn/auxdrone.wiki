@@ -1,7 +1,7 @@
 24.1113
 
 
-This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I will gradually "fill out" these "skeleton" deployments.** Click on the docx # link (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the Gdrive for that docx. 
+This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I will gradually "fill out" these "skeleton" deployments** (my focus for now is the mechanics of building these sites). Click on the docx # link (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the Gdrive for that docx. 
 
 <!--
 
