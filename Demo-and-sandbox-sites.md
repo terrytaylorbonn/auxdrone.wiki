@@ -8,11 +8,6 @@ Note: Click on links such as "[#120](https://drive.google.com/drive/folders/10Dm
  
 At this stage the primary goal is to test **basic** demos on as many of the current API and API_doc tools as possible (I am exploring a lot of tools I did not have time for in the past). Later I will choose a few demos to "fill out".
 
-## ZiptaiAI domains
-- [ziptieai.com](https://ziptieai.com/) (Squarespace) 
-- [ziptieai.org](https://www.ziptieai.org/) (Squarespace)
-- [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
-
 ## Demo deployments overview
 
 <!--
@@ -58,6 +53,11 @@ Legacy docs from ZiptaiAI domains
 Website deployments on AWS (not a priority; API docs are)
 - [ziptieai.org](https://www.ziptieai.org/) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
 
+
+## ZiptaiAI domains
+- [ziptieai.com](https://ziptieai.com/) (Squarespace) 
+- [ziptieai.org](https://www.ziptieai.org/) (Squarespace)
+- [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
 
 
 ---
