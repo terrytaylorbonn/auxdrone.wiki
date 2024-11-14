@@ -24,7 +24,7 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
 
 New stuff:
 
-- *24.1114 **[https://django.ziptieai.net](http://django.ziptieai.net/)** ([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) 24.1114 (major milestone: Django on EC2 with ziptieai.net domain and SSL!) (used SSL config directions from ([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) )*
+- *24.1114 [Demo deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) **[https://django.ziptieai.net](http://django.ziptieai.net/)** ([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Django on EC2 with ziptieai.net domain and SSL)*
 - *24.1113 [2_#234_(OK)_node_express_api_ec2_ssl_nginx_SCALE-UP-SAAS_v01_24.1113.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) documents config for **[https://free.ziptieai.net](https://free.ziptieai.net/)** based on an excellent demo from Scale-UP SaaS.*
 - *(WIP) 24.1104 1_#108_()_django_react_TIM_v01_24.1105.docx Django & React Web App Tutorial - Authentication, Databases, Deployment & More... [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=c-QsfbznSXI*
 - *24.1105 Excellent NextJS/React from Traversy ([1_#106_(OK)_nextjs_react_TRAVERSY_v01_24.1104.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)).*
