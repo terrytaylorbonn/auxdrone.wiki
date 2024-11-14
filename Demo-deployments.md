@@ -1,4 +1,4 @@
-24.1113
+24.1114
 
 
 This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I will gradually "fill out" these "skeleton" deployments** (my focus for now is the mechanics of building these sites). Click on the docx # link (such as "[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)") to open the Gdrive for that docx. 
@@ -27,8 +27,8 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 
 ## #2 ZiptaiAI subdomains 
 *(usually hosted on AWS)*
+- (2) [django.ziptieai.net](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)); Django on EC2 with custom domain and SSL! (used SSL config directions from ([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) )*
 - **(1) [free.ziptieai.net](https://free.ziptieai.net/) *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1113 (major milestone: a nodejs express site on ec2 with ssl, nginx, and ziptie.net subdomain; step by step demo)***   
-- (2) [django.ziptieai.net (http ONLY)](http://django.ziptieai.net) *([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)); EC2; WIP; routes to nginx; use http for now 24.1111; #227b is not an example for setting up the SSH, since it was LightSail and used Bitnami commands to configure SSH; need an example for this for EC2)*
 - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
 - [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
