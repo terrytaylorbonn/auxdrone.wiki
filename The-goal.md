@@ -1,11 +1,15 @@
 24.1115
 
 The ZiptieAI "GET A JOB" epic is my API/API-docs project. 
+- 1 Why this epic?
+- 2 Epic deliverables
+- 3 The most complete example demo 
+
 
 <br>
 
 
-### Why this epic?
+### 1 Why this epic?
 
 I've worked on a lot of API doc projects. But there were tech topics that I needed to learn (and I wasn't sure what they all were). And I could not find the big picture hands-on presentation I was looking for (same story for AI drone). So I created this epic.
 
@@ -28,7 +32,7 @@ I chose AWS as the main deployment platform because
 
 <br>
 
-### Epic deliverables
+### 2 Epic deliverables
 
 The deliverables for this epic include
 - this [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
@@ -40,7 +44,7 @@ The deliverables for this epic include
 
 <br>
 
-### The most complete example demo
+### 3 The most complete example demo
 
 Demo #120 is the most complete demo I have right now (#234 is the second most complete). 
 
