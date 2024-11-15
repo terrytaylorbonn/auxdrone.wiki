@@ -69,7 +69,6 @@ Left below is a diagram that shows the configuration (numbering matches the TOC 
 
 ![image](https://github.com/user-attachments/assets/8168d5a6-945f-40cb-a75b-e427562a3544) ![image](https://github.com/user-attachments/assets/539ab062-e025-4f9c-9254-82116b2c98bf)
 
-#120 is a combination of several docs. 
+#120 is a combination of several docs (the original LEGION demo, ChatGPT directions, and SSL setup instructinos from #234). 
 
-![image](https://github.com/user-attachments/assets/e92846b5-80c5-4a53-a723-90e253282ee1)
-
+![image](https://github.com/user-attachments/assets/a70ac613-cb87-4717-b106-2ace0b46c833)
