@@ -5,7 +5,7 @@ The ZiptieAI "GET A JOB" epic is my API/API-docs project.
 <br>
 
 
-### How this epic took form
+### How this epic started
 
 I've worked on a lot of API doc projects. But there were tech topics that I needed to learn (and I wasn't sure what they all were). So I started this epic. I spent the first few months doing a lot of Youtube demos. I gradually understood how I wanted to organize the content *(I create this epic for the same reason I created the AI drone epics: I could not find the big picture hands-on presentation I was looking for)*. I chose AWS as the main deployment platform because I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on).
 
