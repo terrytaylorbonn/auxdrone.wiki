@@ -58,7 +58,7 @@ Demo #120 code includes the following:
 - Python (WSGI/Django)
 - CI/CD setup (future)
 
-![image](https://github.com/user-attachments/assets/3df062ba-6fa5-4388-aaa2-50eb20649865)
+![image](https://github.com/user-attachments/assets/5487405a-86b3-4611-b21f-4c48aba19022)
 
 #### Doc
 [1_#120_(OK)_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) is a draft doc  with the important details well organized. 
