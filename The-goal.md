@@ -18,7 +18,7 @@ Following reasons:
 
 I spent the first few months doing a lot of Youtube demos. I am working alone, so I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
-![image](https://github.com/user-attachments/assets/18007402-292a-4a6a-b82e-958975acd4cc)
+![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
 
 I gradually understood how I wanted to organize the content. 
 
