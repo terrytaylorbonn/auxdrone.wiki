@@ -42,7 +42,7 @@ The deliverables for this epic include
 
 ### The most complete example demo
 
-Demo #120 is the most complete demo I have right now (I first focus on getting the big picture formed, then drilling down into the details). 
+Demo #120 is the most complete demo I have right now (#234 is the second most complete).
 
 
 
