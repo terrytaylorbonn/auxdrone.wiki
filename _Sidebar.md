@@ -13,7 +13,7 @@
 
 **["GET A JOB"](GET-A-JOB-EPIC) EPIC**
 
-**[The goal](The-goal)** 24.1115
+**[The goal](The-goal)** 
 
 **[Demo deployments](Demo-deployments)**  
 
