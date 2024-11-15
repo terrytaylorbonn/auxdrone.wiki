@@ -61,9 +61,15 @@ Demo #120 code includes the following:
 ![image](https://github.com/user-attachments/assets/3df062ba-6fa5-4388-aaa2-50eb20649865)
 
 #### Doc
-[1_#120_(OK)_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
+[1_#120_(OK)_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) is a draft doc  with the important details well organized. 
 
 ![image](https://github.com/user-attachments/assets/475eaa4f-06b9-4959-8323-ac0b96123921)
 
+Left below is a diagram that shows the configuration (numbering matches the TOC above). 
 
 ![image](https://github.com/user-attachments/assets/8168d5a6-945f-40cb-a75b-e427562a3544) ![image](https://github.com/user-attachments/assets/539ab062-e025-4f9c-9254-82116b2c98bf)
+
+#120 is a combination of several docs. 
+
+![image](https://github.com/user-attachments/assets/e92846b5-80c5-4a53-a723-90e253282ee1)
+
