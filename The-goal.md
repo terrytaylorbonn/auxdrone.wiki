@@ -48,7 +48,7 @@ Demo #120 is the most complete demo deployment I have right now (#234 is the sec
 
 
 Demo #120 code includes the following: 
-- Git repo
+- Git [repo](https://github.com/terrytaylorbonn/120_ec2_django_legion)
 - Swagger (auto-generated, added manually to code, or created manually (editing a swagger file))
 - Python (WSGI/Django)
 - CI/CD setup (future)
@@ -56,9 +56,6 @@ Demo #120 code includes the following:
 ![image](https://github.com/user-attachments/assets/3df062ba-6fa5-4388-aaa2-50eb20649865)
 
 
-
-
-![image](https://github.com/user-attachments/assets/00f9d632-c75f-4b1f-9210-743fd36b63d3)
 
 
 ![image](https://github.com/user-attachments/assets/8168d5a6-945f-40cb-a75b-e427562a3544) ![image](https://github.com/user-attachments/assets/539ab062-e025-4f9c-9254-82116b2c98bf)
