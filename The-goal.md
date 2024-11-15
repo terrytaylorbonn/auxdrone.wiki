@@ -13,7 +13,7 @@ The ZiptieAI "GET A JOB" epic is my API/API-docs project.
 
 Following reasons:
 - I've worked on a lot of contract API doc projects. I put an immense amount of effort to learn the customer product and the required tools. But that last day on the came quickly, and inevitably I left without any documenting the details of what I did (all projects were confidential, for customers only, so I could make a personal copies of files). So I had nothing to show for the effort. So in the future for a confidential project I will at least keep an *"obfuscated minimized digital twin"* that at least demos the tech used (not the info content). I created this epic for such future twins.
-- There are a lot of very interesting API/API-doc tech topics that I always wanted to learn (and also those I did not know about). So I created this epic (and Gdrive docx's) to document the tech details.
+- There are a lot of very interesting API/API-doc tech topics that I always wanted to learn (and also those I did not know about). So I created this epic (and [Gdrive docx's](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)) to document the tech details.
 - I could not find the big picture hands-on presentation of the API/API-docs topic (same thing for AI drones). So I created this epic to organize the and document the concepts. 
 
 I spent the first few months doing a lot of Youtube demos. I am working alone, so I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
