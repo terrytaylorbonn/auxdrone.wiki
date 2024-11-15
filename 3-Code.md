@@ -11,8 +11,7 @@ The basic idea is that after getting the frameworks/skeletons running, its time 
 <br>
 <br>
 
-![image](https://github.com/user-attachments/assets/fab359d9-2acb-44b4-960e-ce371ad3afd6)
-
+![image](https://github.com/user-attachments/assets/858298d4-e40d-4e96-b183-565edc65e4d3)
 
 
 <br><br><br>
