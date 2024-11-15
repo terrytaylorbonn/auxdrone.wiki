@@ -13,6 +13,8 @@
 
 **["GET A JOB"](GET-A-JOB-EPIC) EPIC**
 
+**[The goal](The-goal)** 24.1115
+
 **[Demo deployments](Demo-deployments)**  
 
 <!-- was 63 -->
