@@ -49,8 +49,8 @@
 **[3 Code](3-Code)**
   - [3.4 Git](3.4-Git)
   - [3.1 Swagger](3.1-Swagger)
+  - [3.3 Python/Django](3.3-Python)
   - [3.2 JavaScript/TS](3.2-JavaScript)
-  - [3.3 Python](3.3-Python)
   - [3.5 CI/CD](3.5-CICD)
 
 ----------------------
