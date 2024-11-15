@@ -1,14 +1,14 @@
 24.1115
 
 The ZiptieAI "GET A JOB" epic is my API/API-docs project. 
-- 1 Epic goal
+- 1 The (epic) goal
 - 2 Why this epic?
 - 3 Epic deliverables
 - 4 Example demo (#120)
 
 <br> 
 
-### 1 Epic goal
+### 1 The goal
 
 The goal of this epic is too create detailed docs for   
 - Creating/deploying APIs
