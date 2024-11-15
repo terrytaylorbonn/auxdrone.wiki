@@ -4,18 +4,8 @@ The ZiptieAI "GET A JOB" epic is my API/API-docs project.
 
 <br>
 
-### Deliverables
 
-The deliverables include
-- this [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
-- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
-- [demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
-- [Git repos](https://github.com/terrytaylorbonn)  
-
-<br>
-
-
-### Example
+### How this epic took form
 
 I've worked on a lot of API doc projects. But there were tech topics that I needed to learn (and I wasn't sure what they all were). So I started this epic. I spent the first few months doing a lot of Youtube demos. I gradually understood how I wanted to organize the content *(I create this epic for the same reason I created the AI drone epics: I could not find the big picture hands-on presentation I was looking for)*. I chose AWS as the main deployment platform because I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on).
 
@@ -25,6 +15,18 @@ Since I am working alone, I created technically detailed docs (the focus for now
 
 ![image](https://github.com/user-attachments/assets/cbfa049d-d98a-43ba-b900-6d926cfe544d)
 
+Gradually I started to understand what I wanted to accomplish. 
+
+
+<br>
+
+### Deliverables
+
+The deliverables include
+- this [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
+- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
+- [demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
+- [Git repos](https://github.com/terrytaylorbonn)  
 
 
 
