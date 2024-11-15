@@ -28,7 +28,7 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
   - AWS is the main public platform of interest (for one thing because I want to learn AWS).
   - The focus is on very simple demos of just getting the basics running.
   - Published on a ziptieai.xxx URL.
-- [3 Code (Swagger/Python/Javascript/GIT)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
+- [3 Code (GIt/Swagger/Python/Javascript/CICD)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
   - Focus on the code (especially Swagger) for a realistic looking doc site. 
 
 
