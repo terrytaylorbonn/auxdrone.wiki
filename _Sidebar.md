@@ -13,7 +13,7 @@
 
 **["GET A JOB" (GAJ)](GET-A-JOB-EPIC) EPIC**
 
-**[GAJ wiki goal](The-goal)** 24.1115
+**[The goal](The-goal)** 24.1115
 
 **[Demo deployments](Demo-deployments)**  
 
