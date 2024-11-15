@@ -9,11 +9,10 @@ The ZiptieAI "GET A JOB" epic is my API/API-docs project.
 
 ### Epic goal
 
-The goal of this epic is too create a detailed tech guide for  
+The goal of this epic is too create detailed docs for   
 - Creating/deploying APIs
 - Creating/publishing API docs
 - Learning AWS
-- Documenting all of the above 
 
 I spent the past few months doing a lot of Youtube demos. I am working alone, so I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
