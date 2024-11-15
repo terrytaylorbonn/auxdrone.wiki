@@ -63,8 +63,7 @@ Demo #120 code includes the following:
 #### Doc
 [1_#120_(OK)_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
 
-![image](https://github.com/user-attachments/assets/4197e32f-1121-4dd1-adc9-bd77dcdca73e)
-
+![image](https://github.com/user-attachments/assets/475eaa4f-06b9-4959-8323-ac0b96123921)
 
 
 ![image](https://github.com/user-attachments/assets/8168d5a6-945f-40cb-a75b-e427562a3544) ![image](https://github.com/user-attachments/assets/539ab062-e025-4f9c-9254-82116b2c98bf)
