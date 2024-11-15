@@ -8,6 +8,8 @@ The basic idea is that after getting the frameworks/skeletons running, its time 
 - [3.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
 - [3.6 ETC (net/conf/jira/etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/3.6-Etc)
 
+<br>
+<br>
 
 ![image](https://github.com/user-attachments/assets/fab359d9-2acb-44b4-960e-ce371ad3afd6)
 
