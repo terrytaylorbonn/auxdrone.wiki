@@ -47,11 +47,11 @@ Demo #120 is the most complete demo deployment I have right now (#234 is the sec
 ![image](https://github.com/user-attachments/assets/cac66b37-8d7e-4b46-97c8-68dc64fd9782)
 
 
-Demo #120 would hopefully contain the following in the future
+Demo #120 code includes the following: 
 - Git repo
 - Swagger (auto-generated, added manually to code, or created manually (editing a swagger file))
 - Python (WSGI/Django)
-- CI/CD setup (optional)
+- CI/CD setup (future)
 
 ![image](https://github.com/user-attachments/assets/3df062ba-6fa5-4388-aaa2-50eb20649865)
 
