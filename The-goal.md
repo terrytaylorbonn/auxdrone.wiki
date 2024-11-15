@@ -17,7 +17,7 @@ The deliverables include
 
 ### Example
 
-I've done quite a lot of API doc work, but the field is quite big. So I decided to search for not only the lastest info on what I knew, but also on tech topics I had never used before. I spent a month doing (mainly Youtube) demos. Gradually I started to understand how I wanted to organize the content. I also have the goal of getting certified for AWS, so I chose AWS as the main deployment platform.
+I've worked on a lot of API doc projects. But there were tech topics that I needed to learn (and I wasn't sure what they all were). So I started this epic. I spent the first few months doing a lot of Youtube demos. I gradually understood how I wanted to organize the content (I create this epic for the same reason I created the AI drone epics: I could not find the big picture hands-on presentation I was looking for). I chose AWS as the main deployment platform because I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on).
 
 ![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
 
