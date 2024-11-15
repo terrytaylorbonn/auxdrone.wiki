@@ -1,7 +1,7 @@
 24.1115
 
 The ZiptieAI "GET A JOB" epic is my API/API-docs project. 
-- 1 The (epic) goal
+- 1 The goal
 - 2 Why this epic?
 - 3 Epic deliverables
 - 4 Example demo (#120)
