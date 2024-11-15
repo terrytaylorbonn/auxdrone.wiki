@@ -50,11 +50,11 @@
 
 <!-- was 61 -->
 **[3 Code](3-Code)**
-  - [3.4 Git](3.4-Git)
-  - [3.1 Swagger](3.1-Swagger)
-  - [3.3 Python (WSGI/Django/Flask/FastAPI)](3.3-Python)
-  - [3.2 JavaScript/TS (NodeJS/NextJS/NextJS)](3.2-JavaScript)
-  - [3.5 CI/CD](3.5-CICD)
+  - [3.4 (3.1) Git](3.4-Git)
+  - [3.1 (3.2) Swagger](3.1-Swagger)
+  - [3.3 (3.3) Python (WSGI/Django/Flask/FastAPI)](3.3-Python)
+  - [3.2 (3.4) JavaScript/TS (NodeJS/NextJS/NextJS)](3.2-JavaScript)
+  - [3.5 (3.5) CI/CD](3.5-CICD)
 
 -------------------------------------------------------------------------------------------------
 
