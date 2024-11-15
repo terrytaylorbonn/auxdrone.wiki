@@ -1,9 +1,10 @@
 24.1115
 
-The ZiptieAI "GET A JOB" epic is (for me) an ambitious project to create APIs (basic) and API docs. The deliverables include
-- this wiki,
-- Gdrive of detailed lab notes / docs, and 
-- Web deployments  
+The ZiptieAI "GET A JOB" epic is (for me) an ambitious project to create APIs (basic) and API docs. The goal is to create
+- this wiki
+- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
+- [demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
+- [Git repos](https://github.com/terrytaylorbonn)  
 
 
 
