@@ -24,7 +24,7 @@ I gradually understood how I wanted to organize the content.
 
 ![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
 
-I chose AWS as the main deployment platform because
+I chose AWS as the main deployment platform because its a great platform and because
 - AWS CodeCatalyst is a great CI/CD tool
 - I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on)
 
