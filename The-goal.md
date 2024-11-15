@@ -12,9 +12,17 @@ The deliverables include
 
 ### Example
 
-I've done quite a lot of API doc work, but the field is quite big. So I decided to search for not only the lastest info on what I knew, but also on tech topics I had never used before. I spent a month doing (mainly Youtube) demos. 
+I've done quite a lot of API doc work, but the field is quite big. So I decided to search for not only the lastest info on what I knew, but also on tech topics I had never used before. I spent a month doing (mainly Youtube) demos. Gradually I started to understand how I wanted to organize the content. I also have the goal of getting certified for AWS, so I chose AWS as the main deployment platform.
 
 ![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
+
+A primary goal was to document in detail what I did. Not (at this stage) to create pretty docs, but useful docs (with all the nitty gritty details). I numbered each doc.
+
+![image](https://github.com/user-attachments/assets/cbfa049d-d98a-43ba-b900-6d926cfe544d)
+
+
+
+
 
 
 
