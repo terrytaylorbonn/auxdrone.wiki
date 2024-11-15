@@ -1,4 +1,6 @@
-24.1114 (24.1114 search for all files, moved them here, reorg'd, renamed, old to /old, etc)
+24.1114 
+
+(24.1114 searched for all files, moved them here, reorg'd, renamed, old to /old, etc)
 
 The basic idea is that after getting the frameworks/skeletons running, its time to focus on 
 - [3.1 (3.4) Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
