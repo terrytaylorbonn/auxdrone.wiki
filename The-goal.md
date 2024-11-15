@@ -5,10 +5,9 @@ The ZiptieAI "GET A JOB" epic is my API/API-docs project.
 <br>
 
 
-### How this epic started
+### Why this epic?
 
 I've worked on a lot of API doc projects. But there were tech topics that I needed to learn (and I wasn't sure what they all were). And I could not find the big picture hands-on presentation I was looking for (same story for AI drone). So I created this epic.
-
 
 I spent the first few months doing a lot of Youtube demos. I am working alone, so I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
