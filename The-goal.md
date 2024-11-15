@@ -3,7 +3,7 @@
 The ZiptieAI "GET A JOB" epic is my API/API-docs project. 
 - 1 Why this epic?
 - 2 Epic deliverables
-- 3 The most complete example demo (currently #120)
+- 3 Example demo (#120)
 
 
 <br>
@@ -47,7 +47,7 @@ The deliverables for this epic include
 
 <br>
 
-### 3 The most complete example demo
+### 3 Example demo
 
 Demo #120 is the most complete demo I have right now (#234 is the second most complete). 
 
