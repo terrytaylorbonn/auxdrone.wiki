@@ -16,7 +16,7 @@ I've done quite a lot of API doc work, but the field is quite big. So I decided 
 
 ![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
 
-A primary goal was to document in detail what I did. Not (at this stage) to create pretty docs, but useful docs (with all the nitty gritty details). I numbered each doc.
+A primary goal was to document in detail what I did. Not (at this stage) to create pretty docs, but useful docs (with all the nitty gritty details). I numbered each doc ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
 
 ![image](https://github.com/user-attachments/assets/cbfa049d-d98a-43ba-b900-6d926cfe544d)
 
