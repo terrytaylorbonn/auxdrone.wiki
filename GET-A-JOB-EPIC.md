@@ -21,7 +21,7 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 
 This epic is a WIP (started in Sept 2024): 
 - [The goal](https://github.com/terrytaylorbonn/auxdrone/wiki/The-goal)
-- [Demo deployments](Demo-deployments) (WIP) 
+- [Demo deployments](Demo-deployments) 
 - [1 APIs / API docs](1-APIs-and-API-docs)
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
   - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
