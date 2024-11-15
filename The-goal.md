@@ -1,5 +1,11 @@
 24.1115
 
+The ZiptieAI "GET A JOB" epic is (for me) an ambitious project to create APIs (basic) and API docs. The deliverables include
+- this wiki,
+- Gdrive of detailed lab notes / docs, and 
+- Web deployments  
+
+
 
 ![image](https://github.com/user-attachments/assets/cac66b37-8d7e-4b46-97c8-68dc64fd9782)
 
