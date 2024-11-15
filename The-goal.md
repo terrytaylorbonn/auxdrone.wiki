@@ -21,7 +21,7 @@ I've worked on a lot of API doc projects. But there were tech topics that I need
 
 ![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
 
-Since I am working alone, I created technically detailed docs (the focus for now is useful content) and stored on my ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
+Since I am working alone, I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
 ![image](https://github.com/user-attachments/assets/cbfa049d-d98a-43ba-b900-6d926cfe544d)
 
