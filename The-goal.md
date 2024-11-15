@@ -13,9 +13,16 @@ I spent the first few months doing a lot of Youtube demos. I am working alone, s
 
 ![image](https://github.com/user-attachments/assets/cbfa049d-d98a-43ba-b900-6d926cfe544d)
 
-I gradually understood how I wanted to organize the content. I chose AWS as the main deployment platform because I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on).
+I gradually understood how I wanted to organize the content. 
 
 ![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
+
+I chose AWS as the main deployment platform because
+- AWS CodeCatalyst is a great CI/CD tool
+- I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on)
+
+
+![image](https://github.com/user-attachments/assets/b49fcb1c-709d-4148-be6c-125312489090)
 
 
 
