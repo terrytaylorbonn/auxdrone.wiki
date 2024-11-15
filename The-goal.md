@@ -1,7 +1,7 @@
 24.1115
 
 The ZiptieAI "GET A JOB" epic is my API/API-docs project. The deliverables include
-- this [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(note that this epic shares the wiki with my ZiptieAI drone epics)*
+- this [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(note that this epic shares the wiki with my ZiptieAI autonomous drone project)*
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
 - [demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
