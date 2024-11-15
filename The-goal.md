@@ -12,6 +12,12 @@ The deliverables include
 
 ### Example
 
+I've done quite a lot of API doc work, but the field is quite big. So I decided to search for not only the lastest info on what I knew, but also on tech topics I had never used before. I spent a month doing (mainly Youtube) demos. 
+
+![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
+
+
+
 ![image](https://github.com/user-attachments/assets/cac66b37-8d7e-4b46-97c8-68dc64fd9782)
 
 
