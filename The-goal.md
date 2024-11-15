@@ -2,6 +2,8 @@
 
 The ZiptieAI "GET A JOB" epic is my API/API-docs project. 
 
+<br>
+
 ### Deliverables
 
 The deliverables include
@@ -9,6 +11,9 @@ The deliverables include
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
 - [demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
+
+<br>
+
 
 ### Example
 
