@@ -1,7 +1,5 @@
 24.1114
 
-Code examples.
-
 The basic idea is that after getting the frameworks/skeletons running, its time to focus on 
 - [3.4 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git) 
 - [3.1 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger) (manually written or the code comments to generate)
