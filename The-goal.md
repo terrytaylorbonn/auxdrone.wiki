@@ -15,7 +15,7 @@ I've worked on a lot of API doc projects. But there were tech topics that I need
 
 I spent the first few months doing a lot of Youtube demos. I am working alone, so I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
-![image](https://github.com/user-attachments/assets/cbfa049d-d98a-43ba-b900-6d926cfe544d)
+![image](https://github.com/user-attachments/assets/18007402-292a-4a6a-b82e-958975acd4cc)
 
 I gradually understood how I wanted to organize the content. 
 
