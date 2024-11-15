@@ -1,8 +1,7 @@
 24.1115
 
 
-![image](https://github.com/user-attachments/assets/5188b9d5-e006-4bb7-a92a-a4602a9cc82e)
-
+![image](https://github.com/user-attachments/assets/cac66b37-8d7e-4b46-97c8-68dc64fd9782)
 
 
 ![image](https://github.com/user-attachments/assets/00f9d632-c75f-4b1f-9210-743fd36b63d3)
