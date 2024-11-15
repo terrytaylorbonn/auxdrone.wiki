@@ -42,7 +42,10 @@ The deliverables for this epic include
 
 ### The most complete example demo
 
-Demo #120 is the most complete demo I have right now (#234 is the second most complete).
+Demo #120 is the most complete demo deployment I have right now (#234 is the second most complete). 
+
+![image](https://github.com/user-attachments/assets/cac66b37-8d7e-4b46-97c8-68dc64fd9782)
+
 
 Demo #120 would hopefully contain the following in the future
 - Git repo
@@ -53,7 +56,6 @@ Demo #120 would hopefully contain the following in the future
 ![image](https://github.com/user-attachments/assets/3df062ba-6fa5-4388-aaa2-50eb20649865)
 
 
-![image](https://github.com/user-attachments/assets/cac66b37-8d7e-4b46-97c8-68dc64fd9782)
 
 
 ![image](https://github.com/user-attachments/assets/00f9d632-c75f-4b1f-9210-743fd36b63d3)
