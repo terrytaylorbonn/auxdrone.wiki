@@ -26,7 +26,7 @@ I chose AWS as the main deployment platform because
 - I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on)
 
 
-![image](https://github.com/user-attachments/assets/b49fcb1c-709d-4148-be6c-125312489090)
+![image](https://github.com/user-attachments/assets/26e0fc49-d7cb-4000-84fe-c9af99a38a84)
 
 
 
