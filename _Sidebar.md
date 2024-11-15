@@ -11,7 +11,7 @@
 ------------
 
 
-**[Get a job (GAJ)](GET-A-JOB-EPIC) EPIC**
+**["GET A JOB" (GAJ)](GET-A-JOB-EPIC) EPIC**
 
 **[GAJ wiki goal](The-goal)** 24.1115
 
