@@ -6,7 +6,7 @@ The basic idea is that after getting the frameworks/skeletons running, its time 
 - [3.3 Python (WSGI/Django/Flask/FastAPI)](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-Python)
 - [3.4 (3.2) JS/TS (NodeJS/NextJS/NextJS)](https://github.com/terrytaylorbonn/auxdrone/wiki/3.2-JavaScript)
 - [3.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
-
+- [3.6 ETC (net/conf/jira/etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/3.6-Etc)
 
 
 
