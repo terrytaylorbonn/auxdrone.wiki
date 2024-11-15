@@ -22,9 +22,9 @@ I gradually understood how I wanted to organize the content. I chose AWS as the 
 
 <br>
 
-### Deliverables
+### Epic deliverables
 
-The deliverables include
+The deliverables for this epic include
 - this [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
 - [demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
