@@ -17,9 +17,10 @@ Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experienc
 <br>
 
 
-## Current epic "Get a job" (Fall 2024)
+## Current "Get a job" epic
 
-- [The goal](https://github.com/terrytaylorbonn/auxdrone/wiki/The-goal) (this epic is a WIP started in September 2024) 
+This epic is a WIP (started in September 2024): 
+- [The goal](https://github.com/terrytaylorbonn/auxdrone/wiki/The-goal)
 - [Demo deployments](Demo-deployments) (WIP) 
 - [1 APIs / API docs](1-APIs-and-API-docs)
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
