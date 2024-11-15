@@ -8,7 +8,7 @@
 This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
  
 
-- **["GET A JOB" (GAJ) EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024: 
+- **["GET A JOB" EPIC](GET-A-JOB-EPIC)**. I started this epic in Sept 2024: 
   - [The goal](The-goal)
   - **[Demo deployments](Demo-deployments)** (on ZiptieAI.com/org/net)
   - [1 APIs / API docs](1-APIs-and-API-docs) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
