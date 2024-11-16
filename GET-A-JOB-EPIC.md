@@ -1,12 +1,13 @@
-24.1115  *[(notes)](63.X-Notes)*
+24.1116  
 
 <br>
 
-<!-- # EPIC 6 – "Get a job" -->
+<!-- 
+*[(notes)](63.X-Notes)*
 
+# EPIC 6 – "Get a job" -->
 
-
-Building AI drones (epics 1-8, Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
+Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
 - Chinese quality components (what my budget allowed).
 - Open source SW.
 - Companion (AI) computers (Jetson Nano, Raspberry PI). 
