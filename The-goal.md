@@ -11,7 +11,7 @@ The goal of this epic is to create and document demos of
 I have this goal because  
 - I need to add such demos to my resume (my previous API doc projects were not published for the general public). 
 - I had to master the target products on previous projects, leaving limited time to create the docs. Now I have time to explore API/doc tech. 
-- I need a good big-picture hands-on presentation of API/API-doc topics (which I could not find).
+- I need a good big-picture hands-on presentation of API/API-doc topics (which I could not find elsewhere).
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
 
 <br>
