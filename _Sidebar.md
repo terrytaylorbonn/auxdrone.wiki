@@ -19,8 +19,8 @@
 
 <!-- was 63 -->
 **[1 APIs / API docs](1-APIs-and-API-docs)**  
+  - [1.0 All Django](1.1b-Django) 
   - [1.1 API only](1.1-API-only) 
-    - [1.1b Django](1.1b-Django) 
   - [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc) 
   - [1.3 Doc only](1.3-Doc-only) 
   - [1.4 Deploy (non-AWS)](1.4-Deploy-(non‐AWS)) 
