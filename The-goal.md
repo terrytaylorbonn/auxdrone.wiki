@@ -64,7 +64,7 @@ Demo #120 code includes the following:
 ![image](https://github.com/user-attachments/assets/5487405a-86b3-4611-b21f-4c48aba19022)
 
 #### Docs
-[#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (1_#120_(OK)\_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx) (draft) 
+[1_#120_(OK)\_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (draft) 
 
 ![image](https://github.com/user-attachments/assets/475eaa4f-06b9-4959-8323-ac0b96123921)
 
