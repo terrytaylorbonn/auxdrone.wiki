@@ -9,9 +9,9 @@ The goal of this epic is to create and document demos of
 - AWS deployments (ec2, etc)
 
 I have this goal because  
-- I need to add such demos to my resume (my previous API doc projects were not published for the general public). 
-- I had to master the target products on previous projects, leaving limited time to create the docs. Now I have time to explore API/doc tech. 
-- I need a good big-picture hands-on presentation of API/API-doc topics (which I could not find elsewhere).
+- I need such demos on my resume (the API docs I worked on in previous contract jobs were limited access). 
+- I had to learn (often by trial and error) the details of API usage on previous contracts, leaving limited time to invest in the latest doc tools. 
+- I need a big-picture hands-on presentation of API/API-doc topics (which I could not find).
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). 
 *(this epic shares the wiki with my ZiptieAI autonomous drone project)*-->
 
