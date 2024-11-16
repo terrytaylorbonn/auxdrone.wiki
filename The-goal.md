@@ -2,14 +2,24 @@
 
 <br>
 
-- 1 The goal
 - 2 Why this epic?
+- 1 Deliverables
 - 3 Epic deliverables
 - 4 Example demo (#120)
 
 <br> 
 
-### 1 The goal
+### 2 Why this epic?
+
+- My previous API doc projects were not published for the general public.
+- I had to master the target products on previous projects, leaving limited time to create the docs. Now there is time to master some new API/doc tech. 
+- I needed a good big picture hands-on presentation of API/API-doc topics (which I could not find).
+<!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
+
+
+<br>
+
+### 1 Deliverables 
 
 The goal of this epic is to create 
 - APIs (FastAPI, etc)
@@ -38,16 +48,6 @@ I chose AWS because
 
 <br>
 
-
-### 2 Why this epic?
-
-- My previous API doc projects were not published for the general public.
-- I had to master the target products on previous projects, leaving limited time to create the docs. Now there is time to master some new API/doc tech. 
-- I needed a good big picture hands-on presentation of API/API-doc topics (which I could not find).
-<!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
-
-
-<br>
 
 ### 3 Epic deliverables
 
