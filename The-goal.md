@@ -53,7 +53,7 @@ I chose AWS because
 [Demo #120](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments#2-ziptieai-subdomains) (WIP) is currently the most complete demo. 
 
 #### Deployment
-![image](https://github.com/user-attachments/assets/2868daab-f610-4387-81df-3b5251f5156d)
+![image](https://github.com/user-attachments/assets/8c433104-a6a9-4c98-9cba-9c11e4074f33)
 
 #### Code (WIP) 
 Demo #120 code includes the following: 
