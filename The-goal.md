@@ -1,6 +1,6 @@
 24.1116
 
-The ZiptieAI "GET A JOB" epic is my API/API-docs project. 
+This is the ZiptieAI "GET A JOB" epic. 
 - 1 The goal
 - 2 Why this epic?
 - 3 Epic deliverables
@@ -10,14 +10,12 @@ The ZiptieAI "GET A JOB" epic is my API/API-docs project.
 
 ### 1 The goal
 
-The goal of this epic is too create 
+The goal of this epic is to create 
 - APIs (FastAPI, etc)
-- Websites (Django, etc)
 - API docs (Swagger, Sphinx, etc)
+- Websites (Django, etc)
 - AWS deployments
-- Detailed documentation (for now Word .docx files)
-
-I spent the past few months doing a lot of Youtube demos. I am working alone, so I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
+- Detailed documentation (currently Word .docx files stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
 
 ![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
 
