@@ -1,8 +1,8 @@
-24.1030 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1116 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This part focuses on the following:
 
-- [2.1 AWS hosted web with API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs)
+- [2.1 AWS API](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs)
 - [2.2 AWS other](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other)
 - [2.3 AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-AWS-CodeCatalyst)
 - [2.4 AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
