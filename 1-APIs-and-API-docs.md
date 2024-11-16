@@ -5,7 +5,7 @@
 
 API programming (FastAPI, Flask, etc) and API docs. 
 
-![image](https://github.com/user-attachments/assets/bcca123d-f4fb-4501-9fd6-91262b1e265c)
+![image](https://github.com/user-attachments/assets/87f049a0-aaef-4260-9e98-2a6486f167b4)
 
 <br>
 
