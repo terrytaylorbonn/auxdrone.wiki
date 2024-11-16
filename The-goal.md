@@ -57,7 +57,8 @@ I chose AWS because
 
 #### Code (WIP) 
 Demo #220 code includes the following: 
-- Git repo [120_ec2_django_legion](https://github.com/terrytaylorbonn/120_ec2_django_legion)
+- Git repo [AWS-Deployment](https://github.com/terrytaylorbonn/AWS-Deployment)
+
 - Swagger (auto-generated, added manually to code, or created manually (editing a swagger file))
 - Python (WSGI/Django)
 - CI/CD setup (future)
