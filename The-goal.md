@@ -1,6 +1,7 @@
 24.1116
 
-This is the ZiptieAI "GET A JOB" epic. 
+<br>
+
 - 1 The goal
 - 2 Why this epic?
 - 3 Epic deliverables
