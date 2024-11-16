@@ -12,14 +12,15 @@ I have this goal because
 - I need to add such demos to my resume (my previous API doc projects were not published for the general public). 
 - I had to master the target products on previous projects, leaving limited time to create the docs. Now I have time to explore API/doc tech. 
 - I need a good big-picture hands-on presentation of API/API-doc topics (which I could not find elsewhere).
-<!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
+<!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). 
+*(this epic shares the wiki with my ZiptieAI autonomous drone project)*-->
 
 <br>
 
 ### Deliverables
 
 The deliverables for this epic include
-- This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
+- This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) 
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
