@@ -1,10 +1,8 @@
 *24.1116 (0930, created 24.0908) [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
 
-API programming (FastAPI, Flask, etc) and API docs. 
-
+<!-- API programming (FastAPI, Flask, etc) and API docs. 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
-
-<br>
+--> 
 
 
 - [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django)
