@@ -50,13 +50,13 @@ I chose AWS because
 
 ###  Example demo
 
-[Demo #120](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments#2-ziptieai-subdomains) (WIP) is currently the most complete demo. 
+[Demo #220](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments#2-ziptieai-subdomains) (WIP) is currently the most complete demo. 
 
 #### Deployment
-![image](https://github.com/user-attachments/assets/8c433104-a6a9-4c98-9cba-9c11e4074f33)
+![image](https://github.com/user-attachments/assets/88333bbb-6c67-41f8-ab59-df8bd05ab2de)
 
 #### Code (WIP) 
-Demo #120 code includes the following: 
+Demo #220 code includes the following: 
 - Git repo [120_ec2_django_legion](https://github.com/terrytaylorbonn/120_ec2_django_legion)
 - Swagger (auto-generated, added manually to code, or created manually (editing a swagger file))
 - Python (WSGI/Django)
@@ -65,7 +65,7 @@ Demo #120 code includes the following:
 ![image](https://github.com/user-attachments/assets/5487405a-86b3-4611-b21f-4c48aba19022)
 
 #### Docs
-[1_#120_(OK)\_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (draft) 
+[1_#220_(OK)\_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) (draft) 
 
 ![image](https://github.com/user-attachments/assets/475eaa4f-06b9-4959-8323-ac0b96123921)
 
