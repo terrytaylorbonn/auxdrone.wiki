@@ -15,22 +15,21 @@ I have this goal because
 - I needed a good big picture hands-on presentation of API/API-doc topics (which I could not find).
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
 
+### 3 Deliverables
 
-<br> 
-
-- 2 Why this epic?
-- 1 Deliverables
-- 3 Epic deliverables
-- 4 Example demo (#120)
-
-<br>
+The deliverables for this epic include
+- This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
+- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs ![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
+- [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
+- [Git repos](https://github.com/terrytaylorbonn)  
 
 
 
 
-(currently Word .docx files stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
 
-![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
+
+
+
 
 Content organization: 
 
@@ -45,19 +44,6 @@ I chose AWS because
 ![image](https://github.com/user-attachments/assets/26e0fc49-d7cb-4000-84fe-c9af99a38a84)
 
 
-
-
-
-<br>
-
-
-### 3 Epic deliverables
-
-The deliverables for this epic include
-- This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
-- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed lab notes / docs
-- [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
-- [Git repos](https://github.com/terrytaylorbonn)  
 
 
 
