@@ -25,12 +25,7 @@ The deliverables for this epic include
 - [Git repos](https://github.com/terrytaylorbonn)  
 
 
-
-
-
-
-
-
+<!-- 
 
 Content organization: 
 
@@ -44,7 +39,7 @@ I chose AWS because
 
 ![image](https://github.com/user-attachments/assets/26e0fc49-d7cb-4000-84fe-c9af99a38a84)
 
-
+-->
 
 
 
