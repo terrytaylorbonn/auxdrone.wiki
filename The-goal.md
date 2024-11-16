@@ -19,13 +19,14 @@ The goal of this epic is to create
 
 ![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
 
-I gradually understood how I wanted to organize the content. 
+Content organization: 
 
 ![image](https://github.com/user-attachments/assets/93734dc8-d6d9-4047-926b-9dfaeb0e6784)
 
-I chose AWS as the main deployment platform because its a great platform and because
+I chose AWS because 
+- AWS is a great deployment platform
 - AWS CodeCatalyst is a great CI/CD tool
-- I want to get the AWS developer associate cerfication (a multiple choice test, not hands-on)
+- I am studying for the AWS developer associate certification (multiple choice test, no hands-on)
 
 
 ![image](https://github.com/user-attachments/assets/26e0fc49-d7cb-4000-84fe-c9af99a38a84)
