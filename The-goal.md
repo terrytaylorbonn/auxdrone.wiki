@@ -2,6 +2,12 @@
 
 <br>
 
+I created this epic because  
+- My previous API doc projects were not published for the general public.
+- I had to master the target products on previous projects, leaving limited time to create the docs. Now there is time to master some new API/doc tech. 
+- I needed a good big picture hands-on presentation of API/API-doc topics (which I could not find).
+<!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
+
 The goal of this epic is to create 
 - APIs (FastAPI, etc)
 - API docs (Swagger, Sphinx, etc)
@@ -9,11 +15,6 @@ The goal of this epic is to create
 - AWS deployments
 - Detailed documentation 
 
-I have this goal because 
-- My previous API doc projects were not published for the general public.
-- I had to master the target products on previous projects, leaving limited time to create the docs. Now there is time to master some new API/doc tech. 
-- I needed a good big picture hands-on presentation of API/API-doc topics (which I could not find).
-<!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
 
 ### 3 Deliverables
 
