@@ -1,7 +1,4 @@
-*24.1030 (0930, created 24.0908) [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
-
-
-
+*24.1116 (0930, created 24.0908) [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
 
 API programming (FastAPI, Flask, etc) and API docs. 
 
@@ -10,51 +7,27 @@ API programming (FastAPI, Flask, etc) and API docs.
 <br>
 
 
-### [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django)
+- [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django)
+- [1.1 API only](1.1-API-only) An app contains the code (Fast API, etc) for generating the API (which provides access to app functionality).
+- [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc) The Swagger file is generated from the
+  - API code (inside the app) 
+  - Comments inside the code (API description, etc)
+- [1.3 Doc only](1.3-Doc-only) The Swagger docs can be created 
+  - manually (diagram below)
+  - generated from an app like Sphinx 
+- [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)) 
+   - Swagger docs can be published by sending to a host server that publishes
+     - Without app server (for example: Gitbook)
+     - With app server (such as NPM) (for example: Railway)  
+   - Swagger docs can also be published witin the app deployed on an app server. 
 
-
-### [1.1 API only](1.1-API-only)
-
-
-
-An app contains the code (Fast API, etc) for generating the API (which provides access to app functionality).
-
+<!--
 ![image](https://github.com/user-attachments/assets/d06ebdb3-44c9-4947-af58-c124dbf64c1f)
-
-
-### [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc)
-
-The Swagger file is generated from the
-- API code (inside the app) 
-- Comments inside the code (API description, etc)
-
 ![image](https://github.com/user-attachments/assets/432c349f-d94a-4ff7-93da-7f8032df40fc)
-
-
-### [1.3 Doc only](1.3-Doc-only)
-
-
-The Swagger docs can be created 
-- manually (diagram below)
-- generated from an app like Sphinx 
-
-
 ![image](https://github.com/user-attachments/assets/89a5285d-5f8c-4f86-bd38-bac6f0464285)
-
-### [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS))
-
-*(everything AWS is discussed in part 62)*
-
-Swagger docs can be published by sending to a host server that publishes
-- Without app server (for example: Gitbook)
-- With app server (such as NPM) (for example: Railway) 
-
 ![image](https://github.com/user-attachments/assets/dc33996e-b350-4e52-b437-b3d099f5fb2e)
-
-Swagger docs can also be published witin the app deployed on an app server. 
-
 ![image](https://github.com/user-attachments/assets/6ffeafa8-00f9-4e99-ab54-4ad4623be549)
-
+-->
 
 
 
