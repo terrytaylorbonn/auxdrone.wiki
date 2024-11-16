@@ -10,7 +10,7 @@ API programming (FastAPI, Flask, etc) and API docs.
 <br>
 
 
-
+### [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django)
 
 
 ### [1.1 API only](1.1-API-only)
