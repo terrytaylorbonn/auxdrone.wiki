@@ -1,4 +1,4 @@
-24.1115
+24.1116
 
 The ZiptieAI "GET A JOB" epic is my API/API-docs project. 
 - 1 The goal
@@ -10,10 +10,12 @@ The ZiptieAI "GET A JOB" epic is my API/API-docs project.
 
 ### 1 The goal
 
-The goal of this epic is too create detailed docs for   
-- Creating/deploying APIs
-- Creating/publishing API docs
-- Learning AWS
+The goal of this epic is too create 
+- APIs (FastAPI, etc)
+- Websites (Django, etc)
+- API docs (Swagger, Sphinx, etc)
+- AWS deployments
+- Detailed documentation (for now Word .docx files)
 
 I spent the past few months doing a lot of Youtube demos. I am working alone, so I created technically detailed docs (the focus for now is useful content) and stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
 
