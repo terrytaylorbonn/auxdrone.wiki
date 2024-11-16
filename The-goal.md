@@ -2,31 +2,33 @@
 
 <br>
 
-- 2 Why this epic?
-- 1 Deliverables
-- 3 Epic deliverables
-- 4 Example demo (#120)
+The goal of this epic is to create 
+- APIs (FastAPI, etc)
+- API docs (Swagger, Sphinx, etc)
+- Websites (Django, etc)
+- AWS deployments
+- Detailed documentation 
 
-<br> 
-
-### 2 Why this epic?
-
+I have this goal because 
 - My previous API doc projects were not published for the general public.
 - I had to master the target products on previous projects, leaving limited time to create the docs. Now there is time to master some new API/doc tech. 
 - I needed a good big picture hands-on presentation of API/API-doc topics (which I could not find).
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
 
 
+<br> 
+
+- 2 Why this epic?
+- 1 Deliverables
+- 3 Epic deliverables
+- 4 Example demo (#120)
+
 <br>
 
-### 1 Deliverables 
 
-The goal of this epic is to create 
-- APIs (FastAPI, etc)
-- API docs (Swagger, Sphinx, etc)
-- Websites (Django, etc)
-- AWS deployments
-- Detailed documentation (currently Word .docx files stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
+
+
+(currently Word .docx files stored on my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)).
 
 ![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
 
