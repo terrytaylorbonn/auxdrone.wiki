@@ -1,10 +1,10 @@
 *24.1116 (0930, created 24.0908) [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
 
-<!-- API programming (FastAPI, Flask, etc) and API docs. 
+<!-- . 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
 --> 
 
-
+API programming (FastAPI, Flask, etc) and API docs:
 - [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django)
 - [1.1 API only](1.1-API-only) An app contains the code (Fast API, etc) for generating the API (which provides access to app functionality).
 - [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc) The Swagger file is generated from the
