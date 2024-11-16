@@ -2,12 +2,11 @@
 
 <br>
 
-The goal of this epic is to create demos of 
+The goal of this epic is to create and document demos of 
 - APIs (FastAPI, etc)
 - API docs (Swagger, Sphinx, etc)
 - Websites (Django, etc)
 - AWS deployments
-- Detailed documentation 
 
 I have this goal because  
 - My previous API doc projects were not published for the general public.
@@ -16,7 +15,7 @@ I have this goal because
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). -->
 
 
-### 3 Deliverables
+#### Deliverables
 
 The deliverables for this epic include
 - This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) *(this epic shares the wiki with my ZiptieAI autonomous drone project)*
@@ -45,14 +44,14 @@ I chose AWS because
 
 <br>
 
-### 4 Example demo
+####  Example demo
 
 Demo #120 is the most complete demo I have right now (#234 is the second most complete). 
 
-#### Deployment
+##### Deployment
 ![image](https://github.com/user-attachments/assets/2868daab-f610-4387-81df-3b5251f5156d)
 
-#### Code
+##### Code
 Demo #120 code includes the following: 
 - Git repo [120_ec2_django_legion](https://github.com/terrytaylorbonn/120_ec2_django_legion)
 - Swagger (auto-generated, added manually to code, or created manually (editing a swagger file))
@@ -61,7 +60,7 @@ Demo #120 code includes the following:
 
 ![image](https://github.com/user-attachments/assets/5487405a-86b3-4611-b21f-4c48aba19022)
 
-#### Docs
+##### Docs
 [1_#120_(OK)_django_deploy_to_ec2_ziptieai.net_ssl_LEGION_.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) is a draft doc  with the important details well organized. 
 
 ![image](https://github.com/user-attachments/assets/475eaa4f-06b9-4959-8323-ac0b96123921)
