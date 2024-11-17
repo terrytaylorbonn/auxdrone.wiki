@@ -27,7 +27,7 @@ This epic is a WIP (started in Sept 2024):
   - Future deployments will focus on "filling out" with more advanced (1) APIs and (2) swagger docs. 
 - [1 APIs / API docs](1-APIs-and-API-docs)
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
-  - Deployments on simple sites (PythonAnywhere, Railway, etc) without a custom subdomain. 
+  - Deployments on non-AWS sites (PythonAnywhere, Railway, etc) without a custom subdomain. 
 - [2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS). AWS is the main public platform of interest (the platform I know best).
 - [3 Code](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code) (GIt/Swagger/Python/Javascript/CICD) 
 
