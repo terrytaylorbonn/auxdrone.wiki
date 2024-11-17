@@ -23,18 +23,13 @@ Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki
 This epic is a WIP (started in Sept 2024): 
 - [The goal](https://github.com/terrytaylorbonn/auxdrone/wiki/The-goal)
 - [Demo deployments](Demo-deployments) 
+  - Currently focusing on basic deployments with ziptieai.xxx subdomains  + SSL.
+  - Future deployments will focus on "filling out" with more advanced (1) APIs and (2) swagger docs. 
 - [1 APIs / API docs](1-APIs-and-API-docs)
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
-  - Very simple demos (the objective is showing the mechanics of getting things running on localhost or a subdomain of a website tool).
-- [2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS)
-  - AWS is the main public platform of interest (for one thing because I want to learn AWS).
-  - The focus is on very simple demos of just getting the basics running.
-  - Published on a ziptieai.xxx URL.
-- [3 Code](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code) (GIt/Swagger/Python/Javascript/CICD)
-  - Focus on the code (especially Swagger) for a realistic looking doc site. 
-
-
-
+  - Deployments on simple sites (PythonAnywhere, Railway, etc) without a custom subdomain. 
+- [2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS). AWS is the main public platform of interest (the platform I know best).
+- [3 Code](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code) (GIt/Swagger/Python/Javascript/CICD) 
 
 <!--
 This "get a job" epic focuses on:
