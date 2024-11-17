@@ -8,14 +8,18 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 ## Drone sites 
 - [ziptieai.com](https://ziptieai.com/) (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
 - [docs.ziptieai.com](https://docs.ziptieai.com/)  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
-- [ziptieai.org](https://www.ziptieai.org/) (Squarespace) *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
-- (WIP) [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
 
 ## 2.1 AWS deployments
 
 - **[django.ziptieai.net](http://django.ziptieai.net)** *([#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (Django on EC2 with ziptieai.net domain and SSL; used SSL config directions from ([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))) 24.1114*
 - **[free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
 - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
+
+- [ziptieai.org](https://www.ziptieai.org/) (Squarespace) [227a] *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+- (WIP) [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
+
+
+
 - (STOPPED) ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
 
