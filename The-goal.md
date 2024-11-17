@@ -10,7 +10,7 @@ The goal of this epic is to create and document demos of
 
 I have this goal because  
 - I need such demos on my resume (the API docs I worked on in previous contract jobs were limited access). 
-- I had to learn (often by trial and error) the details of API usage on previous contracts, leaving limited time to invest in the latest doc tools. 
+- I had to learn myself the details of API usage on previous contracts, leaving limited time to invest in the latest doc tools. 
 - I need a big-picture hands-on presentation of API/API-doc topics (which I could not find).
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). 
 *(this epic shares the wiki with my ZiptieAI autonomous drone project)*-->
