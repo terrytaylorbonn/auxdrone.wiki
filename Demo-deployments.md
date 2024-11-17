@@ -12,24 +12,47 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 ## 2.1 AWS deployments
 
 #### 5.1 EC2 nodejs
-- (RUNNING) **[free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
+- (ON) **[free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
 - (NEED SUBDOMAIN) [#233](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 2_#233_(OK)_nodejs_express_api_ec2_SANCHEZ_v02_24.1116.docx How to deploy a Node Express API to AWS EC2 instance
 - (NEED SUBDOMAIN) [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 2_#225_(OK)_(62.1)_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx
 
 #### 5.2 EC2 django
 
-- **[django.ziptieai.net](http://django.ziptieai.net)** *([#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (Django on EC2 with ziptieai.net domain and SSL; used SSL config directions from ([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))) 24.1114*
+- (ON) **[django.ziptieai.net](http://django.ziptieai.net)** *([#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (Django on EC2 with ziptieai.net domain and SSL; used SSL config directions from ([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))) 24.1114*
 
+#### 5.3 EC2 Fastapi
+- (ONLY EC2) [#224](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 2_#224_(OK)_(62.1)_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx (22.05) How to Deploy FastAPI on AWS EC2:
 
-- [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
+#### 5.4 EC2 Flask
+- (ONLY EC) [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2
 
-- [ziptieai.org](https://www.ziptieai.org/) (Squarespace) [227a] *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+#### 1 Lightsail
+- (ON) 2_#227b_(OK_BUT)_(62.1)_aws_ls_node_swag_52.20.79.81_GPT_v06_24.1029.docx Host and Deploy a Node / Express app on AWS Lightsail (VPS) with a Custom Domain and SSL [Jose Valerio](https://www.youtube.com/@joswayski) https://www.youtube.com/watch?v=rtshCulV2hk
+  - [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
+- (ON) 2_#227a_(OK)_(62.1)_aws_ls_wp_54.159.36.172_GPT_v06_24.1029.docx Wordpress
+image ziptieai_thumbnail2
+GPT "deploy swagger to lightsail" https://chatgpt.com/c/67130f8a-64ac-800c-a93b-9df5e1e6c46e
+Thanks to stackoverflow discovered how to add A record for root without www in Lightsail (use @).
+  - [ziptieai.org](https://www.ziptieai.org/) (Squarespace) [227a] *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))*
+
+#### 2 S3 
+- #213??
+
+#### xxx
 - (WIP) [ziptieai.net](http://www.ziptieai.net/) (AWS Route53)
-
-
-
 - (STOPPED) ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
+
+#### Other
+- 3 Amplify
+- 4 EBS
+- 6 ECS
+- 7 Fargate
+- 8 AppRunner
+- 9 SAM (?)
+- 10 Lambda
+
+
 
 ## 1.4 Not AWS deployments
 - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
