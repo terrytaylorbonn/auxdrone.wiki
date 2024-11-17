@@ -23,7 +23,7 @@ Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki
 This epic is a WIP (started in Sept 2024): 
 - [The goal](https://github.com/terrytaylorbonn/auxdrone/wiki/The-goal)
 - [Demo deployments](Demo-deployments) 
-  - Currently focusing on basic deployments with ziptieai.xxx subdomains  + SSL.
+  - Main focus is on basic AWS deployments with ziptieai.xxx subdomains  + SSL.
   - Future deployments will focus on "filling out" with more advanced (1) APIs and (2) swagger docs. 
 - [1 APIs / API docs](1-APIs-and-API-docs)
   - Create the basic APIs/docs using tools like NodeJS, FastApi, etc on localhost. 
