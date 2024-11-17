@@ -8,6 +8,8 @@ This part focuses on the following:
 - [2.4 AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
 - [(2.5 AWS todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AWS-todo)
 
+<br><br>
+
 ![image](https://github.com/user-attachments/assets/887df126-88fb-42d7-bec4-09869eccb257)
 
 
