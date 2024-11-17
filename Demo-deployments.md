@@ -1,26 +1,9 @@
-24.1116 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1117 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 
 This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I will gradually "fill out" these "skeleton" deployments** (my focus for now is the mechanics of building these sites). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
-**FOR #1-4 ADD A SINGLE "DEPLOYMENT_HISTORY.DOCX"**
-
-
-<!--
-
-## Demo deployments overview
-
-- #1 Non-API sites (legacy ZiptieAI drone sites or sites not related to APIs)
-- #2 Non-AWS sites (on platform (Railway, etc) or ZiptieAI subdomain) 
-- #3 AWS sites (on platform (AWS) or ZiptieAI subdomain)
-
-*Note: The wiki page organization shown below was chosen because a major focus for me is AWS (including certification). I wanted to keep all things AWS in a single group.*
-
-![image](https://github.com/user-attachments/assets/a79433cf-b4cc-474b-acb4-f6cf3bcbf02a)
-
--->
-
-
+**[__deployment_history_.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**
 
 ## #1 Drone sites 
 - [ziptieai.com](https://ziptieai.com/) (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
@@ -63,6 +46,19 @@ This (outdated) image shows
 
 
 
+<!--
+
+## Demo deployments overview
+
+- #1 Non-API sites (legacy ZiptieAI drone sites or sites not related to APIs)
+- #2 Non-AWS sites (on platform (Railway, etc) or ZiptieAI subdomain) 
+- #3 AWS sites (on platform (AWS) or ZiptieAI subdomain)
+
+*Note: The wiki page organization shown below was chosen because a major focus for me is AWS (including certification). I wanted to keep all things AWS in a single group.*
+
+![image](https://github.com/user-attachments/assets/a79433cf-b4cc-474b-acb4-f6cf3bcbf02a)
+
+-->
 
 <!--
  This is a WIP, but right now the following URLs are available (the examples are absolute basic.. I have not started part (3) yet).
