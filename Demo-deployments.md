@@ -66,6 +66,9 @@ TODO
 
 ---
 
+### Notes
+
+Deployments need
 - GIT
 - EIP/INBOUND
 - SUBDOMAIN
