@@ -50,7 +50,7 @@ Thanks to stackoverflow discovered how to add A record for root without www in L
 - #213??
 
 4 EBS 
-- (STOPPED) ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
+- (OFF) ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 
 TODO 
 - 3 Amplify, 6 ECS, 7 Fargate, 8 AppRunner, 9 SAM, 10 Lambda
