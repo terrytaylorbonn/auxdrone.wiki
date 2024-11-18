@@ -21,8 +21,8 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
   - Drone simulation 
   - FPV and Pixhawk drone builds
   - Drone AI / autonomous flight (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
-  - [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft)
-<br> 
+  - [ziptieai.com](https://ziptieai.com/) (AI drones main site; Jekyll, outdated; github ttbiz2), [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs; ReadTheDocs (Sphinx); github ttbonn), [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) 
+
 
 New stuff:
 <!-- - *(WIP) 24.1104 1_#108_()_django_react_TIM_v01_24.1105.docx Django & React Web App Tutorial - Authentication, Databases, Deployment & More... [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=c-QsfbznSXI* -->
