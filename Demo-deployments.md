@@ -28,7 +28,8 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 
 #### 1 Lightsail
 - (ON) [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/) *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))* <!-- 2_#227b_(OK_BUT)_(62.1)_aws_ls_node_swag_52.20.79.81_GPT_v06_24.1029.docx Host and Deploy a Node / Express app on AWS Lightsail (VPS) with a Custom Domain and SSL [Jose Valerio](https://www.youtube.com/@joswayski) https://www.youtube.com/watch?v=rtshCulV2hk -->
-- (ON) [ziptieai.org](https://www.ziptieai.org/) (Squarespace) [227a](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!--  *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))* 2_#227a_(OK)_(62.1)_aws_ls_wp_54.159.36.172_GPT_v06_24.1029.docx Wordpress
+- (ON) [ziptieai.org](https://www.ziptieai.org/) [227a](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!--  (Squarespace) 
+ *(Wordpress on AWS Lightsail (switch to swagger-friendly Django))* 2_#227a_(OK)_(62.1)_aws_ls_wp_54.159.36.172_GPT_v06_24.1029.docx Wordpress
 image ziptieai_thumbnail2 GPT "deploy swagger to lightsail" https://chatgpt.com/c/67130f8a-64ac-800c-a93b-9df5e1e6c46e
 Thanks to stackoverflow discovered how to add A record for root without www in Lightsail (use @). -->
 
