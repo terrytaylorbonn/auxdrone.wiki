@@ -22,7 +22,7 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 
 <br>
 
-**NOTE: "(ON)" means the site has been running. But I may be turned it OFF to save AWS costs. Contact terrytaylorbonn@gmail.com to spin up any or all of them.** 
+**NOTE: "(ON)" means the site was running OK. But it may be turned it OFF to save AWS costs. Contact terrytaylorbonn@gmail.com to spin up any (or all) of them.** 
 
 <br>
 
