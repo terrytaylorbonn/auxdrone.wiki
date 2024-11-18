@@ -8,7 +8,7 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 <br> 
 
 ## Drone sites 
-- **(ON) [ziptieai.com](https://ziptieai.com/)** (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
+- **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
 <br> 
