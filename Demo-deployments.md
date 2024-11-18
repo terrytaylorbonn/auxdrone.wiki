@@ -34,14 +34,14 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 - (NEED SUBDOMAIN) [#233](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#233_(OK)_nodejs_express_api_ec2_SANCHEZ_v02_24.1116.docx How to deploy a Node Express API to AWS EC2 instance -->
 - (NEED SUBDOMAIN) [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#225_(OK)_(62.1)_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx -->
 
-5.2 EC2 django (PY)
+5.2 EC2 django (Py)
 
 - **(ON) [django.ziptieai.net](http://django.ziptieai.net)** *([#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (Django on EC2 with ziptieai.net domain and SSL; used SSL config directions from ([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))) 24.1114*
 
-5.3 EC2 Fastapi (PY)
+5.3 EC2 Fastapi (Py)
 - (ONLY EC2) [#224](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#224_(OK)_(62.1)_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx (22.05) How to Deploy FastAPI on AWS EC2: -->
 
-5.4 EC2 Flask (PY)
+5.4 EC2 Flask (Py)
 - **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/)** *[#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (added 24.1117: EIP, subdomain, SSL)*  <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
 1 Lightsail
