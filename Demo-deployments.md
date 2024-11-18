@@ -13,8 +13,8 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 
 #### 5.1 EC2 nodejs
 - (ON) **[free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
-- (NEED SUBDOMAIN) [#233](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 2_#233_(OK)_nodejs_express_api_ec2_SANCHEZ_v02_24.1116.docx How to deploy a Node Express API to AWS EC2 instance
-- (NEED SUBDOMAIN) [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 2_#225_(OK)_(62.1)_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx
+- (NEED SUBDOMAIN) [#233](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#233_(OK)_nodejs_express_api_ec2_SANCHEZ_v02_24.1116.docx How to deploy a Node Express API to AWS EC2 instance -->
+- (NEED SUBDOMAIN) [#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#225_(OK)_(62.1)_aws_ec2_swagger_nodejs_GPT_v01_24.1019.docx -->
 
 #### 5.2 EC2 django
 
