@@ -1,7 +1,7 @@
 24.1118 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 
-This page lists the web/API/doc test deployments. "**(ON)**" means the site is up *(it may be turned OFF to save AWS costs, but I can spin it up on request)*. Some are WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
+This page lists the web/API/doc test deployments. Some are WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
 <br> 
 
@@ -19,6 +19,8 @@ This page lists the web/API/doc test deployments. "**(ON)**" means the site is u
 
 
 ## 2.1 AWS deployments
+
+**NOTE: "(ON)" means the site has been running. But I may be turned it OFF to save AWS costs. If it doesnt work, ask terrytaylorbonn@gmail.com to spin it up.** 
 
 - **(ON / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53)
 <!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
