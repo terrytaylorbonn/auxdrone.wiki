@@ -6,7 +6,7 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 <br> 
 
 ## Deployment history 
-**[\_\_deployment_history_.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. Keeping all of the site deployments on AWS would probably cost too much. In this I will record the details of all sites and take a few screenshots. If someone (a potential employer) wants to view all of the sites, I can spin them up quickly. 
+**[\_\_deployment_history_.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. Keeping all of the site deployments on AWS would probably cost too much. In this doc I will (WIP) record the details of all sites and take a few screenshots. 
 
 <br> 
 
