@@ -20,7 +20,11 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 
 ## 2.1 AWS deployments
 
+<br>
+
 **NOTE: "(ON)" means the site has been running. But I may be turned it OFF to save AWS costs. If it doesnt work, ask terrytaylorbonn@gmail.com to spin it up.** 
+
+<br>
 
 - **(ON / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53)
 <!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
