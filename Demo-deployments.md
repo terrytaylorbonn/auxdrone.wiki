@@ -66,7 +66,14 @@ TODO
 
 ---
 
-
+- GIT
+- EIP/INBOUND
+- SUBDOMAIN
+- SSL
+- SWAG
+- ENDPOINTS
+- DB
+- CICD
 
 This (outdated) image shows 
 - URLs organized by domain/subdomains
