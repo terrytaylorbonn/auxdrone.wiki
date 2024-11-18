@@ -11,7 +11,7 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 <br> 
 
 ## Drone sites 
-(ZiptieAI was originally created for AI drones that were held together with zipties)
+(ZiptieAI was originally created for presenting my docs on how to build AI drones with components held together with zipties)
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
