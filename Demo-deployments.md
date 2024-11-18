@@ -1,7 +1,7 @@
 24.1117 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 
-This page lists the web/API/doc test deployments. "**(ON)**" means the site is up. **This is a WIP** (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
+This page lists the web/API/doc test deployments. "**(ON)**" means the site is up. This is a WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
 <br> 
 
