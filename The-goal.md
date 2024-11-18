@@ -4,7 +4,7 @@
 
 The goal of this epic is to create and document demos of 
 - APIs (FastAPI, etc)
-- API docs (Swagger, Sphinx, etc)
+- **API docs (Swagger, Sphinx, etc)**
 - Websites (Django, etc)
 - AWS deployments (ec2, etc)
 
