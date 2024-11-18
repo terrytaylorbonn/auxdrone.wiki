@@ -3,7 +3,8 @@
 
 This page lists the web/API/doc test deployments. **This is a WIP** (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
-**[\_\_deployment_history_.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**
+## Deployment history 
+**[\_\_deployment_history_.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)** is ...
 
 <br> 
 
