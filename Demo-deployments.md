@@ -47,7 +47,7 @@ Thanks to stackoverflow discovered how to add A record for root without www in L
 xxx
 - **(ON / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53)
 - (STOPPED) ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
-- (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )*
+<!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
 
 TODO 
 - 3 Amplify, 4 EBS, 6 ECS, 7 Fargate, 8 AppRunner, 9 SAM, 10 Lambda
