@@ -17,11 +17,12 @@ This page lists the web/API/doc test deployments. "**(ON)**" means the site is u
 
 <br> 
 
+
+## 2.1 AWS deployments
+
 ???
 - **(ON / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53)
 <!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
-
-## 2.1 AWS deployments
 
 5.1 EC2 nodejs
 - **(ON) [free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
