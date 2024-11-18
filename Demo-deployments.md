@@ -5,9 +5,13 @@ This page lists the web/API/doc test deployments for the "GET A JOB" epic. **I w
 
 **[\_\_deployment_history_.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**
 
+<br> 
+
 ## Drone sites 
 - **(ON) [ziptieai.com](https://ziptieai.com/)** (Squarespace) *(AI drones main site; Jekyll, outdated; github ttbiz2)*
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
+
+<br> 
 
 ## 2.1 AWS deployments
 
@@ -43,7 +47,7 @@ xxx
 
 TODO (3 Amplify, 4 EBS, 6 ECS, 7 Fargate, 8 AppRunner, 9 SAM (?), 10 Lambda)
 
-
+<br> 
 
 ## 1.4 Not AWS deployments
 - [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
