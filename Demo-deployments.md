@@ -1,4 +1,4 @@
-24.1117 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1118 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 
 This page lists the web/API/doc test deployments. "**(ON)**" means the site is up *(it may be turned OFF to save AWS costs, but I can spin it up on request)*. Some are WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
@@ -36,7 +36,7 @@ This page lists the web/API/doc test deployments. "**(ON)**" means the site is u
 - (ONLY EC2) [#224](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#224_(OK)_(62.1)_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx (22.05) How to Deploy FastAPI on AWS EC2: -->
 
 5.4 EC2 Flask
-- (ONLY EC) [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
+- **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/)** *[#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (added 24.1117: EIP, subdomain, SSL)*  <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
 1 Lightsail
 - **(ON) [swagger.ziptieAI.net/api-docs](https://swagger.ziptieai.net/api-docs/)** *([#227b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))* <!-- 2_#227b_(OK_BUT)_(62.1)_aws_ls_node_swag_52.20.79.81_GPT_v06_24.1029.docx Host and Deploy a Node / Express app on AWS Lightsail (VPS) with a Custom Domain and SSL [Jose Valerio](https://www.youtube.com/@joswayski) https://www.youtube.com/watch?v=rtshCulV2hk -->
