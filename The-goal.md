@@ -1,4 +1,4 @@
-24.1116 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1119 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 <br>
 
@@ -8,10 +8,10 @@ The goal of this epic is to create and document demos of
 - Websites (Django, etc)
 - AWS deployments (ec2, etc)
 
-I have this goal because  
-- I need such demos on my resume (the API docs I worked on in previous contract jobs were limited access). 
-- I had to learn myself the details of API usage on previous contracts, leaving limited time to invest in the latest doc tools. 
-- I need a big-picture hands-on presentation of API/API-doc topics (which I could not find).
+I have this goal because I need   
+- Such demos on my resume (the API docs I worked on in previous contract jobs were limited access). 
+- To learn the latest API / API-doc tools (that I have not used before). 
+- A big-picture hands-on presentation of API/API-doc topics (which I could not find anywhere).
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). 
 *(this epic shares the wiki with my ZiptieAI autonomous drone project)*-->
 
