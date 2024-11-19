@@ -42,7 +42,10 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 - (ONLY EC2) [#224](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#224_(OK)_(62.1)_aws_fastapi_ec2_PIXEGAMI_v01_24.1018.docx (22.05) How to Deploy FastAPI on AWS EC2: -->
 
 5.4 EC2 Flask (Py)
-- **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (swagger [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs))** *[#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (GIT [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)) (EIP, subdomain, SSL, swagger, GIT) 24.1118*  
+- **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1118** 
+  - (swagger [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs)) 
+  - [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+  - (GIT [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask))   
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
