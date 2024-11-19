@@ -1,4 +1,4 @@
-24.1118 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1119 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 
 This page lists the web/API/doc test deployments. Some are WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
@@ -6,7 +6,7 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 <br> 
 
 ## Deployment history 
-**[\_\_deployment_history_.docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. Keeping all of the site deployments on AWS would probably cost too much. In this doc I will (WIP) record the details of all sites and take a few screenshots. 
+**[\_\_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. Keeping all of the site deployments on AWS would probably cost too much. In this doc I will record the details of all sites and take a few screenshots. 
 
 <br> 
 
