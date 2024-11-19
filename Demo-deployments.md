@@ -46,8 +46,8 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
   - (OFF) swagger external [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs) 
   - (ON) swagger in-code [/docs](https://221-ec2-flask.ziptieai.net/docs) 
   - (ON) redoc in-code [/redoc](https://221-ec2-flask.ziptieai.net/redoc) 
-  - [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-  - (GIT [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask))   
+  - docx [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+  - git [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)   
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
