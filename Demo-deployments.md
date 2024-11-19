@@ -26,9 +26,6 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 
 <br>
 
-- **(ON / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53)
-<!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
-
 5.1 EC2 nodejs (JS)
 - **(OFF) [free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
 - (NEED SUBDOMAIN) [#233](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <!-- 2_#233_(OK)_nodejs_express_api_ec2_SANCHEZ_v02_24.1116.docx How to deploy a Node Express API to AWS EC2 instance -->
@@ -65,6 +62,8 @@ Thanks to stackoverflow discovered how to add A record for root without www in L
 - (OFF) ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 
 TODO 
+- **(ON / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53)
+<!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
 - 3 Amplify, 6 ECS, 7 Fargate, 8 AppRunner, 9 SAM, 10 Lambda
 
 <br> 
