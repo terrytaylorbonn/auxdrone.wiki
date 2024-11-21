@@ -28,11 +28,7 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 <br> 
 
 
-## 2.1 AWS deployments
-
-<br>
-
-**NOTE: (ON) = site is running. Most are turned (OFF) to minimize AWS costs. Contact terrytaylorbonn@gmail.com to spin up any (or all) sites.** 
+## 2.1a AWS deployments (ON) = site is running
 
 <br>
 
@@ -45,6 +41,11 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
   - git [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)   
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
+
+
+## 2.1b AWS deployments (OFF)
+
+Most are turned (OFF) to minimize AWS costs. Contact terrytaylorbonn@gmail.com to spin up any (or all) sites. 
 
 
 5.1 EC2 nodejs (JS)
