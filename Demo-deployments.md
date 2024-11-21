@@ -85,6 +85,17 @@ TODO
 
 ### Notes
 
+FUTURE FOCUS
+- DB
+- EPs (more sophisticated)
+- SWAG (using all aspects)
+  - EPs
+  - code-embedded, external (manual)
+- SPHINX (API doc with no code)
+- CI/CD 
+- AWS cert
+
+
 Deployments need
 - GIT
 - EIP/INBOUND
