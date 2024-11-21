@@ -19,7 +19,7 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 
 <br> 
 
-## 1.4 Not AWS deployments
+## 1.4 Non-AWS deployments
 - (OK) [terrytaylorbonn.pythonanywhere.com](https://terrytaylorbonn.pythonanywhere.com/) [(#131 OK-TODO)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
 - (OK) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
 - (OK) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
