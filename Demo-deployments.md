@@ -13,13 +13,14 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 <br> 
 
 ## Drone sites (out-dated)
-(ZiptieAI was originally created for presenting my docs on how to build AI drones with components held together with zipties)
+These sites are stored on Github, so cost (almost) nothing to keep ON. *Note: ZiptieAI was originally created for presenting my docs on how to build AI drones with components held together with zipties.
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
 <br> 
 
 ## 1.4 Non-AWS deployments
+These sites cost nothing to keep ON.
 - (OK) [terrytaylorbonn.pythonanywhere.com](https://terrytaylorbonn.pythonanywhere.com/) [(#131 OK-TODO)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
 - (OK) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
 - (OK) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
@@ -28,7 +29,7 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 <br> 
 
 
-## 2.1a AWS deployments (ON) = site is running
+## 2.1a AWS deployments ON
 
 <br>
 
@@ -44,9 +45,9 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 
 <br> 
 
-## 2.1b AWS deployments (OFF)
+## 2.1b AWS deployments OFF
 
-Most are turned (OFF) to minimize AWS costs. Contact terrytaylorbonn@gmail.com to spin up any (or all) sites. 
+Most are turned OFF to minimize AWS costs. Contact terrytaylorbonn@gmail.com to spin up any (or all) sites. 
 
 
 5.1 EC2 nodejs (JS)
