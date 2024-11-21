@@ -19,6 +19,14 @@ This page lists the web/API/doc test deployments. Some are WIP (my focus for now
 
 <br> 
 
+## 1.4 Not AWS deployments
+- (OK) [terrytaylorbonn.pythonanywhere.com](https://terrytaylorbonn.pythonanywhere.com/) [(#131 OK-TODO)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
+- (OK) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
+- (OK) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
+- (OK) [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
+
+<br> 
+
 
 ## 2.1 AWS deployments
 
@@ -67,13 +75,6 @@ TODO
 - **(OFF / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53) <!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
 - 3 Amplify, 6 ECS, 7 Fargate, 8 AppRunner, 9 SAM, 10 Lambda
 
-<br> 
-
-## 1.4 Not AWS deployments
-- (OK) [terrytaylorbonn.pythonanywhere.com](https://terrytaylorbonn.pythonanywhere.com/) [(#131 OK-TODO)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
-- (OK) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
-- (OK) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
-- (OK) [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 
 
