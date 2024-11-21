@@ -86,13 +86,13 @@ TODO
 ### Notes
 
 FUTURE FOCUS
-- DB
 - EPs (more sophisticated)
-- SWAG (using all aspects)
-  - EPs
-  - code-embedded, external (manual)
-- SPHINX (API doc with no code)
+- API-doc (using all aspects)
+  - Swag EPs
+  - Swag code-embedded, external (manual)
+  - SPHINX (API doc with no code)
 - CI/CD 
+- DB
 - AWS cert
 
 
