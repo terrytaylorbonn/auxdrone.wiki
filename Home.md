@@ -1,5 +1,4 @@
-24.1118
-
+24.1120
 ![image](https://github.com/user-attachments/assets/a1b0eadd-0cef-4531-b63f-a7b848918d98)
 
 
@@ -12,7 +11,6 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
   - [The goal](The-goal)
   - **[Demo deployments](Demo-deployments)** (on ZiptieAI.com/org/net)
   - [1 APIs / API docs](1-APIs-and-API-docs) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
-    - [1.1b Django](1.1b-Django) 
   - [2 AWS](2-AWS) ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
   - [3 Code](3-Code) ([Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)) (Git/Swagger/JavaScript/Python/CICD)
 
