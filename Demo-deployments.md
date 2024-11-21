@@ -2,7 +2,7 @@
 
 <!-- **Search for "#221" on this page to find my latest example that represents how I eventually want to format each entry on this page.** -->
 
-This page lists the web/API/doc test deployments. Some are WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
+This page lists the web/API/doc test deployments. Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. Most are WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). 
 
 
 <br> 
