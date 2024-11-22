@@ -1,4 +1,4 @@
-24.1121 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1122 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 <!-- **Search for "#221" on this page to find my latest example that represents how I eventually want to format each entry on this page.** -->
 
@@ -21,7 +21,7 @@ These sites are stored on Github, so cost (almost) nothing to keep ON. *Note: Zi
 
 ## 1.4 Non-AWS deployments
 These sites cost nothing to keep ON.
-- (OK) [terrytaylorbonn.pythonanywhere.com](https://terrytaylorbonn.pythonanywhere.com/) [(#131 OK-TODO)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
+- (OFF; redoing 24.1122) [terrytaylorbonn.pythonanywhere.com](https://terrytaylorbonn.pythonanywhere.com/) [(#131 OK-TODO)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 
 - (OK) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
 - (OK) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
 - (OK) [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
