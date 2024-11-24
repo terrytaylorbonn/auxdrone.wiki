@@ -19,7 +19,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
-<br> 
+--------
 
 ## Current deployments 
 
@@ -42,7 +42,7 @@ These sites cost nothing to run.
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
-<br> 
+---------
 
 ## Previous deployments (AWS) 
 These have been turned OFF or DELETED to minimize AWS costs. 
