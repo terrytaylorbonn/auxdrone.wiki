@@ -3,13 +3,13 @@
 <br>
 
 
-The deliverables for this epic include
+The "deliverables" for the API sandbox
 - This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) 
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed notes / docs
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
 
-The workings areas are:
+The following contain my working docs and notes
 - [1 APIs / API docs](1-APIs-and-API-docs) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
 - [2 AWS](2-AWS) ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - [3 Code](3-Code) ([Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)) (Git/Swagger/JavaScript/Python/CICD)
