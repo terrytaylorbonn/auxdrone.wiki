@@ -17,7 +17,7 @@ Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki
 -->
 
 
-This is the latest part of the Auxdrone wiki (WIP started in Sept 2024): 
+This is the latest part of this wiki (WIP started in Sept 2024): 
 - [The goal](https://github.com/terrytaylorbonn/auxdrone/wiki/The-goal)
 - [Demo deployments](Demo-deployments) 
   - Main focus is on basic AWS deployments with ziptieai.xxx subdomains  + SSL.
