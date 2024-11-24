@@ -12,8 +12,11 @@
 
 
 **[API sandbox](API-sandbox)**
-- [The goal](The-goal)
-- **[Demo deployments](Demo-deployments)**  
+
+**[Demo deployments](Demo-deployments)**  
+
+<!-- - [The goal](The-goal) -->
+
 
 <!-- was 63 -->
 **[1 APIs / API docs](1-APIs-and-API-docs)**  
