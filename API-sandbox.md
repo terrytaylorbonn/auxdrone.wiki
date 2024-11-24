@@ -12,13 +12,7 @@ Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki
 - Open source SW.
 - Companion (AI) computers (Jetson Nano, Raspberry PI). 
 - **Finding a drone job.**  
--->
-
-
-
 <br>
-
-
 ## Current "Get a job" epic
 -->
 
