@@ -5,7 +5,7 @@
 <!-- 
 *[(notes)](63.X-Notes)*
 
-# EPIC 6 – "Get a job" -->
+# EPIC 6 – "Get a job" 
 
 Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), Sept 2023 to Sept 2024) was a rewarding experience. But there were challenges: 
 - Chinese quality components (what my budget allowed).
