@@ -1,14 +1,16 @@
-24.1123 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1124 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 <!-- **Search for "#221" on this page to find my latest example that represents how I eventually want to format each entry on this page.** -->
 
 This page lists the web/API/doc test deployments. Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. Most are WIP (my focus for now is building the bare bones deployments, then add (1) Swagger and (2) API endpoints). 
 
 
+<!--
 <br> 
 
 ## Deployment history 
 **[\_\_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. I will probably turn off most AWS deployments to lower costs (but spin them up on request). In this doc I will record the details of all sites and take a few screenshots. 
+-->
 
 <br> 
 
