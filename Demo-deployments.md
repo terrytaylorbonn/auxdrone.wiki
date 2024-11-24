@@ -44,10 +44,8 @@ These sites cost nothing to run.
 
 <br> 
 
-## 2.1b AWS deployments OFF
-
-Most are turned OFF to minimize AWS costs. Contact terrytaylorbonn@gmail.com to spin up any (or all) sites. 
-
+## Previous deployments (AWS) 
+These have been turned OFF or DELETED to minimize AWS costs. 
 
 5.1 EC2 nodejs (JS)
 - **(OFF) [free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
