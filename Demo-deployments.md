@@ -14,7 +14,7 @@ This page lists the web/API/doc test deployments. Click on the docx # link (such
 
 <br> 
 
-## Drone sites (out-dated)
+## Drone sites 
 These sites are stored on Github, so cost (almost) nothing to keep ON. *Note: ZiptieAI was originally created for presenting my docs on how to build AI drones with components held together with zipties.
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
