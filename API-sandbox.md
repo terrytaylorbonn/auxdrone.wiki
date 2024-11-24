@@ -4,7 +4,7 @@
 
 This part of the wiki focuses on 
 - APIs (FastAPI, etc)
-- **API docs (Swagger, Sphinx, etc)**
+- API docs (Swagger, Sphinx, etc)
 - Websites (Django, etc)
 - AWS deployments (ec2, etc)
 
