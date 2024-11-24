@@ -12,7 +12,7 @@ Click on the docx # link (such as "[#220](https://drive.google.com/drive/folders
 **[\_\_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. I will probably turn off most AWS deployments to lower costs (but spin them up on request). In this doc I will record the details of all sites and take a few screenshots. 
 -->
 
-<br> 
+----
 
 ## Drone sites 
 ZiptieAI was originally created as the documentation site for the AI drones I built in 2024.
