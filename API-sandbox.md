@@ -2,11 +2,6 @@
 
 <br>
 
-This part of the wiki focuses on 
-- APIs (FastAPI, etc)
-- API docs (Swagger, Sphinx, etc)
-- Websites (Django, etc)
-- AWS deployments (ec2, etc)
 
 The deliverables for this epic include
 - This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) 
