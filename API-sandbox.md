@@ -2,18 +2,21 @@
 
 <br>
 
-The goal of this epic is to create and document demos of 
+This part of the wiki focuses on 
 - APIs (FastAPI, etc)
 - **API docs (Swagger, Sphinx, etc)**
 - Websites (Django, etc)
 - AWS deployments (ec2, etc)
 
-I have this goal because I need   
-- APi doc demos on my resume (the API docs I worked on in previous contract jobs were limited access). 
+This part provides 
 - A refresher on the latest API / API-doc tools (that I have not used before). 
 - A big-picture hands-on presentation of API/API-doc topics (which I could not find anywhere).
 <!--  (in the future I will maintain an *"obfuscated minimized digital twin"* as a demo of previous projects). 
-*(this epic shares the wiki with my ZiptieAI autonomous drone project)*-->
+*(this epic shares the wiki with my ZiptieAI autonomous drone project)*
+
+- APi doc demos on my resume (the API docs I worked on in previous contract jobs were limited access). 
+
+-->
 
 <br>
 
