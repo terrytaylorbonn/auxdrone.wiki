@@ -9,9 +9,10 @@ This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](ht
  
 
 - **[API sandbox](API-sandbox)**. I started this epic in Sept 2024 focus on building:
-  - APIs
-  - API docs
-  - AWS and non-AWS deployments
+  - APIs (FastAPI, etc)
+  - API docs (Swagger, Sphinx, etc)
+  - Websites (Django, etc)
+  - AWS deployments (ec2, etc)
 
 
 <!--   - [The goal](The-goal) -->
