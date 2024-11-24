@@ -1,4 +1,4 @@
-24.1116 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1124 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 <br>
 
@@ -12,6 +12,7 @@ Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki
 - Open source SW.
 - Companion (AI) computers (Jetson Nano, Raspberry PI). 
 - **Finding a drone job.**  
+-->
 
 
 
@@ -19,8 +20,10 @@ Building AI drones ([epics 1-8](https://github.com/terrytaylorbonn/auxdrone/wiki
 
 
 ## Current "Get a job" epic
+-->
 
-This epic is a WIP (started in Sept 2024): 
+
+This is the latest part of the Auxdrone wiki (WIP started in Sept 2024): 
 - [The goal](https://github.com/terrytaylorbonn/auxdrone/wiki/The-goal)
 - [Demo deployments](Demo-deployments) 
   - Main focus is on basic AWS deployments with ziptieai.xxx subdomains  + SSL.
