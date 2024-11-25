@@ -5,7 +5,7 @@
 Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
 
-**NOTE: [\_\_sandcastles_.docx (TODO)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)** will summarize the API/doc deployments I have created (most AWS deployments are turned OFF or deleted to save costs).  
+**NOTE: [\_\_sandcastles_.docx (TODO)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)** will summarize API/doc deployments (most AWS deployments are turned OFF or deleted to save costs).  
 
 ----
 
