@@ -4,7 +4,7 @@
 
 The basic idea is that after getting the frameworks/skeletons running, its time to focus on 
 - [3.1 (3.4) Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
-- [3.2 (3.1) Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger) (manually written or the code comments to generate)
+- [3.2 (3.1) Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger) (manually written or code comments)
 - [3.3 Python (WSGI/Django/Flask/FastAPI)](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-Python)
 - [3.4 (3.2) JS/TS (NodeJS/NextJS/NextJS)](https://github.com/terrytaylorbonn/auxdrone/wiki/3.2-JavaScript)
 - [3.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
