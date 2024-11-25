@@ -2,7 +2,7 @@
 
 <br>
 
-This API sandbox project demonstrates API and API doc tools.
+The API sandbox project demonstrates API and API doc tools.
 
 API sandbox "deliverables" include:
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
