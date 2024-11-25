@@ -15,7 +15,7 @@ This wiki has 2 main parts:
   - Websites (Django, etc)
   - AWS deployments (ec2, etc)
 
-![image](https://github.com/user-attachments/assets/d54f314d-598d-4a0e-9ec6-bf6e814d10e2)
+![image](https://github.com/user-attachments/assets/f9ca5333-ced3-45df-8d17-8744b0a7fc5a)
 
 <br>
 
@@ -32,7 +32,7 @@ This wiki has 2 main parts:
 
 The "Aux" in "Auxdrone" is part of the name of a western NGO I was working for that is active in Ukraine.  
 
-![image](https://github.com/user-attachments/assets/4909a6a3-b1cc-4fb0-867f-87ff82875c2b)
+![image](https://github.com/user-attachments/assets/13cd346c-263f-4276-8e70-abad5b663b10)
 
 
 <!--
