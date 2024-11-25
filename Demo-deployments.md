@@ -6,7 +6,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 
 
 ## Sand castles  
-**[\_\_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. I will probably turn off most AWS deployments to lower costs (but spin them up on request). In this doc I will record the details of all sites and take a few screenshots. 
+**[\_\_sandcastles_.docx (TODO)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)** will summarize the API/doc deployments I have created (most AWS deployments are turned OFF or deleted to save costs).  
 
 ----
 
