@@ -7,6 +7,7 @@
 This wiki has 2 main parts:
 <!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
  
+<br>
 
 - **[API sandbox](API-sandbox)**. I started this epic in Sept 2024 focus on building:
   - APIs (FastAPI, etc)
@@ -16,6 +17,7 @@ This wiki has 2 main parts:
 
 ![image](https://github.com/user-attachments/assets/679c9889-e80a-4649-b143-08aac4ece856)
 
+<br>
 
 <!--   - [The goal](The-goal) -->
 
