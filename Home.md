@@ -32,6 +32,7 @@ This wiki has 2 main parts:
 
 ![image](https://github.com/user-attachments/assets/13cd346c-263f-4276-8e70-abad5b663b10)
 
+<br>
 
 *The "Aux" in "Auxdrone" is part of the name of a western NGO I was working for that is active in Ukraine.*
 
