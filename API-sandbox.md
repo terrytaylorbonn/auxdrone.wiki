@@ -7,7 +7,7 @@ This API sandbox project demonstrates API and API doc tools.
 API sandbox "deliverables" include:
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
-- [Gdrives](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (containing detailed documentation)
+- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs
 
 <!-- - This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) 
 - 
