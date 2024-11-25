@@ -30,7 +30,7 @@ This wiki has 2 main parts:
   - [ziptieai.com](https://ziptieai.com/) (AI drones main site), [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs), [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) 
 
 
-![image](https://github.com/user-attachments/assets/13cd346c-263f-4276-8e70-abad5b663b10)
+![image](https://github.com/user-attachments/assets/a0f28e9b-3da2-4e0e-8d80-a51f4db0075e)
 
 <br>
 
