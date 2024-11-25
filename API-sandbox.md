@@ -3,7 +3,7 @@
 <br>
 
 
-The "deliverables" for the API sandbox include:
+The "deliverables" for this API sandbox include:
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
 
