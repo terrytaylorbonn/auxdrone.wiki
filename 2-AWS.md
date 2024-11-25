@@ -8,8 +8,6 @@
 
 <br><br>
 
-![image](https://github.com/user-attachments/assets/887df126-88fb-42d7-bec4-09869eccb257)
-
 
 <!--
 - [62.2a AWS hosted Web + API_docs](Part-62-Cloud-Python)
