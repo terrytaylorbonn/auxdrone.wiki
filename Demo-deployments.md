@@ -16,25 +16,22 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 --------
 
-## Current API/doc deployments 
+## API/doc deployments 
 
-### Non-AWS deployments (1.4)
-I am using a free plan on all of these sites.
+### Current 
+Free sites:
 - (ON) [ttaylor502.pythonanywhere.com](https://ttaylor502.pythonanywhere.com/) [(#131 OK)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 24.1122 v01 very basic app; <br> [swagger added 24.1123](https://ttaylor502.pythonanywhere.com/api/v1/swagger/schema/) (the manually added ping endpoint works)
 - (OK) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
 - (OK) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Gitbook swagger; messy URL; $79/month for custom URL ??)* 
 - (OK) [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
-
-
-### AWS deployments (2.1)
-
-5.4 EC2 Flask (Py)
-- **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1119** 
-  - docx [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-  - (OFF) swagger external [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs) 
-  - (ON) swagger in-code [/docs](https://221-ec2-flask.ziptieai.net/docs) 
-  - (ON) redoc in-code [/redoc](https://221-ec2-flask.ziptieai.net/redoc) 
-  - git [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)   
+AWS:
+- 5.4 EC2 Flask (Py)
+  - **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1119** 
+    - docx [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+    - (OFF) swagger external [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs) 
+    - (ON) swagger in-code [/docs](https://221-ec2-flask.ziptieai.net/docs) 
+    - (ON) redoc in-code [/redoc](https://221-ec2-flask.ziptieai.net/redoc) 
+    - git [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)   
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
