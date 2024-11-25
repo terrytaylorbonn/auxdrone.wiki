@@ -1,6 +1,6 @@
 24.1125 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-- [2.1 AWS API](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs)
+- [2.1 AWS API](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs). ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
 - [2.2 AWS other](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other). Billing, Security/Cognito/IAM, CI/CD, Networking, AI.
 - [2.3 AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-AWS-CodeCatalyst)
 - [2.4 AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
