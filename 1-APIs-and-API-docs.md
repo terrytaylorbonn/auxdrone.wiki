@@ -1,4 +1,4 @@
-*24.1116 (0930, created 24.0908) [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
+*24.1124 (0930, created 24.0908) [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
 
 <!-- . 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
@@ -18,6 +18,8 @@ API programming (FastAPI, Flask, etc) and API docs:
      - Without app server (for example: Gitbook)
      - With app server (such as NPM) (for example: Railway)  
    - Swagger docs can also be published witin the app deployed on an app server. 
+- [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
+
 
 <!--
 ![image](https://github.com/user-attachments/assets/d06ebdb3-44c9-4947-af58-c124dbf64c1f)
