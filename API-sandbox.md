@@ -15,7 +15,7 @@ API sandbox "deliverables" include:
 
 <br>
 
-The wiki pages and docx gdrives are organized into 3 main parts:
+API sandbox wiki pages and gdrives are organized into 3 main parts:
 - [1 APIs / API docs](1-APIs-and-API-docs) ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs, Swagger, Swashbuckle, Sphinx, Pythonanywhere, NGROK, Gitbook, Railway, Scalar, Azure, GCP. 
 - [2 AWS](2-AWS) ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
 - [3 Code](3-Code) ([Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). Git, Swagger, Python, JavaScript, Typescript, CI/CD. 
