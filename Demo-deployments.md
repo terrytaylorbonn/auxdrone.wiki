@@ -39,7 +39,7 @@ AWS:
 
 ---------
 
-## Previous API/doc deployments
+### Previous
 These have been turned OFF or DELETED to minimize AWS costs. 
 
 5.1 EC2 nodejs (JS)
