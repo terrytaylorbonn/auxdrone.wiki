@@ -30,9 +30,10 @@ This wiki has 2 main parts:
   - [ziptieai.com](https://ziptieai.com/) (AI drones main site), [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs), [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) 
 
 
-The "Aux" in "Auxdrone" is part of the name of a western NGO I was working for that is active in Ukraine.  
-
 ![image](https://github.com/user-attachments/assets/13cd346c-263f-4276-8e70-abad5b663b10)
+
+
+*The "Aux" in "Auxdrone" is part of the name of a western NGO I was working for that is active in Ukraine.*
 
 
 <!--
