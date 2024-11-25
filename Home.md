@@ -5,7 +5,8 @@
 
 <br>
 
-This wiki is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm).
+This wiki has 2 main parts:
+<!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
  
 
 - **[API sandbox](API-sandbox)**. I started this epic in Sept 2024 focus on building:
