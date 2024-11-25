@@ -5,12 +5,8 @@
 Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
 
-<!--
-<br> 
-
-## Deployment history 
+## Sand castles  
 **[\_\_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)**. I will probably turn off most AWS deployments to lower costs (but spin them up on request). In this doc I will record the details of all sites and take a few screenshots. 
--->
 
 ----
 
