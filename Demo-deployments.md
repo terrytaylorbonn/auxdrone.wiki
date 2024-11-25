@@ -5,14 +5,14 @@
 Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
 
-----
+<br>
 
 ## Drone sites 
 ZiptieAI was originally created as the documentation site for the AI drones I built in 2024.
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
---------
+<br>
 
 ## API/doc deployments 
 
