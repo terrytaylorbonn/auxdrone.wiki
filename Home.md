@@ -26,9 +26,9 @@ This wiki has 2 main parts:
   - Drone AI / autonomous flight (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
   - [ziptieai.com](https://ziptieai.com/) (AI drones main site), [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs), [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) 
 
-<br> 
+----------
 
-New stuff:
+What's new:
 <!-- - *(WIP) 24.1104 1_#108_()_django_react_TIM_v01_24.1105.docx Django & React Web App Tutorial - Authentication, Databases, Deployment & More... [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=c-QsfbznSXI* -->
 
 - *24.1114 [Demo deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) **[https://django.ziptieai.net](http://django.ziptieai.net/)** ([#120](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) (Django on EC2 with ziptieai.net subdomain and SSL)*
@@ -39,7 +39,7 @@ New stuff:
 - *24.1022 [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial)*
 
 
-<br> <br> 
+
 
 ---
 
