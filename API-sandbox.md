@@ -6,9 +6,10 @@
 The "deliverables" for this API sandbox include:
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
+- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed notes / docs
 
 <!-- - This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) 
-- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) of detailed notes / docs
+- 
 -->
 
 
