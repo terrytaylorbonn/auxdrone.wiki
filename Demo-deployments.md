@@ -58,9 +58,6 @@ These have been turned OFF or DELETED to minimize AWS costs.
 - 4 EBS 
   - (OFF) ![image](https://github.com/user-attachments/assets/b0598afc-4e7b-4ceb-801c-9af37368d269) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 
-### TODO 
-- **(OFF / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53) <!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
-- 3 Amplify, 6 ECS, 7 Fargate, 8 AppRunner, 9 SAM, 10 Lambda
 
 
 
@@ -71,6 +68,12 @@ These have been turned OFF or DELETED to minimize AWS costs.
 ---
 
 ### Notes
+
+TODO 
+- **(OFF / WIP) [ziptieai.net](http://www.ziptieai.net/)** (AWS Route53) <!-- - (STOPPED) ![image](https://github.com/user-attachments/assets/611da30f-6515-4908-a978-5a75e325f836) *([#225](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (GPT EC2 swag node )* -->
+- 3 Amplify, 6 ECS, 7 Fargate, 8 AppRunner, 9 SAM, 10 Lambda
+
+
 
 FUTURE FOCUS
 - EPs (more sophisticated)
