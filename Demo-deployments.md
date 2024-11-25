@@ -21,7 +21,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 --------
 
-## Current web deployments 
+## Current API/doc deployments 
 
 ### Non-AWS deployments (1.4)
 These sites cost nothing to run.
@@ -44,7 +44,7 @@ These sites cost nothing to run.
 
 ---------
 
-## Previous web deployments (AWS) 
+## Previous API/doc deployments
 These have been turned OFF or DELETED to minimize AWS costs. 
 
 5.1 EC2 nodejs (JS)
