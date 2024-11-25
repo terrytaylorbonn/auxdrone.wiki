@@ -15,7 +15,7 @@ This wiki has 2 main parts:
   - Websites (Django, etc)
   - AWS deployments (ec2, etc)
 
-![image](https://github.com/user-attachments/assets/d891db10-5b5b-4f74-a563-50ddd39c665c)
+![image](https://github.com/user-attachments/assets/d54f314d-598d-4a0e-9ec6-bf6e814d10e2)
 
 <br>
 
