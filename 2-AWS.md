@@ -1,6 +1,4 @@
-24.1116 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-
-This part focuses on the following:
+24.1125 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 - [2.1 AWS API](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs)
 - [2.2 AWS other](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other)
