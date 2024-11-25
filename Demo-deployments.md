@@ -5,8 +5,6 @@
 Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. 
 
 
-[\_API_sandbox_.docx (TODO)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) will summarize (with screenshots) API/doc deployments (most AWS deployments are turned OFF or deleted to save costs).  
-
 ----
 
 ## Drone sites 
@@ -17,6 +15,10 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 --------
 
 ## API/doc deployments 
+
+
+[\_API_sandbox_.docx (TODO)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) will summarize (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs).  
+
 
 ### Current 
 
