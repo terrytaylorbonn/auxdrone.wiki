@@ -36,8 +36,9 @@ This wiki has 2 main parts:
 
 *The "Aux" in "Auxdrone" is part of the name of a western NGO I was working for that is active in Ukraine.*
 
+https://www.youtube.com/playlist?list=PL5E1F5cTSTtQak06yjgt9tMb6LCa2Eq-0
 
-<!--
+<!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 What's new:
  - *(WIP) 24.1104 1_#108_()_django_react_TIM_v01_24.1105.docx Django & React Web App Tutorial - Authentication, Databases, Deployment & More... [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=c-QsfbznSXI* 
 
