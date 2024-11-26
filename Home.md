@@ -9,7 +9,7 @@ This wiki has 2 main parts:
  
 <br>
 
-- **[API sandbox](API-sandbox)**. I started this epic in Sept 2024 focus on building:
+- **[API sandbox](API-sandbox)**. I started this epic in Sept 2024 focusing on:
   - APIs (FastAPI, etc)
   - API docs (Swagger, Sphinx, etc)
   - Websites (Django, etc)
