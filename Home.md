@@ -10,10 +10,10 @@ This wiki has 2 main parts:
 <br>
 
 - **[API sandbox](API-sandbox)**. I started this epic in Sept 2024 focusing on:
-  - APIs (FastAPI, etc)
-  - API docs (Swagger, Sphinx, etc)
-  - Websites (Django, etc)
-  - AWS deployments (ec2, etc)
+  - APIs
+  - API docs (primarily Swagger)
+  - Websites 
+  - AWS deployments
 
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
