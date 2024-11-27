@@ -30,7 +30,7 @@ API sandbox wiki pages and gdrives are organized into 3 main parts:
 <br>
 
 Recent examples: 
-- *24.1126: [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform); docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)* 
+- 24.1126: [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform); docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br>
 
