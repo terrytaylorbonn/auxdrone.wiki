@@ -6,13 +6,11 @@
 
 
 - [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django)
-- [1.1 API only](1.1-API-only) An app contains the code (Fast API, etc) for generating the API (which provides access to app functionality).
-- [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc) The Swagger file is generated from the
-  - API code (inside the app) and/or
-  - Comments inside the code (API description, etc)
-- [1.3 Doc only](1.3-Doc-only) The API docs are created 
-  - manually (Swagger) or 
-  - with tool like Sphinx 
+- [1.1 API only](1.1-API-only). The app defines the API only.
+- [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc). The app generates the Swagger file.
+- [1.3 Doc only](1.3-Doc-only) The API docs are created manually with  
+  - Swagger editor or 
+  - other tool (such as Sphinx) 
 - [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)) 
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
 
