@@ -13,6 +13,9 @@ The basic idea is that after getting the frameworks/skeletons running, its time 
 <br>
 <br>
 
+- [3.1 (3.4) Git]
+- [3.2 (3.1) Swagger]
+- [3.4 (3.2) JS/TS]
 
 
 
