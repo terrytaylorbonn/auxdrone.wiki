@@ -6,11 +6,11 @@
 
 
 - [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django). Currently taking a course with Django as the final project.
-- [1.1 API only](1.1-API-only). The app implements the API only.
-- [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc). The app implements the API and generates the Swagger file.
 - [1.3 Doc only](1.3-Doc-only) The API docs are created manually with  
   - Swagger editor or 
   - other tool (such as Sphinx) 
+- [1.1 API only](1.1-API-only). The app implements the API only.
+- [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc). The app implements the API and generates the Swagger file.
 - [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)). The API/API-docs are published with non-AWS tools (PythonAnywhere, Ngrok, Gitbook, GCP/Azure, Railway, Scalar, etc).
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
 
