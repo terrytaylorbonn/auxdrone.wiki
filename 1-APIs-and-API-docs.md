@@ -2,10 +2,11 @@
 
 <!-- . 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
+- [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django). Currently taking a course with Django as the final project.
+
 --> 
 
 
-- [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django). Currently taking a course with Django as the final project.
 - [1.3 Doc only](1.3-Doc-only) The API docs are created manually with  
   - Swagger editor or 
   - other tool (such as Sphinx) 
