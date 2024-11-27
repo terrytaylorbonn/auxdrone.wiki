@@ -1,8 +1,7 @@
-24.1124 [Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)
+24.1127 [Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)
 
-(24.1114 searched for all files, moved them here, reorg'd, renamed, old to /old, etc)
 
-The basic idea is that after getting the frameworks/skeletons running, its time to focus on 
+This part is (FUTURE) more of a deep dive into 
 - [3.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
 - [3.2 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger)
 - [3.3 Python](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-Python)
