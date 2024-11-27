@@ -8,7 +8,7 @@ The basic idea is that after getting the frameworks/skeletons running, its time 
 - [3.3 Python](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-Python)
 - [3.4 Javascript](https://github.com/terrytaylorbonn/auxdrone/wiki/3.2-JavaScript)
 - [3.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
-- [3.6 Other (net/conf/jira/etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/3.6-Etc)
+- [3.6 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3.6-Etc) (network, confluence, jira)
 
 <br>
 <br>
