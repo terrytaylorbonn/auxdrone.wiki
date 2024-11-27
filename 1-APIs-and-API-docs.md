@@ -11,8 +11,19 @@
 - [1.3 Doc only](1.3-Doc-only) The API docs are created manually with  
   - Swagger editor or 
   - other tool (such as Sphinx) 
-- [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)) 
+- [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)). The API/API-docs are published without AWS (using PythonAnywhere, Ngrok, Gitbook, GCP/Azure, Railway, Scalar, etc).
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
