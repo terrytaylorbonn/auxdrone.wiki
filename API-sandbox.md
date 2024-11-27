@@ -2,7 +2,10 @@
 
 <br>
 
-The API sandbox project demonstrates API and API doc tools.
+The API sandbox project demonstrates API and API doc tools. Recent examples include: 
+- 24.1126: [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform); docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+<br>
 
 API sandbox "deliverables" include:
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
@@ -29,10 +32,7 @@ API sandbox wiki pages and gdrives are organized into 3 main parts:
 
 <br>
 
-Recent examples: 
-- 24.1126: [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform); docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-<br>
 
 ![image](https://github.com/user-attachments/assets/30987ca4-343e-4e9c-9dce-f0ed10f474a5)
 
