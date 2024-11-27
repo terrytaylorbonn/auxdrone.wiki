@@ -14,14 +14,20 @@
   - manually (Swagger) or 
   - with tool like Sphinx 
 - [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)) 
+- [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
+
+
+
+
+<!--
+
    - Swagger docs can be published by sending to a host server that publishes
      - Without app server (for example: Gitbook)
      - With app server (such as NPM) (for example: Railway)  
    - Swagger docs can also be published witin the app deployed on an app server. 
-- [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
 
 
-<!--
+
 ![image](https://github.com/user-attachments/assets/d06ebdb3-44c9-4947-af58-c124dbf64c1f)
 ![image](https://github.com/user-attachments/assets/432c349f-d94a-4ff7-93da-7f8032df40fc)
 ![image](https://github.com/user-attachments/assets/89a5285d-5f8c-4f86-bd38-bac6f0464285)
