@@ -55,14 +55,15 @@ I chose AWS because
 -->
 
 
-- https://www.youtube.com/playlist?list=PL5E1F5cTSTtQak06yjgt9tMb6LCa2Eq-0
-- https://www.freepik.com/premium-vector/drone-icons-aerial-quadcopters-vehicles-silhouette-symbols-modern-unmanned-flying-drones-vector-illustration-set-aerial-quadcopters-technology-wireless-aircraft-with-remote-control_23564722.htm#fromView=keyword&page=1&position=30&uuid=1ec281a7-88c2-4b28-af5e-69c82f295c51
-- https://www.youtube.com/watch?v=FYZ2wytNX4U
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ------------------
+
+- https://www.youtube.com/playlist?list=PL5E1F5cTSTtQak06yjgt9tMb6LCa2Eq-0
+- https://www.freepik.com/premium-vector/drone-icons-aerial-quadcopters-vehicles-silhouette-symbols-modern-unmanned-flying-drones-vector-illustration-set-aerial-quadcopters-technology-wireless-aircraft-with-remote-control_23564722.htm#fromView=keyword&page=1&position=30&uuid=1ec281a7-88c2-4b28-af5e-69c82f295c51
+- https://www.youtube.com/watch?v=FYZ2wytNX4U
 
 
 This part provides 
