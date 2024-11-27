@@ -25,7 +25,7 @@
   - [1.3 API-doc only](1.3-Doc-only) 
   - [1.1 API only](1.1-API-only) 
   - [1.2 API + API-doc](1.2-API-with-(built‐in)-doc) 
-  - [1.4 Non-AWS deployments](1.4-Deploy-(non‐AWS)) 
+  - [1.4 Non-AWS API/doc deploy](1.4-Deploy-(non‐AWS)) 
   - [*(1.5 API todo)*](1.5-API-todo)
 
 <!-- 
@@ -41,7 +41,7 @@
 
 <!-- was 62 -->
 **[2 AWS](2-AWS)**
-  - [2.1 AWS deployments](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+  - [2.1 AWS API deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
   - [2.2 AWS other](2.2-AWS-other)
   - [2.3 AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
   - [2.4 AWS certification](2.4-AWS-certification)
