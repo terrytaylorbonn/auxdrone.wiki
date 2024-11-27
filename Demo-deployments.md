@@ -29,7 +29,9 @@ Free sites:
 - (ON) [swaggerrailway-production.up.railway.app/api-docs](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 AWS:
-- 5.4 EC2 Flask (Py)
+- 5.2 EC2 django
+  - **(ON) [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform) 24.1126
+- 5.4 EC2 Flask 
   - **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1119** 
     - docx [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
     - (OFF) swagger external [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs) 
