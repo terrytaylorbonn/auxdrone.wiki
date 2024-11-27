@@ -1,4 +1,4 @@
-*24.1125 (0930, created 24.0908) [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
+*24.1127 (0930, created 24.0908) [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)* 
 
 <!-- . 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
@@ -8,11 +8,11 @@
 - [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django)
 - [1.1 API only](1.1-API-only) An app contains the code (Fast API, etc) for generating the API (which provides access to app functionality).
 - [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc) The Swagger file is generated from the
-  - API code (inside the app) 
+  - API code (inside the app) or
   - Comments inside the code (API description, etc)
-- [1.3 Doc only](1.3-Doc-only) The Swagger docs can be created 
-  - manually (diagram below)
-  - generated from an app like Sphinx 
+- [1.3 Doc only](1.3-Doc-only) The API docs are created 
+  - manually (Swagger) or 
+  - with tool like Sphinx 
 - [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)) 
    - Swagger docs can be published by sending to a host server that publishes
      - Without app server (for example: Gitbook)
