@@ -1,4 +1,4 @@
-24.1127 [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
+24.1128 [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
 
 <!-- . 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
@@ -7,11 +7,12 @@
 --> 
 
 
-- [1.3 Doc only](1.3-Doc-only) The API docs are created manually with  
+
+- [1.1 API-doc only](1.1-API-doc-only). The API docs are created manually with  
   - Swagger editor or 
   - other tool (such as Sphinx) 
-- [1.1 API only](1.1-API-only). The app implements the API only.
-- [1.2 API + (built-in) doc](1.2-API-with-(built‐in)-doc). The app implements the API and generates the Swagger file.
+- [1.2 API only](1.2-API-only). No API doc.  
+- [1.3 API + API-doc](1.3-API-with-API-doc). The app implements the API and generates the Swagger file. 
 - [1.4 Deploy (non-AWS)](1.4-Deploy-(non%E2%80%90AWS)). The API/API-docs are published with non-AWS tools (PythonAnywhere, Ngrok, Gitbook, GCP/Azure, Railway, Scalar, etc).
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
 
