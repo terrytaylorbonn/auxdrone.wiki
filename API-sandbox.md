@@ -11,7 +11,7 @@ API sandbox "deliverables" include:
 - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
 - [Git repos](https://github.com/terrytaylorbonn)  
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs
-- [API sandbox docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm):
+- [API sandbox overview/planning docx](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm):
   - Currently lists all docx files (~125). 
   - Will gradually morph into an overview and planning doc. 
 
