@@ -8,9 +8,11 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 
 ## API sandbox docx 
 
-[\_API_sandbox_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time I gradually 
-- Separate the (youtube demo) wheat from the chaff.
-- Build upon the selected good demos (making them more complete).
+[\_API_sandbox_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). 
+
+With time this will becoming more of a tech overview doc. I will gradually 
+- Keep only the good youtube demos/content.
+- Build upon the good demos (making them more complete).
 
 
 <br>
