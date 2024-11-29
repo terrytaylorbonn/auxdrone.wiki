@@ -7,7 +7,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 <br>
 
 ## 1 Drone sites 
-ZiptieAI was originally created as the documentation site for the AI drones I built in 2024.
+ZiptieAI was originally created as the documentation site for the AI drones I built in 2024 (not part of the API sandbox, but listed here in any case).
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
