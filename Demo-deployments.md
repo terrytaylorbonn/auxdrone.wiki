@@ -1,4 +1,4 @@
-24.1126 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1129 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 <!-- **Search for "#221" on this page to find my latest example that represents how I eventually want to format each entry on this page.** -->
 
@@ -17,7 +17,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 ## API/doc deployments 
 
 
-[\_API_sandbox_.docx (TODO)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) will summarize (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs).  
+[\_API_sandbox_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) will summarize (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs).  
 
 
 ### Current 
