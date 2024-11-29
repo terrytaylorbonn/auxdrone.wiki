@@ -30,7 +30,7 @@ Note: With time this will become more of a tech overview doc. I will gradually
 <br>
 
 
-### 3.2 Current 
+### 2.2 Current 
 
 Free sites:
 - (ON) [ttaylor502.pythonanywhere.com](https://ttaylor502.pythonanywhere.com/) [(#131 OK)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 24.1122 v01 very basic app; <br> [swagger added 24.1123](https://ttaylor502.pythonanywhere.com/api/v1/swagger/schema/) (the manually added ping endpoint works)
@@ -52,7 +52,7 @@ AWS:
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
-### 3.3 Previous
+### 2.3 Previous
 These have been turned OFF or DELETED to minimize AWS costs. 
 
 - 5.1 EC2 nodejs (JS)
