@@ -17,7 +17,9 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 ## API/doc deployments 
 
 
-[\_API_sandbox_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) will summarize (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs).  
+[\_API_sandbox_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time I gradually 
+- Separate the (youtube demo) wheat from the chaff.
+- Build upon the selected good demos (making them more complete).
 
 
 ### Current 
