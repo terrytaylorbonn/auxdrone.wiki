@@ -22,14 +22,11 @@ Note: With time this will become more of a tech overview doc. I will gradually
 
 ## 2 API/doc deployments 
 
-<br>
 
 ### 2.1 Drone sites 
 ZiptieAI was originally created as the documentation site for the AI drones I built in 2024 (not part of the API sandbox, but listed here in any case).
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
-
-<br>
 
 
 
