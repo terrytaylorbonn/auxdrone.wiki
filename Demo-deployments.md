@@ -24,7 +24,10 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 Note: With time this will become more of a tech overview doc. I will gradually 
 - Keep only the good youtube demos/content.
-- Build upon the good demos (making them more complete).
+- Build upon the good demos (making them more complete) by 
+  - Reusing snippets between demos.
+  - Using as much from ChatGPT / Copilot as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
+
 
 
 <br>
