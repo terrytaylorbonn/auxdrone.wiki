@@ -1,4 +1,4 @@
-24.1127
+24.1129
 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446)
 
@@ -9,7 +9,7 @@ This wiki has 2 main parts:
  
 <br>
 
-- **[API sandbox](API-sandbox)**. I started this epic in Sept 2024 focusing on:
+- **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on:
   - APIs
   - API docs (primarily Swagger)
   - Websites 
