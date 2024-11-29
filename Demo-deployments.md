@@ -6,7 +6,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 
 <br>
 
-## 1 API sandbox docx 
+## 1 API sandbox doc
 
 [\_API_sandbox_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). 
 
