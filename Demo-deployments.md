@@ -70,7 +70,7 @@ These have been turned OFF or DELETED to minimize AWS costs.
 - 2 S3 
   - #213??
 - 4 EBS 
-  - (OFF) tiny3-env.eba-urznjpzq.us-east-1.elasticbeanstalk.com/api-docs/ *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
+  - (OFF) [tiny3-env.eba-urznjpzq.us-east-1.elasticbeanstalk.com/api-docs/](https://tiny3-env.eba-urznjpzq.us-east-1.elasticbeanstalk.com/api-docs/) *([#51](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (web app, EBS)*
 
 
 ![image](https://github.com/user-attachments/assets/540fd7cd-5ee3-4a39-9f64-337ed0dabe62)
