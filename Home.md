@@ -9,7 +9,7 @@ This wiki has 2 main parts:
  
 <br>
 
-- **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on:
+- **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on tech demos for:
   - APIs
   - API docs (primarily Swagger)
   - Websites 
