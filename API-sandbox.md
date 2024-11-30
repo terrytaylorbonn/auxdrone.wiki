@@ -27,9 +27,9 @@ API sandbox wiki pages and gdrives are organized into 3 main parts:
 - [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
   - API docs: Swagger, Sphinx, Swashbuckle.  
-  - Deployment (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK.
+  - Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK.
 - [2 AWS](2-AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
-  - API/doc deployment: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
+  - API/doc deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
   - Other AWS (including CodeCatalyst, certification)
 - [3 Code](3-Code) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Git, Swagger, Python, JavaScript, Typescript, CI/CD. 
