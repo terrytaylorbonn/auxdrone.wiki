@@ -24,7 +24,7 @@ API sandbox "deliverables" include:
 
 <br>
 
-API sandbox wiki pages and gdrives are organized into 3 main parts:
+API sandbox wiki pages and gdrives are organized into 3 main parts (that use ChatGPT/Copilot wherever practical):
 - [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
   - API docs: Swagger, Sphinx, Swashbuckle.  
