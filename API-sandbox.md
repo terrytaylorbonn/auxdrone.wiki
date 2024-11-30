@@ -8,7 +8,7 @@ The API sandbox project demonstrates API and API doc tools. Recent examples incl
 <br>
 
 API sandbox "deliverables" include:
-- [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)
+- [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) and [API sandbox docx (overview/planning)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (v01 24.1128)
 - [Git repos](https://github.com/terrytaylorbonn)  
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs
 - [API sandbox docx (overview/planning)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (v01 24.1128):
