@@ -11,10 +11,10 @@
 
 #### Neupane
 
-- (24.03/18mins/GIT) How to Create a Flask + React Project with Vite | Python Backend + React Frontend https://www.youtube.com/watch?v=ctQMqqEo4G8&t=462s <br> ![image](https://github.com/user-attachments/assets/78318edf-7d46-4cef-b7f1-d90f7fe79748)
+- (24.03/18mins/GIT) How to Create a Flask + React Project with Vite | Python Backend + React Frontend [Arpan Neupane](https://www.youtube.com/@ArpanNeupaneProductions) https://www.youtube.com/watch?v=ctQMqqEo4G8&t=462s <br> ![image](https://github.com/user-attachments/assets/78318edf-7d46-4cef-b7f1-d90f7fe79748)
 
 
-[Arpan Neupane](https://www.youtube.com/@ArpanNeupaneProductions)
+
 
 ![image](https://github.com/user-attachments/assets/3d72ed66-908b-4272-a3a7-2ce4936c79f8)
 
