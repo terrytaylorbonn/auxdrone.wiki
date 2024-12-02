@@ -1,8 +1,9 @@
-24.1201
+24.1202
 
 
 #### TODO
 
+- (1ya/18vids/GIT-BRANCHES) Astro Blog Course [by Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/playlist?list=PLoqZcxvpWzzeRwF8TEpXHtO7KYY6cNJeF <br> ![image](https://github.com/user-attachments/assets/fafd2ebf-9d6d-48f2-982e-828dbf7acec7)
 - (22.12/22mins/NO-GIT) Astro Crash Course in 20 Minutes! [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=zrPVTf761OI <br> ![image](https://github.com/user-attachments/assets/fafd2ebf-9d6d-48f2-982e-828dbf7acec7)
 - (23.09/76mins/GIT+BRANCHES) Astro Web Framework Crash Course [freeCodeCamp.org](https://www.youtube.com/@freecodecamp)  https://www.youtube.com/watch?v=e-hTm5VmofI <br> ![image](https://github.com/user-attachments/assets/1b6dd55d-f63c-4843-b85a-378c68488017) ![image](https://github.com/user-attachments/assets/16fc4c80-48fb-4721-be6f-a4303be30cde)
 - (23.12/GIT/164mins) Astro Quick Start Course | Build an SSR Blog [Traversy Media](https://www.youtube.com/@TraversyMedia) https://github.com/bradtraversy/astro-blog https://www.youtube.com/watch?v=XoIHKO6AkoM <br> ![image](https://github.com/user-attachments/assets/ed64a0c1-ca5a-4120-a6c2-e4aea0fa3c29)
