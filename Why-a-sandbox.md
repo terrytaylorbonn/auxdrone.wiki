@@ -3,7 +3,7 @@
 A minimal sandbox knowledge of a varity of API and API-doc tools allows me to 
 - Recommend the best (API-doc generation and publishing) tools for any API doc project. 
 - Create a proof-of-concept demo ASAP.
-- Quickly deep dive into a selected tool (my rough-draft docxs in the Gdrives are detailed and accurate). 
+- Quickly deep dive into any tool if required (my rough-draft docx's in the Gdrives are detailed and accurate). 
 
 #### Examples of why this is important
 
