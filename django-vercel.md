@@ -1,6 +1,8 @@
 24.1204
 
-http://18.232.69.232/, http://ec2-18-232-69-232.compute-1.amazonaws.com/, http://terra.ziptieai.net/
+- http://18.232.69.232/, 
+- http://ec2-18-232-69-232.compute-1.amazonaws.com/, 
+- http://terra.ziptieai.net/
 
 
 
