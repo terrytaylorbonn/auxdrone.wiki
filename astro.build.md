@@ -4,7 +4,6 @@
 #### TODO 24.1204
 
 - (23.09/NO-GIT/25mins) Build and Test a RESTful TypeScript API With Astro, Postman, and Xata [James Q Quick](https://www.youtube.com/@JamesQQuick) https://www.youtube.com/watch?v=2Mo3q_7NfCY <br> ![image](https://github.com/user-attachments/assets/83570038-d191-43fd-acde-c5a8bffffddc)
-
 - (24.03/GIT/31mins) Dynamic API Endpoints in Astro [Coding in Public](https://www.youtube.com/@CodinginPublic)  https://www.youtube.com/watch?v=Q1GJpcJLXhQ <br>  ![image](https://github.com/user-attachments/assets/835b1b00-0978-468e-8378-d4ddb8f38318)
 
 
