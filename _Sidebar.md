@@ -12,7 +12,7 @@
 
 
 **[API sandbox](API-sandbox)**
-  -- [Why a sandbox?](Why-a-sandbox)**
+  - [Why a sandbox?](Why-a-sandbox)**
 
 **[Demo deployments](Demo-deployments)**  
 
