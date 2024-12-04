@@ -28,7 +28,7 @@
   - [1.4 Non-AWS API/doc deploy](1.4-Deploy-(non‐AWS)) 
   - [*(1.5 API todo)*](1.5-API-todo)
     - [*(astro.build)*](astro.build)
-    - [*(Django/Vercel)*](django-vercel)
+    - [*(Django)*](django-vercel)
 
 <!-- 
   - [63.0a Demos](63.0a-Demos) 
