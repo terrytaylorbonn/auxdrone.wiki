@@ -26,3 +26,11 @@
 
 ![image](https://github.com/user-attachments/assets/3d72ed66-908b-4272-a3a7-2ce4936c79f8)
 
+
+https://docs.astro.build/en/guides/integrations-guide/ 
+
+ 
+![image](https://github.com/user-attachments/assets/57ab7db1-3208-42cf-aab3-325dc4f4c245)
+
+
+
