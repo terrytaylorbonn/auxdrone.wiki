@@ -1,6 +1,6 @@
 24.1204 WIP
 
-A minimal sandbox knowledge of a varity of API and API-doc tools provides allows me to 
+A minimal sandbox knowledge of a varity of API and API-doc tools allows me to 
 - Recommend the best tools (API-doc generation and publishing) for any API doc project. 
 - Get an initial proof-of-concept demo up and running ASAP.
 - Quickly deep dive into the selected tool (my rough-draft docxs in the Gdrives are detailed and accurate). 
