@@ -1,7 +1,14 @@
-24.1202
+24.1204
 
 
-#### TODO
+#### TODO 24.1204
+
+- (23.09/NO-GIT/25mins) Build and Test a RESTful TypeScript API With Astro, Postman, and Xata [James Q Quick](https://www.youtube.com/@JamesQQuick) https://www.youtube.com/watch?v=2Mo3q_7NfCY <br> ![image](https://github.com/user-attachments/assets/83570038-d191-43fd-acde-c5a8bffffddc)
+
+
+
+
+#### TODO 24.1202
 
 - (1ya/18vids/GIT-BRANCHES) Astro Blog Course [by Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/playlist?list=PLoqZcxvpWzzeRwF8TEpXHtO7KYY6cNJeF <br> ![image](https://github.com/user-attachments/assets/fafd2ebf-9d6d-48f2-982e-828dbf7acec7)
 - (22.12/22mins/NO-GIT) Astro Crash Course in 20 Minutes! [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=zrPVTf761OI <br> ![image](https://github.com/user-attachments/assets/fafd2ebf-9d6d-48f2-982e-828dbf7acec7)
