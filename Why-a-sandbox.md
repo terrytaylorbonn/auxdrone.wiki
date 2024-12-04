@@ -1,6 +1,6 @@
 24.1204 WIP
 
-- My goal is to know the hands-on practical basics for a wide range of tools (especially those I've never used) such as AWS, Gitbook, Flask, Django, GIT, etc etc. 
+- My goal is to know the hands-on practical basics for a wide range of tools (especially those I've never used). 
 - This allows me to 
   - Recommend the best tools (including publishing platforms) for any API doc project. 
   - Get the initial proof-of-concept demo up and running ASAP.
