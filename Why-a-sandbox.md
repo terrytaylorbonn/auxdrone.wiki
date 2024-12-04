@@ -13,14 +13,3 @@ On a recent contract, the customer insisted on using Archbee (a Gitbook clone) f
 
 Recently (24.1204) I tried to deploy an Astro project. All worked great locally. But on Vercel and Netlify nothing but errors. I can deploy on AWS (so I am told), but need some adapter.  See the file [_____astro.build_TRAVERSY_v03_24.1204.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1). Also [astro.build page](https://github.com/terrytaylorbonn/auxdrone/wiki/astro.build). The more I use Astro the less I want to use it. It offers some great functionality, but I prefer tools that allow me to focus on content (not on debugging the tool).
 
-
-(USE TRAVERSY ASTRO VERCEL demo as example)
-
-
-[Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
-
-
-
-(will write more later)
-
-
