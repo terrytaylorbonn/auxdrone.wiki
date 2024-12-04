@@ -43,6 +43,7 @@
 <!-- was 62 -->
 **[2 AWS](2-AWS)**
   - [2.1 AWS API deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+    - [2.1b Terraform](2.1b-Terraform)
   - [2.2 AWS other](2.2-AWS-other)
   - [2.3 AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
   - [2.4 AWS certification](2.4-AWS-certification)
