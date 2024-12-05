@@ -5,7 +5,7 @@ A minimal sandbox knowledge of a variety of API and API-doc tools allows me to
 - Create a proof-of-concept demo ASAP.
 - Quickly deep dive into any tool if required (my rough-draft docx's in the Gdrives are detailed and accurate). 
 
-#### Examples of why this is important
+#### Why this is important
 
 - On a recent contract, the customer decided to use Archbee (a Gitbook clone) for the docs. I tested Archbee before the decision was made and documented quite a few problems. Had I had previous documented experience with Archbee from the outset then perhaps I could have convinced them to use something (anything) else.
 - Recently (24.1204) I tried to deploy an Astro.build project. All worked great locally. But 
