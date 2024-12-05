@@ -7,7 +7,7 @@ A minimal sandbox knowledge of a variety of API and API-doc tools allows me to
 
 #### Why this is important
 
-- On a recent contract, the customer decided to use Archbee (a Gitbook clone) for the docs. I tested Archbee before the decision was made and documented quite a few problems. Had I had previous documented experience with Archbee from the outset then perhaps I could have convinced them to use something (anything) else.
+- On a recent contract, the customer decided to use a new doc tool (a Gitbook clone) for the docs. I tested the tool before the decision was made and documented quite a few problems. Had I had previous documented experience with the tool from the outset then perhaps I could have convinced them to use something (anything) else.
 - Recently (24.1204) I tried to deploy an Astro.build project. All worked great locally. But 
   - On Vercel and Netlify nothing but errors. AWS deployment requires an adapter. For details see [_____astro.build_TRAVERSY_v03_24.1204.docx](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) and the general [astro.build page](https://github.com/terrytaylorbonn/auxdrone/wiki/astro.build).   
   - A youtube video asks ["Is Astro getting too complex?"](https://www.youtube.com/watch?v=nRCnBvHcvsw). The existence of the video itself answers the question.
