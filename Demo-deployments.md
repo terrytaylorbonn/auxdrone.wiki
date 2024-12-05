@@ -6,7 +6,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 
 <br>
 
-## 1 API deployment history doc
+## 1 Deployment history doc
 
 [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. I will 
 - Keep only the good youtube demos/content.
