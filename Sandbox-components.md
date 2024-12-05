@@ -8,13 +8,11 @@ The following diagram (WIP) summarizes the API-doc sandbox ecosystem. Each deplo
 
 ## Examples
 
-<br> 
 
 ### Simple swagger on localhost PC
 
 ![image](https://github.com/user-attachments/assets/1c391660-96f2-4778-8a73-b09f94e40567)
 
-<br> 
 
 ### Example with all the bells and whistles
 
