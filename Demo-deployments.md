@@ -14,10 +14,6 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 - Build upon the good demos (making them more complete).
 - Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
 
-The following diagram (WIP) summarizes the API-doc ecosystem. 
-
-![image](https://github.com/user-attachments/assets/c11765ef-39c1-456f-a7c8-22c08ac229cc)
-
 
 <br>
 
