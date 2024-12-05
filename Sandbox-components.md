@@ -4,13 +4,16 @@ The following diagram (WIP) summarizes the API-doc ecosystem.
 
 ![image](https://github.com/user-attachments/assets/c11765ef-39c1-456f-a7c8-22c08ac229cc)
 
-### Examples
+## Examples
 
-#### Simple swagger on localhost PC
+### Simple swagger on localhost PC
 
 ![image](https://github.com/user-attachments/assets/1c391660-96f2-4778-8a73-b09f94e40567)
 
+### Example with all the bells and whistles
 
+
+![image](https://github.com/user-attachments/assets/cd0c5045-3199-46db-ad8f-41d98837156a)
 
 
 
