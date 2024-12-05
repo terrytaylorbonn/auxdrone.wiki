@@ -2,7 +2,7 @@
 
 <br>
 
-The API sandbox project demonstrates API and API doc tools. Recent examples include: 
+The API sandbox project demonstrates API and API doc tools. A recent example: 
 - 24.1126: **[http://terra.ziptieai.net](http://terra.ziptieai.net/)** (Django, Docker, ECS, EC2, using Terraform; will add SSL soon) (docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br>
