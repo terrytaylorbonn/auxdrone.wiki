@@ -1,4 +1,4 @@
-24.1204 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1205 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
 <br>
 
@@ -14,7 +14,7 @@ Overview
 <br>
 
 API sandbox "deliverables" include:
-- [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc)
+- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc)
 - [Git repos](https://github.com/terrytaylorbonn)  
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs
 
