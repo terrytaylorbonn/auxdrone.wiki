@@ -6,7 +6,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 
 Overview
 - 1 Deployment history doc
-- 2 Drone sites
+- 2 Website deployments (drones) 
 - 3 API/doc deployments
   - 3.1 Current
   - 3.2 Previous
