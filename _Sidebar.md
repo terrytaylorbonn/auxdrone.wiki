@@ -14,7 +14,7 @@
 **[API sandbox](API-sandbox)**
   - [Why a sandbox?](Why-a-sandbox)
   - [Sandbox components](Sandbox-components)
-  - **[Deployment history](Demo-deployments)**  
+  - **[Deployments](Demo-deployments)**  
 
 
 <!-- - [The goal](The-goal) -->
