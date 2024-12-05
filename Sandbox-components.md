@@ -1,6 +1,6 @@
 24.1205
 
-The following diagram (WIP) summarizes the API-doc sandbox ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. This is my original concept (I think it makes sense).
+The following diagram (WIP) summarizes the API-doc sandbox ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. This is my original diagram (I think it makes sense).
 
 ![image](https://github.com/user-attachments/assets/c11765ef-39c1-456f-a7c8-22c08ac229cc)
 
