@@ -2,19 +2,17 @@
 
 <br>
 
-[Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
-
-<br>
-
 The API sandbox project demonstrates API and API doc tools. Recent examples include: 
 - 24.1126: **[http://terra.ziptieai.net](http://terra.ziptieai.net/)** (Django, Docker, ECS, EC2, using Terraform; will add SSL soon) (docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br>
-
-API sandbox "deliverables" include:
-- [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc)
-- [Git repos](https://github.com/terrytaylorbonn)  
-- [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs
+Overview
+- [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
+- [Sandbox components](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-components)
+- API sandbox "deliverables" include:
+  - [Demo (web) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc)
+  - [Git repos](https://github.com/terrytaylorbonn)  
+  - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docs
 
 <!-- - [API sandbox docx (overview/planning)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (v01 24.1128):
   - Currently lists all docx files (~125). 
