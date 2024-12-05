@@ -16,7 +16,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 
 The following diagram (WIP) summarizes the API-doc ecosystem. 
 
-![image](https://github.com/user-attachments/assets/8b683e78-513a-4b7f-95dc-e7cd63d9a4fa)
+![image](https://github.com/user-attachments/assets/deb662f4-58d9-44cc-8a7d-afd362b2933d)
 
 
 <br>
