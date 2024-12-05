@@ -14,6 +14,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 - Build upon the good demos (making them more complete).
 - Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of the typical official docs run-around verbiage).
 
+![image](https://github.com/user-attachments/assets/19635010-53b8-4590-bdb0-e2185307b73e)
 
 
 <br>
