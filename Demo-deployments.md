@@ -14,21 +14,20 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 - Build upon the good demos (making them more complete).
 - Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
 
-
 <br>
 
-## 2 API/doc deployments 
-
-
-### 2.1 Drone sites 
+### 2 Drone sites 
 ZiptieAI was originally created as the documentation site for the AI drones I built in 2024 (not part of the API sandbox, but listed here in any case).
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
 
 
+<br>
 
-### 2.2 Current 
+## 3 API/doc deployments 
+
+### 3.1 Current 
 
 Free sites:
 - (ON) [ttaylor502.pythonanywhere.com](https://ttaylor502.pythonanywhere.com/) [(#131 OK)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 24.1122 v01 very basic app; <br> [swagger added 24.1123](https://ttaylor502.pythonanywhere.com/api/v1/swagger/schema/) (the manually added ping endpoint works)
@@ -50,7 +49,7 @@ AWS:
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
-### 2.3 Previous
+### 3.2 Previous
 These have been turned OFF or DELETED to minimize AWS costs. 
 
 - 5.1 EC2 nodejs (JS)
