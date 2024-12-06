@@ -2,7 +2,7 @@
 
 The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. This is my original diagram (I think it makes sense).
 
-![image](https://github.com/user-attachments/assets/971d3396-38e3-4f14-bba6-f7f3400901fc)
+![image](https://github.com/user-attachments/assets/57180640-cbbe-48a1-a934-1c3c305d5a6e)
 
 <br> 
 
