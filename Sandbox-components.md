@@ -25,7 +25,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 - End user
   - Browser or postman on local pc
 
-    ![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
+  ![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
 
 
 ### Example with all the bells and whistles
