@@ -14,8 +14,8 @@ This wiki has 2 main parts:
   - APIs (REST) ([1 APIs / API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs)) 
   - API-docs (mainly Swagger-based) ([1 APIs / API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs))
   - AWS ([2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS))
-  - Git
-  - CI/CD (mainly GitActions) 
+  - Git ([3 Code](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code))
+  - CI/CD (mainly GitActions) ([3 Code](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code))
 
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
