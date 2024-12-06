@@ -2,7 +2,7 @@
 
 The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. 
 
-*The diagrams are my original. I've not found such diagrams that show (from this logical perspective) what we are building.*
+*This conceptual depiction of the entirei ecosystem is my original.*
 
 <br> 
 
