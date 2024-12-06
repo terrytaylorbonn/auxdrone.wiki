@@ -12,7 +12,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 
 ## Examples
 
-### Simple swagger on localhost PC
+### 1 Simple swagger on localhost PC
 
 - Local pc
   - dev pc win11
@@ -28,7 +28,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
   ![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
 
 
-### Example with all the bells and whistles
+### 2 Example with all the bells and whistles
 
 - Local PC
   - Dev PC = my local pc.
