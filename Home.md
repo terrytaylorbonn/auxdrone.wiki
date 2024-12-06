@@ -1,4 +1,4 @@
-24.1130
+24.1206
 
 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446)
@@ -12,9 +12,10 @@ This wiki has 2 main parts:
 
 - **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on tech demos for:
   - APIs
-  - API docs (primarily Swagger)
-  - Websites 
-  - AWS deployments
+  - API-docs (mainly Swagger-based)
+  - AWS 
+  - Git
+  - CI/CD (mainly GitActions) 
 
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
