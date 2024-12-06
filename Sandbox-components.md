@@ -1,4 +1,4 @@
-24.1206
+24.1206 ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
 
 The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. 
 
