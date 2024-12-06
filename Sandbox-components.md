@@ -21,7 +21,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
   - localhost (only access from the dev pc)
   - use browser, postman, etc
 
-![image](https://github.com/user-attachments/assets/1c391660-96f2-4778-8a73-b09f94e40567)
+![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
 
 
 ### Example with all the bells and whistles
