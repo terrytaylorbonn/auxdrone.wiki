@@ -1,6 +1,8 @@
 24.1206
 
-The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. This is my original diagram (I think it makes sense).
+The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. 
+- 
+
 
 ![image](https://github.com/user-attachments/assets/57180640-cbbe-48a1-a934-1c3c305d5a6e)
 
