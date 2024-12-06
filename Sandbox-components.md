@@ -4,6 +4,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 
 *The diagrams are my original. I've not found such diagrams that show (from this logical perspective) what we are building.*
 
+<br> 
 
 ![image](https://github.com/user-attachments/assets/57180640-cbbe-48a1-a934-1c3c305d5a6e)
 
