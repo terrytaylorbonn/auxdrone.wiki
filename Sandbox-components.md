@@ -18,7 +18,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem (diagram source
 ### Example with all the bells and whistles
 
 
-![image](https://github.com/user-attachments/assets/d72d531f-fb4c-41d1-bcc2-ec5a540ddcee)
+![image](https://github.com/user-attachments/assets/a09e05b0-30ca-4335-8031-037b29233566)
 
 
 
