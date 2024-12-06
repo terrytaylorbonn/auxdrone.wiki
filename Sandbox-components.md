@@ -23,7 +23,6 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 - End user
   - Browser or postman on local pc
 
-<br>
 
   ![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
 
@@ -46,7 +45,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 - End user
   - A front end (maybe React, whatever)
 
-<br>
+
 
   ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
 
