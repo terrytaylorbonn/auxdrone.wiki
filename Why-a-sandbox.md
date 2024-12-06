@@ -1,9 +1,9 @@
-24.1205 WIP
+24.1206 WIP ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
 
 Basic hands-on sandbox knowledge of a variety of API and API-doc tools allows me to 
 - Recommend the best (API-doc generation and publishing) tools for any API doc project. 
 - Create a proof-of-concept demo ASAP.
-- Quickly deep dive into any tool if required (my rough-draft docx's in the Gdrives are detailed and accurate). 
+- Quickly deep dive into any tool if required (my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail my hands-on demos). 
 
 #### Why this is important
 
