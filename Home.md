@@ -13,7 +13,7 @@ This wiki has 2 main parts:
 - **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on tech demos for:
   - APIs (REST) ([1 APIs / API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs)) 
   - API-docs (mainly Swagger-based) ([1 APIs / API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs))
-  - AWS 
+  - AWS ([2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS))
   - Git
   - CI/CD (mainly GitActions) 
 
