@@ -20,6 +20,10 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
   - files backed up on github (manually pushed)
   - localhost (only access from the dev pc)
   - use browser, postman, etc
+- GIT
+  - manually backed up to github
+- End user
+  - Browser or postman on local pc
 
 ![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
 
