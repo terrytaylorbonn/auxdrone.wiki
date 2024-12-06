@@ -9,8 +9,14 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem (diagram source
 
 ## Examples
 
-
 ### Simple swagger on localhost PC
+
+- Local pc
+  - dev pc win11
+  - swagger file that define api / served by nodejs
+  - files backed up on github (manually pushed)
+  - localhost (only access from the dev pc)
+  - use browser, postman, etc
 
 ![image](https://github.com/user-attachments/assets/1c391660-96f2-4778-8a73-b09f94e40567)
 
