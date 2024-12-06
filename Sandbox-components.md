@@ -45,7 +45,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 - End user
   - A front end (maybe React, whatever)
 
-    ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
+  ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
 
 
 
