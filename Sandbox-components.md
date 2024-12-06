@@ -28,7 +28,11 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 
 <br>
 
-## Example 2: All the bells and whistles
+## Example 2: Django on PythonAnywhere (TODO)
+
+<br>
+
+## Example 3: All the bells and whistles
 
 - Local PC
   - Dev PC = my local pc.
