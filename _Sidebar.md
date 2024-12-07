@@ -39,7 +39,7 @@
 **[3 API manage](3-API-management)**
   - [*(IBM/Mule/Apigee/Kong)*](API-management)
 
-**[4 Front end](4-Front-end)**
+**[4 Front ends](4-Front-end)**
 
 **[5 Other (3 Code)](3-Code)**
   - [3.1 Git](3.4-Git)
