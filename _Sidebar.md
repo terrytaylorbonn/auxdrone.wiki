@@ -18,7 +18,7 @@
 
 
 
-**[1 Dev local (APIs / API docs)](1-APIs-and-API-docs)**  
+**[1 Dev local](1-APIs-and-API-docs)**  
   - [1.1 API-docs only](1.1-API-doc-only) 
   - [1.2 API only](1.2-API-only) 
   - [1.3 API + API-docs](1.3-API-with-API-doc) 
@@ -28,7 +28,7 @@
     - [*(Django)*](django-vercel)
 
 
-**[2 Deploy (AWS)](2-AWS)**
+**[2 Deploy (AWS)]**
   - [2.1 Non-AWS API/doc deploy](1.4-Deploy-(non‐AWS)) 
   - [2.2 AWS API deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
     - [2.2b Terraform](2.1b-Terraform)
@@ -41,7 +41,7 @@
 
 **[4 Front ends](4-Front-end)**
 
-**[5 Other (3 Code)](3-Code)**
+**[5 Other](3-Code)**
   - [5.1 Git](3.4-Git)
   - [5.2 AWS](2.2-AWS-other)
     - [*AWS certification*](2.4-AWS-certification)
