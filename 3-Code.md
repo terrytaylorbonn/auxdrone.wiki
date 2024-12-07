@@ -3,7 +3,7 @@
 # 5 Other
 
 
-- [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
+- [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git) (a lot of functionality in Git to learn)
 - [5.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other)
   - [AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
   - [AWS todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AWS-todo)
