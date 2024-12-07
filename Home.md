@@ -1,4 +1,4 @@
-24.1206
+24.1207
 
 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446)
@@ -11,11 +11,11 @@ This wiki has 2 main parts:
 <br>
 
 - **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on tech demos for:
-  - APIs (REST) ([1 APIs / API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs)) 
-  - API-docs (mainly Swagger-based) ([1 APIs / API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs))
-  - AWS ([2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS))
-  - Git ([3 Code](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code))
-  - CI/CD (mainly GitActions) ([3 Code](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code))
+  - APIs (REST) + API-docs (mainly Swagger-based) on localhost ([1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs)) 
+  - [2 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS)
+  - [3 API management (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
+  - [4 Front ends (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
+  - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code) (Git, AWS, ...)
 
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
