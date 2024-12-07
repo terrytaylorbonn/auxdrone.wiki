@@ -37,7 +37,7 @@
 
 
 **[3 API management](3-API-management)**
-  - [*(IBM/Mule/Apigee/Kong)*](API-management)
+<!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
 
 **[4 Front ends](4-Front-end)**
 
