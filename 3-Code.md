@@ -1,16 +1,26 @@
 24.1206 [Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)
 
 
-This part is (FUTURE) more of a deep dive into 
-- [3.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
-- [3.2 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger)
-- [3.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
-- [3.6 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3.6-Etc) (network, confluence, jira)
+Etc
+- [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
+- [5.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other)
+  - [AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
+  - [AWS todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AWS-todo)
+- [5.3 Etc](https://github.com/terrytaylorbonn/auxdrone/wiki/3.6-Etc)
+
 
 <br>
 <br>
 
 <!-- 
+
+ 
+- [3.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
+- [3.2 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger)
+- [3.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
+- [3.6 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3.6-Etc) (network, confluence, jira)
+
+
 - [3.3 Python](https://github.com/terrytaylorbonn/auxdrone/wiki/3.3-Python)
 - [3.4 Javascript](https://github.com/terrytaylorbonn/auxdrone/wiki/3.2-JavaScript)
 -->
