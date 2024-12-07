@@ -17,12 +17,7 @@
   - **[Deployments](Demo-deployments)**  
 
 
-<!-- - [The goal](The-goal) -->
 
-
-<!-- was 63 
-  - [1.0 Django](1.1b-Django) 
--->
 **[1 APIs / API docs](1-APIs-and-API-docs)**  
   - [1.1 API-docs only](1.1-API-doc-only) 
   - [1.2 API only](1.2-API-only) 
@@ -33,6 +28,34 @@
     - [*(Django)*](django-vercel)
     - [*(IBM/Mule/Apigee/Kong)*](API-management)
 
+
+**[2 AWS](2-AWS)**
+  - [2.1 AWS API deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+    - [2.1b Terraform](2.1b-Terraform)
+  - [2.2 AWS other](2.2-AWS-other)
+  - [2.3 AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
+  - [2.4 AWS certification](2.4-AWS-certification)
+  - [*(2.5 AWS todo)*](2.5-AWS-todo)
+
+
+**[3 Code](3-Code)**
+  - [3.1 Git](3.4-Git)
+  - [3.2 Swagger](3.1-Swagger)
+  - [3.5 CI/CD](3.5-CICD)
+  - [3.6 Other](3.6-Etc)
+
+
+
+<!-- ========================================================= -->
+<!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
+
+<!-- was 61 -->
+<!-- - [The goal](The-goal) -->
+
+
+<!-- was 63 
+  - [1.0 Django](1.1b-Django) 
+-->
 <!-- 
   - [63.0a Demos](63.0a-Demos) 
   - [63.0b Concepts](63.0b-Concepts) 
@@ -45,24 +68,6 @@
 -->
 
 <!-- was 62 -->
-**[2 AWS](2-AWS)**
-  - [2.1 AWS API deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
-    - [2.1b Terraform](2.1b-Terraform)
-  - [2.2 AWS other](2.2-AWS-other)
-  - [2.3 AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
-  - [2.4 AWS certification](2.4-AWS-certification)
-  - [*(2.5 AWS todo)*](2.5-AWS-todo)
-
-<!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
-
-<!-- was 61 -->
-**[3 Code](3-Code)**
-  - [3.1 Git](3.4-Git)
-  - [3.2 Swagger](3.1-Swagger)
-  - [3.5 CI/CD](3.5-CICD)
-  - [3.6 Other](3.6-Etc)
-
-
 
 <!--
   - [3.3 Python](3.3-Python)
