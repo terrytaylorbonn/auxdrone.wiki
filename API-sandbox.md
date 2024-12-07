@@ -24,15 +24,6 @@ API sandbox "deliverables" include:
 - [Git repos](https://github.com/terrytaylorbonn)  
 - [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (docx docs)
 
-<!-- - [API sandbox docx (overview/planning)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (v01 24.1128):
-  - Currently lists all docx files (~125). 
-  - Will gradually morph into an overview (especially of current and past deployments; its a bit expensive to keep more than a few deployments running on AWS) and planning doc.
-  - Long term goal is to create complex full examples based on these (some rather simple) hands-on examples.  
-
-- This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) 
-- 
--->
-
 
 <br>
 
@@ -40,7 +31,7 @@ API sandbox "deliverables" include:
 
 
 
-The API sandbox wiki has 4 main sections:
+The API sandbox wiki has 5 main sections:
 - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
   - API docs: Swagger, Sphinx, Swashbuckle.  
@@ -67,6 +58,15 @@ The API sandbox wiki has 4 main sections:
   - Git, Swagger, Python, JavaScript, Typescript, CI/CD. 
 
 -->
+<!-- - [API sandbox docx (overview/planning)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) (v01 24.1128):
+  - Currently lists all docx files (~125). 
+  - Will gradually morph into an overview (especially of current and past deployments; its a bit expensive to keep more than a few deployments running on AWS) and planning doc.
+  - Long term goal is to create complex full examples based on these (some rather simple) hands-on examples.  
+
+- This [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/Home) 
+- 
+-->
+
 
 
 
