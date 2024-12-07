@@ -31,7 +31,7 @@ API sandbox "deliverables" include:
 
 
 
-The API sandbox wiki has 5 main sections:
+The API sandbox wiki has 5 main sections (see diagram below):
 - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
   - API docs: Swagger, Sphinx, Swashbuckle.  
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
