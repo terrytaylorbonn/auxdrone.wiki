@@ -2,7 +2,7 @@
 
 <br>
 
-**I reorg'd (yet again) this site 24.1207.**
+*I reorganized this site 24.1207.*
 
 <br>
 
