@@ -41,14 +41,16 @@ API sandbox "deliverables" include:
 
 
 The API sandbox wiki has 4 main sections:
-- [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
+- [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
   - API docs: Swagger, Sphinx, Swashbuckle.  
   - Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK.
-- [2 AWS](2-AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+- [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS)  [2 AWS](2-AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - API/doc deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
   - Other AWS (including CodeCatalyst, certification)
-- [3 Code](3-Code) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
+- [3 API manage](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
+- [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
+- [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)  [3 Code](3-Code) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Git, Swagger, Python, JavaScript, Typescript, CI/CD. 
 
 ![image](https://github.com/user-attachments/assets/9804484e-7702-4f98-8551-30095218ba0b)
