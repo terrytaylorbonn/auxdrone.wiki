@@ -42,11 +42,11 @@
 **[4 Front ends](4-Front-end)**
 
 **[5 Other (3 Code)](3-Code)**
-  - [3.1 Git](3.4-Git)
-  - [2.2 AWS other](2.2-AWS-other)
-  - [2.4 AWS certification](2.4-AWS-certification)
-  - [*(2.5 AWS todo)*](2.5-AWS-todo)
-  - [3.6 Other](3.6-Etc)
+  - [5.1 Git](3.4-Git)
+  - [5.2 AWS](2.2-AWS-other)
+    - [*2.4 AWS certification*](2.4-AWS-certification)
+    - [*(2.5 AWS todo)*](2.5-AWS-todo)
+  - [3.6 Etc](3.6-Etc)
 
 
 
