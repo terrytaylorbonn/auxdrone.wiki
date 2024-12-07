@@ -1,5 +1,7 @@
 24.1207 [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
 
+# 1 Dev local
+
 <!-- . 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
 - [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django). Currently taking a course with Django as the final project.
