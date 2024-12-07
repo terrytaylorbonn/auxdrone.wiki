@@ -2,7 +2,7 @@
 
 # 5 Other
 
-Etc
+
 - [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git)
 - [5.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other)
   - [AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
