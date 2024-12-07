@@ -31,7 +31,7 @@
   - [*(1.5 API todo)*](1.5-API-todo)
     - [*(astro.build)*](astro.build)
     - [*(Django)*](django-vercel)
-    - [*(IBM/Mule/Apigee/Kong)*](django-vercel)
+    - [*(IBM/Mule/Apigee/Kong)*](API-management)
 
 <!-- 
   - [63.0a Demos](63.0a-Demos) 
