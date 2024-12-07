@@ -45,7 +45,7 @@ The API sandbox wiki has 5 main sections (see diagram below):
   - Vue, React, Svelte, ... (or just browser, Postman, Swagger UI)
 - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Git
-  - AWS (including certification)
+  - AWS certification
   
    ![image](https://github.com/user-attachments/assets/e8785fad-89a7-44f4-b124-ab3bed804050)
 
