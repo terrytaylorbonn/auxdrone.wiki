@@ -1,4 +1,4 @@
-24.1206 ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
+24.1207 ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
 
 The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. 
 
@@ -6,7 +6,7 @@ The following diagram (WIP) summarizes the API/API-doc ecosystem. Each deploymen
 
 <br> 
 
-![image](https://github.com/user-attachments/assets/57180640-cbbe-48a1-a934-1c3c305d5a6e)
+![image](https://github.com/user-attachments/assets/06591310-f6b3-47d7-97d2-2aac218a8a43)
 
 <br> 
 
