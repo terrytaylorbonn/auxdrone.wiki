@@ -39,7 +39,7 @@ The API sandbox wiki has 5 main sections:
   - Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK.
   - AWS deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
   - CI/CD, CodeCatalyst
-- [3 API manage](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
+- [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
   - API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
 - [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
   - Vue, React, Svelte, ...
