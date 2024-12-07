@@ -3,7 +3,7 @@
 # 2 Deploy
 
 - [2.1 Deploy (non-AWS)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Deploy-(non%E2%80%90AWS)). The API/API-docs are published with non-AWS tools (PythonAnywhere, Ngrok, Gitbook, GCP/Azure, Railway, Scalar, etc).
-- [2.2 AWS API](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs). ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
+- [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs). ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
 - [2.3 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
 - [2.4 AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-AWS-CodeCatalyst)
 
