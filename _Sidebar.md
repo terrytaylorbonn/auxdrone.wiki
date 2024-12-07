@@ -28,7 +28,7 @@
     - [*(Django)*](django-vercel)
 
 
-**[2 Deploy (AWS)]**
+**[2 Deploy](2-AWS)**
   - [2.1 Non-AWS API/doc deploy](1.4-Deploy-(non‐AWS)) 
   - [2.2 AWS API deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
     - [2.2b Terraform](2.1b-Terraform)
