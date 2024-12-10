@@ -15,7 +15,7 @@ This wiki has 2 main parts:
   - [2 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS) 
   - [3 API management (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
   - [4 Front ends (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
-  - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code) (Git, AWS, ...)
+  - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code)
 
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
