@@ -29,8 +29,8 @@
 
 
 **[2 Deploy](2-AWS)**
-  - [2.1 Non-AWS API/doc deploy](1.4-Deploy-(non‐AWS)) 
-  - [2.2 AWS API deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+  - [2.1 Non-AWS deploy](1.4-Deploy-(non‐AWS)) 
+  - [2.2 AWS deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
     - [2.2b Terraform](2.1b-Terraform)
   - [2.3 CI/CD](3.5-CICD)
     - [2.4 AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
