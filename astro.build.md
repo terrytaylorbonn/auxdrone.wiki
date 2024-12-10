@@ -1,4 +1,7 @@
-24.1204
+24.1210
+
+
+- [#237_(OK-TODO)_astro.build_TRAVERSY_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Too complex. Vercel/netlify deployments did not work (with his finaly GIT code).  
 
 
 #### TODO 24.1204
