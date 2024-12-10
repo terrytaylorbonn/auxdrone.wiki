@@ -6,7 +6,7 @@ Click on one of the docx # links below (such as "[#220](https://drive.google.com
 
 Overview
 - 1 Deployment history doc
-- 2 Website deployments (drones) 
+- 2 Terraform 
 - 3 API/doc deployments
   - 3.1 Current
   - 3.2 Previous
@@ -24,12 +24,9 @@ Overview
 
 <br>
 
-## 2 Website deployments (drones) 
-ZiptieAI was originally created as the documentation site for the AI drones I built in 2024 (not part of the API sandbox, but listed here in any case). In the future I might want to focus on website deployments (so I list these drone examples here).
-- **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
-- **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
+## 2 Terraform
 
-
+Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) demos test Terraform apply/destroy's.
 
 <br>
 
