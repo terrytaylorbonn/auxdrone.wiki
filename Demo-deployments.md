@@ -28,7 +28,7 @@ Overview
 
 ## 2 Terraform
 
-Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP) documents Terraform tests (test sites are always destroyed after testing is complete).
+Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP) documents Terraform tests (test sites are always destroyed after testing).
 
 <br>
 
