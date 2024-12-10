@@ -1,13 +1,23 @@
-24.1207 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1210 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 # 2 Deploy
+
+- [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Deploy-(non%E2%80%90AWS)) (PythonAnywhere, Ngrok, Gitbook, Railway, Scalar, etc).
+- [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs) (ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda).
+- [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP-deploy)
+- [2.4 Terraform](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1b-Terraform)
+- [2.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
+  - [2.6b AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-AWS-CodeCatalyst)
+- [(2.6 Deploy todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-Deploy-todo)
+
+<!-- 
 
 - [2.1 Deploy (non-AWS)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Deploy-(non%E2%80%90AWS)). The API/API-docs are published with non-AWS tools (PythonAnywhere, Ngrok, Gitbook, GCP/Azure, Railway, Scalar, etc).
 - [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs). ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
 - [2.3 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/3.5-CICD)
 - [2.4 AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-AWS-CodeCatalyst)
 
-<!-- 
+
 - [2.2 AWS other](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS-other). Billing, Security/Cognito/IAM, CI/CD, Networking, AI.
 - [2.4 AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-AWS-certification)
 - [(2.5 AWS todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-AWS-todo)
