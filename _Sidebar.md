@@ -29,12 +29,12 @@
 
 
 **[2 Deploy](2-AWS)**
-  - [2.1 Non-AWS deploy](1.4-Deploy-(non‐AWS)) 
-  - [2.2 AWS deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
-    - [2.2b Terraform](2.1b-Terraform)
-  - [2.3 CI/CD](3.5-CICD)
-    - [2.3b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
-  - [*(2.4 Deploy todo)*](2.4-Deploy-todo)
+  - [2.1 Non-AWS/GCP deploy](1.4-Deploy-(non‐AWS)) 
+  - [2.2 AWS/GCP deploy](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+  - [2.3 Terraform](2.1b-Terraform)
+  - [2.4 CI/CD](3.5-CICD)
+    - [2.4b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
+  - [*(2.5 Deploy todo)*](2.4-Deploy-todo)
 
 **[3 API management](3-API-management)**
 <!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
