@@ -17,7 +17,7 @@ Intro
 <br>
 
 API sandbox "deliverables" include:
-- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments) 
+- **[Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)**
 - [Git repos](https://github.com/terrytaylorbonn)  
 - [Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
