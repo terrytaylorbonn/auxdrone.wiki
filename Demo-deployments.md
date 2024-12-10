@@ -38,7 +38,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 ### 3.1 Current 
 
 #### Heroku (not free)
-- (ON) [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) 24.1207. See also [#238](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) that shows how to deploy flask on heroku.
+- (ON) [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) 24.1207. See also [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that shows how to deploy flask on heroku.
 
 #### PythonAnywhere
 - (ON) [ttaylor502.pythonanywhere.com](https://ttaylor502.pythonanywhere.com/) [(#131 OK)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 24.1122 v01 very basic app; <br> [swagger added 24.1123](https://ttaylor502.pythonanywhere.com/api/v1/swagger/schema/) (the manually added ping endpoint works)
@@ -53,7 +53,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 - (ON) [railyway / swagger](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
 
 #### Render X
-- (ON (free plan delay during spinup)) [render 24.1209](https://render-flask-deployment-qg5s.onrender.com/) [#238](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
+- (ON (free plan delay during spinup)) [render 24.1209](https://render-flask-deployment-qg5s.onrender.com/) [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
 #### AWS
