@@ -14,7 +14,12 @@ This deployment (v01 on 24.1211) has the following
 
 ![image](https://github.com/user-attachments/assets/39e4cb65-3688-40f7-8a86-ae3e4a0455ab)
 
+The demo for this initial version is very simple: Open a URL on :8000 (Django) that displays data from an API endpoint on :8080 (Flask).
+
 ![image](https://github.com/user-attachments/assets/8db29f90-8e1f-4082-8e77-1c000bc063ce)  ![image](https://github.com/user-attachments/assets/bd4d1c50-6691-423a-9c2a-22796d057854)
+
+![image](https://github.com/user-attachments/assets/6c4e4061-45b6-460f-8c91-2cf499ea64a3)
+
 
 
 
