@@ -1,7 +1,5 @@
 24.1210 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-# 2 Deploy
-
 - [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Deploy-(non%E2%80%90AWS)) (PythonAnywhere, Ngrok, Gitbook, Railway, Scalar, etc).
 - [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs) (ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda).
 - [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP-deploy)
