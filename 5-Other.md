@@ -1,6 +1,5 @@
 24.1207 [Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)
 
-# 5 Other
 
 
 - [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git) (a lot of functionality in Git)
