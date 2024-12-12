@@ -1,6 +1,5 @@
 24.1212 ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
 
-# Deployment examples
 
 The goal is to created example deployments that demo the core functionality using different components. 
 - 1 Django (frontend) / Flask (backend) example (on localhost)
