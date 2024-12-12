@@ -2,30 +2,13 @@
 
 # Deployment components
 
-
-## Example 1: Simple swagger on localhost PC
-
-- Local pc
-  - dev pc win11
-  - swagger file that define api / served by nodejs
-  - files backed up on github (manually pushed)
-  - localhost (only access from the dev pc)
-  - use browser, postman, etc
-- GIT
-  - manually backed up to github
-- End user
-  - Browser or postman on local pc
+## Example 1: #240, 244
 
 
-  ![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
 
 <br>
 
-## Example 2: Django on PythonAnywhere (TODO)
-
-<br>
-
-## Example 3: All the bells and whistles
+## Example 2: All the bells and whistles
 
 - Local PC
   - Dev PC = my local pc.
@@ -46,7 +29,7 @@
 
   ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
 
-## 3 Summary diagram
+## Summary
 
 The following diagram (WIP) summarizes the possible components of a typical deployment. Each deployment would be a variation/subset of what is shown in this diagram. 
 
@@ -58,7 +41,26 @@ The following diagram (WIP) summarizes the possible components of a typical depl
 
 
 
-<!-- 
+<!-- ======================================================================
+
+## Example 1: Simple swagger on localhost PC
+
+- Local pc
+  - dev pc win11
+  - swagger file that define api / served by nodejs
+  - files backed up on github (manually pushed)
+  - localhost (only access from the dev pc)
+  - use browser, postman, etc
+- GIT
+  - manually backed up to github
+- End user
+  - Browser or postman on local pc
+
+
+  ![image](https://github.com/user-attachments/assets/d75e8557-7dae-403f-ac52-9cda652e0a9a)
+
+
+
 [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. I will 
 - Keep only the good youtube demos/content.
 - Reuse snippets between demos.
