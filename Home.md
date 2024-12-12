@@ -11,9 +11,6 @@ This wiki has 2 main parts:
 <br>
 
 - **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on tech demos for:
-
-<br>
-
   - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) (APIs (REST) + API-docs (mainly Swagger-based) on localhost)  
   - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) 
   - [3 API management (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
