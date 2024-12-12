@@ -28,12 +28,12 @@
     - [*(Django)*](django-vercel)
 
 
-**[2 Deploy](2-AWS)**
-  - [2.1 Non-AWS/GCP](1.4-Deploy-(non‐AWS)) 
-  - [2.2 AWS](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+**[2 Deploy](2-Deploy)**
+  - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
+  - [2.2 AWS](2.2-AWS) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
   - [2.3 GCP](2.3-GCP)
-  - [2.4 Terraform](2.1b-Terraform)
-  - [2.5 CI/CD](2.3-CICD)
+  - [2.4 Terraform](2.4-Terraform)
+  - [2.5 CI/CD](2.5-CICD)
     - [2.5b AWS CodeCatalyst](2.5b-AWS-CodeCatalyst)
   - [*(2.6 Deploy todo)*](2.6-Deploy-todo)
 
