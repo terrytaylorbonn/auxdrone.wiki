@@ -3,13 +3,13 @@
 # Deployment components
 
 The goal is to created example deployments that demo the core functionality using different components. 
-- 1 Simple example (OK)
+- 1 Simple example 
 - 2 More complex example (TODO)
 - 3 Generic example
 
 <br>
 
-## 1 Simple example (OK)
+## 1 Simple example
 
 This deployment (v01 on 24.1211) has the following
 - Frontend (see docx [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details)
