@@ -22,7 +22,7 @@
   - [1.1 API-docs](1.1-API-doc-only) 
   - [1.2 API](1.2-API-only) 
   - [1.3 API + API-docs](1.3-API-with-API-doc) 
-  - [1.4 Swagger](3.1-Swagger)
+  - [1.4 Swagger](1.4-Swagger)
   - [*(1.5 API todo)*](1.5-API-todo)
     - [*(astro.build)*](astro.build)
     - [*(Django)*](django-vercel)
