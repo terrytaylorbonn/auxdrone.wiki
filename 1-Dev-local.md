@@ -14,7 +14,7 @@
   - other tool (such as Sphinx) 
 - [1.2 API only](1.2-API-only). No API doc.  
 - [1.3 API + API-doc](1.3-API-with-API-doc). The app implements the API and generates the Swagger file. 
-- [1.4 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/3.1-Swagger)
+- [1.4 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
 
 
