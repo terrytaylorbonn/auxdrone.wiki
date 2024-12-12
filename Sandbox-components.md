@@ -18,7 +18,8 @@ The demo for this initial version is very simple: Open a URL on :8000 (Django) t
 
 ![image](https://github.com/user-attachments/assets/8db29f90-8e1f-4082-8e77-1c000bc063ce)  ![image](https://github.com/user-attachments/assets/bd4d1c50-6691-423a-9c2a-22796d057854)
 
-![image](https://github.com/user-attachments/assets/6c4e4061-45b6-460f-8c91-2cf499ea64a3)
+![image](https://github.com/user-attachments/assets/6c4e4061-45b6-460f-8c91-2cf499ea64a3)  ![image](https://github.com/user-attachments/assets/3316afe9-575b-4b4f-8842-d0cb62c623b4)
+
 
 
 
