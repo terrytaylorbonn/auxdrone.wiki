@@ -1,4 +1,4 @@
-24.1210 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) *(I reorganized this site 24.1207)*
+24.1212 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) *(I reorganized this site 24.1207)*
 
 <br>
 
@@ -10,14 +10,14 @@ The API sandbox project demonstrates API and API doc tools. Recent examples:
 
 Intro
 - [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
-- [Sandbox components](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-components)
+- [Deployment components](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-components)
 <!-- (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc) -->
 
 
 <br>
 
 API sandbox "deliverables" include:
-- **[Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)**
+- **[Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Demo-deployments)**
 - [Git repos](https://github.com/terrytaylorbonn)  
 - [Gdrive docs](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
 
