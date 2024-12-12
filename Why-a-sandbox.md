@@ -1,7 +1,7 @@
 24.1212 ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
 
-I created the demo deployments in this sandbox to get a better understanding of the latest API/API-doc tools so that I can 
-- Recommend the best tools (for API-doc generation and publishing) for any API doc project. 
+I created the demo deployments of the latest API/API-doc tools in this sandbox so that I can 
+- Recommend the best tools for API doc project. 
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool (my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail my previous tests). 
 
