@@ -53,7 +53,7 @@ The following diagram (WIP) shows a generic deployment.
 
 <br> 
 
-  ![image](https://github.com/user-attachments/assets/1eef7436-f2ad-4b7a-a354-da507d90534c)
+  ![image](https://github.com/user-attachments/assets/84a395dc-ce06-4c27-88f8-6dd53105c01a)
 
 
 <!-- ======================================================================
