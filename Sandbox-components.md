@@ -7,6 +7,8 @@ The goal is to created example deployments that demo the core functionality usin
 - 2 More complex example (TODO)
 - 3 Generic example
 
+<br>
+
 ## 1 Simple example (OK)
 
 This deployment (v01 on 24.1211) has the following
@@ -26,10 +28,8 @@ The demo for this initial version is very simple: Open a URL on :8000 (Django) t
 ![image](https://github.com/user-attachments/assets/6c4e4061-45b6-460f-8c91-2cf499ea64a3)  ![image](https://github.com/user-attachments/assets/3316afe9-575b-4b4f-8842-d0cb62c623b4)
 
 
-
-
-
 <br> 
+
 ## 2 More complex example (TODO)
 
 - Local PC
@@ -47,9 +47,9 @@ The demo for this initial version is very simple: Open a URL on :8000 (Django) t
 - End user
   - A front end (maybe React, whatever)
 
-
-
   ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
+
+<br>
 
 ## 3 Generic example
 
@@ -59,7 +59,6 @@ The following diagram (WIP) summarizes the possible components of a typical depl
 
 ![image](https://github.com/user-attachments/assets/06591310-f6b3-47d7-97d2-2aac218a8a43)
 
-<br> 
 
 
 
