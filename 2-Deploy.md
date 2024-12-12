@@ -1,5 +1,15 @@
 24.1210 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+- [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-Non-AWS-GCP)
+- [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS)
+- [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP)
+- [2.4 Terraform](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-Terraform)
+- [2.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-CICD)
+  - [2.5b AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5b-AWS-CodeCatalyst)
+- [(2.6 Deploy todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.6-Deploy-todo)
+
+---------
+
 - [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Deploy-(non%E2%80%90AWS)) (PythonAnywhere, Ngrok, Gitbook, Railway, Scalar, etc).
 - [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-AWS-hosted-web-with-API-docs) (ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda).
 - [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP-deploy)
