@@ -1,12 +1,7 @@
-24.1207 ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
+24.1212 ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm))
 
-The following diagram (my original conceptual depiction; WIP) summarizes the API/API-doc ecosystem. Each deployment would be a variation/subset of what is shown in this diagram. 
+# Deployment components
 
-<br> 
-
-![image](https://github.com/user-attachments/assets/06591310-f6b3-47d7-97d2-2aac218a8a43)
-
-<br> 
 
 ## Example 1: Simple swagger on localhost PC
 
@@ -50,6 +45,16 @@ The following diagram (my original conceptual depiction; WIP) summarizes the API
 
 
   ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
+
+## 3 Summary diagram
+
+The following diagram (WIP) summarizes the possible components of a typical deployment. Each deployment would be a variation/subset of what is shown in this diagram. 
+
+<br> 
+
+![image](https://github.com/user-attachments/assets/06591310-f6b3-47d7-97d2-2aac218a8a43)
+
+<br> 
 
 
 
