@@ -4,7 +4,7 @@
 
 The goal is to created example deployments that demo the core functionality using different components. 
 - 1 Simple example 
-- 2 More complex example (TODO)
+- 2 More complex example
 - 3 Generic example
 
 <br>
@@ -29,7 +29,9 @@ The demo for this initial version is very simple: Open a URL on :8000 (Django) t
 
 <br> 
 
-## 2 More complex example (TODO)
+## 2 More complex example 
+
+See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 - Local PC
   - Dev PC = my local pc.
