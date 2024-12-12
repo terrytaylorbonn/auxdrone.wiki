@@ -10,7 +10,7 @@ The API sandbox project demonstrates API and API doc tools. Recent examples:
 
 Intro
 - [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
-- [Deployment components](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-components)
+- [Deployment examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-components)
 <!-- (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc) -->
 
 
