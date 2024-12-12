@@ -5,7 +5,7 @@
 The goal is to created example deployments that demo the core functionality using different components. 
 - 1 Django (frontend) / Flask (backend) example (on localhost)
 - 2 Django (backend) on AWS EC2 (Terraform)
-- 3 Generic example
+- 3 Complete deployments (TODO)
 
 <br>
 
@@ -51,9 +51,9 @@ See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPY
 
 <br>
 
-## 3 Generic example
+## 3 Complete deployments (TODO)
 
-The following diagram (WIP) shows a generic deployment.
+The following diagram (WIP) is a generic depiction of a complete deployment.
 
 <br> 
 
