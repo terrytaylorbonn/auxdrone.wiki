@@ -1,6 +1,5 @@
 24.1207 [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
 
-# 1 Dev local
 
 <!-- . 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
