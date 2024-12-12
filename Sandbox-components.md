@@ -49,7 +49,7 @@ See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPY
 
 ## 3 Generic example
 
-The following diagram (WIP) summarizes the possible components of a typical deployment. Each deployment would be a variation/subset of what is shown in this diagram. 
+The following diagram (WIP) shows a generic deployment.
 
 <br> 
 
