@@ -4,6 +4,7 @@
 
 ## Example 1: #240, 244
 
+![image](https://github.com/user-attachments/assets/d34e74a5-edc8-42a8-8a2f-c9223ba59899)
 
 
 <br>
