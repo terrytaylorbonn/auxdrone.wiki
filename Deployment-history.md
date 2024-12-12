@@ -1,4 +1,4 @@
-24.1210 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
+24.1210 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- **Search for "#221" on this page to find my latest example that represents how I eventually want to format each entry on this page.** -->
 
@@ -44,19 +44,19 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 
 #### Heroku (not free)
-- (ON) [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) 24.1207. See also [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that shows how to deploy flask on heroku.
+- (ON) [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1207. See also [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that shows how to deploy flask on heroku.
 
 #### PythonAnywhere
-- (ON) [ttaylor502.pythonanywhere.com](https://ttaylor502.pythonanywhere.com/) [(#131 OK)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) 24.1122 v01 very basic app; <br> [swagger added 24.1123](https://ttaylor502.pythonanywhere.com/api/v1/swagger/schema/) (the manually added ping endpoint works)
+- (ON) [ttaylor502.pythonanywhere.com](https://ttaylor502.pythonanywhere.com/) [(#131 OK)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.1122 v01 very basic app; <br> [swagger added 24.1123](https://ttaylor502.pythonanywhere.com/api/v1/swagger/schema/) (the manually added ping endpoint works)
 
 #### Scalar
-- (ON) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)??) (Scalar.com swagger)*
+- (ON) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)??) (Scalar.com swagger)*
 
 #### Gitbook
-- (ON) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) ($79/month for custom URL)* 
+- (ON) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) ($79/month for custom URL)* 
 
 #### Railway
-- (ON) [railyway / swagger](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))*
+- (ON) [railyway / swagger](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
 #### Render X
 - (ON (free plan delay during spinup)) [render 24.1209](https://render-flask-deployment-qg5s.onrender.com/) [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
