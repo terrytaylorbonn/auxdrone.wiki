@@ -39,7 +39,7 @@ The API sandbox wiki has 5 main sections (see diagram below):
 - [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
   - API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
 - [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
-  - Vue, React, Svelte, ... (or just browser, Postman, Swagger UI)
+  - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
 - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Git
   - AWS certification
