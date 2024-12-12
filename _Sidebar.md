@@ -42,12 +42,12 @@
 
 **[4 Front ends](4-Front-end)**
 
-**[5 Other](3-Code)**
-  - [5.1 Git](3.4-Git)
-  - [5.2 AWS](2.2-AWS-other)
-    - [*AWS certification*](2.4-AWS-certification)
-    - [*AWS todo*](2.5-AWS-todo)
-  - [5.3 Etc](3.6-Etc)
+**[5 Other](5-Other)**
+  - [5.1 Git](5.1-Git)
+  - [5.2 AWS](5.2-AWS)
+    - [*5.2bAWS certification*](5.2b-AWS-certification)
+    - [*5.2c AWS todo*](5.2c-AWS-todo)
+  - [5.3 Etc](5.3-Etc)
 
 
 
