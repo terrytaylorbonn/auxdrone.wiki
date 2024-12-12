@@ -41,20 +41,9 @@ See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPY
 - Frontend
   - PC browser (TODO: Frontend like React)
 
-  
   ![image](https://github.com/user-attachments/assets/7ad3f468-3ca2-4d18-a4e8-0b01435656ad)
 
-
   ![image](https://github.com/user-attachments/assets/36ad401a-1a7d-4cec-ae19-92e30534ecb9)
-
-
-
-  
-  ![image](https://github.com/user-attachments/assets/7ad3f468-3ca2-4d18-a4e8-0b01435656ad)
-
-
-  ![image](https://github.com/user-attachments/assets/36ad401a-1a7d-4cec-ae19-92e30534ecb9)
-
 
 <br>
 
