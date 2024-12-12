@@ -29,10 +29,10 @@ API sandbox "deliverables" include:
 
 
 The API sandbox wiki has 5 main sections (see diagram below):
-- [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
+- [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
   - API docs: Swagger, Sphinx, Swashbuckle.  
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
-- [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AWS) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+- [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK.
   - AWS deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
   - CI/CD, CodeCatalyst
@@ -40,7 +40,7 @@ The API sandbox wiki has 5 main sections (see diagram below):
   - API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
 - [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
   - Vue, React, Svelte, ... (or just browser, Postman, Swagger UI)
-- [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Code) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
+- [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Git
   - AWS certification
   
