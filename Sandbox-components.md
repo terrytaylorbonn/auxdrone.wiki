@@ -4,8 +4,7 @@
 
 ## Example 1: #240, 244
 
-![image](https://github.com/user-attachments/assets/d34e74a5-edc8-42a8-8a2f-c9223ba59899)
-
+![image](https://github.com/user-attachments/assets/e21fb8bf-ad73-426e-afa6-2f0ee8a210d6)
 
 <br>
 
