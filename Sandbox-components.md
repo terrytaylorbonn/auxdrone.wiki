@@ -3,13 +3,13 @@
 # Deployment examples
 
 The goal is to created example deployments that demo the core functionality using different components. 
-- 1 Simple example 
-- 2 More complex example
+- 1 Django (frontend) / Flask (backend) example (on localhost)
+- 2 Django (backend) on AWS EC2 (Terraform)
 - 3 Generic example
 
 <br>
 
-## 1 Simple example
+## 1 Django (frontend) / Flask (backend) example (on localhost)
 
 This recent example (24.1211) ran on localhost (not deployed) and had the following
 - Frontend (see docx [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details)
@@ -33,7 +33,7 @@ Open the URL on :8000 (Django) that displays data from an API endpoint on :8080 
 
 <br> 
 
-## 2 More complex example 
+## 2 Django (backend) on AWS EC2 (Terraform) 
 
 See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
