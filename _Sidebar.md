@@ -52,7 +52,55 @@
 
 
 <!-- ========================================================= -->
-<!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) -->
+<!-- ========================================================= -->
+<!-- ========================================================= -->
+<!-- ========================================================= -->
+<!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) 
+
+
+
+
+
+**[1 Dev local](1-APIs-and-API-docs)**  
+  - [1.1 API-docs](1.1-API-doc-only) 
+  - [1.2 API](1.2-API-only) 
+  - [1.3 API + API-docs](1.3-API-with-API-doc) 
+  - [1.4 Swagger](3.1-Swagger)
+  - [*(1.5 API todo)*](1.5-API-todo)
+    - [*(astro.build)*](astro.build)
+    - [*(Django)*](django-vercel)
+
+
+**[2 Deploy](2-AWS)**
+  - [2.1 Non-AWS/GCP](1.4-Deploy-(non‐AWS)) 
+  - [2.2 AWS](2.1-AWS-hosted-web-with-API-docs) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+  - [2.3 GCP](2.3-GCP)
+  - [2.4 Terraform](2.1b-Terraform)
+  - [2.5 CI/CD](3.5-CICD)
+    - [2.5b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
+  - [*(2.6 Deploy todo)*](2.4-Deploy-todo)
+
+**[3 API management](3-API-management)**
+<!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
+
+**[4 Front ends](4-Front-end)**
+
+**[5 Other](3-Code)**
+  - [5.1 Git](3.4-Git)
+  - [5.2 AWS](2.2-AWS-other)
+    - [*AWS certification*](2.4-AWS-certification)
+    - [*AWS todo*](2.5-AWS-todo)
+  - [5.3 Etc](3.6-Etc)
+
+
+
+
+
+
+
+
+
+-->
 
 <!-- was 61 -->
 <!-- - [The goal](The-goal) -->
