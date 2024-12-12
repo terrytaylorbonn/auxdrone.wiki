@@ -9,9 +9,7 @@
 
 
 
-- [1.1 API-doc only](1.1-API-doc-only). The API docs are created manually with  
-  - Swagger editor or 
-  - other tool (such as Sphinx) 
+- [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. 
 - [1.2 API only](1.2-API-only). No API doc.  
 - [1.3 API + API-doc](1.3-API-with-API-doc). The app implements the API and generates the Swagger file. 
 - [1.4 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
