@@ -2,13 +2,13 @@
 
 
 The goal is to created example deployments that demo the core functionality using different components. 
-- 1 Django (frontend) / Flask (backend) example (on localhost)
+- 1 Django (frontend) / Flask (backend) (on localhost)
 - 2 Django (backend) on AWS EC2 (Terraform)
 - 3 Complete deployments (TODO)
 
 <br>
 
-## 1 Django (frontend) / Flask (backend) example (on localhost)
+## 1 Django (frontend) / Flask (backend) (on localhost)
 
 This recent example (24.1211) ran on localhost (not deployed) and had the following
 - Frontend (see docx [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details)
