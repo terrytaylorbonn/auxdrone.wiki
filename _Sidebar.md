@@ -34,7 +34,7 @@
   - [2.3 GCP](2.3-GCP)
   - [2.4 Terraform](2.1b-Terraform)
   - [2.5 CI/CD](3.5-CICD)
-    - [2.6b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
+    - [2.5b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
   - [*(2.6 Deploy todo)*](2.4-Deploy-todo)
 
 **[3 API management](3-API-management)**
