@@ -3,7 +3,7 @@
 <br>
 
 The API sandbox project demonstrates API and API doc tools. Recent examples:
-- 24.1207 [**safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/**](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1))
+- 24.1207 [**safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/**](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - 24.1126: **[terra.ziptieai.net (http)](http://terra.ziptieai.net/)** (Django, Docker, ECS, EC2, using Terraform; will add SSL soon) (docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br>
@@ -29,7 +29,7 @@ API sandbox "deliverables" include:
 
 
 The API sandbox wiki has 5 main sections (see diagram below):
-- [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
+- [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - API docs: Swagger, Sphinx, Swashbuckle.  
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
 - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
@@ -47,7 +47,7 @@ The API sandbox wiki has 5 main sections (see diagram below):
    ![image](https://github.com/user-attachments/assets/e8785fad-89a7-44f4-b124-ab3bed804050)
 
 <!-- 
-- [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). 
+- [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
   - API docs: Swagger, Sphinx, Swashbuckle.  
   - Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK.
@@ -190,7 +190,7 @@ This is the latest part of this wiki (WIP started in Sept 2024):
 <!--
 This "get a job" epic focuses on:
 - **[Demo and sandbox sites](Demo-and-sandbox-sites)**
-- **(1) [APIs / API docs](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)). Creating APIs / API docs on localhost.
+- **(1) [APIs / API docs](APIs-and-API-docs)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Creating APIs / API docs on localhost.
 - **(2) [AWS](AWS)** ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - 2.1 Preparation for AWS DVA-C02 Certified Developer Associate Exam
   - 2.2a Web APIs / API doc AWS demos
