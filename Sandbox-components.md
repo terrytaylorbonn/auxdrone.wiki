@@ -46,10 +46,11 @@ The demo for this initial version is very simple: Open a URL on :8000 (Django) t
 - End user
   - A front end (maybe React, whatever)
 
-  ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
+  
+  ![image](https://github.com/user-attachments/assets/7ad3f468-3ca2-4d18-a4e8-0b01435656ad)
 
 
-![image](https://github.com/user-attachments/assets/36ad401a-1a7d-4cec-ae19-92e30534ecb9)
+  ![image](https://github.com/user-attachments/assets/36ad401a-1a7d-4cec-ae19-92e30534ecb9)
 
 
 <br>
