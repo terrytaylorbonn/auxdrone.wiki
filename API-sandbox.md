@@ -44,7 +44,7 @@ The API sandbox wiki has 5 main sections (see diagram below):
   - Git
   - AWS certification
   
-   ![image](https://github.com/user-attachments/assets/33c64e48-ed53-44a8-82e4-71cbc91e4207)
+   ![image](https://github.com/user-attachments/assets/791a8d8b-e78d-4bd5-9c75-d450a958a20e)
 
 <!-- 
 - [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
