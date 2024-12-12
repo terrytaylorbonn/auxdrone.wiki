@@ -1,4 +1,4 @@
-24.1210 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1212 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- **Search for "#221" on this page to find my latest example that represents how I eventually want to format each entry on this page.** -->
 
@@ -18,11 +18,15 @@ Overview
 
 *This wiki page is always much more up-to-date than the deployment history docx.*
 
-[\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. I will 
+[\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
+
+<!--
+I will 
 - Keep only the good youtube demos/content.
 - Reuse snippets between demos.
 - Build upon the good demos (making them more complete).
 - Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
+-->
 
 <br>
 
