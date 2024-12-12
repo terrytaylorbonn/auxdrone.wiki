@@ -13,9 +13,10 @@
 
 **[API sandbox](API-sandbox)**
   - [Why a sandbox?](Why-a-sandbox)
-  - [Deployment examples](Sandbox-components)
+  - [Deployment examples](Deployment-examples)
   - **[Deployment history](Deployment-history)**  
 
+<!--  - [Deployment examples](Sandbox-components) -->
 
 
 **[1 Dev local](1-Dev-local)**  
