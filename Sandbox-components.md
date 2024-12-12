@@ -14,7 +14,8 @@ This deployment (v01 on 24.1211) has the following
 
 ![image](https://github.com/user-attachments/assets/39e4cb65-3688-40f7-8a86-ae3e4a0455ab)
 
-![image](https://github.com/user-attachments/assets/8db29f90-8e1f-4082-8e77-1c000bc063ce)
+![image](https://github.com/user-attachments/assets/8db29f90-8e1f-4082-8e77-1c000bc063ce)  ![image](https://github.com/user-attachments/assets/b0124ed4-b9b0-460b-ae94-84f49b5e2eb4)
+
 
 
 <br>
