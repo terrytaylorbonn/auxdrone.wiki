@@ -11,7 +11,7 @@ The goal is to created example deployments that demo the core functionality usin
 
 ## 1 Simple example
 
-This deployment (v01 on 24.1211) has the following
+This recent example (24.1211) ran on localhost (not deployed) and had the following
 - Frontend (see docx [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details)
   - Django running on localhost (original code created by Vercel and deployed in Vercel).
 - Backend (see docx [#244](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details)
