@@ -20,7 +20,7 @@ This recent example (24.1211) ran on localhost (not deployed) and had the follow
 
 ![image](https://github.com/user-attachments/assets/e848f6d9-6f44-4bc2-8834-ccc244a7dccd)
 
-The demo for this initial version is very simple: Open a URL on :8000 (Django) that displays data from an API endpoint on :8080 (Flask).
+Open the URL on :8000 (Django) that displays data from an API endpoint on :8080 (Flask).
 
 #### API
 
