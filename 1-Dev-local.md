@@ -1,4 +1,4 @@
-24.1207 [(Gdrive)](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)
+24.1207 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 <!-- . 
@@ -133,7 +133,7 @@ All projects were successful. However
 
 - [Demos](63.0a-Demos) (my step-by-step hands-on examples) 
 - [Concepts](63.0b-Concepts) (with diagrams)
-- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
+- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docs):
   - **[63.1 API only](63.1-Create-API). These are API server examples that do not include API docs.
   - [63.2a API + (built-in) doc](63.2a-REST-Swagger). Creating API servers that include Swagger.
   - [63.2b Doc only](63.2b-Sphinx). APIs with no API server (Sphinx, etc).
@@ -165,7 +165,7 @@ The right choice of API doc tools is critical. In this part I
 
 
 ## AI tools (GPT, CoPilot) as API doc tools
-AI tools (such as ChatGPT and Copilot) are also important API doc tools. For example, in the docx **[63.1_#45_nodejs_swagger_gpt_codemify](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)**, GPT (ChatGPT) provided excellent directions (simple numbered steps for core workflow examples, something official product documentation for some reason rarely provides). 
+AI tools (such as ChatGPT and Copilot) are also important API doc tools. For example, in the docx **[63.1_#45_nodejs_swagger_gpt_codemify](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**, GPT (ChatGPT) provided excellent directions (simple numbered steps for core workflow examples, something official product documentation for some reason rarely provides). 
 
 ![image](https://github.com/user-attachments/assets/e4ed647c-78e1-4879-bda2-b7ff3a726965)
 
@@ -187,14 +187,14 @@ Filenames are __#1xx_...docx
 
 The objective of this part is to describe and demo the Python/C# API ecosystem in a complete and very conceptually organized way (something I have not found elsewhere in the internet / Youtube) with:
 - Links to (a few) demos of my previous work and hands-on demos of latest tools *(I can post almost nothing from my previous API docs contract jobs, so these demos will be ersatz examples of my work)*.
-- Links to documents (on [Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1)) that describe step-by-step how to setup hands-on demos.
+- Links to documents (on [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) that describe step-by-step how to setup hands-on demos.
 
 Gradually I will "flesh out" those documents and reorg this Wiki part as the core global concepts become more clear.
 
 
 - Demos (my previous work and hands-on examples)
 - Concepts
-- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/10DmECWJQSQHbhIcLKPzCyONh3hGcdeq1) docs):
+- Hands-on examples for various toolsets ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docs):
   - 0 Config server (no API)
   - 1 Create API (may have docs)
   - 2 Create API docs (if not created with API (1))
