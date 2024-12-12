@@ -2,7 +2,12 @@
 
 # Deployment components
 
-## Example 1: Frontend Django / backend flask with Swagger (on localhost)
+The goal is to created example deployments that demo the core functionality using different components. 
+- 1 Simple example (OK)
+- 2 More complex example (TODO)
+- 3 Generic example
+
+## 1 Simple example (OK)
 
 This deployment (v01 on 24.1211) has the following
 - Frontend (see docx [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details)
@@ -24,9 +29,8 @@ The demo for this initial version is very simple: Open a URL on :8000 (Django) t
 
 
 
-<br>
-
-## Example 2: All the bells and whistles
+<br> 
+## 2 More complex example (TODO)
 
 - Local PC
   - Dev PC = my local pc.
@@ -47,7 +51,7 @@ The demo for this initial version is very simple: Open a URL on :8000 (Django) t
 
   ![image](https://github.com/user-attachments/assets/afc6a010-117c-470e-9dcf-245ec0c3a6e9)
 
-## Summary
+## 3 Generic example
 
 The following diagram (WIP) summarizes the possible components of a typical deployment. Each deployment would be a variation/subset of what is shown in this diagram. 
 
