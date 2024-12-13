@@ -9,12 +9,12 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool (my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail my previous tests). 
 
-<br> 
 
 *List of Youtube blogger videos (left) and sandbox deployments (right)*
  
 ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10)
 
+<br> 
 
 
 #### Long-term goals
