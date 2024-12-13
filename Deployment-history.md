@@ -48,9 +48,9 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 - 5.4 EC2 Flask 
   - **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1119** 
     - docx [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-    - (OFF) swagger external [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs) 
     - (ON) swagger in-code [/docs](https://221-ec2-flask.ziptieai.net/docs) 
     - (ON) redoc in-code [/redoc](https://221-ec2-flask.ziptieai.net/redoc) 
+    - (OFF) swagger external [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs) 
     - git [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)   
 
 
