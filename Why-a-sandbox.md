@@ -7,7 +7,6 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool (my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail my previous tests). 
 
-![image](https://github.com/user-attachments/assets/6045535d-9c86-41c3-b345-6f9d05814773)
 
 #### Long-term goals
 
@@ -16,6 +15,7 @@ I plan to gradually modify the initial demo deployments, mixing and matching par
 
 ** My attitude toward Copilot and ChapGPT is the same as toward other tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity. 
 
+![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)
 
 
 
