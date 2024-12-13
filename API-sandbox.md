@@ -9,7 +9,7 @@ I started the API sandbox project in September 2024. The sandbox demonstrates AP
 <br>
 
 Intro
-- [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
+- **[Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (the short and long term goals)**
 - [Example deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-examples)
 <!-- (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc) -->
 
