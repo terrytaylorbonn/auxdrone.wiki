@@ -1,10 +1,10 @@
 24.1213 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
-This page describes a few example deployments:
+This page describes a 3 examples, from minimal to complete:
 - 1 Django (frontend) / Flask (backend) (on localhost)
 - 2 Django (backend) on AWS EC2 (Terraform)
-- 3 Complete deployments (TODO)
+- 3 Complete deployment (TODO)
 
 <br>
 
@@ -51,7 +51,7 @@ See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPY
 
 <br>
 
-## 3 Complete deployments (TODO)
+## 3 Complete deployment (TODO)
 
 The following diagram (WIP) is a generic depiction of a complete deployment.
 
