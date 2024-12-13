@@ -13,7 +13,7 @@
 
 **[API sandbox](API-sandbox)**
   - [Why a sandbox?](Why-a-sandbox)
-  - [Deployment examples](Deployment-examples)
+  - [Example deployments](Deployment-examples)
   - **[Deployment history](Deployment-history)**  
 
 <!--  - [Deployment examples](Sandbox-components) -->
