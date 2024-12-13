@@ -15,7 +15,7 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10)
 
 <br> 
-<br> 
+
 
 
 #### Long-term goals
@@ -25,7 +25,7 @@ In the future I will mix and match parts from different authors (Youtube blogger
 ***My attitude toward Copilot and ChapGPT is the same as toward other tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity.*
 
 <br> 
-
+<br> 
 
 
 <!-- #### Why this is important
