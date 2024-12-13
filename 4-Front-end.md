@@ -1,5 +1,21 @@
 24.1213 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+This page I am not sure about yet. Its frontends, but some of these front ends can add swagger, db's, etc and become backends?
+
+Need to work on more.
+
+#### ASTRO
+
+- #242_(ERROR)_astro_swagger_GPT_v01_24.1210.docx (using GPT instructions,  most works, but 404) 
+- #243_(OK)_astro_vercel_TEMPLATES_v01_24.1210.docx (works only with old version of nodejs)
+
+
+
+
+
+
+
+
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br> 
