@@ -12,7 +12,7 @@
 
 
 **[API sandbox](API-sandbox)**
-  - [Why a sandbox? (short-/long-term goals)](Why-a-sandbox)
+  - [Why a sandbox?](Why-a-sandbox)
   - [Example deployments](Deployment-examples)
   - **[Deployment history](Deployment-history)**  
 
