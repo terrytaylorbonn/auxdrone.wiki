@@ -23,6 +23,7 @@ In the future I will mix and match parts from different authors (Youtube blogger
 
 ***My attitude toward Copilot and ChapGPT is the same as toward other tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity.*
 
+<br> 
 
 
 
