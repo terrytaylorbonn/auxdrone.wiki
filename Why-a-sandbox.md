@@ -7,12 +7,15 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool (my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail my previous tests). 
 
-![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)
+*List of Youtube blogger videos (left) and sandbox deployments (right)*
+ 
+![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10)
+
 
 
 #### Long-term goals
 
-In the future I will mix and match parts from different authors (Youtube bloggers and websites) and Copilot/ChatGPT**, creating a cohesive presentation of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
+In the future I will mix and match parts from different authors (Youtube bloggers and websites) and Copilot/ChatGPT**, creating my own presentation (conceptual and hands-on) of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
 
 ***My attitude toward Copilot and ChapGPT is the same as toward other tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity.*
 
