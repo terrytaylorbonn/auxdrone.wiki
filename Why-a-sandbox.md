@@ -15,7 +15,7 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 I plan to gradually modify the initial demo deployments, mixing and matching parts from different authors, Copilot/ChatGPT**
 
 
-** My attitude toward Copilot and ChapGPT is the same as toward other tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity. 
+** *My attitude toward Copilot and ChapGPT is the same as toward other tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity.*
 
 
 
