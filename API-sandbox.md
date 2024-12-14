@@ -31,7 +31,7 @@ API sandbox "deliverables" include:
 
 The API sandbox wiki has 5 main sections (see diagram below):
 
-   ![image](https://github.com/user-attachments/assets/791a8d8b-e78d-4bd5-9c75-d450a958a20e)
+   ![image](https://github.com/user-attachments/assets/9ec52012-85b5-42d1-92e5-7825cd2c8ded)
 
 - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - API docs: Swagger, Sphinx, Swashbuckle.  
