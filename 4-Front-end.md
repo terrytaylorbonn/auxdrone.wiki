@@ -15,12 +15,17 @@ Need to work on more.
 
 
 
-
-
-
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br> 
 
 -----------------------
+
+
+NOTES
+
+
+![image](https://github.com/user-attachments/assets/1c10d7a0-b4c4-43bd-a671-a833999921ff)
+
+
 
 https://docs.astro.build/en/guides/integrations-guide/ 
 
