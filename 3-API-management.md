@@ -1,5 +1,11 @@
 24.1207 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+## TODO
+
+
+
+## NOTES
+
 - https://cloud.google.com/apigee?hl=en
 - https://console.cloud.google.com/apigee/setup/eval?hl=en&inv=1&invt=Abja2Q&project=astute-backup-430414-e3
 - https://anypoint.mulesoft.com/login/signup?apintent=generic
