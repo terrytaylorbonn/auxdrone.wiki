@@ -8,7 +8,7 @@
 --> 
 
 
-Main steps (use ChatGPT/Copilot whenever possible):
+Development on local machine. Main steps (use ChatGPT/Copilot whenever possible):
 <!-- - [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. -->
 - [1.2 API only](1.2-API-only). Adding an API to starter code. Starter code is usually generated using CLI or Vercel, Netlify, etc.  
 - [1.3 (API +) API-doc](1.3-API-with-API-doc). Adding API docs (Swagger) to the code. 
