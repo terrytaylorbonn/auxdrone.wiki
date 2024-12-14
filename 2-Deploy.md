@@ -6,11 +6,11 @@ Deployment to external machine (AWS, Vercel, etc).
 - [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP) Using UI (TODO). 
 - [2.4 Terraform](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-Terraform). Deploy to AWS/GCP using Terraform (preferred method).
 - [2.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-CICD).
-  - [2.5b AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5b-AWS-CodeCatalyst)
 - [(2.6 Deploy todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.6-Deploy-todo)
 
 <!-- 
 
+  - [2.5b AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5b-AWS-CodeCatalyst)
 
 ---------
 
