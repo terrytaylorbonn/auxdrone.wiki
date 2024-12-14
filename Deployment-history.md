@@ -16,9 +16,9 @@ Overview
 
 ## 1 Deployment history doc
 
-*This wiki page is always much more up-to-date than the deployment history docx.*
+*This deployment history docx is outdated (might go away).*
 
-[\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
+[\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
 
 <!--
 I will 
