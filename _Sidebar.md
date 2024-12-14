@@ -52,7 +52,6 @@
 **[5 Other](5-Other)**
   - [5.1 Git](5.1-Git)
   - [5.2 AWS](5.2-AWS)
-    - [*5.2b AWS certification*](5.2b-AWS-certification)
     - [*5.2c AWS todo*](5.2c-AWS-todo)
   - [5.3 Etc](5.3-Etc)
 
@@ -63,6 +62,8 @@
 <!-- ========================================================= -->
 <!-- ========================================================= -->
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) 
+    - [*5.2b AWS certification*](5.2b-AWS-certification)
+
 
 
 
