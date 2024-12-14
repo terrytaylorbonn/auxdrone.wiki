@@ -27,8 +27,9 @@
   - [1.3 API + API-docs](1.3-API-with-API-doc) 
   - [1.4 Swagger (spec/coding)](1.4-Swagger)
   - [*(1.5 API todo)*](1.5-API-todo)
-    - [*(astro.build)*](astro.build)
-    - [*(Django)*](django-vercel)
+
+<!--    - [*(astro.build)*](astro.build)
+    - [*(Django)*](django-vercel) -->
 
 
 **[2 Deploy](2-Deploy)**
