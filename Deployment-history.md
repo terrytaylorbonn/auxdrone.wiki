@@ -60,11 +60,11 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 
 #### NETLIFY
-- (ON) hugo NETLIFY #248_(OK)_hugo_GPT_v01_24.1213.docx** https://hey-there-hugo2.netlify.app/ 
+- (ON) (BASIC TEMPLATE ONLY) hugo NETLIFY #248_(OK)_hugo_GPT_v01_24.1213.docx** https://hey-there-hugo2.netlify.app/ 
 
 #### VERCEL
-- (ON) docusaurus VERCEL #250_(OK)_docusaurus_GPT_v01_24.1214 https://docusaurus-eight-sage.vercel.app/
-- (ON) jekyll VERCEL #251_(OK)_jekyll_GPT_VERCEL_v01_24.1214.docx https://jekyll-tau-five.vercel.app/
+- (ON) (BASIC TEMPLATE ONLY) docusaurus VERCEL #250_(OK)_docusaurus_GPT_v01_24.1214 https://docusaurus-eight-sage.vercel.app/
+- (ON) (BASIC TEMPLATE ONLY) jekyll VERCEL #251_(OK)_jekyll_GPT_VERCEL_v01_24.1214.docx https://jekyll-tau-five.vercel.app/
 
 #### Heroku (not free)
 - (ON) [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1207. See also [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that shows how to deploy flask on heroku.
