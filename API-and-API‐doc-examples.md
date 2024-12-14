@@ -8,7 +8,7 @@ This page describes a 3 examples, from minimal to complete:
 
 In the diagrams "Swagger" = API-doc.
 
-![image](https://github.com/user-attachments/assets/0ac2761e-a069-4818-80d3-cd5ad7d2af55)
+![image](https://github.com/user-attachments/assets/5524d470-2ea0-499c-a6bc-bce3d6b69ba6)
 
 
 
