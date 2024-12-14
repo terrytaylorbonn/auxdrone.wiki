@@ -1,10 +1,14 @@
-24.1213 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+24.1214 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
 This page describes a 3 examples, from minimal to complete:
 - 1 Django (frontend) / Flask (backend) (on localhost)
 - 2 Django (backend) on AWS EC2 (Terraform)
 - 3 Complete deployment (TODO)
+
+![image](https://github.com/user-attachments/assets/0ac2761e-a069-4818-80d3-cd5ad7d2af55)
+
+
 
 <br>
 
