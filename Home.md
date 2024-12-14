@@ -15,7 +15,7 @@ This wiki has 2 main parts:
   - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy). To AWS (/GCP), Vercel, Netlify, etc. 
   - [3 API management (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management). Apigee, Kong, etc.
   - [4 Front ends (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end). Astro, Angular, etc.
-  - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other). Git/Github/
+  - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other). Git/Github, AWS, etc.
 
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
