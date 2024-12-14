@@ -1,4 +1,4 @@
-24.1212 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 <!-- . 
@@ -9,7 +9,7 @@
 
 
 
-- [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. 
+<!-- - [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. -->
 - [1.2 API only](1.2-API-only)
 - [1.3 API + API-doc](1.3-API-with-API-doc)
 - [1.4 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
