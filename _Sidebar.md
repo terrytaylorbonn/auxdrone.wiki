@@ -44,10 +44,10 @@
     - [2.5b AWS CodeCatalyst](2.5b-AWS-CodeCatalyst)   -->
 
 
-**[3 API management](3-API-management)**
+**[3 API management](3-API-management)** (TODO)
 <!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
 
-**[4 Front ends](4-Front-end)**
+**[4 Front ends](4-Front-end)** (TODO)
 
 **[5 Other](5-Other)**
   - [5.1 Git](5.1-Git)
