@@ -10,8 +10,8 @@
 
 
 <!-- - [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. -->
-- [1.2 API only](1.2-API-only). Adding an API to code.
-- [1.3 (API +) API-doc](1.3-API-with-API-doc). Adding API docs to the code.
+- [1.2 API only](1.2-API-only). Adding an API to starter code. Starter code is usually generated (by command or Vercel, Netlify, etc). Use AI when possible. 
+- [1.3 (API +) API-doc](1.3-API-with-API-doc). Adding API docs (Swagger) to the code. Use AI when possible.
 - [1.4 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger). (TODO) Detailed examples of OpenAPI/Swagger coding.
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo) (my notes)
 
