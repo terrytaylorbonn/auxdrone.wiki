@@ -52,7 +52,7 @@
 **[5 Other](5-Other)**
   - [5.1 Git](5.1-Git)
   - [5.2 AWS](5.2-AWS)
-    - [*5.2c AWS todo*](5.2c-AWS-todo)
+    - [*5.2c AWS notes*](5.2c-AWS-todo)
   - [5.3 Etc](5.3-Etc)
 
 
