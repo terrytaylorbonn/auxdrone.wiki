@@ -6,6 +6,8 @@ This page describes a 3 examples, from minimal to complete:
 - 2 Django (backend) on AWS EC2 (Terraform)
 - 3 Complete deployment (TODO)
 
+In the diagrams "Swagger" = API-doc.
+
 ![image](https://github.com/user-attachments/assets/0ac2761e-a069-4818-80d3-cd5ad7d2af55)
 
 
