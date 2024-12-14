@@ -16,11 +16,13 @@
   - [API/API-doc examples](API-and-API‐doc-examples)
   - [Deployment history](Deployment-history) (public URLs)  
 
-<!--  - [Deployment examples](Sandbox-components) -->
+<!--  - [Deployment examples](Sandbox-components) 
+  - [1.1 API-docs](1.1-API-doc-only) 24.1214
+
+-->
 
 
 **[1 Dev local](1-Dev-local)**  
-  - [1.1 API-docs](1.1-API-doc-only) 24.1214
   - [1.2 API](1.2-API-only) 
   - [1.3 API + API-docs](1.3-API-with-API-doc) 
   - [1.4 Swagger](1.4-Swagger)
