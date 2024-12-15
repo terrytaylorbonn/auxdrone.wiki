@@ -24,7 +24,7 @@ The following diagram sums up the general workflow:
 
 <br>
 
-## Example
+## My best attempt yet to complete such a workflow
 
 
 A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
