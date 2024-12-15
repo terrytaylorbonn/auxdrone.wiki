@@ -18,9 +18,10 @@ The following diagram sums up the general workflow:
 
 ![image](https://github.com/user-attachments/assets/be004eb8-bbb1-49c8-815d-d1a51066b3c5)
 
-<br>
 
 The workflow would be different for AWS/GCP. 
+
+<br>
 
 # Example
 
