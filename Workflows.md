@@ -6,7 +6,7 @@
 
 Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
 
-# General workflow
+# Typical workflow for 2.1 (non-AWS/GCP)
 
 The following diagram sums up the general workflow:
 - 1 Create a (Hugo, Jekyll, ..) starter (on Vercel, Netlify..) 
@@ -18,12 +18,9 @@ The following diagram sums up the general workflow:
 
 ![image](https://github.com/user-attachments/assets/be004eb8-bbb1-49c8-815d-d1a51066b3c5)
 
-
-The workflow would be different for AWS/GCP. 
-
 <br>
 
-# Example
+## Example
 
 
 A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
