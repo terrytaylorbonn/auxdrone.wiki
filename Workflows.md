@@ -27,25 +27,27 @@ The following diagram sums up the general workflow:
 ## My best attempt yet to complete such a workflow
 
 
-A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
+Recent sandbox demo #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
 
 The local version of this (on my PC) has 
 
-1 Angular at :4200 
+#### 1 Angular
 
 ![image](https://github.com/user-attachments/assets/21afed4f-d237-49ce-8759-1c94b85b6027)
 
-2a Local Postgres DB
+#### 2a Local Postgres DB
 
 ![image](https://github.com/user-attachments/assets/727af136-0220-4dc7-bf74-265d9341922f)
 
-2b Later switched to Neon Postgres DB
+#### 2b Later switched to Neon Postgres DB
 
 ![image](https://github.com/user-attachments/assets/36b9cfec-5b9d-4caa-ba99-4e94f26cb5aa)
 
-3 Local swagger that gets data from DB 
+#### 3 Local swagger that gets data from DB 
 
 ![image](https://github.com/user-attachments/assets/1406a9d3-7543-4137-8095-41ae3641706d)
+
+<br> 
 
 I am still learning what it takes to get this all working on the Vercel deployment (never worked with Angular before). Will take some time.
 
