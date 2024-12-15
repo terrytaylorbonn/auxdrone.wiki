@@ -2,7 +2,7 @@
 
 <br>
 
-I try to use AI (Copilot, GPT (ChatGPT), VSC "Intellisense", Stackoverview.com, Google/Youtube search, grammar/spelling checkers, etc) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. 
+I try to use AI (Copilot, GPT (ChatGPT), VSC "Intellisense", Stackoverflow.com, Google/Youtube search, grammar/spelling checkers, etc) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. 
 
 Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: Simple direct instructions on how to get things done. They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev.
 
