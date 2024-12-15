@@ -16,7 +16,7 @@ The following diagram sums up the general workflow:
 
 <br>
 
-![image](https://github.com/user-attachments/assets/9d87dcff-ed06-4a7e-a795-8ca6903bd396)
+![image](https://github.com/user-attachments/assets/e6a4c99e-88b7-4529-8202-ce442b173f2c)
 
 <br>
 
