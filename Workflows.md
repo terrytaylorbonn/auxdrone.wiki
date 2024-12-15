@@ -2,9 +2,9 @@
 
 <br>
 
-I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. They give amazingly accurate and useful simple direct instructions on how to get things done. 
+<!--  I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. They give amazingly accurate and useful simple direct instructions on how to get things done. 
 
-<!-- Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
+Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
 
 # General workflow
 
