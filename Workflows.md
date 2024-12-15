@@ -33,7 +33,7 @@ The local version of this (on my PC) has
 
 #### 1 Angular
 
-![image](https://github.com/user-attachments/assets/21afed4f-d237-49ce-8759-1c94b85b6027)
+![image](https://github.com/user-attachments/assets/67febd93-1f01-460e-90b8-3c8d5f20e3a0)
 
 #### 2a Local Postgres DB
 
