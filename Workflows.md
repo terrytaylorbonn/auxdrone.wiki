@@ -1,18 +1,22 @@
 24.1215 v1 (WIP) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+This page (WIP) attempts to summarize the major workflows.
+
 <br>
 
-<!--  I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. They give amazingly accurate and useful simple direct instructions on how to get things done. 
+<!--  I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. They give amazingly accurate and useful simple direct instructions on how to get things done.  Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
 
-Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
-
-# Typical workflow for 2.1 (non-AWS/GCP)
+# Typical workflow for non-AWS/GCP
 
 The following diagram sums up the general workflow:
-- 1 Create a (Hugo, Jekyll, ..) starter (on Vercel, Netlify..) 
+- 1 (2.1) Create a (Hugo, Jekyll, ..) starter (on Vercel, Netlify..) 
 - 2,3 Copy to my GitHub and local repo
-- 4,5 Add API/DB + Swagger code (just learning how to do this.. the code is customized for the deployment platform)
-- 6,7 Deploy again
+- 4,5 (1.2) Add API/DB + (1.3,1.4) Swagger code 
+- 6,7 (2.1) Deploy again
+
+<br>
+
+![image](https://github.com/user-attachments/assets/9d87dcff-ed06-4a7e-a795-8ca6903bd396)
 
 <br>
 
