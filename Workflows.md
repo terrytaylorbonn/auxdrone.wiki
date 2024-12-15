@@ -2,7 +2,20 @@
 
 <br>
 
-I've been using this workflow to create deployments. Not sure if this is how you are supposed to do it (will figure it out). 
+I try to use AI (Copilot, GPT (ChatGPT), VSC "Intellisense", Stackoverview.com, Google/Youtube search, grammar/spelling checkers, etc) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. 
+
+Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: Simple direct instructions on how to get things done. They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev.
+
+A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
+
+![image](https://github.com/user-attachments/assets/21afed4f-d237-49ce-8759-1c94b85b6027)
+
+![image](https://github.com/user-attachments/assets/727af136-0220-4dc7-bf74-265d9341922f)
+
+![image](https://github.com/user-attachments/assets/1406a9d3-7543-4137-8095-41ae3641706d)
+
+
+THe following diagram sums up the general workflow:
 - 1 Create a (Hugo, Jekyll, ..) starter (on Vercel, Netlify..) 
 - 2,3 Copy to my GitHub and local repo
 - 4,5 Add API/DB + Swagger code (just learning how to do this.. the code is customized for the deployment platform)
