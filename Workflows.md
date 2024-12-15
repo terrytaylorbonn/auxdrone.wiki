@@ -6,6 +6,25 @@ I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intel
 
 <!-- Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
 
+# General workflow
+
+The following diagram sums up the general workflow:
+- 1 Create a (Hugo, Jekyll, ..) starter (on Vercel, Netlify..) 
+- 2,3 Copy to my GitHub and local repo
+- 4,5 Add API/DB + Swagger code (just learning how to do this.. the code is customized for the deployment platform)
+- 6,7 Deploy again
+
+<br>
+
+![image](https://github.com/user-attachments/assets/be004eb8-bbb1-49c8-815d-d1a51066b3c5)
+
+<br>
+
+The workflow would be different for AWS/GCP. 
+
+# Example
+
+
 A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
 
 The local version of this (on my PC) has 
@@ -26,18 +45,5 @@ The local version of this (on my PC) has
 
 ![image](https://github.com/user-attachments/assets/1406a9d3-7543-4137-8095-41ae3641706d)
 
-
-THe following diagram sums up the general workflow:
-- 1 Create a (Hugo, Jekyll, ..) starter (on Vercel, Netlify..) 
-- 2,3 Copy to my GitHub and local repo
-- 4,5 Add API/DB + Swagger code (just learning how to do this.. the code is customized for the deployment platform)
-- 6,7 Deploy again
-
-<br>
-
-![image](https://github.com/user-attachments/assets/be004eb8-bbb1-49c8-815d-d1a51066b3c5)
-
-<br>
-
-The workflow would be different for AWS/GCP. Details to come as I learn them.
+I am still learning what it takes to get this all working on the Vercel deployment (never worked with Angular before). Will take some time.
 
