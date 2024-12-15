@@ -2,7 +2,7 @@
 
 <br>
 
-I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. They give amazingly useful simple direct instructions on how to get things done. 
+I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. They give amazingly accurate and useful simple direct instructions on how to get things done. 
 
 <!-- Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
 
@@ -10,10 +10,19 @@ A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_
 
 The local version of this (on my PC) has 
 
+1 Angular at :4200 
 
 ![image](https://github.com/user-attachments/assets/21afed4f-d237-49ce-8759-1c94b85b6027)
 
+2a Local Postgres DB
+
 ![image](https://github.com/user-attachments/assets/727af136-0220-4dc7-bf74-265d9341922f)
+
+2b Later switched to Neon Postgres DB
+
+![image](https://github.com/user-attachments/assets/36b9cfec-5b9d-4caa-ba99-4e94f26cb5aa)
+
+3 Local swagger that gets data from DB 
 
 ![image](https://github.com/user-attachments/assets/1406a9d3-7543-4137-8095-41ae3641706d)
 
