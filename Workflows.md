@@ -2,9 +2,9 @@
 
 <br>
 
-I try to use AI (Copilot, GPT (ChatGPT), VSC "Intellisense", Stackoverflow.com, Google/Youtube search, grammar/spelling checkers, etc) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. 
+I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intelligence, but what it does have drastically raises productivity. They give amazingly useful simple direct instructions on how to get things done. 
 
-Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: Simple direct instructions on how to get things done. They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev.
+<!-- Copilot and GPT are the latest generation of such tools. And they are impressive. They give you what software companies seemingly cant bring themselves to give you: They help you avoid the (Alice in Wonderland style) "rabbit holes" when trying to spin something up. And the latest SaaS/PaaS offerings also simplify dev. -->
 
 A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
 
