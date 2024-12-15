@@ -8,6 +8,9 @@ I try to use AI (Copilot, GPT (ChatGPT)) whenever possible. AI has no real intel
 
 A recently sandbox demo is a great example. #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
 
+The local version of this (on my PC) has 
+
+
 ![image](https://github.com/user-attachments/assets/21afed4f-d237-49ce-8759-1c94b85b6027)
 
 ![image](https://github.com/user-attachments/assets/727af136-0220-4dc7-bf74-265d9341922f)
