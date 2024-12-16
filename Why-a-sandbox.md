@@ -16,6 +16,9 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 
 <br> 
 
+### Mid-term goals (more customized demos using more of Copilot/ChatGPT)
+
+<br> 
 
 
 ### Long-term goals (creating my own demos and "big picture" concepts)
