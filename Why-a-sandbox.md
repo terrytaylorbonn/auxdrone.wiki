@@ -2,7 +2,7 @@
 
 <br> 
 
-### 1 Short-term goals (replicating demos/tutorials and organizing conceptually)
+### 1 Near-term goals (replicating demos/tutorials and organizing conceptually)
 
 I created demo deployments of the latest API/API-doc tools in this sandbox so that I can 
 - Recommend the best tools for any API doc project. 
