@@ -45,7 +45,7 @@ The local version of this (on my PC) has
 
 #### 3 Local swagger that gets data from DB 
 
-![image](https://github.com/user-attachments/assets/1406a9d3-7543-4137-8095-41ae3641706d)
+![image](https://github.com/user-attachments/assets/eb0df178-0c7a-4211-b8a0-3c838e7135cf)
 
 <br> 
 
