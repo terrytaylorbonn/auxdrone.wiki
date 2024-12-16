@@ -17,7 +17,7 @@ I am creating demo deployments of the latest API/API-doc tools in this sandbox s
 
 <br> 
 
-### 2 Mid-term goal: More customized demos using Copilot/ChatGPT
+### 2 Mid-term goal: More customized pattern demos using Copilot/ChatGPT
 
 Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
 
