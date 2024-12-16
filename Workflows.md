@@ -41,7 +41,7 @@ The local version of this (on my PC) has
 
 #### 2b Later switched to Neon Postgres DB
 
-![image](https://github.com/user-attachments/assets/36b9cfec-5b9d-4caa-ba99-4e94f26cb5aa)
+![image](https://github.com/user-attachments/assets/5128dc2b-1ef6-4a7c-9770-6898de5dde9b)
 
 #### 3 Local swagger that gets data from DB 
 
