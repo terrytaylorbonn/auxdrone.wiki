@@ -20,6 +20,9 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 
 [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
 
+***My attitude toward Copilot and ChapGPT is the same as toward other "intelligent" tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity.*
+
+
 <br> 
 
 
@@ -27,7 +30,6 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 
 In the future I will mix and match parts from different authors (Youtube bloggers, websites, and Copilot/ChatGPT**), creating my own presentation (conceptual and hands-on) of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
 
-***My attitude toward Copilot and ChapGPT is the same as toward other "intelligent" tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc: They are very useful binary tools (with no intelligence) that drastically raise productivity.*
 
 <br> 
 <br> 
