@@ -2,7 +2,7 @@
 
 <br> 
 
-### Short-term goals (replicating demos/tutorials and organizing conceptually)
+### 1 Short-term goals (replicating demos/tutorials and organizing conceptually)
 
 I created demo deployments of the latest API/API-doc tools in this sandbox so that I can 
 - Recommend the best tools for any API doc project. 
@@ -16,12 +16,14 @@ I created demo deployments of the latest API/API-doc tools in this sandbox so th
 
 <br> 
 
-### Mid-term goals (more customized demos using more of Copilot/ChatGPT)
+### 2 Mid-term goals (more customized demos using more of Copilot/ChatGPT)
+
+[Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
 
 <br> 
 
 
-### Long-term goals (creating my own demos and "big picture" concepts)
+### 3 Long-term goals (creating my own demos and "big picture" concepts)
 
 In the future I will mix and match parts from different authors (Youtube bloggers, websites, and Copilot/ChatGPT**), creating my own presentation (conceptual and hands-on) of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
 
