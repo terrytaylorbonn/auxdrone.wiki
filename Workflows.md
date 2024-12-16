@@ -1,6 +1,6 @@
 24.1215 v1 (WIP) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This page (WIP) attempts to summarize the major workflows.
+This page (WIP) attempts to summarize the major workflows. 
 
 <br>
 
@@ -28,6 +28,9 @@ The following diagram sums up the general workflow:
 
 
 Recent sandbox demo #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/.
+
+I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amamzingly accurate and helpful. 
+
 
 The local version of this (on my PC) has 
 
