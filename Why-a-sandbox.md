@@ -1,14 +1,13 @@
-24.1213 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+24.1216 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br> 
 
-### 1 Near-term goals (replicating demos/tutorials and organizing conceptually)
-
-I created demo deployments of the latest API/API-doc tools in this sandbox so that I can 
+I am creating demo deployments of the latest API/API-doc tools in this sandbox so that I can 
 - Recommend the best tools for any API doc project. 
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool (my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail my previous tests). 
 
+### 1 Near-term goals (replicating demos/tutorials and organizing conceptually)
 
 *List of Youtube blogger videos (left) and sandbox deployments (right)*
  
