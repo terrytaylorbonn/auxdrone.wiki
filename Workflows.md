@@ -37,7 +37,7 @@ The local version of this (on my PC) has
 
 #### 2a Local Postgres DB
 
-![image](https://github.com/user-attachments/assets/727af136-0220-4dc7-bf74-265d9341922f)
+![image](https://github.com/user-attachments/assets/c07b360b-94f4-4e14-afc6-17d950a40fbb)
 
 #### 2b Later switched to Neon Postgres DB
 
