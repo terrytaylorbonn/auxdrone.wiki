@@ -7,6 +7,8 @@ I am creating demo deployments of the latest API/API-doc tools in this sandbox s
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool (my [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail my previous tests). 
 
+<br> 
+
 ### 1 Near-term goals (replicating demos/tutorials and organizing conceptually)
 
 *List of Youtube blogger videos (left) and sandbox deployments (right)*
