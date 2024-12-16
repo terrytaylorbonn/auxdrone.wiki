@@ -21,6 +21,9 @@ I am creating demo deployments of the latest API/API-doc tools in this sandbox s
 
 Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
 
+![image](https://github.com/user-attachments/assets/f79a55fc-7f8d-4365-9902-9731c12ccfa5)
+
+
 I use Copilot and ChapGPT whenever possible. These are very useful binary tools (with no intelligence) that drastically raise productivity (just like other "intelligent" tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc).
 
 
