@@ -7,8 +7,14 @@
 - #242_(ERROR)_astro_swagger_GPT_v01_24.1210.docx (using GPT instructions,  most works, but 404) 
 - #243_(OK)_astro_vercel_TEMPLATES_v01_24.1210.docx (works only with old version of nodejs)
 
+<br><br>
+
+
 
 -----------------------
+
+<br><br>
+
 
 # TERRY: FROM 1.2 .. deleted all the REST stuff (will be kept in 1.2) 
 
@@ -56,12 +62,14 @@ https://www.youtube.com/watch?v=Y6KDk5iyrYE <br>  ![image](https://github.com/us
 
 
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br> 
+<br><br>
 
 
 
 
 ----
+
+<br><br>
 
 
 ## NOTES
