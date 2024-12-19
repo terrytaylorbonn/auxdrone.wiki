@@ -2,7 +2,19 @@
 
 
 
-# ASTRO
+# ASTRO  
+
+- https://docs.astro.build/en/getting-started/
+- STARLIGHT https://starlight.astro.build/getting-started/
+- (24.12-NEW/28mins) Astro 5.0 Crash Course [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=eQXG75XirdE <br> ![image](https://github.com/user-attachments/assets/e3b9a287-dd00-4978-acfa-047d5a86a10f)
+- https://docs.astro.build/en/getting-started/
+
+
+![image](https://github.com/user-attachments/assets/e3b9a287-dd00-4978-acfa-047d5a86a10f)
+
+
+
+
 
 
 
