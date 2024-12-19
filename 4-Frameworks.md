@@ -1,8 +1,6 @@
 24.1219 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This page I am not sure about yet. Its frontends, but some of these front ends can add swagger, db's, etc and become backends?
 
-Need to work on more.
 
 # ASTRO
 
