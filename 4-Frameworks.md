@@ -10,22 +10,20 @@
 - https://docs.astro.build/en/getting-started/
 
 
-![image](https://github.com/user-attachments/assets/e3b9a287-dd00-4978-acfa-047d5a86a10f)
-
-
-
-
+#### API
+- (24.03/31mins) Dynamic API Endpoints in Astro [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=Q1GJpcJLXhQ&t=115s <br> ![image](https://github.com/user-attachments/assets/e3b9a287-dd00-4978-acfa-047d5a86a10f) 
 
 
 
 <br><br>
 
+<br> ![image](https://github.com/user-attachments/assets/e3b9a287-dd00-4978-acfa-047d5a86a10f)
 
+<br><br>
 
 -----------------------
 
 <br><br>
-
 
 # TERRY: FROM 1.2 .. deleted all the REST stuff (will be kept in 1.2) 
 
