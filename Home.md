@@ -1,4 +1,4 @@
-24.1215
+24.1219
 
 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446)
@@ -14,7 +14,7 @@ This wiki has 2 main parts:
   - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) (APIs (REST) + API-docs (mainly Swagger-based) on localhost)  
   - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy). To AWS (/GCP), Vercel, Netlify, etc. 
   - [3 API management (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management). Apigee, Kong, etc.
-  - [4 Front ends (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end). Astro, Angular, etc.
+  - [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end). Astro, Angular, etc.
   - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other). Git/Github, AWS, etc.
 
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
