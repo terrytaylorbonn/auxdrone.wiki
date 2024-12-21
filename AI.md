@@ -26,7 +26,7 @@ Those errors came back to haunt me in ch7. But I was still able to do the gist o
 I was also able to deploy the video 6 code:
 - Video 23 BINGO How to deploy a React App to Github Pages and Netlify
 
-Copilot algorithms analyzed my request and the existing code, and told me what to write (based on my code). Amazing. Its like a type/code assist on steriods. 
+Copilot algorithms analyzed my request and the existing code, and told me what to write (based on my code). Amazing. Its like a typing/coding assistant on steriods. 
 
 ![image](https://github.com/user-attachments/assets/113a102d-71ec-48a0-85a6-af244018b086)
 
