@@ -1,4 +1,4 @@
-24.1214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+24.1221 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <br>
 
@@ -8,29 +8,26 @@ I started the API sandbox project in September 2024. The sandbox demonstrates AP
 
 <br>
 
-Intro
-- **[Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)** (short, mid, and long term goals)
-- [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
+API sandbox overview:
+- [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
 - [API/API-doc examples](API-and-API‐doc-examples) 
+- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
+- [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
+- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
+- [Github repos](https://github.com/terrytaylorbonn)  
+- [Gdrive docs](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
 
 <!-- (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc) -->
 
 
 <br>
 
-API sandbox "deliverables" include:
-- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
-- [Github repos](https://github.com/terrytaylorbonn)  
-- [Gdrive docs](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-
-
-<br>
 
 
 
 
-
-The API sandbox wiki has 5 main sections:
+The 5 main sections of the API sandbox:
 
   ![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
 
