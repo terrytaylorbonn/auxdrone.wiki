@@ -14,7 +14,7 @@ On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOS
 - (ERROR) Video 7 (33mins!) React JS Lists and Keys	
 
 
-But I was still able to do the gist of videos 12-14 with Copilot's help (and deploy in video 23). 
+But I was still able to do the gist of videos 12-14 (the API part which was my main interest) with Copilot's help (and deploy in video 23). 
 - Video 12 JSON Server Rest API | React Dev Server	
 - Video 13 Fetch Data from API in React JS (BINGO)	
 - Video 14 React CRUD Operations (BINGO!!)	
