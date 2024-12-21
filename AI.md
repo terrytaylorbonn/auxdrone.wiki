@@ -18,6 +18,9 @@ But I was still able to do the gist of videos 12-14 with Copilot's help (and dep
 - Video 14 React CRUD Operations (BINGO!!)	
 - Video 23 BINGO How to deploy a React App to Github Pages and Netlify
 
-Copilot algorithms analyzed my request and the existing code, and told me what to write (based on my code). Amazing. Its like a type/code assist on steriods. The best thing is that **Copilot/GPT provide useful documentation** (just like Stackoverflow) for those wanting to know how to do things (not read gibberish docs for days). I never could made quick progress by reading React docs. 
+Copilot algorithms analyzed my request and the existing code, and told me what to write (based on my code). Amazing. Its like a type/code assist on steriods. The best thing is that **Copilot/GPT provide useful documentation** (just like Stackoverflow) for those wanting to know 
+- how do I implement this?
+- what is causing this problem and how do I fix it?
+With the typical rabbit-hole docs I never could have made progress. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
 
 
