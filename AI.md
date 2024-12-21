@@ -33,6 +33,6 @@ The best thing is that **Copilot/GPT provide useful documentation** (just like S
 - how do I implement this?
 - what is causing this problem and how do I fix it?
 
-With the typical rabbit-hole docs (and all their "resources") I never could have made such progress. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
+With the typical Alice-in-Wonderland rabbit-hole docs (with all their "resources") I never could have made such progress. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
 
 
