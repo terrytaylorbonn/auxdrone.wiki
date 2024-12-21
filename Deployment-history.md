@@ -2,7 +2,7 @@
 
 <!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
 
-The eventual goal for this page is a limited number of very good demo deployments. But right now is the learning/test phase, so its a hodgepodge of hacky demos I could get running.
+*The eventual goal for this page is a limited number of very good demo deployments. But right now is the learning/test phase, so its a hodgepodge of hacky demos I could get running.*
 
 
 
