@@ -13,7 +13,7 @@ On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOS
 - Video 6 React useState Hook	
 - (ERROR) Video 7 (33mins!) React JS Lists and Keys	
 
-I think root was this was a 3+ year old video, and I got some strange React installation errors at the beginning (I was trying to run old-style React with the newest components on my PC that I installed previously; something like that). 
+I think the root problem was that this was a 3+ year old video, and I got some strange React installation errors at the beginning (I was trying to run old-style React with the newest components on my PC that I installed previously; something like that). 
 
 ![image](https://github.com/user-attachments/assets/35aef3c5-05dd-45fc-9079-318f5dc0e5d2)
 
