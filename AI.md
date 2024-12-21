@@ -19,7 +19,12 @@ I think root was this was a 3+ year old video, and I got some strange React inst
 - Video 14 React CRUD Operations (BINGO!!)	
 - Video 23 BINGO How to deploy a React App to Github Pages and Netlify
 
-Copilot algorithms analyzed my request and the existing code, and told me what to write (based on my code). Amazing. Its like a type/code assist on steriods. The best thing is that **Copilot/GPT provide useful documentation** (just like Stackoverflow) for those wanting to know 
+Copilot algorithms analyzed my request and the existing code, and told me what to write (based on my code). Amazing. Its like a type/code assist on steriods. 
+
+![image](https://github.com/user-attachments/assets/113a102d-71ec-48a0-85a6-af244018b086)
+
+
+The best thing is that **Copilot/GPT provide useful documentation** (just like Stackoverflow) for those wanting to know 
 - how do I implement this?
 - what is causing this problem and how do I fix it?
 
