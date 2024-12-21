@@ -12,6 +12,7 @@ I will
 - Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
 -->
 
+<br> 
 
 API/doc deployments
   - 1 Current
@@ -37,7 +38,6 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 <br>
 
 -->
-
 
 See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for details.
 
