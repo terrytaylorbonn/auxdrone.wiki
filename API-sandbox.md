@@ -10,8 +10,8 @@ I started the API sandbox project in September 2024. The sandbox demonstrates AP
 
 API sandbox overview:
 - [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
-- [API/API-doc examples](API-and-API‐doc-examples) 
 - [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
+- [API/API-doc examples](API-and-API‐doc-examples) 
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
 - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
 - [Github repos](https://github.com/terrytaylorbonn)  
