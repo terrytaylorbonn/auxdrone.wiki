@@ -18,10 +18,12 @@ I think the root problem was that this was a 3+ year old video, and I got some s
 ![image](https://github.com/user-attachments/assets/35aef3c5-05dd-45fc-9079-318f5dc0e5d2)
 
 
-Those errors came back to haunt me in ch7. But I was still able to do the gist of videos 12-14 (the API part which was my main interest) with Copilot's help (and deploy in video 23). 
+Those errors came back to haunt me in ch7. But I was still able to do the gist of videos 12-14 (the API part which was my main interest) with Copilot's help. 
 - Video 12 JSON Server Rest API | React Dev Server	
 - Video 13 Fetch Data from API in React JS (BINGO)	
 - Video 14 React CRUD Operations (BINGO!!)	
+
+I was also able to deploy the video 6 code:
 - Video 23 BINGO How to deploy a React App to Github Pages and Netlify
 
 Copilot algorithms analyzed my request and the existing code, and told me what to write (based on my code). Amazing. Its like a type/code assist on steriods. 
