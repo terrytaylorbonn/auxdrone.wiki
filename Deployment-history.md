@@ -4,24 +4,6 @@
 
 *The eventual goal for this page is a limited number of very good demo deployments. But right now is the learning/test phase, so its a hodgepodge of hacky demos I could get running.*
 
-
-
-Overview
-- 1 Deployment history doc
-- 2 Terraform 
-- 3 API/doc deployments
-  - 3.1 Current
-  - 3.2 Previous
-
-
-<br>
-
-## 1 Deployment history doc
-
-*This deployment history docx is outdated (might go away).*
-
-[\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
-
 <!--
 I will 
 - Keep only the good youtube demos/content.
@@ -30,6 +12,23 @@ I will
 - Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
 -->
 
+
+Overview
+- 3 API/doc deployments
+  - 3.1 Current
+  - 3.2 Previous
+
+<!-- 
+<br>
+
+## 1 Deployment history doc
+
+*This deployment history docx is outdated (might go away).*
+
+[\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
+
+
+
 <br>
 
 ## 2 Terraform
@@ -37,6 +36,8 @@ I will
 Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP) documents Terraform tests (test sites are always destroyed after testing).
 
 <br>
+
+-->
 
 ## 3 API/doc deployments 
 
