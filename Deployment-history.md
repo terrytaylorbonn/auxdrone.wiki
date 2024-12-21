@@ -43,7 +43,7 @@ See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for de
 
 <br>
 
-### 3.1 Current 
+## 1 Current 
 
 
 #### AWS
@@ -105,7 +105,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
-### 3.2 Previous
+## 2 Previous
 These have been turned OFF or DELETED to minimize AWS costs. 
 
 - 5.1 EC2 nodejs (JS)
