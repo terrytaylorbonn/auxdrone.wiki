@@ -24,6 +24,6 @@ Copilot algorithms analyzed my request and the existing code, and told me what t
 - how do I implement this?
 - what is causing this problem and how do I fix it?
 
-With the typical rabbit-hole docs I never could have made progress. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
+With the typical rabbit-hole docs I never could have made such progress. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
 
 
