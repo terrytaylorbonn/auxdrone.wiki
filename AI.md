@@ -1,6 +1,6 @@
 24.1221 v1 (WIP) ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-There is no "intelligence" in AI. And its not "artificial". Its simulated by dumb binary machines. My [AI studies](13.6-AI-Study) for drones and my recent experience with ChatGPT (GPT) and Copilot have only reinforced my opinion. 40 years ago a few programmer friends were rambling on about how the primitive programs they wrote would one day replace human intelligence. Nothing has changed.
+There is no "intelligence" in AI. And its not "artificial". Its simulated by dumb binary machines. My [AI studies](13.6-AI-Study) for drones and my recent experience with ChatGPT (GPT) and Copilot have only reinforced this opinion. 40 years ago a few programmer friends were rambling on about how the primitive programs they wrote would one day replace human intelligence. Nothing has changed.
 
 But these new AI tools are pure genius. Raising productivity to a new level.
 
