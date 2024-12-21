@@ -16,6 +16,7 @@
   - [API/API-doc examples](API-and-API‐doc-examples)
   - **[Deployment history](Deployment-history) (public URLs)**  
   - [Workflows](Workflows) (with Copilot/ChatGPT)
+  - ["AI"](AI) (Copilot/ChatGPT)
 
 
 <!--  - [Deployment examples](Sandbox-components) 
