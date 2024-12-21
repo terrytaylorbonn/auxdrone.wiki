@@ -2,8 +2,7 @@
 
 There is no "intelligence" in AI. And its not "artificial". Its simulated by dumb binary machines. My [AI studies](13.6-AI-Study) for drones and my recent experience with ChatGPT (GPT) and Copilot have only reinforced my opinions. 40 years ago a few programmer friends were rambling on about how the primitive programs they wrote would one day replace human intelligence. Nothing has changed.
 
-On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOSTLY)_react_GRAY_v01_24.1220.docx. 
-
+On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOSTLY)_react_GRAY_v01_24.1220.docx. Lots of problems starting at ch7. I think root was this was a 3+ year old video, and I got some strange React installation errors at the beginning. Those errors came back at me in ch7 when it failed.
 - Video 1 Introduction to React JS | ReactJS Setup and Resources
 - Video 2 React App Component and JSX	
 - Video 3 React JS Functional Components	
@@ -11,7 +10,14 @@ On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOS
 - Video 5 React Click Events	
 - Video 6 React useState Hook	
 - (ERROR) Video 7 (33mins!) React JS Lists and Keys	
+
+
+But I was still able to do the gist of videos 12-14 with Copilot's help (and deploy in video 23). 
 - Video 12 JSON Server Rest API | React Dev Server	
 - Video 13 Fetch Data from API in React JS (BINGO)	
 - Video 14 React CRUD Operations (BINGO!!)	
 - Video 23 BINGO How to deploy a React App to Github Pages and Netlify
+
+Copilot algorithms analyzed my code, and told me what to write. Amazing. Its like a type/code assist on steriods. The best thing is that **Copilot/GPT provide useful documentation** (just like Stackoverflow) for those wanting to know how to do things (not read gibberish docs for days). I never could made quick progress by reading React docs. 
+
+
