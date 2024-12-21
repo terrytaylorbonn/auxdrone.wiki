@@ -13,9 +13,9 @@
 
 **[API sandbox](API-sandbox)**
   - [Why a sandbox?](Why-a-sandbox)
+  - [Deployment history](Deployment-history) (public URLs)  
   - [Workflows](Workflows) (WIP)
   - [API/API-doc examples](API-and-API‐doc-examples)
-  - [Deployment history](Deployment-history) (public URLs)  
 
 <!--  - [Deployment examples](Sandbox-components) 
   - [1.1 API-docs](1.1-API-doc-only) 24.1214
