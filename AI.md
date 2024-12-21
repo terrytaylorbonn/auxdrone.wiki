@@ -1,6 +1,6 @@
 24.1221 v1 (WIP) ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-There is no "intelligence" in AI. And its not "artificial". Its simulated by dumb binary machines. My [AI studies](13.6-AI-Study) for drones and my recent experience with ChatGPT (GPT) and Copilot have only reinforced my opinions. 40 years ago a few programmer friends were rambling on about how the primitive programs they wrote would one day replace human intelligence. Nothing has changed.
+There is no "intelligence" in AI. And its not "artificial". Its simulated by dumb binary machines. My [AI studies](13.6-AI-Study) for drones and my recent experience with ChatGPT (GPT) and Copilot have only reinforced my opinion. 40 years ago a few programmer friends were rambling on about how the primitive programs they wrote would one day replace human intelligence. Nothing has changed.
 
 On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOSTLY)_react_GRAY_v01_24.1220.docx. Lots of problems starting at ch7. I think root was this was a 3+ year old video, and I got some strange React installation errors at the beginning. Those errors came back at me in ch7 when it failed.
 - Video 1 Introduction to React JS | ReactJS Setup and Resources
