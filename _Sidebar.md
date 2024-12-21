@@ -14,9 +14,10 @@
 **[API sandbox](API-sandbox)**
   - [Why a sandbox?](Why-a-sandbox)
   - **[Deployment history](Deployment-history) (public URLs)**  
+  - ["AI"](AI) (Copilot/ChatGPT)
   - [API/API-doc examples](API-and-API‐doc-examples)
   - [Workflows](Workflows) 
-  - ["AI"](AI) (Copilot/ChatGPT)
+
 
 
 <!--  - [Deployment examples](Sandbox-components) 
