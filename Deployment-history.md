@@ -13,10 +13,9 @@ I will
 -->
 
 
-Overview
-- 3 API/doc deployments
-  - 3.1 Current
-  - 3.2 Previous
+API/doc deployments
+  - 1 Current
+  - 2 Previous
 
 <!-- 
 <br>
@@ -39,7 +38,6 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 
 -->
 
-## 3 API/doc deployments 
 
 See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for details.
 
