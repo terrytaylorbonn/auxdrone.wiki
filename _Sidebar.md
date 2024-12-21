@@ -13,7 +13,7 @@
 
 **[API sandbox](API-sandbox)**
   - [Why a sandbox?](Why-a-sandbox)
-  - [Deployment history](Deployment-history) (public URLs)  
+  - **[Deployment history](Deployment-history) (public URLs)**  
   - [Workflows](Workflows) (WIP)
   - [API/API-doc examples](API-and-API‐doc-examples)
 
