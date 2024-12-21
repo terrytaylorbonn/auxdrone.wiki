@@ -66,6 +66,8 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 #### NETLIFY
 - (ON) (BASIC TEMPLATE ONLY) hugo NETLIFY #248_(OK)_hugo_GPT_v01_24.1213.docx** https://hey-there-hugo2.netlify.app/ 
 - (ON) #255_(OK-HALF)_astro_vercel_netlify_JQQUICK_v01_24.1218.docx https://unique-bombolone-fb0772.netlify.app/ 
+- (ON) https://cosmic-bienenstitch-249a8c.netlify.app/  React demo deploy (simple) #258_(OK-MOSTLY)_react_GRAY_v02_24.1221.docx. Its actually a good Copilot example :) .
+
 
 #### VERCEL
 
