@@ -1,6 +1,6 @@
 24.1222
 
-*About this post: See the Netlify deploy @ https://glistening-beijinho-65bd06.netlify.app/ and the doc [#260_(OK-HALF)_astro_blog_INPUBLIC_v02_24.1222.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) About half of it works (a real rats nest of programming).*
+*About this post: See the Netlify deploy @ https://glistening-beijinho-65bd06.netlify.app/ and the doc [#260_(OK-HALF)_astro_blog_INPUBLIC_v02_24.1222.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) About half of it works.*
 
 
 I saw a lot of praise for Astro.build, the best thing for web dev since sliced bread. But after using it for a week, had to ask myself: Whats the point? Maybe I am wrong about Astro, but its always best to keep things as simple as possible while satisfying requirements. I wonder if Astro is the wrong choice for the vast majority of projects. 
