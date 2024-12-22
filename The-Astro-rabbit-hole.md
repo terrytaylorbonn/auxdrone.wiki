@@ -9,7 +9,7 @@ This is a big reason for this sandbox... to perform an assessment of whats out t
 
 The following sums up well (from Astro Blog Course - Full 3.5 hour course [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=6XzyobQYQVQ). 
 
-![image](https://github.com/user-attachments/assets/242a4ec7-e6cc-469e-8f56-b2b47194a0ad)
+![image](https://github.com/user-attachments/assets/1cb25fcc-bfdd-4237-94f7-9e9a4ee8ada2)
 
 My comment to the above:
 
