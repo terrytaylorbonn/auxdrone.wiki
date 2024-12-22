@@ -10,5 +10,5 @@ The following sums up well (from Astro Blog Course - Full 3.5 hour course [Codin
 
 My comment to the above:
 
-![image](https://github.com/user-attachments/assets/37922039-8980-4d66-88fe-4f0a2689179c)
+![image](https://github.com/user-attachments/assets/e0e9368d-3895-4561-b146-055d52deca9d)
 
