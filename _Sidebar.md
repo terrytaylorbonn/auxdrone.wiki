@@ -13,6 +13,7 @@
 
 **[API sandbox](API-sandbox)**
   - [Why a sandbox?](Why-a-sandbox)
+    - [The Astro rabbit hole](The-Astro-rabbit-hole) 24.1222
   - **[Deployment history](Deployment-history) (public URLs)**  
   - [API/API-doc examples](API-and-API‐doc-examples)
   - [Workflows](Workflows) 
