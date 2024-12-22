@@ -7,3 +7,8 @@ This is a big reason for this sandbox... to perform an assessment of whats out t
 The following sums up well (from Astro Blog Course - Full 3.5 hour course [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=6XzyobQYQVQ). 
 
 ![image](https://github.com/user-attachments/assets/242a4ec7-e6cc-469e-8f56-b2b47194a0ad)
+
+My comment to the above:
+
+![image](https://github.com/user-attachments/assets/37922039-8980-4d66-88fe-4f0a2689179c)
+
