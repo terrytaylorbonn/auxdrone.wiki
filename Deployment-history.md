@@ -1,4 +1,4 @@
-24.1221 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1222 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
 
@@ -67,6 +67,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 
 #### NETLIFY
+- (ON) https://glistening-beijinho-65bd06.netlify.app #260_(OK-HALF)_astro_blog_INPUBLIC_v02_24.1222.docx About half of it works (a real rats nest of programming). 
 - (ON) (BASIC TEMPLATE ONLY) hugo NETLIFY #248_(OK)_hugo_GPT_v01_24.1213.docx** https://hey-there-hugo2.netlify.app/ 
 - (ON) #255_(OK-HALF)_astro_vercel_netlify_JQQUICK_v01_24.1218.docx https://unique-bombolone-fb0772.netlify.app/ 
 - (ON) https://cosmic-bienenstitch-249a8c.netlify.app/  React demo deploy (simple) #258_(OK-MOSTLY)_react_GRAY_v02_24.1221.docx. Its actually a good Copilot example :) . *Seems to be a problem with this.. I think I made a mistake by using the same repo for NETLIFY and GITHUB deployments... stuff added for GITHUB maybe caused an error.*
