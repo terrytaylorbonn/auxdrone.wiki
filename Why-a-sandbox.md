@@ -1,4 +1,4 @@
-24.1216 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+24.1222 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br> 
 
@@ -6,6 +6,7 @@ I am creating demo deployments of the latest API/API-doc tools in this sandbox s
 - Recommend the best tools for any API doc project. 
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
+- **AVOID [RABBIT HOLES](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole)**
 
 <br> 
 
