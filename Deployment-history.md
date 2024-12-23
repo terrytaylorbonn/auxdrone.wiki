@@ -46,7 +46,7 @@ See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for de
 ## 1 Current 
 
 
-#### localhost (as the server)
+#### localhost (my PC is the backend; not publicly accessible)
 - (WIP) #261_()_mern_DAVE_v02_24.1223.docx (MERN stack)
 
 #### AWS
