@@ -1,4 +1,4 @@
-24.1222 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1223 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
 
@@ -45,6 +45,9 @@ See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for de
 
 ## 1 Current 
 
+
+#### localhost (as the server)
+- (WIP) #261_()_mern_DAVE_v02_24.1223.docx (MERN stack)
 
 #### AWS
 - 5.2 EC2 django
