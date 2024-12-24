@@ -46,8 +46,8 @@ See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for de
 ## 1 Current 
 
 
-#### localhost (my PC is the backend; not publicly accessible)
-- (WIP) [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.1223 (MERN stack)
+#### localhost 
+- (WIP) [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (MERN stack) (WIP 24.1224; will deploy on render)
 
 #### AWS
 - 5.2 EC2 django
