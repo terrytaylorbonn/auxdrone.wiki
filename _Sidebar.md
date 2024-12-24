@@ -5,6 +5,8 @@
 
 **[Wiki home](Home)** 
 
+- Updated [15.1 AI Kamikadze](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) 24.1224
+
 
 ------------
 
