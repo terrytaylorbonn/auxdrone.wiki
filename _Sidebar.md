@@ -282,7 +282,7 @@
 **(15) [Mission platforms (6b)](Part-15-Mission-platforms)**
 - [15.1 AI Kamikadze](15.1-AI-Kamikadze) 24.1224
   - [Kalman tutorial (WIP)](Kalman-tutorial) 
-  - [PID](PID) 
+  - [PID](PID) (TODO)
 
 
 **(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
