@@ -10,7 +10,7 @@ To win this race (against your own limimted amount of time to invest int this pr
 
 
 
-I was working on a project in early 2024 where they wanted a fiber optic drone. No radio signals sent... everything over fiber. I wanted to meet the "customer" in Ukraine, those who would be using this to **find out their requirements**. But that was verboten, project leaders never really made me a part of the team. 
+I was working on a project in early 2024 where they wanted a fiber optic drone. No radio signals sent... everything over fiber. I wanted to meet the "customer" in Ukraine, those who would be using this to **find out their requirements**. 
 
 
 Interesing project. I dont know if that project ever became useful on the Ukrainian battlefield, but later ran into a westerner working with Ukrainian drone builders. Someone with experience with the customer. His assessment: **Fiber is a total waste of time**.
