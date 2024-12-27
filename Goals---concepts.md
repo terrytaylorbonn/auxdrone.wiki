@@ -12,11 +12,15 @@
 
 ## Concepts
 
-On the main wiki page is the following saying. Its true primarily because rarely does a conceptual presentation really tell you what you need to know.
+On the main wiki page is the following saying. Its true primarily because rarely does a conceptual presentation really tell you what you need to know. 
 
 ![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 
-After a lot of hands-on while building this wiki, I'd summarize the main concepts as follows (the following is my original material):
+After a lot of hands-on while building this wiki, I'd summarize the main concepts as follows (the following is my original material; unfortunately I never found such a clear explanation):
+
+#### Terminals and mainframes
+![image](https://github.com/user-attachments/assets/d1e5590c-1cc6-4b34-a159-f67279514c34)
+
 
 
 
