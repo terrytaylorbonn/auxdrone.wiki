@@ -5,7 +5,7 @@
 
 <br>
 
-This wiki has 2 main parts (my efforts [switched from the AI drone epics back to the API sandbox](Why-the-switch-from-drones-to-APIs) in Sept 2024):
+This wiki has 2 main parts (my efforts [switched from the AI drone epics back to the API sandbox](Why-the-switch-from-drones-to-APIs) in Sep 2024):
 <!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
  
 <br>
@@ -24,7 +24,7 @@ This wiki has 2 main parts (my efforts [switched from the AI drone epics back to
 <!--   - [The goal](The-goal) -->
 
 
-- **[AI drone epics](AI-drone-overview)**. I worked on epics 1-8 from Sept 2023 to Sept 2024 focusing on:
+- **[AI drone epics](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
   - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
