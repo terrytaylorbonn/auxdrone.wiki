@@ -10,7 +10,7 @@ This wiki has 2 main parts (my efforts [switched from the AI drone epics back to
  
 <br>
 
-- **[API sandbox](API-sandbox)**. I started this project in Sept 2024 focusing on tech demos for:
+- **[API sandbox](API-sandbox)**. I started this project in Sep 2024 focusing on tech demos for:
   - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) (APIs (REST) + API-docs (mainly Swagger-based) on localhost)  
   - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy). To AWS (/GCP), Vercel, Netlify, etc. 
   - [3 API management (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management). Apigee, Kong, etc.
