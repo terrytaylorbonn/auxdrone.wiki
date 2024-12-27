@@ -13,7 +13,7 @@
 
 **[API sandbox](API-sandbox)**
   - **[Deployment history](Deployment-history) (public URLs)**  
-  - [Goals / Concepts](Goals-and-Concepts)
+  - [Goals / Concepts](Goals--and--concepts)
     - [API/API-doc examples](API-and-API‐doc-examples)
   - [Why a sandbox?](Why-a-sandbox)
     - [Avoiding rabbit holes](The-Astro-rabbit-hole)
