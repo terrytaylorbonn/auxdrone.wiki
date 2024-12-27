@@ -16,10 +16,30 @@ On the main wiki page is the following saying. Its true primarily because rarely
 
 ![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 
-After a lot of hands-on while building this wiki, I'd summarize the main concepts as follows (the following is my original material; unfortunately I never found such a clear explanation):
+After a lot of hands-on while building this wiki, I'd summarize the main concepts as follows (the following is my original material):
 
-#### Terminals and mainframes
+
+#### 1 Terminal and mainframe
+
 ![image](https://github.com/user-attachments/assets/7a040864-bb99-447d-a96f-772379446d88)
+
+
+#### 2 PC screen (no windows) to mainframe
+
+![image](https://github.com/user-attachments/assets/8ae14a3e-5996-4785-9e69-917f93f0d8be)
+
+
+#### 3 PC browser via HTTP to webserver
+
+![image](https://github.com/user-attachments/assets/33ab9c8d-34ca-413a-ac5a-ab310d7dba3e)
+
+
+#### 4 PC (browser) app via HTTP to (web)server
+
+
+#### 5 PC (browser) windows via HTTP to (web)server
+
+
 
 
 
