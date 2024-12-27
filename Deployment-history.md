@@ -49,7 +49,7 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 
 
 #### WIP
-- [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (MERN stack) (24.1224; will deploy on render)
+- [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (MERN stack) (will deploy on render)
 
 #### AWS
 - 5.2 EC2 django
