@@ -1,0 +1,54 @@
+24.1227
+
+6 months ago, before trip to kyiv, got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) on myself in my local park in usa. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
+- i walk around to be in front of camera
+- nano recognizes me as human
+- nano uses pymavlink to tell copter to land
+
+Primitive, but took quite a bit to get it all running with a startup that used no computer connection. Expanding on this would have been relativekly easy.
+
+--------
+
+I was thinking  about trying to create an autonomous Kamikadze drone, or at least research it. But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
+- Fiber optic is great, but has limitations. 
+- Get the fiber optic drone to a location, where it sits and scans. Sits because moving around would exhaust the fiber.
+- Then if the connection is lost or the drone spots a target, 
+  - you fly manually to hit the target wiht teh fiber connection
+  - if connection is lost drone goes into kamikazde mode.
+    - It drops the extra weigth (and center-of-gravity + aerodynamic annoyances caused by the fiber spool)
+    - Uses AI object recognition to track target
+    - uses Kalman to predict future location of object (only needed for fast targets, like other drones)
+    - used PID to steer itself optimally to the predicted intercept point
+
+About the last 2 bullets above:
+- [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial). The Kalman filter predicts the route of the target. I did a bit of research into this. Very interesting algorithms. I tested in python notebooks.
+- [PID](https://github.com/terrytaylorbonn/auxdrone/wiki/PID) (TODO). The PID determines what input to send to the drone control surfaces to hit the target (enemy drone, vehicle, etc.) at the predicted future location. 
+
+being an absolute newbie in both of the last 2 bullets, i'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control sw algorithms. the fiber optic spool and basic electronics is something the chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering).
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+---------------------------------------
+
+24.0806
+
+Great blog article.. talks about the future phase of the war. And using AI for long-term warfare. 
+
+![image](https://github.com/user-attachments/assets/44f0a17c-c635-4360-b9d3-2671936fef5c) 
+
+FPV-Дроны с Машинным Зрением: Будущее Обороны
+
+https://www.youtube.com/watch?v=1KKlGFHGG0U
+
+[Кофе с Любарским](https://www.youtube.com/@SLubarsky)
+
+
+https://www.google.com/search?q=prozorro+%D0%B1%D0%B5%D0%B7%D0%BF%D1%96%D0%BB%D0%BE%D1%82%D0%BD%D1%96+%D0%B0%D0%B2%D1%96%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D1%96+%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%D1%96&oq=prozorro+%D0%B1%D0%B5%D0%B7%D0%BF%D1%96%D0%BB%D0%BE%D1%82%D0%BD%D1%96+%D0%B0%D0%B2%D1%96%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D1%96+%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%D1%96&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIKCAIQABiABBiiBNIBCTYwMDE2ajBqN6gCCLACAQ&sourceid=chrome&ie=UTF-8
+
+https://prozorro.gov.ua/framework/UA-F-2024-07-29-000001
+
+![image](https://github.com/user-attachments/assets/06431945-8ff6-44e1-b325-24a7cdefa992)
+
+![image](https://github.com/user-attachments/assets/b32a4425-6c27-40aa-9d88-e08b3e44644b)
