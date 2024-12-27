@@ -11,7 +11,7 @@ I started the API sandbox project in September 2024. The sandbox demonstrates AP
 <br>
 
 API sandbox overview:
-- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
+- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs of running deployments)
 - [Goals / Concepts](Goals--and--concepts) 
   - [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 - [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
