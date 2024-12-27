@@ -27,7 +27,7 @@ API sandbox overview:
 
 
 
-The 5 main sections of the API sandbox:
+The 4 main sections of the API sandbox:
 
   ![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
 
@@ -42,6 +42,10 @@ The 5 main sections of the API sandbox:
   - API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
 - [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
   - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
+
+<br><br>
+
+Finally 
 - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Git
   - AWS certification
