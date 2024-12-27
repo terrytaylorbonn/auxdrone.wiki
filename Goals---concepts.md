@@ -26,6 +26,7 @@ One reason the above is true is because rarely does a conceptual presentation te
 Before PCs there was dumb terminal access to a mainframe.
 
 ![image](https://github.com/user-attachments/assets/7a040864-bb99-447d-a96f-772379446d88)
+
 <br>
 
 
@@ -34,6 +35,7 @@ Before PCs there was dumb terminal access to a mainframe.
 The first PCs had just a text screen (no windows). You'd run a terminal program to access a mainframe.
 
 ![image](https://github.com/user-attachments/assets/8ae14a3e-5996-4785-9e69-917f93f0d8be)
+
 <br>
 
 
@@ -42,6 +44,7 @@ The first PCs had just a text screen (no windows). You'd run a terminal program 
 The web browser was basically a PC within a PC that could easily link to a webserver using HTTP.
 
 ![image](https://github.com/user-attachments/assets/33ab9c8d-34ca-413a-ac5a-ab310d7dba3e)
+
 <br>
 
 
@@ -50,6 +53,7 @@ The web browser was basically a PC within a PC that could easily link to a webse
 The web client/browser via the web protocol (HTTP) concept was then applied to brower (not PC) apps connecting to an API on the webserver.
 
 ![image](https://github.com/user-attachments/assets/44db5a67-9b4c-4c7c-b41b-4c1bbfb212fc)
+
 <br>
 
 
