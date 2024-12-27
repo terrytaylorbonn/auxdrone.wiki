@@ -21,7 +21,7 @@ One reason the above is true is because rarely does a conceptual presentation te
 <br>
 
 
-#### 1 Terminal (client) and mainframe (server)
+### 1 Terminal (client) and mainframe (server)
 
 Before PCs there was dumb terminal access to a mainframe.
 
@@ -30,7 +30,7 @@ Before PCs there was dumb terminal access to a mainframe.
 <br>
 
 
-#### 2 PC screen (no windows) to mainframe
+### 2 PC screen (no windows) to mainframe
 
 The first PCs had just a text screen (no windows). You'd run a terminal program to access a mainframe.
 
@@ -39,7 +39,7 @@ The first PCs had just a text screen (no windows). You'd run a terminal program 
 <br>
 
 
-#### 3 PC browser via HTTP to webserver
+### 3 PC browser via HTTP to webserver
 
 The web browser was basically a PC within a PC that could easily link to a webserver using HTTP.
 
@@ -48,7 +48,7 @@ The web browser was basically a PC within a PC that could easily link to a webse
 <br>
 
 
-#### 4 PC (browser) app via HTTP to (web)server API
+### 4 PC (browser) app via HTTP to (web)server API
 
 The web client/browser via the web protocol (HTTP) concept was then applied to brower (not PC) apps connecting to an API on the webserver.
 
@@ -57,7 +57,7 @@ The web client/browser via the web protocol (HTTP) concept was then applied to b
 <br>
 
 
-#### 5 PC (browser) windows (React) via HTTP to (web)server API
+### 5 PC (browser) windows (React) via HTTP to (web)server API
 
 The PC got windows, and naturally the browser apps also needed windows. Facebook came up with React so that you had a facebook screen with multiple "windows" (React components). 
 
