@@ -1,7 +1,7 @@
 24.1227
 
 - 1 Summer 2024: Successful flight test of AI drone
-- 2 Next up: The autonomous seeker drone [(15.1 Autonomous seeker drone)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
+- 2 Next up: The autonomous seeker drone 
 - 3 Sept 2024: The switch to APIs (and why)
 
 <br>
