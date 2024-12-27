@@ -35,18 +35,24 @@ About the last 2 bullets above:
 - [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial). The Kalman filter predicts the route of the target. I did a bit of research into this. Very interesting algorithms. I tested in python notebooks.
 - [PID](https://github.com/terrytaylorbonn/auxdrone/wiki/PID) (TODO). The PID determines what input to send to the drone control surfaces to hit the target (enemy drone, vehicle, etc.) at the predicted future location. 
 
-being an absolute newbie in both of the last 2 bullets, i'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control sw algorithms. the fiber optic spool and basic electronics is something the chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering).
 
 <br>
 
 ### 3 Sept 2024: Switch to APIs (and why)
 
-Why the switch?
+#### The problem with the last 2 bullets above: 
+Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering).
+
+
+#### The reality of Ukraine
 - **Ukrainian corruption**. I started to understand magnitude and pervasiveness of the corruption.
 - **Ukraine will lose the war**. The leadership never really wanted to win. They refused the American offer of lend/lease. There has been no mobilization. The main focus is siphoning off foreign aid (which must continue to flow in order to be siphoned). The government (from top to bottom) and the military leadership is primarily concerned about personal enrichment (they are primarily focused on building a mafia hierarchy, not winning the war). Meanwhile, the best of the best, the Ukrainian heroes on the front lines, are dying off.
 - **Ukraine may cease to exist**. Russia may continue to advance. There is no Ukrainian national guard (the civilians, who overwhelmingly are or were pro-war, are not being armed). Weak Europe. Even Ukraine's #1 blogger Sternenko, whose vidoes mock the Russian as being morons and claim Ukraine will win because they occupy the moral high ground, release an Xmas video titled ["Ukraine is headed toward defeat in 2025. Russian plans and our internal problems"](https://youtu.be/c2ApLX-kGkU?t=194) that mentioned the possibility of Ukraines demise.
 - **Drones will come from the West**. Ukraine has very talented engineers. But the Ukrainian government has refused to provide the funding for the urgently required drones (while funding a lot of peacetime-style infrastructure projects that provide a lot of kickbacks). 
-- **I need a job that pays**. I have a lot of experience with API docs (and I am very good at it).
+
+
+#### I have a lot of experience with API docs
+And I am very good at it. 
 
 
 
