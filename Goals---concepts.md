@@ -19,7 +19,7 @@ On the main wiki page is the following saying. Its true primarily because rarely
 After a lot of hands-on while building this wiki, I'd summarize the main concepts as follows (the following is my original material; unfortunately I never found such a clear explanation):
 
 #### Terminals and mainframes
-![image](https://github.com/user-attachments/assets/d1e5590c-1cc6-4b34-a159-f67279514c34)
+![image](https://github.com/user-attachments/assets/7a040864-bb99-447d-a96f-772379446d88)
 
 
 
@@ -31,4 +31,5 @@ After a lot of hands-on while building this wiki, I'd summarize the main concept
 
 
 
-![image](https://github.com/user-attachments/assets/588a9cf4-5ff9-4ef3-9a9a-8e8b5e543161)
+<!-- ![image](https://github.com/user-attachments/assets/588a9cf4-5ff9-4ef3-9a9a-8e8b5e543161)
+-->
