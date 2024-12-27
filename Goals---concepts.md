@@ -12,24 +12,30 @@
 
 ## Concepts (what we are trying to do)
 
-On the main wiki page is the following saying. Its true primarily because rarely does a conceptual presentation really tell you what you need to know. 
+On the main wiki page is the following saying.  
 
 ![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 
-After a lot of hands-on while building this wiki, I'd summarize the main concepts as follows (the following is my original material):
+One reason the above is true is because rarely does a conceptual presentation tell you what we are doing and why. After a lot of hands-on while building this wiki, I'd summarize the main concepts (the "what" and "why") as follows (the following is my original material) with this historical summary of client/server:
 
 
-#### 1 Terminal and mainframe
+#### 1 Terminal (client) and mainframe (server)
+
+Before PCs there was dumb terminal access to a mainframe.
 
 ![image](https://github.com/user-attachments/assets/7a040864-bb99-447d-a96f-772379446d88)
 
 
 #### 2 PC screen (no windows) to mainframe
 
+The first PCs had just a text screen (no windows). You'd run a terminal program to access a mainframe.
+
 ![image](https://github.com/user-attachments/assets/8ae14a3e-5996-4785-9e69-917f93f0d8be)
 
 
 #### 3 PC browser via HTTP to webserver
+
+
 
 ![image](https://github.com/user-attachments/assets/33ab9c8d-34ca-413a-ac5a-ab310d7dba3e)
 
