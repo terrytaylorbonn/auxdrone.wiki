@@ -67,6 +67,16 @@ The PC got windows, and naturally the browser apps also needed windows. Facebook
 
 ![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
 
+<br>
+
+
+### 6 GraphQL (vs REST)
+
+The problem with REST APIs is that you cant specify (very much) what your want. You choose an endpoint and you get the result. GraphQL allows you to specify only what you want, and the Apollo Server "extracts" from the REST API. At least this is my guess of how it works. Dont expect to get such a clear explanation anywhere from the GraphQL website or demos. 
+
+![image](https://github.com/user-attachments/assets/3e961558-2d3b-4ad7-84d6-870b7fa60c18)
+
+
 
 <br>
 <br>
