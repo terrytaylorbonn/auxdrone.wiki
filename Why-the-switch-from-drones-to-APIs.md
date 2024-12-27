@@ -1,5 +1,8 @@
 24.1227
 
+[15.1 AI Kamikadze](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
+
+
 6 months ago, before trip to kyiv, got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) on myself in my local park in usa. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
 - i walk around to be in front of camera
 - nano recognizes me as human
