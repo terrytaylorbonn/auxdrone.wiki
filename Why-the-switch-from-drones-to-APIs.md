@@ -41,11 +41,12 @@ being an absolute newbie in both of the last 2 bullets, i'd need a team for supp
 
 ### 3 Sept 2024: Switch to APIs (and why)
 
-- Ukrainian corruption. As I started to understand magnitude and pervasiveness of the corruption, I started to lose interest.
-- Ukraine will lose the war. They never really wanted to win. No mobilization. The main focus is siphoning off foreign aid. The government (from top to bottom) and the military leadership is primarily concerned about personal enrichment (they have no time to focus on the war). Meanwhile, the best of the best, the Ukrainian heroes on the front lines, are dying off.
-- Ukraine may cease to exist. No national guard. Weak Europe. 
-- Drones will come from the West.
-- I need a job that pays. I have a lot of experience with API docs (and I am very good at it).
+Why the switch?
+- **Ukrainian corruption**. I started to understand magnitude and pervasiveness of the corruption.
+- **Ukraine will lose the war**. The leadership never really wanted to win. They refused the American offer of lend/lease. There has been no mobilization. The main focus is siphoning off foreign aid (which must continue to flow in order to be siphoned). The government (from top to bottom) and the military leadership is primarily concerned about personal enrichment (they are primarily focused on building a mafia hierarchy, not winning the war). Meanwhile, the best of the best, the Ukrainian heroes on the front lines, are dying off.
+- **Ukraine may cease to exist**. Russia may continue to advance. There is no Ukrainian national guard (the civilians, who overwhelmingly are or were pro-war, are not being armed). Weak Europe. 
+- **Drones will come from the West**. 
+- **I need a job that pays**. I have a lot of experience with API docs (and I am very good at it).
 
 
 
