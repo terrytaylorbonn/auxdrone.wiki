@@ -10,7 +10,7 @@
 
 <br>
 
-## Concepts
+## Concepts (what we are trying to do)
 
 On the main wiki page is the following saying. Its true primarily because rarely does a conceptual presentation really tell you what you need to know. 
 
@@ -35,6 +35,8 @@ After a lot of hands-on while building this wiki, I'd summarize the main concept
 
 
 #### 4 PC (browser) app via HTTP to (web)server
+
+![image](https://github.com/user-attachments/assets/44db5a67-9b4c-4c7c-b41b-4c1bbfb212fc)
 
 
 #### 5 PC (browser) windows via HTTP to (web)server
