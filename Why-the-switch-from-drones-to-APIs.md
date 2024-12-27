@@ -48,6 +48,7 @@ The Kamikadze drone would have been very technically demanding. I'd probably nee
 
 
 ### The reality of Ukraine
+I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in especially after I started following a few well-known Ukrainian bloggers who reported on the not-so-glorious side of Ukraine:
 - **Ukrainian corruption**. I started to understand magnitude and pervasiveness of the corruption.
 - **Ukraine will lose the war**. The leadership never really wanted to win. They refused the American offer of lend/lease. There has been no mobilization. The main focus is siphoning off foreign aid (which must continue to flow in order to be siphoned). The government (from top to bottom) and the military leadership is primarily concerned about personal enrichment (they are primarily focused on building a mafia hierarchy, not winning the war). Meanwhile, the best of the best, the Ukrainian heroes on the front lines, are dying off.
 - **Ukraine may cease to exist**. Russia may continue to advance. There is no Ukrainian national guard (the civilians, who overwhelmingly are or were pro-war, are not being armed). Weak Europe. Even Ukraine's #1 blogger Sternenko, whose vidoes mock the Russian as being morons and claim Ukraine will win because they occupy the moral high ground, release an Xmas video titled ["Ukraine is headed toward defeat in 2025. Russian plans and our internal problems"](https://youtu.be/c2ApLX-kGkU?t=194) that mentioned the possibility of Ukraines demise.
