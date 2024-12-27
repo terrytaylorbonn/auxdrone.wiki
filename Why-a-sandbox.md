@@ -2,19 +2,18 @@
 
 <br> 
 
+Sandbox hands-on experience with a wide range of tools allows you to
+- Recommend the best tools for any API doc project. 
+- Create proof-of-concept demos quickly.
+- Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
+
 A sandbox is great for 
 - 1 Near-term goal: Replicating demos/tutorials and organizing conceptually
 - 2 Mid-term goal: More customized pattern demos using Copilot/ChatGPT
 - 3 Long-term goal: Creating my own demos and big picture concepts
 
-And doing the above while avoiding [rabbit holes](The-Astro-rabbit-hole).
+Perhaps most importantly for someone working alone (as I am), the sandbox approach helps to avoid (or skip over) [rabbit holes](The-Astro-rabbit-hole).
 
-
-I am creating demo deployments of the latest API/API-doc tools in this sandbox so that I can 
-- Recommend the best tools for any API doc project. 
-- Create proof-of-concept demos quickly.
-- Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
-- 
 
 <br> 
 
