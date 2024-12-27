@@ -63,6 +63,9 @@ The PC got windows, and naturally the browser apps also needed windows. Facebook
 
 ![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
 
+This corresponds to the MERN stack demo shown in [Deployment history](Deployment-history).  
+
+
 <br>
 <br>
 
