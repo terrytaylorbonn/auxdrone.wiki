@@ -10,7 +10,7 @@ Sandbox hands-on experience with a wide range of tools allows you to
 A sandbox is great for 
 - 1 Near-term goal: Replicating demos/tutorials and organizing conceptually
 - 2 Mid-term goal: More customized pattern demos using Copilot/ChatGPT
-- 3 Long-term goal: Creating my own demos and big picture concepts
+- 3 Long-term goal: Creating custom demos.
 
 Perhaps most importantly for someone working alone (as I am), the sandbox approach helps to avoid (or skip over) [rabbit holes](The-Astro-rabbit-hole).
 
