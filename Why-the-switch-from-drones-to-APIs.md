@@ -6,7 +6,7 @@
 
 <br>
 
-### 1 Summer 2024: Successful flight test of AI drone
+## 1 Summer 2024: Successful flight test of AI drone
 
 In the summer of 2024, just before a trip to Kyiv, I got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) on myself in my local park in usa. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
 - i walk around to be in front of camera
@@ -17,7 +17,7 @@ Primitive, but took quite a bit to get it all running with a startup that used n
 
 <br>
 
-### 2 Next up: The Kamikadze drone [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
+## 2 Next up: The Kamikadze drone [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
 
 
 I was thinking  about trying to create an autonomous Kamikadze drone, or at least research it. But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
@@ -38,20 +38,20 @@ About the last 2 bullets above:
 
 <br>
 
-### 3 Sept 2024: Switch to APIs (and why)
+## 3 Sept 2024: Switch to APIs (and why)
 
-#### The problem with the last 2 bullets above: 
+### The problem with the last 2 bullets above: 
 Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering).
 
 
-#### The reality of Ukraine
+### The reality of Ukraine
 - **Ukrainian corruption**. I started to understand magnitude and pervasiveness of the corruption.
 - **Ukraine will lose the war**. The leadership never really wanted to win. They refused the American offer of lend/lease. There has been no mobilization. The main focus is siphoning off foreign aid (which must continue to flow in order to be siphoned). The government (from top to bottom) and the military leadership is primarily concerned about personal enrichment (they are primarily focused on building a mafia hierarchy, not winning the war). Meanwhile, the best of the best, the Ukrainian heroes on the front lines, are dying off.
 - **Ukraine may cease to exist**. Russia may continue to advance. There is no Ukrainian national guard (the civilians, who overwhelmingly are or were pro-war, are not being armed). Weak Europe. Even Ukraine's #1 blogger Sternenko, whose vidoes mock the Russian as being morons and claim Ukraine will win because they occupy the moral high ground, release an Xmas video titled ["Ukraine is headed toward defeat in 2025. Russian plans and our internal problems"](https://youtu.be/c2ApLX-kGkU?t=194) that mentioned the possibility of Ukraines demise.
 - **Drones will come from the West**. Ukraine has very talented engineers. But the Ukrainian government has refused to provide the funding for the urgently required drones (while funding a lot of peacetime-style infrastructure projects that provide a lot of kickbacks). 
 
 
-#### I have a lot of experience with API docs
+### I have a lot of experience with API docs
 And I am very good at it. Now I also have the time to deep-dive into
 - API dev
 - Full stack dev (MERN, etc)
