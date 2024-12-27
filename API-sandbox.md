@@ -15,7 +15,7 @@ API sandbox overview:
 - [Goals / Concepts](Goals--and--concepts) 
   - [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 - [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
-  - [The Astro rabbit hole](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole) 24.1222
+  - [Avoiding rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole) 24.1222
 - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
 
 
