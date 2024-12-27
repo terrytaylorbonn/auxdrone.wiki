@@ -4,6 +4,9 @@
 
 The eventual goal for this page is a limited number of very good demo deployments. See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for deployment details.
 
+[\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
+
+
 <!--
 I will 
 - Keep only the good youtube demos/content.
