@@ -55,7 +55,7 @@ The web browser was basically a PC within a PC that could easily link to a webse
 
 The web client/browser via the web protocol (HTTP) concept was then applied to brower (not PC) apps connecting to an API on the webserver.
 
-*Note: A REST API basically is using the HTTP protocol that was designed for webpages as the basis for PC<>Server_API interface. The experts always come up with the ridiculously complex "REpresentational State Transfer" as the meaning of REST (I think almost understands what they mean). 
+*Note: A REST API basically is using the HTTP protocol that was designed for webpages as the basis for PC<>Server_API interface. The experts always come up with the ridiculously complex "REpresentational State Transfer" as the meaning of REST (I think almost nobody understands what this really means).* 
 
 ![image](https://github.com/user-attachments/assets/44db5a67-9b4c-4c7c-b41b-4c1bbfb212fc)
 
