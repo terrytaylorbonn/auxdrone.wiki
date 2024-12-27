@@ -9,11 +9,11 @@
 ## 1 Summer 2024: Successful flight test of AI drone
 
 In the summer of 2024, just before a trip to Kyiv, I got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) on myself in my local park in usa. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
-- i walk around to be in front of camera
-- nano recognizes me as human
-- nano uses pymavlink to tell copter to land
+- I walk in front of camera
+- The Jetson Nano (AI computer) recognizes me as human
+- The Nano uses Pymavlink to command the copter to land
 
-Primitive, but took quite a bit to get it all running with a startup that used no computer connection. Expanding on this would have been relativekly easy.
+Primitive, but it took quite a while to get it all running with a startup that used no computer connection. Expanding on this would have been relatively easy.
 
 <br>
 
@@ -31,7 +31,6 @@ I was planning to work on an autonomous Kamikadze drone. I started researching. 
     - Uses AI object recognition to track target
     - uses Kalman to predict future location of object (only needed for fast targets, like other drones)
     - used PID to steer itself optimally to the predicted intercept point
-
 About the last 2 bullets above:
 - [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial). The Kalman filter predicts the route of the target. I did a bit of research into this. Very interesting algorithms. I tested in python notebooks.
 - [PID](https://github.com/terrytaylorbonn/auxdrone/wiki/PID) (TODO). The PID determines what input to send to the drone control surfaces to hit the target (enemy drone, vehicle, etc.) at the predicted future location.  -->
@@ -43,7 +42,7 @@ About the last 2 bullets above:
 
 ### The Kamikadze drone challenges 
 
-Those challenges were technically demanding. I'd need a team for support and lots of free time. With limited job possibilities even if I was successful.
+The Kamikadze drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'd still have limited job possibilities.
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
