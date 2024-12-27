@@ -2,17 +2,11 @@
 
 ## Goals
 
-#### 1 API docs
+- **API docs**. Recommend and demo optimal solutions for any project.
 
-I want to recommend and demo optimal solutions for any project.
+- **API dev**. I want discover and modify API endpoints myself.
 
-#### 2 API dev
-
-I want discover and modify API endpoints myself.
-
-#### 3 Frontend / Backend dev
-
-Key to understanding how it all fits together is hands-on with full stack dev (such as MERN).
+- **Frontend / Backend dev**. Key to understanding how it all fits together is hands-on with full stack dev (such as MERN).
 
 
 ## Concepts
