@@ -13,10 +13,10 @@
 
 **[API sandbox](API-sandbox)**
   - [API ecosystem CONCEPTS](API-ecosystem-evolution) (TODO)
+    - [API/API-doc examples](API-and-API‐doc-examples)
   - [Why a sandbox?](Why-a-sandbox)
     - [The Astro rabbit hole](The-Astro-rabbit-hole) 24.1222
   - **[Deployment history](Deployment-history) (public URLs)**  
-  - [API/API-doc examples](API-and-API‐doc-examples)
   - ["AI"](AI) (Copilot/ChatGPT)
 
 
