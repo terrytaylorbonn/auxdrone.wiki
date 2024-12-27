@@ -5,7 +5,7 @@
 
 <br>
 
-This wiki has 2 main parts (I [switched from drones to APIs](Why-the-switch-from-drones-to-APIs) in Sept 2024):
+This wiki has 2 main parts (I [switched from drones back to APIs](Why-the-switch-from-drones-to-APIs) in Sept 2024):
 <!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
  
 <br>
