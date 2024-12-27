@@ -24,7 +24,7 @@ This wiki has 2 main parts (I [switched from the AI drone epics to the API sandb
 <!--   - [The goal](The-goal) -->
 
 
-- **[AI DRONE EPICS](AI-drone-overview)**. I worked on epics 1-8 from Sept 2023 to Sept 2024 focusing on:
+- **[AI drone epics](AI-drone-overview)**. I worked on epics 1-8 from Sept 2023 to Sept 2024 focusing on:
   - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
