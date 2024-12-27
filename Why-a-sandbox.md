@@ -38,7 +38,7 @@ I use Copilot and ChapGPT whenever possible. These are very useful binary tools 
 <br> 
 
 
-### 3 Long-term goal: Creating my own demos and big picture concepts
+### 3 Long-term goal: Creating custom demos
 
 In the future I will mix and match parts from different authors (Youtube bloggers, websites, and Copilot/ChatGPT**), creating my own presentation (conceptual and hands-on) of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
 
