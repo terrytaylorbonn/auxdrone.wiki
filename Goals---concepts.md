@@ -39,7 +39,7 @@ After a lot of hands-on while building this wiki, I'd summarize the main concept
 ![image](https://github.com/user-attachments/assets/44db5a67-9b4c-4c7c-b41b-4c1bbfb212fc)
 
 
-#### 5 PC (browser) windows via HTTP to (web)server
+#### 5 PC (browser) windows (React) via HTTP to (web)server
 
 ![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
 
