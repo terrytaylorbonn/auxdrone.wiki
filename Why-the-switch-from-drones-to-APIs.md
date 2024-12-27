@@ -17,10 +17,11 @@ Primitive, but took quite a bit to get it all running with a startup that used n
 
 <br>
 
-## 2 Next up: The Kamikadze drone [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
+## 2 Next up: The Kamikadze drone 
 
+I was planning to work on an autonomous Kamikadze drone. I started researching. See [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) for details.
 
-I was thinking  about trying to create an autonomous Kamikadze drone, or at least research it. But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
+<!-- But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
 - Fiber optic is great, but has limitations. 
 - Get the fiber optic drone to a location, where it sits and scans. Sits because moving around would exhaust the fiber.
 - Then if the connection is lost or the drone spots a target, 
@@ -33,15 +34,18 @@ I was thinking  about trying to create an autonomous Kamikadze drone, or at leas
 
 About the last 2 bullets above:
 - [Kalman tutorial (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/Kalman-tutorial). The Kalman filter predicts the route of the target. I did a bit of research into this. Very interesting algorithms. I tested in python notebooks.
-- [PID](https://github.com/terrytaylorbonn/auxdrone/wiki/PID) (TODO). The PID determines what input to send to the drone control surfaces to hit the target (enemy drone, vehicle, etc.) at the predicted future location. 
+- [PID](https://github.com/terrytaylorbonn/auxdrone/wiki/PID) (TODO). The PID determines what input to send to the drone control surfaces to hit the target (enemy drone, vehicle, etc.) at the predicted future location.  -->
 
 
 <br>
 
 ## 3 Sept 2024: Switch to APIs (and why)
 
-### The problem with the last 2 bullets above: 
-Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering).
+### The Kamikadze drone challenges 
+
+Those challenges were technically demanding. I'd need a team for support and lots of free time. With limited job possibilities even if I was successful.
+
+<!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
 
 ### The reality of Ukraine
