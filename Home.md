@@ -1,11 +1,11 @@
-24.1224
+24.1227
 
 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446)
 
 <br>
 
-This wiki has 2 main parts:
+This wiki has 2 main parts (I [switched from drones to APIs)](Why-the-switch-from-drones-to-APIs) in Sept 2024):
 <!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
  
 <br>
