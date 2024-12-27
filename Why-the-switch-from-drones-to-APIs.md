@@ -56,7 +56,7 @@ I was inspired to pursue drones while visiting war-time Ukraine. But the reality
 
 
 ### I have a lot of experience with API docs
-And I am very good at it. Now I also have the time to deep-dive into
+And I am very good at it. I am deep-diving into
 - API dev
 - Full stack dev (MERN, etc)
 
