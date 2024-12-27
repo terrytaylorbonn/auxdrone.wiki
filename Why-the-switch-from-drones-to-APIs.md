@@ -1,5 +1,11 @@
 24.1227
 
+- 1 Summer 2024: Successful flight test of AI drone
+- 2 Next up: The Kamikadze drone [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
+- 3 Sept 2024: The switch to APIs (and why)
+
+<br>
+
 ### 1 Summer 2024: Successful flight test of AI drone
 
 In the summer of 2024, just before a trip to Kyiv, I got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) on myself in my local park in usa. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
@@ -11,7 +17,7 @@ Primitive, but took quite a bit to get it all running with a startup that used n
 
 <br>
 
-### 2 Next: Kamikadze drone [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
+### 2 Next up: The Kamikadze drone [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
 
 
 I was thinking  about trying to create an autonomous Kamikadze drone, or at least research it. But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
