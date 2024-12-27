@@ -1,4 +1,4 @@
-24.1224 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1227 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
 
@@ -12,13 +12,13 @@ I will
 - Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
 -->
 
-<br> 
+<!-- <br> 
 
 API/doc deployments
   - 1 Current
   - 2 Previous
 
-<!-- 
+
 <br>
 
 ## 1 Deployment history doc
@@ -39,11 +39,11 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 
 -->
 
-See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for details.
-
 <br>
 
-## 1 Current 
+## Current deployments
+
+See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for details.
 
 
 #### WIP
