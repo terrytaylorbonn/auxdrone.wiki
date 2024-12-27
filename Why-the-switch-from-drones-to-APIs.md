@@ -52,7 +52,9 @@ Being an absolute newbie in both of the last 2 bullets above, I'd need a team fo
 
 
 #### I have a lot of experience with API docs
-And I am very good at it. 
+And I am very good at it. Now I also have the time to deep-dive into
+- API dev
+- Full stack dev (MERN, etc)
 
 
 
