@@ -51,9 +51,11 @@ The web browser was basically a PC within a PC that could easily link to a webse
 <br>
 
 
-### 4 PC (browser) app via HTTP to (web)server API
+### 4 PC (browser) app via HTTP to (web)server ("REST") API
 
 The web client/browser via the web protocol (HTTP) concept was then applied to brower (not PC) apps connecting to an API on the webserver.
+
+*Note: A REST API basically is using the HTTP protocol that was designed for webpages as the basis for PC<>Server_API interface. The experts always come up with the ridiculously complex "REpresentational State Transfer" as the meaning of REST (I think almost understands what they mean). 
 
 ![image](https://github.com/user-attachments/assets/44db5a67-9b4c-4c7c-b41b-4c1bbfb212fc)
 
@@ -72,7 +74,7 @@ The PC got windows, and naturally the browser apps also needed windows. Facebook
 
 ### 6 GraphQL (vs REST)
 
-The problem with REST APIs is that you cant specify (very much) what your want. You choose an endpoint and you get the result. GraphQL allows you to specify only what you want, and the Apollo Server "extracts" from the REST API. At least this is my guess of how it works. Dont expect to get such a clear explanation anywhere from the GraphQL website or demos. 
+(I will add GraphQL to this wiki in the future). The problem with REST APIs is that you cant specify (very much) what your want. You choose an endpoint and you get the result. GraphQL allows you to specify only what you want, and the Apollo Server "extracts" from the REST API. At least this is my guess of how it works. Dont expect to get such a clear explanation anywhere from the GraphQL website or demos. 
 
 ![image](https://github.com/user-attachments/assets/3e961558-2d3b-4ad7-84d6-870b7fa60c18)
 
