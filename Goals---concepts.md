@@ -59,11 +59,10 @@ The web client/browser via the web protocol (HTTP) concept was then applied to b
 
 ### 5 PC (browser) windows (React) via HTTP to (web)server API
 
-The PC got windows, and naturally the browser apps also needed windows. Facebook came up with React so that you had a facebook screen with multiple "windows" (React components). 
+The PC got windows, and naturally the browser apps also needed windows. Facebook came up with React so that you had a facebook screen with multiple "windows" (React components). **This corresponds to the MERN stack demo shown in [Deployment history](Deployment-history).**  
+
 
 ![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
-
-This corresponds to the MERN stack demo shown in [Deployment history](Deployment-history).  
 
 
 <br>
