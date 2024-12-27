@@ -39,11 +39,13 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 
 -->
 
+
+See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for deployment details.
+
+
 <br>
 
 ## Current deployments
-
-See [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for details.
 
 
 #### WIP
@@ -109,7 +111,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
-## 2 Previous
+## Previous deployments
 These have been turned OFF or DELETED to minimize AWS costs. 
 
 - 5.1 EC2 nodejs (JS)
