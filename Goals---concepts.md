@@ -34,12 +34,12 @@ After a lot of hands-on while building this wiki, I'd summarize the main concept
 ![image](https://github.com/user-attachments/assets/33ab9c8d-34ca-413a-ac5a-ab310d7dba3e)
 
 
-#### 4 PC (browser) app via HTTP to (web)server
+#### 4 PC (browser) app via HTTP to (web)server API
 
 ![image](https://github.com/user-attachments/assets/44db5a67-9b4c-4c7c-b41b-4c1bbfb212fc)
 
 
-#### 5 PC (browser) windows (React) via HTTP to (web)server
+#### 5 PC (browser) windows (React) via HTTP to (web)server API
 
 ![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
 
