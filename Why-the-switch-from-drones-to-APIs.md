@@ -1,7 +1,7 @@
 24.1227
 
 - 1 Summer 2024: Successful flight test of AI drone
-- 2 Next up: The Kamikadze drone [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
+- 2 Next up: The autonomous seeker drone [(15.1 Autonomous seeker drone)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze)
 - 3 Sept 2024: The switch to APIs (and why)
 
 <br>
@@ -17,16 +17,16 @@ Primitive, but it took quite a while to get it all running with a startup that u
 
 <br>
 
-## 2 Next up: The Kamikadze drone 
+## 2 Next up: The autonomous seeker drone 
 
-I was planning to work on an autonomous Kamikadze drone. I started researching. See [(15.1 AI Kamikadze)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) for details.
+I was planning to work on an autonomous seeker drone. I started researching. See [(15.1 AI seeker drone)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) for details.
 
 <!-- But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
 - Fiber optic is great, but has limitations. 
 - Get the fiber optic drone to a location, where it sits and scans. Sits because moving around would exhaust the fiber.
 - Then if the connection is lost or the drone spots a target, 
   - you fly manually to hit the target wiht teh fiber connection
-  - if connection is lost drone goes into kamikazde mode.
+  - if connection is lost drone goes into autonomous seeker mode.
     - It drops the extra weigth (and center-of-gravity + aerodynamic annoyances caused by the fiber spool)
     - Uses AI object recognition to track target
     - uses Kalman to predict future location of object (only needed for fast targets, like other drones)
@@ -40,9 +40,9 @@ About the last 2 bullets above:
 
 ## 3 Sept 2024: Switch to APIs (and why)
 
-### The Kamikadze drone challenges 
+### The autonomous seeker drone challenges 
 
-The Kamikadze drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'd still have limited job possibilities.
+The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'd still have limited job possibilities.
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
