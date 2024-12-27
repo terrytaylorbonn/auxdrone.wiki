@@ -16,7 +16,7 @@
   - [Goals / Concepts](Goals---concepts)
     - [API/API-doc examples](API-and-API‐doc-examples)
   - [Why a sandbox?](Why-a-sandbox)
-    - [The Astro rabbit hole](The-Astro-rabbit-hole) 24.1222
+    - [Avoiding rabbit holes](The-Astro-rabbit-hole)
   - ["AI"](AI) (Copilot/ChatGPT)
 
 
