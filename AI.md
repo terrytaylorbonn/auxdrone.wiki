@@ -8,7 +8,7 @@ But these new AI tools are pure genius. Raising productivity to a new level. The
 - how do I implement this?
 - what is causing this problem and how do I fix it?
 
-With the typical Alice-in-Wonderland rabbit-hole docs (with all their "resources", "for more information", etc) I never could have made such fast progress in the past with AI drones and now with API dev/docs. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
+With the typical Alice-in-Wonderland rabbit-hole docs (with all their "resources", "for more information", etc) I never could have made such fast progress in the past with AI drones and now with API dev/docs. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in app dev. 
 
 ---
 
