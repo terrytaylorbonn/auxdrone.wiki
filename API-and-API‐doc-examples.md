@@ -14,7 +14,7 @@ Each diagram shows the API and the API-doc ("Swagger").
 
 <br>
 
-## 1 Django (frontend) / Flask (backend) (on localhost)
+# 1 Django (frontend) / Flask (backend) (on localhost)
 
 This recent example (24.1211) ran on localhost (not deployed) and had the following
 - Frontend (see docx [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details)
@@ -39,7 +39,7 @@ Open the URL on :8000 (Django) that displays data from an API endpoint on :8080 
 
 <br> 
 
-## 2 Django (backend) on AWS EC2 (Terraform) 
+# 2 Django (backend) on AWS EC2 (Terraform) 
 
 See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
@@ -57,7 +57,7 @@ See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPY
 
 <br>
 
-## 3 Complete deployment (MERN/RENDER)
+# 3 Complete deployment (MERN/RENDER)
 
 The following diagram (WIP) is a generic depiction of a complete deployment.
 
