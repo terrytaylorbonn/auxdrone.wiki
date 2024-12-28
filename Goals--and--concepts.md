@@ -17,7 +17,7 @@ Create hands-on demos for
 
 <br>
 
-## Concepts (what we are trying to do and why)
+## Concepts (WIP)
 
 The following is my own conceptual overview (WIP) of the historical development of APIs.
 - 1 Terminal (client) and mainframe (server)
