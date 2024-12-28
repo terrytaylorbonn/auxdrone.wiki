@@ -17,7 +17,7 @@
   - **[Deployment history](Deployment-history) (public URLs)**  
   - [Why a sandbox?](Why-a-sandbox)
     - [Avoiding rabbit holes](The-Astro-rabbit-hole)
-  - [Goals / Concepts](Goals--and--concepts)
+  - [Concepts](Goals--and--concepts)
     - [API/API-doc examples](API-and-API‐doc-examples)
   - ["AI"](AI) (Copilot/ChatGPT)
 
