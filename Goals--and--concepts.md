@@ -20,8 +20,6 @@ Create hands-on demos for
 ## Concepts (what we are trying to do and why)
 
 
-The following is my own summary of the "what" and "why" of the API dev/doc topics in this wiki. 
-
 <br>
 
 
