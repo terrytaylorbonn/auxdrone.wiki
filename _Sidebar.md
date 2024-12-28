@@ -15,7 +15,7 @@
 
 **[API sandbox](API-sandbox)**
   - [Goals](Why-a-sandbox)
-  - [Deployment examples](API-and-API‐doc-examples)
+  - [Examples](API-and-API‐doc-examples)
   - **[All deployments](Deployment-history) (public URLs)**  
   - [Concepts](API-sandbox-concepts)
     - [APIs](Goals--and--concepts)
