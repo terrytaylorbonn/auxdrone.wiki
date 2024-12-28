@@ -1,5 +1,8 @@
 24.1228
 
+![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
+
+
 This page describes the goals and concepts (the "what" and "why") of the API sandbox. See also
 - [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 
@@ -16,7 +19,6 @@ Create hands-on demos for
 
 ## Concepts (what we are trying to do and why)
 
-![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 
 The following is my own summary of the "what" and "why" of the API dev/doc topics in this wiki. 
 
