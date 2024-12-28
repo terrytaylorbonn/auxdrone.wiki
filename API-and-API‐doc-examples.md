@@ -65,7 +65,7 @@ The following diagram (WIP) is a generic depiction of a complete deployment.
 
   ![image](https://github.com/user-attachments/assets/4f5200cb-8abf-4dc6-8b6c-bf8b8c287414)
 
-I done a lot of demos, but the first "complete" (with 1,2,4 above) should be MERN on RENDER (details in doc [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
+I done a lot of demos, but the first "complete" (with 1,2,4 above) should be MERN on RENDER (details in doc [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). "Complete" but without Swagger.
 
 ![image](https://github.com/user-attachments/assets/0b9989e4-a991-4957-b9e3-18c93e8a776f)
 
