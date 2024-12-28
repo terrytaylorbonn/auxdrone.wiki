@@ -19,7 +19,14 @@ Create hands-on demos for
 
 ## Concepts (what we are trying to do and why)
 
-The following is my own conceptual overview of the historical development of APIs.
+The following is my own conceptual overview (WIP) of the historical development of APIs.
+- 1 Terminal (client) and mainframe (server)
+- 2 PC screen (no windows) to mainframe
+- 3 PC browser via HTTP to webserver
+- 4 Client/server "REST" APIs
+- 5 Client/server adds state
+- 6 The client adds windows
+- 7 GraphQL (vs REST)
 
 <br>
 
