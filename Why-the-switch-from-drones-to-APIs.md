@@ -50,13 +50,11 @@ About the last 2 bullets above:
 - Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
 - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
 
-### Job hunt with drone makers
-I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I decided to focus on Python. I took a local uni course (which rekindled my interest in API dev and API docs topics).
+**Job hunt with drone makers.** I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I decided to focus on Python. I took a local uni course (which rekindled my interest in API dev and API docs topics).
 
-### The autonomous seeker drone challenges 
-The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'm not sure it would have helped me find job. 
+**The autonomous seeker drone challenges.** The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'm not sure it would have helped me find job. 
 
-
+![image](https://github.com/user-attachments/assets/ad04024f-b46c-4ec3-975e-5983ddb14b15)
 ### Back to API docs
 I have a lot of experience with API docs and great interest in related topics. For the foreseeable future I plan to continue my hands-on deep-dive into
 - API docs
