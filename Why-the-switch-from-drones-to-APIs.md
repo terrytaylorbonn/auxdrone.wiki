@@ -19,7 +19,7 @@ Simple action, but it took quite a while to get it all running with a startup th
 
 ## 2 Next up: The autonomous seeker drone 
 
-I was planning to work on an autonomous seeker drone. I started researching. See [(15.1 AI seeker drone)](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) for details.
+I started research for building my own [autonomous seeker drone](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze).
 
 <!-- But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
 - Fiber optic is great, but has limitations. 
