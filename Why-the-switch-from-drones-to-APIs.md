@@ -19,7 +19,7 @@ Simple action, but it took quite a while to get it all running with a startup th
 
 ### 2 Next up: The autonomous seeker drone 
 
-While in Kyiv I started research for building my own [autonomous seeker drone](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze). My goal was to find a (volunteer) job in Ukraine with a drone builder (NGO or Ukrainian).
+While in Kyiv I started research for building my own [autonomous seeker drone](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze). My goal was to find a (volunteer) job in Ukraine with a drone builder (Western NGO or Ukrainian).
 
 <!-- But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
 - Fiber optic is great, but has limitations. 
@@ -50,7 +50,7 @@ About the last 2 bullets above:
 - Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
 - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
 
-**Job hunt with drone makers.** I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I decided to focus on Python. I took a local uni course (which rekindled my interest in API dev and API docs topics).
+**Job hunt with drone makers.** I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I started focus on Python. I took a local uni course back in the USA (which rekindled my interest in API dev and API docs topics).
 
 **The autonomous seeker drone challenges.** The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'm not sure it would have helped me find job. 
 
