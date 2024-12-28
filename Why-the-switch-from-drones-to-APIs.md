@@ -43,11 +43,11 @@ About the last 2 bullets above:
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
-**The autonomous seeker drone challenges.** The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'm not sure it would have helped me find job. 
+**The autonomous seeker drone challenges.** I'd prefer to have some kind of drone job before dedicating the time and effort to build an autonomous seeker drone. 
 
-**Job search with Western companies.** I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I started focus on Python. I took a local uni course back in the USA (which rekindled my interest in API dev and API docs topics).
+**Job search with Western companies.** Several interviews, no job, and a renewed interest in programming skills.
 
-**Job search with Ukrainian-based NGOs.** I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in (after personal experiences and following Ukrainian language independent bloggers):
+**Job search with Ukrainian-based NGOs.** The reality of Ukraine started to sink in after personal experiences and following Ukrainian language independent bloggers for over year:
 - Ukrainian corruption is endemic.
 - Ukraine will lose the war.
 - Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
