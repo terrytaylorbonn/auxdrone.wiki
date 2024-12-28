@@ -54,9 +54,12 @@ I was inspired to pursue drones while visiting war-time Ukraine. But the reality
 - **Ukraine may cease to exist**. Russia may continue to advance (to Kyiv). There is no Ukrainian national guard (the civilians, who overwhelmingly are or were pro-war, are not being armed). Even Ukraine's #1 blogger Sternenko, whose videos mock the Russians as being subhuman "orks" and claim Ukraine will win because they occupy the moral high ground, released an Xmas day video titled ["Ukraine is headed toward defeat in 2025. Russian plans and our internal problems"](https://youtu.be/c2ApLX-kGkU?t=194). He apologized many times before his loyal audience for (very belatedly) stating the obvious.
 - **Drones will come from the West**. Ukraine has very talented engineers. But the Ukrainian government has withheld stable funding for the urgently required drones (while funding a massive army of government employees and peacetime infrastructure projects (that are rife with kickbacks)). 
 
+### Job hunt with Western drone makers
+I had several job interviews. I needed to have more programming skills. So I decided to focus on Python. Took a local uni course which rekindled my interest in API dev and API docs topics. That's where I am now.
 
 ### I have a lot of experience with API docs
 And I am very good at it. So until I find a job I will continue deep-diving into
+- API docs
 - API dev
 - Full stack dev (MERN, etc)
 
