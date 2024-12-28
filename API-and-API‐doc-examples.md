@@ -71,7 +71,7 @@ I done a lot of demos, but the first "complete" (with 1,2,4 above) should be MER
 
 I hope to complete this before end of 2024 (today is 24.1228). Its a big project. Complex.
 
-![image](https://github.com/user-attachments/assets/635c3d17-394e-4d70-a28e-ff173e797dc2)
+![image](https://github.com/user-attachments/assets/6b6d5585-f689-442e-9d47-7631c640d888)
 
 ### Initial deployment after ch6 (kind of worked)
 
