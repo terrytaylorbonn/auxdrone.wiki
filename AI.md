@@ -6,6 +6,10 @@ There is no "intelligence" in AI. And its not "artificial". Its simulated by dum
 
 But these new AI tools are pure genius. Raising productivity to a new level.
 
+---
+
+### Example
+
 On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOSTLY)_react_GRAY_v01_24.1220.docx. Lots of problems starting at ch7. 
 - Video 1 Introduction to React JS | ReactJS Setup and Resources
 - Video 2 React App Component and JSX	
