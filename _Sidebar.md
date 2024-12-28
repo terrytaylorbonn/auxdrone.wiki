@@ -18,7 +18,7 @@
   - [Examples](API-and-API‐doc-examples)
   - **[Deployments](Deployment-history) (public URLs)**  
   - [Concepts](API-sandbox-concepts)
-    - [APIs](Goals--and--concepts)
+    - [APIs](API-concepts)
     - [Rabbit holes](Rabbit-holes)
     - ["AI"](AI) (Copilot/ChatGPT)
 
