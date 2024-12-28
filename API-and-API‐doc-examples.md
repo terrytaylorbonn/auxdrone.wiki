@@ -65,7 +65,7 @@ The following diagram (WIP) is a generic depiction of a complete deployment.
 
   ![image](https://github.com/user-attachments/assets/4f5200cb-8abf-4dc6-8b6c-bf8b8c287414)
 
-I done a lot of demos, but the first "complete" (with 1,2,4 above) would be MERN on RENDER (details in doc [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
+I done a lot of demos, but the first "complete" (with 1,2,4 above) should be MERN on RENDER (details in doc [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 
 ![image](https://github.com/user-attachments/assets/0b9989e4-a991-4957-b9e3-18c93e8a776f)
 
@@ -73,8 +73,13 @@ I hope to complete this before end of 2024 (today is 24.1228). Its a big project
 
 ![image](https://github.com/user-attachments/assets/635c3d17-394e-4d70-a28e-ff173e797dc2)
 
+#### Initial deployment after ch6 (kind of worked)
+
+Front end
+
 ![image](https://github.com/user-attachments/assets/f57581c1-d792-4677-951f-f1e439b90085)
 
+Back end
 
 ![image](https://github.com/user-attachments/assets/8aad6699-d020-42ea-9806-08b388317cf6)
 
