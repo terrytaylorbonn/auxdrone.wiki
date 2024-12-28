@@ -14,18 +14,18 @@ Create hands-on demos for
 
 <br>
 
-## Concepts (what we are trying to do)
+## Concepts (what we are trying to do and why)
 
 ![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 
-Rarely does a conceptual presentation tell you what you are doing and why. After a lot of hands-on while building this wiki, I'd summarize the main concepts (the "what" and "why") as follows (the following is my original material) with this historical summary of client/server (the following is not 100% chronological):
+The following is my own summary of the "what" and "why" of the API dev/doc topics in this wiki. 
 
 <br>
 
 
 ### 1 Terminal (client) and mainframe (server)
 
-Before PCs there was dumb terminal access to a mainframe.
+In the beginning there were dumb terminals and mainframes.
 
 ![image](https://github.com/user-attachments/assets/7a040864-bb99-447d-a96f-772379446d88)
 
