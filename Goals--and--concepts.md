@@ -19,6 +19,7 @@ Create hands-on demos for
 
 ## Concepts (what we are trying to do and why)
 
+The following is my own conceptual overview of the historical development of APIs.
 
 <br>
 
