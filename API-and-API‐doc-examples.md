@@ -73,7 +73,7 @@ I hope to complete this before end of 2024 (today is 24.1228). Its a big project
 
 ![image](https://github.com/user-attachments/assets/635c3d17-394e-4d70-a28e-ff173e797dc2)
 
-#### Initial deployment after ch6 (kind of worked)
+### Initial deployment after ch6 (kind of worked)
 
 Front end
 
