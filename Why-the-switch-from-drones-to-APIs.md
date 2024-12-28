@@ -43,18 +43,17 @@ About the last 2 bullets above:
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
+**The autonomous seeker drone challenges.** The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'm not sure it would have helped me find job. 
 
-**The reality of Ukraine.** I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in (after personal experiences and following Ukrainian language independent bloggers):
+**Job search with Western companies.** I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I started focus on Python. I took a local uni course back in the USA (which rekindled my interest in API dev and API docs topics).
+
+*Job search with Ukrainian-based NGOs.** I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in (after personal experiences and following Ukrainian language independent bloggers):
 - Ukrainian corruption is endemic.
 - Ukraine will lose the war.
 - Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
 - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
 
-**Job hunt with drone makers.** I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I started focus on Python. I took a local uni course back in the USA (which rekindled my interest in API dev and API docs topics).
-
-**The autonomous seeker drone challenges.** The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'm not sure it would have helped me find job. 
-
-**Back to API docs**. I have a lot of experience with API docs and great interest in related topics. For the foreseeable future I plan to continue my hands-on deep-dive into
+**So... back to API docs**. I have a lot of experience with API docs and great interest in related topics. For the foreseeable future I plan to continue my hands-on deep-dive into
 - API docs
 - API dev
 - Full stack dev (MERN, etc)
