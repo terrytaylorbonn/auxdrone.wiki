@@ -53,7 +53,7 @@ About the last 2 bullets above:
 - Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
 - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
 
-**So... back to API docs**. I have a lot of experience with API docs and great interest in related topics. For the foreseeable future I plan to continue my hands-on deep-dive into
+**Back to API dev/docs**. My focus now is on
 - API docs
 - API dev
 - Full stack dev (MERN, etc)
