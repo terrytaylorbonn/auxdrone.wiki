@@ -8,7 +8,7 @@ But these new AI tools are pure genius. Raising productivity to a new level. The
 - how do I implement this?
 - what is causing this problem and how do I fix it?
 
-With just traditional documentation I never could have made such fast progress in the past with AI drones and now with API dev/docs. Embrace the future. Code completion assistants that also give straight-to-the-point answers to specific questions (ChatGPT, Copilot, etc) are the future, the next evolutionary step in app dev. 
+Embrace the future. Code completion assistants that also give straight-to-the-point answers to specific questions (ChatGPT, Copilot, etc) are the future, the next evolutionary step in app dev. 
 
 ---
 
