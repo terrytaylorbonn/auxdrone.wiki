@@ -11,6 +11,16 @@ I started the API sandbox project in September 2024. The sandbox demonstrates AP
 <br>
 
 API sandbox overview:
+- [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
+- [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
+- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
+- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-concepts)
+  - [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/Goals--and--concepts)
+  - [Rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole)
+ - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
+
+
+<!-- 
 - [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs of running deployments)
 - [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
   - [Avoiding rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole) 24.1222
@@ -19,7 +29,7 @@ API sandbox overview:
 - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
 
 
-<!-- 
+
 - [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
 - [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
 - [API/API-doc examples](API-and-API‐doc-examples) 
