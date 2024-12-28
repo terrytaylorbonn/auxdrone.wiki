@@ -179,12 +179,14 @@ This (outdated) image shows
 - Wiki
 - Gdrive
 
+<!--
+
+
 ![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
 
 
 
 
-<!--
 
 ## Demo deployments overview
 
