@@ -16,11 +16,9 @@ Create hands-on demos for
 
 ## Concepts (what we are trying to do)
 
-On the main wiki page is the following saying.  
-
 ![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 
-One reason the above is true is because rarely does a conceptual presentation tell you what we are doing and why. After a lot of hands-on while building this wiki, I'd summarize the main concepts (the "what" and "why") as follows (the following is my original material) with this historical summary of client/server (the following is not 100% chronological):
+Rarely does a conceptual presentation tell you what you are doing and why. After a lot of hands-on while building this wiki, I'd summarize the main concepts (the "what" and "why") as follows (the following is my original material) with this historical summary of client/server (the following is not 100% chronological):
 
 <br>
 
