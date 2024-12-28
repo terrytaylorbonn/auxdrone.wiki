@@ -14,12 +14,13 @@
 
 
 **[API sandbox](API-sandbox)**
-  - **[Deployment history](Deployment-history) (public URLs)**  
   - [Goals](Why-a-sandbox)
+  - [APi/API-doc examples](API-and-API‐doc-examples)
+  - **[Deployment history](Deployment-history) (public URLs)**  
+  - [Concepts]
+    - [APIs](Goals--and--concepts)
     - [Avoiding rabbit holes](The-Astro-rabbit-hole)
-  - [Concepts](Goals--and--concepts)
-    - [API/API-doc examples](API-and-API‐doc-examples)
-  - ["AI"](AI) (Copilot/ChatGPT)
+    - ["AI"](AI) (Copilot/ChatGPT)
 
 
 <!--  - [Deployment examples](Sandbox-components) 
