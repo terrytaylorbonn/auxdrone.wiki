@@ -17,7 +17,7 @@
   - [Goals](Why-a-sandbox)
   - [APi/API-doc examples](API-and-API‐doc-examples)
   - **[Deployment history](Deployment-history) (public URLs)**  
-  - [Concepts](Concepts)
+  - [Concepts](API-sandbox-concepts)
     - [APIs](Goals--and--concepts)
     - [Avoiding rabbit holes](The-Astro-rabbit-hole)
     - ["AI"](AI) (Copilot/ChatGPT)
