@@ -44,8 +44,7 @@ About the last 2 bullets above:
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
 
-### The reality of Ukraine
-I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in especially after I started following a few well-known Ukrainian bloggers who reported on the not-so-glorious side of Ukraine:
+**The reality of Ukraine.** I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in especially after I started following a few well-known Ukrainian bloggers who reported on the not-so-glorious side of Ukraine:
 - Ukrainian corruption is endemic.
 - Ukraine will lose the war.
 - Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
