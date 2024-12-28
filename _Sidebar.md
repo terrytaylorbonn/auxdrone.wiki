@@ -15,8 +15,8 @@
 
 **[API sandbox](API-sandbox)**
   - [Goals](Why-a-sandbox)
-  - [APi/API-doc examples](API-and-API‐doc-examples)
-  - **[Deployment history](Deployment-history) (public URLs)**  
+  - [Deployment examples](API-and-API‐doc-examples)
+  - **[All deployments](Deployment-history) (public URLs)**  
   - [Concepts](API-sandbox-concepts)
     - [APIs](Goals--and--concepts)
     - [Avoiding rabbit holes](The-Astro-rabbit-hole)
