@@ -50,7 +50,7 @@ About the last 2 bullets above:
 **Job search with Ukrainian-based NGOs.** The reality of Ukraine started to sink in after personal experiences and following Ukrainian language independent bloggers for over year:
 - Ukrainian corruption is endemic.
 - Ukraine will lose the war.
-- Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
+- Ukraine as a sovereign state could possibly cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
 - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
 
 **Back to API dev/docs**. My focus now is on
