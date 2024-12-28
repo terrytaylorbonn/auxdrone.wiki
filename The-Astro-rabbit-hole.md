@@ -2,6 +2,10 @@
 
 Perhaps most importantly for someone working alone (as I am), the sandbox approach helps to avoid (or skip over) any rabbit holes.
 
+-----
+
+### Example
+
 
 *About this post: See the Netlify deploy @ https://glistening-beijinho-65bd06.netlify.app/ and the doc [#260_(OK-HALF)_astro_blog_INPUBLIC_v02_24.1222.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) About half of it works.*
 
