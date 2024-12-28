@@ -175,11 +175,7 @@ Left below is a diagram that shows the configuration (numbering matches the TOC 
 ![image](https://github.com/user-attachments/assets/a70ac613-cb87-4717-b106-2ace0b46c833)
 
 
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br> 
-
 ----------
-
 
 
 24.1124 [(Gdrive)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)
@@ -228,28 +224,6 @@ This "get a job" epic focuses on:
 -->
 
 
-
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
 
 ----
 
@@ -309,9 +283,6 @@ This is also a good one. I'm very interested in AWS pipelines as the center.
 
 
 
-<br>
-<br>
-<br>
 
 ----
 
