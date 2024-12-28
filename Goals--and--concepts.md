@@ -72,7 +72,6 @@ The web client/browser/HTTP concept was then used as the basis for "REST" APIs t
 REST APis were great because they were simple and perfect for viewing web pages. But as those pages because apps, it became important to maintain state while moving between pages, which spawned the dev of tools such as React (see the MERN stack demo in [Deployment history](Deployment-history)). 
 
 
-![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
 
 <br>
 
