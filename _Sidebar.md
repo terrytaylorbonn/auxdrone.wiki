@@ -19,7 +19,7 @@
   - **[Deployments](Deployment-history) (public URLs)**  
   - [Concepts](API-sandbox-concepts)
     - [APIs](Goals--and--concepts)
-    - [Avoiding rabbit holes](The-Astro-rabbit-hole)
+    - [Rabbit holes](The-Astro-rabbit-hole)
     - ["AI"](AI) (Copilot/ChatGPT)
 
 
