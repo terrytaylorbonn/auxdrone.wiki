@@ -47,7 +47,7 @@ About the last 2 bullets above:
 
 **Job search with Western companies.** I had several job interviews with Western drone makers. Feedback: I needed more programming skills. So I started focus on Python. I took a local uni course back in the USA (which rekindled my interest in API dev and API docs topics).
 
-*Job search with Ukrainian-based NGOs.** I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in (after personal experiences and following Ukrainian language independent bloggers):
+**Job search with Ukrainian-based NGOs.** I was inspired to pursue drones while visiting war-time Ukraine. But the reality started to slowly sink in (after personal experiences and following Ukrainian language independent bloggers):
 - Ukrainian corruption is endemic.
 - Ukraine will lose the war.
 - Ukraine may cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
