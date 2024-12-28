@@ -1,4 +1,4 @@
-24.1227 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+24.1228 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br> 
 
@@ -7,12 +7,12 @@ Sandbox hands-on experience with a wide range of tools allows you to
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
 
-A sandbox is great for 
+Goals: 
 - 1 Near-term goal: Replicating demos/tutorials and organizing conceptually
 - 2 Mid-term goal: More customized pattern demos using Copilot/ChatGPT
 - 3 Long-term goal: Creating custom demos.
 
-Perhaps most importantly for someone working alone (as I am), the sandbox approach helps to avoid (or skip over) any [rabbit holes](The-Astro-rabbit-hole).
+
 
 
 <br> 
