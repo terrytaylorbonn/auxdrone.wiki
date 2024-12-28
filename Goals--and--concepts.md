@@ -8,9 +8,9 @@ This page describes the goals and concepts (the "what" and "why") of the API san
 
 ## Goals
 Create hands-on demos for 
-- **API docs**
-- **API dev**
-- **Frontend / Backend dev**
+- API docs
+- API dev
+- Frontend / Backend dev
 
 <br>
 
