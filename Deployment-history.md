@@ -2,7 +2,7 @@
 
 <!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
 
-The eventual goal for this page is a limited number of very good demo deployments (see [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for deployment details). [\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). 
+This page lists the public URLs for demo deployments (see [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) for deployment details). The eventual goal is a limited number of complete demo deployments. [\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). 
 
 
 <!--
