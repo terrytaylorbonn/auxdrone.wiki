@@ -8,9 +8,9 @@ This page describes the goals and concepts (the "what" and "why") of the API san
 
 ## Goals
 Create hands-on demos for 
-- **API docs**. Recommend and demo optimal solutions for any project.
-- **API dev**. I want discover and modify API endpoints myself.
-- **Frontend / Backend dev**. Key to understanding how it all fits together is hands-on with full stack dev (such as MERN).
+- **API docs**
+- **API dev**
+- **Frontend / Backend dev**
 
 <br>
 
