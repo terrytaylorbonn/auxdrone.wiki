@@ -40,9 +40,6 @@ About the last 2 bullets above:
 
 ## 3 Sept 2024: Switch to APIs (and why)
 
-### The autonomous seeker drone challenges 
-
-The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'd still have limited job possibilities.
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
@@ -56,6 +53,10 @@ I was inspired to pursue drones while visiting war-time Ukraine. But the reality
 
 ### Job hunt with Western drone makers
 I had several job interviews. I needed to have more programming skills. So I decided to focus on Python. Took a local uni course which rekindled my interest in API dev and API docs topics. That's where I am now.
+
+### The autonomous seeker drone challenges 
+The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'd still have limited job possibilities.
+
 
 ### I have a lot of experience with API docs
 And I am very good at it. So until I find a job I will continue deep-diving into
