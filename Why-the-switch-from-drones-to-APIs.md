@@ -54,9 +54,7 @@ About the last 2 bullets above:
 
 **The autonomous seeker drone challenges.** The autonomous seeker drone would have been very technically demanding. I'd probably need a team for support and lots of free time. Even if I got it working, I'm not sure it would have helped me find job. 
 
-![image](https://github.com/user-attachments/assets/ad04024f-b46c-4ec3-975e-5983ddb14b15)
-### Back to API docs
-I have a lot of experience with API docs and great interest in related topics. For the foreseeable future I plan to continue my hands-on deep-dive into
+**Back to API docs**. I have a lot of experience with API docs and great interest in related topics. For the foreseeable future I plan to continue my hands-on deep-dive into
 - API docs
 - API dev
 - Full stack dev (MERN, etc)
