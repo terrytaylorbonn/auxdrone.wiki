@@ -60,17 +60,25 @@ The web client/browser/HTTP concept was then used as the basis for "REST" APIs t
 <br>
 
 
-### 5 PC (browser) windows (React) via HTTP to (web)server API
+### 5 Client/server adds state 
 
-The PC got windows, and naturally the browser apps also needed windows. Facebook came up with React so that you had a facebook screen with multiple "windows" (React components). **This corresponds to the MERN stack demo shown in [Deployment history](Deployment-history).**  
+REST APis were great because they were simple and perfect for viewing web pages. But as those pages because apps, it became important to maintain state while moving between pages, which spawned the dev of tools such as React (see the MERN stack demo in [Deployment history](Deployment-history)). 
 
 
 ![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
 
 <br>
 
+### 6 The client adds windows
 
-### 6 GraphQL (vs REST)
+xxxxxxx
+
+![image](https://github.com/user-attachments/assets/43d04cc4-bceb-4aef-a2a4-ee7bb8d37401)
+
+<br>
+
+
+### 7 GraphQL (vs REST)
 
 (I will add GraphQL to this wiki in the future). The problem with REST APIs is that you cant specify (very much) what your want. You choose an endpoint and you get the result. GraphQL allows you to specify only what you want, and the Apollo Server "extracts" from the REST API. At least this is my guess of how it works. Dont expect to get such a clear explanation anywhere from the GraphQL website or demos. 
 
