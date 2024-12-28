@@ -13,7 +13,7 @@ In the summer of 2024, just before a trip to Kyiv, I got basic object recog with
 - The Jetson Nano (AI computer) recognizes me as human
 - The Nano uses Pymavlink to command the copter to land
 
-Primitive, but it took quite a while to get it all running with a startup that used no computer connection. Expanding on this would have been relatively easy.
+Simple action, but it took quite a while to get it all running with a startup that used no computer connection. Expanding on this would have been relatively easy.
 
 <br>
 
