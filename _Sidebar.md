@@ -20,7 +20,7 @@
   - [Concepts](API-sandbox-concepts)
     - [APIs](API-concepts)
     - [Rabbit holes](Rabbit-holes)
-    - ["AI"](AI) (Copilot/ChatGPT)
+    - ["AI"](AI) 
 
 
 <!--  - [Deployment examples](Sandbox-components) 
