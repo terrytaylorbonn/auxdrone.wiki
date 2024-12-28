@@ -6,6 +6,12 @@ There is no "intelligence" in AI. And its not "artificial". Its simulated by dum
 
 But these new AI tools are pure genius. Raising productivity to a new level.
 
+The best thing is that **Copilot/GPT provide useful documentation** (just like Stackoverflow) for those wanting to know 
+- how do I implement this?
+- what is causing this problem and how do I fix it?
+
+With the typical Alice-in-Wonderland rabbit-hole docs (with all their "resources") I never could have made such progress. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
+
 ---
 
 ### Example
@@ -37,10 +43,5 @@ Copilot algorithms analyzed my request and the existing code, and told me what t
 ![image](https://github.com/user-attachments/assets/113a102d-71ec-48a0-85a6-af244018b086)
 
 
-The best thing is that **Copilot/GPT provide useful documentation** (just like Stackoverflow) for those wanting to know 
-- how do I implement this?
-- what is causing this problem and how do I fix it?
-
-With the typical Alice-in-Wonderland rabbit-hole docs (with all their "resources") I never could have made such progress. Embrace the future. Code completion assistants like GPT/Copilot are the future, the next evolutionary step in programming. 
 
 
