@@ -1,6 +1,6 @@
-24.1227
+24.1228
 
-This page describes the goals and concepts, or the "what" and "why", of the API sandbox. See also [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples).
+This page describes the goals and concepts (the "what" and "why") of the API sandbox. See also [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples).
 
 
 <br>
