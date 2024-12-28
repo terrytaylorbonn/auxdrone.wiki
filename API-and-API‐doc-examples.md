@@ -1,10 +1,10 @@
-24.1214 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+24.1228 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
 This page describes a 3 examples, from minimal to complete:
 - 1 Django (frontend) / Flask (backend) (on localhost)
 - 2 Django (backend) on AWS EC2 (Terraform)
-- 3 Complete deployment (TODO)
+- 3 Complete deployment (MERN/RENDER)
 
 Each diagram shows the API and the API-doc ("Swagger").
 
@@ -57,13 +57,18 @@ See docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPY
 
 <br>
 
-## 3 Complete deployment (TODO)
+## 3 Complete deployment (MERN/RENDER)
 
 The following diagram (WIP) is a generic depiction of a complete deployment.
 
 <br> 
 
   ![image](https://github.com/user-attachments/assets/4f5200cb-8abf-4dc6-8b6c-bf8b8c287414)
+
+I done a lot of demos, but the first "complete" (with 1,2,4 above) would be MERN on RENDER (details in doc [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
+
+![image](https://github.com/user-attachments/assets/0b9989e4-a991-4957-b9e3-18c93e8a776f)
+
 
 
 <!-- ======================================================================
