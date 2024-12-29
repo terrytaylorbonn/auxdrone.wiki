@@ -1,6 +1,6 @@
 24.1228
 
-Perhaps most importantly for someone working alone (as I am), the sandbox approach helps to avoid (or skip over) any rabbit holes. Its also convenient when working on customer projects.
+Perhaps most importantly for someone working alone (as I am), the sandbox approach helps to avoid (or skip over) any rabbit holes. Avoiding rabbit holes (by choosing the right tools) is key for customer projects.
 
 -----
 
