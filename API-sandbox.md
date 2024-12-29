@@ -74,12 +74,13 @@ I started this API sandbox project wiki in September 2024. Latest deployment exa
 - [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
   - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
 
-<br><br>
+<!--
 
 ## Finally 
 - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
   - Git
   - AWS certification
+-->
   
 <br><br>
 
