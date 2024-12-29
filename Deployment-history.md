@@ -53,14 +53,8 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 
 #### Render
 - MERN stack deploy to Render. [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (MERN stack) (will deploy on render)
-
-![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536)
-
-
-![image](https://github.com/user-attachments/assets/1ebc84b9-9d12-414f-904e-beacfc97cf08)
-
-![image](https://github.com/user-attachments/assets/814d7596-2062-4fa3-8e90-9e28bfba371b)
-
+![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) 
+![image](https://github.com/user-attachments/assets/a480fdf9-6a68-4c55-bee1-bf5bf9fcce26)
 - (ON (free plan delay during spinup)) [render 24.1209](https://render-flask-deployment-qg5s.onrender.com/) [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
