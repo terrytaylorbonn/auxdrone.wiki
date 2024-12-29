@@ -58,7 +58,7 @@ I started this API sandbox project wiki in September 2024. Latest deployment exa
 
 
 
-## 4 main sections
+## Development
 
 
 
