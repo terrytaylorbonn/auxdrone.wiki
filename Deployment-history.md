@@ -53,7 +53,7 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 
 #### Render 
 I have the free plan; links require 1+ mins to spin up on the first request.
-- (ON) [MERN stack app](https://technotes-msxi.onrender.com/) (based on an 8 hour video tutorial). For setup details see docx [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
+- (ON) [MERN (Mongo, Express, React, Node) stack app](https://technotes-msxi.onrender.com/). Based on an 8 hour video tutorial (required a week to get running). For setup details see docx [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
 ![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) 
 ![image](https://github.com/user-attachments/assets/d4d24f49-a153-4d03-b4cb-4850ad51b004)
 - (ON) [Flask deployment 24.1209](https://render-flask-deployment-qg5s.onrender.com/). See docx [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
