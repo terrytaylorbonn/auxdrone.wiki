@@ -1,4 +1,4 @@
-24.1228 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1229 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
 
@@ -51,8 +51,16 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 ## Current deployments
 
 
-#### WIP
-- [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (MERN stack) (will deploy on render)
+#### Render
+- MERN stack deploy to Render. [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (MERN stack) (will deploy on render)
+
+![image](https://github.com/user-attachments/assets/1ebc84b9-9d12-414f-904e-beacfc97cf08)
+
+![image](https://github.com/user-attachments/assets/814d7596-2062-4fa3-8e90-9e28bfba371b)
+
+- (ON (free plan delay during spinup)) [render 24.1209](https://render-flask-deployment-qg5s.onrender.com/) [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+
+
 
 #### AWS
 - 5.2 EC2 django
@@ -106,9 +114,6 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 #### Railway
 - (ON) [railyway / swagger](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
-
-#### Render X
-- (ON (free plan delay during spinup)) [render 24.1209](https://render-flask-deployment-qg5s.onrender.com/) [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br>
 
