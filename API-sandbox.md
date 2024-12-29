@@ -2,7 +2,7 @@
 
 <br>
 
-I started the API sandbox project in September 2024. This sandbox wiki documents my efforts. For example:
+I started this API sandbox project wiki in September 2024. Latest deployment examples:
 - [MERN stack on Render](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history#render) (24.1229). 
 
 <!-- Recent examples (full list at [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)):
