@@ -62,6 +62,7 @@
   - [5.2 AWS](5.2-AWS)
     - [*5.2c AWS notes*](5.2c-AWS-todo)
   - [5.3 Etc](5.3-Etc)
+    - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
 
 
 
@@ -114,7 +115,6 @@
     - [*AWS certification*](2.4-AWS-certification)
     - [*AWS todo*](2.5-AWS-todo)
   - [5.3 Etc](3.6-Etc)
-    - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
 
 
 
