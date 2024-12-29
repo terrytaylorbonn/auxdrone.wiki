@@ -60,7 +60,7 @@ I started this API sandbox project wiki in September 2024. Latest deployment exa
 
 ## 4 main sections
 
-  ![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
+
 
 - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - API docs: Swagger, Sphinx, Swashbuckle.  
@@ -73,6 +73,8 @@ I started this API sandbox project wiki in September 2024. Latest deployment exa
   - API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
 - [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
   - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
+
+  ![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
 
 <!--
 
