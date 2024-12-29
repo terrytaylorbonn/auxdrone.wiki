@@ -51,7 +51,7 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 ## Current deployments
 
 
-#### Render (free play requires 1min+ to spin up on first request)
+#### Render (I have the free plan; links require 1+ mins to spin up on the first request)
 - (ON) [MERN stack app](https://technotes-msxi.onrender.com/). For setup see docx [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
 ![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) 
 ![image](https://github.com/user-attachments/assets/d4d24f49-a153-4d03-b4cb-4850ad51b004)
