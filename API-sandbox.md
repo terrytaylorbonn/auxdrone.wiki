@@ -11,7 +11,7 @@ I started this API sandbox project wiki in September 2024. Latest deployment exa
 
 <br>
 
-## API sandbox overview:
+## Overview
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-goals)
 - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
@@ -58,7 +58,7 @@ I started this API sandbox project wiki in September 2024. Latest deployment exa
 
 
 
-## The 4 main sections of the API sandbox:
+## 4 main sections
 
   ![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
 
