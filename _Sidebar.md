@@ -114,6 +114,7 @@
     - [*AWS certification*](2.4-AWS-certification)
     - [*AWS todo*](2.5-AWS-todo)
   - [5.3 Etc](3.6-Etc)
+    - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
 
 
 
