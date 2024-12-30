@@ -21,7 +21,7 @@ After returning the US, I started to work on AI on 3 main platforms:
 - Jetson Nano
 - PI4/5
 
-I also started to explore the quadcopter ecosystem (simulation, construction, flying, firmware, etc). My goal was to quickly build a carrier for the Nano or PI4/5. However, the open source firmware and hardware required much more effort than expected. I spent months laboriously learning how to build and fly 2 types of drones (click the following links to see a picture of test flights in my kitchen).  
+I also started to explore the quadcopter ecosystem (simulation, construction, flying, firmware, etc). My goal was to quickly build a carrier for the Nano or PI4/5. However, the open source firmware and hardware (for flying the drone, not AI) required much more effort than expected. I spent months laboriously learning how to build and fly 2 types of drones (click the following links to see a picture of test flights in my kitchen).  
 - [Pixhawk drone](5.1-Flight-1-indoor-test)
 - [FPV drone](Part-3-SBeeF405-BF)
 
