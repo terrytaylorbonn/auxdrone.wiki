@@ -2,7 +2,7 @@
 
 <br>
 
-I started this API sandbox project wiki in September 2024. Recent deployment [examples] (https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history#render) include
+I started this API sandbox project wiki in September 2024. Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history#render) include
 - MERN stack with GraphQL (24.1230)
 - MERN stack on Render (24.1229). 
 
