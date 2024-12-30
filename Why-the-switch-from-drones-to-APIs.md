@@ -66,13 +66,12 @@ About the last 2 bullets above:
 
 After returning to the US, I decided that it was time to go back to APIs.  A few of the reasons:
 - **Complexity of the Orin AI computer**. The Nano did not have enough power, but the Orin (the next step up) had a reputation for being extremely difficult to work with (even more than the Nano).
-- **Autonomous seeker drone challenges**. I'd prefer to have some kind of drone job before dedicating the time and effort to build an autonomous seeker drone. 
-- **Job search with Western companies.** Several interviews but not prospective job. Only a renewed interest in programming.
-- **Job search with Ukrainian-based NGOs.** The reality of Ukraine started to sink in after personal experiences and following Ukrainian language independent bloggers for over year:
+- **Job search with Western companies.** Several interviews but no prospective job. The feedback about my qualifications renewed my interest in programming.
+- **Job search with Ukrainian-based NGOs.** The reality of Ukraine started to sink in after some personal experiences and after following independent Ukrainian language bloggers and investigative reporters for over a year:
   - Ukrainian corruption is endemic.
   - Ukraine will lose the war.
   - Ukraine as a sovereign state could possibly cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
- - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
+  - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
 
 So it was back to the API dev/docs. My focus now is on
 - API docs
@@ -80,6 +79,7 @@ So it was back to the API dev/docs. My focus now is on
 - Full stack dev (MERN, etc)
 
 <!-- 
+- **Autonomous seeker drone challenges**. I'd prefer to have some kind of drone job before dedicating the time and effort to build an autonomous seeker drone. 
 
 
 ### The reality of Ukraine
