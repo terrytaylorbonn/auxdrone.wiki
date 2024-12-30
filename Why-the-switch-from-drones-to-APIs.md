@@ -1,10 +1,20 @@
-24.1228
+24.1230
 
+- Sep 2023: AI/drones in Kyiv
 - 1 Summer 2024: Successful flight test of AI drone
 - 2 Next up: The autonomous seeker drone 
 - 3 Sept 2024: Back to APIs
 
 <br>
+
+### Sep 2023: AI/drones in Kyiv
+- Major project I was working on fails (out of a job).
+- Studied [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/13.6-AI-Study) (by doing examples).
+- While in Kyiv, started exploring [drone simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL).
+
+### Spring 2024: Test flying drones in my kitche.
+- [Pixhawk drone](5.1-Flight-1-indoor-test)
+- [FPV drone](Part-3-SBeeF405-BF)
 
 ### 1 Summer 2024: Successful flight test of AI drone
 
