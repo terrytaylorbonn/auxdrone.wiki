@@ -1,9 +1,10 @@
 24.1230
 
 - Sep 2023: AI/drones in Kyiv
-- 1 Summer 2024: Successful flight test of AI drone
-- 2 Next up: The autonomous seeker drone 
-- 3 Sept 2024: Back to APIs
+- Spring 2024: Test flying drones in my kitchen.
+- Summer 2024: Successful flight test of AI drone
+- Next up: The autonomous seeker drone 
+- Sep 2024: Back to APIs
 
 <br>
 
@@ -12,11 +13,11 @@
 - Studied [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/13.6-AI-Study) (by doing examples).
 - While in Kyiv, started exploring [drone simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL).
 
-### Spring 2024: Test flying drones in my kitche.
+### Spring 2024: Test flying drones in my kitchen.
 - [Pixhawk drone](5.1-Flight-1-indoor-test)
 - [FPV drone](Part-3-SBeeF405-BF)
 
-### 1 Summer 2024: Successful flight test of AI drone
+### Summer 2024: Successful flight test of AI drone
 
 In the summer of 2024, just before a trip to Kyiv, I got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) in my local park in the USA. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
 - I walk in front of camera
@@ -27,7 +28,7 @@ Simple action, but it took quite a while to get it all running with a startup th
 
 <br>
 
-### 2 Next up: The autonomous seeker drone 
+### Next up: The autonomous seeker drone 
 
 While in Kyiv I started research for building my own [autonomous seeker drone](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze). My goal was to find a (volunteer) job in Ukraine with a drone builder (Western NGO or Ukrainian).
 
@@ -48,7 +49,7 @@ About the last 2 bullets above:
 
 <br>
 
-### 3 Sept 2024: Back to APIs
+### Sep 2024: Back to APIs
 
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
