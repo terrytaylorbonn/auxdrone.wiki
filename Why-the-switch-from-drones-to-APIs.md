@@ -65,7 +65,7 @@ About the last 2 bullets above:
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
 After returning to the US, I decided that it was time to go back to APIs.  A few of the reasons:
-- **Complexity of the Nano Orin**. The next step up from the underpowered Nano did not have good reviews.
+- **Complexity of the Orin AI computer**. The Nano did not have enough power, but the Orin (the next step up) had a reputation for being extremely difficult to work with (even more than the Nano).
 - **Autonomous seeker drone challenges**. I'd prefer to have some kind of drone job before dedicating the time and effort to build an autonomous seeker drone. 
 - **Job search with Western companies.** Several interviews but not prospective job. Only a renewed interest in programming.
 - **Job search with Ukrainian-based NGOs.** The reality of Ukraine started to sink in after personal experiences and following Ukrainian language independent bloggers for over year:
