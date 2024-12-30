@@ -13,12 +13,15 @@
 - Studied [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/13.6-AI-Study) (by doing examples).
 - While in Kyiv, started exploring [drone simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL).
 
+<br>
+
 ### Spring 2024: Test flying drones in my kitchen.
 - [Pixhawk drone](5.1-Flight-1-indoor-test)
 - [FPV drone](Part-3-SBeeF405-BF)
 
-### Summer 2024: Successful flight test of AI drone
+<br>
 
+### Summer 2024: Successful flight test of AI drone
 In the summer of 2024, just before a trip to Kyiv, I got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) in my local park in the USA. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
 - I walk in front of camera
 - The Jetson Nano (AI computer) recognizes me as human
