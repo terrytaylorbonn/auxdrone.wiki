@@ -1,23 +1,30 @@
 24.1230
 
-- Sep 2023: AI/drones in Kyiv
-- Spring 2024: Test flying drones in my kitchen.
-- Summer 2024: Successful flight test of AI drone
-- Next up: The autonomous seeker drone 
-- Sep 2024: Back to APIs
+- Sep '23: AI/drones in Kyiv
+- Spring '24: Test flying drones in my kitchen.
+- Summer '24: Successful flight test of AI drone
+- Late summer '24: The autonomous seeker drone 
+- Sep '24: Back to APIs
 
 <br>
 
 ### Sep 2023: AI/drones in Kyiv
 - Major project I was working on fails (out of a job).
 - Studied [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/13.6-AI-Study) (by doing examples).
-- While in Kyiv, started exploring [drone simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL).
+- While in Kyiv, I started exploring [drone simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL).
 
 <br>
 
 ### Spring 2024: Test flying drones in my kitchen.
+After returning the US, I started to work on AI on 3 main platforms:
+- Linux
+- Jetson Nano
+- PI4/5
+I also started to explore the quadcopter ecosystem (simulation, construction, flying, firmware, etc). My goal was to quickly build a carrier for the Nano or PI4/5. However, the open source firmware and hardware required much more effort than expected. I spent months laboriously learning how to build and fly 2 types of drones (click the following links to see a picture of test flights in my kitchen).  
 - [Pixhawk drone](5.1-Flight-1-indoor-test)
 - [FPV drone](Part-3-SBeeF405-BF)
+
+
 
 <br>
 
@@ -31,7 +38,7 @@ Simple action, but it took quite a while to get it all running with a startup th
 
 <br>
 
-### Next up: The autonomous seeker drone 
+### Late summer '24: The autonomous seeker drone 
 
 While in Kyiv I started research for building my own [autonomous seeker drone](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) (focused most efforts on [Kalman filters)](Kalman-tutorial). My goal was to find a (volunteer) job in Ukraine with a drone builder (Western NGO or Ukrainian).
 
