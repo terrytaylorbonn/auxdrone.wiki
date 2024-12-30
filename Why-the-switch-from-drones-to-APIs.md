@@ -1,21 +1,22 @@
 24.1230
 
-- Sep '23: AI/drones in Kyiv
+This page summarizes why I switched from drones back to APIs.
+- Sep '23: AI/drones in Kyiv.
 - Spring '24: Test flying drones in my kitchen.
-- Summer '24: Successful flight test of AI drone
-- Late summer '24: The autonomous seeker drone 
-- Sep '24: Back to APIs
+- Summer '24: Successful flight test of AI drone.
+- Late summer '24: The autonomous seeker drone.
+- Sep '24: Back to APIs.
 
 <br>
 
-### Sep 2023: AI/drones in Kyiv
+### Sep '23: AI/drones in Kyiv
 - Major project I was working on fails (out of a job).
 - Studied [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/13.6-AI-Study) (by doing examples).
 - While in Kyiv, I started exploring [drone simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL).
 
 <br>
 
-### Spring 2024: Test flying drones in my kitchen.
+### Spring '24: Test flying drones in my kitchen.
 After returning the US, I started to work on AI on 3 main platforms:
 - Linux
 - Jetson Nano
@@ -29,7 +30,7 @@ I also started to explore the quadcopter ecosystem (simulation, construction, fl
 
 <br>
 
-### Summer 2024: Successful flight test of AI drone
+### Summer '24: Successful flight test of AI drone
 In the summer of 2024, just before a trip to Kyiv, I got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) in my local park in the USA. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
 - I walk in front of camera
 - The Jetson Nano (AI computer) recognizes me as human
@@ -60,7 +61,7 @@ About the last 2 bullets above:
 
 <br>
 
-### Sep 2024: Back to APIs
+### Sep '24: Back to APIs
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
