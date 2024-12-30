@@ -62,8 +62,9 @@ About the last 2 bullets above:
 
 ### Sep 2024: Back to APIs
 
-
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
+
+After returning to the US, I decided that enough was enough with the drones. 
 
 **The autonomous seeker drone challenges.** I'd prefer to have some kind of drone job before dedicating the time and effort to build an autonomous seeker drone. 
 
