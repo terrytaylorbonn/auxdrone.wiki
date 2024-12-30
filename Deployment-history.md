@@ -55,7 +55,7 @@ Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz
 I have the Render free plan; links require 1+ mins to spin up on the first request.
 - (TODO) [MERN (Mongo, Express, React, Node) stack app with GraphQL (runs locally, still need to deploy to Render). For setup details see docx [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
 ![image](https://github.com/user-attachments/assets/c6269a1d-38be-4f58-b6fa-01cc2ac7512b)
-![image](https://github.com/user-attachments/assets/848aa1bc-5158-4641-a82d-7de84492a169) 
+![image](https://github.com/user-attachments/assets/70e38801-5a66-4dfe-b69f-f750dcf45f56)
 - (ON) [MERN (Mongo, Express, React, Node) stack app](https://technotes-msxi.onrender.com/). Based on an 8 hour video tutorial (required a week to get running). For setup details see docx [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
 ![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) 
 ![image](https://github.com/user-attachments/assets/d4d24f49-a153-4d03-b4cb-4850ad51b004)
