@@ -33,7 +33,7 @@ Simple action, but it took quite a while to get it all running with a startup th
 
 ### Next up: The autonomous seeker drone 
 
-While in Kyiv I started research for building my own [autonomous seeker drone](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze). My goal was to find a (volunteer) job in Ukraine with a drone builder (Western NGO or Ukrainian).
+While in Kyiv I started research for building my own [autonomous seeker drone](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) (focused most efforts on [Kalman filters)](Kalman-tutorial). My goal was to find a (volunteer) job in Ukraine with a drone builder (Western NGO or Ukrainian).
 
 <!-- But did not want to invest my own time in this without a team for support. In any case, my thinking on this:
 - Fiber optic is great, but has limitations. 
