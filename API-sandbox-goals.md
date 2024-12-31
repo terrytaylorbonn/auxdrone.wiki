@@ -37,6 +37,9 @@ Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows
 
 ### 3 Long-term goal: Customized demos
 
+With API management.
+
+![image](https://github.com/user-attachments/assets/a37ffb04-c020-4142-a9c3-42ec6e7a022e)
 
 
 <br> 
