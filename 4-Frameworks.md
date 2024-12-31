@@ -1,5 +1,6 @@
-24.1219 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1231 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+  - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
 
 
 # ASTRO  
