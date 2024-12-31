@@ -43,9 +43,9 @@ These Wiki pages show some examples:
 
 With API management.
 
-![image](https://github.com/user-attachments/assets/a37ffb04-c020-4142-a9c3-42ec6e7a022e)
+![image](https://github.com/user-attachments/assets/483c2891-d362-40f2-8af1-d45b9c53e699) <br>
+![image](https://github.com/user-attachments/assets/aa06b088-b26b-46db-a520-a7ec7a45b564)
 
-![image](https://github.com/user-attachments/assets/b5145965-75f9-435e-ac7d-a3ace425581a)
 
 
 <br> 
