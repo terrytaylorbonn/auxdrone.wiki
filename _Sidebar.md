@@ -19,12 +19,6 @@
   - ["AI"](AI) 
 
 
-<!--  - [Deployment examples](Sandbox-components) 
-  - [Concepts](API-sandbox-concepts)
-  - [Rabbit holes](Rabbit-holes)
-  - [1.1 API-docs](1.1-API-doc-only) 24.1214
-
--->
 
 
 **[1 Localhost](1-Dev-local)**  
@@ -34,8 +28,6 @@
   - [1.4 Tools](1.4-Swagger)
   - [*(1.5 API todo)*](1.5-API-todo)
 
-<!--    - [*(astro.build)*](astro.build)
-    - [*(Django)*](django-vercel) -->
 
 
 **[2 Deploy](2-Deploy)**
@@ -47,12 +39,11 @@
   - [2.5 CI/CD](2.5-CICD)
   - [*(2.6 Deploy todo)*](2.6-Deploy-todo)
 
-<!--
-    - [2.5b AWS CodeCatalyst](2.5b-AWS-CodeCatalyst)   -->
+
 
 
 **[3 API management](3-API-management)** (TODO)
-<!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
+
 
 **[4 Web frameworks](4-Frameworks)** 24.1219
 
@@ -69,6 +60,19 @@
 <!-- ========================================================= -->
 <!-- ========================================================= -->
 <!-- ========================================================= -->
+
+<!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
+<!--
+    - [2.5b AWS CodeCatalyst](2.5b-AWS-CodeCatalyst)   -->
+<!--    - [*(astro.build)*](astro.build)
+    - [*(Django)*](django-vercel) -->
+<!--  - [Deployment examples](Sandbox-components) 
+  - [Concepts](API-sandbox-concepts)
+  - [Rabbit holes](Rabbit-holes)
+  - [1.1 API-docs](1.1-API-doc-only) 24.1214
+
+-->
+
 <!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) 
     - [*5.2b AWS certification*](5.2b-AWS-certification)
 
