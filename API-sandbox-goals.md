@@ -31,12 +31,9 @@ These Wiki pages show some examples:
 
 ### 2 Mid-term goal: Deployments
 
+![image](https://github.com/user-attachments/assets/d89f118a-aa37-4f4b-a818-d560863adf04)
+
 ![image](https://github.com/user-attachments/assets/4a047ae8-ac0b-40f0-b3e5-a61fd751839c) ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10) 
-
-
-![image](https://github.com/user-attachments/assets/3dc57440-7229-440e-8a8b-a56b6661cf47)
-
-
 
 
 
