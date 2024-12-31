@@ -46,7 +46,7 @@ Copilot algorithms analyzed my request and the existing code, and told me what t
 
 ### Example 2 Astro
 
-24.1228
+(this is not really about AI helping to get out of a rabbit hole, but I'll leave it here for now)
 
 Perhaps most importantly for someone working alone (as I am), the sandbox approach helps to avoid (or skip over) any rabbit holes. Avoiding rabbit holes (by choosing the right tools) is key for customer projects.
 
