@@ -23,7 +23,15 @@ I started the API sandbox part of this wiki in September 2024.
 
 ![image](https://github.com/user-attachments/assets/56dd9c71-833c-4cd6-858d-b4674353f8e2)
 
-<!--
+<br><br>
+
+![image](https://github.com/user-attachments/assets/740b2d25-2e96-4d81-ad4c-ada37a3cc591)
+
+
+
+
+
+<!-- ##############################################################################
 
 ## Finally 
 - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
@@ -31,7 +39,7 @@ I started the API sandbox part of this wiki in September 2024.
   - AWS certification
 -->
   
-<br><br>
+
 
 <!-- 
 - [1 APIs / API docs](1-APIs-and-API-docs) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
@@ -61,7 +69,7 @@ I started the API sandbox part of this wiki in September 2024.
 
 
 
-![image](https://github.com/user-attachments/assets/740b2d25-2e96-4d81-ad4c-ada37a3cc591)
+
 <!-- 
 
  ![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
