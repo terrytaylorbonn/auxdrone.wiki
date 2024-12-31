@@ -1,6 +1,6 @@
 24.1231 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) ([copied 24.1231](API-and-API%E2%80%90doc-examples))
 
-This page describes a 3 examples, from minimal to complete:
+This page describes select examples (both deployed AND LOCALHOST):
 - 1 Django (frontend) / Flask (backend) (on localhost)
 - 2 Django (backend) on AWS EC2 (Terraform)
 - 3 Complete deployment (MERN/RENDER)
