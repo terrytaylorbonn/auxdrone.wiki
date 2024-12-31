@@ -2,9 +2,8 @@
 
 <br>
 
-I started this API sandbox project wiki in September 2024. Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history#render) include
-- MERN stack with GraphQL (24.1230)
-- MERN stack on Render (24.1229)
+I started this API sandbox project wiki in September 2024. 
+
 
 <!-- Recent examples (full list at [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)):
 - 24.1207 [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
@@ -15,7 +14,9 @@ I started this API sandbox project wiki in September 2024. Recent deployment [ex
 ## Overview
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-goals)
   - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
-- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
+- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs). Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history#render) include
+  - MERN stack with GraphQL (24.1230)
+  - MERN stack on Render (24.1229)
 - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
 
 
