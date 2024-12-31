@@ -11,7 +11,7 @@
   - [Goals](API-sandbox-goals)
     - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
   - **[Deployments](Deployment-history) (public URLs)**  
-    - [Selected examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples) (including localhost)
+    - [Selected examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
   - ["AI"](AI) 
 
 **[1 Localhost](1-Dev-local)**  
