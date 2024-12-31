@@ -68,13 +68,4 @@ I done a lot of demos, but the first "complete" (with 1,2,4 above) should be MER
 
 ![image](https://github.com/user-attachments/assets/0b9989e4-a991-4957-b9e3-18c93e8a776f)
 
-I hope to complete this before end of 2024 (today is 24.1228). Its a big project. Complex.
-
-![image](https://github.com/user-attachments/assets/6b6d5585-f689-442e-9d47-7631c640d888)
-
-### Local deployment 
-
-Front end
-
-![image](https://github.com/user-attachments/assets/fd24306a-8089-468d-899e-90aad0429dd3)
-
+![image](https://github.com/user-attachments/assets/14b7512a-1071-4a0f-b396-f3b666c13a96)
