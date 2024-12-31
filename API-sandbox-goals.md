@@ -8,7 +8,7 @@ My goal for any project is to
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
 - Deliver.
 
-Sandbox hands-on experience with a wide range of tools is key to the above. The goals of this sandbox can be grouped into the following:
+Sandbox hands-on experience with a wide range of tools is key to the above. The goals of this sandbox are:
 - 1 Initial: Replicate locallly demos/tutorials (for a wide range of tech/tools).
 - 2 Mid-term: Deploy (to a wide range of platforms).
 - 3 Long-term: Customized demos.
