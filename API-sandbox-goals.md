@@ -12,7 +12,7 @@ Sandbox hands-on experience with a wide range of [the best tools](Stackoverflow-
 - 1 Initial: Local demos/tutorials (for a wide range of tech/tools).
 - 2 Mid-term: Deploy (to a wide range of platforms).
 - Long-term: 
-  - 3 Customized demos.
+  - 3 Customized demos with API management.
   - 4 Web frameworks.
 
 <br> 
@@ -39,9 +39,9 @@ These Wiki pages show some examples:
 
 <br> 
 
-## 3 Long-term goal: Customized demos
+## 3 Long-term goal: Customized demos with API management
 
-With API management.
+Build my own customized demos with API management.
 
 ![image](https://github.com/user-attachments/assets/45ff630e-5c97-4a07-a2f4-ddea5e69a17d) <br>
 ![image](https://github.com/user-attachments/assets/483c2891-d362-40f2-8af1-d45b9c53e699) <br>
