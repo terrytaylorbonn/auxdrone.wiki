@@ -23,7 +23,6 @@
 
 **[2 Deploy](2-Deploy)**
   - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
-     - [Workflows](Workflows) 
   - [2.2 AWS](2.2-AWS) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
   - [2.3 GCP/Azure](2.3-GCP)
   - [2.4 Terraform](2.4-Terraform)
