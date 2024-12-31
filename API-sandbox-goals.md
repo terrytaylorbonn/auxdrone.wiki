@@ -9,7 +9,7 @@ I do the following on **any** project :
 - Deliver the required deliverables on time.
 
 Sandbox hands-on experience with a wide range of [the best tools](Stackoverflow-survey-2024) is key to the above. The goals of this sandbox are:
-- 1 Initial: Replicate locally demos/tutorials (for a wide range of tech/tools).
+- 1 Initial: Local demos/tutorials (for a wide range of tech/tools).
 - 2 Mid-term: Deploy (to a wide range of platforms).
 - Long-term: 
   - 3 Customized demos.
@@ -17,7 +17,7 @@ Sandbox hands-on experience with a wide range of [the best tools](Stackoverflow-
 
 <br> 
 
-### 1 Initial goal: Replicate locally demos/tutorials (for a wide range of tech/tools).
+### 1 Initial goal: Local demos/tutorials
 
 ![image](https://github.com/user-attachments/assets/3af2b62d-f3c1-44ee-a5b7-e1eaa42691ba) 
 
