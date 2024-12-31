@@ -51,6 +51,7 @@ With API management.
 
 ## 4 Long-term goal: Web frameworks
 
+![image](https://github.com/user-attachments/assets/21e1ef1a-96c6-4a2a-87f8-d07159962d08)
 ![image](https://github.com/user-attachments/assets/b7513562-2068-4173-ad09-0bd85d78f5be)
 
 
