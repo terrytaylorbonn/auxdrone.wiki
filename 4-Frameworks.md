@@ -150,6 +150,19 @@ https://www.youtube.com/watch?v=WJRf7dh5Zws
 
 [Fireship](https://www.youtube.com/@Fireship)
 
+[00:00](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=0s) JavaScript Frameworks
+[00:53](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=53s) 1. Vanilla
+[04:21](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=261s) 2. React
+[07:48](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=468s) 3. Angular
+[10:15](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=615s) 4. Vue
+[12:18](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=738s) 5. Svelte
+[14:16](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=856s) 6. Lit
+[16:11](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=971s) 7. Stencil
+[17:18](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=1038s) 8. Solid
+[18:35](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=1115s) 9. Alpine
+[20:17](https://www.youtube.com/watch?v=cuHDQhDhvPE&t=1217s) 10. Mithril
+
+
 ![image](https://github.com/user-attachments/assets/73fa9fcc-9f86-43e4-b200-7c44e26bb8ef)
 
 
