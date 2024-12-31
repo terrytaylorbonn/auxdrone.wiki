@@ -2,15 +2,16 @@
 
 <br> 
 
-Sandbox hands-on experience with a wide range of tools allows you to
-- Recommend the best tools for any API doc project. 
+My goal for any project is to 
+- Recommend the best tools for **any** API doc project. 
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
+- Deliver.
 
-Goals: 
-- 1 Initial goal: Replicate locallly demos/tutorials (for a wide range of tech/tools).
-- 2 Mid-term goal: Deploy (to a wide range of platforms).
-- 3 Long-term goal: Customized demos.
+Sandbox hands-on experience with a wide range of tools is key to the above. The goals of this sandbox can be grouped into the following:
+- 1 Initial: Replicate locallly demos/tutorials (for a wide range of tech/tools).
+- 2 Mid-term: Deploy (to a wide range of platforms).
+- 3 Long-term: Customized demos.
 
 <br> 
 
