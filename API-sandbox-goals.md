@@ -18,7 +18,7 @@ Goals:
 
 ![image](https://github.com/user-attachments/assets/3da361b3-20f1-4592-987c-77cf3c92abb2)  ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/02f43d43-9ba7-4b35-b77e-e9fcd8d7e9d9)
 
-
+Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
 
 <br> 
 
@@ -26,7 +26,7 @@ Goals:
 
 ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10) ![image](https://github.com/user-attachments/assets/4a047ae8-ac0b-40f0-b3e5-a61fd751839c)
 
-Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
+
 
 ![image](https://github.com/user-attachments/assets/f79a55fc-7f8d-4365-9902-9731c12ccfa5)
 
