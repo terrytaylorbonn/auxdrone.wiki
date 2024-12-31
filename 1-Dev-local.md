@@ -8,6 +8,8 @@ Development on local machine:
 - [1.4 Tools](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
 
+<br> 
+
 ![image](https://github.com/user-attachments/assets/0113a0a1-0f9c-40a4-a354-3bb49e6d8fe4)
 
 
