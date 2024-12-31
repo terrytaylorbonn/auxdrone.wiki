@@ -1,25 +1,16 @@
 
-<!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
-
-<br>
 
 **[Wiki home](Home)** 
 
 - [Why the switch (from drones back to APIs)](Why-the-switch-from-drones-to-APIs)
 
-<!-- - Updated [15.1 AI Kamikadze](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) 24.1224 -->
-
 
 ------------
-
 
 **[API sandbox](API-sandbox)**
   - [Goals](API-sandbox-goals)
   - **[Deployments](Deployment-history) (public URLs)**  
   - ["AI"](AI) 
-
-
-
 
 **[1 Localhost](1-Dev-local)**  
   - [1.1 Concepts](API-concepts)
@@ -27,8 +18,6 @@
   - [1.3 API-docs](1.3-API-with-API-doc) 
   - [1.4 Tools](1.4-Swagger)
   - [*(1.5 API todo)*](1.5-API-todo)
-
-
 
 **[2 Deploy](2-Deploy)**
   - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
@@ -38,9 +27,6 @@
   - [2.4 Terraform](2.4-Terraform)
   - [2.5 CI/CD](2.5-CICD)
   - [*(2.6 Deploy todo)*](2.6-Deploy-todo)
-
-
-
 
 **[3 API management](3-API-management)** (TODO)
 
@@ -60,6 +46,10 @@
 <!-- ========================================================= -->
 <!-- ========================================================= -->
 <!-- ========================================================= -->
+
+<!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
+<!-- - Updated [15.1 AI Kamikadze](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) 24.1224 -->
+
 
 <!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
 <!--
