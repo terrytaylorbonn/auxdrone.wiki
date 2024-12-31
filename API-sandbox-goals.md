@@ -46,6 +46,11 @@ With API management.
 ![image](https://github.com/user-attachments/assets/483c2891-d362-40f2-8af1-d45b9c53e699) <br>
 ![image](https://github.com/user-attachments/assets/aa06b088-b26b-46db-a520-a7ec7a45b564)
 
+<br> 
+
+
+### 4 Long-term goal: Web frameworks
+
 
 
 <br> 
