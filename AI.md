@@ -11,10 +11,10 @@ Embrace the future. Code completion assistants that also give straight-to-the-po
 
 <br><br> 
 
-## Rabbit hole examples
+# Rabbit hole examples
 
 
-### Example 1 React
+## Example 1 React
 
 On 24.1220 I completed most of a React tutorial series by Dave Gray #258_(OK-MOSTLY)_react_GRAY_v01_24.1220.docx. Lots of problems starting at ch7. 
 - Video 1 Introduction to React JS | ReactJS Setup and Resources
@@ -44,7 +44,7 @@ Copilot algorithms analyzed my request and the existing code, and told me what t
 
 
 
-### Example 2 Astro
+## Example 2 Astro
 
 (this is not really about AI helping to get out of a rabbit hole, but I'll leave it here for now)
 
