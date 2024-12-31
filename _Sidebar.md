@@ -18,6 +18,7 @@
     - [API concepts](API-concepts)
   - [1.3 API-docs](1.3-API-with-API-doc) 
   - [1.4 Tools](1.4-Swagger)
+    - [create apis/docs from deploy platforms]
   - [*(1.5 API todo)*](1.5-API-todo)
 
 **[2 Deploy](2-Deploy)**
