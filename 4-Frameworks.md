@@ -105,6 +105,39 @@ https://docs.astro.build/en/guides/integrations-guide/
 
 
 
+# JavaScript Framework Tier List
+
+[Theo - t3․gg](https://www.youtube.com/@t3dotgg)
+
+https://www.youtube.com/watch?v=WJRf7dh5Zws
+
+[0:41](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=41s) vanilla js 
+[1:05](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=65s) jquery
+[1:24](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=84s) alpinejs
+[2:35](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=155s) angular
+[3:19](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=199s) astro 
+[3:45](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=225s) emberjs
+[6:28](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=388s) handlebars
+[7:53](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=473s) qwik 
+[11:27](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=687s) lit
+[12:50](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=770s) preact
+[14:52](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=892s) react/hardly know her
+[14:57](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=897s) htmx/not a javascript framework (same thing)
+[16:37](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=997s) solidjs
+[19:11](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=1151s) svelte
+[24:24](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=1464s) vue
+[27:35](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=1655s) nextjs
+[28:54](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=1734s) remix
+[32:51](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=1971s) gatsby
+[34:24](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=2064s) nuxt
+[36:27](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=2187s) flutter/instant S tier (same thing) 
+[37:06](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=2226s) elm/haskell (same thing)
+[38:26](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=2306s) flash/based (same thing)
+[39:15](https://www.youtube.com/watch?v=WJRf7dh5Zws&t=2355s) react again
+
+![image](https://github.com/user-attachments/assets/28301487-1214-4917-9ba8-f2c1c8a8210e)
+
+
 ## Junk
 
 - #245_(JUNK)_hono_SYNTAX_
