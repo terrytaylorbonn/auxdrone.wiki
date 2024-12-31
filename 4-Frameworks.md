@@ -138,6 +138,22 @@ https://www.youtube.com/watch?v=WJRf7dh5Zws
 ![image](https://github.com/user-attachments/assets/28301487-1214-4917-9ba8-f2c1c8a8210e)
 
 
+
+
+
+
+
+
+
+
+# I built the same app 10 times // Which JS Framework is best?
+
+[Fireship](https://www.youtube.com/@Fireship)
+
+![image](https://github.com/user-attachments/assets/73fa9fcc-9f86-43e4-b200-7c44e26bb8ef)
+
+
+
 ## Junk
 
 - #245_(JUNK)_hono_SYNTAX_
