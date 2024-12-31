@@ -20,6 +20,9 @@ Goals:
  
 ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10)
 
+![image](https://github.com/user-attachments/assets/3098af5e-4883-4b18-bd86-5167bd8b4ce3)
+
+
 <br> 
 
 ### 2 Long-term goal: Customized demos
