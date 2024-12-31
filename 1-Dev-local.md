@@ -2,11 +2,11 @@
 
 
 Development on local machine:
-- [1.1 Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts). Conceptual overview of the historical development of APIs (I will gradually how API docs and tools developed during each stage).
-- [1.2 APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.2-API-only). Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs
-- [1.3 API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3-API-with-API-doc). Swagger, Sphinx, Swashbuckle.
-- [1.4 Tools](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
-- [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
+- [1.1 Concepts](API-concepts). Conceptual overview of the historical development of APIs (I will gradually how API docs and tools developed during each stage).
+- [1.2 APIs](1.2-API-only). Building APIs (using Hono, Django, Netlify, Nextjs, Nestjs, Nodejs, Flask, FastAPI, etc).
+- [1.3 API-docs](1.3-API-with-API-doc). Swagger, Sphinx, Swashbuckle.
+- [1.4 Tools](1.4-Swagger)
+- [(1.5 API todo)](1.5-API-todo)
 
 <br> 
 
