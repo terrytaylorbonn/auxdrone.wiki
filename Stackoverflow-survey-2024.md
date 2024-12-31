@@ -8,4 +8,4 @@ https://survey.stackoverflow.co/2024/technology/#1-web-frameworks-and-technologi
 
 https://survey.stackoverflow.co/2024/technology/#1-web-frameworks-and-technologies
 
-![image](https://github.com/user-attachments/assets/f69100f7-7216-4212-8103-020e98af8aa0)
+![image](https://github.com/user-attachments/assets/9d31ca29-2c1d-4057-bf0a-8093f5cba7cb)
