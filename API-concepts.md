@@ -21,7 +21,7 @@ Create hands-on demos for
 
 
 
-The following (WIP) is a conceptual overview of the historical development of APIs.
+The following (WIP) is a conceptual overview of the historical development of APIs (I will gradually how API docs and tools developed during each stage).
 - 1 Terminal (client) and mainframe (server)
 - 2 PC screen (no windows) to mainframe
 - 3 PC browser via HTTP to webserver
