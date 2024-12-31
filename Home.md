@@ -18,7 +18,7 @@ This wiki has 2 main parts (my focus switched from the AI drone epics back to AP
   - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other). Git/Github, AWS, etc.
 
 
-![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
+   ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
 <br>
 
@@ -33,7 +33,7 @@ This wiki has 2 main parts (my focus switched from the AI drone epics back to AP
   - [ziptieai.com](https://ziptieai.com/) (AI drones main site), [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs), [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) 
 
 
-![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
+   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
 
 <br>
 
