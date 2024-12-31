@@ -9,11 +9,11 @@ This wiki focuses on APIs and AI drones.
 <br>
 
 - **[API sandbox](API-sandbox)**. I started the API sandbox [(why the switch back to APIs)](Why-the-switch-from-drones-to-APIs) in Sep 2024 focusing on tech demos for:
-  - [1 Localhost](1-Dev-local). APIs (REST, GraphQL) + API-docs on localhost.  
-  - [2 Deploy](2-Deploy). AWS, GCP, Vercel, Netlify, etc. 
-  - [3 API management (TODO)](3-API-management). Apigee, Kong, etc.
-  - [4 Web frameworks](4-Frameworks). Astro, Django, etc.
-  - [5 Other](5-Other). Git/Github, etc.
+  - 1 Localhost-based APIs (REST, GraphQL) + API-docs.  
+  - 2 Deployment (on AWS, GCP, Vercel, Netlify, etc). 
+  - 3 API management (Apigee, Kong, etc).
+  - 4 Web frameworks (React, Astro, Django, etc).
+  - 5 Other (Git/Github, etc).
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
@@ -49,7 +49,17 @@ This wiki focuses on APIs and AI drones.
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
-<!-- ############################################################################################## -->
+<!-- - **[API sandbox](API-sandbox)**. I started the API sandbox [(why the switch back to APIs)](Why-the-switch-from-drones-to-APIs) in Sep 2024 focusing on tech demos for:
+  - [1 Localhost](1-Dev-local). APIs (REST, GraphQL) + API-docs on localhost.  
+  - [2 Deploy](2-Deploy). AWS, GCP, Vercel, Netlify, etc. 
+  - [3 API management (TODO)](3-API-management). Apigee, Kong, etc.
+  - [4 Web frameworks](4-Frameworks). Astro, Django, etc.
+  - [5 Other](5-Other). Git/Github, etc.
+ -->
+
+
+
+
 
 <!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
 
