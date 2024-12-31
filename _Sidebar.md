@@ -16,9 +16,9 @@
 **[1 Localhost](1-Dev-local)**  
   - [1.2 APIs](1.2-API-only) 
     - [API concepts](API-concepts)
+    - [create apis from deploy platforms]
   - [1.3 API-docs](1.3-API-with-API-doc) 
   - [1.4 Tools](1.4-Swagger)
-    - [create apis/docs from deploy platforms]
   - [*(1.5 API todo)*](1.5-API-todo)
 
 **[2 Deploy](2-Deploy)**
