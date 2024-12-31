@@ -14,26 +14,26 @@ Goals:
 
 <br> 
 
-### 1 Initial goal: Replicate locallly demos/tutorials (for a wide range of tech/tools).
+### 1 Initial goal: Replicate locally demos/tutorials (for a wide range of tech/tools).
+
+![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10)
+
+Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
+
+![image](https://github.com/user-attachments/assets/f79a55fc-7f8d-4365-9902-9731c12ccfa5)
+
 
 
 <br> 
 
-### 2 Near-term goal
+### 2 Near-term goal: Deployments
 
-*Youtube blogger videos (left) and sandbox deployments (right)*
- 
-![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10)
 
 ![image](https://github.com/user-attachments/assets/d1b5751b-ea0f-4c12-b37b-007d0b47eaca)
 
 <br> 
 
 ### 3 Long-term goal: Customized demos
-
-Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
-
-![image](https://github.com/user-attachments/assets/f79a55fc-7f8d-4365-9902-9731c12ccfa5)
 
 
 
