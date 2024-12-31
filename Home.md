@@ -5,7 +5,7 @@
 
 <br>
 
-This wiki has 2 main parts (my focus switched from the AI drone epics back to APIs (the API sandbox)](Why-the-switch-from-drones-to-APIs) in Sep 2024):
+This wiki has 2 main parts (my focus switched from the AI drone epics back to [APIs (the API sandbox)](Why-the-switch-from-drones-to-APIs) in Sep 2024):
 <!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
  
 <br>
