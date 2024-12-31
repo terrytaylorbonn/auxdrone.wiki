@@ -64,7 +64,7 @@ I have the Render free plan; links require 1+ mins to spin up on the first reque
 ### Angular
 - #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/. I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful.
 
-#### AWS
+### AWS
 - 5.2 EC2 django
   - **(ON) [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform) 24.1126**
     - docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
@@ -77,44 +77,44 @@ I have the Render free plan; links require 1+ mins to spin up on the first reque
     - git [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)   
 
 
-#### Github (drone sites)  
+### Github (drone sites)  
 ZiptieAI was originally created as the documentation site for the AI drones I built in 2024 (not part of the API sandbox, but listed here in any case). In the future I might want to focus on website deployments (so I list these drone examples here).
 - **(ON) [ziptieai.com](https://ziptieai.com/)** *(AI drones main site; Jekyll, outdated; github ttbiz2)* <!-- (Squarespace) -->
 - **(ON) [docs.ziptieai.com](https://docs.ziptieai.com/)**  *(AI drones docs; ReadTheDocs (Sphinx); github ttbonn)*
 - (ON) [ziptieai.com/01tut](https://ziptieai.com/01tut/) React demo deploy (simple) #258_(OK-MOSTLY)_react_GRAY_v02_24.1221.docx. Its actually a good Copilot example :) .
 
 
-#### NETLIFY
+### NETLIFY
 - (ON) https://glistening-beijinho-65bd06.netlify.app #260_(OK-HALF)_astro_blog_INPUBLIC_v02_24.1222.docx About half of it works (a real rats nest of programming). 
 - (ON) (BASIC TEMPLATE ONLY) hugo NETLIFY #248_(OK)_hugo_GPT_v01_24.1213.docx** https://hey-there-hugo2.netlify.app/ 
 - (ON) #255_(OK-HALF)_astro_vercel_netlify_JQQUICK_v01_24.1218.docx https://unique-bombolone-fb0772.netlify.app/ 
 - (ON) https://cosmic-bienenstitch-249a8c.netlify.app/  React demo deploy (simple) #258_(OK-MOSTLY)_react_GRAY_v02_24.1221.docx. Its actually a good Copilot example :) . *Seems to be a problem with this.. I think I made a mistake by using the same repo for NETLIFY and GITHUB deployments... stuff added for GITHUB maybe caused an error.*
 
 
-#### VERCEL
+### VERCEL
 
 - (ON) #255_(OK-HALF)_astro_vercel_netlify_JQQUICK_v01_24.1218.docx https://afraid-ablation.vercel.app/
 - (ON) nextjs neon VERCEL #253_(OK)_nextjs_neon_vercel_TOM_v02_24.1217.docx https://comment-anon-3b99p3qq0-terry-taylors-projects.vercel.app/ 
 - (ON) (BASIC TEMPLATE ONLY) docusaurus VERCEL #250_(OK)_docusaurus_GPT_v01_24.1214 https://docusaurus-eight-sage.vercel.app/
 - (ON) (BASIC TEMPLATE ONLY) jekyll VERCEL #251_(OK)_jekyll_GPT_VERCEL_v01_24.1214.docx https://jekyll-tau-five.vercel.app/
 
-#### Heroku (not free)
+### Heroku (not free)
 - (ON) [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 24.1207. See also [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that shows how to deploy flask on heroku.
 
-#### PythonAnywhere
+### PythonAnywhere
 - (ON) [ttaylor502.pythonanywhere.com](https://ttaylor502.pythonanywhere.com/) [(#131 OK)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.1122 v01 very basic app; <br> [swagger added 24.1123](https://ttaylor502.pythonanywhere.com/api/v1/swagger/schema/) (the manually added ping endpoint works)
 
-#### CloudFlare
+### CloudFlare
 - #246_(OK)_hono_starter_kit_RASMIC_v01_24.1212 https://hono-server.terrytaylorbonn.workers.dev/
 
 
-#### Scalar
+### Scalar
 - (ON) [scalar.ziptieai.com/reference](https://scalar.ziptieai.com/reference) *([#121](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)??) (Scalar.com swagger)*
 
-#### Gitbook
+### Gitbook
 - (ON) [gitbook.ziptieai.com](https://gitbook.ziptieai.com/webinar-test-site/group-1/page-2) *([#229](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) ($79/month for custom URL)* 
 
-#### Railway
+### Railway
 - (ON) [railyway / swagger](https://swaggerrailway-production.up.railway.app/api-docs/) *([#49](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
 <br>
