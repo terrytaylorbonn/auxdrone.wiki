@@ -203,8 +203,7 @@ This (outdated) image shows
 
 *Note: The wiki page organization shown below was chosen because a major focus for me is AWS (including certification). I wanted to keep all things AWS in a single group.*
 
-![image](https://github.com/user-attachments/assets/a79433cf-b4cc-474b-acb4-f6cf3bcbf02a)
-
+![image](https://github.com/user-attachments/assets/fcd1e816-d000-4616-b62d-a4f786df31c2)
 -->
 
 <!--
