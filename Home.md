@@ -1,6 +1,5 @@
 24.1231
 
-
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446)
 
 <br>
@@ -16,13 +15,9 @@ This wiki focuses on APIs and AI drones.
   - [4 Web frameworks](4-Frameworks). Astro, Django, etc.
   - [5 Other](5-Other). Git/Github, etc.
 
-
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
 <br>
-
-<!--   - [The goal](The-goal) -->
-
 
 - **[AI drone epics](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
   - General AI
@@ -40,7 +35,21 @@ This wiki focuses on APIs and AI drones.
 
 
 
-<!-- ############################################################# -->
+
+
+
+
+
+
+
+
+
+
+<!-- ############################################################################################## -->
+<!-- ############################################################################################## -->
+<!-- ############################################################################################## -->
+<!-- ############################################################################################## -->
+<!-- ############################################################################################## -->
 
 <!-- is organized by epics. Tech details (lab notes) are on the [gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). -->
 
