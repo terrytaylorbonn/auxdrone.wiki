@@ -12,6 +12,12 @@ Deployment to external machine (AWS, Vercel, etc).
 - [2.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-CICD). CI/CD, CodeCatalyst.
 - [(2.6 Deploy todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.6-Deploy-todo)
 
+<br>
+
+
+
+
+
 <!-- 
 
   - [2.5b AWS CodeCatalyst](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5b-AWS-CodeCatalyst)
