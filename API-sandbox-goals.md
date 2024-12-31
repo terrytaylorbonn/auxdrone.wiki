@@ -8,21 +8,21 @@ Sandbox hands-on experience with a wide range of tools allows you to
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
 
 Goals: 
-- 1 Near-term goal: Replicating demos/tutorials and organizing conceptually
+- 1 Near-term goal: Deploy existing demos/tutorials (for a wide range of tech/tools).
 - 2 Long-term goal: Customized demos.
 
 
 <br> 
 
-### 1 Near-term goal: Replicating demos/tutorials and organizing conceptually
+### 1 Near-term goal
 
-*List of Youtube blogger videos (left) and sandbox deployments (right)*
+*Youtube blogger videos (left) and sandbox deployments (right)*
  
 ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10)
 
 <br> 
 
-### 2 Mid-term goal: Customized demos
+### 2 Long-term goal: Customized demos
 
 Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
 
