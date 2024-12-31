@@ -143,9 +143,7 @@ These have been turned OFF or DELETED to minimize AWS costs.  For detailed histo
 
 <br><br>
 
-![image](https://github.com/user-attachments/assets/540fd7cd-5ee3-4a39-9f64-337ed0dabe62)
-
-
+![image](https://github.com/user-attachments/assets/00fc719f-dfef-4cdf-afcf-de894a5d99ee)
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
@@ -189,9 +187,7 @@ This (outdated) image shows
 <!--
 
 
-![image](https://github.com/user-attachments/assets/5c056429-17fc-493b-b4e4-2395054afc18)
-
-
+![image](https://github.com/user-attachments/assets/19838c70-203b-4a4e-a27f-ea71a6175da1)
 
 
 
