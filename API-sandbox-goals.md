@@ -22,22 +22,12 @@ Goals:
 
 <br> 
 
-### 2 Mid-term goal: More customized pattern demos using Copilot/ChatGPT
+### 2 Mid-term goal: Customized demos
 
 Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows) shows the general idea.
 
 ![image](https://github.com/user-attachments/assets/f79a55fc-7f8d-4365-9902-9731c12ccfa5)
 
-
-I use Copilot and ChapGPT whenever possible. These are very useful binary tools (with no intelligence) that drastically raise productivity (just like other "intelligent" tools such as code complete (VSC "Intellisense"), refactoring, spelling checkers, search engines, etc).
-
-
-<br> 
-
-
-### 3 Long-term goal: Creating custom demos
-
-In the future I will mix and match parts from different authors (Youtube bloggers, websites, and Copilot/ChatGPT**), creating my own presentation (conceptual and hands-on) of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
 
 
 <br> 
@@ -45,6 +35,8 @@ In the future I will mix and match parts from different authors (Youtube blogger
 
 
 <!-- #### Why this is important
+In the future I will mix and match parts from different authors (Youtube bloggers, websites, and Copilot/ChatGPT**), creating my own presentation (conceptual and hands-on) of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
+
 
 - On a recent contract, the customer decided to use a new doc tool (a Gitbook clone). I tested the tool before the decision was made and documented quite a few problems. If I had had previous documented experience with the tool from the outset then perhaps I could have convinced them to use something (anything) else.
 - Recently (24.1204) I tried to deploy an Astro.build project. 
