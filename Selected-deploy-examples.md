@@ -68,3 +68,8 @@ I've done a lot of demos, but the first "complete" (with 1,2,4 above) should be 
 
 ![image](https://github.com/user-attachments/assets/14b7512a-1071-4a0f-b396-f3b666c13a96)   ![image](https://github.com/user-attachments/assets/f5d00734-a3e6-46ce-b3f7-e889f0d7db3c)
 
+# 4 Deployment MERN/RENDER/GraphQL
+
+- [MERN (Mongo, Express, React, Node) stack app with GraphQL (runs locally, still need to deploy to Render). For setup details see docx [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
+![image](https://github.com/user-attachments/assets/c6269a1d-38be-4f58-b6fa-01cc2ac7512b)
+![image](https://github.com/user-attachments/assets/70e38801-5a66-4dfe-b69f-f750dcf45f56)
