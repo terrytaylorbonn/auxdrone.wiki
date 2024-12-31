@@ -25,7 +25,7 @@ I started the API sandbox part of this wiki in September 2024.
 
 <br><br>
 
-![image](https://github.com/user-attachments/assets/740b2d25-2e96-4d81-ad4c-ada37a3cc591)
+![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
 
 
 
