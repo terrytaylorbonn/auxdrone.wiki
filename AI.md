@@ -11,7 +11,7 @@ Embrace the future. Code completion assistants that also give straight-to-the-po
 
 <br><br> 
 
-# Rabbit hole examples
+# AI rabbit hole rescues
 
 
 ## Example 1 React
