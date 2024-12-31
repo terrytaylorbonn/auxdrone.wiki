@@ -4,11 +4,6 @@
 
 I started the API sandbox part of this wiki in September 2024. 
 
-
-<!-- Recent examples (full list at [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)):
-- 24.1207 [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-- 24.1126: [terra.ziptieai.net (http)](http://terra.ziptieai.net/) (Django, Docker, ECS, EC2, using Terraform; will add SSL soon) (docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) -->
-
 <br>
 
 ## Overview
@@ -16,63 +11,15 @@ I started the API sandbox part of this wiki in September 2024.
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
 - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
 
-
-
-<!-- 
-  - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
-Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history#render) include
-  - MERN stack with GraphQL (24.1230)
-  - MERN stack on Render (24.1229)
-
-
-- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-concepts)
-  - [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts)
-  - [Rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/Rabbit-holes)
-
-
-- [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
-  - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
-- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
-- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-concepts)
-  - [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/Goals--and--concepts)
-  - [Rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole)
-  - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
-
-
-
-- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs of running deployments)
-- [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
-  - [Avoiding rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole) 24.1222
-- [Goals / Concepts](Goals--and--concepts) 
-  - [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
-- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
-
-
-
-- [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
-- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
-- [API/API-doc examples](API-and-API‐doc-examples) 
-- [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
-- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
-- [Github repos](https://github.com/terrytaylorbonn)  
-- [Gdrive docs](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-(described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc) -->
-
-
 <br>
 
-
 ## Development
-xxxx
 - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
 - [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end) (focuses on the frameworks, not the APIs or API docs; experience with the frameworks themselves comes in very handy)
 
-
-
-
-  ![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
+![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
 
 <!--
 
@@ -130,5 +77,49 @@ I chose AWS because
 ![image](https://github.com/user-attachments/assets/26e0fc49-d7cb-4000-84fe-c9af99a38a84)
 
 -->
+
+<!-- Recent examples (full list at [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)):
+- 24.1207 [safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/](https://safe-plateau-00795-90ec3e27e4a0.herokuapp.com/db/) (Django on Heroku, following Heroku's GS) (docx [#131c](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- 24.1126: [terra.ziptieai.net (http)](http://terra.ziptieai.net/) (Django, Docker, ECS, EC2, using Terraform; will add SSL soon) (docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) -->
+
+<!-- 
+  - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
+Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history#render) include
+  - MERN stack with GraphQL (24.1230)
+  - MERN stack on Render (24.1229)
+
+
+- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-concepts)
+  - [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts)
+  - [Rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/Rabbit-holes)
+
+
+- [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
+  - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
+- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
+- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-concepts)
+  - [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/Goals--and--concepts)
+  - [Rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole)
+  - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
+
+
+
+- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs of running deployments)
+- [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
+  - [Avoiding rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/The-Astro-rabbit-hole) 24.1222
+- [Goals / Concepts](Goals--and--concepts) 
+  - [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
+- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
+
+
+
+- [Why a sandbox?](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox) (short, mid, and long term goals)
+- [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
+- [API/API-doc examples](API-and-API‐doc-examples) 
+- [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
+- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
+- [Github repos](https://github.com/terrytaylorbonn)  
+- [Gdrive docs](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+(described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc) -->
 
 
