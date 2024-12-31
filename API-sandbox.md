@@ -10,7 +10,8 @@ I started the API sandbox part of this wiki in September 2024.
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-goals)
   - [Stackoverflow survey 2024](https://github.com/terrytaylorbonn/auxdrone/wiki/Stackoverflow-survey-2024)
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
-- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
+  - [Selected deployment examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
+- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI)
 
 <br>
 
