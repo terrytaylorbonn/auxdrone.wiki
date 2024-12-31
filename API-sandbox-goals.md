@@ -19,8 +19,9 @@ Sandbox hands-on experience with a wide range of [the best tools](Stackoverflow-
 
 ### 1 Initial goal: Replicate locally demos/tutorials (for a wide range of tech/tools).
 
-![image](https://github.com/user-attachments/assets/3af2b62d-f3c1-44ee-a5b7-e1eaa42691ba) ![image](https://github.com/user-attachments/assets/3da361b3-20f1-4592-987c-77cf3c92abb2) 
-![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710) 
+![image](https://github.com/user-attachments/assets/3af2b62d-f3c1-44ee-a5b7-e1eaa42691ba) 
+
+![image](https://github.com/user-attachments/assets/3da361b3-20f1-4592-987c-77cf3c92abb2) ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710) 
 
 These Wiki pages show some examples:
 - [Local deploy examples 1](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
