@@ -4,7 +4,7 @@
 
 
 
-Deployment to external machine (AWS, Vercel, etc). 
+External deployment (to AWS, Vercel, etc). 
 - [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-Non-AWS-GCP). Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK, Vercel, Heroku, Netlify, etc.
 - [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS). AWS deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
 - [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP) Using UI (TODO). 
