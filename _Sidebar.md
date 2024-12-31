@@ -17,19 +17,19 @@
   - [Goals](API-sandbox-goals)
   - [Examples](API-and-API‐doc-examples)
   - **[Deployments](Deployment-history) (public URLs)**  
-  - [Concepts](API-sandbox-concepts)
-    - [APIs](API-concepts)
-    - [Rabbit holes](Rabbit-holes)
-    - ["AI"](AI) 
+  - ["AI"](AI) 
 
 
 <!--  - [Deployment examples](Sandbox-components) 
+  - [Concepts](API-sandbox-concepts)
+  - [Rabbit holes](Rabbit-holes)
   - [1.1 API-docs](1.1-API-doc-only) 24.1214
 
 -->
 
 
 **[1 Localhost](1-Dev-local)**  
+  - [1.1 APIs](API-concepts)
   - [1.2 API](1.2-API-only) 
   - [1.3 API-docs](1.3-API-with-API-doc) 
   - [1.4 Swagger (spec/coding)](1.4-Swagger)
