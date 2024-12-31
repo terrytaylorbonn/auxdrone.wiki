@@ -66,10 +66,7 @@ Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/De
 - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
-- [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
-
-
- (this focuses on the frameworks, not the APIs or API docs; experience with the frameworks themselves comes in very handy)
+- [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end) (focuses on the frameworks, not the APIs or API docs; experience with the frameworks themselves comes in very handy)
 
 
 
