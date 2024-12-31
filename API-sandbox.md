@@ -19,7 +19,7 @@ I started the API sandbox part of this wiki in September 2024.
 - [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
 - [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end) (focuses on the frameworks, not the APIs or API docs; experience with the frameworks themselves comes in very handy)
 
-![image](https://github.com/user-attachments/assets/d7ebdb41-0b6d-4634-9430-9f46aa7e42e4)
+![image](https://github.com/user-attachments/assets/56dd9c71-833c-4cd6-858d-b4674353f8e2)
 
 <!--
 
