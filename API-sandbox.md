@@ -117,9 +117,7 @@ I started this API sandbox project wiki in September 2024. Recent deployment [ex
 
 
 
-![image](https://github.com/user-attachments/assets/30987ca4-343e-4e9c-9dce-f0ed10f474a5)
-
-
+![image](https://github.com/user-attachments/assets/740b2d25-2e96-4d81-ad4c-ada37a3cc591)
 <!-- 
 
  ![image](https://github.com/user-attachments/assets/da4c9890-b17d-4f14-803c-a3b6816ddc94)
