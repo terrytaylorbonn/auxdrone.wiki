@@ -2,7 +2,7 @@
 
 <br>
 
-I started this API sandbox project wiki in September 2024. 
+I started the API sandbox part of this wiki in September 2024. 
 
 
 <!-- Recent examples (full list at [Deployment history](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)):
