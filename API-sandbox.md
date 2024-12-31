@@ -70,16 +70,9 @@ Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/De
 
 
 - [1 Dev local](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
-  - API docs: Swagger, Sphinx, Swashbuckle.  
-  - APIs: Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs. 
 - [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) ([gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
-  - Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK.
-  - AWS deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
-  - CI/CD, CodeCatalyst
-- [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
-  - API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
-- [4 Front ends](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
-  - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
+- [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management).
+- [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end) (this focuses on the frameworks, not the APIs or API docs; experience with the frameworks themselves comes in very handy).
 
   ![image](https://github.com/user-attachments/assets/ce77a91b-53d7-4a78-aa05-1aedd9446e62)
 
