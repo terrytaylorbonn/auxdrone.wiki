@@ -1,4 +1,4 @@
-24.1228 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+24.1231 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br> 
 
@@ -9,10 +9,7 @@ Sandbox hands-on experience with a wide range of tools allows you to
 
 Goals: 
 - 1 Near-term goal: Replicating demos/tutorials and organizing conceptually
-- 2 Mid-term goal: More customized pattern demos using Copilot/ChatGPT
-- 3 Long-term goal: Creating custom demos.
-
-
+- 2 Long-term goal: Customized demos.
 
 
 <br> 
