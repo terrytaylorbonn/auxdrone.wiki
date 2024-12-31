@@ -2,8 +2,8 @@
 
 
 Development on local machine:
-- [1.1 Concepts](API-concepts). Conceptual overview of the historical development of APIs (I will gradually how API docs and tools developed during each stage).
 - [1.2 APIs](1.2-API-only). Building APIs (using Hono, Django, Netlify, Nextjs, Nestjs, Nodejs, Flask, FastAPI, etc).
+  - [API concepts](API-concepts). Conceptual overview of the historical development of APIs.
 - [1.3 API-docs](1.3-API-with-API-doc). Building API docs (using Swagger, Sphinx, Swashbuckle, various GraphQL tools, etc).
 - [1.4 Tools](1.4-Swagger). Focus on the API/API-doc tools themselves.
 - [(1.5 API todo)](1.5-API-todo) (notes).
