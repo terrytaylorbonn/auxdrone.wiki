@@ -1,11 +1,15 @@
-24.1210 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1231 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+
+
+
 
 Deployment to external machine (AWS, Vercel, etc). 
-- [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-Non-AWS-GCP), Vercel, Heroku, Netlify, etc.
-- [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS). Using UI for EC2, EBS, etc.
+- [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-Non-AWS-GCP). Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK, Vercel, Heroku, Netlify, etc.
+- [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS). AWS deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
 - [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP) Using UI (TODO). 
 - [2.4 Terraform](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-Terraform). Deploy to AWS/GCP using Terraform (preferred method).
-- [2.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-CICD)
+- [2.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-CICD). CI/CD, CodeCatalyst.
 - [(2.6 Deploy todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.6-Deploy-todo)
 
 <!-- 
