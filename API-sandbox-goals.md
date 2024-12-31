@@ -24,11 +24,10 @@ Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows
 
 ### 2 Near-term goal: Deployments
 
-![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10) ![image](https://github.com/user-attachments/assets/4a047ae8-ac0b-40f0-b3e5-a61fd751839c)
+![image](https://github.com/user-attachments/assets/4a047ae8-ac0b-40f0-b3e5-a61fd751839c) ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10) 
 
 
-
-![image](https://github.com/user-attachments/assets/f79a55fc-7f8d-4365-9902-9731c12ccfa5)
+![image](https://github.com/user-attachments/assets/3dc57440-7229-440e-8a8b-a56b6661cf47)
 
 
 
