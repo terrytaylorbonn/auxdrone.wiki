@@ -4,6 +4,7 @@ This page describes select examples (both deployed AND LOCALHOST):
 - 1 Django (frontend) / Flask (backend) (on localhost)
 - 2 Django (backend) on AWS EC2 (Terraform)
 - 3 Complete deployment (MERN/RENDER)
+- 4 Deployment MERN/RENDER/GraphQL
 
 Each diagram shows the API and the API-doc ("Swagger").
 
