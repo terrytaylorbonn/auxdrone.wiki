@@ -14,12 +14,13 @@ The following diagram sums up the general workflow:
 - 4,5 (1.2) Add API/DB + (1.3,1.4) Swagger code 
 - 6,7 (2.1) Deploy again
 
+<!-- 
 <br>
 
 ![image](https://github.com/user-attachments/assets/d1b7652b-3d92-4d93-93c1-ea53262ed3e9)
 
 ![image](https://github.com/user-attachments/assets/e6a4c99e-88b7-4529-8202-ce442b173f2c)
-
+-->
 
 <br>
 
