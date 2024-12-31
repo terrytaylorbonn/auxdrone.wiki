@@ -14,6 +14,7 @@ Deployment to external machine (AWS, Vercel, etc).
 
 <br>
 
+![image](https://github.com/user-attachments/assets/e6925799-28dc-4097-84a1-35ecab23dfa9)
 
 
 
