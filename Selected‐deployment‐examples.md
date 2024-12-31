@@ -1,5 +1,6 @@
 24.1231 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
+(copied from https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 
 This page describes a 3 examples, from minimal to complete:
 - 1 Django (frontend) / Flask (backend) (on localhost)
