@@ -17,6 +17,7 @@ This wiki has 2 main parts (my focus switched from the AI drone epics back to AP
   - [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Frameworks). Astro, Django, etc (not directly API related).
   - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other). Git/Github, AWS, etc.
 
+
 ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
 <br>
