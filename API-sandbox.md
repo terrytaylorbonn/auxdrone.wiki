@@ -16,14 +16,16 @@ I started this API sandbox project wiki in September 2024. Recent deployment [ex
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-goals)
 - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
-- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-concepts)
-  - [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts)
-  - [Rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/Rabbit-holes)
-  - ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
+- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI) (Copilot/ChatGPT)
 
 
 
 <!-- 
+- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-concepts)
+  - [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts)
+  - [Rabbit holes](https://github.com/terrytaylorbonn/auxdrone/wiki/Rabbit-holes)
+
+
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-a-sandbox)
 - [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
