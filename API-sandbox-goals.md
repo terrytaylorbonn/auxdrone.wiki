@@ -18,9 +18,9 @@ Goals:
 
 ![image](https://github.com/user-attachments/assets/3da361b3-20f1-4592-987c-77cf3c92abb2)  ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/02f43d43-9ba7-4b35-b77e-e9fcd8d7e9d9)
 
-These Wiki pages show the general idea:
-- [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
-- [Examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
+These Wiki pages show some examples:
+- [Local deploy examples 1](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
+- [Local deploy examples 2](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 
 <br> 
 
