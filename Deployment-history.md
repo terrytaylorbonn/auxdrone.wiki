@@ -121,7 +121,8 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
 ## Previous deployments
-These have been turned OFF or DELETED to minimize AWS costs. 
+These have been turned OFF or DELETED to minimize AWS costs.  For detailed history see [\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). This is (WIP) a historical record of deployments (especially AWS deployments that have been turned OFF or deleted to save costs). 
+
 
 - 5.1 EC2 nodejs (JS)
   - **(OFF) [free.ziptieai.net](https://free.ziptieai.net/)** *([#234](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) (nodejs express site on ec2 with ssl, nginx, and ziptieai.net subdomain) 24.1113*   
