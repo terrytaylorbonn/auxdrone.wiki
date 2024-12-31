@@ -44,7 +44,6 @@ These Wiki pages show some examples:
 Build my own customized demos with API management.
 
 ![image](https://github.com/user-attachments/assets/45ff630e-5c97-4a07-a2f4-ddea5e69a17d) <br>
-![image](https://github.com/user-attachments/assets/483c2891-d362-40f2-8af1-d45b9c53e699) <br>
 ![image](https://github.com/user-attachments/assets/aa06b088-b26b-46db-a520-a7ec7a45b564)
 
 <br> 
@@ -52,7 +51,6 @@ Build my own customized demos with API management.
 
 ## 4 Long-term goal: Web frameworks
 ![image](https://github.com/user-attachments/assets/c2fa45df-9b85-441b-b1c8-9941b0f180c8) <br>
-![image](https://github.com/user-attachments/assets/21e1ef1a-96c6-4a2a-87f8-d07159962d08) <br>
 ![image](https://github.com/user-attachments/assets/b7513562-2068-4173-ad09-0bd85d78f5be)
 
 
