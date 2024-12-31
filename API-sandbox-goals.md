@@ -51,11 +51,19 @@ With API management.
 
 ### 4 Long-term goal: Web frameworks
 
+![image](https://github.com/user-attachments/assets/b7513562-2068-4173-ad09-0bd85d78f5be)
+
 
 
 <br> 
 <br> 
 
+<!-- ################################################################################ --> 
+<!-- ################################################################################ --> 
+<!-- ################################################################################ --> 
+<!-- ################################################################################ --> 
+<!-- ################################################################################ --> 
+<!-- ################################################################################ --> 
 
 <!-- #### Why this is important
 In the future I will mix and match parts from different authors (Youtube bloggers, websites, and Copilot/ChatGPT**), creating my own presentation (conceptual and hands-on) of the API/API-doc ecosystem (at least the parts that I plan to focus on). 
