@@ -1,20 +1,21 @@
 24.1231 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-<!-- . 
+Development on local machine:
+- [1.1 Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts)
+- [1.2 APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.2-API-only). Django, Flask, FastAPI, Netlify, Nextjs, Nestjs, Nodejs
+- [1.3 API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3-API-with-API-doc). Swagger, Sphinx, Swashbuckle.
+- [1.4 Tools](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
+- [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
+
+
+
+
+<!-- ========================================================================. 
 ![image](https://github.com/user-attachments/assets/a6535cb8-33b4-45f6-8682-c0ccb837adfd)
 - [1.0 Django](https://github.com/terrytaylorbonn/auxdrone/wiki/1.1b-Django). Currently taking a course with Django as the final project.
 
 --> 
-
-
-Development on local machine:
-- [1.1 Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts)
-- [1.2 APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.2-API-only)
-- [1.3 API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3-API-with-API-doc)
-- [1.4 Tools](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
-- [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
-
 
 <!-- - [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. 
 - [1.2 API only](1.2-API-only). Adding an API to starter code. Starter code is usually generated using CLI or Vercel, Netlify, etc.  
