@@ -11,7 +11,7 @@
   - [Goals](API-sandbox-goals)
     - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
   - **[Deployments](Deployment-history) (public URLs)**  
-    - Examples (including localhost)
+    - Detailed Examples (including localhost)
   - ["AI"](AI) 
 
 **[1 Localhost](1-Dev-local)**  
