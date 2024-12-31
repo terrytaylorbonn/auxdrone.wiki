@@ -2,8 +2,8 @@
 
 <br> 
 
-My goal for any project is to 
-- Recommend the best tools for **any** API doc project. 
+For **any** project I do the following: 
+- Recommend the best tools.
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
 - Deliver.
