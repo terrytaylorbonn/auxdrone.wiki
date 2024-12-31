@@ -17,7 +17,7 @@ Sandbox hands-on experience with a wide range of [the best tools](Stackoverflow-
 
 <br> 
 
-### 1 Initial goal: Local demos/tutorials
+## 1 Initial goal: Local demos/tutorials
 
 ![image](https://github.com/user-attachments/assets/3af2b62d-f3c1-44ee-a5b7-e1eaa42691ba) 
 
@@ -29,7 +29,7 @@ These Wiki pages show some examples:
 
 <br> 
 
-### 2 Mid-term goal: Deployments
+## 2 Mid-term goal: Deployments
 
 ![image](https://github.com/user-attachments/assets/d89f118a-aa37-4f4b-a818-d560863adf04)
 
@@ -39,7 +39,7 @@ These Wiki pages show some examples:
 
 <br> 
 
-### 3 Long-term goal: Customized demos
+## 3 Long-term goal: Customized demos
 
 With API management.
 
@@ -49,7 +49,7 @@ With API management.
 <br> 
 
 
-### 4 Long-term goal: Web frameworks
+## 4 Long-term goal: Web frameworks
 
 ![image](https://github.com/user-attachments/assets/b7513562-2068-4173-ad09-0bd85d78f5be)
 
