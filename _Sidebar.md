@@ -9,6 +9,7 @@
 
 **[API sandbox](API-sandbox)**
   - [Goals](API-sandbox-goals)
+    - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
   - **[Deployments](Deployment-history) (public URLs)**  
   - ["AI"](AI) 
 
@@ -38,7 +39,7 @@
   - [5.2 AWS](5.2-AWS)
     - [*5.2c AWS notes*](5.2c-AWS-todo)
   - [5.3 Etc](5.3-Etc)
-    - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
+
 
 
 
