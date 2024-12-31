@@ -3,7 +3,7 @@
 
 https://survey.stackoverflow.co/2024/technology/#1-web-frameworks-and-technologies
 
-![image](https://github.com/user-attachments/assets/b537432e-a003-44c7-8f27-ce2593bde7fe)
+![image](https://github.com/user-attachments/assets/d3efe3a5-349d-4de6-afd3-13750fdfbf4f)
 
 
 https://survey.stackoverflow.co/2024/technology/#1-web-frameworks-and-technologies
