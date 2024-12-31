@@ -9,7 +9,7 @@ For **any** project I do the following:
 - Deliver.
 
 Sandbox hands-on experience with a wide range of tools is key to the above. The goals of this sandbox are:
-- 1 Initial: Replicate locallly demos/tutorials (for a wide range of tech/tools).
+- 1 Initial: Replicate locally demos/tutorials (for a wide range of tech/tools).
 - 2 Mid-term: Deploy (to a wide range of platforms).
 - 3 Long-term: Customized demos.
 
