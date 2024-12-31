@@ -1,8 +1,8 @@
 24.1228
 
-![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 
 <!-- 
+![image](https://github.com/user-attachments/assets/17960478-2ef9-4c99-84ad-0d2eaef87a1d)
 This page describes the goals and concepts (the "what" and "why") of the API sandbox. See also
 - [API/API-doc examples](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 
