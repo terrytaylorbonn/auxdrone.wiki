@@ -5,7 +5,7 @@
 For **any** project I do the following: 
 - Recommend the best tools.
 - Create proof-of-concept demos quickly.
-- Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) docx's document in detail all previous test deployments). 
+- Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm)). 
 - Deliver.
 
 Sandbox hands-on experience with a wide range of tools is key to the above. The goals of this sandbox are:
