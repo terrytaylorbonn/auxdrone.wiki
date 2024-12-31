@@ -1,4 +1,4 @@
-24.1214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.1231 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 <!-- . 
@@ -8,13 +8,20 @@
 --> 
 
 
-Development on local machine. Main steps (use ChatGPT/Copilot whenever possible):
-<!-- - [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. -->
+Development on local machine:
+- [1.1 Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/API-concepts)
+- [1.2 APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.2-API-only)
+- [1.3 API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1.3-API-with-API-doc)
+- [1.4 Tools](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger)
+- [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo)
+
+
+<!-- - [1.1 API-doc only](1.1-API-doc-only). Displaying Swagger files with tools such as Swagger or Sphinx. 
 - [1.2 API only](1.2-API-only). Adding an API to starter code. Starter code is usually generated using CLI or Vercel, Netlify, etc.  
 - [1.3 (API +) API-doc](1.3-API-with-API-doc). Adding API docs (Swagger) to the code. 
 - [1.4 Swagger](https://github.com/terrytaylorbonn/auxdrone/wiki/1.4-Swagger). (TODO) Detailed examples of OpenAPI/Swagger coding.
 - [(1.5 API todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/1.5-API-todo) (my notes)
-
+-->
 
 
 
