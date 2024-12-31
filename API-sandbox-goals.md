@@ -16,7 +16,7 @@ Goals:
 
 ### 1 Initial goal: Replicate locally demos/tutorials (for a wide range of tech/tools).
 
-![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/02f43d43-9ba7-4b35-b77e-e9fcd8d7e9d9)
+![image](https://github.com/user-attachments/assets/3da361b3-20f1-4592-987c-77cf3c92abb2)  ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710)  ![image](https://github.com/user-attachments/assets/02f43d43-9ba7-4b35-b77e-e9fcd8d7e9d9)
 
 
 
