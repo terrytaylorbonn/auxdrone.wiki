@@ -15,7 +15,7 @@
 
 **[1 Localhost](1-Dev-local)**  
   - [1.2 APIs](1.2-API-only) 
-    - [Concepts](API-concepts)
+    - [API concepts](API-concepts)
   - [1.3 API-docs](1.3-API-with-API-doc) 
   - [1.4 Tools](1.4-Swagger)
   - [*(1.5 API todo)*](1.5-API-todo)
