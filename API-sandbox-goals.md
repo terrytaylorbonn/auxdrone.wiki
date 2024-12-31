@@ -9,7 +9,7 @@ Sandbox hands-on experience with a wide range of tools allows you to
 
 Goals: 
 - 1 Initial goal: Replicate locallly demos/tutorials (for a wide range of tech/tools).
-- 2 Near-term goal: Deploy (to a wide range of platforms).
+- 2 Mid-term goal: Deploy (to a wide range of platforms).
 - 3 Long-term goal: Customized demos.
 
 <br> 
@@ -22,7 +22,7 @@ Wiki page [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows
 
 <br> 
 
-### 2 Near-term goal: Deployments
+### 2 Mid-term goal: Deployments
 
 ![image](https://github.com/user-attachments/assets/4a047ae8-ac0b-40f0-b3e5-a61fd751839c) ![image](https://github.com/user-attachments/assets/7f5b47d9-aff8-493b-ad0e-ea0d7c05dc10) 
 
