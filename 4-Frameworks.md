@@ -1,4 +1,4 @@
-24.1231 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0101 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
   - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
 
@@ -9,8 +9,13 @@
 
 25.0101
 
-### React native
+### Vue 
 
+
+
+### React / native
+
+- *(WIP 25.0101) (24.03!!/GIT-NB/185mins) React Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=LDB4uaJ87e0 <br> ![image](https://github.com/user-attachments/assets/ca440063-c8e0-47ab-9029-c6eaf312fca9)
 - ** (24.11!!/GIT-BRANCHES/265mins) React Native Full Course for Beginners | Complete All-in-One Tutorial | 4 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=WDunoPNBxKA&list=PL0Zuz27SZ-6OH3xackTS2KLcnmxx5wW7c&index=9 <br>  ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 - (21.12/GIT-NB/44mins) React JS Form Validation | Axios User Registration Form Submit | Beginners to Intermediate [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=brcHK3P6ChQ&list=PL0Zuz27SZ-6PRCpm9clX0WiBEMB70FWwd <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
