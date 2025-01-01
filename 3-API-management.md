@@ -1,4 +1,4 @@
-24.1231 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0101 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
 
@@ -6,7 +6,16 @@ API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ...
 
 
 
-## TODO
+## TODO 25.0101
+I have only limited experience (with ApiGee several years ago) with these tools. So for now just collecting ideas.
+
+- (24.01/GIT/150mins) become an kong api gateway expert | kong api gateway full crash course [medium guy](https://www.youtube.com/@mediumguy6) https://www.youtube.com/watch?v=tagH5k7nBQ0&t=116s <br> ![image](https://github.com/user-attachments/assets/6821a92d-a51a-4902-8e7c-c85761be1765) ![image](https://github.com/user-attachments/assets/007c8150-36e2-41ef-9929-f55f4c29ab85)
+
+
+
+
+
+
 
 
 
