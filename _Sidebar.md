@@ -30,7 +30,7 @@
   - [2.5 CI/CD](2.5-CICD)
   - [*(2.6 Deploy todo)*](2.6-Deploy-todo)
 
-**[3 API management](3-API-management)** (TODO)
+**[3 API management](3-API-management)** 25.0101
 
 
 **[4 Web frameworks](4-Frameworks)** 25.0101
