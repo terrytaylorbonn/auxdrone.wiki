@@ -8,7 +8,7 @@ This wiki focuses on APIs and AI drones.
 
 <br>
 
-- **[API sandbox](API-sandbox)**. I started the API sandbox [(switching from AI drones)](Why-the-switch-from-drones-to-APIs) in Sep 2024 focusing on tech demos for:
+- **[API sandbox](API-sandbox)**. I started the API sandbox [(switching from AI drones)](Why-the-switch-from-drones-to-APIs) in Sep 2024, focusing on tech demos for:
   - 1 Localhost-based APIs (REST, GraphQL) + API-docs.  
   - 2 Deployment (on AWS, GCP, Vercel, Netlify, etc). 
   - 3 API management (Apigee, Kong, etc).
