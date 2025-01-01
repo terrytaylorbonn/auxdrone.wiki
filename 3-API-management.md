@@ -35,7 +35,8 @@ Build your first Hello Mule application | Getting Started with MuleSoft [MuleSof
 
 ### GRAVITEE.IO
 
-- (22.08/5mins) Get started with Gravitee in 5 minutes [Nicholas Tolstoshev](https://www.youtube.com/@ntolstoshev) https://www.youtube.com/watch?v=tTBDEutGp6o <br> ![image](https://github.com/user-attachments/assets/b43b7d93-a54b-49fb-8981-00a4e17050be)
+- (22.08/5mins) Get started with Gravitee in 5 minutes [Nicholas Tolstoshev](https://www.youtube.com/@ntolstoshev) https://www.youtube.com/watch?v=tTBDEutGp6o <br> ![image](https://github.com/user-attachments/assets/b43b7d93-a54b-49fb-8981-00a4e17050be) ![image](https://github.com/user-attachments/assets/e4a0afac-7e6c-408b-819d-8f3fceada825)
+
 
 
 
