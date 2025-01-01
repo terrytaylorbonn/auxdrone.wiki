@@ -16,8 +16,17 @@ I have only limited experience (with ApiGee several years ago) with these tools.
 - (23.06/14mins) Kubernetes Gateway API tutorial: 5 examples of what you can do with it [CodiLime](https://www.youtube.com/@CodiLime_) https://www.youtube.com/watch?v=6m6-VrQPXyY <br> ![image](https://github.com/user-attachments/assets/615f4d26-f518-4c31-bb99-5b4c76244ff0)
 ![image](https://github.com/user-attachments/assets/7c061c4a-96c7-4cf9-bf9e-eda57aa85b95)
 
+### APIGEE 
+
+- (23.02/8mins) Building your first API proxy with Apigee [Google Cloud](https://www.youtube.com/@googlecloud)  https://www.youtube.com/watch?v=79eUi6toj2c <br>  ![image](https://github.com/user-attachments/assets/e0175710-37bb-4121-8082-8468c74abfb5)
 
 
+- (21.08/8vids) Intro to Apigee API management [Google Cloud Tech](https://www.youtube.com/@googlecloudtech) https://www.youtube.com/watch?v=vGe38icp0n4&list=PLIivdWyY5sqIYex7RAyE7fCKeKZBTLAJl <br>  ![image](https://github.com/user-attachments/assets/5b606136-e956-4177-b73c-87ae01231091)
+
+
+### MULESOFT
+
+Build your first Hello Mule application | Getting Started with MuleSoft [MuleSoft Videos](https://www.youtube.com/@mulesoftvids) https://www.youtube.com/watch?v=KkmLvZ20rf8 <br> ![image](https://github.com/user-attachments/assets/f8d3c9ba-7bdf-46e5-baba-81293af5da54) ![image](https://github.com/user-attachments/assets/11a26162-ad18-4e6b-9b74-61f870827b9f)
 
 
 
