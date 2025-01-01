@@ -68,7 +68,14 @@ About the last 2 bullets above:
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
-After returning to the US, I decided that it was time to go back to APIs.  A few of the reasons:
+After returning to the US, I decided that it was time to go back to APIs (better job prospects and (surprisingly) more interesting). My focus now is on
+- API docs
+- API dev
+- Full stack dev (MERN, etc)
+
+<!-- 
+
+A few of the reasons:
 - **Complexity of the Orin AI computer**. The Nano did not have enough power, but the Orin (the next step up) had a reputation for being extremely difficult to work with (even more than the Nano).
 - **Job search with Western companies.** Several interviews but no prospective job. The feedback about my qualifications renewed my interest in programming.
 - **Job search with Ukrainian-based NGOs.** The reality of Ukraine started to sink in after some personal experiences and after following independent Ukrainian language bloggers and investigative reporters for over a year:
@@ -77,12 +84,7 @@ After returning to the US, I decided that it was time to go back to APIs.  A few
   - Ukraine as a sovereign state could possibly cease to exist (Russia may continue to advance possibly to Kyiv and beyond).
   - Drones will come from the West (the Ukrainian government has better things to do than fund Ukrainian development of drones).
 
-So it was back to the API dev/docs. My focus now is on
-- API docs
-- API dev
-- Full stack dev (MERN, etc)
 
-<!-- 
 - **Autonomous seeker drone challenges**. I'd prefer to have some kind of drone job before dedicating the time and effort to build an autonomous seeker drone. 
 
 
