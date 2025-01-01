@@ -20,7 +20,7 @@
     - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
   - [1.3 API-docs](1.3-API-with-API-doc) 
   - [1.4 Tools](1.4-Swagger)
-  - [*(1.5 API todo)*](1.5-API-todo)
+  - [*(1.5 Notes)*](1.5-API-todo)
 
 **[2 Deploy](2-Deploy)**
   - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
@@ -28,7 +28,7 @@
   - [2.3 GCP/Azure](2.3-GCP)
   - [2.4 Terraform](2.4-Terraform)
   - [2.5 CI/CD](2.5-CICD)
-  - [*(2.6 Deploy todo)*](2.6-Deploy-todo)
+  - [*(2.6 Notes)*](2.6-Deploy-todo)
 
 **[3 API management](3-API-management)** 25.0101
 
@@ -39,7 +39,7 @@
   - [5.1 Git](5.1-Git)
   - [5.2 AWS](5.2-AWS)
     - [*5.2c AWS notes*](5.2c-AWS-todo)
-  - [*(5.3 todo)*](5.3-Etc)
+  - [*(5.3 Notes)*](5.3-Etc)
 
 
 
