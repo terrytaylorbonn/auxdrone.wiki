@@ -9,6 +9,14 @@ API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ...
 ## TODO 25.0101
 I have only limited experience (with ApiGee several years ago) with these tools. So for now just collecting ideas.
 
+### GRAVITEE.IO
+
+- **(22.08/5mins) Get started with Gravitee in 5 minutes [Nicholas Tolstoshev](https://www.youtube.com/@ntolstoshev) https://www.youtube.com/watch?v=tTBDEutGp6o <br> ![image](https://github.com/user-attachments/assets/b43b7d93-a54b-49fb-8981-00a4e17050be) ![image](https://github.com/user-attachments/assets/e4a0afac-7e6c-408b-819d-8f3fceada825) ![image](https://github.com/user-attachments/assets/f0810189-0c71-4f6d-bb24-a428c6432f89)
+- (24.03!/41mins) Gravitee 4.0 Complete Platform Demonstration [Gravitee](https://www.youtube.com/@Graviteesource) https://www.youtube.com/watch?v=XCOuaFmAXl4 <br>  ![image](https://github.com/user-attachments/assets/7a38c2e2-b078-4414-9f82-69280814a498)
+- (3ya/5mins) Gravitee API Platform Overview [Gravitee](https://www.youtube.com/@Graviteesource) https://www.youtube.com/watch?v=mAiQfxRjgDE <br> ![image](https://github.com/user-attachments/assets/7a38c2e2-b078-4414-9f82-69280814a498) ![image](https://github.com/user-attachments/assets/b4f9ec60-8421-47ad-93ed-fb04e4a4cbc7)
+
+
+
 ### KONG
 - (24.01/GIT/150mins) become an kong api gateway expert | kong api gateway full crash course [medium guy](https://www.youtube.com/@mediumguy6) https://www.youtube.com/watch?v=tagH5k7nBQ0&t=116s <br> ![image](https://github.com/user-attachments/assets/6821a92d-a51a-4902-8e7c-c85761be1765) ![image](https://github.com/user-attachments/assets/007c8150-36e2-41ef-9929-f55f4c29ab85) ![image](https://github.com/user-attachments/assets/63a55ff8-ef4d-4d8a-9bc4-a7a593985a61)
 
@@ -32,10 +40,6 @@ Build your first Hello Mule application | Getting Started with MuleSoft [MuleSof
 
 - (22.04) Create_Simple_API-IBM API Connect [Prashant Trainings](https://www.youtube.com/@prashantrainings) https://www.youtube.com/watch?v=aVrjH-AcGFo&list=PLVgz8KQhBpx5mQ8Qz_w9pprRt07-6Lqbt <br> ![image](https://github.com/user-attachments/assets/d29868e4-599a-4f47-b1c9-88c44e9101dc) ![image](https://github.com/user-attachments/assets/85681225-0d17-4244-830b-5e8200706734)
 - https://www.ibm.com/products/api-connect https://www.ibm.com/account/reg/us-en/signup?formid=urx-51621 ![image](https://github.com/user-attachments/assets/11e5adac-125d-46de-951f-b564cba88f08) ![image](https://github.com/user-attachments/assets/5e74063c-4096-469c-abd8-25d69807d3ac)
-
-### GRAVITEE.IO
-
-- (22.08/5mins) Get started with Gravitee in 5 minutes [Nicholas Tolstoshev](https://www.youtube.com/@ntolstoshev) https://www.youtube.com/watch?v=tTBDEutGp6o <br> ![image](https://github.com/user-attachments/assets/b43b7d93-a54b-49fb-8981-00a4e17050be) ![image](https://github.com/user-attachments/assets/e4a0afac-7e6c-408b-819d-8f3fceada825)
 
 
 
