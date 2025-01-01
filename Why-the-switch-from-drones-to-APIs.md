@@ -35,7 +35,7 @@ I also started to explore the quadcopter ecosystem (simulation, construction, fl
 In the summer of 2024, just before a trip to Kyiv, I got basic object recog with jetson nano and flight control with pymavlink [tested](https://github.com/terrytaylorbonn/auxdrone/wiki/8a.3-Field-build-test) in my local park in the USA. In this [video](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo) the drone is parked a few meters above ground and
 - I walk in front of camera
 - The Jetson Nano (AI computer) recognizes me as human
-- The Nano uses Pymavlink to command the copter to land
+- The Nano uses Pymavlink to command the copter to land<br>
 
     [![image](https://github.com/user-attachments/assets/c1a193a6-b115-4462-9255-857c2569e3cd)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/edit)
 
