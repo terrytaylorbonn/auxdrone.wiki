@@ -1,4 +1,4 @@
-24.1231 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+25.0101 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br> 
 
@@ -8,7 +8,7 @@ I do the following on **any** project :
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
 - Deliver the required deliverables on time.
 
-Sandbox hands-on experience with a wide range of [the best tools](Stackoverflow-survey-2024) is key to the above. The goals of this sandbox are:
+Sandbox hands-on experience with a wide range of [the most popular tools](Stackoverflow-survey-2024) is key to the above. The goals of this sandbox are:
 - 1 Initial: Local demos/tutorials (for a wide range of tech/tools).
 - 2 Mid-term: Deploy (to a wide range of platforms).
 - Long-term: 
