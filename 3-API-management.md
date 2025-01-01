@@ -4,16 +4,16 @@ API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ...
 
 ![image](https://github.com/user-attachments/assets/b9da8581-fcfa-4c01-86c7-fefddbf35552)
 
-
+<br><br> 
 
 # TODO 25.0101
 I have only limited experience (with ApiGee several years ago) with these tools. So for now just collecting ideas.
 
+<br>
+
 ## GRAVITEE.IO
 
 - **https://www.gravitee.io/try-gravitee <br> ![image](https://github.com/user-attachments/assets/686ddd30-ced6-4dc0-ab03-a84c95bde12d)
-
-
 - **(22.08/5mins) Get started with Gravitee in 5 minutes [Nicholas Tolstoshev](https://www.youtube.com/@ntolstoshev) https://www.youtube.com/watch?v=tTBDEutGp6o <br> ![image](https://github.com/user-attachments/assets/b43b7d93-a54b-49fb-8981-00a4e17050be) ![image](https://github.com/user-attachments/assets/e4a0afac-7e6c-408b-819d-8f3fceada825) ![image](https://github.com/user-attachments/assets/f0810189-0c71-4f6d-bb24-a428c6432f89)
 - (24.03!/41mins) Gravitee 4.0 Complete Platform Demonstration [Gravitee](https://www.youtube.com/@Graviteesource) https://www.youtube.com/watch?v=XCOuaFmAXl4 <br>  ![image](https://github.com/user-attachments/assets/7a38c2e2-b078-4414-9f82-69280814a498)
 - (3ya/5mins) Gravitee API Platform Overview [Gravitee](https://www.youtube.com/@Graviteesource) https://www.youtube.com/watch?v=mAiQfxRjgDE <br> ![image](https://github.com/user-attachments/assets/7a38c2e2-b078-4414-9f82-69280814a498) ![image](https://github.com/user-attachments/assets/b4f9ec60-8421-47ad-93ed-fb04e4a4cbc7)
@@ -23,28 +23,35 @@ I have only limited experience (with ApiGee several years ago) with these tools.
   - https://www.gravitee.io/downloads
 
 
-
+<br>
 
 ## KONG
 - (24.01/GIT/150mins) become an kong api gateway expert | kong api gateway full crash course [medium guy](https://www.youtube.com/@mediumguy6) https://www.youtube.com/watch?v=tagH5k7nBQ0&t=116s <br> ![image](https://github.com/user-attachments/assets/6821a92d-a51a-4902-8e7c-c85761be1765) ![image](https://github.com/user-attachments/assets/007c8150-36e2-41ef-9929-f55f4c29ab85) ![image](https://github.com/user-attachments/assets/63a55ff8-ef4d-4d8a-9bc4-a7a593985a61)
+
+<br>
 
 ## KUBERNETES GATEWAY
 - (23.06/14mins) Kubernetes Gateway API tutorial: 5 examples of what you can do with it [CodiLime](https://www.youtube.com/@CodiLime_) https://www.youtube.com/watch?v=6m6-VrQPXyY <br> ![image](https://github.com/user-attachments/assets/615f4d26-f518-4c31-bb99-5b4c76244ff0)
 ![image](https://github.com/user-attachments/assets/7c061c4a-96c7-4cf9-bf9e-eda57aa85b95)
 
+<br>
+
 ## APIGEE 
 
 - (23.02/8mins) Building your first API proxy with Apigee [Google Cloud](https://www.youtube.com/@googlecloud)  https://www.youtube.com/watch?v=79eUi6toj2c <br>  ![image](https://github.com/user-attachments/assets/e0175710-37bb-4121-8082-8468c74abfb5)
-
-
 - (21.08/8vids) Intro to Apigee API management [Google Cloud Tech](https://www.youtube.com/@googlecloudtech) https://www.youtube.com/watch?v=vGe38icp0n4&list=PLIivdWyY5sqIYex7RAyE7fCKeKZBTLAJl <br>  ![image](https://github.com/user-attachments/assets/5b606136-e956-4177-b73c-87ae01231091)
 
+<br>
 
 ## MULESOFT
+
+<br>
 
 Build your first Hello Mule application | Getting Started with MuleSoft [MuleSoft Videos](https://www.youtube.com/@mulesoftvids) https://www.youtube.com/watch?v=KkmLvZ20rf8 <br> ![image](https://github.com/user-attachments/assets/f8d3c9ba-7bdf-46e5-baba-81293af5da54) ![image](https://github.com/user-attachments/assets/11a26162-ad18-4e6b-9b74-61f870827b9f)
 
 ## IBM
+
+<br>
 
 - (22.04) Create_Simple_API-IBM API Connect [Prashant Trainings](https://www.youtube.com/@prashantrainings) https://www.youtube.com/watch?v=aVrjH-AcGFo&list=PLVgz8KQhBpx5mQ8Qz_w9pprRt07-6Lqbt <br> ![image](https://github.com/user-attachments/assets/d29868e4-599a-4f47-b1c9-88c44e9101dc) ![image](https://github.com/user-attachments/assets/85681225-0d17-4244-830b-5e8200706734)
 - https://www.ibm.com/products/api-connect https://www.ibm.com/account/reg/us-en/signup?formid=urx-51621 ![image](https://github.com/user-attachments/assets/11e5adac-125d-46de-951f-b564cba88f08) ![image](https://github.com/user-attachments/assets/5e74063c-4096-469c-abd8-25d69807d3ac)
