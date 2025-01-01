@@ -1,6 +1,7 @@
 25.0101 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-  - Vue, React, Svelte, ... (or just a browser, Postman, or Swagger UI)
+This part focuses on the framework (not the APIs/API-docs). Understanding these frameworks to some degree is big plus when working with APIs.
+
 
 ![image](https://github.com/user-attachments/assets/122f3cd1-5987-415b-9ba1-eb0c279d22a4)
 
@@ -8,6 +9,8 @@
 ---------------
 
 25.0101
+- Add VS C#?
+
 
 <br> 
 
