@@ -23,7 +23,7 @@ Sandbox hands-on experience with a wide range of [the best tools](Stackoverflow-
 
 ![image](https://github.com/user-attachments/assets/3da361b3-20f1-4592-987c-77cf3c92abb2) ![image](https://github.com/user-attachments/assets/941235b5-8944-421d-ba2b-51c251118710) 
 
-These Wiki pages show some examples:
+Examples:
 - [Local deploy examples 1](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
 - [Local deploy examples 2](https://github.com/terrytaylorbonn/auxdrone/wiki/API-and-API%E2%80%90doc-examples)
 
