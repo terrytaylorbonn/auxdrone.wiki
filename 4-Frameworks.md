@@ -9,30 +9,38 @@
 
 25.0101
 
-### Tailwind
+<br> 
+
+## Tailwind
 
 - **(22.10/GIT-BRANCHES/180mins) Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=lCxcTsOHrjo&t=51s <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
+<br> 
 
 
-### Vue 
+
+## Vue 
 
 - *(24.07!!/GIT-NB/175mins/NETLIFY!!) Vue.js Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=VeNfHj6MhgA <br>  ![image](https://github.com/user-attachments/assets/6f2e9554-477d-4220-b586-23d54da81135)
 
 
 
+<br> 
 
 
 
 
-### React / native
+
+## React / native
 
 - *(WIP 25.0101) (24.03!!/GIT-NB/185mins) React Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=LDB4uaJ87e0 <br> ![image](https://github.com/user-attachments/assets/ca440063-c8e0-47ab-9029-c6eaf312fca9)
 - ** (24.11!!/GIT-BRANCHES/265mins) React Native Full Course for Beginners | Complete All-in-One Tutorial | 4 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=WDunoPNBxKA&list=PL0Zuz27SZ-6OH3xackTS2KLcnmxx5wW7c&index=9 <br>  ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 - (21.12/GIT-NB/44mins) React JS Form Validation | Axios User Registration Form Submit | Beginners to Intermediate [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=brcHK3P6ChQ&list=PL0Zuz27SZ-6PRCpm9clX0WiBEMB70FWwd <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
+<br> 
 
-### Bootstrap
+
+## Bootstrap
 
 - (21.06/20vids/GIT-BRANCHES) Bootstrap 5 Tutorial [by Net Ninja](https://www.youtube.com/@NetNinja) https://www.youtube.com/playlist?list=PL4cUxeGkcC9joIM91nLzd_qaH_AimmdAR <br> ![image](https://github.com/user-attachments/assets/f061cfc2-09a2-4e8e-bbb5-4f79860cd3b0)
 - (21.12/165mins/GIT-NB) Bootstrap CSS Framework - Full Course for Beginners [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=-qfEOE4vtxE <br> ![image](https://github.com/user-attachments/assets/16d69dea-0034-4ade-af8b-d2b75c577abf)
