@@ -9,6 +9,12 @@
 
 25.0101
 
+### Tailwind
+
+- **(22.10/GIT-BRANCHES/180mins) Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=lCxcTsOHrjo&t=51s <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
+
+
+
 ### Vue 
 
 - *(24.07!!/GIT-NB/175mins/NETLIFY!!) Vue.js Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=VeNfHj6MhgA <br>  ![image](https://github.com/user-attachments/assets/6f2e9554-477d-4220-b586-23d54da81135)
@@ -39,10 +45,6 @@ Dying :)
 ![image](https://github.com/user-attachments/assets/80d829dd-35f8-4f0b-9a8a-ad18844ed645)
 
 
-
-### Tailwind
-
-- **(22.10/GIT-BRANCHES/180mins) Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=lCxcTsOHrjo&t=51s <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
 
 
