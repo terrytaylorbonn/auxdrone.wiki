@@ -30,7 +30,7 @@ Build your first Hello Mule application | Getting Started with MuleSoft [MuleSof
 
 ### IBM
 
-- (22.04) Create_Simple_API-IBM API Connect [Prashant Trainings](https://www.youtube.com/@prashantrainings) https://www.youtube.com/watch?v=aVrjH-AcGFo&list=PLVgz8KQhBpx5mQ8Qz_w9pprRt07-6Lqbt <br> ![image](https://github.com/user-attachments/assets/d29868e4-599a-4f47-b1c9-88c44e9101dc) ![image](https://github.com/user-attachments/assets/923d1a6d-4a9e-4d4c-9ac8-4926f0e6d25e)
+- (22.04) Create_Simple_API-IBM API Connect [Prashant Trainings](https://www.youtube.com/@prashantrainings) https://www.youtube.com/watch?v=aVrjH-AcGFo&list=PLVgz8KQhBpx5mQ8Qz_w9pprRt07-6Lqbt <br> ![image](https://github.com/user-attachments/assets/d29868e4-599a-4f47-b1c9-88c44e9101dc) ![image](https://github.com/user-attachments/assets/85681225-0d17-4244-830b-5e8200706734)
 
 
 
