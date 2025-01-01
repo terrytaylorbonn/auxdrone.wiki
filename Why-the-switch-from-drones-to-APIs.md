@@ -24,7 +24,7 @@ After returning the US, I started to work on AI on 3 main platforms:
 
 I also started to explore the quadcopter ecosystem (simulation, construction, flying, firmware, etc). My goal was to quickly build a carrier for the Nano or PI4/5. I spent a few months learning how to build and fly [Pixhawk](5.1-Flight-1-indoor-test) and [FPV](Part-3-SBeeF405-BF) drones (the following show my initial flight tests in my kitchen).  
 
-[![image](https://github.com/user-attachments/assets/c5146a09-118c-49e0-91e4-a14604878903)  ![image](https://github.com/user-attachments/assets/2911b942-42fa-4729-a7d2-bbab2745d3f6)
+![image](https://github.com/user-attachments/assets/c5146a09-118c-49e0-91e4-a14604878903)  ![image](https://github.com/user-attachments/assets/2911b942-42fa-4729-a7d2-bbab2745d3f6)
 
 
 
@@ -37,7 +37,7 @@ In the summer of 2024, just before a trip to Kyiv, I got basic object recog with
 - The Jetson Nano (AI computer) recognizes me as human
 - The Nano uses Pymavlink to command the copter to land
 
-![image](https://github.com/user-attachments/assets/c1a193a6-b115-4462-9255-857c2569e3cd)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/edit)
+[![image](https://github.com/user-attachments/assets/c1a193a6-b115-4462-9255-857c2569e3cd)](https://drive.google.com/file/d/1-6VjV4IWqmLufwK3L3T3u-JGvlRBZUGo/edit)
 
 A simple demo, but it took quite a while to get it all running with a startup that used no computer connection. Expanding on this would have been relatively easy.
 
