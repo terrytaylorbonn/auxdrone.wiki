@@ -2,7 +2,7 @@
 
 
 This page lists the public URLs for demo deployments (WIP). For more details see
-[2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy). **NOTE: Some links require 1+ mins to spin up on the first request (free plane limitations).**
+[2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy). **NOTE: Some links require 1+ mins to spin up on the first request (free plan limitations).**
 
 <br><br> 
 
