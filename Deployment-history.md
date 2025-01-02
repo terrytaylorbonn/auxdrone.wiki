@@ -4,20 +4,13 @@
 This page lists the public URLs for demo deployments (WIP). For more details see
 [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy).
 
-
-
-
-
-
 <br><br> 
 
 # Current deployments
 
-
-
 ## Render 
 I have the Render free plan; links require 1+ mins to spin up on the first request.
-### [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 25.0102 Tailwind CSS https://two67-tailwind.onrender.com<br>
+### [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 25.0102 Tailwind CSS https://two67-tailwind.onrender.com <br>
   ![image](https://github.com/user-attachments/assets/451f32b8-065d-4524-b83d-ab28771a586c) ![image](https://github.com/user-attachments/assets/8b63545a-d8f4-4a34-9c74-b4fb0bb9b9b3)
 ### [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.12.31 MERN (Mongo, Express, React, Node) + GraphQL
   - Runs locally, still need to deploy to Render.<br>
