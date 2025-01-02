@@ -8,7 +8,7 @@ I do the following on **any** project :
 - 3 Quickly deep dive into the tools selected to be used. 
 - 4 Deliver the required deliverables on time.
 
-Sandbox hands-on experience with a wide range of [the most popular tools](Stackoverflow-survey-2024) is key to the above. The goals of this sandbox are:
+Sandbox hands-on experience with a wide range of tools is key to the above. The goals of this sandbox are:
 - 1 Initial: Local demos/tutorials (for a wide range of tech/tools).
 - 2 Mid-term: Deploy (to a wide range of platforms).
 - Long-term: 
