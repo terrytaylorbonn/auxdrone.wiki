@@ -18,12 +18,12 @@ This page lists the public URLs for demo deployments (WIP). For more details see
 I have the Render free plan; links require 1+ mins to spin up on the first request.
 ### [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 25.0102 Tailwind CSS https://two67-tailwind.onrender.com<br>
   ![image](https://github.com/user-attachments/assets/451f32b8-065d-4524-b83d-ab28771a586c) ![image](https://github.com/user-attachments/assets/8b63545a-d8f4-4a34-9c74-b4fb0bb9b9b3)
-- (TO-DEPLOY) [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.12.31 MERN (Mongo, Express, React, Node) stack app with GraphQL (runs locally, still need to deploy to Render).<br>
+### (TO-DEPLOY) [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.12.31 MERN (Mongo, Express, React, Node) stack app with GraphQL (runs locally, still need to deploy to Render).<br>
   ![image](https://github.com/user-attachments/assets/c6269a1d-38be-4f58-b6fa-01cc2ac7512b) ![image](https://github.com/user-attachments/assets/70e38801-5a66-4dfe-b69f-f750dcf45f56)
-- (ON) [MERN (Mongo, Express, React, Node) stack app](https://technotes-msxi.onrender.com/). Based on an 8 hour video tutorial (required a week to get running). For setup details see docx [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
+### (ON) [MERN (Mongo, Express, React, Node) stack app](https://technotes-msxi.onrender.com/). Based on an 8 hour video tutorial (required a week to get running). For setup details see docx [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
 ![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) 
 ![image](https://github.com/user-attachments/assets/d4d24f49-a153-4d03-b4cb-4850ad51b004)
-- (ON) [Flask deployment 24.1209](https://render-flask-deployment-qg5s.onrender.com/). See docx [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+### (ON) [Flask deployment 24.1209](https://render-flask-deployment-qg5s.onrender.com/). See docx [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ## Angular
 - #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/. [more details](Workflows). I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful. 
