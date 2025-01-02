@@ -13,7 +13,7 @@ This wiki focuses on APIs and AI drones.
   - 2 [Deployed](Deployment-history) APIs/API-docs  
   - 3 API management 
   - 4 Web frameworks 
-  - 5 Other 
+
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
