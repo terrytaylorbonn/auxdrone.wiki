@@ -1,8 +1,9 @@
 25.0102 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-This page lists the public URLs for demo deployments (WIP). For more details see
-[2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy). **NOTE: Some links require 1+ mins to spin up on the first request (free plan limitations).**
+This page lists the public URLs for tech demo deployments (WIP). **NOTE: Some links require 1+ mins to spin up on the first request (free plan limitations).** I created this page because
+- I wanted to explore a lot of new tools/tech. 
+- Projects I have worked on the past 10 years have not been public facing. These examples are meant as (for now draft) examples of my work.
 
 The numbers (such as #267) are the number of the docx on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that contains my installation/configuration notes (these are not customer-facing docs, but could be with a lot of editting). 
 
