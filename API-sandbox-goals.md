@@ -8,12 +8,11 @@ I do the following on **any** project :
 - 3 Quickly deep dive into the tools selected to be used. 
 - 4 Deliver the required deliverables on time.
 
-Sandbox hands-on experience with a wide range of tools is key to the above. The goals of this sandbox are:
-- 1 Initial: Local demos/tutorials (for a wide range of tech/tools).
-- 2 Mid-term: Deploy (to a wide range of platforms).
-- Long-term: 
-  - 3 Customized demos with API management.
-  - 4 Web frameworks.
+Sandbox hands-on experience with a wide range of tools is key to the above. The major phases of this sandbox are:
+- 1 Local demos/tutorials (for a wide range of tech/tools).
+- 2 Deploy (to a wide range of platforms).
+- 4 Polished presentation using the full style/formatting capabilities of web frameworks.
+- 3 Reliable and secure delivery with with API management.
 
 <br> 
 
