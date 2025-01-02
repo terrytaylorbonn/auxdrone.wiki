@@ -3,10 +3,10 @@
 <br> 
 
 I do the following on **any** project : 
-- Recommend the best ([most popular](Stackoverflow-survey-2024)) tools.
-- Create proof-of-concept demos quickly.
-- Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
-- Deliver the required deliverables on time.
+- 1 Recommend the best ([most popular](Stackoverflow-survey-2024)) tools.
+- 2 Create proof-of-concept demos quickly.
+- 3 Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+- 4 Deliver the required deliverables on time.
 
 Sandbox hands-on experience with a wide range of [the most popular tools](Stackoverflow-survey-2024) is key to the above. The goals of this sandbox are:
 - 1 Initial: Local demos/tutorials (for a wide range of tech/tools).
