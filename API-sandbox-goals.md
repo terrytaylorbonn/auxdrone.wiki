@@ -1,9 +1,9 @@
-25.0101 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+25.0102 ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br> 
 
 I do the following on **any** project : 
-- Recommend the best tools.
+- Recommend the best ([most popular](Stackoverflow-survey-2024)) tools.
 - Create proof-of-concept demos quickly.
 - Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
 - Deliver the required deliverables on time.
