@@ -5,7 +5,7 @@
 I do the following on **any** project : 
 - 1 Recommend the best ([most popular](Stackoverflow-survey-2024)) tools.
 - 2 Create proof-of-concept demos quickly (and [document](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) the steps).
-- 3 Quickly deep dive into any required tool ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+- 3 Quickly deep dive into the tools selected to be used. 
 - 4 Deliver the required deliverables on time.
 
 Sandbox hands-on experience with a wide range of [the most popular tools](Stackoverflow-survey-2024) is key to the above. The goals of this sandbox are:
