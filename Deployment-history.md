@@ -16,15 +16,15 @@ This page lists the public URLs for demo deployments (WIP). For more details see
 #### [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.12.31 MERN (Mongo, Express, React, Node) + GraphQL
   - Runs locally, still need to deploy to Render.<br>
   ![image](https://github.com/user-attachments/assets/c6269a1d-38be-4f58-b6fa-01cc2ac7512b) ![image](https://github.com/user-attachments/assets/70e38801-5a66-4dfe-b69f-f750dcf45f56)
-### [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) MERN (Mongo, Express, React, Node)  https://technotes-msxi.onrender.com. 
+#### [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) MERN (Mongo, Express, React, Node)  https://technotes-msxi.onrender.com. 
   - Based on an 8 hour video tutorial (required a week to get running).<br>
   ![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) ![image](https://github.com/user-attachments/assets/d4d24f49-a153-4d03-b4cb-4850ad51b004)
-### [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Flask 24.1209 https://render-flask-deployment-qg5s.onrender.com.
+#### [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Flask 24.1209 https://render-flask-deployment-qg5s.onrender.com.
 
 <br>
 
 ## Angular
-### [#252](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Angular boilerplace VERCEL 24.1214 https://angular-boilerplate-omega-two.vercel.app/. 
+#### [#252](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Angular boilerplace VERCEL 24.1214 https://angular-boilerplate-omega-two.vercel.app/. 
   - I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful. 
 
 <br>
