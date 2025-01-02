@@ -48,12 +48,15 @@ This part focuses on the framework (not the APIs/API-docs). Understanding these 
 - (21.06/20vids/GIT-BRANCHES) Bootstrap 5 Tutorial [by Net Ninja](https://www.youtube.com/@NetNinja) https://www.youtube.com/playlist?list=PL4cUxeGkcC9joIM91nLzd_qaH_AimmdAR <br> ![image](https://github.com/user-attachments/assets/f061cfc2-09a2-4e8e-bbb5-4f79860cd3b0)
 - (21.12/165mins/GIT-NB) Bootstrap CSS Framework - Full Course for Beginners [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=-qfEOE4vtxE <br> ![image](https://github.com/user-attachments/assets/16d69dea-0034-4ade-af8b-d2b75c577abf)
 
+Learn Bootstrap in less than 20 minutes - Responsive Website Tutorial [Raddy](https://www.youtube.com/@RaddyDev)
+
 
 Dying :)
 - (24.10/6mins)The Story of BootStrap [CodeSource](https://www.youtube.com/@CodeSource) https://www.youtube.com/watch?v=lNcuSXFrngU <br> ![image](https://github.com/user-attachments/assets/196b450f-5604-46ae-8fa0-c1c1e03332b3)
 
 
-![image](https://github.com/user-attachments/assets/80d829dd-35f8-4f0b-9a8a-ad18844ed645)
+- ![image](https://github.com/user-attachments/assets/80d829dd-35f8-4f0b-9a8a-ad18844ed645) https://www.youtube.com/watch?v=eow125xV5-c <br> ![image](https://github.com/user-attachments/assets/035bab23-db98-4009-9f2c-2853822205cc)
+
 
 
 
