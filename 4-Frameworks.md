@@ -45,6 +45,9 @@ This part focuses on the framework (not the APIs/API-docs). Understanding these 
 
 ## Bootstrap
 
+
+- https://getbootstrap.com/docs/5.3/examples/
+
 - (21.06/20vids/GIT-BRANCHES) Bootstrap 5 Tutorial [by Net Ninja](https://www.youtube.com/@NetNinja) https://www.youtube.com/playlist?list=PL4cUxeGkcC9joIM91nLzd_qaH_AimmdAR <br> ![image](https://github.com/user-attachments/assets/f061cfc2-09a2-4e8e-bbb5-4f79860cd3b0)
 - (21.12/165mins/GIT-NB) Bootstrap CSS Framework - Full Course for Beginners [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=-qfEOE4vtxE <br> ![image](https://github.com/user-attachments/assets/16d69dea-0034-4ade-af8b-d2b75c577abf)
 
