@@ -22,7 +22,7 @@
   - [1.4 Tools](1.4-Swagger)
   - [*(1.5 Notes)*](1.5-API-todo)
 
-**[2 Deploy](2-Deploy)**
+**[2 Deployment](2-Deploy)**
   - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
   - [2.2 AWS](2.2-AWS) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
   - [2.3 GCP/Azure](2.3-GCP)
