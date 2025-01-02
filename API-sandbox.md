@@ -7,11 +7,11 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Overview
-- [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-goals)
-  - [Stackoverflow survey 2024](https://github.com/terrytaylorbonn/auxdrone/wiki/Stackoverflow-survey-2024)
-- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history) (public URLs)
-  - [Selected deployment examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
-- ["AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI)
+- [Goals](API-sandbox-goals)
+  - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
+- [Deployments](Deployment-history) (public URLs)
+  - [Selected deployment examples](Selected-deploy-examples)
+- ["AI"](AI)
 
 <br>
 
