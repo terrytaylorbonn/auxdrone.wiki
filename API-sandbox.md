@@ -16,10 +16,13 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Development
-- [1 Localhost](1-Dev-local)  (REST, GraphQL) + API-docs. 
-- [2 Deployment](2-Deploy) (on AWS, GCP, Vercel, Netlify, etc).
-- [3 API management](3-API-management) (Apigee, Kong, etc).
-- [4 Web frameworks](4-Front-end) (React, Astro, Django, etc).
+- [1 Localhost](1-Dev-local). Creating APIs (REST, GraphQL) and API-docs on the local PC.  
+- [2 Deployment](2-Deploy). Deployment remote hosts including
+  - Dedicated hosting platforms (Netlify, Vercel, Render, etc.
+  - AWS/GCP/Azure (also using Terraform).
+  - CI/CD.
+- [3 API management](3-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+- [4 Web frameworks](4-Front-end) (React, Tailwind, Vue, Bootstrap, Astro, Django, etc).
 
 <br>
 
