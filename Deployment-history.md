@@ -18,7 +18,7 @@ Numbers (such as #267) are the first part of the filename of the docx on the [Gd
 ## Render 
 
 #### [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 25.0102 Tailwind CSS https://two67-tailwind.onrender.com <br>
-  - xxx <br>
+  - Based on a 3-hour video from Dave Gray.<br>
   ![image](https://github.com/user-attachments/assets/451f32b8-065d-4524-b83d-ab28771a586c) ![image](https://github.com/user-attachments/assets/8b63545a-d8f4-4a34-9c74-b4fb0bb9b9b3)
 #### [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.12.31 MERN (Mongo, Express, React, Node) + GraphQL
   - Runs locally, still need to deploy to Render.<br>
