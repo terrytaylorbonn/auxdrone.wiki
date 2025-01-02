@@ -29,7 +29,8 @@ I have the Render free plan; links require 1+ mins to spin up on the first reque
 
 
 ## Angular
-### [#252](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Angular boilerplace VERCEL 24.1214 https://angular-boilerplate-omega-two.vercel.app/. I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful. 
+### [#252](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Angular boilerplace VERCEL 24.1214 https://angular-boilerplate-omega-two.vercel.app/. 
+  I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful. 
 
 ## AWS
 - 5.2 EC2 django
