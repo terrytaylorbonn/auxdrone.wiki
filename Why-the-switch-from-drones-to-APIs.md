@@ -11,7 +11,7 @@ This page summarizes why I switched from drones back to APIs.
 
 ### Sep '23: AI/drones in Kyiv
 - The customer product I was working on was reorganized (my contract was not renewed).
-- I studied [AI](13.6-AI-Study) by doing examples.
+- I then studied [AI](13.6-AI-Study) by doing examples.
 - While in Kyiv, I started exploring [drone simulation (SITL)](Part-10-SITL).
 
 <br>
