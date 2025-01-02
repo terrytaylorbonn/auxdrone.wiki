@@ -7,7 +7,7 @@ This page lists the public URLs of my tech demo deployments (WIP). I deployed th
 
 NOTE: Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
 
-Numbers (such as #267) are the first part of the filename of the docx on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that contains my installation/configuration notes (these are not customer-facing docs). 
+Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx has a filename prefix such as #123. These docx's contain my deployment installation/configuration notes (these are not customer-facing docs). 
 
 <br><br> 
 
