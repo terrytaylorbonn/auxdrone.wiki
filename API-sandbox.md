@@ -23,6 +23,7 @@ I started the API sandbox part of this wiki in September 2024.
   - CI/CD.
 - [3 API management](3-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [4 Web frameworks](4-Front-end) (React, Tailwind, Vue, Bootstrap, Astro, Django, etc).
+- [5 Other](5-Other) (Git, other AWS, etc).
 
 <br>
 
