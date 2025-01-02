@@ -9,9 +9,10 @@ This page lists the public URLs for demo deployments (WIP). For more details see
 
 
 
-<br>
+<br><br> 
 
 # Current deployments
+
 
 
 ## Render 
@@ -25,6 +26,8 @@ I have the Render free plan; links require 1+ mins to spin up on the first reque
   Based on an 8 hour video tutorial (required a week to get running).<br>
   ![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) ![image](https://github.com/user-attachments/assets/d4d24f49-a153-4d03-b4cb-4850ad51b004)
 ### [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Flask 24.1209 https://render-flask-deployment-qg5s.onrender.com.
+
+<br>
 
 ## Angular
 - #252_(OK)_angular_bplate_VERCEL_v01_24.1214.docx ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) is deployed at https://angular-boilerplate-omega-two.vercel.app/. [more details](Workflows). I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful. 
