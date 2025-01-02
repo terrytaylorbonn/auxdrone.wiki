@@ -11,8 +11,8 @@ I do the following on **any** project :
 Sandbox hands-on experience with a wide range of tools is key to the above. The major phases of this sandbox are:
 - 1 Local demos/tutorials (for a wide range of tech/tools).
 - 2 Deploy (to a wide range of platforms).
-- 4 Polished presentation using the full style/formatting capabilities of web frameworks.
 - 3 Reliable and secure delivery with with API management.
+- 4 Polished presentation using the full style/formatting capabilities of web frameworks.
 
 <br> 
 
