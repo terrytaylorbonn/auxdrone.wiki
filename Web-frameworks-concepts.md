@@ -1,3 +1,11 @@
+25.0102
+
+The goal of this page is to describe
+- Evolution of frameworks
+
+I have not seen such a conceptual overview anywhere, so need to create it.
+
+---------
 
 Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours
 
