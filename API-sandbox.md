@@ -7,11 +7,11 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Overview
-- [Goals](API-sandbox-goals)
-  - [Stackoverflow survey 2024](Stackoverflow-survey-2024)
-- [Deployments](Deployment-history) (public URLs)
+- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize the detailed info from my API/API-doc ecosystem-wide tests. 
+  - [Stackoverflow survey 2024](Stackoverflow-survey-2024). The most popular tools and tech.
+- [Deployments](Deployment-history). Examples published to public URLs.
   - [Selected deployment examples](Selected-deploy-examples)
-- ["AI"](AI)
+- ["AI"](AI). Raising productivity to a new level.
 
 <br>
 
