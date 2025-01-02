@@ -1,4 +1,4 @@
-24.1231 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0102 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <br>
 
@@ -16,10 +16,10 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Development
-- [1 Localhost](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) 
-- [2 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) 
-- [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
-- [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
+- [1 Localhost](1-Dev-local)  (REST, GraphQL) + API-docs. 
+- [2 Deployment](2-Deploy) (on AWS, GCP, Vercel, Netlify, etc).
+- [3 API management](3-API-management) (Apigee, Kong, etc).
+- [4 Web frameworks](4-Front-end) (React, Astro, Django, etc).
 
 <br>
 
@@ -36,7 +36,7 @@ I started the API sandbox part of this wiki in September 2024.
 <!-- ##############################################################################
 
 ## Finally 
-- [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)). 
+- [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)).  (Git/Github, etc).
   - Git
   - AWS certification
 -->
