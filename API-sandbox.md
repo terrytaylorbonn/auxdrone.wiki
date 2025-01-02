@@ -17,7 +17,7 @@ I started the API sandbox part of this wiki in September 2024.
 
 ## Development
 - [1 Localhost](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-local) 
-- [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) 
+- [2 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy) 
 - [3 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/3-API-management)
 - [4 Web frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Front-end)
 
