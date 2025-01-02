@@ -4,6 +4,9 @@
 This page lists the public URLs for demo deployments (WIP). For more details see
 [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy). **NOTE: Some links require 1+ mins to spin up on the first request (free plan limitations).**
 
+The numbers (such as #267) are the number of the docx on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that contains my installation/configuration notes (these are not customer-facing docs, but could be with a lot of editting). 
+
+
 <br><br> 
 
 # Current deployments
