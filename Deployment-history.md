@@ -1,45 +1,9 @@
-24.1230 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0102 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-<!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
 
 This page lists the public URLs for demo deployments (WIP). For more details see
 [2 Deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Deploy).
 
-
-<!--
-I will 
-- Keep only the good youtube demos/content.
-- Reuse snippets between demos.
-- Build upon the good demos (making them more complete).
-- Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
--->
-
-<!-- <br> 
-
-API/doc deployments
-  - 1 Current
-  - 2 Previous
-
-
-<br>
-
-## 1 Deployment history doc
-
-*This deployment history docx is outdated (might go away).*
-
-[\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
-
-
-
-<br>
-
-## 2 Terraform
-
-Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP) documents Terraform tests (test sites are always destroyed after testing).
-
-<br>
-
--->
 
 
 
@@ -216,3 +180,41 @@ This (outdated) image shows
   - [swagger.ziptieAI.net/api-docs (sandbox)](https://swagger.ziptieai.net/api-docs/)
 - [railway](https://swaggerrailway-production.up.railway.app/api-docs/) #49
 -->
+
+
+
+<!--
+I will 
+- Keep only the good youtube demos/content.
+- Reuse snippets between demos.
+- Build upon the good demos (making them more complete).
+- Use ChatGPT / Copilot as much as possible (AI tools are future: straight to the point directions instead of run-around verbiage).
+-->
+
+<!-- <br> 
+
+API/doc deployments
+  - 1 Current
+  - 2 Previous
+
+
+<br>
+
+## 1 Deployment history doc
+
+*This deployment history docx is outdated (might go away).*
+
+[\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) summarizes (with screenshots) API/doc deployments (especially AWS deployments that have been turned OFF or deleted to save costs). With time this will become more of a tech overview / planning doc. 
+
+
+
+<br>
+
+## 2 Terraform
+
+Docx [#239](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP) documents Terraform tests (test sites are always destroyed after testing).
+
+<br>
+
+-->
+<!-- Click on one of the docx # links below (such as "[#220](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)") to open the Gdrive for that docx. -->
