@@ -10,9 +10,9 @@ This page summarizes why I switched from drones back to APIs.
 <br>
 
 ### Sep '23: AI/drones in Kyiv
-- Major project I was working on fails (out of a job).
-- Studied [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/13.6-AI-Study) (by doing examples).
-- While in Kyiv, I started exploring [drone simulation (SITL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Part-10-SITL).
+- The customer product I was working on was reorganized (my contract was not renewed).
+- I studied [AI](13.6-AI-Study) by doing examples.
+- While in Kyiv, I started exploring [drone simulation (SITL)](Part-10-SITL).
 
 <br>
 
