@@ -1,12 +1,13 @@
 25.0102 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-This page lists the public URLs for tech demo deployments (WIP). **NOTE: Some links require 1+ mins to spin up on the first request (free plan limitations).** I created this page because
-- I wanted to explore a lot of new tools/tech. 
-- Projects I have worked on the past 10 years have not been public facing. These examples are meant as (**for now draft**) examples of my work.
+This page lists the public URLs of my tech demo deployments (WIP). I deployed these demos in order to 
+- Explore hands-on new tools/tech. 
+- List (**for now draft**) examples of my work (projects I have worked on the past 10 years have not been public facing). 
 
-The numbers (such as #267) are the number of the docx on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that contains my installation/configuration notes (these are not customer-facing docs, but could be with a lot of editting). 
+NOTE: Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
 
+Numbers (such as #267) are the first part of the filename of the docx on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that contains my installation/configuration notes (these are not customer-facing docs). 
 
 <br><br> 
 
