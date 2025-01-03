@@ -26,7 +26,7 @@ The goal of this page is to describe Evolution of frameworks
 
 https://en.wikipedia.org/wiki/Web_design 
 
-![image](https://github.com/user-attachments/assets/69cce69b-aa99-487f-a124-2220fe1f656e)
+![image](https://github.com/user-attachments/assets/658900c3-0532-4f77-a24e-1203104e962b)
 
 <br>
 
