@@ -8,8 +8,9 @@ The goal of this page is to describe Evolution of frameworks
 - X webworks publisher
 - 4 SPA 2003
 - 5 BOOTSTRAP 2011 twitter, TAILWIND
-- 6 REACT 2013
-- 7 REDUX 2015
+- 6a REACT 2013
+- 6b REACT ROUTER 
+- 6c REDUX 2015
 - 8 FRAMEWORKS CLIENT SIDE
 - 9 FRAMEWORKS SERVER SIDE
 
@@ -103,7 +104,7 @@ https://youtu.be/lCxcTsOHrjo?t=9415
 
 <br>
 
-## 6 REACT 2013
+## 6a REACT 2013
 
 https://en.wikipedia.org/wiki/React_(software)
 
@@ -117,7 +118,17 @@ https://en.wikipedia.org/wiki/React_(software)
 
 <br>
 
-## 7 REDUX 2015
+## 6b REACT ROUTER 
+
+https://reactrouter.com/tutorials/address-book
+
+- (24.12!!/35mins/NO-GIT) React Router 7 Tutorial [Remix](https://www.youtube.com/@Remix-Run) https://www.youtube.com/watch?v=pw8FAg07kdo <br> ![image](https://github.com/user-attachments/assets/fe9cd893-b409-4fdd-96fa-5504dcf87eb7)
+
+
+
+<br>
+
+## 6c REDUX 2015
 
 https://en.wikipedia.org/wiki/Redux_(JavaScript_library)
 
