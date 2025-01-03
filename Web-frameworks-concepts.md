@@ -43,6 +43,17 @@ https://en.wikipedia.org/wiki/Typography
 
 https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
 
+## TAILWIND
+
+Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours
+
+[Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)
+https://youtu.be/lCxcTsOHrjo?t=9415
+
+![image](https://github.com/user-attachments/assets/816949d4-9af8-4002-88ec-3622de2dd82e)
+
+
+
 
 <br>
 
@@ -77,12 +88,3 @@ https://en.wikipedia.org/wiki/React_(software)
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br>
-
----------
-
-Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours
-
-[Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)
-https://youtu.be/lCxcTsOHrjo?t=9415
-
-![image](https://github.com/user-attachments/assets/0dbf740f-4ce9-4e13-86bf-341843d8995b)
