@@ -50,6 +50,8 @@ https://en.wikipedia.org/wiki/Web_design
 
 ![image](https://github.com/user-attachments/assets/e08a12a5-9986-44b7-93b1-e5dfcb4d2f3d)
 
+![image](https://github.com/user-attachments/assets/5354f48c-5310-4ef7-ae7c-0db86a3a5306)
+
 
 ![image](https://github.com/user-attachments/assets/d8d8e79c-f780-4ebc-b2ac-6e61c386b5e6)
 ![image](https://github.com/user-attachments/assets/d4469746-9bb6-457d-a7ce-0e6c20557abb)
