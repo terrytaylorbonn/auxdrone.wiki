@@ -20,7 +20,7 @@ The goal of this page is to describe Evolution of frameworks
 <br>
 <br>
 
-## 1 HTML, CSS 1991/1995, 1996
+## 1 HTML 1991/1995
 
 https://en.wikipedia.org/wiki/HTML
 
