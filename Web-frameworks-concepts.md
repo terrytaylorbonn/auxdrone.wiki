@@ -8,11 +8,6 @@ I have not seen such a (simple, to the point) conceptual overview anywhere, so n
 
 
 
-https://en.wikipedia.org/wiki/Typography
-
-https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
-
-
 
 
 ### 1 HTML, CSS 1991/1995, 1996
@@ -33,6 +28,11 @@ https://en.wikipedia.org/wiki/Web_design
 
 ### 2 BOOTSTRAP 2011 
 twitter
+
+https://en.wikipedia.org/wiki/Typography
+
+https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
+
 
 
 
