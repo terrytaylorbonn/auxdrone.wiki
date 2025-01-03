@@ -101,9 +101,7 @@ Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours
 [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)
 https://youtu.be/lCxcTsOHrjo?t=9415
 
-![image](https://github.com/user-attachments/assets/816949d4-9af8-4002-88ec-3622de2dd82e)
-
-
+![image](https://github.com/user-attachments/assets/f5101e59-11b3-4f06-a18c-3880944e8856)
 
 
 <br>
