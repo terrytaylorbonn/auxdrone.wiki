@@ -1,17 +1,16 @@
 25.0103
 
-The goal of this page is to describe 
-- Evolution of frameworks
+The goal of this page is to describe Evolution of frameworks
 
-1 HTML, CSS 1991/1995, 1996
-2 DOM, JSCRIPT 1995
-3 webworks publisher
-4 SPA 2003
-5 BOOTSTRAP 2011 twitter, TAILWIND
-6 REACT 2013
-7 REDUX 2015
-8 FRAMEWORKS CLIENT SIDE
-9 FRAMEWORKS SERVER SIDE
+- 1 HTML, CSS 1991/1995, 1996
+- 2 DOM, JSCRIPT 1995
+- 3 webworks publisher
+- 4 SPA 2003
+- 5 BOOTSTRAP 2011 twitter, TAILWIND
+- 6 REACT 2013
+- 7 REDUX 2015
+- 8 FRAMEWORKS CLIENT SIDE
+- 9 FRAMEWORKS SERVER SIDE
 
 
 
