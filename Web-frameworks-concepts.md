@@ -38,6 +38,14 @@ https://en.wikipedia.org/wiki/React_(software)
 
 ![image](https://github.com/user-attachments/assets/27368431-f9a7-4215-89dd-b9587697b5bc)
 
+![image](https://github.com/user-attachments/assets/ea7b5f3c-8a09-4d10-91e9-427e8b215eb8)
+
+![image](https://github.com/user-attachments/assets/f79413f6-3081-4cfc-b617-f89645aa6cc6)
+
+
+![image](https://github.com/user-attachments/assets/40092a9d-caef-48f6-b4a9-3e3ab5b0702f)
+
+
 ### 4 REDUX 2015
 
 
