@@ -8,9 +8,9 @@ I have not seen such a (simple, to the point) conceptual overview anywhere, so n
 
 
 
+<br>
 
-
-### 1 HTML, CSS 1991/1995, 1996
+## 1 HTML, CSS 1991/1995, 1996
 
 ![image](https://github.com/user-attachments/assets/b7ae8a71-3c29-4e33-9539-36aa41694f85)
 
