@@ -12,6 +12,9 @@ I have not seen such a (simple, to the point) conceptual overview anywhere, so n
 
 ### 1 HTML, CSS 1991/1995, 1996
 
+![image](https://github.com/user-attachments/assets/b7ae8a71-3c29-4e33-9539-36aa41694f85)
+
+
 https://en.wikipedia.org/wiki/Web_design 
 ![image](https://github.com/user-attachments/assets/69cce69b-aa99-487f-a124-2220fe1f656e)
 
