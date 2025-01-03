@@ -88,7 +88,7 @@ https://en.wikipedia.org/wiki/React_(software)
 ![image](https://github.com/user-attachments/assets/1abbd624-f98d-484c-ad2d-005bfaa6d1db)
 
 
-![image](https://github.com/user-attachments/assets/40092a9d-caef-48f6-b4a9-3e3ab5b0702f)
+![image](https://github.com/user-attachments/assets/a6205683-29de-42e2-b72f-8600d1cde6d1)
 
 <br>
 
