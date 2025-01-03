@@ -110,13 +110,7 @@ https://youtu.be/lCxcTsOHrjo?t=9415
 
 https://en.wikipedia.org/wiki/React_(software)
 
-![image](https://github.com/user-attachments/assets/f61469c6-94b9-417d-b4a8-e1752f1fec15)
-
-
-![image](https://github.com/user-attachments/assets/1abbd624-f98d-484c-ad2d-005bfaa6d1db)
-
-
-![image](https://github.com/user-attachments/assets/a6205683-29de-42e2-b72f-8600d1cde6d1)
+![image](https://github.com/user-attachments/assets/f61469c6-94b9-417d-b4a8-e1752f1fec15) ![image](https://github.com/user-attachments/assets/1abbd624-f98d-484c-ad2d-005bfaa6d1db) ![image](https://github.com/user-attachments/assets/a6205683-29de-42e2-b72f-8600d1cde6d1)
 
 <br>
 
