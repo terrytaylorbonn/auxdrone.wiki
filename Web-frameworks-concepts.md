@@ -6,25 +6,29 @@ The goal of this page is to describe
 I have not seen such a (simple, to the point) conceptual overview anywhere, so need to create it.
 
 
-https://en.wikipedia.org/wiki/Web_design 
-![image](https://github.com/user-attachments/assets/69cce69b-aa99-487f-a124-2220fe1f656e)
+
 
 https://en.wikipedia.org/wiki/Typography
 
 https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
 
 
-![image](https://github.com/user-attachments/assets/d8d8e79c-f780-4ebc-b2ac-6e61c386b5e6)
-![image](https://github.com/user-attachments/assets/d4469746-9bb6-457d-a7ce-0e6c20557abb)
 
 
 ### 1 HTML, CSS 1991/1995, 1996
+
+https://en.wikipedia.org/wiki/Web_design 
+![image](https://github.com/user-attachments/assets/69cce69b-aa99-487f-a124-2220fe1f656e)
+
 
 ### 1b DOM, JSCRIPT 1995
 
 ### 1b2 webworks publisher
 
 ### 1c SPA 2003
+
+![image](https://github.com/user-attachments/assets/d8d8e79c-f780-4ebc-b2ac-6e61c386b5e6)
+![image](https://github.com/user-attachments/assets/d4469746-9bb6-457d-a7ce-0e6c20557abb)
 
 
 ### 2 BOOTSTRAP 2011 
