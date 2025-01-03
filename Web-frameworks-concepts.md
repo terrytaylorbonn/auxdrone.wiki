@@ -2,9 +2,10 @@
 
 The goal of this page is to describe Evolution of frameworks
 
-- 1 HTML, CSS 1991/1995, 1996
+- 1 HTML 1991/1995
 - 2 DOM, JSCRIPT 1995
-- 3 webworks publisher
+- 3 CSS 1996
+- X webworks publisher
 - 4 SPA 2003
 - 5 BOOTSTRAP 2011 twitter, TAILWIND
 - 6 REACT 2013
@@ -41,7 +42,7 @@ https://en.wikipedia.org/wiki/Web_design
 
 <br>
 
-## 2b CSS 1996
+## 3 CSS 1996
 
 https://en.wikipedia.org/wiki/CSS
 
@@ -52,7 +53,7 @@ https://en.wikipedia.org/wiki/Web_design
 
 <br>
 
-## 3 webworks publisher
+## X webworks publisher
 
 ![image](https://github.com/user-attachments/assets/b4b1c77a-6663-4875-a5c7-4d5ba0344d32)
 
