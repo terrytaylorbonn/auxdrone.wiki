@@ -137,6 +137,17 @@ https://en.wikipedia.org/wiki/Redux_(JavaScript_library)
 ![image](https://github.com/user-attachments/assets/cd1ef410-8e27-4c19-b034-7002633af3b0)
 
 
+- (22.05/240mins/GIT-BRANCHES) React Redux Full Course for Beginners | Redux Toolkit Complete Tutorial [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=NqzdVN2tyvQ&t=8894s <br> ![image](https://github.com/user-attachments/assets/7b4a2c3e-5a7e-4191-b3bc-f39e6f233b0c)
+
+
+
+
+#### JUNK
+https://redux.js.org/tutorials/fundamentals/part-5-ui-react 
+
+"On that note, since we assume that [you already know React](https://reactjs.org/), we're going to skip past the details of how to write the layout code for these components and focus on how to actually use the React-Redux library in your React components."
+
+https://react-redux.js.org/tutorials/connect
 
 <br>
 
