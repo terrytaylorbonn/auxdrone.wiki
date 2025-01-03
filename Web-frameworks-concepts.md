@@ -135,6 +135,9 @@ https://en.wikipedia.org/wiki/Redux_(JavaScript_library)
 
 - fireship 200secs https://www.youtube.com/watch?v=_shA5Xwe8_4
 
+- Redux - Complete Tutorial (with Redux Toolkit) [Cosden Solutions](https://www.youtube.com/@cosdensolutions) https://www.youtube.com/watch?v=5yEG6GhoJBs <br>  ![image](https://github.com/user-attachments/assets/6a826d07-ee2d-4cc4-9d58-c75be6e5e97e)
+
+
 
 #### JUNK
 https://redux.js.org/tutorials/fundamentals/part-5-ui-react 
