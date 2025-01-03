@@ -3,7 +3,48 @@
 The goal of this page is to describe
 - Evolution of frameworks
 
-I have not seen such a conceptual overview anywhere, so need to create it.
+I have not seen such a (simple, to the point) conceptual overview anywhere, so need to create it.
+
+
+https://en.wikipedia.org/wiki/Web_design 
+![image](https://github.com/user-attachments/assets/69cce69b-aa99-487f-a124-2220fe1f656e)
+
+https://en.wikipedia.org/wiki/Typography
+
+https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
+
+
+![image](https://github.com/user-attachments/assets/d8d8e79c-f780-4ebc-b2ac-6e61c386b5e6)
+![image](https://github.com/user-attachments/assets/d4469746-9bb6-457d-a7ce-0e6c20557abb)
+
+### 1c SPA 2003
+
+
+### 2 BOOTSTRAP 2011 
+twitter
+
+
+
+### 3 REACT 2013
+https://en.wikipedia.org/wiki/React_(software)
+![image](https://github.com/user-attachments/assets/405e76a3-3509-4d23-a197-50898b6eb3c4)
+
+![image](https://github.com/user-attachments/assets/27368431-f9a7-4215-89dd-b9587697b5bc)
+
+### 4 REDUX 2015
+
+
+
+
+### 5a FRAMEWORKS CLIENT SIDE
+![image](https://github.com/user-attachments/assets/84041366-4d07-4761-aea6-8e31a36ce5ee)
+
+### 5b FRAMEWORKS SERVER SIDE
+
+![image](https://github.com/user-attachments/assets/ae86d275-6a8a-435c-9012-70d3b7fb39b6)
+
+
+
 
 ---------
 
