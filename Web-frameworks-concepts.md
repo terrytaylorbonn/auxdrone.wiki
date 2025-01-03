@@ -3,11 +3,10 @@
 The goal of this page is to describe
 - Evolution of frameworks
 
-I have not seen such a (simple, to the point) conceptual overview anywhere, so need to create it.
 
 
 
-
+<br>
 <br>
 
 ## 1 HTML, CSS 1991/1995, 1996
@@ -22,6 +21,9 @@ https://en.wikipedia.org/wiki/Web_design
 <br>
 
 ## 1b DOM, JSCRIPT 1995
+
+![image](https://github.com/user-attachments/assets/1a16e2ba-0855-4bcc-89d7-a0664f865dbc)
+
 
 <br>
 
