@@ -1,7 +1,18 @@
 25.0103
 
-The goal of this page is to describe
+The goal of this page is to describe 
 - Evolution of frameworks
+
+1 HTML, CSS 1991/1995, 1996
+2 DOM, JSCRIPT 1995
+3 webworks publisher
+4 SPA 2003
+5 BOOTSTRAP 2011 twitter, TAILWIND
+6 REACT 2013
+7 REDUX 2015
+8 FRAMEWORKS CLIENT SIDE
+9 FRAMEWORKS SERVER SIDE
+
 
 
 
@@ -20,7 +31,7 @@ https://en.wikipedia.org/wiki/Web_design
 
 <br>
 
-## 1b DOM, JSCRIPT 1995
+## 2 DOM, JSCRIPT 1995
 
 ![image](https://github.com/user-attachments/assets/c723d369-db9a-44b0-84c9-65aad224bc03)
 
@@ -29,14 +40,14 @@ https://en.wikipedia.org/wiki/Web_design
 
 <br>
 
-## 1b2 webworks publisher
+## 3 webworks publisher
 
 ![image](https://github.com/user-attachments/assets/b4b1c77a-6663-4875-a5c7-4d5ba0344d32)
 
 
 <br>
 
-## 1c SPA 2003
+## 4 SPA 2003
 
 ![image](https://github.com/user-attachments/assets/e08a12a5-9986-44b7-93b1-e5dfcb4d2f3d)
 
@@ -46,7 +57,7 @@ https://en.wikipedia.org/wiki/Web_design
 
 <br>
 
-## 2 BOOTSTRAP 2011  twitter
+## 5a BOOTSTRAP 2011  twitter
 
 ![image](https://github.com/user-attachments/assets/5cc61159-0fdb-4a43-9f5c-dc9aeea1057b)
 
@@ -55,7 +66,7 @@ https://en.wikipedia.org/wiki/Typography
 
 https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
 
-## TAILWIND
+## 5b TAILWIND
 
 Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours
 
@@ -69,7 +80,7 @@ https://youtu.be/lCxcTsOHrjo?t=9415
 
 <br>
 
-## 3 REACT 2013
+## 6 REACT 2013
 https://en.wikipedia.org/wiki/React_(software)
 
 ![image](https://github.com/user-attachments/assets/f61469c6-94b9-417d-b4a8-e1752f1fec15)
@@ -89,7 +100,7 @@ https://en.wikipedia.org/wiki/React_(software)
 
 <br>
 
-## 4 REDUX 2015
+## 7 REDUX 2015
 
 ![image](https://github.com/user-attachments/assets/cd1ef410-8e27-4c19-b034-7002633af3b0)
 
@@ -98,7 +109,7 @@ https://en.wikipedia.org/wiki/React_(software)
 <br>
 
 
-## 5a FRAMEWORKS CLIENT SIDE
+## 8 FRAMEWORKS CLIENT SIDE
 
 ![image](https://github.com/user-attachments/assets/c6de6b94-6c72-41b5-981c-8e81af8526e5)
 
@@ -107,7 +118,7 @@ https://en.wikipedia.org/wiki/React_(software)
 
 <br>
 
-## 5b FRAMEWORKS SERVER SIDE
+## 9 FRAMEWORKS SERVER SIDE
 
 ![image](https://github.com/user-attachments/assets/4b233522-11fc-488c-8251-55cf8a5126f5)
 
