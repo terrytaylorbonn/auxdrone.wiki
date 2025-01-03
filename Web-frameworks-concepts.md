@@ -41,6 +41,17 @@ https://en.wikipedia.org/wiki/Web_design
 
 <br>
 
+## 2b CSS 1996
+
+https://en.wikipedia.org/wiki/CSS
+
+
+https://en.wikipedia.org/wiki/Web_design 
+
+![image](https://github.com/user-attachments/assets/658900c3-0532-4f77-a24e-1203104e962b)
+
+<br>
+
 ## 3 webworks publisher
 
 ![image](https://github.com/user-attachments/assets/b4b1c77a-6663-4875-a5c7-4d5ba0344d32)
