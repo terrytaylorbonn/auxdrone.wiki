@@ -35,6 +35,10 @@ https://en.wikipedia.org/wiki/Web_design
 
 ## 2 DOM, JSCRIPT 1995
 
+https://en.wikipedia.org/wiki/Document_Object_Model
+
+https://en.wikipedia.org/wiki/JavaScript
+
 ![image](https://github.com/user-attachments/assets/c723d369-db9a-44b0-84c9-65aad224bc03)
 
 ![image](https://github.com/user-attachments/assets/d367d899-3e42-4111-b0a4-07d5b1294389)
@@ -62,6 +66,8 @@ https://en.wikipedia.org/wiki/Web_design
 
 ## 4 SPA 2003
 
+https://en.wikipedia.org/wiki/Single-page_application
+
 ![image](https://github.com/user-attachments/assets/e08a12a5-9986-44b7-93b1-e5dfcb4d2f3d)
 
 ![image](https://github.com/user-attachments/assets/185fef00-d090-4d59-a814-b377387df4a1)
@@ -71,6 +77,8 @@ https://en.wikipedia.org/wiki/Web_design
 
 ## 5a BOOTSTRAP 2011  twitter
 
+https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
+
 ![image](https://github.com/user-attachments/assets/5cc61159-0fdb-4a43-9f5c-dc9aeea1057b)
 
 
@@ -79,6 +87,9 @@ https://en.wikipedia.org/wiki/Typography
 https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)
 
 ## 5b TAILWIND
+
+https://en.wikipedia.org/wiki/Tailwind_CSS
+
 
 Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours
 
@@ -93,6 +104,7 @@ https://youtu.be/lCxcTsOHrjo?t=9415
 <br>
 
 ## 6 REACT 2013
+
 https://en.wikipedia.org/wiki/React_(software)
 
 ![image](https://github.com/user-attachments/assets/f61469c6-94b9-417d-b4a8-e1752f1fec15)
@@ -107,6 +119,8 @@ https://en.wikipedia.org/wiki/React_(software)
 
 ## 7 REDUX 2015
 
+https://en.wikipedia.org/wiki/Redux_(JavaScript_library)
+
 ![image](https://github.com/user-attachments/assets/cd1ef410-8e27-4c19-b034-7002633af3b0)
 
 
@@ -116,6 +130,8 @@ https://en.wikipedia.org/wiki/React_(software)
 
 ## 8 FRAMEWORKS CLIENT SIDE
 
+https://en.wikipedia.org/wiki/Web_framework
+
 ![image](https://github.com/user-attachments/assets/c6de6b94-6c72-41b5-981c-8e81af8526e5)
 
 
@@ -124,6 +140,8 @@ https://en.wikipedia.org/wiki/React_(software)
 <br>
 
 ## 9 FRAMEWORKS SERVER SIDE
+
+https://en.wikipedia.org/wiki/Web_framework
 
 ![image](https://github.com/user-attachments/assets/4b233522-11fc-488c-8251-55cf8a5126f5)
 
