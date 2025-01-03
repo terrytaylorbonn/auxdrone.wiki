@@ -16,6 +16,7 @@ I have not seen such a (simple, to the point) conceptual overview anywhere, so n
 
 
 https://en.wikipedia.org/wiki/Web_design 
+
 ![image](https://github.com/user-attachments/assets/69cce69b-aa99-487f-a124-2220fe1f656e)
 
 
