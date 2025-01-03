@@ -6,7 +6,8 @@ The goal of this page is to describe Evolution of frameworks
 - 2 DOM, JSCRIPT 1995
 - 3 CSS 1996
 - X webworks publisher
-- 4 SPA 2003
+- 4a "windows" for the browser??
+- 4b SPA 2003
 - 5 BOOTSTRAP 2011 twitter, TAILWIND
 - 6a REACT 2013
 - 6a2 REACT NATIVE 2013
@@ -63,10 +64,14 @@ https://en.wikipedia.org/wiki/Web_design
 
 ![image](https://github.com/user-attachments/assets/b4b1c77a-6663-4875-a5c7-4d5ba0344d32)
 
+<br>
+
+
+- 4a "windows" for the browser??
 
 <br>
 
-## 4 SPA 2003
+## 4b SPA 2003
 
 https://en.wikipedia.org/wiki/Single-page_application
 
