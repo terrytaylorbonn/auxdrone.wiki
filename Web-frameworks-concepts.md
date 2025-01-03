@@ -138,6 +138,9 @@ https://en.wikipedia.org/wiki/Redux_(JavaScript_library)
 - Redux - Complete Tutorial (with Redux Toolkit) [Cosden Solutions](https://www.youtube.com/@cosdensolutions) https://www.youtube.com/watch?v=5yEG6GhoJBs <br>  ![image](https://github.com/user-attachments/assets/6a826d07-ee2d-4cc4-9d58-c75be6e5e97e)
 
 
+- (21.02/20mins/NO-GIT) Redux Tutorial (with Redux Toolkit) [Net Ninja](https://www.youtube.com/@NetNinja) https://www.youtube.com/watch?v=iBUJVy8phqw <br> ![image](https://github.com/user-attachments/assets/b6602fc5-3f4f-4c6b-97ab-c4b3e6d3f1ff)
+
+
 
 #### JUNK
 https://redux.js.org/tutorials/fundamentals/part-5-ui-react 
