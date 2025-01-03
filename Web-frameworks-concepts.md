@@ -133,7 +133,7 @@ https://en.wikipedia.org/wiki/Redux_(JavaScript_library)
 
 - (22.05/240mins/GIT-BRANCHES) React Redux Full Course for Beginners | Redux Toolkit Complete Tutorial [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=NqzdVN2tyvQ&t=8894s <br> ![image](https://github.com/user-attachments/assets/7b4a2c3e-5a7e-4191-b3bc-f39e6f233b0c)
 
-
+- fireship 200secs https://www.youtube.com/watch?v=_shA5Xwe8_4
 
 
 #### JUNK
