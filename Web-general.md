@@ -4,7 +4,17 @@
 
 # HTML
 
+
+
+
 <br><br>
+
+
+# Javascript
+
+<br><br>
+
+
 
 # CSS (Tailwind, boostrap, etc)
 
@@ -16,13 +26,7 @@
 
 - **(22.10/GIT-BRANCHES/180mins) Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=lCxcTsOHrjo&t=51s <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
-<br> 
-
-
-
-# Javascript
-
-<br><br>
+<br>
 
 
 
