@@ -2,6 +2,12 @@
 
 This part focuses on the framework (not the APIs/API-docs). Understanding these frameworks to some degree is big plus when working with APIs.
 
+- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Web-frameworks-concepts)
+- [4.1 Base](https://github.com/terrytaylorbonn/auxdrone/wiki/Web-general) (HTML,CSS,JS)
+- [4.2 Front](https://github.com/terrytaylorbonn/auxdrone/wiki/Frontend) (R,V,A)
+- [4.3 Back](https://github.com/terrytaylorbonn/auxdrone/wiki/Backend) (ME-N)
+- [4.4 Server side](https://github.com/terrytaylorbonn/auxdrone/wiki/Server-side-frameworks) (JS,Py)
+
 
 ![image](https://github.com/user-attachments/assets/122f3cd1-5987-415b-9ba1-eb0c279d22a4)
 
