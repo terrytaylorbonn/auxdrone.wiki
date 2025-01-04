@@ -40,7 +40,7 @@ https://www.youtube.com/watch?v=Y6KDk5iyrYE <br>  ![image](https://github.com/us
 ## HONO (not sure about this)
 
 - (24.12/GIT/9mins) ([#246](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) #246_(OK)_hono_starter_kit_RASMIC Hono Starter Kit - FAST & Lightweight Typescript Backend [Ras Mic](https://www.youtube.com/@rasmic) https://www.youtube.com/watch?v=buonnaTgpLo <br> ![image](https://github.com/user-attachments/assets/bd411a3d-1fe8-4243-89f1-5cf256438a5e)
-
+- #245_(JUNK)_hono_SYNTAX_
 
 
 <br>
