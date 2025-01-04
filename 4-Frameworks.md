@@ -32,7 +32,6 @@ https://github.com/akashyap2013/PortFolio_Website
 
 ---------------
 //github.com/user-attachments/assets/f2865c81-9653-4613-bed2-faced5c488a2)
-- (2ya/7vids) Astro [by Stefan Rows](https://www.youtube.com/@StefanRows) https://www.youtube.com/playlist?list=PLMZnTut8a7icI97DDc2izk6nOoNlHyXgw <br> ![image](https://github.com/user-attachments/assets/5d0088b0-2911-452b-9b06-0b3cabe77182)
 
 
 
