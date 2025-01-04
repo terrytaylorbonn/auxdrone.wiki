@@ -33,12 +33,15 @@ Another version of a software stack is
 - MEVN[[26]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-26)
   - [Vue.js](https://en.wikipedia.org/wiki/Vue.js) (web application presentation)
 
+# Server side frameworks
+https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#Python
+
+## Django
+
+## Flask
 
 
-# Django
 
-# Express (REST)
 
-# Flask
 
 
