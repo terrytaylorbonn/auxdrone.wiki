@@ -1,7 +1,12 @@
-25.0102 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0104 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-This page lists the public URLs of my tech demo deployments (WIP). I deployed these demos in order to 
+This page lists the public URLs of my tech demo deployments (WIP). 
+- 1 Need to deploy
+- 2 Current deployments
+- 3 Previous deployments
+
+I deployed these demos in order to 
 - Explore hands-on new tools/tech. 
 - List (**for now draft**) examples of my work (projects I have worked on the past 10 years have not been public facing). 
 
@@ -11,7 +16,7 @@ Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaR
 
 <br><br> 
 
-# Need to deploy
+# 1 Need to deploy
 
 #### [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.12.31 MERN (Mongo, Express, React, Node) + GraphQL
   - Runs locally, still need to deploy to Render.<br>
@@ -19,7 +24,7 @@ Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaR
 
 <br><br> 
 
-# Current deployments
+# 2 Current deployments
 
 <br> 
 
@@ -118,7 +123,7 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 <br>
 
-# Previous deployments
+# 3 Previous deployments
 These have been turned OFF or DELETED to minimize (usually AWS) costs.  
 <!--For detailed history see [\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). This is (WIP) a historical record of deployments (especially AWS deployments that have been turned OFF or deleted to save costs).  -->
 
