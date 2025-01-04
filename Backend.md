@@ -33,28 +33,5 @@ Another version of a software stack is
 - MEVN[[26]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-26)
   - [Vue.js](https://en.wikipedia.org/wiki/Vue.js) (web application presentation)
 
-# Server side frameworks
-
-## JavaScript
-https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScript
 
 
-### NestJS 
-
-### NextJS
-
-
-## PYTHON
-https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#Python
-
-### Django
-
-### Flask
-
-
-
-
-
-
-[NestJS](https://en.wikipedia.org/wiki/NestJS)	10.4.15[[26]](https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#cite_note-wikidata-9fa457317aa0bfe8b1f035c6a62c313d71229402-v18-26) Edit this on Wikidata	2024-12-09; 23 days ago	[MIT License](https://en.wikipedia.org/wiki/MIT_License)
-[Next.js](https://en.wikipedia.org/wiki/Next.js)
