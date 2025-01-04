@@ -10,6 +10,7 @@ For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_ap
 - [web server](https://en.wikipedia.org/wiki/Web_server), 
 - [database](https://en.wikipedia.org/wiki/Database), and 
 - [programming language](https://en.wikipedia.org/wiki/Programming_language). 
+
 Another version of a software stack is 
 - operating system, 
 - [middleware](https://en.wikipedia.org/wiki/Middleware), 
