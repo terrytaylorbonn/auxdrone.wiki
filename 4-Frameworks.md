@@ -26,8 +26,7 @@ https://www.shapedivider.app/
 
 
 https://github.com/akashyap2013/PortFolio_Website
-![image](https://github.com/user-attachments/assets/e293b1e0-49a6-4e94-be18-5286396e6b48)
-
+![image](https://github.com/user-attachments/assets/fa29e0eb-e5c9-4e62-a6c1-9a8f0e673008)
 
 <br><br>
 
