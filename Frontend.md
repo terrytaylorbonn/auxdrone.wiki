@@ -17,7 +17,7 @@ OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
 
 # React / native
 
-- (2024/GIT/3hrs) [#266](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 25.0104 React Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=LDB4uaJ87e0 https://github.com/bradtraversy/react-crash-2024 <br> ![image](https://github.com/user-attachments/assets/bca281da-ef79-46d4-bfdc-3e1230c00088)
+- (2024/GIT/3hrs) [#266](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) #266_(OK)_react_TRAVERSY_v03_25.0104 React Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=LDB4uaJ87e0 https://github.com/bradtraversy/react-crash-2024 <br> ![image](https://github.com/user-attachments/assets/bca281da-ef79-46d4-bfdc-3e1230c00088)
 - ** (24.11!!/GIT-BRANCHES/265mins) React Native Full Course for Beginners | Complete All-in-One Tutorial | 4 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=WDunoPNBxKA&list=PL0Zuz27SZ-6OH3xackTS2KLcnmxx5wW7c&index=9 <br>  ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 - (21.12/GIT-NB/44mins) React JS Form Validation | Axios User Registration Form Submit | Beginners to Intermediate [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=brcHK3P6ChQ&list=PL0Zuz27SZ-6PRCpm9clX0WiBEMB70FWwd <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
