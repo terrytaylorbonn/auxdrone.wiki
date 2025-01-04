@@ -7,7 +7,8 @@ In [computing](https://en.wikipedia.org/wiki/Computing), a solution stack or sof
 
 <br>
 
-# Web stack (https://en.wikipedia.org/wiki/Solution_stack)
+# Web stack 
+(https://en.wikipedia.org/wiki/Solution_stack)
 
 For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_application), the architect defines the stack as the 
 - target [operating system](https://en.wikipedia.org/wiki/Operating_system), 
