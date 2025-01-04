@@ -33,6 +33,8 @@ I started the API sandbox part of this wiki in September 2024.
 
 <br>
 
+*Sections 3 and 4 will be renumbered (to 4 and 3) in the near future.*
+
 ![image](https://github.com/user-attachments/assets/bfea9769-9830-4ef6-86f0-7788a7231ddb)
 
 <br><br>
