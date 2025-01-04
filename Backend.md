@@ -1,6 +1,8 @@
 25.0104 
 
 
+#261_(OK)_mern_DAVE_v08_24.1229.docx COMPLETE STACK
+
 https://en.wikipedia.org/wiki/Solution_stack#Full-stack_developer
 
 "
