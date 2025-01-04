@@ -2,7 +2,7 @@
 
 <br><br>
 
-# HTML
+# 1 HTML
 
 
 
@@ -10,13 +10,13 @@
 <br><br>
 
 
-# Javascript
+# 2 Javascript
 
 <br><br>
 
 
 
-# CSS (Tailwind, boostrap, etc)
+# 3 CSS (Tailwind, boostrap, etc)
 
 
 <br><br>
