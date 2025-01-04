@@ -37,6 +37,14 @@ https://www.youtube.com/watch?v=Y6KDk5iyrYE <br>  ![image](https://github.com/us
 
 <br>
 
+## HONO (not sure about this)
+
+- (24.12/GIT/9mins) ([#246](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) #246_(OK)_hono_starter_kit_RASMIC Hono Starter Kit - FAST & Lightweight Typescript Backend [Ras Mic](https://www.youtube.com/@rasmic) https://www.youtube.com/watch?v=buonnaTgpLo <br> ![image](https://github.com/user-attachments/assets/bd411a3d-1fe8-4243-89f1-5cf256438a5e)
+
+
+
+<br>
+
 ## ASTRO.BUILD (not sure should put here)
 
 - (24.12-NEW/28mins) #256_(OK)_astro_20mins_PUBLIC_v02_24.1219.docx Astro 5.0 Crash Course [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=eQXG75XirdE <br> ![image](https://github.com/user-attachments/assets/e3b9a287-dd00-4978-acfa-047d5a86a10f)
