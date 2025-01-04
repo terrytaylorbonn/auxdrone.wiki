@@ -22,8 +22,7 @@ This part focuses on the framework (not the APIs/API-docs). Understanding these 
 
 https://www.shapedivider.app/
 
-![image](https://github.com/user-attachments/assets/27ffad4e-f6a1-445f-8aef-b66eb9e5286b)
-
+![image](https://github.com/user-attachments/assets/dfb7343f-a138-43d9-a7fc-fe52650184a9)
 
 
 https://github.com/akashyap2013/PortFolio_Website
