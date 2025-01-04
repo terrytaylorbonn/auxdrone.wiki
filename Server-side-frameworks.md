@@ -26,6 +26,8 @@ https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScrip
 https://www.youtube.com/watch?v=Y6KDk5iyrYE <br>  ![image](https://github.com/user-attachments/assets/adac29e4-d74f-44a6-b025-bb8892603713)
 - (API part NOT WORK) #105_(OK, kindof)_nextjs_tutorial_DAVE_GRAY_v01_24.1103.docx (ONLY CH1 worked) <br>
 ![image](https://github.com/user-attachments/assets/062ec1e1-a344-415b-8f63-c41277bce6f0)
+- JUNK (23.02/PLAYLIST) Next.js Tutorial for Beginners | Next.js 13 [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)  https://www.youtube.com/watch?v=6h649f2fB9Q&list=PL0Zuz27SZ-6Pk-QJIdGd1tGZEzy9RTgtj <br>  ![image](https://github.com/user-attachments/assets/b3d589ce-6502-4f24-9f20-d7e382cfed8b) He did this in the middle of a major version change, and tried to use the latest versions. Avoid.
+
 
 
 
