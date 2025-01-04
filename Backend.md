@@ -33,7 +33,9 @@ For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_ap
 <br>
 
 
-# Not-web stack (https://en.wikipedia.org/wiki/Solution_stack)
+-----------------
+
+xxxx#### Not-web stack (https://en.wikipedia.org/wiki/Solution_stack)
 
 Another version of a software stack is 
 - operating system, 
