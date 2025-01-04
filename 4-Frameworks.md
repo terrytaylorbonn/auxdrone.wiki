@@ -11,20 +11,4 @@ This part focuses on the framework (not the APIs/API-docs).
 
 ![image](https://github.com/user-attachments/assets/fad114c2-2028-4389-9230-483e6017471a)
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
---------------------------------
-
-# NOTES
-
-
-
-https://www.shapedivider.app/
-
-![image](https://github.com/user-attachments/assets/dfb7343f-a138-43d9-a7fc-fe52650184a9)
-
-
-https://github.com/akashyap2013/PortFolio_Website
-
-![image](https://github.com/user-attachments/assets/fa29e0eb-e5c9-4e62-a6c1-9a8f0e673008)
 
