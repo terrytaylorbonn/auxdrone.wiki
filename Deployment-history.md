@@ -44,12 +44,6 @@ Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaR
 
 <br>
 
-## Angular
-#### [#252](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Angular boilerplace VERCEL 24.1214 https://angular-boilerplate-omega-two.vercel.app/. 
-  - I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful. 
-
-<br>
-
 ## AWS
 - 5.2 EC2 django
   - **(ON) [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform) 24.1126**
@@ -85,6 +79,8 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 ## VERCEL
 
+- (ON) [#252](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Angular boilerplace VERCEL 24.1214 https://angular-boilerplate-omega-two.vercel.app/. 
+  - I usually startout by doing Youtube demos, but for this demo I did quite a lot based on input from Copilot (inline in VSCode) and (Chat) GPT. Both are amazingly accurate and helpful. 
 - (ON) #255_(OK-HALF)_astro_vercel_netlify_JQQUICK_v01_24.1218.docx https://afraid-ablation.vercel.app/
 - (ON) nextjs neon VERCEL #253_(OK)_nextjs_neon_vercel_TOM_v02_24.1217.docx https://comment-anon-3b99p3qq0-terry-taylors-projects.vercel.app/ 
 - (ON) (BASIC TEMPLATE ONLY) docusaurus VERCEL #250_(OK)_docusaurus_GPT_v01_24.1214 https://docusaurus-eight-sage.vercel.app/
