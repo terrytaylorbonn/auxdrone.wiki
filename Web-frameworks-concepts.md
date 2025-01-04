@@ -9,11 +9,11 @@ The goal of this page is to describe Evolution of frameworks
 - 4a "windows" for the browser??
 - 4b SPA 2003
 - 5 BOOTSTRAP 2011 twitter, TAILWIND
-- 6a REACT 2013
-- 6a2 REACT NATIVE 2013
-- 6b REACT ROUTER 
-- 6c REDUX 2015
 - 8 FRAMEWORKS CLIENT SIDE
+  - 6a REACT 2013
+  - 6a2 REACT NATIVE 2013
+  - 6b REACT ROUTER 
+  - 6c REDUX 2015
 - 9 FRAMEWORKS SERVER SIDE
 
 
