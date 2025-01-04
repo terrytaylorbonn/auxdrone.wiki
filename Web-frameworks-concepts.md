@@ -15,7 +15,7 @@ The goal of this page is to describe the evolution of web stacks/frameworks.
   - 6b REACT ROUTER 
   - 6c REDUX 2015
 - 9 FRAMEWORKS SERVER SIDE
-
+-10 OVERVIEW/CONCEPTS
 
 
 
@@ -195,6 +195,82 @@ https://en.wikipedia.org/wiki/Web_framework
 
 
 ![image](https://github.com/user-attachments/assets/1dd7b6d2-9a98-422c-8a87-bab79964c3a1)
+
+
+
+
+
+<br><br>
+
+
+-----------------
+
+<br><br>
+
+
+# 10 OVERVIEW/CONCEPTS 
+
+
+25.0104 
+
+
+https://en.wikipedia.org/wiki/Solution_stack#Full-stack_developer
+
+"
+In [computing](https://en.wikipedia.org/wiki/Computing), a solution stack or software stack is a set of [software](https://en.wikipedia.org/wiki/Software) subsystems or components needed to create a complete [platform](https://en.wikipedia.org/wiki/Computing_platform) such that no additional software is needed to support applications.[[1]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-CDESolution15-1) Applications are said to "run on" or "run on top of" the resulting platform.
+
+<br>
+
+## Web stack 
+(https://en.wikipedia.org/wiki/Solution_stack)
+
+For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_application), the architect defines the stack as the 
+- target [operating system](https://en.wikipedia.org/wiki/Operating_system), 
+- [web server](https://en.wikipedia.org/wiki/Web_server), 
+- [database](https://en.wikipedia.org/wiki/Database), and 
+- [programming language](https://en.wikipedia.org/wiki/Programming_language). 
+
+
+
+
+### OS-agnostic web stacks 
+- ME-N
+  - [MongoDB](https://en.wikipedia.org/wiki/MongoDB) (database)
+  - [Express.js](https://en.wikipedia.org/wiki/Express.js) (application controller layer)
+  - [Node.js](https://en.wikipedia.org/wiki/Node.js) (JavaScript runtime)
+- [MEAN](https://en.wikipedia.org/wiki/MEAN_(solution_stack))[[10]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-FramptonComplete18-10)
+  - [AngularJS](https://en.wikipedia.org/wiki/AngularJS)/[Angular](https://en.wikipedia.org/wiki/Angular_(web_framework)) (web application presentation)
+- [MERN](https://en.wikipedia.org/wiki/MEAN_(solution_stack))[[25]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-WilsonMERN18-25)
+  - [React.js](https://en.wikipedia.org/wiki/React.js) (web application presentation)
+- MEVN[[26]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-26)
+  - [Vue.js](https://en.wikipedia.org/wiki/Vue.js) (web application presentation)
+
+<br>
+
+
+-----------------
+
+<br>
+
+
+
+
+xxxx#### Not-web stack (https://en.wikipedia.org/wiki/Solution_stack)
+
+Another version of a software stack is 
+- operating system, 
+- [middleware](https://en.wikipedia.org/wiki/Middleware), 
+- database, and 
+- applications.
+[[2]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-2) Regularly, the components of a software stack are developed by different developers independently from one another.  
+
+
+
+
+
+
+
+
 
 
 
