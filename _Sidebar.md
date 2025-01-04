@@ -36,7 +36,7 @@
   - [4.1 Basic](Web-general) (HTML/CSS/JS)
   - [4.2 Front](Frontend)
   - [4.3 Back](Backend)
-  - [4.4 Server side](Server-side-frameworks)
+  - [4.4 Server side](Server-side-frameworks) (JS/Py)
 
 
 **[3 API management](3-API-management)** 25.0101
