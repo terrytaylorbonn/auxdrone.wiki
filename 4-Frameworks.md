@@ -26,13 +26,10 @@ https://www.shapedivider.app/
 
 
 https://github.com/akashyap2013/PortFolio_Website
+
 ![image](https://github.com/user-attachments/assets/fa29e0eb-e5c9-4e62-a6c1-9a8f0e673008)
 
-<br><br>
 
------------------------
-
-<br><br>
 
 # TERRY: FROM 1.2 .. deleted all the REST stuff (will be kept in 1.2) 
 
@@ -55,17 +52,6 @@ This page covers creating FRAMEWORKS with
 - (24.12/GIT/9mins) ([#246](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) #246_(OK)_hono_starter_kit_RASMIC Hono Starter Kit - FAST & Lightweight Typescript Backend [Ras Mic](https://www.youtube.com/@rasmic) https://www.youtube.com/watch?v=buonnaTgpLo <br> ![image](https://github.com/user-attachments/assets/bd411a3d-1fe8-4243-89f1-5cf256438a5e)
 
 
-
-#### 4 NEXTJS
-- ***(23.04/GIT) #106_(OK)_nextjs_react_TRAVERSY_v01_24.1104.docx Next.js 13 Crash Course | App Directory, React Server Components & More [Traversy Media](https://www.youtube.com/@TraversyMedia)
-https://www.youtube.com/watch?v=Y6KDk5iyrYE <br>  ![image](https://github.com/user-attachments/assets/adac29e4-d74f-44a6-b025-bb8892603713)
-- (API part NOT WORK) #105_(OK, kindof)_nextjs_tutorial_DAVE_GRAY_v01_24.1103.docx (ONLY CH1 worked) <br>
-![image](https://github.com/user-attachments/assets/062ec1e1-a344-415b-8f63-c41277bce6f0)
-
-
-
-#### 5 NESTJS
-- #101_(OK)_nestjs_v02_24.1102.docx DAVE GRAY https://www.youtube.com/playlist?list=PL0Zuz27SZ-6MexSAh5x1R3rU6Mg2zYBVr <br> ![image](https://github.com/user-attachments/assets/e5c7686e-ea42-46ad-9c08-7a8379b8e951) ![image](https://github.com/user-attachments/assets/b3d589ce-6502-4f24-9f20-d7e382cfed8b)
 
 #### 6 NODEJS
 - #209_(OK)_(61.X)_ts_express_node_STEELE_v01_24.1006.docx (24.1030 from 62) (really good video, javascript) https://www.udemy.com/course/pro-javascript/?couponCode=LEARNNOWPLANS <br>  ![image](https://github.com/user-attachments/assets/f61d7674-4b41-4a1c-9d60-6328ae57bcf5)
