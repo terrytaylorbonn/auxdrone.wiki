@@ -3,10 +3,10 @@
 This part focuses on the (web) framework (not the APIs/API-docs). 
 
 - [Concepts](Web-frameworks-concepts). My own attempt to explain the core concepts (historically).
-- [4.1 Base](Web-general) (HTML,CSS,JS). The basic for multi-page (no "windows" on a page) apps.
-- [4.2 Front](Frontend) (R,V,A).
-- [4.3 Back](Backend) (ME-N).
-- [4.4 Server side](Server-side-frameworks) (JS,Py).
+- [4.1 Base](Web-general) (HTML,CSS,JS). The basics for multi-page (no "windows" on a page) apps.
+- [4.2 Front](Frontend) (R,V,A). Frontend for SPA (single-page = "windows" on single page) web apps. React, Vue, Angular (for now).
+- [4.3 Back](Backend) (ME-N). Backend (ME-N for now) for web apps.
+- [4.4 Server side](Server-side-frameworks) (JS,Py). 
 
 <br>
 
