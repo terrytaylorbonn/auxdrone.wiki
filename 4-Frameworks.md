@@ -1,6 +1,6 @@
 25.0104 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This part focuses on (web) frameworks (not the APIs/API-docs). 
+This part focuses on (web) stacks/frameworks (not the APIs/API-docs). 
 
 
 
