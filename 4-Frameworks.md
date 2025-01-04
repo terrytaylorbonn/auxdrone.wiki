@@ -10,7 +10,7 @@ This part focuses on (web) stacks/frameworks (not the APIs/API-docs).
 - [4.1 Base](Web-general) (HTML,CSS,JS). The basics for multi-page (no "windows" on a page) apps.
 - [4.2 Frontend](Frontend) (React, Vue, Angular). In section "1 Localhost" created APIs/API-docs for the backend. In this subsection create frontends (and deploy).
 - [4.3 Full stack](Stack) (MERN). Now create tightly integration full stacks.
-- [4.4 Backend (server side)](Server-side-frameworks) (JS,Py). Includes any "leftover" backend/server-side examples.
+- [4.4 Backend (server side)](Server-side-frameworks) (JS,Py). Includes any "leftover" backend/server-side topics/examples.
 
 
 
