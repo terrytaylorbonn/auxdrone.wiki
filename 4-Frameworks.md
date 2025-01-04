@@ -9,8 +9,7 @@ This part focuses on the framework (not the APIs/API-docs). Understanding these 
 - [4.4 Server side](https://github.com/terrytaylorbonn/auxdrone/wiki/Server-side-frameworks) (JS,Py)
 
 
-![image](https://github.com/user-attachments/assets/122f3cd1-5987-415b-9ba1-eb0c279d22a4)
-
+![image](https://github.com/user-attachments/assets/fad114c2-2028-4389-9230-483e6017471a)
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
