@@ -31,11 +31,11 @@
   - [*(2.6 Notes)*](2.6-Deploy-todo)
 
 
-**[4 Web stack](4-Frameworks)** 25.0104
+**[4 Stacks](4-Frameworks)** 25.0104
   - [4.1 General](Web-general)
     - [Concepts](Web-frameworks-concepts) 25.0102
-  - [4.2 Front](Frontend)
-  - [4.3 Back](Backend)
+  - [4.2 Web front](Frontend)
+  - [4.3 Web back](Backend)
   - [4.4 Server side FW](Server-side-frameworks)
 
 
