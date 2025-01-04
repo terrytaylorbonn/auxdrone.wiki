@@ -114,7 +114,22 @@ https://youtu.be/lCxcTsOHrjo?t=9415
 
 <br>
 
-## 6a REACT 2013
+
+## 8 FRAMEWORKS CLIENT SIDE
+
+https://en.wikipedia.org/wiki/Web_framework
+
+![image](https://github.com/user-attachments/assets/c6de6b94-6c72-41b5-981c-8e81af8526e5)
+
+
+![image](https://github.com/user-attachments/assets/84041366-4d07-4761-aea6-8e31a36ce5ee)
+
+<br>
+
+
+
+
+### 8-6a REACT 2013
 
 https://en.wikipedia.org/wiki/React_(software)
 
@@ -123,7 +138,7 @@ https://en.wikipedia.org/wiki/React_(software)
 
 <br>
 
-## 6a2 REACT NATIVE 2015
+### 8-6a2 REACT NATIVE 2015
 
 https://en.wikipedia.org/wiki/React_Native
 
@@ -132,7 +147,7 @@ https://en.wikipedia.org/wiki/React_Native
 
 <br>
 
-## 6b REACT ROUTER 
+### 8-6b REACT ROUTER 
 
 https://reactrouter.com/tutorials/address-book
 
@@ -142,7 +157,7 @@ https://reactrouter.com/tutorials/address-book
 
 <br>
 
-## 6c REDUX 2015
+### 8-6c REDUX 2015
 
 https://en.wikipedia.org/wiki/Redux_(JavaScript_library)
 
@@ -170,16 +185,6 @@ https://react-redux.js.org/tutorials/connect
 <br>
 
 
-## 8 FRAMEWORKS CLIENT SIDE
-
-https://en.wikipedia.org/wiki/Web_framework
-
-![image](https://github.com/user-attachments/assets/c6de6b94-6c72-41b5-981c-8e81af8526e5)
-
-
-![image](https://github.com/user-attachments/assets/84041366-4d07-4761-aea6-8e31a36ce5ee)
-
-<br>
 
 ## 9 FRAMEWORKS SERVER SIDE
 
