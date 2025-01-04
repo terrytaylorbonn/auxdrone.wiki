@@ -37,6 +37,7 @@
   - [4.2 Front](Frontend) (R,V,A)
   - [4.3 Back](Backend) (ME-N)
   - [4.4 Server side](Server-side-frameworks) (JS,Py)
+  - [*(4.5 Notes)*](4.5-Web-stacks-notes)
 
 
 **[3 API management](3-API-management)** 25.0101
