@@ -34,7 +34,7 @@
 **[4 Web stacks](4-Frameworks)** 25.0104
   - [Concepts](Web-frameworks-concepts)
   - [4.1 Basic](Web-general) (HTML/CSS/JS)
-  - [4.2 Front](Frontend) 
+  - [4.2 Front](Frontend) (R,V,A)
   - [4.3 Back](Backend) (ME-N)
   - [4.4 Server side](Server-side-frameworks) (JS/Py)
 
