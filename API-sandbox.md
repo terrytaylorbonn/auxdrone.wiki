@@ -21,7 +21,7 @@ I started the API sandbox part of this wiki in September 2024.
   - Dedicated hosting platforms (Netlify, Vercel, Render, etc).
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
-- [4 Web frameworks](4-Front-end) 
+- [4 Stacks/Framworks](4-Front-end) 
   - OS-agnostic web stacks (MERN, etc)
   - Server-side frameworks (Javascript, Python)
 - [3 API management](3-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
