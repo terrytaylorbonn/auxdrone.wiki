@@ -6,16 +6,20 @@ TOC
 - 2 Front end frameworks
 - 3 BACK
 
-
+<br><br>
 
 # 0 OVERVIEW 
 
+
+<br><br>
 
 # 1 FULL STACK (MERN)
 
 
 
 #261_(OK)_mern_DAVE_v08_24.1229.docx COMPLETE STACK
+
+<br><br>
 
 # 2 Front end frameworks
 
@@ -67,6 +71,8 @@ OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
 
 ## Angular
 
+
+<br><br>
 
 # 3 BACK #########################################
 
