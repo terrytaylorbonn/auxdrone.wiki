@@ -1,18 +1,5 @@
 25.0104
 
-TOC 
-
-- 2 Front end frameworks
-
-
-<br><br>
-
-
-
-
-# 2 Front end frameworks
-
-
 OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
 - [MEAN](https://en.wikipedia.org/wiki/MEAN_(solution_stack))[[10]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-FramptonComplete18-10)
   - [AngularJS](https://en.wikipedia.org/wiki/AngularJS)/[Angular](https://en.wikipedia.org/wiki/Angular_(web_framework)) (web application presentation)
