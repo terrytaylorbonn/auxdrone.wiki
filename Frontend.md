@@ -1,17 +1,13 @@
 25.0104
 
 TOC 
-- 0 OVERVIEW 
 - 1 FULL STACK (MERN)
 - 2 Front end frameworks
 - 3 BACK
+- 4 OVERVIEW/CONCEPTS 
 
 <br><br>
 
-# 0 OVERVIEW 
-
-
-<br><br>
 
 # 1 FULL STACK (MERN)
 
@@ -77,6 +73,16 @@ OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
 # 3 BACK #########################################
 
 
+
+### NODEJS
+- #209_(OK)_(61.X)_ts_express_node_STEELE_v01_24.1006.docx (24.1030 from 62) (really good video, javascript) https://www.udemy.com/course/pro-javascript/?couponCode=LEARNNOWPLANS <br>  ![image](https://github.com/user-attachments/assets/f61d7674-4b41-4a1c-9d60-6328ae57bcf5)
+- #264_()_nodejs_express_mongo_DAVE_v01_24.1230.docx
+
+<br><br>
+
+# 4 OVERVIEW/CONCEPTS 
+
+
 25.0104 
 
 
@@ -114,10 +120,7 @@ For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_ap
 <br>
 
 
-### NODEJS
-- #209_(OK)_(61.X)_ts_express_node_STEELE_v01_24.1006.docx (24.1030 from 62) (really good video, javascript) https://www.udemy.com/course/pro-javascript/?couponCode=LEARNNOWPLANS <br>  ![image](https://github.com/user-attachments/assets/f61d7674-4b41-4a1c-9d60-6328ae57bcf5)
-- #264_()_nodejs_express_mongo_DAVE_v01_24.1230.docx
-
+<br><br><br><br><br><br><br><br><br><br>
 
 
 
