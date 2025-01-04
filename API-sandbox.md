@@ -33,7 +33,7 @@ I started the API sandbox part of this wiki in September 2024.
 
 <br>
 
-![image](https://github.com/user-attachments/assets/56dd9c71-833c-4cd6-858d-b4674353f8e2)
+![image](https://github.com/user-attachments/assets/bfea9769-9830-4ef6-86f0-7788a7231ddb)
 
 <br><br>
 
