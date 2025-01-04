@@ -1,5 +1,6 @@
 25.0104 
 
+
 https://en.wikipedia.org/wiki/Solution_stack#Full-stack_developer
 
 "
@@ -36,6 +37,8 @@ For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_ap
 
 ## NODEJS
 - #209_(OK)_(61.X)_ts_express_node_STEELE_v01_24.1006.docx (24.1030 from 62) (really good video, javascript) https://www.udemy.com/course/pro-javascript/?couponCode=LEARNNOWPLANS <br>  ![image](https://github.com/user-attachments/assets/f61d7674-4b41-4a1c-9d60-6328ae57bcf5)
+- #264_()_nodejs_express_mongo_DAVE_v01_24.1230.docx
+
 
 
 
