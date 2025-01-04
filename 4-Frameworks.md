@@ -8,7 +8,5 @@ This part focuses on the framework (not the APIs/API-docs).
 - [4.3 Back](https://github.com/terrytaylorbonn/auxdrone/wiki/Backend) (ME-N)
 - [4.4 Server side](https://github.com/terrytaylorbonn/auxdrone/wiki/Server-side-frameworks) (JS,Py)
 
-
-![image](https://github.com/user-attachments/assets/fad114c2-2028-4389-9230-483e6017471a)
-
+![image](https://github.com/user-attachments/assets/73bdfe71-e148-43d1-82f0-e61c65c9c86e)
 
