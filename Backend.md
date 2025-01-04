@@ -7,7 +7,7 @@ In [computing](https://en.wikipedia.org/wiki/Computing), a solution stack or sof
 
 <br>
 
-# Web stack
+# Web stack (https://en.wikipedia.org/wiki/Solution_stack)
 
 For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_application), the architect defines the stack as the 
 - target [operating system](https://en.wikipedia.org/wiki/Operating_system), 
@@ -18,7 +18,7 @@ For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_ap
 
 
 
-## OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
+## OS-agnostic web stacks 
 - ME-N
   - [MongoDB](https://en.wikipedia.org/wiki/MongoDB) (database)
   - [Express.js](https://en.wikipedia.org/wiki/Express.js) (application controller layer)
@@ -33,7 +33,7 @@ For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_ap
 <br>
 
 
-# Not-web stack
+# Not-web stack (https://en.wikipedia.org/wiki/Solution_stack)
 
 Another version of a software stack is 
 - operating system, 
