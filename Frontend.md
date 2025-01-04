@@ -21,7 +21,20 @@ OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
 - ** (24.11!!/GIT-BRANCHES/265mins) React Native Full Course for Beginners | Complete All-in-One Tutorial | 4 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=WDunoPNBxKA&list=PL0Zuz27SZ-6OH3xackTS2KLcnmxx5wW7c&index=9 <br>  ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 - (21.12/GIT-NB/44mins) React JS Form Validation | Axios User Registration Form Submit | Beginners to Intermediate [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=brcHK3P6ChQ&list=PL0Zuz27SZ-6PRCpm9clX0WiBEMB70FWwd <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
+## React router
+
+- #268_(OK)_react_router_7_REMIX_v02_25.0104 React Router 7 Tutorial [Remix](https://www.youtube.com/@Remix-Run) https://www.youtube.com/watch?v=pw8FAg07kdo <br> ![image](https://github.com/user-attachments/assets/6e1cac0f-fcd8-4adb-b504-b245476a3bf5)
+
+
+
+
+## React redux
+
+
+
+
 <br> 
+
 
 
 
