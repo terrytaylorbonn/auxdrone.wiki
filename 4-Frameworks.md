@@ -12,3 +12,6 @@ This part focuses on the (web) framework (not the APIs/API-docs).
 
 ![image](https://github.com/user-attachments/assets/73bdfe71-e148-43d1-82f0-e61c65c9c86e)
 
+Note: Another example using Django / Flask (not sure supposed to do things this way, but it worked).
+
+![image](https://github.com/user-attachments/assets/1657eb96-597e-47e7-a342-7522c9e82c3c)
