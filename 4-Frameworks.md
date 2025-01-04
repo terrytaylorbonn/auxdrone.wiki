@@ -30,13 +30,6 @@ https://github.com/akashyap2013/PortFolio_Website
 ![image](https://github.com/user-attachments/assets/e293b1e0-49a6-4e94-be18-5286396e6b48)
 
 
----------------
-//github.com/user-attachments/assets/f2865c81-9653-4613-bed2-faced5c488a2)
-
-
-
-
-
 <br><br>
 
 -----------------------
