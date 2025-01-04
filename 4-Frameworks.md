@@ -1,4 +1,4 @@
-25.0101 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0104 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This part focuses on the framework (not the APIs/API-docs). Understanding these frameworks to some degree is big plus when working with APIs.
 
