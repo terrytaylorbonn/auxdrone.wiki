@@ -8,5 +8,7 @@ This part focuses on the (web) framework (not the APIs/API-docs).
 - [4.3 Back](Backend) (ME-N).
 - [4.4 Server side](Server-side-frameworks) (JS,Py).
 
+<br>
+
 ![image](https://github.com/user-attachments/assets/73bdfe71-e148-43d1-82f0-e61c65c9c86e)
 
