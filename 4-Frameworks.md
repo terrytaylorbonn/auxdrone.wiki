@@ -31,19 +31,6 @@ https://github.com/akashyap2013/PortFolio_Website
 
 
 
-# TERRY: FROM 1.2 .. deleted all the REST stuff (will be kept in 1.2) 
-
-24.1219 (1127,0922)  [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
- 
-This page covers creating FRAMEWORKS with 
-1. HONO
-1. DJANGO
-1. NETLIFY
-1. NEXTJS
-1. NESTJS
-1. NODEJS
-1. FLASK
-1. FASTAPI
 
 
 <br>
