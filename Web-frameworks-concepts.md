@@ -15,7 +15,7 @@ The goal of this page is to describe the evolution of web stacks/frameworks.
   - 6b REACT ROUTER 
   - 6c REDUX 2015
 - 9 FRAMEWORKS SERVER SIDE
--10 OVERVIEW/CONCEPTS
+- 10 OVERVIEW/CONCEPTS
 
 
 
