@@ -68,6 +68,9 @@ https://en.wikipedia.org/wiki/Web_design
 
 ## 4a "windows" for the browser??
 
+![image](https://github.com/user-attachments/assets/1f99b8dd-155d-47f4-80ac-b337d6926bff)
+
+
 <br>
 
 ## 4b SPA 2003
