@@ -24,7 +24,9 @@
 
 ## Tailwind
 
-- **(22.10/GIT-BRANCHES/180mins) Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=lCxcTsOHrjo&t=51s <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
+
+
+- **(22.10/GIT-BRANCHES/180mins) [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) #267_(OK)_tailwind_render_DAVE_v02_25.0102.docx Tailwind CSS https://two67-tailwind.onrender.com/ Tailwind CSS Full Course for Beginners | Complete All-in-One Tutorial  https://www.youtube.com/watch?v=lCxcTsOHrjo&t=51s <br> ![image](https://github.com/user-attachments/assets/8656dbde-7b65-4d38-b346-79b1d81af324)
 
 <br>
 
