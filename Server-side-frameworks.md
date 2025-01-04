@@ -47,7 +47,7 @@ https://www.youtube.com/watch?v=Y6KDk5iyrYE <br>  ![image](https://github.com/us
 
 <br>
 
-## ASTRO.BUILD (not sure should put here)
+## ASTRO.BUILD
 
 - (ON) https://glistening-beijinho-65bd06.netlify.app/ #260_(OK-HALF)_astro_blog_INPUBLIC_v02_24.1222.docx About half of it works (a real rats nest of programming).
 - (24.12-NEW/28mins) #256_(OK)_astro_20mins_PUBLIC_v02_24.1219.docx Astro 5.0 Crash Course [Coding in Public](https://www.youtube.com/@CodinginPublic) https://www.youtube.com/watch?v=eQXG75XirdE <br> ![image](https://github.com/user-attachments/assets/e3b9a287-dd00-4978-acfa-047d5a86a10f)
