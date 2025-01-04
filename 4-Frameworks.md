@@ -3,8 +3,8 @@
 This part focuses on the (web) framework (not the APIs/API-docs). 
 
 - [Concepts](Web-frameworks-concepts).
-- [4.1 Base](/Web-general) (HTML,CSS,JS).
-- [4.2 Front](/Frontend) (R,V,A).
+- [4.1 Base](Web-general) (HTML,CSS,JS).
+- [4.2 Front](Frontend) (R,V,A).
 - [4.3 Back](Backend) (ME-N).
 - [4.4 Server side](Server-side-frameworks) (JS,Py).
 
