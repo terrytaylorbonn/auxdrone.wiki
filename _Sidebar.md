@@ -32,11 +32,11 @@
 
 
 **[4 Web stack](4-Frameworks)** 25.0104
-  - [3.1 General](Web-general)
+  - [4.1 General](Web-general)
     - [Concepts](Web-frameworks-concepts) 25.0102
-  - [3.2 Front](Frontend)
-  - [3.3 Back](Backend)
-  - [3.4 Server side FW](Server-side-frameworks)
+  - [4.2 Front](Frontend)
+  - [4.3 Back](Backend)
+  - [4.4 Server side FW](Server-side-frameworks)
 
 
 **[3 API management](3-API-management)** 25.0101
