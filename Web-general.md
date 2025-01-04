@@ -39,7 +39,7 @@ Dying :)
 
 
 
-![image](https://github.com/user-attachments/assets/80d829dd-35f8-4f0b-9a8a-ad18844ed645) 
+![image](https://github.com/user-attachments/assets/55f608c0-a8a8-4107-8851-f2ca23ad3acc)
 
 - Learn Bootstrap in less than 20 minutes - Responsive Website Tutorial [Raddy](https://www.youtube.com/@RaddyDev) https://www.youtube.com/watch?v=eow125xV5-c <br> ![image](https://github.com/user-attachments/assets/035bab23-db98-4009-9f2c-2853822205cc)
 
