@@ -16,7 +16,8 @@ This part focuses on (web) frameworks (not the APIs/API-docs).
 
 <br>
 
-![image](https://github.com/user-attachments/assets/73bdfe71-e148-43d1-82f0-e61c65c9c86e)
+![image](https://github.com/user-attachments/assets/6d51abde-ff59-45f7-9701-40e8a2bf24a8)
+
 
 Note: Another example using Django / Flask (not sure supposed to do things this way, but it worked).
 
