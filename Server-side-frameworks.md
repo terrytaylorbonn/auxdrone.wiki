@@ -42,6 +42,18 @@ https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScrip
 # PYTHON
 https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#Python
 
-### Django
+<br>
 
-### Flask
+## Django
+
+- (24.01/GIT) ([#112](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) #112_(#109)_(OK)_django_beginners_tutorial_DAVE_v01_24.1108.docx Python Django Introduction and Beginners Tutorial [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)  https://www.youtube.com/watch?v=qcJZN1pvG6A  <br> ![image](https://github.com/user-attachments/assets/b3d589ce-6502-4f24-9f20-d7e382cfed8b)
+- (23.07/20mins/SLOP) ([#111](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) #111_(OK)_django_20_TIM_v01_24.1108.docx Learn Django in 20 Minutes!! [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=nGIg40xs9e4&t=227s <br> ![image](https://github.com/user-attachments/assets/d18a1e62-3930-4d56-bf95-f531dd08cbf1)
+- (24.04/GIT/200mins) ([#109](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) #109_(OK)_(#28)_django_DaveGray_v03_24.0916.docx  Python Django Full Course for Beginners | Complete All-in-One Tutorial | 3 Hours [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)  https://www.youtube.com/watch?v=Rp5vd34d-z4 <br> ![image](https://github.com/user-attachments/assets/b3d589ce-6502-4f24-9f20-d7e382cfed8b)
+- (24.03/GIT/140mins) ([#108](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) #108_(OK_90%)_django_react_TIM_v03_24.1107.docx  Django & React Web App Tutorial - Authentication, Databases, Deployment & More.. [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=c-QsfbznSXI  **the last few chatpers did not work.. choreo redid their UI, and something wrong in Tim's description, something missing** <br> ![image](https://github.com/user-attachments/assets/4510653c-ba96-4fd9-bd62-0d12d0ce5202)
+
+
+
+
+<br>
+
+## Flask
