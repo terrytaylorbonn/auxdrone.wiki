@@ -8,11 +8,9 @@ This part focuses on (web) frameworks (not the APIs/API-docs).
 
 - [Concepts](Web-frameworks-concepts). My own attempt to explain the core concepts (historically).
 - [4.1 Base](Web-general) (HTML,CSS,JS). The basics for multi-page (no "windows" on a page) apps.
-
-
-[4.2 Frontend](Frontend) (React, Vue, Angular)
-[4.3 Full stack](Stack) (MERN)
-[4.4 Backend (server side)](Server-side-frameworks) (JS,Py)
+- [4.2 Frontend](Frontend) (React, Vue, Angular)
+- [4.3 Full stack](Stack) (MERN)
+- [4.4 Backend (server side)](Server-side-frameworks) (JS,Py)
 
 
 
