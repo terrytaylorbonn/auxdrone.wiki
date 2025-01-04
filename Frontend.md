@@ -1,4 +1,4 @@
-25.0104
+25.0104 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
 - [MEAN](https://en.wikipedia.org/wiki/MEAN_(solution_stack))[[10]](https://en.wikipedia.org/wiki/Solution_stack#cite_note-FramptonComplete18-10)
