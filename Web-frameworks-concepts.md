@@ -1,6 +1,6 @@
-25.0103
+25.0104
 
-The goal of this page is to describe Evolution of frameworks
+The goal of this page is to describe the evolution of web stacks/frameworks.
 
 - 1 HTML 1991/1995
 - 2 DOM, JSCRIPT 1995
