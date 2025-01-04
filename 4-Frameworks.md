@@ -12,8 +12,6 @@ This part focuses on the framework (not the APIs/API-docs). Understanding these 
 ![image](https://github.com/user-attachments/assets/122f3cd1-5987-415b-9ba1-eb0c279d22a4)
 
 
-- Add VS C#?
-
 
 <br> 
 
