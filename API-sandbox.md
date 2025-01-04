@@ -1,4 +1,4 @@
-25.0102 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0104 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <br>
 
@@ -21,8 +21,8 @@ I started the API sandbox part of this wiki in September 2024.
   - Dedicated hosting platforms (Netlify, Vercel, Render, etc.
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
-- [3 API management](3-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [4 Web frameworks](4-Front-end) (React, Tailwind, Vue, Bootstrap, Astro, Django, etc).
+- [3 API management](3-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [5 Other](5-Other) (Git, other AWS, etc).
 
 <br>
