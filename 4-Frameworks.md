@@ -1,6 +1,6 @@
 25.0104 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This part focuses on the (web) framework (not the APIs/API-docs). 
+This part focuses on (web) frameworks (not the APIs/API-docs). 
 
 - [Concepts](Web-frameworks-concepts). My own attempt to explain the core concepts (historically).
 - [4.1 Base](Web-general) (HTML,CSS,JS). The basics for multi-page (no "windows" on a page) apps.
