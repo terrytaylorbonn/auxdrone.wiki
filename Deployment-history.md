@@ -18,6 +18,8 @@ Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaR
 
 # 1 Need to deploy
 
+
+#### (2024/GIT/3hrs) [#266](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) #266_(OK)_react_TRAVERSY_v03_25.0104 React Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=LDB4uaJ87e0 https://github.com/bradtraversy/react-crash-2024 <br>
 ![image](https://github.com/user-attachments/assets/4715e637-b202-461f-b318-62e6cf3b51dd)
 
 
