@@ -54,5 +54,6 @@ Dying :)
 
 # Javascript
 
+- (21.05) Serverless Functions in JavaScript | Build Netlify Serverless Functions with JavaScript [Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode) https://www.youtube.com/watch?v=J7RKx8f4Frs <br>  ![image](https://github.com/user-attachments/assets/b3d589ce-6502-4f24-9f20-d7e382cfed8b)
 
 
