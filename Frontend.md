@@ -80,6 +80,11 @@ OS-agnostic web stacks (https://en.wikipedia.org/wiki/Solution_stack)
 
 <br><br>
 
+-----------------
+
+<br><br>
+
+
 # 4 OVERVIEW/CONCEPTS 
 
 
@@ -120,13 +125,12 @@ For example, to develop a [web application](https://en.wikipedia.org/wiki/Web_ap
 <br>
 
 
-<br><br><br><br><br><br><br><br><br><br>
-
-
-
-
-
 -----------------
+
+<br>
+
+
+
 
 xxxx#### Not-web stack (https://en.wikipedia.org/wiki/Solution_stack)
 
