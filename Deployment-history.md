@@ -19,13 +19,11 @@ Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaR
 # 1 Need to deploy
 
 
-#### (2024/GIT/3hrs) [#266](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) #266_(OK)_react_TRAVERSY_v03_25.0104 React Crash Course 2024 [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=LDB4uaJ87e0 https://github.com/bradtraversy/react-crash-2024 <br>
-![image](https://github.com/user-attachments/assets/4715e637-b202-461f-b318-62e6cf3b51dd)
-
-
-
+#### [#266](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 25.0104 React TRAVERSY 
+  - Runs locally.<br>
+  ![image](https://github.com/user-attachments/assets/4715e637-b202-461f-b318-62e6cf3b51dd)
 #### [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 24.12.31 MERN (Mongo, Express, React, Node) + GraphQL
-  - Runs locally, still need to deploy to Render.<br>
+  - Runs locally.<br>
   ![image](https://github.com/user-attachments/assets/c6269a1d-38be-4f58-b6fa-01cc2ac7512b) ![image](https://github.com/user-attachments/assets/70e38801-5a66-4dfe-b69f-f750dcf45f56)
 
 <br><br> 
