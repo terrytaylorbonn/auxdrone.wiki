@@ -31,7 +31,7 @@
   - [*(2.6 Notes)*](2.6-Deploy-todo)
 
 
-**[4 Stacks/Frameworks](4-Frameworks)** 25.0104
+**[4 Stacks/frameworks](4-Frameworks)** 25.0104
   - [Concepts](Web-frameworks-concepts)
   - [4.1 Base](Web-general) (HTML,JS,CSS)
   - [4.2 Front](Frontend) (R,V,A)
