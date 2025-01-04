@@ -7,13 +7,35 @@ Server side frameworks
 # JavaScript
 https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScript
 
+<br>
+
 ## Express.js
+
+<br>
 
 ## NestJS 
 
+- #101_(OK)_nestjs_v02_24.1102.docx DAVE GRAY https://www.youtube.com/playlist?list=PL0Zuz27SZ-6MexSAh5x1R3rU6Mg2zYBVr <br> ![image](https://github.com/user-attachments/assets/e5c7686e-ea42-46ad-9c08-7a8379b8e951) ![image](https://github.com/user-attachments/assets/b3d589ce-6502-4f24-9f20-d7e382cfed8b)
+
+
+<br>
+
 ## Next.js
 
+- ***(23.04/GIT) #106_(OK)_nextjs_react_TRAVERSY_v01_24.1104.docx Next.js 13 Crash Course | App Directory, React Server Components & More [Traversy Media](https://www.youtube.com/@TraversyMedia)
+https://www.youtube.com/watch?v=Y6KDk5iyrYE <br>  ![image](https://github.com/user-attachments/assets/adac29e4-d74f-44a6-b025-bb8892603713)
+- (API part NOT WORK) #105_(OK, kindof)_nextjs_tutorial_DAVE_GRAY_v01_24.1103.docx (ONLY CH1 worked) <br>
+![image](https://github.com/user-attachments/assets/062ec1e1-a344-415b-8f63-c41277bce6f0)
+
+
+
+
+
+<br>
+
 ## Fastify
+
+<br>
 
 ## ASTRO.BUILD (not sure should put here)
 
