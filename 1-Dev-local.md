@@ -1,7 +1,7 @@
-24.1231 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0105 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-Development on local machine:
+APIs/API-docs (on local machine):
 - [1.2 APIs](1.2-API-only). Building APIs (using Hono, Django, Netlify, Nextjs, Nestjs, Nodejs, Flask, FastAPI, etc).
   - [API concepts](API-concepts). Conceptual overview of the historical development of APIs.
   - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms). Creating the basic API skeleton with Vercel, Netlify, etc (#2 in diagram below).
