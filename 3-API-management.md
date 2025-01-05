@@ -70,6 +70,11 @@ Build your first Hello Mule application | Getting Started with MuleSoft [MuleSof
 
 # NOTES
 
+Apigee: Full-lifecycle API management [Google Cloud Tech](https://www.youtube.com/@googlecloudtech) https://www.youtube.com/watch?v=-okdOGsitm8
+
+![image](https://github.com/user-attachments/assets/e9f070e9-14d5-45d5-b6e2-2e30ea6cc691)
+
+
 
 - (5ya/20mins) A Tour of Different API Management Architectures [Nordic APIs](https://www.youtube.com/@nordicapis) https://www.youtube.com/watch? <br> v=oj3GD2xX0FY <br> ![image](https://github.com/user-attachments/assets/b2079a2c-f21b-447c-a6cc-31ae8872b9dc)
 
