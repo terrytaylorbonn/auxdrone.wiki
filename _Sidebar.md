@@ -14,7 +14,7 @@
     - [Selected examples](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
   - ["AI"](AI) 
 
-**[1 Localhost](1-Dev-local)**  
+**[1 APIs/API-docs](1-Dev-local)**  
   - [1.2 APIs](1.2-API-only) 
     - [API concepts](API-concepts)
     - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
