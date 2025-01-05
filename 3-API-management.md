@@ -99,3 +99,14 @@ xxxxx
 - https://konghq.com/
 
 <!-- - [(IBM/Mule/Apigee/Kong)](https://github.com/terrytaylorbonn/auxdrone/wiki/API-management) -->
+
+
+
+https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQGxKe6u-rhaHg%2Farticle-inline_image-shrink_1500_2232%2Farticle-inline_image-shrink_1500_2232%2F0%2F1703672157700%3Fe%3D2147483647%26v%3Dbeta%26t%3DzciJr6vAgrCJ6SJXmSMN-jAg1plq6twcPppFgTjdmWw&tbnid=gaDmzBxHMaBLiM&vet=10CBwQxiAoCWoXChMI6NOuv8LfigMVAAAAAB0AAAAAEB8..i&imgrefurl=https%3A%2F%2Fwww.linkedin.com%2Fpulse%2Fload-balancer-vs-forward-proxy-reverse-api-gateway-rocky-bhatia-nlnec&docid=hrkU1Wn24BoagM&w=1059&h=1500&itg=1&q=reverse%20proxy&ved=0CBwQxiAoCWoXChMI6NOuv8LfigMVAAAAAB0AAAAAEB8  
+
+![image](https://github.com/user-attachments/assets/37faf7ad-5d1b-4f82-9134-cb759885c9b7)
+
+
+https://medium.com/@batuhankaraduman/what-is-proxy-server-differences-between-proxy-reverse-proxy-7de5d14c4458 
+
+![image](https://github.com/user-attachments/assets/58654c00-3d09-496b-b4d6-1cc0cb533e4f)
