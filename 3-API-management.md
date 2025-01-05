@@ -70,6 +70,16 @@ Build your first Hello Mule application | Getting Started with MuleSoft [MuleSof
 
 # NOTES
 
+
+- (5ya/20mins) A Tour of Different API Management Architectures [Nordic APIs](https://www.youtube.com/@nordicapis) https://www.youtube.com/watch? <br> v=oj3GD2xX0FY <br> ![image](https://github.com/user-attachments/assets/b2079a2c-f21b-447c-a6cc-31ae8872b9dc)
+
+
+![image](https://github.com/user-attachments/assets/9627f571-77e2-49dc-8e89-8b990d77b6b0)
+![image](https://github.com/user-attachments/assets/3bd40cf3-d34d-47f9-921f-cece516d0581)
+
+
+xxxxx
+
 - https://cloud.google.com/apigee?hl=en
 - https://console.cloud.google.com/apigee/setup/eval?hl=en&inv=1&invt=Abja2Q&project=astute-backup-430414-e3
 - https://anypoint.mulesoft.com/login/signup?apintent=generic
