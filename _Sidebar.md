@@ -22,14 +22,6 @@
   - [1.4 Tools](1.4-Swagger)
   - [*(1.5 Notes)*](1.5-API-todo)
 
-**[2 Deployment](2-Deploy)**
-  - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
-  - [2.2 AWS](2.2-AWS) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
-  - [2.3 GCP/Azure](2.3-GCP)
-  - [2.4 Terraform](2.4-Terraform)
-  - [2.5 CI/CD](2.5-CICD)
-  - [*(2.6 Notes)*](2.6-Deploy-todo)
-
 
 **[4 Stacks/frameworks](4-Frameworks)** 25.0104
   - [Concepts](Web-frameworks-concepts)
@@ -38,6 +30,16 @@
   - [4.3 Full stack](Stack) (MERN) 
   - [4.4 Backend (server side)](Server-side-frameworks) (JS,Py)
   - [*(4.5 Notes)*](4.5-Web-stacks-notes)
+
+
+
+**[2 Deployment](2-Deploy)**
+  - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
+  - [2.2 AWS](2.2-AWS) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
+  - [2.3 GCP/Azure](2.3-GCP)
+  - [2.4 Terraform](2.4-Terraform)
+  - [2.5 CI/CD](2.5-CICD)
+  - [*(2.6 Notes)*](2.6-Deploy-todo)
 
 
 **[3 API management](3-API-management)** 25.0101
