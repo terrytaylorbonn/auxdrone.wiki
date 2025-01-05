@@ -9,7 +9,7 @@ This wiki focuses on APIs and AI drones.
 <br>
 
 - **[API sandbox](API-sandbox)**. I started the API sandbox [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs) in Sep 2024, focusing on tech demos for:
-  - 1 Localhost-based APIs/API-docs 
+  - 1 APIs/API-docs 
   - 4 Stacks/frameworks *(moved 25.0105; still need to renumber wiki title numbering)*
   - 2 [Deployed](Deployment-history) APIs/API-docs, stacks/frameworks  
   - 3 API management 
