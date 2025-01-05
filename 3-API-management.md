@@ -9,6 +9,10 @@ API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ...
 # TODO 25.0101
 I have only limited experience (with ApiGee several years ago) with these tools. So for now just collecting ideas.
 
+![image](https://github.com/user-attachments/assets/ce823f6b-f91a-4be0-9139-8e7027cfb5d2)
+
+
+
 <br>
 
 ## AWS
