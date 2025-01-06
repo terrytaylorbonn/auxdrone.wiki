@@ -5,7 +5,7 @@
 
 <br>
 
-I started the API sandbox half of this wiki in September 2024. 
+I started the API sandbox half (other half is AI drones) of this wiki in September 2024. 
 
 **Note the following**
 - This wiki was originally to be just a simple wiki for organizing sandbox APIs/docs content, but has continually grown (to include stacks, deployment, API management).
