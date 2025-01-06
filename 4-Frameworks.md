@@ -1,4 +1,4 @@
-25.0104 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0106 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This part focuses on (web) stacks/frameworks (not the APIs/API-docs). 
 
@@ -8,7 +8,7 @@ This part focuses on (web) stacks/frameworks (not the APIs/API-docs).
 
 - [Concepts](Web-frameworks-concepts). My own attempt to explain the core concepts (historically).
 - [4.1 Base](Web-general) (HTML,CSS,JS). The basics for multi-page (no "windows" on a page) apps.
-- [4.2 Frontend](Frontend) (React, Vue, Angular). In section "1 Localhost" created APIs/API-docs for the backend. In this subsection create frontends (and deploy).
+- [4.2 Frontend](Frontend) (React, Vue, Angular). Section "1 APIs/API-docs" covers APIs/API-docs for the backend. This subsection covers frontends (and deployment).
 - [4.3 Full stack](Stack) (MERN). Now create tightly integration full stacks.
 - [4.4 Backend (server side)](Server-side-frameworks) (JS,Py). Includes any "leftover" backend/server-side topics/examples.
 
