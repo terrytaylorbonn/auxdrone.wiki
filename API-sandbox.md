@@ -33,7 +33,7 @@ The basic idea is too organize content based on a general start-to-finish workfl
 - [1 APIs/API-docs](1-Dev-local) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
-- [4 Stacks/frameworks](4-Front-end). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part (2; need to renumber) focuses on 
+- [4 Stacks/frameworks](4-Front-end). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
   - Base tech (HTML/JS/CSS).
   - Front ends (React, Vue, Angular, etc), what the end-user uses to access the backend.
   - Full stack (MERN).
