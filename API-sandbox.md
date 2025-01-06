@@ -26,7 +26,7 @@ I started the API sandbox half of this wiki in September 2024 (the other half is
 
 <br>
 
-## Development
+## Step-by-step dev
 The basic idea is too organize content based on a general start-to-finish workflow that intros all the tech in a simple step-by-step fashion. 
 
 
