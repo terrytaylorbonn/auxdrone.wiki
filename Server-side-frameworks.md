@@ -1,10 +1,13 @@
-24.0104 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.0106 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+
+
+<br><br><br>
+
+# Nginx ??
 
 
 <br>
-
-<br><br>
 
 # JavaScript
 https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScript
