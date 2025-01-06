@@ -9,6 +9,7 @@ I started the API sandbox part of this wiki in September 2024.
 - One reason I keep expanding the content is that I never found a site like this that presents this material in a logical way.
 - Thus this site in constant flux (but its slowly stabilizing). 
 - Most of my time is spent doing hands-on demos and documenting in the ms.word docx's in the [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).  
+- These copy-cat demos will gradually be reorganized to fit the flow of this wiki (but that will take time).
 
 
 <br>
@@ -23,6 +24,9 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Development
+The basic idea is too organize content based on a general start=to-finish workflow that intros all the tech in a simple step-by-step fashion. 
+
+
 - [1 APIs/API-docs](1-Dev-local) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
