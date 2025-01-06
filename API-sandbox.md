@@ -5,7 +5,7 @@
 I started the API sandbox part of this wiki in September 2024. 
 
 **Note the following**
-- This was originally to be just a simple sandbox for APIs/docs. But also now includes more (stacks, deployment, API management).
+- This wiki was originally to be just a simple sandbox for APIs/docs, but has continually grown (to include stacks, deployment, API management).
 - One reason I keep expanding the content is that I never found a site like this that presents this material in a logical way.
 - Thus this site in constant flux (but its slowly stabilizing). 
 - Most of my time is spent doing hands-on demos and documenting in the ms.word docx's in the [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).  
