@@ -47,9 +47,9 @@ The basic idea is too organize content based on a general start-to-finish workfl
 
 <br>
 
-*Sections 3 and 4 will be renumbered (to 4 and 3) in the near future.*
+*Diagram below shows new numbering.*
 
-![image](https://github.com/user-attachments/assets/bfea9769-9830-4ef6-86f0-7788a7231ddb)
+![image](https://github.com/user-attachments/assets/0031937f-3dcd-4b89-8cfd-49c26cba5e7c)
 
 <br><br>
 
