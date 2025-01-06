@@ -4,6 +4,12 @@
 
 I started the API sandbox part of this wiki in September 2024. 
 
+**Note the following**
+- This was originally to be just a simple sandbox for APIs/docs. But also now includes more (stacks, deployment, API management).
+- Thus this site in still in flux. 
+- Most of my time is spent doing hands-on demos and documenting in the ms.word docx's in the [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).  
+
+
 <br>
 
 ## Overview
@@ -16,18 +22,18 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Development
-- [1 Localhost](1-Dev-local) 
+- [1 APIs/API-docs](1-Dev-local) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
+- [4 Stacks/frameworks](4-Front-end). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part (2; need to renumber) focuses on 
+  - Base tech (HTML/JS/CSS).
+  - Front ends (React, Vue, Angular, etc), what the end-user uses to access the backend.
+  - Full stack (MERN).
+  - Any other backend / server-side frameworks (Javascript, Python).
 - [2 Deployment](2-Deploy). Deployment on remote hosts including
   - Dedicated hosting platforms (Netlify, Vercel, Render, etc).
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
-- [4 Stacks/frameworks](4-Front-end) 
-  - Basics of HTML/JS/CSS.
-  - Creating front ends (React, Vue, Angular, etc) (for previous backends).
-  - Full stack (MERN).
-  - Any other backend / server-side frameworks (Javascript, Python).
 - [3 API management](3-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [5 Other](5-Other) (Git, other AWS, etc).
 
