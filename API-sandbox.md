@@ -7,9 +7,9 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Overview
-- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize my API/API-doc hands-on demos (my steps are documented in deatil in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize my API/API-doc hands-on demos (my steps are documented in detail in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
   - [Stackoverflow survey 2024](Stackoverflow-survey-2024). The most popular tools and tech.
-- [Deployments](Deployment-history). Demos published to public URLs.
+- [Deployments](Deployment-history). URL's of my deployed demos.
   - [Selected deployment examples](Selected-deploy-examples)
 - ["AI"](AI). Raising productivity to a new level.
 
