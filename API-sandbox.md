@@ -24,7 +24,7 @@ I started the API sandbox part of this wiki in September 2024.
 <br>
 
 ## Development
-The basic idea is too organize content based on a general start=to-finish workflow that intros all the tech in a simple step-by-step fashion. 
+The basic idea is too organize content based on a general start-to-finish workflow that intros all the tech in a simple step-by-step fashion. 
 
 
 - [1 APIs/API-docs](1-Dev-local) 
