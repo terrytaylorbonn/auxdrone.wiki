@@ -47,7 +47,7 @@ The basic idea is too organize content based on a general start-to-finish workfl
 
 <br>
 
-*Diagram below shows new numbering.*
+*Diagram below shows new numbering (renumbering in wiki is an annoyingly complicated).*
 
 ![image](https://github.com/user-attachments/assets/0031937f-3dcd-4b89-8cfd-49c26cba5e7c)
 
