@@ -11,7 +11,7 @@ I started the API sandbox half of this wiki in September 2024 (the other half is
 - Has grown to include **basic demos** of the surrounding ecosystem (stacks, deployment, API management).
 - Has been in constant flux, but it is stabilizing and getting more focused, and will eventually contain only relevent material (not tons of notes).
 - Focuses a lot on front-ends (React, etc) that often used to display API-docs to end users. 
-- Documents demo details in the ms.word docx's in the [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are my tech notes; they could form the basis of very useful user guides; these copy-cat demos will gradually be reorganized to fit the flow of this wiki).
+- Documents demo details in the ms.word docx's in the [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are my tech notes; they could form the basis of very useful user guides).
 
 
 <br>
