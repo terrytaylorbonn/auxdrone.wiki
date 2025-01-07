@@ -1,14 +1,14 @@
-25.0105
+25.0107
 <!-- 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446) <br>
 ... and [attitude is everything!](https://www.youtube.com/watch?v=2vPVdZWhuM8)
 -->
 
-<br>
+
 
 This wiki focuses on APIs and AI drones.
 
-
+<br>
 
 - **[API sandbox](API-sandbox)**. I started the API sandbox [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs) in Sep 2024, focusing on tech demos for *(still need to update the wiki title numbering)*:
   - 1 APIs/API-docs 
