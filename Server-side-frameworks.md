@@ -1,4 +1,4 @@
-24.0106 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+24.0107 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 
@@ -17,7 +17,7 @@ https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScrip
 
 ## Nodejs
 
-- #279_()_nodejs_24.03_126mins_TRAVERSY_v01_25.0106.docx
+- #279_(OK)_nodejs_24.03_126mins_TRAVERSY_v02_25.0107.docx
 
 
 <br>
