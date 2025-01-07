@@ -1,7 +1,7 @@
 25.0105
 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446) <br>
-... and [attitude is everything](https://www.youtube.com/watch?v=2vPVdZWhuM8)
+... and [attitude is everything!](https://www.youtube.com/watch?v=2vPVdZWhuM8)
 
 <br>
 
