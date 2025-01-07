@@ -8,7 +8,7 @@
 I started the API sandbox half of this wiki in September 2024 (the other half is for AI drones). 
 
 The focus of this site is still API-docs (and to a limited extent APIs). But 
-- It has grown to include **basic demos** of the surrounding ecosystem (knowledge that is very useful that I could not find elsewhere). This includes stacks, deployment, API management.
+- It has grown to include **basic demos** of the surrounding ecosystem (including stacks, deployment, API management).
 - Therefore this site in constant flux. But it is stabilizing and getting focused, and will eventually contain only relevent material (not tons of notes).
 - The focus is also on front-ends (React, etc) as the delivery mechanism of API-docs to end users. 
 - Most of my time is spent doing hands-on demos and documenting the details in the ms.word docx's in the [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are my tech notes, not user guides).  
