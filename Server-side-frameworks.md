@@ -18,6 +18,9 @@ https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScrip
 ## Nodejs
 
 - #279_(OK)_nodejs_24.03_126mins_TRAVERSY_v02_25.0107.docx
+- nodejs 21vids 3ya DAVE GRAY https://www.youtube.com/playlist?list=PL0Zuz27SZ-6PFkIxaJ6Xx_X46avTM1aYw <br>
+![image](https://github.com/user-attachments/assets/3f76997c-e330-47da-8fdd-372efe532c4a)
+
 
 
 <br>
@@ -25,7 +28,8 @@ https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks#JavaScrip
 
 ## Express.js
 
-- #280_()_express_24.05_106mins_TRAVERSY_v01_25.0106.docx
+- #282_()_express_21.09_260mins_DAVE_v01_25.0107.docx
+- #280_()_express_24.05_106mins_TRAVERSY_v01_25.0106.docx (LOOKS LIKE RABBIT HOLE... try later)
 - #209_(OK)_(61.X)_ts_express_node_STEELE_v01_24.1006.docx (24.1030 from 62) (really good video, javascript) https://www.udemy.com/course/pro-javascript/?couponCode=LEARNNOWPLANS <br>  ![image](https://github.com/user-attachments/assets/f61d7674-4b41-4a1c-9d60-6328ae57bcf5)
 - #264_()_nodejs_express_mongo_DAVE_v01_24.1230.docx
 
