@@ -13,13 +13,15 @@ Thus, this part (2; need to renumber) focuses on (web) stacks/frameworks, the "h
 
 <br>
 
-![image](https://github.com/user-attachments/assets/3129462f-12b2-471a-9845-a78b78328af5)
+![image](https://github.com/user-attachments/assets/a1ade7c6-6b69-4fc5-bc70-99e80732ced6)
+
+
+<!-- - [4.2 Stack](Frontend)
 
 Note: Another example using Django / Flask (not sure supposed to do things this way, but it worked).
 
 ![image](https://github.com/user-attachments/assets/1657eb96-597e-47e7-a342-7522c9e82c3c)
 
-<!-- - [4.2 Stack](Frontend)
   - MERN
   - (R,V,A). Frontend for SPA (single-page = "windows" on single page) web apps. React, Vue, Angular (for now).
   - (ME-N). Backend (ME-N for now) for web apps.
