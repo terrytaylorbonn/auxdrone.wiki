@@ -122,10 +122,24 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
 <br>
+<!-- ======================================================================================== -->
 
 # 3 Previous deployments
 These have been turned OFF or DELETED to minimize (usually AWS) costs.  
 <!--For detailed history see [\_API_deployment_history_.docx (OUTDATED)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm). This is (WIP) a historical record of deployments (especially AWS deployments that have been turned OFF or deleted to save costs).  -->
+
+
+
+- 5.2 EC2 django
+  - **(OFF) [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform) 24.1126**
+    - docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+- 5.4 EC2 Flask (deleted, AWS costs too much)
+  - **(OFF) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1119** 
+    - docx [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+    - (ON) swagger in-code [/docs](https://221-ec2-flask.ziptieai.net/docs) 
+    - (ON) redoc in-code [/redoc](https://221-ec2-flask.ziptieai.net/redoc) 
+    - (OFF) swagger external [/api/docs](https://221-ec2-flask.ziptieai.net/api/docs) 
+    - git [221-ec2-flask](https://github.com/terrytaylorbonn/221-ec2-flask)   
 
 
 - 5.1 EC2 nodejs (JS)
