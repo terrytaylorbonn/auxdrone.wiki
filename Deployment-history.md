@@ -7,9 +7,9 @@ This page lists the public URLs of my tech demo deployments (WIP).
 - 3 Previous deployments
 
 
-NOTE: Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
-
-Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx has a filename prefix such as #123. These docx's contain my deployment installation/configuration notes (these are not customer-facing docs). 
+NOTE: 
+- Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
+- See the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (#123 etc) for deployment details (these are not customer-facing docs). 
 
 <br><br> 
 
