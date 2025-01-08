@@ -48,8 +48,8 @@ Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaR
 - 5.2 EC2 django
   - **(ON) [http://terra.ziptieai.net/ (no SSL yet)](http://terra.ziptieai.net/) (Django, Docker, ECS, using Terraform) 24.1126**
     - docx [#235](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-- 5.4 EC2 Flask 
-  - **(ON) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1119** 
+- 5.4 EC2 Flask (deleted, AWS costs too much)
+  - **(OFF) [221-ec2-flask.ziptieai.net](https://221-ec2-flask.ziptieai.net/) (EIP, subdomain, SSL, swagger, GIT) 24.1119** 
     - docx [#221](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
     - (ON) swagger in-code [/docs](https://221-ec2-flask.ziptieai.net/docs) 
     - (ON) redoc in-code [/redoc](https://221-ec2-flask.ziptieai.net/redoc) 
