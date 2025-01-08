@@ -6,14 +6,10 @@
 
 <br>
 
-I started the API sandbox half of this wiki in September 2024 (the other half is for AI drones). 
-
- 
-<br>
-
-## Overview
-- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize hands-on demos (documented in detail in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
+I started the API sandbox project in September 2024. The main goals are
+- This wiki to provide a conceptual and organizational framework.
 - [Deployments](Deployment-history). URL's of deployed demos.
+- [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) contains Gocumented in detail in ms.word docs. 
 
 
 <!-- 
