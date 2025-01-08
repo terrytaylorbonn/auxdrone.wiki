@@ -45,7 +45,7 @@ Each [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaR
 <br>
 
 ## AWS
-All turned off or deleted to save costs (see near end of this page).
+**All turned off or deleted to save costs (see "3 Previous deployments" near end of this page).**
 
 <br>
 
