@@ -1,7 +1,5 @@
 25.0104
 
-**NOTE: The change from previous year(s) is not listed below.**
-
 
 https://survey.stackoverflow.co/2024/technology/#1-web-frameworks-and-technologies
 
