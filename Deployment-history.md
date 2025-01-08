@@ -6,9 +6,6 @@ This page lists the public URLs of my tech demo deployments (WIP).
 - 2 Current deployments
 - 3 Previous deployments
 
-I deployed these demos in order to 
-- Explore hands-on new tools/tech. 
-- List (**for now draft**) examples of my work (projects I have worked on the past 10 years have not been public facing). 
 
 NOTE: Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
 
