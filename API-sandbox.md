@@ -13,7 +13,7 @@ I started the API sandbox half of this wiki in September 2024 (the other half is
 
 ## Overview
 - [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize hands-on demos (documented in detail in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
-- [Deployments](Deployment-history). URL's of my deployed demos.
+- [Deployments](Deployment-history). URL's of deployed demos.
 - ["AI"](AI). Raising productivity to a new level.
 
 <!-- 
