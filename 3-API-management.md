@@ -1,8 +1,8 @@
-25.0105 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0108 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-API Connect (IBM), Mulesoft (Salesforce), Apigee (GCP), Kong, ... 
+API Connect (IBM), Apigee (GCP), Kong, ... 
 
-![image](https://github.com/user-attachments/assets/b9da8581-fcfa-4c01-86c7-fefddbf35552)
+![image](https://github.com/user-attachments/assets/c9039434-b223-4103-b5ea-5286a35250e1)
 
 <br><br> 
 
