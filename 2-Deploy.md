@@ -1,4 +1,4 @@
-24.1231 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0108 [(gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 
@@ -14,7 +14,7 @@ External deployment (to AWS, Vercel, etc).
 
 <br>
 
-![image](https://github.com/user-attachments/assets/e6925799-28dc-4097-84a1-35ecab23dfa9)
+![image](https://github.com/user-attachments/assets/393a7bae-b015-46ea-be19-98dff00e98b6)
 
 
 
