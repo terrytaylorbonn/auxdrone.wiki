@@ -9,7 +9,7 @@
 I started the API sandbox half of this wiki in September 2024 (the other half is for AI drones). 
 
 **Current status**. This site  
-- Has grown to include **basic demos** of the surrounding ecosystem (stacks, deployment, API management).
+- Has grown to include **basic demos** of the surrounding ecosystem (stacks, deployment, and API management).
 - Focuses on front-ends (React, etc) that are often used to display API-docs to end users. 
 - Has been in constant flux, but it is stabilizing and getting more focused (irrelevant notes will be gradually deleted).
 
