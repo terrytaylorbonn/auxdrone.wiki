@@ -12,7 +12,7 @@ I started the API sandbox half of this wiki in September 2024 (the other half is
 <br>
 
 ## Overview
-- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize my API/API-doc hands-on demos (my steps are documented in detail in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) and the surrounding ecosystem (stacks, deployment, and API management). Focuses on front-ends (React, etc) that are often used to display API-docs to end users. 
+- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize hands-on demos (documented in detail in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 
 - [Deployments](Deployment-history). URL's of my deployed demos.
 - ["AI"](AI). Raising productivity to a new level.
 
@@ -22,9 +22,8 @@ I started the API sandbox half of this wiki in September 2024 (the other half is
 
 <br>
 
-## Step-by-step dev
-The basic idea is to organize content based on a general start-to-finish workflow that intros all the tech in a simple step-by-step fashion. 
-
+## 4 main parts
+This sandbox focus mainly on API/API-docs and the surrounding ecosystem:
 
 - [1 APIs/API-docs](1-Dev-local) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
