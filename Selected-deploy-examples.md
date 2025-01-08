@@ -74,3 +74,15 @@ I've done a lot of demos, but the first "complete" (with 1,2,4 above) should be 
 - [MERN (Mongo, Express, React, Node) stack app with GraphQL (runs locally, still need to deploy to Render). For setup details see docx [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).<br>
 ![image](https://github.com/user-attachments/assets/c6269a1d-38be-4f58-b6fa-01cc2ac7512b)
 ![image](https://github.com/user-attachments/assets/70e38801-5a66-4dfe-b69f-f750dcf45f56)
+
+
+
+https://survey.stackoverflow.co/2024/technology/#1-web-frameworks-and-technologies
+
+![image](https://github.com/user-attachments/assets/d3efe3a5-349d-4de6-afd3-13750fdfbf4f)
+
+
+https://survey.stackoverflow.co/2024/technology/#1-web-frameworks-and-technologies
+
+![image](https://github.com/user-attachments/assets/9d31ca29-2c1d-4057-bf0a-8093f5cba7cb)
+
