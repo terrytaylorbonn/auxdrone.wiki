@@ -20,8 +20,8 @@
 
 
 **[1 APIs/API-docs](1-Dev-local)**  
+  - [API concepts](API-concepts)
   - [1.2 APIs](1.2-API-only) 
-    - [API concepts](API-concepts)
     - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
   - [1.3 API-docs](1.3-API-with-API-doc) 
   - [1.4 Tools](1.4-Swagger)
