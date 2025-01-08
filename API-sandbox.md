@@ -12,9 +12,7 @@ I started the API sandbox half of this wiki in September 2024 (the other half is
 <br>
 
 ## Overview
-- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize my API/API-doc hands-on demos (my steps are documented in detail in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) and the surrounding ecosystem (stacks, deployment, and API management).
-- Focuses on front-ends (React, etc) that are often used to display API-docs to end users. 
-
+- [Goals](API-sandbox-goals). The main goal is provide a conceptual framework to organize my API/API-doc hands-on demos (my steps are documented in detail in ms.word docs on my [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) and the surrounding ecosystem (stacks, deployment, and API management). Focuses on front-ends (React, etc) that are often used to display API-docs to end users. 
 - [Deployments](Deployment-history). URL's of my deployed demos.
 - ["AI"](AI). Raising productivity to a new level.
 
