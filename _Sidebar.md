@@ -10,7 +10,7 @@
 **[API sandbox](API-sandbox)**
   - [Goals](API-sandbox-goals)
   - **[Deployments](Deployment-history) (public URLs)**  
-  - ["AI"](AI) 
+  - [Rabbit holes](AI) 
   - [*(Notes)*](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
 
 <!--     - [Stackoverflow survey 2024](Stackoverflow-survey-2024) -->
