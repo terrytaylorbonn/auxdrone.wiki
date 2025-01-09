@@ -21,11 +21,11 @@
 
 **[1 APIs/API-docs](1-APIs-and-API-docs)**  
   - [1.0 API concepts](1.0-API-concepts)
-  - [1.2 APIs](1.2-API-only) 
+  - [1.1 APIs](1.2-API-only) 
     - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
-  - [1.3 API + API-docs](1.3-API-with-API-doc) 
-  - [1.4 API-doc tools](1.4-Swagger)
-  - [*(1.5 Notes)*](1.5-API-todo)
+  - [1.2 API-docs](1.4-Swagger)
+  - [1.3 API/API-docs integration](1.3-API-with-API-doc) 
+  - [*(1.4 Notes)*](1.5-API-todo)
 
 <!--   - [1.4 API-doc tools](1.4-Swagger)  -->
 
