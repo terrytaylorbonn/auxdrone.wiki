@@ -28,7 +28,7 @@
   - [*(1.5 Notes)*](1.5-API-todo)
 
 
-**[2 Stacks/frameworks](2-Stacks-and-frameworks)** 25.0104
+**[2 Stacks/frameworks](2-Stacks-and-frameworks)**
   - [Concepts](Web-frameworks-concepts)
   - [4.1 Base](Web-general) (HTML,JS,CSS)
   - [4.2 Frontend](Frontend) (React, Vue, Angular)
@@ -47,7 +47,7 @@
   - [*(2.6 Notes)*](2.6-Deploy-todo)
 
 
-**[4 API management](4-API-management)** 25.0101
+**[4 API management](4-API-management)**
 
 
 **[5 Other](5-Other)**
