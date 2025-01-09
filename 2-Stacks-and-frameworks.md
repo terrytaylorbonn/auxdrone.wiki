@@ -15,7 +15,7 @@ Thus, this part (2; need to renumber) focuses on (web) stacks/frameworks, the "h
 
 ![image](https://github.com/user-attachments/assets/a1ade7c6-6b69-4fc5-bc70-99e80732ced6)
 
-![image](https://github.com/user-attachments/assets/f8d207e6-510e-43ba-8963-2cf430a13d91)
+![image](https://github.com/user-attachments/assets/f45afece-3483-486e-a1da-bb4e96483945)
 
 
 
