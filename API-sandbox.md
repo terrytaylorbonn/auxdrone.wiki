@@ -20,8 +20,8 @@ I started the API sandbox project in September 2024. The main components are
 
 <br>
 
-## 4 main parts
-This sandbox focus mainly on API/API-docs and the surrounding ecosystem:
+## Wiki overview
+This wiki focuses on API/API-docs and the surrounding ecosystem:
 
 - [1 APIs/API-docs](1-Dev-local) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
