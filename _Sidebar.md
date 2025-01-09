@@ -19,7 +19,7 @@
 - [Stackoverflow survey 2024](Stackoverflow-survey-2024) -->
 
 
-**[1 APIs/API-docs](1-Dev-local)**  
+**[1 APIs/API-docs](1-APIs-and-API-docs)**  
   - [API concepts](API-concepts)
   - [1.2 APIs](1.2-API-only) 
     - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
@@ -28,7 +28,7 @@
   - [*(1.5 Notes)*](1.5-API-todo)
 
 
-**[4 Stacks/frameworks](4-Frameworks)** 25.0104
+**[2 Stacks/frameworks](2-Stacks-and-frameworks)** 25.0104
   - [Concepts](Web-frameworks-concepts)
   - [4.1 Base](Web-general) (HTML,JS,CSS)
   - [4.2 Frontend](Frontend) (React, Vue, Angular)
@@ -38,7 +38,7 @@
 
 
 
-**[2 Deployment](2-Deploy)**
+**[3 Deployment](3-Deployment)**
   - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
   - [2.2 AWS](2.2-AWS) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
   - [2.3 GCP/Azure](2.3-GCP)
@@ -47,7 +47,7 @@
   - [*(2.6 Notes)*](2.6-Deploy-todo)
 
 
-**[3 API management](3-API-management)** 25.0101
+**[4 API management](4-API-management)** 25.0101
 
 
 **[5 Other](5-Other)**
