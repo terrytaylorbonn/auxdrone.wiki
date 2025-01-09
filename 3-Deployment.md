@@ -10,7 +10,6 @@ External deployment (to AWS, Vercel, etc).
 - [3.3 GCP (/Azure)](3.3-GCP-deployment) Using UI (TODO). 
 - [3.4 Terraform](3.4-Terraform). Deploy to AWS/GCP using Terraform (preferred method).
 - [3.5 CI/CD](3.5-CICD). CI/CD, CodeCatalyst.
-- [*(3.6 Notes)*](3.6-Notes)
 
 <br>
 
