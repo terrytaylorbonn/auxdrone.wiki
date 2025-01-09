@@ -8,11 +8,11 @@
 ------------
 
 **[API sandbox](API-sandbox)**
-  - [Goals](API-sandbox-goals)
   - **[Deployments](Deployment-history) (public URLs)**  
 
 
-<!--     
+<!--   
+  - [Goals](API-sandbox-goals)  
   - [Rabbit holes](Rabbit-holes) 
   - [*(Notes)*](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
 
