@@ -5,12 +5,12 @@
 
 
 External deployment (to AWS, Vercel, etc). 
-- [2.1 Non-AWS/GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.1-Non-AWS-GCP). Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK, Vercel, Heroku, Netlify, etc.
-- [2.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/2.2-AWS). AWS deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
-- [2.3 GCP](https://github.com/terrytaylorbonn/auxdrone/wiki/2.3-GCP) Using UI (TODO). 
-- [2.4 Terraform](https://github.com/terrytaylorbonn/auxdrone/wiki/2.4-Terraform). Deploy to AWS/GCP using Terraform (preferred method).
-- [2.5 CI/CD](https://github.com/terrytaylorbonn/auxdrone/wiki/2.5-CICD). CI/CD, CodeCatalyst.
-- [(2.6 Deploy todo)](https://github.com/terrytaylorbonn/auxdrone/wiki/2.6-Deploy-todo)
+- [3.1 Free (not AWS/GCP)](3.1-Free-deployment-(not-AWS-GCP)). Deployments (not AWS): Gitbook, Railway, Scalar, Pythonanywhere, Docker, NGROK, Vercel, Heroku, Netlify, etc.
+- [3.2 AWS](3.2-AWS-deployment). AWS deployments: ec2, Lightsail, S3, Amplify, EBS, ECS, Fargate, AppRunner, Lambda.
+- [3.3 GCP (/Azure)](3.3-GCP-deployment) Using UI (TODO). 
+- [3.4 Terraform](3.4-Terraform). Deploy to AWS/GCP using Terraform (preferred method).
+- [3.5 CI/CD](3.5-CICD). CI/CD, CodeCatalyst.
+- [*(3.6 Notes)*](3.6-Notes)
 
 <br>
 
