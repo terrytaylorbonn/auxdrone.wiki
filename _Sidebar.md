@@ -47,13 +47,22 @@
 
 
 **[3 Deployment](3-Deployment)**
+  - [3.1 Free (not AWS/GCP)](3.1-Free-deployment-(not-AWS-GCP)) 
+  - [3.2 AWS](3.2-AWS-deployment)
+  - [3.3 GCP (/Azure)](3.3-GCP-deployment)
+  - [3.4 Terraform](3.4-Terraform)
+  - [3.5 CI/CD](3.5-CICD)
+  - [*(3.6 Notes)*](3.6-Notes)
+
+
+<!--
   - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
   - [2.2 AWS](2.2-AWS) <!--    - [(todos/notes/SSL)](2.1b-AWS-SSL) -->
   - [2.3 GCP/Azure](2.3-GCP)
   - [2.4 Terraform](2.4-Terraform)
   - [2.5 CI/CD](2.5-CICD)
   - [*(2.6 Notes)*](2.6-Deploy-todo)
-
+-->
 
 **[4 API management](4-API-management)**
 
