@@ -22,7 +22,6 @@
 **[1 APIs/API-docs](1-APIs-and-API-docs)**  
   - [1.0 API concepts](1.0-API-concepts)
   - [1.1 APIs](1.1-APIs) 
-    - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
   - [1.2 API-docs](1.2-API-docs)
   - [1.3 API/API-doc integration](1.3-API-and-API-doc-integration) 
   - [*(1.4 Notes)*](1.4-Notes)
