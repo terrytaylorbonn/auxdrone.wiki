@@ -8,7 +8,7 @@
 
 I started the API sandbox project in September 2024. The main components are
 - **This wiki**. Provides a conceptual and organizational framework.
-- [**Deployments**](Deployment-history). URL's of (future, present, and past) deployed demos.
+- [**Deployments**](Deployment-history). URL's of (future, present, and past) demo deployments.
 - [**Git repo**](https://github.com/terrytaylorbonn?tab=repositories).
 - [**Gdrive**](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Detailed documentation (DRAFT). 
 
