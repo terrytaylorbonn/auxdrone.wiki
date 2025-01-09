@@ -21,11 +21,11 @@
 **[1 APIs/API-docs](1-APIs-and-API-docs)**  
   - [1.0 Concepts](1.0-API-and-API-doc-concepts)
   - [1.1 APIs](1.1-APIs) 
-    - [API concepts](1.0-API-concepts)
   - [1.2 API-docs](1.2-API-docs)
   - [*(1.4 Notes)*](1.4-Notes)
 
-<!--   - xxx[1.3 API-doc annotations](1.3-API-and-API-doc-integration)  -->
+<!--   - xxx[1.3 API-doc annotations](1.3-API-and-API-doc-integration) 
+    - [API concepts](1.0-API-concepts) -->
 
 
 
