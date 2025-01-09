@@ -23,19 +23,19 @@ I started the API sandbox project in September 2024. The main components are
 ## Wiki overview
 The API sandbox wiki focuses on API/API-docs and the surrounding ecosystem:
 
-- [1 APIs/API-docs](1-Dev-local) 
+- [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
-- [4 Stacks/frameworks](4-Front-end). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
+- [2 Stacks/frameworks](2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
   - Base tech (HTML/JS/CSS).
   - Front ends (React, Vue, Angular, etc), what the end-user uses to access the backend.
   - Full stack (MERN).
   - Any other backend / server-side frameworks (Javascript, Python).
-- [2 Deployment](2-Deploy). Deployment on remote hosts including
+- [3 Deployment](3-Deployment). Deployment on remote hosts including
   - Dedicated hosting platforms (Netlify, Vercel, Render, etc).
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
-- [3 API management](3-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+- [4 API management](4-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [5 Other](5-Other) (Git, other AWS, etc).
 
 <br>
