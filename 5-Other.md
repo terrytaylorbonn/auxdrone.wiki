@@ -1,5 +1,6 @@
 24.1207 [Gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)
 
+add postman, thunder, etc
 
 - [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-Git)
 - [5.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2-AWS)
