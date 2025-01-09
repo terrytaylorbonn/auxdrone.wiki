@@ -20,7 +20,7 @@
 
 
 **[1 APIs/API-docs](1-APIs-and-API-docs)**  
-  - [API concepts](API-concepts)
+  - [1.0 API concepts](1.0-API-concepts)
   - [1.2 APIs](1.2-API-only) 
     - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
   - [1.3 API-docs](1.3-API-with-API-doc) 
