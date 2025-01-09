@@ -6,7 +6,7 @@ APIs/API-docs (on local machine):
 - [1.1 APIs](1.1-APIs). Building APIs (using Hono, Django, Netlify, Nextjs, Nestjs, Nodejs, Flask, FastAPI, etc).
   - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms). Creating the basic API skeleton with Vercel, Netlify, etc (#2 in diagram below).
 - [1.2 API-docs](1.2-API-docs). Focus on the API-doc tools/libraries. **Discover/use tools that created some great API sites (such as nodejs docs).**
-- [1.3 API/API-doc integration](1.3-API-and-API-doc-integration). Building API docs from code.
+- [1.3 API/API-doc integration](1.3-API-and-API-doc-integration). Building API docs from code (inline comments).
 
 
 
