@@ -23,7 +23,7 @@
   - [1.0 API concepts](1.0-API-concepts)
   - [1.2 APIs](1.2-API-only) 
     - [Create APIs using deploy platforms](Creating-APIs-using-deploy-platforms)
-  - [1.3 API-docs](1.3-API-with-API-doc) 
+  - [1.3 API + API-docs](1.3-API-with-API-doc) 
   - [1.4 Tools](1.4-Swagger)
   - [*(1.5 Notes)*](1.5-API-todo)
 
