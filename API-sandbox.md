@@ -1,4 +1,4 @@
-25.0107 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0109 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <!--
 ![image](https://github.com/user-attachments/assets/a3693b94-6670-4e04-aa9c-435ca2f51279) -->
@@ -40,7 +40,6 @@ The API sandbox wiki focuses on API/API-docs and the surrounding ecosystem:
 
 <br>
 
-*Diagram below shows new numbering (renumbering in wiki is an annoyance).*
 
 ![image](https://github.com/user-attachments/assets/fd9ea6f7-4d72-4d1e-94df-6db591859b95)
 
