@@ -47,7 +47,7 @@
 -->
 
 
-**[3 Deployment](3-Deployment)**
+**[3 API deployment](3-Deployment)**
   - [3.1 Free (not AWS/GCP)](3.1-Free-deployment-(not-AWS-GCP)) 
   - [3.2 AWS](3.2-AWS-deployment)
   - [3.3 GCP (/Azure)](3.3-GCP-deployment)
