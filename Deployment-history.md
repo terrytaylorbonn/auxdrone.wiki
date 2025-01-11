@@ -13,6 +13,19 @@ NOTE:
 
 <br><br> 
 
+# 0 ZiptieAI sites
+- ziptieai.com
+  - apisandbox.ziptieai.com (sites.google.com simple test)
+  - scalar.ziptieai.com/reference (swagger tests)
+  - docs.ziptieai.com/en/latest (RTD/Sphinx test) 
+  - gitbook.ziptieai.com/webinar-test-site/basics/openapi (test)
+- DOWN
+  - ziptieai.net (AWS; shut down everthing to save costs)
+  - ziptieai.org
+ 
+
+<br><br> 
+
 # 1 Need to deploy
 
 
