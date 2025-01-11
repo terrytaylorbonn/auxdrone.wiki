@@ -1,7 +1,8 @@
-25.0108 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0111 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-This page lists the public URLs of my tech demo deployments (WIP). 
+This page lists the public URLs of the ZiptieAI and tech demo deployments (WIP). 
+- 0 ZiptieAI sites
 - 1 Need to deploy
 - 2 Current deployments
 - 3 Previous deployments
