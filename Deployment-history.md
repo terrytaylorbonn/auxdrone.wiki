@@ -1,4 +1,4 @@
-25.0111 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0112 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 This page lists the public URLs of the ZiptieAI and tech demo deployments (WIP). 
@@ -10,12 +10,13 @@ This page lists the public URLs of the ZiptieAI and tech demo deployments (WIP).
 
 NOTE: 
 - Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
-- See the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (#123 etc) for deployment details (these are not customer-facing docs). 
+- See the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (#123 etc) for deployment details (these are not customer-facing docs). See [(#285_(OK)_react_tailwind_render_JSMASTERY_.docx)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 <br><br> 
 
 # 0 ZiptieAI sites
 - ziptieai.com
+  - [apisandbox3.ziptieai.com](https://apisandbox3.ziptieai.com/) (forwards to https://two85-hoobank2.onrender.com/) . Prototype Vue/Tailwind site for API sandbox. See docx #
   - apisandbox.ziptieai.com (sites.google.com simple test)
   - scalar.ziptieai.com/reference (swagger tests)
   - docs.ziptieai.com/en/latest (RTD/Sphinx test) 
