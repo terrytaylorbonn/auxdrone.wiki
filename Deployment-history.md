@@ -10,7 +10,7 @@ This page lists the public URLs of the ZiptieAI and tech demo deployments (WIP).
 
 NOTE: 
 - Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
-- See the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (#123 etc) for deployment details (these are not customer-facing docs). See [(#285_(OK)_react_tailwind_render_JSMASTERY_.docx)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+- See the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (#123 etc) for deployment details (these are not customer-facing docs). See [#285_(OK)_react_tailwind_render_JSMASTERY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 <br><br> 
 
