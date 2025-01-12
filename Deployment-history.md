@@ -16,7 +16,7 @@ NOTE:
 
 # 0 ZiptieAI sites
 - ziptieai.com
-  - **25.0112 Prototype Vue/Tailwind site for API sandbox** @ [apisandbox3.ziptieai.com](https://apisandbox3.ziptieai.com/) (forwards to https://two85-hoobank2.onrender.com/). See [#285_(OK)\_react_tailwind_render_JSMASTERY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for setup. <br> ![image](https://github.com/user-attachments/assets/d1e7850d-0e75-4e60-9a56-78e9716584f1)
+  - **25.0112 Prototype Vue/Tailwind site for API sandbox** @ [apisandbox3.ziptieai.com](https://apisandbox3.ziptieai.com/) (forwards to https://two85-hoobank2.onrender.com/). See [#285_(OK)\_react_tailwind_render_JSMASTERY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for setup. I'd like this to eventually look like https://konghq.com. <br> ![image](https://github.com/user-attachments/assets/d1e7850d-0e75-4e60-9a56-78e9716584f1)
   - apisandbox.ziptieai.com (sites.google.com simple test)
   - scalar.ziptieai.com/reference (swagger tests)
   - docs.ziptieai.com/en/latest (RTD/Sphinx test) 
