@@ -16,7 +16,7 @@ NOTE:
 
 # 0 ZiptieAI sites
 - ziptieai.com
-  - [apisandbox3.ziptieai.com](https://apisandbox3.ziptieai.com/) (forwards to https://two85-hoobank2.onrender.com/) . Prototype Vue/Tailwind site for API sandbox. See [#285_(OK)\_react_tailwind_render_JSMASTERY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+  - [apisandbox3.ziptieai.com](https://apisandbox3.ziptieai.com/) (forwards to https://two85-hoobank2.onrender.com/) . Prototype Vue/Tailwind site for API sandbox. See [#285_(OK)\_react_tailwind_render_JSMASTERY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for setup.
   - apisandbox.ziptieai.com (sites.google.com simple test)
   - scalar.ziptieai.com/reference (swagger tests)
   - docs.ziptieai.com/en/latest (RTD/Sphinx test) 
