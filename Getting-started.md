@@ -4,7 +4,7 @@ I'm thinking about making a tutorial series from the API sandbox. See #901_()_GS
 
 My approach would be unique. My own conceptual interpretations.
 
-For example: The chaotic MVC concept (see #901 for details). 
+For example: An example detailed explanation of an MVC implementation that explains the confusing terminology (see #901 for details). 
 
 ![image](https://github.com/user-attachments/assets/3aaab91c-3e7a-496f-98f9-b20269b79d8c)
 
