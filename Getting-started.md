@@ -6,8 +6,7 @@ My approach would be unique. My own conceptual interpretations.
 
 For example: An example detailed explanation of an MVC implementation that explains the confusing terminology (see #901 for details). 
 
-![image](https://github.com/user-attachments/assets/3aaab91c-3e7a-496f-98f9-b20269b79d8c)
-
+![image](https://github.com/user-attachments/assets/5dbac386-1ef4-4a30-ac4b-c95310e30fc2)
 
 
 <!-- 
