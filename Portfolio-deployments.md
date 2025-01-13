@@ -7,6 +7,6 @@ The diagram below outlines the concept:
 - Multiple backends (@ render, netlify, etc)
 - Multiple db’s (postgres, mongo, etc)
 - API for each backend.
-- Frontends access multiple backend APIs / API-docs (swagger).
+- Frontends access multiple backend APIs / API-docs (swagger, graphQL).
 
 ![image](https://github.com/user-attachments/assets/210f5a96-4e6d-4ef4-8690-13fa581134c1)
