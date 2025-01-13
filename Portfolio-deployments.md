@@ -8,5 +8,6 @@ The diagram below outlines the concept:
 - Multiple db’s (postgres, mongo, etc)
 - API for each backend.
 - Frontends access multiple backend APIs / API-docs (swagger, graphQL).
+- API management in the middle ??
 
 ![image](https://github.com/user-attachments/assets/210f5a96-4e6d-4ef4-8690-13fa581134c1)
