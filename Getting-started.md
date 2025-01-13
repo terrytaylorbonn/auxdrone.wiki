@@ -2,9 +2,7 @@
 
 I'm thinking about making a tutorial series from the API sandbox. See #901_()_GS_v01_25.0113.docx.
 
-My approach would be unique. My own conceptual interpretations.
-
-For example: An example detailed explanation of an MVC implementation that explains the confusing terminology (see #901 for details). 
+I'd reinterpret some common concepts. For example: An detailed explanation (draft) of an MVC implementation example that explains the confusing terminology (see #901 for details). 
 
 ![image](https://github.com/user-attachments/assets/5dbac386-1ef4-4a30-ac4b-c95310e30fc2)
 
