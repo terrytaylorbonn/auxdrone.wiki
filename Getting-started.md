@@ -2,7 +2,7 @@
 
 I'm thinking about making a tutorial series from the API sandbox.
 
-This page is for now just some notes, ideas, about how to approach all the content from ground up. 
+See #901_()_GS_v01_25.0113.docx.
 
 I would teach all of this in a unique way that I have not seen anywhere else. Some aspects:
 - DO the most basic examples, then explain the concepts, how it fits into big picture.
