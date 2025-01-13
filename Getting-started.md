@@ -6,7 +6,7 @@ My approach would be unique. My own conceptual interpretations.
 
 For example: The chaotic MVC concept. 
 
-![image](https://github.com/user-attachments/assets/708d3156-ace8-44df-8b65-41b2eeb8aeb2)
+![image](https://github.com/user-attachments/assets/3aaab91c-3e7a-496f-98f9-b20269b79d8c)
 
 
 
