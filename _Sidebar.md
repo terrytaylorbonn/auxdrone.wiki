@@ -8,8 +8,9 @@
 ------------
 
 **[API sandbox](API-sandbox)**
-  - **[Deployments](Deployment-history) (public URLs)**  
-  - [Getting started](Getting-started) (WIP)
+  - **[Test deployments](Deployment-history) (public URLs)**  
+  - [Portfolio deployments](Portfolio-deployments) (FUTURE)
+  - [Getting started](Getting-started) (FUTURE)
 
 <!--   
   - [Goals](API-sandbox-goals)  
