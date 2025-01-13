@@ -9,4 +9,4 @@ The diagram below outlines the concept:
 - API for each backend.
 - Frontends access multiple backend APIs / API-docs (swagger).
 
-![image](https://github.com/user-attachments/assets/18566642-a6b8-439c-b3ee-2a2baf9b844c)
+![image](https://github.com/user-attachments/assets/19d07f05-73d8-4bfb-adca-d461d2ca84e7)
