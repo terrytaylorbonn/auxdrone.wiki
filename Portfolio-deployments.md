@@ -1,6 +1,6 @@
 25.0113
 
-My future (2nd quarter 2015) goal is a set of deployments I could use as a "portfolio". My API docs jobs in the past were not public, so I need to showcase something (polished and complete). 
+My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a "portfolio". My API docs jobs in the past were not public, so I need to showcase something (polished and complete). 
 
 The diagram below outlines the concept:
 - Multiple front ends (@ ziptieai subdomains)
