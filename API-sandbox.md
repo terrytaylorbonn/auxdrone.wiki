@@ -1,4 +1,4 @@
-25.0109 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0113 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <!--
 ![image](https://github.com/user-attachments/assets/a3693b94-6670-4e04-aa9c-435ca2f51279) -->
@@ -6,11 +6,15 @@
 
 <br>
 
-I started the API sandbox project in September 2024. The main components are
+I started the API sandbox project in September 2024. Main content includes
 - **This wiki**. Provides a conceptual and organizational framework.
-- [**Deployments**](Deployment-history) (future, present, and past).
+- [**Test deployments**](Deployment-history).
 - [**Git repos**](https://github.com/terrytaylorbonn?tab=repositories).
 - [**Gdrive**](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (detailed DRAFT documentation). 
+
+Future content may include
+- [Portfolio deployments](Portfolio-deployments) 
+- [Getting started](Getting-started)
 
 
 <!-- 
