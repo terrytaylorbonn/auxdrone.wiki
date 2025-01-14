@@ -10,6 +10,8 @@ The diagram below outlines the concept:
 - Frontends access multiple backend APIs / API-docs (swagger, graphQL).
 - API management in the middle ??
 
-
+png
 ![portfolio_v01_25 0114](https://github.com/user-attachments/assets/fc1788d9-9d48-4e95-be7b-721af9f5307e)
-ents/assets/210f5a96-4e6d-4ef4-8690-13fa581134c1)
+
+svg
+![portfolio_v01_25 0114](https://github.com/user-attachments/assets/b8f58f9a-f68e-47c6-861e-c776888588a3)
