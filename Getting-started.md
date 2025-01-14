@@ -7,6 +7,9 @@ I'd reinterpret some common concepts. For example: An detailed explanation (draf
 ![image](https://github.com/user-attachments/assets/5dbac386-1ef4-4a30-ac4b-c95310e30fc2)
 
 
+Backend Developer Roadmap 2025: The Complete Guide [Hayk Simonyan](https://www.youtube.com/@hayk.simonyan)
+https://www.youtube.com/watch?v=I-dwsMkIYDo
+
 <!-- 
 I would teach all of this in a unique way that I have not seen anywhere else. Some aspects:
 - DO the most basic examples, then explain the concepts, how it fits into big picture.
