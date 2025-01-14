@@ -1,14 +1,14 @@
-25.0113 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0114 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a "portfolio" *(there is a goal, a "method to the madness", of the API sandbox project :) )*. My API doc jobs in the past were not public, so I need something (polished and complete) to showcase. 
 
 The diagram below outlines the concept:
-- Multiple front ends (@ ziptieai subdomains)
-- Multiple backends (@ render, netlify, etc)
-- Multiple db’s (postgres, mongo, etc)
+- Frontends (F1, F2, ...) (@ ziptieai subdomains)
+- Backends (B1, B2, ...) (@ render, netlify, etc)
+- DBs (Postgres, Mongo, etc)
 - API for each backend.
-- Frontends access multiple backend APIs / API-docs (swagger, graphQL).
-- API management in the middle ??
+- Frontends access multiple backend APIs / API-docs (Swagger, GraphQL).
+- API management (?)
 
 ![image](https://github.com/user-attachments/assets/6ea44cce-8130-49c9-be61-d896d1806e38)
 
