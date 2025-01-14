@@ -17,8 +17,7 @@ Thus, this part (2; need to renumber) focuses on (web) stacks/frameworks, the "h
 
 ## **MERN**
 
-![image](https://github.com/user-attachments/assets/e8c784d7-2318-4bd9-9617-364d22d4d28a)
-
+![image](https://github.com/user-attachments/assets/a226df3b-5512-47a0-a6f9-80a37c50f124)
 
 
 <!-- - [4.2 Stack](Frontend)
