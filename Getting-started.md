@@ -12,6 +12,19 @@ https://www.youtube.com/watch?v=I-dwsMkIYDo
 
 ![image](https://github.com/user-attachments/assets/ec7bdbb3-662a-48ee-a78f-76cc46607063)
 
+Session Vs JWT: The Differences You May Not Know!
+
+[ByteByteGo](https://www.youtube.com/@ByteByteGo)
+
+20 System Design Concepts Explained in 10 Minutes
+
+https://www.youtube.com/watch?v=i53Gi_K3o7I
+
+[NeetCode](https://www.youtube.com/@NeetCode)
+
+
+https://www.youtube.com/watch?v=fyTxwIa-1U0
+
 
 <!-- 
 I would teach all of this in a unique way that I have not seen anywhere else. Some aspects:
