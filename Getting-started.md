@@ -2,6 +2,13 @@
 
 I'm thinking about making a tutorial series from the API sandbox. See #901_()_GS_v01_25.0113.docx.
 
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+--------------
+
+# Notes
+
 I'd reinterpret some common concepts. For example: An detailed explanation (draft) of an MVC implementation example that explains the confusing terminology (see #901 for details). 
 
 ![image](https://github.com/user-attachments/assets/5dbac386-1ef4-4a30-ac4b-c95310e30fc2)
