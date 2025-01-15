@@ -11,7 +11,7 @@ The following summarizes why this is the preferred method.
 
 <br>
 
-## 1 How MERN is taught/learned
+## 1 How videos on API sandbox topics teach
 
 Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
 - ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
@@ -37,7 +37,7 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 
 <br>
 
-## 4 The API sandbox method to learn/teach MERN topics: **DRILL DOWN**
+## 4 How my videos would teach (**DRILL DOWN**)
 The video demo in #901_()_GS_v01_25.0113.docx is not perfect, but better than most. I'd take such demos and modify them:
 - Get a minimal app deployed.
 - Go back and drill down into the details (and redeploying/testing each time).
