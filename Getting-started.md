@@ -9,13 +9,20 @@ Based loosely on #901_()_GS_v01_25.0113.docx.
 
 Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
 - ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
-- Students want to see that the entire video basics work before investing a week into doing this video.
 
 ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b)
 
 <br>
 
-## 2 How I did the 8 hour Dave video 
+## 2 Why the above is UTTER NONSENSE 
+
+- No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add (drill down) and redploy many times.
+- Students want to see that the entire video basics work before investing a week into doing this video.
+- For good reason... a video can be outdated, and something does not work. The student is left with a half-completed demo.
+
+<br>
+
+## 3 How I did the 8 hour Dave video 
 - Did the first few hours of video.
 - Watched the last 70% of the video 8 hours at 2x playback speed. Noted any config commands required.
 - Took the findal GIT and got it running, then deployed. 
