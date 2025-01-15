@@ -42,7 +42,9 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 
 <br>
 
-## 4 How my videos would teach (**DRILL DOWN**)
+## 4 My approach: 
+
+### 4.1 **DRILL DOWN**
 The video demo in #901_()_GS_v01_25.0113.docx is not perfect, but better than most. I'd take such demos and modify them:
 - Get a minimal app deployed.
 - Go back and drill down into the details (and redeploying/testing each time).
@@ -50,12 +52,27 @@ The video demo in #901_()_GS_v01_25.0113.docx is not perfect, but better than mo
 
 ![image](https://github.com/user-attachments/assets/c73799c5-aebc-4d45-9524-0079eb2227ca)
 
+### 4.2 Complete GIT code for each chapter
 
-AND Avoid typing along; use code from GIT branches/dirs. Make the final code for each section available (#261 GIT shown below):
+Avoid typing along; use code from GIT branches/dirs. Make the final code for each section available (#261 GIT shown below):
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
 
 ![image](https://github.com/user-attachments/assets/482f19f9-050c-4dfa-b978-19a51ce35cbb)
+
+### 4.3  [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
+
+Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has changed significantly since then (quite confusing). Docx's can be easily updated.  
+
+### 4.4 Focus on helping the student explore the ecosystem
+
+- Help the student quickly get basic hands-on experience with whats out there.
+- Reference excellent Youtube videos.  
+- And in a very structured presentation (what you cant find in Youtube).
+
+
+
+
 
 
 
