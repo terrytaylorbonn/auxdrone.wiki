@@ -4,8 +4,7 @@ I'm thinking about making a tutorial series from the API sandbox.
 Based loosely on #901_()_GS_v01_25.0113.docx.
 
 
-![image](https://github.com/user-attachments/assets/b246c673-e74d-4a56-b443-cea8cd6fba5f)
-
+![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b)
 
 
 
