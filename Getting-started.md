@@ -25,6 +25,13 @@ https://www.youtube.com/watch?v=i53Gi_K3o7I
 
 https://www.youtube.com/watch?v=fyTxwIa-1U0
 
+systems design
+
+https://www.youtube.com/watch?v=F2FmTdLtb_4
+
+
+Top 6 Most Popular API Architecture Styles [ByteByteGo](https://www.youtube.com/@ByteByteGo)
+https://www.youtube.com/watch?v=4vLxWqE94l4
 
 <!-- 
 I would teach all of this in a unique way that I have not seen anywhere else. Some aspects:
