@@ -33,6 +33,9 @@ https://www.youtube.com/watch?v=F2FmTdLtb_4
 Top 6 Most Popular API Architecture Styles [ByteByteGo](https://www.youtube.com/@ByteByteGo)
 https://www.youtube.com/watch?v=4vLxWqE94l4
 
+Front-end web development is changing, quickly [Fireship](https://www.youtube.com/@Fireship)
+https://www.youtube.com/watch?v=TBIjgBVFjVI
+
 <!-- 
 I would teach all of this in a unique way that I have not seen anywhere else. Some aspects:
 - DO the most basic examples, then explain the concepts, how it fits into big picture.
