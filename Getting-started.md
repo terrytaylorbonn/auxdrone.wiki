@@ -7,13 +7,10 @@ Creating a series of demos that gradually intro the main topics
 
 
 Such a tutorial series would be a great basis for a university course.
-Mainly because of the teaching style. 
-
--------------------
-
-The **teaching style** would be "drill down", where you 
-- first get the whole chain of a demo running ASAP.
-- then spent time "drilling down" into the details (while constantly testing, redeploying, over and over).
+Mainly because of the **"DRILL DOWN" teaching style**, where the student
+- has a clear set of goals,
+- gets the whole chain of a demo running ASAP,
+- then spends time "drilling down" into the details (while constantly testing, redeploying, over and over).
 
 The following summarizes.
 
