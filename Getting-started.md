@@ -21,7 +21,9 @@ The following summarizes the drill down approach.
   - 4.1 DRILL DOWN
   - 4.2 Complete GIT code for each chapter
   - 4.3 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
-  - 4.4 Focus on helping the student explore the ecosystem
+  - 4.4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
+  - 4.5 Student creates own wiki / gdrive / portfolio site 
+  - 4.6 Focus on real-world productivity (teaches latest iteration of code complete ("AI") tools)
 
 
 <br>
@@ -74,14 +76,24 @@ Avoid typing along; use code from GIT branches/dirs. Make the final code for eac
 
 Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has changed significantly since then (quite confusing). Docx's can be easily updated.  
 
-### 4.4 Focus on helping the student explore the ecosystem
+### 4.4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
 
 - Help the student quickly get basic hands-on experience with whats out there.
 - Reference excellent Youtube videos.  
 - And in a very structured presentation (what you cant find in Youtube).
 
+### 4.5 Student creates own wiki / gdrive / portfolio site 
 
+### 4.6 Focus on real-world productivity (teaches latest iteration of code complete ("AI") tools)
 
+Being able to 
+- Work independently.
+- Get that first job. 
+That means learning top down. 
+- First high level (deployments, CI/CD, GIT, APIs, Postman, VSC, etc etc)
+- Teach the low-level piecemeal, as it is required 
+
+That is, on day 1 start a demo focus on the min required to make a minimal MERN deployment, not on "what is a tuple". 
 
 
 
