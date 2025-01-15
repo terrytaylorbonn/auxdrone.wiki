@@ -78,9 +78,10 @@ Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has chan
 
 ### 4.4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
 
-- Help the student quickly get basic hands-on experience with whats out there.
-- Reference excellent Youtube videos.  
-- And in a very structured presentation (what you cant find in Youtube).
+- Help the student quickly get basic hands-on experience so that student can do Youtube videos.
+- Describe (in a very structured way) the big-picture ecosystem.
+- Recommend Youtube videos for that ecosystem.  
+
 
 ### 4.5 Student creates own wiki / gdrive / portfolio site 
 
