@@ -1,7 +1,14 @@
 25.0115 (0113 v1) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+
 I'm thinking about making a tutorial series from the API sandbox. 
-Based loosely on #901_()_GS_v01_25.0113.docx.
+Creating a series of demos that gradually intro the main topics. 
+
+Most importantly, the teaching style would be "drill down", where you 
+- first get the whole chain of a demo running ASAP.
+- then spent time "drilling down" into the details (while constantly testing, redeploying, over and over).
+
+The following summarizes why this is the preferred method.
 
 <br>
 
@@ -32,7 +39,7 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 <br>
 
 ## 4 The API sandbox method to learn/teach MERN topics: **DRILL DOWN**
-
+The video demo in #901_()_GS_v01_25.0113.docx is not perfect, but better than most. I'd take such demos and modify them:
 - Get a minimal app deployed.
 - Go back and drill down into the details (and redeploying/testing each time).
 - This also requires repeating a lot of steps... good training.
