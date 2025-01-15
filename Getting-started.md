@@ -37,6 +37,7 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 - Go back and drill down into the details.
 - This also requires repeating a lot of steps... good training.
 
+![image](https://github.com/user-attachments/assets/22a1499b-9aa1-408e-b655-07793b6056d9)
 
 
 
