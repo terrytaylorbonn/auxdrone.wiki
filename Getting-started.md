@@ -84,10 +84,12 @@ Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has chan
 
 ### 4.5 Student creates own wiki / gdrive / portfolio site 
 
-### 4.6 Focus on real-world productivity (teaches latest iteration of code complete ("AI") tools)
+Always save your work, always have a plan. Lose nothing. Be able to go back to anything done in the past. Focus, focus, focus.
+
+### 4.6 Focus on real-world productivity
 
 Being able to 
-- Work independently.
+- Work independently (that means fluency with the latest iteration of code complete and search ("AI") tools).
 - Get that first job. 
 That means learning top down. 
 - First high level (deployments, CI/CD, GIT, APIs, Postman, VSC, etc etc)
