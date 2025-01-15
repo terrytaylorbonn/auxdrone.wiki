@@ -14,6 +14,16 @@ Mainly because of the **"DRILL DOWN" teaching style**, where the student
 
 The following summarizes the drill down approach.
 
+- 1 How videos on API sandbox topics teach
+- 2 The problems with the above approach
+- 3 How I did the 8 hour Dave video
+- 4 My approach:
+  - 4.1 DRILL DOWN
+  - 4.2 Complete GIT code for each chapter
+  - 4.3 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
+  - 4.4 Focus on helping the student explore the ecosystem
+
+
 <br>
 
 ## 1 How videos on API sandbox topics teach
