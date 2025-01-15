@@ -1,6 +1,13 @@
 25.0115 (0113 v1) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-I'm thinking about making a tutorial series from the API sandbox. See #901_()_GS_v01_25.0113.docx.
+I'm thinking about making a tutorial series from the API sandbox. 
+Based loosely on #901_()_GS_v01_25.0113.docx.
+
+
+![image](https://github.com/user-attachments/assets/b246c673-e74d-4a56-b443-cea8cd6fba5f)
+
+
+
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
