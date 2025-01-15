@@ -89,14 +89,15 @@ Always save your work, always have a plan. Lose nothing. Be able to go back to a
 
 ### 4.6 Focus on real-world productivity
 
-Being able to 
+Learn how to  
 - Work independently (that means fluency with the latest iteration of code complete and search ("AI") tools).
 - Get that first job. 
-That means learning top down. 
-- First high level (deployments, CI/CD, GIT, APIs, Postman, VSC, etc etc)
-- Teach the low-level piecemeal, as it is required 
 
-That is, on day 1 start a demo focus on the min required to make a minimal MERN deployment, not on "what is a tuple". 
+The best approach is top-down learning.
+- First high level (deployments, CI/CD, GIT, APIs, Postman, VSC, etc etc)
+- Teach the low-level piecemeal, as it is encountered/required.
+
+In other words, on day 1 start a demo focusing on the minimum required to make a minimal MERN deployment, not on "what is a tuple". 
 
 
 
