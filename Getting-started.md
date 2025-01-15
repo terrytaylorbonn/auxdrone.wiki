@@ -57,7 +57,7 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 ## 4 My approach: 
 
 ### 4.1 **DRILL DOWN**
-The video demo in [#901_()_GS_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) is not perfect, but better than most. I'd take such demos and modify them:
+The video demo in [#901_GS_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) is not perfect, but better than most. I'd take such demos and modify them:
 - Get a minimal app deployed.
 - Go back and drill down into the details (and redeploying/testing each time).
 - This also requires repeating a lot of steps... good training.
