@@ -26,6 +26,7 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 - Did the first few hours of video.
 - Watched the last 70% of the video 8 hours at 2x playback speed. Noted any config commands required.
 - Took the findal GIT and got it running, then deployed. 
+- Without Copilot/ChatGPT I would not have completed (there were some strange problems that AI got me through).
 - Now need to go back through and **DRILL DOWN** into the details.
 
 <br>
