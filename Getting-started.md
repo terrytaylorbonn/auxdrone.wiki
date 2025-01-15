@@ -3,12 +3,27 @@
 I'm thinking about making a tutorial series from the API sandbox. 
 Based loosely on #901_()_GS_v01_25.0113.docx.
 
+# 1 How MERN is taught/learned
+
+Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
+- ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
+- Students want to see that the entire video basics work before investing a week into doing this video.
+
 
 ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b)
 
-# How to learn/teach MERN topics
+# 3 How I did the 8 hour Dave video 
+- Did the first few hours of video.
+- Watched the last 70% of the video 8 hours at 2x playback speed. Noted any config commands required.
+- Took the findal GIT and got it running, then deployed. 
+- Now need to go back through and **DRILL DOWN** into the details.
 
 
+# 3 How to learn/teach MERN topics: **DRILL DOWN**
+**DRILL DOWN** is the key.
+- Get a minimal app deployed.
+- Go back and drill down into the details.
+- This also requires repeating a lot of steps... good training.
 
 
 
