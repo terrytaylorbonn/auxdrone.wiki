@@ -6,8 +6,8 @@ Creating a series of demos that gradually intro the main topics
 (I've done this before for many complicated software projects). 
 
 
-Such a tutorial series would be a great basis for a university course.
-Mainly because of the **"DRILL DOWN" teaching style**, where the student
+Such a tutorial series would be a great basis for a school course.
+Mainly because of the **"DRILL DOWN" teaching approach**, where the student
 - has a clear set of goals,
 - gets the whole chain of a demo running ASAP,
 - then spends time "drilling down" into the details (while constantly testing, redeploying, over and over).
