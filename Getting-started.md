@@ -31,8 +31,8 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 
 <br>
 
-## 3 How to learn/teach MERN topics: **DRILL DOWN**
-**DRILL DOWN** is the key.
+## 4 The API sandbox method to learn/teach MERN topics: **DRILL DOWN**
+
 - Get a minimal app deployed.
 - Go back and drill down into the details.
 - This also requires repeating a lot of steps... good training.
