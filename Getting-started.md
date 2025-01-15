@@ -2,8 +2,16 @@
 
 
 I'm thinking about making a tutorial series from the API sandbox. 
-Creating a series of demos that gradually intro the main topics. 
-The teaching style would be "drill down", where you 
+Creating a series of demos that gradually intro the main topics
+(I've done this before for many complicated software projects). 
+
+
+Such a tutorial series would be a great basis for a university course.
+Mainly because of the teaching style. 
+
+-------------------
+
+The **teaching style** would be "drill down", where you 
 - first get the whole chain of a demo running ASAP.
 - then spent time "drilling down" into the details (while constantly testing, redeploying, over and over).
 
