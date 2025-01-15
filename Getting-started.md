@@ -7,7 +7,7 @@ The teaching style would be "drill down", where you
 - first get the whole chain of a demo running ASAP.
 - then spent time "drilling down" into the details (while constantly testing, redeploying, over and over).
 
-The following summarizes why this is the preferred method.
+The following summarizes.
 
 <br>
 
