@@ -14,7 +14,7 @@ Mainly because of the **"DRILL DOWN" teaching approach**, where the student
 
 The following summarizes the drill down approach.
 
-- 1 How videos on API sandbox topics teach
+- 1 How traditional videos teach API sandbox topics 
 - 2 The problems with the above approach
 - 3 How I did the 8 hour Dave video
 - 4 My approach:
@@ -28,7 +28,7 @@ The following summarizes the drill down approach.
 
 <br>
 
-## 1 How videos on API sandbox topics teach
+## 1 How traditional videos teach API sandbox topics 
 
 Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
 - ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
