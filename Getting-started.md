@@ -46,11 +46,12 @@ The video demo in #901_()_GS_v01_25.0113.docx is not perfect, but better than mo
 ![image](https://github.com/user-attachments/assets/c73799c5-aebc-4d45-9524-0079eb2227ca)
 
 
-### 4b Avoid typing along; use code from GIT branches
-In the demos
+### 4b Avoid typing along; use code from GIT branches/dirs
+Make the final code for each section available (#261 GIT shown below):
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
 
+![image](https://github.com/user-attachments/assets/482f19f9-050c-4dfa-b978-19a51ce35cbb)
 
 
 
