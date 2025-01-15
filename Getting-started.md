@@ -12,7 +12,7 @@ Mainly because of the **"DRILL DOWN" teaching style**, where the student
 - gets the whole chain of a demo running ASAP,
 - then spends time "drilling down" into the details (while constantly testing, redeploying, over and over).
 
-The following summarizes.
+The following summarizes the drill down approach.
 
 <br>
 
