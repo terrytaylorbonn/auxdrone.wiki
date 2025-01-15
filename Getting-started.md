@@ -12,6 +12,7 @@ Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was 
 
 ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b)
 
+<br>
 
 ## 2 The problems with the above approach 
 
