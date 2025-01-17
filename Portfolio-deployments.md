@@ -13,17 +13,9 @@ Need to add swagger
 
 
 
-The diagram below outlines the general concept:
-- Fx: Frontends 
-  -  Ziptieai subdomains
-- Bx: Backends
-  - API
-  - API-docs (Swagger, GraphQL)
-  - DBs (Postgres, Mongo, etc)
-- Dx: Deployments
-  - @ Render, Netlify, ... 
-- Frontends access multiple backends
-- API management (?)
+The goal is a set of deployed front and back ends. In the diagram below:
+- Frontends (left)
+- Backends (right) (includes online API docs)
 
 ![image](https://github.com/user-attachments/assets/60ee8917-eee6-42a3-a058-61c63516b551)
 
