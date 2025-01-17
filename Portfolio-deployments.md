@@ -2,6 +2,8 @@
 
 My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a portfolio. 
 
+<br>
+
 25.0117 got a basic deployed MERN frontend/backend working (see docx #901)
 •	front end (below) 
 •	mongo db
@@ -11,7 +13,7 @@ Need to add swagger
 ![image](https://github.com/user-attachments/assets/1443c06b-5b1d-4a74-832c-d66bed770829)
 
 
-
+<br>
 
 The goal is a set of deployed front and back ends. In the diagram below:
 - Frontends (left)
