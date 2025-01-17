@@ -25,7 +25,7 @@ The diagram below outlines the general concept:
 - Frontends access multiple backends
 - API management (?)
 
-![image](https://github.com/user-attachments/assets/17160952-c2e8-4660-a225-27442d37b2a6)
+![image](https://github.com/user-attachments/assets/60ee8917-eee6-42a3-a058-61c63516b551)
 
 
 
