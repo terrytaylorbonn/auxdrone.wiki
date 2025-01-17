@@ -5,10 +5,10 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 <br>
 
 25.0117 got a basic deployed MERN frontend/backend working (see docx #901)
-•	front end (below) 
-•	mongo db
-•	backend  
-Need to add swagger
+- React front end (below) 
+- Express/Node backend 
+- Mongo DB
+- Need to add swagger
  
 ![image](https://github.com/user-attachments/assets/1443c06b-5b1d-4a74-832c-d66bed770829)
 
