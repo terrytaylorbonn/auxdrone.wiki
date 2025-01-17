@@ -10,8 +10,6 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 - Mongo DB
 - Need to add swagger
 
-I've done several MERN examples, but this one could be easily modified into a tutorial.
- 
 ![image](https://github.com/user-attachments/assets/1443c06b-5b1d-4a74-832c-d66bed770829)
 
 
