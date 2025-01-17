@@ -1,6 +1,6 @@
 25.0117 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a "portfolio" *(there is a goal, a "method to the madness", of the API sandbox project :) )*. My API doc jobs in the past were not public, so I need something (polished and complete) to showcase. 
+My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a portfolio. 
 
 25.0117 got a basic deployed MERN frontend/backend working (see docx #901)
 •	front end (below) 
