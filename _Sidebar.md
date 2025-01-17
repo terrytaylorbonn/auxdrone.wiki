@@ -9,7 +9,7 @@
 
 **[API sandbox](API-sandbox)**
   - **[Test deployments](Deployment-history) (public URLs)**  
-  - [Portfolio deployments](Portfolio-deployments)
+  - **[Portfolio deployments](Portfolio-deployments) (public URLs)**
   - [Getting started tutorials](Getting-started)
 
 <!--   
