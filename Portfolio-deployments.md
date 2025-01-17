@@ -1,6 +1,16 @@
-25.0114 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0117 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a "portfolio" *(there is a goal, a "method to the madness", of the API sandbox project :) )*. My API doc jobs in the past were not public, so I need something (polished and complete) to showcase. 
+
+25.0117 got the basic deployed MERN working
+•	front end (below) 
+•	mongo db
+•	backend  
+ 
+![image](https://github.com/user-attachments/assets/96234de9-1bbd-4851-bbb1-9c2c58ac657e)
+
+
+
 
 The diagram below outlines the concept:
 - Fx: Frontends 
