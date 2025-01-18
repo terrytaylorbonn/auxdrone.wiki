@@ -16,6 +16,42 @@ Goal would be:
 - 4.2 Integrate LLM into site
 
 
+
+https://platform.openai.com/docs/quickstart?desktop-os=windows#next-steps
+
+Next steps
+Now that you've made your first OpenAI API request, you can explore the following resources:
+
+Chat Completions
+Learn more about generating text responses to natural language prompts
+
+Image Generation
+Generate images using our DALL·E model
+
+Embeddings
+Create vector representations of text, used for similarity search
+
+Text-to-speech
+Generate human-like voice recordings with our text-to-speech model
+
+Speech-to-text
+Create transcriptions of voice recordings with our Whisper model
+
+Moderation
+Analyze and filter user-created content with our moderation model
+
+Fine-tuning
+Fine-tune our models with your own data
+
+Batch
+Batch requests for async jobs
+
+Full API Reference
+View the full REST API reference for OpenAI
+
+
+
+
 <br><br><br><br>
 
 ![image](https://github.com/user-attachments/assets/a51ca7d9-f936-4d48-b4b3-3b00d8768a97)
