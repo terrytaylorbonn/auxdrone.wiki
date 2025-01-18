@@ -44,8 +44,7 @@ Create transcriptions of voice recordings with our Whisper model
 Moderation
 Analyze and filter user-created content with our moderation model
 
-#### Fine-tuning
-**Fine-tune our models with your own data**
+### Fine-tuning Fine-tune our models with your own data
 
 Batch
 Batch requests for async jobs
