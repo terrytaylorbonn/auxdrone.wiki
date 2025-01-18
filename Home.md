@@ -1,4 +1,4 @@
-25.0117
+25.0118
 <!-- 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446) <br>
 ... and [attitude is everything!](https://www.youtube.com/watch?v=2vPVdZWhuM8)
@@ -14,7 +14,8 @@ This wiki focuses on APIs and AI drones.
   - 1 APIs/API-docs 
   - 2 Stacks/frameworks 
   - 3 Deployment (of the APIs/API-docs, stacks/frameworks; [deployment history](Deployment-history))  
-  - 4 API management 
+  - 4 API AI assist (??) 
+  - xxx4 API management 
 
 
 
