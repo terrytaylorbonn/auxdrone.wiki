@@ -1,7 +1,7 @@
 25.0108 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 25.0118 maybe forget this topic.
-- tools are not impressive
+- tools are not impressive (tool complex, poorly documented)
 - perhaps out of scope of what I want to cover
 
 
