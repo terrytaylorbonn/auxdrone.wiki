@@ -38,14 +38,6 @@
   - [2.4 Backend (server side)](2.4-Backend) (JS,Py)
   - [*(2.5 Notes)*](2.5-Notes)
 
-<!--
-  - [Concepts](Web-frameworks-concepts)
-  - [4.1 Base](Web-general) (HTML,JS,CSS)
-  - [4.2 Frontend](Frontend) (React, Vue, Angular)
-  - [4.3 Full stack](Stack) (MERN) 
-  - [4.4 Backend (server side)](Server-side-frameworks) (JS,Py)
-  - [*(4.5 Notes)*](4.5-Web-stacks-notes)
--->
 
 
 **[3 API deployment](3-Deployment)**
@@ -57,16 +49,10 @@
   - [*(3.6 Notes)*](3.6-Notes)
 
 
-<!--
-  - [2.1 Non-AWS/GCP](2.1-Non-AWS-GCP) 
-  - [2.2 AWS](2.2-AWS) !--    - [(todos/notes/SSL)](2.1b-AWS-SSL) --
-  - [2.3 GCP/Azure](2.3-GCP)
-  - [2.4 Terraform](2.4-Terraform)
-  - [2.5 CI/CD](2.5-CICD)
-  - [*(2.6 Notes)*](2.6-Deploy-todo)
--->
+**[4 API AI assist](4-API-AI-assist)** 25.0118
 
-**[4 API management](4-API-management)**
+
+**[xxx4 API management](4-API-management)**
 
 
 **[5 Other](5-Other)**
