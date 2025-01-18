@@ -17,9 +17,13 @@ Goal would be:
 
 
 
+<br><br><br><br>
+
+### Next steps
+
 https://platform.openai.com/docs/quickstart?desktop-os=windows#next-steps
 
-Next steps
+
 Now that you've made your first OpenAI API request, you can explore the following resources:
 
 Chat Completions
