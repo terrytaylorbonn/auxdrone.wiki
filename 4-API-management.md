@@ -1,5 +1,11 @@
 25.0108 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+25.0118 maybe forget this topic.
+- tools are not impressive
+- perhaps out of scope of what I want to cover
+
+
+
 API Connect (IBM), Apigee (GCP), Kong, ... 
 
 ![image](https://github.com/user-attachments/assets/c9039434-b223-4103-b5ea-5286a35250e1)
