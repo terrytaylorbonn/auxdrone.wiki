@@ -58,7 +58,7 @@ View the full REST API reference for OpenAI
 
 <br><br><br><br>
 
-![image](https://github.com/user-attachments/assets/a51ca7d9-f936-4d48-b4b3-3b00d8768a97)
+![image](https://github.com/user-attachments/assets/a0be1a52-74c5-45ef-9305-1d91fea8e5f2)
 
 <br><br>
 
