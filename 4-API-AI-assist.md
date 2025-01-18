@@ -11,6 +11,11 @@ Now the questions
 - Can I train an LLM against my own website docs / API-docs?
 - The goal: AI assist for the website product
 
+Goal would be:
+- 4.1 Train LLM against site docs
+- 4.2 Integrate LLM into site
+
+
 <br><br><br><br>
 
 ![image](https://github.com/user-attachments/assets/a51ca7d9-f936-4d48-b4b3-3b00d8768a97)
