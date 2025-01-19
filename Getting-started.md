@@ -14,38 +14,33 @@ Mainly because of the **"DRILL DOWN" teaching approach**, where the student
 
 The following summarizes the drill down approach.
 
-- 1 How traditional videos teach API sandbox topics 
-- 2 The problems with the above approach
-- 3 How I did the 8 hour Dave video
-- 4 My approach:
-  - 4.1 DRILL DOWN
-  - 4.2 Complete GIT code for each chapter
-  - 4.3 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
-  - 4.4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
-  - 4.5 Student creates own wiki / gdrive / portfolio site 
-  - 4.6 Focus on real-world productivity (teaches latest iteration of code complete ("AI") tools)
+- How traditional videos teach API sandbox topics 
+- The problems with the above approach
+- How I did the 8 hour Dave video
+- My approach:
+  - 1 DRILL DOWN
+  - 2 Complete GIT code for each chapter
+  - 3 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
+  - 4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
+  - 5 Student creates own wiki / gdrive / portfolio site 
+  - 6 Focus on real-world productivity (teaches latest iteration of code complete ("AI") tools)
 
 
 <br>
 
-## 1 How traditional videos teach API sandbox topics 
+## How traditional videos teach API sandbox topics 
 
 #261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
 - ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
 
 <!-- ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) -->
 
-<br>
-
-## 2 The problems with the above approach 
-
+The problems with the above approach 
 - No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add (drill down) and redploy many times.
 - Students want to see that the entire video basics work before investing a week into doing this video.
 - For good reason... a video can be outdated, and something does not work. The student is left with a half-completed demo.
 
-<br>
-
-## 3 How I did the 8 hour Dave video 
+How I did the 8 hour Dave video 
 - Did the first few hours of video.
 - Watched the last 70% of the video 8 hours at 2x playback speed. Noted any config commands required.
 - Took the final GIT and got it running, then deployed. 
@@ -54,9 +49,9 @@ The following summarizes the drill down approach.
 
 <br>
 
-## 4 My approach: 
+## 2 My approach: 
 
-### 4.1 **DRILL DOWN**
+### 1 **DRILL DOWN**
 The video demo in [#901_GS_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) is not perfect, but better than most. I'd take such demos and modify them:
 - Get a minimal app deployed.
 - Go back and drill down into the details (and redeploying/testing each time).
@@ -64,7 +59,7 @@ The video demo in [#901_GS_.docx](https://drive.google.com/drive/folders/1-Adawa
 
 ![image](https://github.com/user-attachments/assets/c73799c5-aebc-4d45-9524-0079eb2227ca)
 
-### 4.2 Complete GIT code for each chapter
+### 2 Complete GIT code for each chapter
 
 Avoid typing along; use code from GIT branches/dirs. Make the final code for each section available (#261 GIT shown below):
 - Copy and paste (where appropriate), not endless (error prone) typing. 
@@ -72,22 +67,22 @@ Avoid typing along; use code from GIT branches/dirs. Make the final code for eac
 
 ![image](https://github.com/user-attachments/assets/482f19f9-050c-4dfa-b978-19a51ce35cbb)
 
-### 4.3  [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
+### 3  [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
 
 Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has changed significantly since then (quite confusing). Docx's can be easily updated.  
 
-### 4.4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
+### 4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
 
 - Help the student quickly get basic hands-on experience so that student can do Youtube videos.
 - Describe (in a very structured way) the big-picture ecosystem.
 - Recommend Youtube videos for that ecosystem.  
 
 
-### 4.5 Student creates own wiki / gdrive / portfolio site 
+### 5 Student creates own wiki / gdrive / portfolio site 
 
 Always save your work, always have a plan. Lose nothing. Be able to go back to anything done in the past. Focus, focus, focus.
 
-### 4.6 Focus on real-world productivity
+### 6 Focus on real-world productivity
 
 Learn how to  
 - Work independently (that means fluency with the latest iteration of code complete and search ("AI") tools).
