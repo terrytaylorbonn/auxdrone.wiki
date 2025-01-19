@@ -17,7 +17,7 @@ Goal would be:
 
 
 
-
+xxxx
 - Let's build GPT: from scratch, in code, spelled out. [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) https://www.youtube.com/watch?v=kCc8FmEb1nY <br> ![image](https://github.com/user-attachments/assets/2f548660-d0da-4d94-9385-a77ff3937d20)
 
 
