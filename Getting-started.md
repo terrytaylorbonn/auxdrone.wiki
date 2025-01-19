@@ -37,7 +37,7 @@ Videos get out of date quickly.
 
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
-- Simple comment out code that is not needed yet.
+- Comment out code that is temporarily not needed.
 
 #### 3 Deploy the code in stages
 
