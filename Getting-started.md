@@ -1,11 +1,6 @@
 25.0119 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-The following summarizes how to write GS docs the drill down approach.
-
-- How traditional videos teach API sandbox topics 
-- My approach
-
 
 <br>
 
