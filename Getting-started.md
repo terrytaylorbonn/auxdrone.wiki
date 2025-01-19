@@ -57,7 +57,7 @@ Then drill down into the backend (Express, Node and Mongo) ...
 ... and the frontend (React).
 
 
-![image](https://github.com/user-attachments/assets/543974e1-4646-41f5-8809-33962f5c4468)
+![image](https://github.com/user-attachments/assets/ff22f896-1ff9-4dcb-a4f7-d7e0a7868e97)
 
 #### 5 Use AI wherever possible
 
