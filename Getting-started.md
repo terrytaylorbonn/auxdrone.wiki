@@ -37,6 +37,7 @@ Videos get out of date quickly. Docx's can be easily updated.
 
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
+- Simple comment out code that is not needed yet.
 
 #### 3 Deploy the completed GIT code
 
