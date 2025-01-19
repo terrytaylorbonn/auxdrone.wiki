@@ -16,7 +16,7 @@ I recently completed a demo for a 8 hour video series for a MERN stack. The depl
 <!-- ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) -->
 
 The problems with the above approach 
-- No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add (drill down) and redploy many times.
+- No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add (drill down) and redeploy many times.
 - Students want to see that the entire video basics work before investing a week into doing this video.
 - For good reason... a video can be outdated, and something does not work. The student is left with a half-completed demo.
 
