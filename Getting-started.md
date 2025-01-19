@@ -45,7 +45,7 @@ Get the whole chain of a demo running ASAP:
 - Deploy backend Node/Express to Render 2
 - Setup MongoDB
 
-![image](https://github.com/user-attachments/assets/aaeee4e1-45e9-4e99-88e1-5048e16e488d)
+![image](https://github.com/user-attachments/assets/84fd547c-75b3-429e-b67f-ecf3c17ea5eb)
 
 
 #### 4 "Drill down" into the code
