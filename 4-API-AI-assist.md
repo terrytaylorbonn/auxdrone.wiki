@@ -1,4 +1,4 @@
-25.0118 
+25.0119 
 
 Still thinking about what this part might be.
 
@@ -17,11 +17,16 @@ Goal would be:
 
 
 
+
+- Let's build GPT: from scratch, in code, spelled out. [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) https://www.youtube.com/watch?v=kCc8FmEb1nY <br> ![image](https://github.com/user-attachments/assets/2f548660-d0da-4d94-9385-a77ff3937d20)
+
+
 <br><br><br><br>
 
 ### Next steps
 
-https://platform.openai.com/docs/quickstart?desktop-os=windows#next-steps
+https://platform.openai.com/docs/quickstart?desktop-os=windows#next-steps 
+
 
 
 Now that you've made your first OpenAI API request, you can explore the following resources:
