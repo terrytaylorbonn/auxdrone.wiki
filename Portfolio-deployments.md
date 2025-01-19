@@ -1,8 +1,15 @@
 25.0119 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a portfolio. 
+My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a portfolio. The diagram below shows:
+- Frontends (left)
+- Backends (right) (includes online API docs)
+
+![image](https://github.com/user-attachments/assets/60ee8917-eee6-42a3-a058-61c63516b551)
+
 
 <br>
+
+## Deployment 1 (WIP) 25.0119
 
 25.0117 got a basic deployed MERN frontend/backend working (see docx #901)
 - React front end (shown below) 
@@ -20,13 +27,6 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 ![image](https://github.com/user-attachments/assets/869730b1-e1c3-4d41-9094-c9cc0e0fb1d2)
 
 
-<br>
-
-The goal is a set of deployed front and back ends. In the diagram below:
-- Frontends (left)
-- Backends (right) (includes online API docs)
-
-![image](https://github.com/user-attachments/assets/60ee8917-eee6-42a3-a058-61c63516b551)
 
 
 
