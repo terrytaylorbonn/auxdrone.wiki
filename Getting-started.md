@@ -19,9 +19,9 @@ The problems with the above approach
 - No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add (drill down) and redeploy many times.
 - Students want to see that the entire video basics work before investing a week into doing the video (outdated videos result in problems that are difficult to solve). 
 
-How I did the 8 hour Dave video 
-- watched the video 8 hours at 2x playback speed. Noted any config commands required.
-- Took the final GIT and got it running, then deployed. 
+How I did the 8 hour video 
+- Watched the video at 2x playback speed while noting any config commands.
+- Took the final GIT and got it running and deployed. 
 - Then started drilling down into the details.
 
 <br>
