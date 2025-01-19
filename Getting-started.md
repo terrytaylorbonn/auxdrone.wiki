@@ -29,7 +29,17 @@ How I did the 8 hour Dave video
 
 ## My approach
 
-#### 1 Deploy
+
+#### 1 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
+
+Videos get out of date quickly. Docx's can be easily updated.  
+
+#### 2 Complete GIT code for each chapter
+
+- Copy and paste (where appropriate), not endless (error prone) typing. 
+- Explain code without typing it out.
+
+#### 3 Deploy the completed GIT code
 
 Get the whole chain of a demo running ASAP:
 - Deploy frontend React to Render 1
@@ -39,8 +49,7 @@ Get the whole chain of a demo running ASAP:
 ![image](https://github.com/user-attachments/assets/aaeee4e1-45e9-4e99-88e1-5048e16e488d)
 
 
-
-#### 2 **DRILL DOWN**
+#### 4 "Drill down" into the code
 
 Then drill down into the backend (Express, Node and Mongo) ...
 
@@ -51,17 +60,10 @@ Then drill down into the backend (Express, Node and Mongo) ...
 
 ![image](https://github.com/user-attachments/assets/0dc377be-2b99-4711-b9dd-5faa008e9abd)
 
+#### 5 Use AI wherever possible
 
-#### 3 Complete GIT code for each chapter
 
-- Copy and paste (where appropriate), not endless (error prone) typing. 
-- Explain code without typing it out.
-
-#### 4 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
-
-Videos get out of date quickly. Docx's can be easily updated.  
-
-#### 5 Intro the ecosystem
+#### 6 Intro the ecosystem
 
 Describe (in a very structured way) the big-picture ecosystem and recommend Youtube authors/videos.
 
