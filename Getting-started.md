@@ -30,10 +30,10 @@ The following summarizes the drill down approach.
 
 ## 1 How traditional videos teach API sandbox topics 
 
-Following diagram summarizes #261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
+#261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
 - ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
 
-![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b)
+<!-- ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) -->
 
 <br>
 
