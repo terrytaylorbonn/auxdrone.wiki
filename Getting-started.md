@@ -39,7 +39,7 @@ For the 8 hour Dave video
 
 
 
-### 0 Deploy
+#### 1 Deploy
 
 - Deploy frontend React to Render 1
 - Deploy backend Node/Express to Render 2
@@ -49,7 +49,7 @@ For the 8 hour Dave video
 
 
 
-### 1 **DRILL DOWN**
+#### 2 **DRILL DOWN**
 
 Then drill down into the backend (Express, Node and Mongo) ...
 
@@ -61,7 +61,7 @@ Then drill down into the backend (Express, Node and Mongo) ...
 ![image](https://github.com/user-attachments/assets/0dc377be-2b99-4711-b9dd-5faa008e9abd)
 
 
-### 2 Complete GIT code for each chapter
+#### 3 Complete GIT code for each chapter
 
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
