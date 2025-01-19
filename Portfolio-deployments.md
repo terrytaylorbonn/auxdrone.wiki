@@ -15,7 +15,7 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 - Express/Node backend 
 - Mongo DB
 
-![image](https://github.com/user-attachments/assets/1443c06b-5b1d-4a74-832c-d66bed770829)
+![image](https://github.com/user-attachments/assets/5cfba9b8-d02e-4788-ad9d-31d84d885bd7)
 
 <br> 
 
