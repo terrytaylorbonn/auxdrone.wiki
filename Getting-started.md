@@ -50,16 +50,14 @@ For the 8 hour Dave video
 
 
 ### 1 **DRILL DOWN**
-The video demo in [#901_GS_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) is not perfect, but better than most. I'd take such demos and modify them:
-- Get a minimal app deployed.
-- Go back and drill down into the details (and redeploying/testing each time).
-- This also requires repeating a lot of steps... good training.
 
-![image](https://github.com/user-attachments/assets/c73799c5-aebc-4d45-9524-0079eb2227ca)
+Then drill down into the backend and frontend, making modifications.
+
+![image](https://github.com/user-attachments/assets/c957e6e1-9c39-443a-b3ef-0aced79b9ed1)
+
 
 ### 2 Complete GIT code for each chapter
 
-Avoid typing along; use code from GIT branches/dirs. Make the final code for each section available (#261 GIT shown below):
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
 
