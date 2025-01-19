@@ -8,6 +8,7 @@ At this point you created
 - 3 Deployment 
 
 Now the questions
+- Searching the site ??? how?
 - Can I train an LLM against my own website docs / API-docs?
 - The goal: AI assist for the website product
 
