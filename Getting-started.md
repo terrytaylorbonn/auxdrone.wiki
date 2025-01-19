@@ -63,9 +63,14 @@ Understand the top level, then drill down into the lower levels for the backend 
 #### 5 Use AI wherever possible
 
 
-#### 6 Intro the ecosystem
+#### 6 Intro the ecosystem and Youtube authors/videos
 
-Describe (in a very structured way) the big-picture ecosystem and recommend Youtube authors/videos.
+
+
+
+
+
+
 
 <!-- 
 ### 5 Student creates own wiki / gdrive / portfolio site 
