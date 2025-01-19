@@ -23,7 +23,7 @@ The problems with the above approach
 
 <br>
 
-## How I often do traditional videos
+## How I often do the demos in traditional videos
 For the 8 hour Dave video 
 - watched the video 8 hours at 2x playback speed. Noted any config commands required.
 - Took the final GIT and got it running, then deployed. 
