@@ -4,7 +4,6 @@
 The following summarizes how to write GS docs the drill down approach.
 
 - How traditional videos teach API sandbox topics 
-- How I often do traditional videos
 - My approach
 
 
@@ -21,10 +20,7 @@ The problems with the above approach
 - Students want to see that the entire video basics work before investing a week into doing this video.
 - For good reason... a video can be outdated, and something does not work. The student is left with a half-completed demo.
 
-<br>
-
-## How I often do the demos in traditional videos
-For the 8 hour Dave video 
+How I did the 8 hour Dave video 
 - watched the video 8 hours at 2x playback speed. Noted any config commands required.
 - Took the final GIT and got it running, then deployed. 
 - Then started drilling down into the details.
