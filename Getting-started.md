@@ -27,7 +27,7 @@ How I did the 8 hour Dave video
 
 <br>
 
-## How I'd do such videos/GS's
+## My approach
 
 #### 1 Deploy
 
