@@ -51,9 +51,12 @@ For the 8 hour Dave video
 
 ### 1 **DRILL DOWN**
 
-Then drill down into the backend and frontend, making modifications.
+Then drill down into the backend (Express, Node and Mongo) ...
 
 ![image](https://github.com/user-attachments/assets/c957e6e1-9c39-443a-b3ef-0aced79b9ed1)
+
+... and the frontend (React).
+
 
 ![image](https://github.com/user-attachments/assets/0dc377be-2b99-4711-b9dd-5faa008e9abd)
 
