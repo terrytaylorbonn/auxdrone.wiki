@@ -29,14 +29,9 @@ How I did the 8 hour Dave video
 
 ## How I'd do such videos/GS's
 
-- get the whole chain of a demo running ASAP,
-- then spends time "drilling down" into the details (while constantly testing, redeploying, over and over).
-
-
-
-
 #### 1 Deploy
 
+Get the whole chain of a demo running ASAP:
 - Deploy frontend React to Render 1
 - Deploy backend Node/Express to Render 2
 - Setup MongoDB
