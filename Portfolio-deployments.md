@@ -4,8 +4,7 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 - Frontends (left)
 - Backends (right) (includes online API docs)
 
-![image](https://github.com/user-attachments/assets/60ee8917-eee6-42a3-a058-61c63516b551)
-
+![image](https://github.com/user-attachments/assets/3924860b-67a7-4d0a-a59c-57f871838f3f)
 
 <br>
 
