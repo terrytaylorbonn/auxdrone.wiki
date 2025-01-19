@@ -14,7 +14,7 @@ This wiki focuses on APIs and AI drones.
   - 1 APIs/API-docs 
   - 2 Stacks/frameworks 
   - 3 Deployment (of the APIs/API-docs, stacks/frameworks; [deployment history](Deployment-history))  
-  - 4 API AI assist (??) 
+  - 4 Locally trained AI ??  
   - xxx4 API management 
 
 
