@@ -63,8 +63,6 @@ Avoid typing along; use code from GIT branches/dirs. Make the final code for eac
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
 
-![image](https://github.com/user-attachments/assets/482f19f9-050c-4dfa-b978-19a51ce35cbb)
-
 ### 3  [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
 
 Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has changed significantly since then (quite confusing). Docx's can be easily updated.  
