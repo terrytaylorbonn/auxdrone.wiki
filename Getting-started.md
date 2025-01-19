@@ -17,7 +17,7 @@ I recently completed a demo for a 8 hour video series for a MERN stack. The depl
 
 The problems with the above approach 
 - No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add (drill down) and redeploy many times.
-- Students want to see that the entire video basics work before investing a week into doing this video (videos are often outdated resulting in problems that are difficult to solve). 
+- Students want to see that the entire video basics work before investing a week into doing the video (outdated videos result in problems that are difficult to solve). 
 
 How I did the 8 hour Dave video 
 - watched the video 8 hours at 2x playback speed. Noted any config commands required.
