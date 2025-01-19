@@ -55,6 +55,8 @@ Then drill down into the backend and frontend, making modifications.
 
 ![image](https://github.com/user-attachments/assets/c957e6e1-9c39-443a-b3ef-0aced79b9ed1)
 
+![image](https://github.com/user-attachments/assets/0dc377be-2b99-4711-b9dd-5faa008e9abd)
+
 
 ### 2 Complete GIT code for each chapter
 
