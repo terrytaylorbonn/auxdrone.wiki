@@ -33,7 +33,7 @@ How I did the 8 hour video
 
 Videos get out of date quickly. 
 
-#### 2 Complete GIT code for each chapter
+#### 2 Provide GIT code for each chapter
 
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
