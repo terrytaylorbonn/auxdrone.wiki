@@ -68,13 +68,11 @@ Then drill down into the backend (Express, Node and Mongo) ...
 
 ### 3  [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
 
-Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has changed significantly since then (quite confusing). Docx's can be easily updated.  
+Videos get out of date quickly. Docx's can be easily updated.  
 
-### 4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
+### 4 Intro the ecosystem
 
-- Help the student quickly get basic hands-on experience so that student can do Youtube videos.
-- Describe (in a very structured way) the big-picture ecosystem.
-- Recommend Youtube videos for that ecosystem.  
+Describe (in a very structured way) the big-picture ecosystem and recommend Youtube authors/videos.
 
 <!-- 
 ### 5 Student creates own wiki / gdrive / portfolio site 
