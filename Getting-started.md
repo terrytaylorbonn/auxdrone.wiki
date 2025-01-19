@@ -39,9 +39,9 @@ Videos get out of date quickly. Docx's can be easily updated.
 - Explain code without typing it out.
 - Simple comment out code that is not needed yet.
 
-#### 3 Deploy the completed GIT code
+#### 3 Deploy the code in stages
 
-Get the whole chain of a demo running ASAP:
+First deploy the minimal functional code:
 - Deploy frontend React to Render 1
 - Deploy backend Node/Express to Render 2
 - Setup MongoDB
