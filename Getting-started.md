@@ -11,7 +11,7 @@ The following summarizes how to write GS docs the drill down approach.
 
 ## How traditional videos teach API sandbox topics 
 
-#261 Dave Gray MERN video. 8 hours. ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
+I recently completed a demo for a 8 hour video series for a MERN stack. The deployment was during the last half hour.
 
 <!-- ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) -->
 
