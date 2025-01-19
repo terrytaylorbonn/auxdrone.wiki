@@ -21,7 +21,6 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 
 25.0119 added the swagger 
 - calls endpoint in mongo / actual data returned
-- followed copilot directions (copilot is not perfect, not intelligent, but awesome)
 
 ![image](https://github.com/user-attachments/assets/869730b1-e1c3-4d41-9094-c9cc0e0fb1d2)
 
