@@ -53,6 +53,10 @@ How I did the 8 hour Dave video
 
 ### 0 Deploy
 
+- Deploy frontend React to Render 1
+- Deploy backend Node/Express to Render 2
+- Setup MongoDB
+
 ![image](https://github.com/user-attachments/assets/aaeee4e1-45e9-4e99-88e1-5048e16e488d)
 
 
