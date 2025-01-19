@@ -1,37 +1,17 @@
-25.0115 DRAFT (v1 25.0113) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0119 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-I'm thinking about making a tutorial series from the API sandbox. 
-Creating a series of demos that gradually intro the main topics
-(I've done this before for many complicated software projects). 
-
-
-Such a tutorial series would be a great basis for a school course.
-Mainly because of the **"DRILL DOWN" teaching approach**, where the student
-- has a clear set of goals,
-- gets the whole chain of a demo running ASAP,
-- then spends time "drilling down" into the details (while constantly testing, redeploying, over and over).
-
-The following summarizes the drill down approach.
+The following summarizes how to write GS docs the drill down approach.
 
 - How traditional videos teach API sandbox topics 
-- The problems with the above approach
-- How I did the 8 hour Dave video
-- My approach:
-  - 1 DRILL DOWN
-  - 2 Complete GIT code for each chapter
-  - 3 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
-  - 4 Focus on helping the student explore the ecosystem (to discover what they want to focus on)
-  - 5 Student creates own wiki / gdrive / portfolio site 
-  - 6 Focus on real-world productivity (teaches latest iteration of code complete ("AI") tools)
+- My approach
 
 
 <br>
 
 ## How traditional videos teach API sandbox topics 
 
-#261 Dave Gray MERN video. 8 hours. This video was not for beginners, but still it shows how all courses (I have seen) are taught.
-- ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
+#261 Dave Gray MERN video. 8 hours. ch1-12 spend 7 hours creating a totally complete backend/frontend before even trying to deploy to Render.
 
 <!-- ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) -->
 
@@ -40,16 +20,21 @@ The problems with the above approach
 - Students want to see that the entire video basics work before investing a week into doing this video.
 - For good reason... a video can be outdated, and something does not work. The student is left with a half-completed demo.
 
-How I did the 8 hour Dave video 
-- Did the first few hours of video.
-- Watched the last 70% of the video 8 hours at 2x playback speed. Noted any config commands required.
+## How I often do traditional videos
+For the 8 hour Dave video 
+- watched the video 8 hours at 2x playback speed. Noted any config commands required.
 - Took the final GIT and got it running, then deployed. 
-- Without Copilot/ChatGPT I would not have completed the demo (there were some strange problems, probably because the video was somewhat outdated,  that AI got me through).
-- I now have the **OPTION** of going back through and **DRILLING DOWN** into the details. I did not have to spend an entire week to get to this point.
+- Then started drilling down into the details.
 
 <br>
 
-## My approach: 
+## How I'd do such videos/GS's
+
+- get the whole chain of a demo running ASAP,
+- then spends time "drilling down" into the details (while constantly testing, redeploying, over and over).
+
+
+
 
 ### 0 Deploy
 
