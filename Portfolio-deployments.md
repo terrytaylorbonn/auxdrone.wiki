@@ -8,9 +8,9 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 
 <br>
 
-## Deployment 1 (WIP) 25.0119
+## Deployment 1 (WIP) (see docx [#901](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 25.0119
 
-25.0117 got a basic deployed MERN frontend/backend working (see docx #901)
+25.0117 basic deployed MERN frontend/backend working 
 - React front end (shown below) 
 - Express/Node backend 
 - Mongo DB
