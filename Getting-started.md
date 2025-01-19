@@ -51,6 +51,12 @@ How I did the 8 hour Dave video
 
 ## 2 My approach: 
 
+### 0 Deploy
+
+![image](https://github.com/user-attachments/assets/aaeee4e1-45e9-4e99-88e1-5048e16e488d)
+
+
+
 ### 1 **DRILL DOWN**
 The video demo in [#901_GS_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) is not perfect, but better than most. I'd take such demos and modify them:
 - Get a minimal app deployed.
