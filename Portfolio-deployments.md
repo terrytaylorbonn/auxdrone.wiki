@@ -1,4 +1,4 @@
-25.0117 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0119 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a portfolio. 
 
@@ -8,9 +8,16 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 - React front end (shown below) 
 - Express/Node backend 
 - Mongo DB
-- Need to add swagger
 
 ![image](https://github.com/user-attachments/assets/1443c06b-5b1d-4a74-832c-d66bed770829)
+
+<br> 
+
+25.0119 added the swagger 
+- calls endpoint in mongo / actual data returned
+- followed copilot directions (copilot is not perfect, not intelligent, but awesome)
+
+![image](https://github.com/user-attachments/assets/869730b1-e1c3-4d41-9094-c9cc0e0fb1d2)
 
 
 <br>
