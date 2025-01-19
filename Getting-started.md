@@ -49,7 +49,7 @@ How I did the 8 hour Dave video
 
 <br>
 
-## 2 My approach: 
+## My approach: 
 
 ### 0 Deploy
 
