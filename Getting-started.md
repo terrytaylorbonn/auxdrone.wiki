@@ -75,7 +75,7 @@ Videos get out of date quickly. #901 is 24 months old, and the Mongo UI has chan
 - Describe (in a very structured way) the big-picture ecosystem.
 - Recommend Youtube videos for that ecosystem.  
 
-
+<!-- 
 ### 5 Student creates own wiki / gdrive / portfolio site 
 
 Always save your work, always have a plan. Lose nothing. Be able to go back to anything done in the past. Focus, focus, focus.
@@ -91,7 +91,7 @@ The best approach is top-down learning.
 - Teach the low-level piecemeal, as it is encountered/required.
 
 In other words, on day 1 start a demo focusing on the minimum required to make a minimal MERN deployment, not on "what is a tuple". 
-
+-->
 
 
 
