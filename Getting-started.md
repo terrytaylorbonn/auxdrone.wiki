@@ -41,17 +41,18 @@ Videos get out of date quickly. Docx's can be easily updated.
 
 #### 3 Deploy the code in stages
 
-First deploy the minimal functional code:
+First deploy the minimal functional code (stage1):
 - Deploy frontend React to Render 1
 - Deploy backend Node/Express to Render 2
 - Setup MongoDB
 
 ![image](https://github.com/user-attachments/assets/84fd547c-75b3-429e-b67f-ecf3c17ea5eb)
 
+Then deploy for stage 2, 3, until finished.
 
 #### 4 "Drill down" into the code
 
-Then drill down into the backend (Express, Node and Mongo) ...
+Understand the top level, then drill down into the lower levels for the backend (in this example Express, Node, and Mongo)... 
 
 ![image](https://github.com/user-attachments/assets/c957e6e1-9c39-443a-b3ef-0aced79b9ed1)
 
