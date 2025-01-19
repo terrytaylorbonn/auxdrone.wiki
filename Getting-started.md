@@ -66,11 +66,11 @@ Then drill down into the backend (Express, Node and Mongo) ...
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
 
-### 3  [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
+#### 4 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
 
 Videos get out of date quickly. Docx's can be easily updated.  
 
-### 4 Intro the ecosystem
+#### 5 Intro the ecosystem
 
 Describe (in a very structured way) the big-picture ecosystem and recommend Youtube authors/videos.
 
