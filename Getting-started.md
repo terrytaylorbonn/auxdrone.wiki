@@ -6,11 +6,9 @@
 
 ## How traditional videos teach API sandbox topics 
 
-I recently completed a demo for a 8 hour video series for a MERN stack. The deployment was during the last half hour.
-
 <!-- ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) -->
 
-The problems with the above approach 
+I recently completed a demo for a 8 hour video series for a MERN stack. The deployment was during the last half hour. The problems with this approach 
 - No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add (drill down) and redeploy many times.
 - Students want to see that the entire video basics work before investing a week into doing the video (outdated videos result in problems that are difficult to solve). 
 
