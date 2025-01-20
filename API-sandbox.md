@@ -11,7 +11,7 @@ I started the API sandbox project in September 2024. Main content includes
 - [Test deployments](Deployment-history)
 - [Portfolio deployments](Portfolio-deployments) 
 - [Documentation](Getting-started) including
-  - Docx files in the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (DRAFT)
+  - Docx files in the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are for now basically my lab notes)
   - [Git repos](https://github.com/terrytaylorbonn?tab=repositories)
 
 
