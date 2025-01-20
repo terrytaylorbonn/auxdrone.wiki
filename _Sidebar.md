@@ -11,6 +11,7 @@
   - [Test deployments](Deployment-history)
   - [Portfolio deployments](Portfolio-deployments)
   - [Documentation](Getting-started)
+  - [About the author](About-the-author)
 
 <!--   
   - [Goals](API-sandbox-goals)  
