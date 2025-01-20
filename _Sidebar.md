@@ -50,17 +50,17 @@
   - [*(3.6 Notes)*](3.6-Notes)
 
 
-**[4 API AI assist](4-API-AI-assist)** 25.0118
+**[4 AI (LLMs)](4-API-AI-assist)** 25.0118
 
 
-**[xxx4 API management](4-API-management)**
+**[5 API management](4-API-management)**
 
 
-**[5 Other](5-Other)**
-  - [5.1 Git](5.1-Git)
-  - [5.2 AWS](5.2-AWS)
+**[6 Other](5-Other)**
+  - [6.1 Git](5.1-Git)
+  - [6.2 AWS](5.2-AWS)
     - [*(AWS notes)*](5.2c-AWS-todo)
-  - [*(5.3 Notes)*](5.3-Etc)
+  - [*(6.3 Notes)*](5.3-Etc)
 
 
 
