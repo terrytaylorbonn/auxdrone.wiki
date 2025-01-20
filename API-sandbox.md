@@ -1,4 +1,4 @@
-25.0115 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0118 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <!--
 ![image](https://github.com/user-attachments/assets/a3693b94-6670-4e04-aa9c-435ca2f51279) -->
@@ -7,14 +7,12 @@
 <br>
 
 I started the API sandbox project in September 2024. Main content includes
-- **This wiki**. Provides a conceptual and organizational framework.
-- [**Test deployments**](Deployment-history) (public URLs)
-- [**Git repos**](https://github.com/terrytaylorbonn?tab=repositories)
-- [**Gdrive**](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (detailed DRAFT documentation)
-
-Future content may include
+- This wiki. Provides a conceptual and organizational framework.
+- [Test deployments](Deployment-history) (public URLs)
 - [Portfolio deployments](Portfolio-deployments) 
-- [Getting started](Getting-started)
+- [Documentation (of deployments)](Getting-started)
+- [Git repos](https://github.com/terrytaylorbonn?tab=repositories)
+- [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (detailed DRAFT documentation)
 
 
 <!-- 
