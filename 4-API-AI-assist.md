@@ -5,6 +5,12 @@ Still thinking about what this part would cover.
 In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching through the endless verbose and confusing official documentation and gives you the gist in concise answers. 
 - The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
 
+This will could probably alter greatly how API-docs are created. Especially that part of using the API that goes beyond what Swagger explains. What interests me is how the AI gets trained on a new API or SW product. Time to start slowly working my way into this.
+
+This is Google AI, which will fit in well undoubtedly with 
+- GCP
+- Apigee
+
 <br><br>
 
 Gdrive Docs:
