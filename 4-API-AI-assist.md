@@ -2,7 +2,7 @@
 
 Still thinking about what this part would cover. 
 
-In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching throught endless verbose and confusing documentation and gives you the gist in concise answers. 
+In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching through the endless verbose and confusing official documentation and gives you the gist in concise answers. 
 - The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
 
 <br><br>
