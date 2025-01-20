@@ -1,12 +1,12 @@
 25.0119 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-
+<!--
 <br>
 
 ## How traditional videos teach API sandbox topics 
 
-<!-- ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) -->
+ ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) 
 
 I recently completed a demo for a 8 hour video series for a MERN stack. The deployment was during the last half hour. The problems with this approach 
 - No real-world projects are done that way. You get a minimal skeleton running and test deploy. Then add functionality and redeploy many times.
@@ -21,6 +21,9 @@ How I did the 8 hour video
 
 ## My approach
 
+-->
+
+The following summarizes the approach to documentation.
 
 #### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as the primary documentation
 
