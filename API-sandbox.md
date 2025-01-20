@@ -7,7 +7,7 @@
 <br>
 
 I started the API sandbox project in September 2024. Main content includes
-- This wiki. Provides a conceptual and organizational framework.
+- This wiki (a conceptual and organizational framework).
 - [Test deployments](Deployment-history) (public URLs)
 - [Portfolio deployments](Portfolio-deployments) 
 - [Documentation](Getting-started) including
