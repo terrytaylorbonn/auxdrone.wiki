@@ -14,6 +14,7 @@ I started the API sandbox project in September 2024. Main content includes
   - Docx files in the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are for now basically my lab notes)
   - [Git repos](https://github.com/terrytaylorbonn?tab=repositories)
 
+[About the author](About-the-author)
 
 <!-- 
  - ["AI"](AI). Raising productivity to a new level.
