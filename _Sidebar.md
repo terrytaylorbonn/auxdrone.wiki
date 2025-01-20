@@ -10,7 +10,7 @@
 **[API sandbox](API-sandbox)**
   - **[Test deployments](Deployment-history) (public URLs)**  
   - **[Portfolio deployments](Portfolio-deployments) (public URLs)**
-  - [Deployment documentation](Getting-started)
+  - [Documentation](Getting-started)
 
 <!--   
   - [Goals](API-sandbox-goals)  
