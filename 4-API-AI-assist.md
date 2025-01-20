@@ -2,10 +2,13 @@
 
 Still thinking about what this part might be.
 
+<br>
+
 Gdrive Docs:
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx
 - #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
 
+<br>
 
 At this point you created 
 - 1 APIs/API-docs
