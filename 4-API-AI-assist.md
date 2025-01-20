@@ -1,6 +1,9 @@
 25.0120 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-Still thinking about what this part might be.
+Still thinking about what this part might be. 
+
+Worth watching:
+- The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
 
 <br><br>
 
