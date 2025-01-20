@@ -10,7 +10,7 @@ I started the API sandbox project in September 2024. Main content includes
 - This wiki. Provides a conceptual and organizational framework.
 - [Test deployments](Deployment-history) (public URLs)
 - [Portfolio deployments](Portfolio-deployments) 
-- [Documentation (of deployments)](Getting-started) including
+- [Documentation](Getting-started) including
   - Docx files in the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (DRAFT)
   - [Git repos](https://github.com/terrytaylorbonn?tab=repositories)
 
