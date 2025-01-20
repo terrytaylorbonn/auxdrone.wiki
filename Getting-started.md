@@ -27,13 +27,13 @@ The following summarizes the approach to documentation.
 
 #### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as the primary documentation
 
-#### 2 Provide GIT code for each chapter
+#### 2 GIT code for each chapter
 
 - Copy and paste (where appropriate), not endless (error prone) typing. 
 - Explain code without typing it out.
 - Comment out code that is temporarily not needed.
 
-#### 3 Deploy the code in stages
+#### 3 Code deployed in stages
 
 First deploy the minimal functional code (stage1):
 - Deploy frontend React to Render 1
