@@ -23,7 +23,7 @@ How I did the 8 hour video
 
 -->
 
-The following summarizes the approach to documentation.
+The following summarizes the API sandbox approach to documentation.
 
 #### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as the primary documentation
 
