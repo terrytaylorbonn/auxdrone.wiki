@@ -1,3 +1,5 @@
-25.011
+25.0120
 
-![resume_v03_25 0120 drawio](https://github.com/user-attachments/assets/93002acb-729b-49ca-8c14-d110570f18a5)
+Contact email in page footer.
+
+![resume_v03_25 0120 drawio (1)](https://github.com/user-attachments/assets/4d187835-8efb-4ce3-a376-c08e3839f75f)
