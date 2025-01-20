@@ -24,9 +24,9 @@ Goal would be:
 - 4.1 Train LLM against site docs
 - 4.2 Integrate LLM into site
 
+<br><br>
 
-
-# youtube "fine tune openai"
+## youtube "fine tune openai"
 - 1ya/2hrs Let's build GPT: from scratch, in code, spelled out. [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) https://www.youtube.com/watch?v=kCc8FmEb1nY <br> ![image](https://github.com/user-attachments/assets/2f548660-d0da-4d94-9385-a77ff3937d20)
 - 2hrs Use ChatGPT to Code a Full Stack App – Full Course [freeCodeCamp.org](https://www.youtube.com/@freecodecamp) https://www.youtube.com/watch?v=GizsSo-EevA <br> ![image](https://github.com/user-attachments/assets/58f99d1f-96b0-41cb-b684-a22b2591059e)
 
