@@ -13,7 +13,7 @@ This is Google AI, which will fit in well undoubtedly with
 
 <br><br>
 
-#### NOTE: I think these are still basically glorified search engines with a texttospeech and speechtotext front end. Note that the Google Gemini website is the typical google chaotic mess... and no AI to help get started :) 
+#### NOTE: I think these are still basically glorified search engines with a texttospeech and speechtotext front end. Note that the Google Gemini website is the typical google chaotic mess... and no AI to help get started :) But that search engine aspect is priceless.
 
 
 
