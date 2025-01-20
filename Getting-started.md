@@ -22,9 +22,7 @@ How I did the 8 hour video
 ## My approach
 
 
-#### 1 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth"
-
-Videos rarely get updated.
+#### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as "source of truth" (not a video)
 
 #### 2 Provide GIT code for each chapter
 
