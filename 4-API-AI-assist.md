@@ -13,6 +13,12 @@ This is Google AI, which will fit in well undoubtedly with
 
 <br><br>
 
+#### NOTE: I think these are still basically glorified search engines with a texttospeech and speechtotext front end. Note that the Google Gemini website is the typical google chaotic mess... and no AI to help get started :) 
+
+
+
+<br><br>
+
 Gdrive Docs:
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx
 - #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
