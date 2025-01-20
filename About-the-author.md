@@ -2,4 +2,4 @@
 
 Contact email in page footer.
 
-![resume_v03_25 0120 drawio (1)](https://github.com/user-attachments/assets/4d187835-8efb-4ce3-a376-c08e3839f75f)
+![resume_v03_25 0120 drawio (2)](https://github.com/user-attachments/assets/cedaefb0-007b-4aee-a59e-8765648f9687)
