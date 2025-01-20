@@ -8,8 +8,8 @@
 ------------
 
 **[API sandbox](API-sandbox)**
-  - **[Test deployments](Deployment-history) (public URLs)**  
-  - **[Portfolio deployments](Portfolio-deployments) (public URLs)**
+  - [Test deployments](Deployment-history)
+  - [Portfolio deployments](Portfolio-deployments)
   - [Documentation](Getting-started)
 
 <!--   
