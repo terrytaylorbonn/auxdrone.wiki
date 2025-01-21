@@ -4,9 +4,9 @@
 
 #### DISCLAIMER: AI has no intelligence !!
 
-I think these AI tools are still basically glorified search engines (with genAI to patch things together) with a texttospeech and speechtotext front end. Note that the Google Gemini website is the typical google chaotic mess... and no AI to help get started :) 
+I think these AI tools are still basically **glorified search engines** (with genAI to patch things together) with a texttospeech and speechtotext front end. Note that the Google AI websites are the typical google chaotic mess... and no AI to help get started :) 
 
-But that search engine aspect is priceless. Rather that having to waste time searching through the typical verbose chaos that company's publish as their product docs, these AI tools simply 
+But that **search engine aspect is priceless**. Rather that having to waste time searching through the typical verbose chaos that company's publish as their product docs, these AI tools simply 
 - give me answers to my questions
 - give me examples.
 
