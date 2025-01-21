@@ -26,27 +26,6 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 
 ![image](https://github.com/user-attachments/assets/869730b1-e1c3-4d41-9094-c9cc0e0fb1d2)
 
-# FRONT
-
-| #  | Type | Deploy | 
-| ------------- | ------- | ------ |
-| 901 | React | Render |
-| 267 | React  | Render  |
-
-# BACK
-
-| #  | Type | Deploy | 
-| ------------- | ------- | ------ |
-| 901 | EN | Render |
-| xx | xx | xxx |
-
-# DB
-
-| #  | Type | Deploy | 
-| ------------- | ------- | ------ |
-| 901 | M | Render |
-| dd | dd | ddv |
-
 
 <!--
 draw.io
