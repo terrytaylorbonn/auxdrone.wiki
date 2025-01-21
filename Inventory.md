@@ -6,6 +6,11 @@ TERRY: On 25.0121 decided to start cleaning up the "inventory"... the following 
 - DB
 
 
+![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
+
+
+
+
 # FRONT
 
 | #  | Type | Deploy | 
