@@ -3,7 +3,8 @@
 <br> 
 
 
-My goal is to show how to use AI tools to vastly speed up workflows and quality. Just like we use search engines to the same.
+#### Goal of this part
+Show how to use AI tools to vastly speed up workflows and quality. Just like we use search engines to the same.
 
 
 <br> 
