@@ -13,7 +13,7 @@ Show how to use AI tools to vastly speed up workflows and quality. Just like we 
 
 The binary algorithms of AI have 0 intelligence and could never have created the API sandbox (or ZiptieAI drone) wikis. 
 
-But they could now "train" on the content, repackage, add TTS and STT (speech to text), OCR, etc, and then make it much easier to replicate these wikis. These AI tools are still basically **glorified search engines** (with genAI to patch things together) with TTS/STT front end. Note that the Google AI websites are STILL the typical google chaos, with no AI to help get started :) . Copilot is the same, but adds all the real intelligence that went in to compilers.
+But they could now "train" on the content, repackage, add TTS and STT (speech to text), OCR, etc, and then make it much easier to replicate these wikis. These AI tools are still basically **glorified search engines** (with genAI to patch things together) with TTS/STT front end. Note that the Google AI websites are STILL the typical google chaos, with no AI to help get started :) . Copilot focues on code, adding all the real intelligence that went in to building compilers.
 
 But that **search engine aspect is priceless**. Rather that having to waste time searching through the typical verbose chaos that company's publish as their product docs, these AI tools simply 
 - give me answers to my questions
