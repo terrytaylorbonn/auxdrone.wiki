@@ -31,21 +31,21 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 | #  | Type | Deploy | 
 | ------------- | ------- | ------ |
 | 901 | React | Render |
-| Content  | Cell  | Content Cell  |
+| 267 | React  | Render  |
 
 # BACK
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| #  | Type | Deploy | 
+| ------------- | ------- | ------ |
+| 901 | EN | Render |
+| xx | xx | xxx |
 
 # DB
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| #  | Type | Deploy | 
+| ------------- | ------- | ------ |
+| 901 | M | Render |
+| dd | dd | ddv |
 
 
 <!--
