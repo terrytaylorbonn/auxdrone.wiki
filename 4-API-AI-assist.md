@@ -2,24 +2,26 @@
 
 <br> 
 
-
 #### Goal of this part
-Show how to use AI tools to vastly speed up workflows and quality. Just like we use search engines to the same.
-
+Show how to use AI tools to speed up the other parts
+- 1 APIs/API-docs
+- 2 Stacks/frameworks
+- 3 Deployment 
+- 5 API management
 
 <br> 
 
-#### AI has no intelligence
+#### AI has no intelligence (my viewpoints)
 
-The binary algorithms of AI have 0 intelligence and could never have created the API sandbox (or ZiptieAI drone) wikis. 
+The binary algorithms of AI have 0 intelligence and could never have created the API sandbox (or ZiptieAI drone) wikis (AI "training" and "learning" also  have nothing in common with human training and learning). But they could now "train" on the content, repackage, add TTS and STT (speech to text), OCR, etc, and then make it much easier to replicate these wikis. 
 
-But they could now "train" on the content, repackage, add TTS and STT (speech to text), OCR, etc, and then make it much easier to replicate these wikis. These AI tools are still basically **glorified search engines** (with genAI to patch things together) with TTS/STT front end. Note that the Google AI websites are STILL the typical google chaos, with no AI to help get started :) . Copilot focues on code, adding all the real intelligence that went in to building compilers.
+These AI tools are still basically **glorified search engines** (with genAI to patch things together) with TTS/STT front end. Note that the Google AI websites are STILL the typical google chaos, with no AI to help get started :) . Copilot focues on code, adding all the real intelligence that went in to building compilers.
 
-But that **search engine aspect is priceless**. Rather that having to waste time searching through the typical verbose chaos that company's publish as their product docs, these AI tools simply 
-- give me answers to my questions
-- give me examples.
+**But that search engine aspect is priceless**. AI does all the searching through the endless verbose and confusing official documentation so that you dont have to. AI tools simply give you
+- Answers to your questions
+- Real-world examples (based on your existing code!)
 
-In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching through the endless verbose and confusing official documentation and gives you the gist in concise answers. So if all you offer though is repacking the manufacturers content into user-friendly instructions, then you are toast.
+For those who repack manufacturers content into user-friendly instructions, AI is a real threat:
 - The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
 
 
@@ -28,10 +30,9 @@ In any case, time to look into things. Its a bit shocking just how good the AI h
 
 #### How does this affect API-docs?
 
-
-
-This will could probably alter greatly how API-docs are created. Especially that part of using the API that goes beyond what Swagger explains. What interests me is how the AI gets trained on a new API or SW product. Time to start slowly working my way into this.
-
+This will could probably alter greatly how API-docs are created. 
+- Perhaps AI could provide the complete description of how an AI works that Swagger never could
+- How does AI get trained on a new API or SW product?
 
 <br>
 
@@ -45,10 +46,6 @@ This will could probably alter greatly how API-docs are created. Especially that
 
 ## Overview
 
-At this point you created 
-- 1 APIs/API-docs
-- 2 Stacks/frameworks
-- 3 Deployment 
 
 Now the questions
 - Searching the site ??? how?
