@@ -1,13 +1,14 @@
 25.0121
 
-TERRY: On 25.0121 decided to start cleaning up the "inventory"... the following that I have test-created:
+TERRY: On 25.0121 decided to start cleaning up the "inventory" of chaotic test deployments. I will list in 4 tables on this page:
 - Frontends
 - Backends
+- Swagger / GraphQL
 - DB
-
 
 ![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
 
+The word "stack" for the above is misleading. The frontend is not stacked on the backend... a frontend can connect to multiple backends and vice versa. A backend can use multiple DB's. My goal is to "mix and match" as a demo (I think this should work). This is the long-term portfolio demo goal (tech demos).
 
 
 
