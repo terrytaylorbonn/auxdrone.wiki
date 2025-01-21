@@ -1,10 +1,4 @@
-25.0121
-<!-- 
-![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446) <br>
-... and [attitude is everything!](https://www.youtube.com/watch?v=2vPVdZWhuM8)
--->
-
-
+25.0121 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This wiki focuses on APIs and AI drones.
 
@@ -16,8 +10,6 @@ This wiki focuses on APIs and AI drones.
   - 3 Deployment (of the APIs/API-docs, stacks/frameworks; [deployment history](Deployment-history))  
   - 4 API AI assist
   - 5 API management 
-
-
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
@@ -43,19 +35,18 @@ This wiki focuses on APIs and AI drones.
 
 
 
-
-
-
-
-
-
-
-
-
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
+
+<!-- 
+![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446) <br>
+... and [attitude is everything!](https://www.youtube.com/watch?v=2vPVdZWhuM8)
+-->
+
+
+
 <!-- - **[API sandbox](API-sandbox)**. I started the API sandbox [(why the switch back to APIs)](Why-the-switch-from-drones-to-APIs) in Sep 2024 focusing on tech demos for:
   - [1 Localhost](1-Dev-local). APIs (REST, GraphQL) + API-docs on localhost.  
   - [2 Deploy](2-Deploy). AWS, GCP, Vercel, Netlify, etc. 
