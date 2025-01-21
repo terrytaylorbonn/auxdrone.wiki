@@ -6,7 +6,7 @@ Goal of this part is to show how to use AI tools to speed up the other parts
 - 1 APIs/API-docs
 - 2 Stacks/frameworks
 - 3 Deployment 
-- 5 API management (docs for these tools are in general quite bad; you need AI first)
+- 5 API management (you need AI for these tools; the supplied docs are less than adequate)
 
 Content
   - [4.0 Concepts](4.0-AI-concepts)
