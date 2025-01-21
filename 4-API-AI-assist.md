@@ -16,7 +16,7 @@ Content
   - [4.4 Other](4.4-Other-AI)
 
 
-
+<!--
 <br> 
 
 #### AI has no intelligence (my viewpoints)
@@ -122,5 +122,7 @@ View the full REST API reference for OpenAI
 <br><br>
 
 ![image](https://github.com/user-attachments/assets/afd782d7-9a69-4453-8fb8-28464c49fe9f)
+
+-->
 
 
