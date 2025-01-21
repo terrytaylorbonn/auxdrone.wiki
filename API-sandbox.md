@@ -39,8 +39,8 @@ The API sandbox wiki focuses on API/API-docs and the surrounding ecosystem:
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
 - [4 API AI assist](https://github.com/terrytaylorbonn/auxdrone/wiki/4-API-AI-assist) 25.0118
-- [xxx4 API management](4-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
-- [5 Other](5-Other) (Git, other AWS, etc).
+- [5 API management](4-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+- [6 Other](5-Other) (Git, other AWS, etc).
 
 <br>
 
