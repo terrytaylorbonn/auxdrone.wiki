@@ -40,7 +40,7 @@ This will could probably alter greatly how API-docs are created. Especially that
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx
 - #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
 
-<br>
+<br><br>
 
 ## Overview
 
