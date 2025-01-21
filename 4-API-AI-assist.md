@@ -1,5 +1,20 @@
 25.0120 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+#### DISCLAIMER: AI has no intelligence !!
+
+I think these AI tools are still basically glorified search engines (with genAI to patch things together) with a texttospeech and speechtotext front end. Note that the Google Gemini website is the typical google chaotic mess... and no AI to help get started :) 
+
+But that search engine aspect is priceless. Rather that having to waste time searching through the typical verbose chaos that company's publish as their product docs, these AI tools simply 
+- give me answers to my questions
+- give me examples.
+
+That, in and of itself, is priceless!
+
+
+
+<br><br>
+
+
 Still thinking about what this part would cover. 
 
 In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching through the endless verbose and confusing official documentation and gives you the gist in concise answers. 
@@ -13,11 +28,7 @@ This is Google AI, which will fit in well undoubtedly with
 
 <br><br>
 
-#### NOTE: I think these are still basically glorified search engines with a texttospeech and speechtotext front end. Note that the Google Gemini website is the typical google chaotic mess... and no AI to help get started :) But that search engine aspect is priceless.
 
-
-
-<br><br>
 
 Gdrive Docs:
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx
