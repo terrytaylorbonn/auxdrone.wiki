@@ -1,5 +1,7 @@
 25.0120 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+<br> 
+
 #### DISCLAIMER: AI has no intelligence !!
 
 I think these AI tools are still basically glorified search engines (with genAI to patch things together) with a texttospeech and speechtotext front end. Note that the Google Gemini website is the typical google chaotic mess... and no AI to help get started :) 
@@ -12,7 +14,7 @@ That, in and of itself, is priceless!
 
 
 
-<br><br>
+<br>
 
 
 #### Still thinking about what this part would cover. 
