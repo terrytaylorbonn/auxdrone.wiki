@@ -9,6 +9,15 @@ Show how to use AI tools to speed up the other parts
 - 3 Deployment 
 - 5 API management (docs for these tools are in general quite bad; you need AI first)
 
+#### Content
+  - [4.0 Concepts](4.0-AI-concepts)
+  - [4.1 Copilot/Git](4.1-Git-AI)
+  - [4.2 GPT/OpenAI](4.2-OpenAI)
+  - [4.3 Gemini/Google](4.3-Google-AI)
+  - [4.4 Other](4.4-Other-AI)
+
+
+
 <br> 
 
 #### AI has no intelligence (my viewpoints)
