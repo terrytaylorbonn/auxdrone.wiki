@@ -3,7 +3,7 @@
 TERRY: On 25.0121 decided to start cleaning up the "inventory" of chaotic test deployments. I will list in 4 tables on this page:
 - Frontends
 - Backends
-- Swagger / GraphQL
+- Swagger / GraphQL (usually on the backend)
 - DB
 
 ![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
