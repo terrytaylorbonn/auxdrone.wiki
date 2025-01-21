@@ -7,7 +7,7 @@ Show how to use AI tools to speed up the other parts
 - 1 APIs/API-docs
 - 2 Stacks/frameworks
 - 3 Deployment 
-- 5 API management
+- 5 API management (docs for these tools are in general quite bad; you need AI first)
 
 <br> 
 
