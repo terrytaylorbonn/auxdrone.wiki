@@ -16,8 +16,9 @@ The word "stack" for the above is misleading. The frontend is not stacked on the
 
 | #  | Type | Deploy | Status | URL | Connected to backends |
 | ------------- | ------- | ------ | --- | --- | --- |
-| 901 | React | Render | OK | ??? | 901 |
-| 267 | React  | Render  | OK  | xxx  | xxx |
+| 901 | React | Render | OK | https://nine01-0devtamin.onrender.com | 901 |
+| 267 | React  | Render  | OK  | https://two67-tailwind.onrender.com  | xxx |
+| 261 | React | Render | OK | https://technotes-msxi.onrender.com | 261 |
 
 # BACK
 
