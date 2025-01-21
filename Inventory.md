@@ -14,10 +14,10 @@ The word "stack" for the above is misleading. The frontend is not stacked on the
 
 # FRONT
 
-| #  | Type | Deploy | Status | URL |
-| ------------- | ------- | ------ | --- | --- |
-| 901 | React | Render | OK | xxx |
-| 267 | React  | Render  | OK  | xxx  |
+| #  | Type | Deploy | Status | URL | Connected to backends |
+| ------------- | ------- | ------ | --- | --- | --- |
+| 901 | React | Render | OK | ??? | 901 |
+| 267 | React  | Render  | OK  | xxx  | xxx |
 
 # BACK
 
