@@ -3,37 +3,36 @@
 <br> 
 
 
-My goal is to pair up AI editting tools with the intelligence that went into the API sandbox organization and content management.
+My goal is to show how to use AI tools to vastly speed up workflows and quality. Just like we use search engines to the same.
 
 
 <br> 
 
-#### DISCLAIMER: AI has no intelligence !!
+#### AI has no intelligence !!
 
-I think these AI tools are still basically **glorified search engines** (with genAI to patch things together) with a texttospeech and speechtotext front end. Note that the Google AI websites are the typical google chaotic mess... and no AI to help get started :) 
+The binary algorithms of AI have 0 intelligence and could never have created the API sandbox (or ZiptieAI drone) wikis. 
+
+But they could now "train" on the content, repackage, add TTS and STT (speech to text), OCR, etc, and then make it much easier to replicate these wikis. These AI tools are still basically **glorified search engines** (with genAI to patch things together) with TTS/STT front end. Note that the Google AI websites are STILL the typical google chaos, with no AI to help get started :) . Copilot is the same, but adds all the real intelligence that went in to compilers.
 
 But that **search engine aspect is priceless**. Rather that having to waste time searching through the typical verbose chaos that company's publish as their product docs, these AI tools simply 
 - give me answers to my questions
 - give me examples.
 
-
+In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching through the endless verbose and confusing official documentation and gives you the gist in concise answers. So if all you offer though is repacking the manufacturers content into user-friendly instructions, then you are toast.
+- The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
 
 
 <br>
 
 
-#### Still thinking about what this part would cover. 
+#### How does this affect AI?
 
-In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching through the endless verbose and confusing official documentation and gives you the gist in concise answers. 
-- The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
+
 
 This will could probably alter greatly how API-docs are created. Especially that part of using the API that goes beyond what Swagger explains. What interests me is how the AI gets trained on a new API or SW product. Time to start slowly working my way into this.
 
-This is Google AI, which will fit in well undoubtedly with 
-- GCP
-- Apigee
 
-<br><br>
+<br>
 
 
 
@@ -41,7 +40,7 @@ This is Google AI, which will fit in well undoubtedly with
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx
 - #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
 
-<br><br>
+<br>
 
 ## Overview
 
