@@ -9,7 +9,7 @@ Show how to use AI tools to vastly speed up workflows and quality. Just like we 
 
 <br> 
 
-#### AI has no intelligence !!
+#### AI has no intelligence
 
 The binary algorithms of AI have 0 intelligence and could never have created the API sandbox (or ZiptieAI drone) wikis. 
 
