@@ -2,6 +2,12 @@
 
 <br> 
 
+
+My goal is to pair up AI editting tools with the intelligence that went into the API sandbox organization and content management.
+
+
+<br> 
+
 #### DISCLAIMER: AI has no intelligence !!
 
 I think these AI tools are still basically **glorified search engines** (with genAI to patch things together) with a texttospeech and speechtotext front end. Note that the Google AI websites are the typical google chaotic mess... and no AI to help get started :) 
@@ -10,7 +16,6 @@ But that **search engine aspect is priceless**. Rather that having to waste time
 - give me answers to my questions
 - give me examples.
 
-That, in and of itself, is priceless!
 
 
 
