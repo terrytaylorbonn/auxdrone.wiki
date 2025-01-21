@@ -15,7 +15,7 @@ The word "stack" for the above is misleading. The frontend is not stacked on the
 # FRONT
 
 | #  | Type | Deploy | Status | URL |
-| ------------- | ------- | ------ | xxx  | xxx  |
+| ------------- | ------- | ------ | --- | --- |
 | 901 | React | Render | OK | xxx |
 | 267 | React  | Render  | OK  | xxx  |
 
