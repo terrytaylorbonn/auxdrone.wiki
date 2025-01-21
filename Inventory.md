@@ -10,7 +10,7 @@ TERRY: On 25.0121 decided to start cleaning up the "inventory" of chaotic test d
 
 The word "stack" for the above is misleading. The frontend is not stacked on the backend... a frontend can connect to multiple backends and vice versa. A backend can use multiple DB's. My goal is to "mix and match" as a demo (I think this should work). This is the long-term portfolio demo goal (tech demos).
 
-
+# NOTE: URLs may take up to 1 minute to spin up first time (free plans) 
 
 # FRONT
 
