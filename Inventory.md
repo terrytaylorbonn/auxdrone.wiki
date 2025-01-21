@@ -8,7 +8,10 @@ TERRY: On 25.0121 decided to start cleaning up the "inventory" of chaotic test d
 
 ![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
 
-The word "stack" for the above is misleading. The frontend is not stacked on the backend... a frontend can connect to multiple backends and vice versa. A backend can use multiple DB's. My goal is to "mix and match" as a demo (I think this should work). This is the long-term portfolio demo goal (tech demos).
+The term "tech stack" for the above is misleading. 
+- Any front end can connect to any backend as long as the API (and API authen/author) matches. 
+- A backend can use multiple DB's. <br>
+My goal is to "mix and match" as a demo (I think this should work). This is the long-term portfolio demo goal (tech demos).
 
 ### NOTE: URLs may take up to 1 minute to spin up first time (free plans) 
 
