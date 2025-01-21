@@ -59,7 +59,11 @@ Goal would be:
 - 4.1 Train LLM against site docs
 - 4.2 Integrate LLM into site
 
-<br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+
+-------------------------
+
+# NOTES
 
 ## Youtube "fine tune openai"
 - 1ya/2hrs Let's build GPT: from scratch, in code, spelled out. [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) https://www.youtube.com/watch?v=kCc8FmEb1nY <br> ![image](https://github.com/user-attachments/assets/2f548660-d0da-4d94-9385-a77ff3937d20)
@@ -67,9 +71,7 @@ Goal would be:
 
 
 
-
-
-<br><br><br><br><br><br><br><br>
+<br><br>
 
 ### Next steps
 
@@ -108,7 +110,7 @@ View the full REST API reference for OpenAI
 
 
 
-<br><br><br><br>
+<br><br>
 
 ![image](https://github.com/user-attachments/assets/a0be1a52-74c5-45ef-9305-1d91fea8e5f2)
 
