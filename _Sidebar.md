@@ -10,6 +10,7 @@
 **[API sandbox](API-sandbox)**
   - [Test deployments](Deployment-history)
   - [Portfolio deployments](Portfolio-deployments)
+  - [Inventory](Inventory)
   - [Documentation](Getting-started)
   - [About the author](About-the-author)
 
