@@ -10,10 +10,11 @@ TERRY: On 25.0121 decided to start cleaning up the "inventory" of chaotic test d
 
 The term "tech stack" for the above is misleading. 
 - Any front end can connect to any backend as long as the API (and API authen/author) matches. 
-- A backend can use multiple DB's. <br>
+- A backend can use multiple DB's. 
+
 My goal is to "mix and match" as a demo (I think this should work). This is the long-term portfolio demo goal (tech demos).
 
-### NOTE: URLs may take up to 1 minute to spin up first time (free plans) 
+### NOTE: URLs below may take up to 1 minute to spin up first time (free plans) 
 
 # FRONT
 
@@ -25,11 +26,11 @@ My goal is to "mix and match" as a demo (I think this should work). This is the 
 
 # BACK
 
-| #  | Type | Deploy | 
-| ------------- | ------- | ------ |
-| 901 | ENM | Render |
-| 238 | xx | xxx |
-| 261 | ENM | xxx |
+| #  | Type | Deploy | Status | URL | Connected to frontends |
+| ------------- | ------- | ------ | --- | --- | --- |
+| 901 | ENM | Render | OK | https://xxx | 901 |
+| 238 | Flask | Render | OK | https://xxx | xxx |
+| 261 | ENM | Render | OK | https://xxx | 261 |
 
 # DB
 
