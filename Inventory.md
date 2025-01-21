@@ -24,13 +24,16 @@ The word "stack" for the above is misleading. The frontend is not stacked on the
 
 | #  | Type | Deploy | 
 | ------------- | ------- | ------ |
-| 901 | EN | Render |
-| xx | xx | xxx |
+| 901 | ENM | Render |
+| 238 | xx | xxx |
+| 261 | ENM | xxx |
 
 # DB
 
+*Maybe in future mix and match these; for now just list with the backend*
+
 | #  | Type | Deploy | 
 | ------------- | ------- | ------ |
-| 901 | M | Render |
-| dd | dd | ddv |
+| xx | xx | xx |
+| xx | xx | xx |
 
