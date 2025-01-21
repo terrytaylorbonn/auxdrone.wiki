@@ -2,14 +2,13 @@
 
 <br> 
 
-#### Goal of this part
-Show how to use AI tools to speed up the other parts
+Goal of this part is to show how to use AI tools to speed up the other parts
 - 1 APIs/API-docs
 - 2 Stacks/frameworks
 - 3 Deployment 
 - 5 API management (docs for these tools are in general quite bad; you need AI first)
 
-#### Content
+Content
   - [4.0 Concepts](4.0-AI-concepts)
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
