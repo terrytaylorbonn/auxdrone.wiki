@@ -50,7 +50,11 @@
   - [*(3.6 Notes)*](3.6-Notes)
 
 
-**[4 AI (LLMs)](4-API-AI-assist)** 25.0118
+**[4 API AI assist](4-API-AI-assist)**
+  - [4.1 Copilot/Git](4.1-Git-AI)
+  - [4.2 GPT/OpenAI](4.2-OpenAI)
+  - [4.3 Gemini/Google](4.3-Google-AI)
+  - [4.4 Other](4.4-Other-AI)
 
 
 **[5 API management](4-API-management)**
