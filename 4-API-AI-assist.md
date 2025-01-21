@@ -1,4 +1,4 @@
-25.0120 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0121 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br> 
 
@@ -13,7 +13,7 @@ Content
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
   - [4.3 Gemini/Google](4.3-Google-AI)
-  - [4.4 Other](4.4-Other-AI)
+  - [4.4 Other](4.4-Other-AI) (Claude, HuggingFace, TheNeo, etc)
 
 
 <!--
