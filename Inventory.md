@@ -1,6 +1,10 @@
 25.0121
 
-TERRY: 
+TERRY: On 25.0121 decided to start cleaning up the "inventory"... the following that I have test-created:
+- Frontends
+- Backends
+- DB
+
 
 # FRONT
 
