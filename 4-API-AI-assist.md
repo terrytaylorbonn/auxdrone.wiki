@@ -15,7 +15,7 @@ That, in and of itself, is priceless!
 <br><br>
 
 
-Still thinking about what this part would cover. 
+#### Still thinking about what this part would cover. 
 
 In any case, time to look into things. Its a bit shocking just how good the AI has gotten. It does all the searching through the endless verbose and confusing official documentation and gives you the gist in concise answers. 
 - The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
@@ -30,11 +30,13 @@ This is Google AI, which will fit in well undoubtedly with
 
 
 
-Gdrive Docs:
+#### Gdrive Docs:
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx
 - #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
 
 <br><br>
+
+### Intro
 
 At this point you created 
 - 1 APIs/API-docs
