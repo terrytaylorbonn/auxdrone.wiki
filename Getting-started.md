@@ -1,4 +1,4 @@
-25.0119 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 <!--
@@ -25,7 +25,10 @@ How I did the 8 hour video
 
 The following summarizes the API sandbox approach to documentation.
 
-#### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as the primary documentation
+#### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as the source of truth
+
+Youtube videos do not get updated. You need the details, updated regularly, in print. In this wiki the docs are currently lab notes that could be used to create end user docs.
+
 
 #### 2 GIT code for each chapter
 
