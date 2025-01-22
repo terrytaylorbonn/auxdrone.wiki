@@ -15,25 +15,38 @@ Note that
 - A backend can use multiple DB's.
 - The goal is to "mix and match" as a demo (I think this should work).
 
+<br>
+
+-----
+
+
+# List of frontends, backends, and DBs
+
 ### NOTE: URLs below may take up to 1 minute to spin up first time (free plans). 
 
-# Frontend to backend links
+<br>
 
-| Frontend   | Type    | Deploy | Status | URL                                      | Backends |
+## Frontends
+
+| Frontend   | Type    | Deploy | Status | URL                                      | Links to backends |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
 | 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
 | 267 button "Swagger" in footer | React   | Render | OK     | https://two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
 | 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
 
-# Backend to DB links
+<br>
 
-| Backend | Type | Deploy | Status | URL | DBs |
+## Backends
+
+| Backend | Type | Deploy | Status | URL | Links to DBs |
 | ------------- | ------- | ------ | --- | --- | --- |
 | 901 | ENM | Render | OK | https://xxx | xxx|
 | 238 | Flask | Render | OK | https://render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
 | 261 | ENM | Render | OK | https://xxx | xxx |
 
-# DBs
+<br>
+
+## DBs
 
 *Maybe in future mix and match these; for now just list with the backend*
 
@@ -47,11 +60,11 @@ https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-f
 
 
 
-<br><br><br>
+<br><br>
 
 -----------
 
-# Examples (currently very basic)
+# Details for selected examples (currently very basic)
 
 <br>
 
