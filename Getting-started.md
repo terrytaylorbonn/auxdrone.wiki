@@ -27,7 +27,7 @@ The following summarizes the API sandbox approach to documentation.
 
 #### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as the source of truth
 
-Youtube videos do not get updated. You need the details, updated regularly, in print. In this wiki the docs are currently lab notes that could be used to create end user docs.
+Youtube videos do not get updated. You need the details, updated regularly, in print. In this wiki the docs are currently Gdrive docx's that are my lab notes (that could be used to create end user docs).
 
 
 #### 2 GIT code for each chapter
