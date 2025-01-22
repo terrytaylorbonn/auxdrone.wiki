@@ -30,7 +30,11 @@ My initial thinking is there will be 9 possible stages of building and API + API
 - 8 API docs (for complete REST API descriptions (what swagger does not cover) or for GraphQL)
 - 9 AI (not sure how you would use AI, for now just an thought experiment)
  
+<br>
+
 ![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
+
+<br>
 
 How exactly to document all of the above will become more clear with time.
 
