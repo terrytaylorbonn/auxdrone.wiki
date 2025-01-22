@@ -29,7 +29,7 @@ Note that
 
 ### Frontends
 
-| Frontend   | Type    | Deploy | Status | URL                                      | Links to backends |
+| Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
 | 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
 | 267 button "Swagger" in footer | React   | Render | OK     | https://two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
@@ -39,7 +39,7 @@ Note that
 
 ### Backends
 
-| Backend | Type | Deploy | Status | URL | Links to DBs |
+| Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
 | 901 | ENM | Render | OK | https://xxx | xxx|
 | 238 | Flask | Render | OK | https://render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
