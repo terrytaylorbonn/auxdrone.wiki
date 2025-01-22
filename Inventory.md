@@ -19,7 +19,7 @@ My goal is to "mix and match" as a demo (I think this should work). This is the 
 # FRONT
 
 | #   | Type    | Deploy | Status | URL                                      | Links to backends |
-| --- | ------- | ------ | ---    | ---                                      | ---               |
+| --- | ---     | ---    | ---    | ---                                      | ---               |
 | 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
 | 267 | React   | Render | OK     | https://two67-tailwind.onrender.com      | xxx               |
 | 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
