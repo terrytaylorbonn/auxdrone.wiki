@@ -28,7 +28,7 @@ Note that
 | #  | Type | Deploy | Status | URL | Links to DBs |
 | ------------- | ------- | ------ | --- | --- | --- |
 | 901 | ENM | Render | OK | https://xxx | xxx|
-| 238 | Flask | Render | OK | https://xxx | xxx |
+| 238 | Flask | Render | OK | https://render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
 | 261 | ENM | Render | OK | https://xxx | xxx |
 
 # DB
