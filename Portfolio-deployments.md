@@ -1,6 +1,6 @@
 25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-My future goal (2nd/3rd quarter 2015; currently setting up basic demos) is a set of deployments for a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
+My future goal (2nd/3rd quarter 2015; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
@@ -9,7 +9,9 @@ My future goal (2nd/3rd quarter 2015; currently setting up basic demos) is a set
 
 ![image](https://github.com/user-attachments/assets/a2cc614f-eeee-400f-b399-205b79a2a733)
 
-*Note that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).* 
+*Note that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).*
+ 
+![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
 
 <br>
 
