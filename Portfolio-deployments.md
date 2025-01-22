@@ -38,7 +38,7 @@ Note that
 
 <br>
 
-## Backends
+### Backends
 
 | Backend | Type | Deploy | Status | URL | Links to DBs |
 | ------------- | ------- | ------ | --- | --- | --- |
@@ -48,7 +48,7 @@ Note that
 
 <br>
 
-## DBs
+### DBs
 
 *Maybe in future mix and match these; for now just list with the backend*
 
@@ -64,7 +64,7 @@ Note that
 
 -----------
 
-# Details for selected examples (currently very basic)
+## Details for selected examples (currently very basic)
 
 <br>
 
