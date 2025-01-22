@@ -44,7 +44,7 @@ My initial thinking is there will be 9 possible stages of building and API + API
 
 How exactly to document all of this will become more clear with time. This section shows my current thinking. 
 
-*NOTE: URLs below may take up to 1 minute to spin up first time (free plans).* 
+*NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
 <br>
 
