@@ -12,7 +12,6 @@ I started the API sandbox project in September 2024. The current goal is to crea
 
 
 Main content includes
-- This wiki (a conceptual and organizational framework).
 - [Portfolio deployments](Portfolio-deployments) (lists (WIP) frontends, backends, and DBs)
 - [Test deployments](Deployment-history)
 - [Documentation](Getting-started) including
@@ -22,6 +21,7 @@ Main content includes
 [About the author](About-the-author)
 
 <!-- 
+- This wiki (a conceptual and organizational framework).
  - ["AI"](AI). Raising productivity to a new level.
  - [Stackoverflow survey 2024](Stackoverflow-survey-2024). The most popular tools and tech.
   - [Selected deployment examples](Selected-deploy-examples) -->
