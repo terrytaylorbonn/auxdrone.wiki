@@ -15,27 +15,27 @@ Note that
 
 ### NOTE: URLs below may take up to 1 minute to spin up first time (free plans). 
 
-# FRONT
+# Frontend to backend links
 
-| #   | Type    | Deploy | Status | URL                                      | Links to backends |
+| Frontend   | Type    | Deploy | Status | URL                                      | Backends |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
 | 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
 | 267 button "Swagger" in footer | React   | Render | OK     | https://two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
 | 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
 
-# BACK
+# Backend to DB links
 
-| #  | Type | Deploy | Status | URL | Links to DBs |
+| Backend | Type | Deploy | Status | URL | DBs |
 | ------------- | ------- | ------ | --- | --- | --- |
 | 901 | ENM | Render | OK | https://xxx | xxx|
 | 238 | Flask | Render | OK | https://render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
 | 261 | ENM | Render | OK | https://xxx | xxx |
 
-# DB
+# DBs
 
 *Maybe in future mix and match these; for now just list with the backend*
 
-| #  | Type | Deploy | 
+| DB  | Type | Deploy | 
 | ------------- | ------- | ------ |
 | xx | xx | xx |
 | xx | xx | xx |
