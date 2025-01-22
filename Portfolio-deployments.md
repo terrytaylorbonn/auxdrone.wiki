@@ -6,6 +6,8 @@ My future (2nd/3rd quarter 2015; currently setting up basic demos) goal is a set
 - Swagger / GraphQL (usually on the backend)
 - DB
 
+<br>
+
 ![image](https://github.com/user-attachments/assets/a2cc614f-eeee-400f-b399-205b79a2a733)
 
 Note that 
