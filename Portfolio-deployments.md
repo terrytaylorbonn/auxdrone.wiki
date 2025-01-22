@@ -1,6 +1,6 @@
 25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
+My future (2nd/3rd quarter 2015; currently setting up basic demos) goal is a set of deployments I could use as a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
 - Frontends
 - Backends
 - Swagger / GraphQL (usually on the backend)
