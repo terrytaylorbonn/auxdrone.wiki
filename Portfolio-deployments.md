@@ -20,7 +20,7 @@ Note that
 -----
 
 
-# List of frontends, backends, and DBs
+## List of frontends, backends, and DBs
 
 <br>
 
@@ -28,7 +28,7 @@ Note that
 
 <br>
 
-## Frontends
+### Frontends
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Links to backends |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
