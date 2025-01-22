@@ -4,6 +4,8 @@
 - 2 List of frontends, backends, and DBs
 - 3 Details for selected examples (currently very basic)
 
+<br>
+
 ## 1 Concepts
 
 My future goal (2nd/3rd quarter 2015; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
@@ -31,8 +33,6 @@ My initial thinking is there will be 9 possible stages of building and API + API
 ![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
 
 <br>
-
------
 
 
 ## 2 List of frontends, backends, and DBs
@@ -73,11 +73,8 @@ My initial thinking is there will be 9 possible stages of building and API + API
 | xx | xx | xx |
 
 
+<br>
 
-
-<br><br>
-
------------
 
 ## 3 Details for selected examples (currently very basic)
 
