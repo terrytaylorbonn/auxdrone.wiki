@@ -72,8 +72,6 @@ https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-f
 
 
 
-<br> <br>
-
 
 25.0119 added the swagger 
 - calls endpoint in mongo / actual data returned
