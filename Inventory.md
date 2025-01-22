@@ -1,6 +1,6 @@
 25.0121
 
-On 25.0121 decided to start cleaning up the "inventory" of chaotic test deployments. I will list on this page:
+On 25.0121 decided to start organizing the "inventory" of test deployments. I will list on this page:
 - Frontends
 - Backends
 - Swagger / GraphQL (usually on the backend)
@@ -18,11 +18,11 @@ My goal is to "mix and match" as a demo (I think this should work). This is the 
 
 # FRONT
 
-| #  | Type | Deploy | Status | URL | Links to backends |
-| ------------- | ------- | ------ | --- | --- | --- |
-| 901 | React | Render | OK | https://nine01-devtamin.onrender.com | 901 |
-| 267 | React  | Render  | OK  | https://two67-tailwind.onrender.com  | xxx |
-| 261 | React | Render | OK | https://technotes-msxi.onrender.com | 261 |
+| #   | Type    | Deploy | Status | URL                                      | Links to backends |
+| --- | ------- | ------ | ---    | ---                                      | ---               |
+| 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
+| 267 | React   | Render | OK     | https://two67-tailwind.onrender.com      | xxx               |
+| 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
 
 # BACK
 
