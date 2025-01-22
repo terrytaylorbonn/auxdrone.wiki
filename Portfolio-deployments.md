@@ -8,7 +8,7 @@
 
 ## 1 Concepts
 
-My future goal (2nd/3rd quarter 2025; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
+My future goal (2nd/3rd quarter 2025; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks" (a incorrect concept in my opinion), but as shown in the diagram below interconnect 
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
