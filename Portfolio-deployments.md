@@ -6,7 +6,7 @@ My future (2nd/3rd quarter 2015; currently setting up basic demos) goal is a set
 - Swagger / GraphQL (usually on the backend)
 - DB
 
-![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
+![image](https://github.com/user-attachments/assets/a2cc614f-eeee-400f-b399-205b79a2a733)
 
 Note that 
 - Any front end can connect to any backend as long as the API (and API authen/author) matches (is the term "tech stack" (such as MERN) a bit misleading?). 
