@@ -20,7 +20,7 @@ Note that
 | #   | Type    | Deploy | Status | URL                                      | Links to backends |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
 | 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
-| 267 | React   | Render | OK     | https://two67-tailwind.onrender.com      | xxx               |
+| 267 | React   | Render | OK     | https://two67-tailwind.onrender.com      | 238 (25.0122)     |
 | 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
 
 # BACK
