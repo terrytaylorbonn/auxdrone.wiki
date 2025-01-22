@@ -19,7 +19,7 @@ My future goal (2nd/3rd quarter 2025; currently setting up basic demos) is a set
 
 <!--  *Note above that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).* -->
 
-My initial thinking is there will be 9 possible stages of building and API + API docs: 
+My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
 - 1 Backend
 - 2 DB
 - 3 REST API
