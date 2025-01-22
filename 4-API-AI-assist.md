@@ -1,4 +1,12 @@
-25.0121 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0122 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+<br> 
+
+
+25.0122 https://apisjson.org/ This is what I have been looking for. How to use AI on the product/docs/API-docs. As I understand such a JSON file for a site would define the API in a much more complete format than Swagger or GraphQL. THe webcrawlers discover this file, train thair AI tool on it, then users can use standard AI tools (Copilot, GPT, Gemini, Claude.ai, etc) to get **detailed targetedanswers to specific API use cases** for your site. BINGO!
+
+
+
 
 <br> 
 
