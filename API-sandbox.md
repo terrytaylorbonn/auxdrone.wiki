@@ -1,4 +1,4 @@
-25.0121 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0122 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <!--
 ![image](https://github.com/user-attachments/assets/a3693b94-6670-4e04-aa9c-435ca2f51279) -->
@@ -6,7 +6,12 @@
 
 <br>
 
-I started the API sandbox project in September 2024. Main content includes
+I started the API sandbox project in September 2024. The current goal is to create a set of demo deployments using AI wherever possible. 
+
+![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
+
+
+Main content includes
 - This wiki (a conceptual and organizational framework).
 - [Test deployments](Deployment-history)
 - [Portfolio deployments](Portfolio-deployments) 
