@@ -8,13 +8,12 @@ My future (2nd/3rd quarter 2015) goal is a set of deployments I could use as a p
 
 ![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
 
-The term "tech stack" for the above is misleading. 
-- Any front end can connect to any backend as long as the API (and API authen/author) matches. 
-- A backend can use multiple DB's. 
+Note that 
+- Any front end can connect to any backend as long as the API (and API authen/author) matches (the term "tech stack" (such as MERN) I consider misleading). 
+- A backend can use multiple DB's.
+- The goal is to "mix and match" as a demo (I think this should work).
 
-My goal is to "mix and match" as a demo (I think this should work). This is the long-term portfolio demo goal (tech demos).
-
-### NOTE: URLs below may take up to 1 minute to spin up first time (free plans) 
+### NOTE: URLs below may take up to 1 minute to spin up first time (free plans). 
 
 # FRONT
 
