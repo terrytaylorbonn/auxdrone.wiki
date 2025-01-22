@@ -17,6 +17,8 @@ My goal (mid 2025) is a set of **tech demo** deployments for a portfolio. These 
 
 ![image](https://github.com/user-attachments/assets/a2cc614f-eeee-400f-b399-205b79a2a733)
 
+<br>
+
 <!--  *Note above that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).* -->
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
