@@ -38,7 +38,8 @@
   - [2.2 Frontend](2.2-Frontend) (React, Vue, Angular)
   - [2.3 Stack](2.3-Stack) (MERN) 
   - [2.4 Backend (server side)](2.4-Backend) (JS,Py)
-  - [*(2.5 Notes)*](2.5-Notes)
+  - [2.5 Auth/security](2.5-Auth-security)
+  - [*(2.6 Notes)*](2.5-Notes)
 
 
 
