@@ -11,7 +11,7 @@ I started the API sandbox project in September 2024. The current goal is to crea
 ![portfolio_v03_25 0122 drawio (1)](https://github.com/user-attachments/assets/722d943d-141a-4f97-aeaf-386af1d691a7)
 
 
-Deliverables of the API sandbox projects include
+Deliverables of the API sandbox project include
 - This wiki (a conceptual and organizational framework).
 - [Portfolio deployments](Portfolio-deployments) (lists (WIP) frontends, backends, and DBs)
 - [Test deployments](Deployment-history)
