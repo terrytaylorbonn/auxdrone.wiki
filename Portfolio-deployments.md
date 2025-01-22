@@ -22,7 +22,9 @@ Note that
 
 # List of frontends, backends, and DBs
 
-### NOTE: URLs below may take up to 1 minute to spin up first time (free plans). 
+<br>
+
+*NOTE: URLs below may take up to 1 minute to spin up first time (free plans).* 
 
 <br>
 
