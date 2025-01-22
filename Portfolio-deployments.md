@@ -32,6 +32,8 @@ My initial thinking is there will be 9 possible stages of building and API + API
  
 ![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
 
+How exactly to document all of the above will become more clear with time.
+
 <br>
 
 
