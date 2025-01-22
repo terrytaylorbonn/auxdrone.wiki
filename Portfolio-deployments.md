@@ -36,14 +36,13 @@ My initial thinking is there will be 9 possible stages of building and API + API
 
 <br>
 
-How exactly to document all of the above will become more clear with time.
-
-<br>
 
 
 ## 2 List of frontends, backends, and DBs
 
 <br>
+
+How exactly to document all of this will become more clear with time. This section shows my current thinking. 
 
 *NOTE: URLs below may take up to 1 minute to spin up first time (free plans).* 
 
