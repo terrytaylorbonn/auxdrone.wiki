@@ -10,11 +10,11 @@
 **[API sandbox](API-sandbox)**
   - [Test deployments](Deployment-history)
   - [Portfolio deployments](Portfolio-deployments)
-  - [Frontend / Backend list](Inventory)
   - [Documentation](Getting-started)
   - [About the author](About-the-author)
 
 <!--   
+  - [Frontend / Backend list](Inventory)
   - [Goals](API-sandbox-goals)  
   - [Rabbit holes](Rabbit-holes) 
   - [*(Notes)*](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
