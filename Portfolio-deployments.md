@@ -38,17 +38,20 @@ My initial thinking is there will be 9 possible stages of building and API + API
 
 
 
-## 2 List of frontends, backends, and DBs
+## 2 List of deployments (URLs)
 
 <br>
 
-How exactly to document all of this will become more clear with time. This section shows my current thinking. 
+How exactly to document all of this will become more clear with time. This section shows my current thinking. The tables below list the
+- 2.1 Frontends and any "linked" backends (linked = displayed in frontend UI)
+- 2.2 Backends and any "linked" databases
+- 2.3 DBs 
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
 <br>
 
-### Frontends
+### 2.1 Frontends
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
@@ -58,7 +61,7 @@ How exactly to document all of this will become more clear with time. This secti
 
 <br>
 
-### Backends
+### 2.2 Backends
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
@@ -68,7 +71,7 @@ How exactly to document all of this will become more clear with time. This secti
 
 <br>
 
-### DBs
+### 2.3 DBs
 
 *Maybe in future mix and match these; for now just list with the backend*
 
