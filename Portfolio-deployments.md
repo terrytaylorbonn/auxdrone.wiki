@@ -8,7 +8,7 @@
 
 ## 1 Concepts
 
-My future goal (2nd/3rd quarter 2025; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks" (misleading terminology in my opinion), but as shown in the diagram below interconnect 
+My goal (mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks" (misleading terminology in my opinion), but as shown in the diagram below interconnect 
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
@@ -48,6 +48,8 @@ How exactly to document all of this will become more clear with time. This secti
 - 2.3 DBs 
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
+
+Again, these demos are currently quite basic. I will improve over time. My goal is to have something presentable ready around mid-2025.
 
 <br>
 
