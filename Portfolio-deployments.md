@@ -49,7 +49,7 @@ How exactly to document all of this will become more clear with time. This secti
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
-Again, these demos are currently quite basic. I will improve over time. My goal is to have something presentable ready around mid-2025.
+Again, these demos are currently quite basic. My goal is to have something presentable ready around mid-2025.
 
 <br>
 
