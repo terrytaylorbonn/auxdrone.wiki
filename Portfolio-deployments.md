@@ -58,8 +58,6 @@ Note that
 | xx | xx | xx |
 
 
-https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
-
 
 
 <br><br>
@@ -94,6 +92,11 @@ https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-f
 - calls endpoint in mongo / actual data returned
 
 ![image](https://github.com/user-attachments/assets/869730b1-e1c3-4d41-9094-c9cc0e0fb1d2)
+
+<br>
+
+https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
+
 
 
 <!--
