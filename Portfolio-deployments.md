@@ -8,7 +8,7 @@
 
 ## 1 Concepts
 
-My future goal (2nd/3rd quarter 2025; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks" (a incorrect concept in my opinion), but as shown in the diagram below interconnect 
+My future goal (2nd/3rd quarter 2025; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks" (misleading terminology in my opinion), but as shown in the diagram below interconnect 
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
@@ -17,7 +17,7 @@ My future goal (2nd/3rd quarter 2025; currently setting up basic demos) is a set
 
 ![image](https://github.com/user-attachments/assets/a2cc614f-eeee-400f-b399-205b79a2a733)
 
-*Note above that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).*
+<!-  *Note above that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).* -->
 
 My initial thinking is there will be 9 possible stages of building and API + API docs: 
 - 1 Backend
