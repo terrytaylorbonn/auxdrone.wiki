@@ -1,6 +1,6 @@
 25.0121
 
-TERRY: On 25.0121 decided to start cleaning up the "inventory" of chaotic test deployments. I will list in 4 tables on this page:
+TERRY: On 25.0121 decided to start cleaning up the "inventory" of chaotic test deployments. I will list on this page:
 - Frontends
 - Backends
 - Swagger / GraphQL (usually on the backend)
