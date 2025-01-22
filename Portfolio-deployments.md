@@ -51,9 +51,14 @@ https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-f
 
 # Examples
 
+<br>
+
+
 ### 267 button "Swagger" in footer -> 238 swagger
 
 ![image](https://github.com/user-attachments/assets/3e24d93d-dd0f-4c00-be40-ff2e40a23cee)
+
+<br>
 
 
 ### 901 -> 901 (WIP) (see docx [#901](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) 25.0119
@@ -67,7 +72,8 @@ https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-f
 
 
 
-<br> 
+<br> <br>
+
 
 25.0119 added the swagger 
 - calls endpoint in mongo / actual data returned
