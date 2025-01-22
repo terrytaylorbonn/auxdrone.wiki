@@ -6,7 +6,7 @@
 
 <br>
 
-I started the API sandbox project in September 2024. The current goal is to create a set of portfolio deployments using AI wherever possible. Frontends that connect to multiple backends that connect to multiple DBs.
+I started the API sandbox project in September 2024. The current goal is to create a set of portfolio deployments using AI wherever possible. Frontends that connect to multiple backends that connect to multiple DBs. With APIs and API-docs.
 
 ![portfolio_v02_25 0121 drawio](https://github.com/user-attachments/assets/259811bc-1996-4287-a324-7d6f9f4f4f2e)
 
