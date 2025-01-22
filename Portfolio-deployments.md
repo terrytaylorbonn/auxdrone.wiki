@@ -1,5 +1,11 @@
 25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+- 1 Concepts
+- 2 List of frontends, backends, and DBs
+- 3 Details for selected examples (currently very basic)
+
+## 1 Concepts
+
 My future goal (2nd/3rd quarter 2015; currently setting up basic demos) is a set of **tech demo** deployments for a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
@@ -29,7 +35,7 @@ My initial thinking is there will be 9 possible stages of building and API + API
 -----
 
 
-## List of frontends, backends, and DBs
+## 2 List of frontends, backends, and DBs
 
 <br>
 
@@ -73,7 +79,7 @@ My initial thinking is there will be 9 possible stages of building and API + API
 
 -----------
 
-## Details for selected examples (currently very basic)
+## 3 Details for selected examples (currently very basic)
 
 <br>
 
