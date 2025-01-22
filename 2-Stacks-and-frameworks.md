@@ -1,4 +1,4 @@
-25.0114 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 Section "1 APIs/API-docs" covers APIs/API-docs for the backend. These need to be integrated into a complete stack.
 
@@ -8,7 +8,7 @@ Thus, this part (2; need to renumber) focuses on (web) stacks/frameworks, the "h
 - [2.2 Frontend](2.2-Frontend) (React, Vue, Angular). Section "1 APIs/API-docs" covers APIs/API-docs for the backend. This subsection covers frontends (and deployment).
 - [2.3 Stack](2.3-Stack) (MERN). Now create tightly integration full stacks.
 - [2.4 Backend (server side)](2.4-Backend) (JS,Py). Includes any "leftover" backend/server-side topics/examples.
-
+- [2.5 Auth/security](2.5-Auth-security)
 
 
 <br>
