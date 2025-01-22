@@ -26,11 +26,11 @@ My goal is to "mix and match" as a demo (I think this should work). This is the 
 
 # BACK
 
-| #  | Type | Deploy | Status | URL | to frontends |
+| #  | Type | Deploy | Status | URL | Links to DBs |
 | ------------- | ------- | ------ | --- | --- | --- |
-| 901 | ENM | Render | OK | https://xxx | 901 |
+| 901 | ENM | Render | OK | https://xxx | xxx|
 | 238 | Flask | Render | OK | https://xxx | xxx |
-| 261 | ENM | Render | OK | https://xxx | 261 |
+| 261 | ENM | Render | OK | https://xxx | xxx |
 
 # DB
 
