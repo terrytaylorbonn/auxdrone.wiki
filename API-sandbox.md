@@ -6,7 +6,7 @@
 
 <br>
 
-I started the API sandbox project in September 2024. The current goal is to create a set of portfolio deployments using AI wherever possible. Frontends that connect to multiple backends that connect to multiple DBs. With APIs and API-docs.
+I started the API sandbox project in September 2024. The goal is to create a set of portfolio deployments using AI wherever possible. Frontends that connect to multiple backends that connect to multiple DBs. With APIs and API-docs.
 
 <br>
 
