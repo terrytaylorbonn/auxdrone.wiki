@@ -18,7 +18,7 @@ My goal is to "mix and match" as a demo (I think this should work). This is the 
 
 # FRONT
 
-| #  | Type | Deploy | Status | URL | Connected to backends |
+| #  | Type | Deploy | Status | URL | Links to backends |
 | ------------- | ------- | ------ | --- | --- | --- |
 | 901 | React | Render | OK | https://nine01-devtamin.onrender.com | 901 |
 | 267 | React  | Render  | OK  | https://two67-tailwind.onrender.com  | xxx |
@@ -26,7 +26,7 @@ My goal is to "mix and match" as a demo (I think this should work). This is the 
 
 # BACK
 
-| #  | Type | Deploy | Status | URL | Connected to frontends |
+| #  | Type | Deploy | Status | URL | to frontends |
 | ------------- | ------- | ------ | --- | --- | --- |
 | 901 | ENM | Render | OK | https://xxx | 901 |
 | 238 | Flask | Render | OK | https://xxx | xxx |
