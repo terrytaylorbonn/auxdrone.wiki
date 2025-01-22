@@ -25,7 +25,7 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 - 1 Backend
 - 2 DB
 - 3 REST API
-- 4 Frontend (with I/F to REST API)
+- 4 Frontend (integrates the REST API)
 - 5 Swagger 
 - 6 GraphQL backend
 - 7 GraphQL UI 
