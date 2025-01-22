@@ -1,6 +1,6 @@
 25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-My future (2nd/3rd quarter 2015; currently setting up basic demos) goal is a set of deployments I could use as a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
+My future goal (2nd/3rd quarter 2015; currently setting up basic demos) is a set of deployments for a portfolio. On 25.0121 I started organizing (see tables below) the "inventory" of test deployment
 - Frontends
 - Backends (with Swagger / GraphQL)
 - DB
@@ -10,7 +10,7 @@ My future (2nd/3rd quarter 2015; currently setting up basic demos) goal is a set
 ![image](https://github.com/user-attachments/assets/a2cc614f-eeee-400f-b399-205b79a2a733)
 
 Note that 
-- Any front end can connect to any backend as long as the API (and API authen/author) matches (is the term "tech stack" (such as MERN) a bit misleading?). 
+- Any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?). 
 - A backend can use multiple DB's.
 - The goal is to "mix and match" as a demo (I think this should work).
 
