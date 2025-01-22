@@ -1,7 +1,7 @@
 25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 - 1 Concepts
-- 2 List of frontends, backends, and DBs
+- 2 List of deployments (frontends, backends, and DBs)
 - 3 Details for selected examples (currently very basic)
 
 <br>
