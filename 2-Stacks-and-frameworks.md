@@ -1,5 +1,8 @@
 25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+What's Actually Happening With JS Frameworks [Awesome](https://www.youtube.com/@awesome-coding) https://www.youtube.com/watch?v=aTXdXIEFx6c
+
+
 Section "1 APIs/API-docs" covers APIs/API-docs for the backend. These need to be integrated into a complete stack.
 
 Thus, this part (2; need to renumber) focuses on (web) stacks/frameworks, the "home" for the APIs/API-docs. 
