@@ -1,0 +1,49 @@
+25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+<br>
+
+The tables below list the
+- 1 Frontends and any "linked" backends (linked = displayed in frontend UI)
+- 2 Backends and any "linked" databases
+- 3 DBs 
+
+*NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
+
+Again, these demos are currently quite basic. My goal is to have something ready around mid-2025.
+
+<br>
+
+### 1 Frontends
+
+| Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
+| --- | ---     | ---    | ---    | ---                                      | ---               |
+| 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
+| 267 button "Swagger" in footer | React   | Render | OK     | https://two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
+| 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
+
+<br>
+
+### 2 Backends
+
+| Backend | Type | Deploy | Status | URL | Linked DB |
+| ------------- | ------- | ------ | --- | --- | --- |
+| 901 | ENM | Render | OK | https://xxx | xxx|
+| 238 | Flask | Render | OK | https://render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
+| 261 | ENM | Render | OK | https://xxx | xxx |
+
+<br>
+
+### 3 DBs
+
+*Maybe in future mix and match these; for now just list with the backend*
+
+| DB  | Type | Deploy | 
+| ------------- | ------- | ------ |
+| xx | xx | xx |
+| xx | xx | xx |
+
+
+<br>
+
+To add: #283 express Dave 260mins, 101 dave nest.js + swag, #209 express node 15mins steele, #112 django dave 200mins (includes 109), Angular, Vue, Postgres. 
+
