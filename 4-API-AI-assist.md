@@ -1,20 +1,13 @@
 25.0122 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+WIP
+
 <br> 
 
 They Are Lying To You... [Awesome](https://www.youtube.com/@awesome-coding) https://www.youtube.com/watch?v=m0J8smwFvPI
 
 https://youtu.be/aTXdXIEFx6c?t=524
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
-
-
-
-<br> 
-
-
-25.0122 https://apisjson.org/ This is what I have been looking for. How to use AI on the product/docs/API-docs. As I understand such a JSON file for a site would define the API in a much more complete format than Swagger or GraphQL. THe webcrawlers discover this file, train thair AI tool on it, then users can use standard AI tools (Copilot, GPT, Gemini, Claude.ai, etc) to get **detailed targetedanswers to specific API use cases** for your site. BINGO!
-
-
 
 
 <br> 
@@ -26,6 +19,8 @@ Goal of this part is to show how to use AI tools to speed up the other parts
 - 5 API management (you need AI for these tools; the supplied docs are less than adequate)
 
 Content
+  - [API AI optimization (?)](4.0-API-AI-optimization)  
+  - [AI agents (?)](4.0-AI-agents)  
   - [4.0 Concepts](4.0-AI-concepts)
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
