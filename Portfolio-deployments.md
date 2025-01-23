@@ -101,10 +101,6 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 
 ![image](https://github.com/user-attachments/assets/869730b1-e1c3-4d41-9094-c9cc0e0fb1d2)
 
-<br>
-
-https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
-
 
 
 <!--
