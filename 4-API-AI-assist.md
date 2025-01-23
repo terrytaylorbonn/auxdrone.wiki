@@ -2,6 +2,10 @@
 
 <br> 
 
+They Are Lying To You... [Awesome](https://www.youtube.com/@awesome-coding) https://www.youtube.com/watch?v=m0J8smwFvPI
+
+<br> 
+
 
 25.0122 https://apisjson.org/ This is what I have been looking for. How to use AI on the product/docs/API-docs. As I understand such a JSON file for a site would define the API in a much more complete format than Swagger or GraphQL. THe webcrawlers discover this file, train thair AI tool on it, then users can use standard AI tools (Copilot, GPT, Gemini, Claude.ai, etc) to get **detailed targetedanswers to specific API use cases** for your site. BINGO!
 
