@@ -19,6 +19,9 @@ The latest generation of "AI" (search and code-complete) tools will change SW de
 
 https://youtu.be/aTXdXIEFx6c?t=479
 
+![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
+
+
 <br>
 
 ## 2 My (ever evolving) goals with the API sandbox 
