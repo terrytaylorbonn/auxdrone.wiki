@@ -17,6 +17,8 @@ Not to get caught up in the hype, but I do believe that the nature of working in
 
 https://youtu.be/aTXdXIEFx6c?t=524
 
+<br>
+
 ## 2 My (ever evolving) goals with the API sandbox 
 
 My current goal (for mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
@@ -30,7 +32,6 @@ My current goal (for mid 2025) is a set of **tech demo** deployments for a portf
 
 <br>
 
-<!--  *Note above that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).* -->
 
 ## 3 Implementation
 
