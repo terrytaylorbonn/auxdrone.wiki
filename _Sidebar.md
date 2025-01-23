@@ -52,8 +52,9 @@
   - [*(3.6 Notes)*](3.6-Notes)
 
 
-**[4 API AI assist](4-API-AI-assist)**
-  - [AI agents?](4.0-AI-agents)  
+**[4 API AI assist](4-API-AI-assist) (WIP)**
+  - [AI agents (?)](4.0-AI-agents)  
+  - [API AI optimization (?)](4.0-API-AI-optimization)  
   - [4.0 Concepts](4.0-AI-concepts)
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
