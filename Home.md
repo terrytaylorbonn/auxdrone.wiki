@@ -30,7 +30,7 @@ This wiki focuses on APIs and AI drones.
 
 <br>
 
-*The "Aux" in "Auxdrone" is part of the name of a western NGO I was working for that is active in Ukraine.*
+*The "Aux" in "Auxdrone" is part of the name of a western NGO I was working for that was active in Ukraine.*
 
 
 
