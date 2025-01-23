@@ -53,6 +53,7 @@
 
 
 **[4 API AI assist](4-API-AI-assist)**
+  - [AI agents?](4.0-AI-agents)  
   - [4.0 Concepts](4.0-AI-concepts)
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
