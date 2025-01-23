@@ -53,7 +53,7 @@
 
 
 **[4 API AI assist](4-API-AI-assist) (WIP)**
-  - [API AI optimization (?)](4.0-API-AI-optimization)  
+  - [AI engine optimization (?)](4.0-API-AI-optimization)  
   - [AI agents (?)](4.0-AI-agents)  
   - [4.0 Concepts](4.0-AI-concepts)
   - [4.1 Copilot/Git](4.1-Git-AI)
