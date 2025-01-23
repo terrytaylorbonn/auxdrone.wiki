@@ -9,6 +9,7 @@
 
 **[API sandbox](API-sandbox)**
   - [The goal: Portfolio deployments](Portfolio-deployments)
+    - [Portfolio deployment list](Portfolio-deployment-list)
     - [Test deployments](Deployment-history)
   - [Documentation](Getting-started)
   - [About the author](About-the-author)
