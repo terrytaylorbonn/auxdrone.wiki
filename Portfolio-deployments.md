@@ -12,7 +12,7 @@ This page describes the end goal of this site (a set of portfolio deployments).
 
 ## 1 The latest evolutionary iteration of SW dev  
 
-The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as the process that has been going on for generations goes through a new iteration. Human activity in SW dev will move to a higher abstraction level with higher levels of productivity.
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for generations). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity.
 
 
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
