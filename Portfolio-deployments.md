@@ -1,6 +1,6 @@
 25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This page describes the end goal of this site (a set of portfolio deployments).
+This page describes the end goal of this site (a set of [portfolio deployments](Portfolio-deployment-list)).
 
 - 1 The latest evolutionary iteration of SW dev
 - 2 My (ever evolving) goals with the API sandbox 
