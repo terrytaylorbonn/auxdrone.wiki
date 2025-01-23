@@ -1,4 +1,4 @@
-25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 - 1 Concepts
 - 2 List of deployments (frontends, backends, and DBs)
@@ -8,7 +8,7 @@
 
 ## 1 Concepts
 
-My goal (mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks" (misleading terminology in my opinion), but as shown in the diagram below "linked"
+My goal (mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
