@@ -1,14 +1,16 @@
 25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-- 1 Concepts
-- 2 List of deployments (frontends, backends, and DBs)
-- 3 Details for selected examples (currently very basic)
+- 1 Beyond the AI hype 
+- 2 My (ever evolving) goals with the API sandbox 
+- 3 Implementation
+- 4 List of deployments (frontends, backends, and DBs)
+- 5 Details for selected examples (currently very basic)
 
 <br>
 
 ## 1 Beyond the AI hype 
 
-Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. But not that dev workers will disappear (nonsense), but rather the process that has been going on for generations will reach a new level: AI (to me just the latest interation of search and code-complete tools) will increase employment and make human activity in dev in general on a higher abstraction level (again, this has been going on for generations). 
+Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. The number of dev workers will increase (no descrease) as the process that has been going on for generations will reach a new level with "AI" (the latest interation of search and code-complete tools): Human activity in dev will move to a higher abstraction level, reaching new levels of productivity made possible by new AI tools.
 
 
 https://youtu.be/aTXdXIEFx6c?t=524
