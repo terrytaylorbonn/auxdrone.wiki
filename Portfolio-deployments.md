@@ -12,7 +12,7 @@ This page describes the end goal of this site: A set of portfolio deployments.
 
 ## 1 The latest evolution of SW dev  
 
-Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. The number of dev workers will increase (no descrease) as the process that has been going on for generations will reach a new level with "AI" (the latest interation of search and code-complete tools): Human activity in dev will move to a higher abstraction level, reaching new levels of productivity made possible by new AI tools.
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not descrease) as the process that has been going on for generations reaches a new iteration: Human activity in SW dev will move to a higher abstraction level with new levels of productivity.
 
 
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
