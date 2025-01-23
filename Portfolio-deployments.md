@@ -6,7 +6,7 @@ This page describes the end goal of this site (a set of portfolio deployments; s
 - 2 My (ever evolving) goals with the API sandbox 
 - 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
 - 4 Implementation (9 steps)
-- 5 Details for selected examples (currently very basic)
+- 5 Examples (currently very basic)
 
 <br>
 
@@ -72,7 +72,7 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 <br>
 
 
-## 5 Details for selected examples (currently very basic)
+## 5 Examples (currently very basic)
 
 <br>
 
