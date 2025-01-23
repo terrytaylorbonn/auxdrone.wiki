@@ -2,7 +2,7 @@
 
 This page describes the end goal of this site: A set of portfolio deployments.
 
-- 1 The evolution of SW dev 
+- 1 The latest evolution of SW dev 
 - 2 My (ever evolving) goals with the API sandbox 
 - 3 Implementation (9 steps)
 - 4 List of deployments (frontends, backends, and DBs)
@@ -10,7 +10,7 @@ This page describes the end goal of this site: A set of portfolio deployments.
 
 <br>
 
-## 1 The evolution of SW dev  
+## 1 The latest evolution of SW dev  
 
 Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. The number of dev workers will increase (no descrease) as the process that has been going on for generations will reach a new level with "AI" (the latest interation of search and code-complete tools): Human activity in dev will move to a higher abstraction level, reaching new levels of productivity made possible by new AI tools.
 
