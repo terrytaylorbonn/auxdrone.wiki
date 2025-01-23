@@ -106,7 +106,7 @@ Again, these demos are currently quite basic. My goal is to have something ready
 
 <br>
 
-To add: 283 express Dave 260mins, 101 dave nest.js + swag, 209 express node 15mins steele, 112 django dave 200mins (includes 109), Angular, Vue, Postgres,
+To add: #283 express Dave 260mins, 101 dave nest.js + swag, #209 express node 15mins steele, #112 django dave 200mins (includes 109), Angular, Vue, Postgres. 
 
 <br>
 
