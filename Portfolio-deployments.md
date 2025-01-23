@@ -6,7 +6,10 @@
 
 <br>
 
-## 1 Concepts
+## 1 The goal 
+
+Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. But not that dev workers will disappear (nonsense), but rather the process that has been going on for generations will reach a new level: AI (to me just the latest interation of search and code-complete tools) will increase employment and make human activity in general on a higher abstraction level. 
+
 
 https://youtu.be/aTXdXIEFx6c?t=524
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
@@ -24,6 +27,9 @@ My goal (mid 2025) is a set of **tech demo** deployments for a portfolio. These 
 <br>
 
 <!--  *Note above that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).* -->
+
+## 2 Implementation
+
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
 - 1 Backend
