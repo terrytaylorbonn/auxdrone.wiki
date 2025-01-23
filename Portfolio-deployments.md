@@ -6,7 +6,7 @@
 
 <br>
 
-## 1 The goal 
+## 1 Beyond the AI hype 
 
 Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. But not that dev workers will disappear (nonsense), but rather the process that has been going on for generations will reach a new level: AI (to me just the latest interation of search and code-complete tools) will increase employment and make human activity in dev in general on a higher abstraction level (again, this has been going on for generations). 
 
@@ -14,8 +14,9 @@ Not to get caught up in the hype, but I do believe that the nature of working in
 https://youtu.be/aTXdXIEFx6c?t=524
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
 
+## 2 My (ever evolving) goals with the API sandbox 
 
-My goal (mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
+My current goal (for mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
@@ -28,7 +29,7 @@ My goal (mid 2025) is a set of **tech demo** deployments for a portfolio. These 
 
 <!--  *Note above that any front end can connect to any backend as long as the API (and API authen/author) matches (isn't the term tech "stack" a bit misleading?).* -->
 
-## 2 Implementation
+## 3 Implementation
 
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
@@ -50,7 +51,7 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 
 
 
-## 2 List of deployments (URLs)
+## 4 List of deployments (URLs)
 
 <br>
 
@@ -65,7 +66,7 @@ Again, these demos are currently quite basic. My goal is to have something ready
 
 <br>
 
-### 2.1 Frontends
+### 4.1 Frontends
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
@@ -75,7 +76,7 @@ Again, these demos are currently quite basic. My goal is to have something ready
 
 <br>
 
-### 2.2 Backends
+### 4.2 Backends
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
@@ -85,7 +86,7 @@ Again, these demos are currently quite basic. My goal is to have something ready
 
 <br>
 
-### 2.3 DBs
+### 4.3 DBs
 
 *Maybe in future mix and match these; for now just list with the backend*
 
@@ -102,7 +103,7 @@ To add: 283 express Dave 260mins, 101 dave nest.js + swag, 209 express node 15mi
 <br>
 
 
-## 3 Details for selected examples (currently very basic)
+## 5 Details for selected examples (currently very basic)
 
 <br>
 
