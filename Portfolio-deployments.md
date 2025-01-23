@@ -54,7 +54,7 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 - 6 GraphQL backend
 - 7 GraphQL UI 
 - 8 API docs (for complete REST API descriptions (what swagger does not cover) or for GraphQL)
-- 9 AI (use something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools ?)
+- 9 AI optimization (use something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools ?)
  
 <br>
 
