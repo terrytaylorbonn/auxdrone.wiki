@@ -64,9 +64,9 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 <br>
 
 How exactly to document all of this will become more clear with time. This section shows my current thinking. The tables below list the
-- 2.1 Frontends and any "linked" backends (linked = displayed in frontend UI)
-- 2.2 Backends and any "linked" databases
-- 2.3 DBs 
+- 4.1 Frontends and any "linked" backends (linked = displayed in frontend UI)
+- 4.2 Backends and any "linked" databases
+- 4.3 DBs 
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
