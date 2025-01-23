@@ -4,9 +4,10 @@ This page describes the end goal of this site (a set of portfolio deployments).
 
 - 1 The latest evolutionary iteration of SW dev
 - 2 My (ever evolving) goals with the API sandbox 
-- 3 Implementation (9 steps)
-- 4 List of deployments (frontends, backends, and DBs)
-- 5 Details for selected examples (currently very basic)
+- 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
+- 4 Implementation (9 steps)
+- 5 List of deployments (frontends, backends, and DBs)
+- 6 Details for selected examples (currently very basic)
 
 <br>
 
@@ -41,8 +42,16 @@ My current goal (for mid 2025) is a set of **tech demo** deployments for a portf
 
 <br>
 
+## 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
 
-## 3 Implementation (9 steps)
+How to get your product docs / API-docs optimized for AI code tools (Copilot, ChatGPT, etc). Something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools.
+
+
+<br>
+
+
+
+## 4 Implementation (9 steps)
 
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
@@ -54,7 +63,7 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 - 6 GraphQL backend
 - 7 GraphQL UI 
 - 8 API docs (for complete REST API descriptions (what swagger does not cover) or for GraphQL)
-- 9 AI optimization (use something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools ?)
+- 9 AIEO (AI engine optimization)
  
 <br>
 
@@ -64,14 +73,14 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 
 
 
-## 4 List of deployments (URLs)
+## 5 List of deployments (URLs)
 
 <br>
 
 How exactly to document all of this will become more clear with time. This section shows my current thinking. The tables below list the
-- 4.1 Frontends and any "linked" backends (linked = displayed in frontend UI)
-- 4.2 Backends and any "linked" databases
-- 4.3 DBs 
+- 5.1 Frontends and any "linked" backends (linked = displayed in frontend UI)
+- 5.2 Backends and any "linked" databases
+- 5.3 DBs 
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
@@ -79,7 +88,7 @@ Again, these demos are currently quite basic. My goal is to have something ready
 
 <br>
 
-### 4.1 Frontends
+### 5.1 Frontends
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
@@ -89,7 +98,7 @@ Again, these demos are currently quite basic. My goal is to have something ready
 
 <br>
 
-### 4.2 Backends
+### 5.2 Backends
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
@@ -99,7 +108,7 @@ Again, these demos are currently quite basic. My goal is to have something ready
 
 <br>
 
-### 4.3 DBs
+### 5.3 DBs
 
 *Maybe in future mix and match these; for now just list with the backend*
 
@@ -116,19 +125,19 @@ To add: #283 express Dave 260mins, 101 dave nest.js + swag, #209 express node 15
 <br>
 
 
-## 5 Details for selected examples (currently very basic)
+## 6 Details for selected examples (currently very basic)
 
 <br>
 
 
-### 5.1 #267 frontend footer button "Swagger" -> 238 backend swagger 25.0122
+### 6.1 #267 frontend footer button "Swagger" -> 238 backend swagger 25.0122
 
 ![image](https://github.com/user-attachments/assets/3e24d93d-dd0f-4c00-be40-ff2e40a23cee)
 
 <br>
 
 
-### 5.2 #901 fronted (need to add button!) + 901 backend swagger 25.0119
+### 6.2 #901 fronted (need to add button!) + 901 backend swagger 25.0119
 
 25.0117 basic deployed MERN frontend/backend working 
 - React front end (shown below) 
