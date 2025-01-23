@@ -17,7 +17,7 @@ The latest generation of "AI" (search and code-complete) tools will change SW de
 
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
 
-https://youtu.be/aTXdXIEFx6c?t=524
+https://youtu.be/aTXdXIEFx6c?t=479
 
 <br>
 
