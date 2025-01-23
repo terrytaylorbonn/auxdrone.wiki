@@ -2,7 +2,7 @@
 
 This page describes the end goal of this site: A set of portfolio deployments.
 
-- 1 The latest evolution of SW dev 
+- 1 The latest evolutionary iteration of SW dev
 - 2 My (ever evolving) goals with the API sandbox 
 - 3 Implementation (9 steps)
 - 4 List of deployments (frontends, backends, and DBs)
@@ -10,7 +10,7 @@ This page describes the end goal of this site: A set of portfolio deployments.
 
 <br>
 
-## 1 The latest evolution of SW dev  
+## 1 The latest evolutionary iteration of SW dev  
 
 The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as the process that has been going on for generations goes through a new iteration: Human activity in SW dev will move to a higher abstraction level with higher levels of productivity.
 
