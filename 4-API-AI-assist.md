@@ -6,8 +6,10 @@ WIP
 
 They Are Lying To You... [Awesome](https://www.youtube.com/@awesome-coding) https://www.youtube.com/watch?v=m0J8smwFvPI
 
-https://youtu.be/aTXdXIEFx6c?t=524
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
+
+https://youtu.be/aTXdXIEFx6c?t=524
+
 
 
 <br> 
