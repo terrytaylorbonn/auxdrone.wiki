@@ -8,7 +8,7 @@
 
 ## 1 The goal 
 
-Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. But not that dev workers will disappear (nonsense), but rather the process that has been going on for generations will reach a new level: AI (to me just the latest interation of search and code-complete tools) will increase employment and make human activity in general on a higher abstraction level. 
+Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. But not that dev workers will disappear (nonsense), but rather the process that has been going on for generations will reach a new level: AI (to me just the latest interation of search and code-complete tools) will increase employment and make human activity in dev in general on a higher abstraction level (again, this has been going on for generations). 
 
 
 https://youtu.be/aTXdXIEFx6c?t=524
