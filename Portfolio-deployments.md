@@ -116,14 +116,14 @@ To add: 283 express Dave 260mins, 101 dave nest.js + swag, 209 express node 15mi
 <br>
 
 
-### 267 frontend footer button "Swagger" -> 238 backend swagger 25.0122
+### 5.1 #267 frontend footer button "Swagger" -> 238 backend swagger 25.0122
 
 ![image](https://github.com/user-attachments/assets/3e24d93d-dd0f-4c00-be40-ff2e40a23cee)
 
 <br>
 
 
-### 901 fronted (need to add button!) + 901 backend swagger 25.0119
+### 5.2 #901 fronted (need to add button!) + 901 backend swagger 25.0119
 
 25.0117 basic deployed MERN frontend/backend working 
 - React front end (shown below) 
