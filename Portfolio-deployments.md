@@ -2,7 +2,7 @@
 
 - 1 The evolution of SW dev 
 - 2 My (ever evolving) goals with the API sandbox 
-- 3 Implementation
+- 3 Implementation (9 steps)
 - 4 List of deployments (frontends, backends, and DBs)
 - 5 Details for selected examples (currently very basic)
 
@@ -35,7 +35,7 @@ My current goal (for mid 2025) is a set of **tech demo** deployments for a portf
 <br>
 
 
-## 3 Implementation
+## 3 Implementation (9 steps)
 
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
