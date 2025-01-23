@@ -6,8 +6,7 @@ This page describes the end goal of this site (a set of portfolio deployments; s
 - 2 My (ever evolving) goals with the API sandbox 
 - 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
 - 4 Implementation (9 steps)
-- 5 List of deployments (frontends, backends, and DBs)
-- 6 Details for selected examples (currently very basic)
+- 5 Details for selected examples (currently very basic)
 
 <br>
 
@@ -69,75 +68,23 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 
 ![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
 
-<br>
-
-
-
-## 5 List of deployments (URLs)
-
-<br>
-
-How exactly to document all of this will become more clear with time. This section shows my current thinking. The tables below list the
-- 5.1 Frontends and any "linked" backends (linked = displayed in frontend UI)
-- 5.2 Backends and any "linked" databases
-- 5.3 DBs 
-
-*NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
-
-Again, these demos are currently quite basic. My goal is to have something ready around mid-2025.
-
-<br>
-
-### 5.1 Frontends
-
-| Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
-| --- | ---     | ---    | ---    | ---                                      | ---               |
-| 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
-| 267 button "Swagger" in footer | React   | Render | OK     | https://two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
-| 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
-
-<br>
-
-### 5.2 Backends
-
-| Backend | Type | Deploy | Status | URL | Linked DB |
-| ------------- | ------- | ------ | --- | --- | --- |
-| 901 | ENM | Render | OK | https://xxx | xxx|
-| 238 | Flask | Render | OK | https://render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
-| 261 | ENM | Render | OK | https://xxx | xxx |
-
-<br>
-
-### 5.3 DBs
-
-*Maybe in future mix and match these; for now just list with the backend*
-
-| DB  | Type | Deploy | 
-| ------------- | ------- | ------ |
-| xx | xx | xx |
-| xx | xx | xx |
-
-
-<br>
-
-To add: #283 express Dave 260mins, 101 dave nest.js + swag, #209 express node 15mins steele, #112 django dave 200mins (includes 109), Angular, Vue, Postgres. 
 
 <br>
 
 
-## 6 Details for selected examples (currently very basic)
+## 5 Details for selected examples (currently very basic)
 
 <br>
 
 
-### 6.1 #267 frontend footer button "Swagger" -> 238 backend swagger 25.0122
+### 5.1 #267 frontend footer button "Swagger" -> 238 backend swagger 25.0122
 
 ![image](https://github.com/user-attachments/assets/3e24d93d-dd0f-4c00-be40-ff2e40a23cee)
 
 <br>
 
 
-### 6.2 #901 fronted (need to add button!) + 901 backend swagger 25.0119
+### 5.2 #901 fronted (need to add button!) + 901 backend swagger 25.0119
 
 25.0117 basic deployed MERN frontend/backend working 
 - React front end (shown below) 
