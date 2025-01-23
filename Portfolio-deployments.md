@@ -13,8 +13,9 @@
 Not to get caught up in the hype, but I do believe that the nature of working in tech will change with AI. The number of dev workers will increase (no descrease) as the process that has been going on for generations will reach a new level with "AI" (the latest interation of search and code-complete tools): Human activity in dev will move to a higher abstraction level, reaching new levels of productivity made possible by new AI tools.
 
 
-https://youtu.be/aTXdXIEFx6c?t=524
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
+
+https://youtu.be/aTXdXIEFx6c?t=524
 
 ## 2 My (ever evolving) goals with the API sandbox 
 
