@@ -28,7 +28,7 @@ My current goal (for mid 2025) is a set of **tech demo** deployments for a portf
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
 
-**The focus is on using AI tools to quickly spin up flexible deployments of interlinked tech frameworks.**
+**The focus is on using AI tools to quickly spin up flexible deployments of interlinked frontends, backends, and DBs.**
 
 <br>
 
