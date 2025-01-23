@@ -1,10 +1,12 @@
-25.0122 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0123 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 WIP
 
 <br> 
 
 They Are Lying To You... [Awesome](https://www.youtube.com/@awesome-coding) https://www.youtube.com/watch?v=m0J8smwFvPI
+
+<br> 
 
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
 
