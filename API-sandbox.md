@@ -15,13 +15,6 @@ I started the API sandbox project in September 2024. The goal is to create a set
 <br>
 
 
-Deliverables of the API sandbox project include
-- This wiki (a conceptual and organizational framework).
-- [The goal: Portfolio deployments](Portfolio-deployments) (lists (WIP) frontends, backends, and DBs)
-  - [Test deployments](Deployment-history)
-- [Documentation](Getting-started) including
-  - Docx files in the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are for now basically my lab notes)
-  - [Git repos](https://github.com/terrytaylorbonn?tab=repositories)
 
 [About the author](About-the-author)
 
@@ -35,6 +28,9 @@ Deliverables of the API sandbox project include
 
 ## Wiki overview
 The API sandbox wiki focuses on API/API-docs and the surrounding ecosystem:
+
+
+
 
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
