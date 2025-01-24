@@ -6,9 +6,9 @@
 
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Example)
-- [Detailed deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployment-list)
+- [Deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployment-list)
   - [Test deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)
-- [AI usage](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployments)
+- [AI tools](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployments)
 - [Docs/tutorials](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-started)
 
 
