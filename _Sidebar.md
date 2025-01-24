@@ -15,7 +15,7 @@
   - [Example deployment](Example)
   - [Deployment list](Portfolio-deployment-list)
       - [Test deployments](Deployment-history)
-  - [Maximize use of AI](Portfolio-deployments)
+  - [AI tools](Portfolio-deployments)
   - [Docs, tutorials](Getting-started)
 
 <!--   
