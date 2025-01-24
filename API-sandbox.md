@@ -6,7 +6,18 @@
 
 <br>
 
-I started the API sandbox project in September 2024. The goal is to create a set of portfolio deployments using AI wherever possible. Frontends that connect to multiple backends that connect to multiple DBs. With APIs and API-docs.
+I started the API sandbox project in September 2024.  My current goal (for mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
+- Frontends (each with links to multiple backends (data and swagger))
+- Backends (with Swagger / GraphQL) (each with links to multiple DBs)
+- DBs
+
+
+
+![image](https://github.com/user-attachments/assets/4072c799-988b-48f5-a8a2-c446b54e3e45)
+
+
+
+The goal is to create a set of portfolio deployments using AI wherever possible. Frontends that connect to multiple backends that connect to multiple DBs. With APIs and API-docs.
 
 <br>
 
