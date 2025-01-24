@@ -36,7 +36,7 @@ First the [API deployment overview](deployments)
   - AI tools (use whenever possible)
   - Docs/tutorials
 
-The rest of the wiki dddd
+The rest of the wiki is basically (for now) my working notes. 
 
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
