@@ -10,7 +10,7 @@
 **[API sandbox](API-sandbox)**
   - [About the author](About-the-author)
 
-**[Deployments]**
+**[Deployments](deployments)**
   - [Example](Example)
   - [AI concepts ...The goal: Portfolio deployments](Portfolio-deployments)
   - [Portfolio deployment list](Portfolio-deployment-list)
