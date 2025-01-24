@@ -11,12 +11,12 @@
   - [About the author](About-the-author)
 
 **[Goal: API/API-doc deployments](deployments)**
-  - [Ecosystem](Ecosystem)
-  - [Example deployment](Example)
-  - [Deployment list](Portfolio-deployment-list)
-      - [Test deployments](Deployment-history)
-  - [AI concepts](Portfolio-deployments)
-  - [Docs, tutorials](Getting-started)
+  - [1 Ecosystem](Ecosystem)
+  - [2 Example deployment](Example)
+  - [3 Deployment list](Portfolio-deployment-list)
+      - [3b Test deployments](Deployment-history)
+  - [4 AI concepts](Portfolio-deployments)
+  - [5 Docs, tutorials](Getting-started)
 
 <!--   
   - [Frontend / Backend list](Inventory)
