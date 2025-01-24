@@ -10,11 +10,11 @@
 **[API sandbox](API-sandbox)**
   - [About the author](About-the-author)
 
-**[Goal: API/API-doc deployments](deployments)**
-  - [API/API-docs + ecosystem](Example)
-  - [Portfolio deployment list](Portfolio-deployment-list)
-      - [(TODO) Test deployments](Deployment-history)
-  - [AI concepts ...The goal: Portfolio deployments](Portfolio-deployments)
+**[Goal: API/doc deployments](deployments)**
+  - [Example deployment](Example)
+  - [Deployment list](Portfolio-deployment-list)
+      - [Test deployments](Deployment-history)
+  - [AI concepts](Portfolio-deployments)
   - [Docs, tutorials](Getting-started)
 
 <!--   
