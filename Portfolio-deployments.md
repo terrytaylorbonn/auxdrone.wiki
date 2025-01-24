@@ -3,10 +3,12 @@
 This page describes the end goal of this site (a set of portfolio deployments; see the [current list](Portfolio-deployment-list)).
 
 - 1 The latest evolutionary iteration of SW dev
-- 2 My (ever evolving) goals with the API sandbox 
 - 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
+
+<!-- 
+- 2 My (ever evolving) goals with the API sandbox 
 - 4 Implementation (9 steps)
-- 5 Deployment examples (currently very basic)
+- 5 Deployment examples (currently very basic)  -->
 
 <br>
 
