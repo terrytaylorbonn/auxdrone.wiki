@@ -1,4 +1,4 @@
-## 2 My (ever evolving) goals with the API sandbox 
+25.0124
 
 My current goal (for mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
 - Frontends (each with links to multiple backends (data and swagger))
