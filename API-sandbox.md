@@ -6,7 +6,7 @@
 
 <br>
 
-I started the API sandbox project in September 2024.  My current goal (for mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
+I started the API sandbox project in September 2024.  The main goal (for mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
