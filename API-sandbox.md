@@ -12,9 +12,6 @@ I started the API sandbox project in September 2024. The goal is to create a set
 
 ![portfolio_v03_25 0122 drawio (1)](https://github.com/user-attachments/assets/722d943d-141a-4f97-aeaf-386af1d691a7)
 
-<br>
-
-
 
 [About the author](About-the-author)
 
