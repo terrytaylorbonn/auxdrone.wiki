@@ -4,6 +4,8 @@
 ![image](https://github.com/user-attachments/assets/a3693b94-6670-4e04-aa9c-435ca2f51279) -->
 
 
+[About the author](About-the-author)
+
 <br>
 
 I started the API sandbox project in September 2024.  The main goal (for mid 2025) is a set of **tech demo** deployments for a portfolio. These deployments would not be the typical "stacks", but as shown in the diagram below "linked"
@@ -16,8 +18,6 @@ I started the API sandbox project in September 2024.  The main goal (for mid 202
 ![image](https://github.com/user-attachments/assets/4072c799-988b-48f5-a8a2-c446b54e3e45)
 
 
-
-[About the author](About-the-author)
 
 <!-- 
 
