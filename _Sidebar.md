@@ -13,6 +13,7 @@
 **[API deployments overview](deployments)**
   - [Ecosystem](Ecosystem)
   - [Workflows](Example)
+  - [Example deployment](Example-deployment)
   - [Deployment list](Portfolio-deployment-list)
       - [Test deployment list](Deployment-history)
   - [AI tools](Portfolio-deployments)
