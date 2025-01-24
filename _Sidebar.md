@@ -11,9 +11,9 @@
   - [About the author](About-the-author)
 
 **[Goals overview](deployments)**
-  - [Ecosystem variety](Ecosystem)
+  - [Broad ecosystem](Ecosystem)
   - [Standard workflows](Example)
-  - [Complete deployment list](Portfolio-deployment-list)
+  - [Detailed deployment list](Portfolio-deployment-list)
       - [Test deployments](Deployment-history)
   - [Maximum AI usage](Portfolio-deployments)
   - [Detailed docs/tutorials](Getting-started)
