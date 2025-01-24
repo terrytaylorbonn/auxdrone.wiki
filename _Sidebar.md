@@ -14,7 +14,7 @@
   - [Broad ecosystem](Ecosystem)
   - [Standard workflows](Example)
   - [Detailed deployment list](Portfolio-deployment-list)
-      - [Test deployments](Deployment-history)
+      - [Test deployment list](Deployment-history)
   - [Maximum AI usage](Portfolio-deployments)
   - [Detailed docs/tutorials](Getting-started)
 
