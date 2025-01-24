@@ -3,12 +3,14 @@
 # Goal: API/API-doc deployments
 
 
-- [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
-- [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example)
-- [Deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployment-list)
-  - [Test deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)
-- [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployments)
-- [Docs, tutorials](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-started)
+
+- [Broad ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
+- [Standard workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Example)
+- [Detailed deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployment-list)
+  - [Test deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-history)
+- [Maximum AI usage](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployments)
+- [Detailed docs/tutorials](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-started)
+
 
 
 <!--
