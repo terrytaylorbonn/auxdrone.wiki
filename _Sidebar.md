@@ -8,11 +8,14 @@
 ------------
 
 **[API sandbox](API-sandbox)**
-  - [The goal: Portfolio deployments](Portfolio-deployments)
-    - [Portfolio deployment list](Portfolio-deployment-list)
-    - [Test deployments](Deployment-history)
-  - [Documentation](Getting-started)
   - [About the author](About-the-author)
+
+- **[Deployments]**
+  - [Example]
+  - [Portfolio deployment list](Portfolio-deployment-list)
+      - [(TODO) Test deployments](Deployment-history)
+  - [AI concepts ...The goal: Portfolio deployments](Portfolio-deployments)
+  - [Documentation](Getting-started)
 
 <!--   
   - [Frontend / Backend list](Inventory)
