@@ -1,6 +1,6 @@
 25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-# 4 AI concepts
+# AI concepts
 
 This page describes the end goal of this site (a set of portfolio deployments; see the [current list](Portfolio-deployment-list)).
 
