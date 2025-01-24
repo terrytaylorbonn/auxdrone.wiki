@@ -10,7 +10,7 @@
 **[API sandbox](API-sandbox)**
   - [About the author](About-the-author)
 
-**[Goals overview](deployments)**
+**[Deployments overview](deployments)**
   - [Broad ecosystem](Ecosystem)
   - [Standard workflows](Example)
   - [Detailed deployment list](Portfolio-deployment-list)
