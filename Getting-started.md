@@ -23,6 +23,11 @@ How I did the 8 hour video
 
 -->
 
+  - Docx files in the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are for now basically my lab notes)
+  - [Git repos](https://github.com/terrytaylorbonn?tab=repositories)
+
+
+
 The following summarizes the API sandbox approach to documentation.
 
 #### 1 Updated [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's as the source of truth
