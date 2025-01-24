@@ -1,10 +1,4 @@
-25.0122 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-
-<!--
-![image](https://github.com/user-attachments/assets/a3693b94-6670-4e04-aa9c-435ca2f51279) -->
-
-
-[About the author](About-the-author)
+25.0122 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [About the author](About-the-author)
 
 <br>
 
