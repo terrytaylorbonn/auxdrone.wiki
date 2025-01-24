@@ -10,13 +10,13 @@
 **[API sandbox](API-sandbox)**
   - [About the author](About-the-author)
 
-**[Deployments overview](deployments)**
-  - [Broad ecosystem](Ecosystem)
-  - [Standard workflows](Example)
-  - [Detailed deployment list](Portfolio-deployment-list)
+**[API deployments overview](deployments)**
+  - [Ecosystem](Ecosystem)
+  - [Workflows](Example)
+  - [Deployment list](Portfolio-deployment-list)
       - [Test deployment list](Deployment-history)
-  - [Maximum AI usage](Portfolio-deployments)
-  - [Detailed docs/tutorials](Getting-started)
+  - [AI tools](Portfolio-deployments)
+  - [Docs/tutorials](Getting-started)
 
 <!--   
   - [Frontend / Backend list](Inventory)
