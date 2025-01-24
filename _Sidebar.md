@@ -11,7 +11,7 @@
   - [About the author](About-the-author)
 
 **[Deployments]**
-  - [Example]
+  - [Example](Example)
   - [Portfolio deployment list](Portfolio-deployment-list)
       - [(TODO) Test deployments](Deployment-history)
   - [AI concepts ...The goal: Portfolio deployments](Portfolio-deployments)
