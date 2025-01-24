@@ -10,7 +10,7 @@
 **[API sandbox](API-sandbox)**
   - [About the author](About-the-author)
 
-**[Goal: API/doc deployments](deployments)**
+**[Goal: API/API-doc deployments](deployments)**
   - [Example deployment](Example)
   - [Deployment list](Portfolio-deployment-list)
       - [Test deployments](Deployment-history)
