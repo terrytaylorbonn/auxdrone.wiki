@@ -31,8 +31,8 @@ I started the API sandbox project in September 2024.  The main goal (for mid 202
 - [Goals overview](deployments)
   - Complete ecosystem (FE, BE, DE) deployments
   - Detailed example
-  - List of deployments
-  - Maximize use of AI
+  - List of deployments (with URLs)
+  - AI tools (use whenever possible)
   - Documentation and tutorials
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
