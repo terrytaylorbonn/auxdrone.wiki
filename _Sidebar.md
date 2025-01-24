@@ -11,12 +11,12 @@
   - [About the author](About-the-author)
 
 **[Goals overview](deployments)**
-  - [Ecosystem](Ecosystem)
-  - [Example deployment](Example)
-  - [Deployment list](Portfolio-deployment-list)
+  - [Ecosystem variety](Ecosystem)
+  - [Standard workflows](Example)
+  - [Complete deployment list](Portfolio-deployment-list)
       - [Test deployments](Deployment-history)
-  - [AI tools](Portfolio-deployments)
-  - [Docs, tutorials](Getting-started)
+  - [Maximum AI usage](Portfolio-deployments)
+  - [Detailed docs/tutorials](Getting-started)
 
 <!--   
   - [Frontend / Backend list](Inventory)
