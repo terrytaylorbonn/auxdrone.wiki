@@ -28,7 +28,7 @@ I started the API sandbox project in September 2024.  The main goal (for mid 202
 <br>
 
 ## Wiki overview
-First the [API deployment overview](deployments)
+First the [API deployments overview](deployments)
   - Ecosystem (FE, BE, DE)
   - Workflows
   - Example deployment
