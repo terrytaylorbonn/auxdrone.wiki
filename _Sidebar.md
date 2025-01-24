@@ -12,10 +12,10 @@
 
 **[Deployments]**
   - [Example](Example)
+  - [AI concepts ...The goal: Portfolio deployments](Portfolio-deployments)
   - [Portfolio deployment list](Portfolio-deployment-list)
       - [(TODO) Test deployments](Deployment-history)
-  - [AI concepts ...The goal: Portfolio deployments](Portfolio-deployments)
-  - [Documentation](Getting-started)
+  - [Docs, tutorials](Getting-started)
 
 <!--   
   - [Frontend / Backend list](Inventory)
