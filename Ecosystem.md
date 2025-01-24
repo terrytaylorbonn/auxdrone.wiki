@@ -7,6 +7,10 @@ My current goal (for mid 2025) is a set of **tech demo** deployments for a portf
 
 **The focus is on using AI tools to quickly spin up flexible deployments of interlinked frontends, backends, and DBs.**
 
+
+![image](https://github.com/user-attachments/assets/4072c799-988b-48f5-a8a2-c446b54e3e45)
+
+
 <br>
 
 ![image](https://github.com/user-attachments/assets/a2cc614f-eeee-400f-b399-205b79a2a733)
