@@ -24,7 +24,6 @@ I started the API sandbox project in September 2024. The goal is to create a set
 <br>
 
 ## Wiki overview
-The API sandbox wiki focuses on API/API-docs and the surrounding ecosystem:
 - [Deployments](deployments)
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
