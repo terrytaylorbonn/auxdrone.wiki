@@ -1,7 +1,9 @@
 25.0125 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-Basic demo on Render 25.0124 
+Basic demo on Render 25.0124.
+- FE doc [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+- BE/DB doc [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 NOTE:
 -	Takes ~1 min for render deploy to spin up.
