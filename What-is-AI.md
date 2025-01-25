@@ -49,12 +49,6 @@ Page [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Examp
 
 ![image](https://github.com/user-attachments/assets/48ccdb6d-9562-4b6f-9b69-af64be009473)
 
-I’ve written a lot of Api docs, 
-I wrote docs that really show how to use (NO TDLR).
-I could do that because 
-- critical company experts help (minimal required, but critical at times), 
-- google, StackOverflow, YouTube videos
-- search algorithms to find by keyword
 
 
 
@@ -62,6 +56,14 @@ I could do that because
 
 
 ### 3 AI is starting to become "copilots" and enablers
+
+I’ve written a lot of Api docs, 
+I wrote docs that really show how to use (NO TDLR).
+I could do that because 
+- critical company experts help (minimal required, but critical at times), 
+- google, StackOverflow, YouTube videos
+- search algorithms to find by keyword
+
 
 But the above do not 
 - answer questions, or 
