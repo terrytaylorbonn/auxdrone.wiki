@@ -101,6 +101,9 @@ Without human assistance.
 
 ### 5 The API sandbox 
 
+![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
+
+
 College course.
 
 The sandbox has experienced a bit of “mission creep”.
