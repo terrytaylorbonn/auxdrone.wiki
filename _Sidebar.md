@@ -10,7 +10,7 @@
 **[API sandbox](API-sandbox)**
   - [About the author](About-the-author)
 
-**[Deliverables](deployments)**
+**[TLDR](deployments)**
   - [Ecosystem](Ecosystem)
   - [Workflows](Example)
   - [Example deployment](Example-deployment)
