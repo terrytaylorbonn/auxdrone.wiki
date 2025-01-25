@@ -60,6 +60,20 @@ I gradually started to realize I was talking with a librarian, a very capable on
 <br> 
 
 
+### 4 AI is starting to become "copilots" and enablers
+
+![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
+
+
+An example is an aspect of copilot demo’s often in doc #238 
+where I ask “COP[4]: is there yet another way to post?”
+(“COP” = copilot).
+Copilot **analyzes my code** and gives me the code to change/insert.
+These bots are getting better and better at recognizing the human world.
+
+<br> 
+
+
 ### 2 AI has no intelligence
 
 ![image](https://github.com/user-attachments/assets/741bbd2b-8443-4f99-b51d-8c1796b0549b)
@@ -97,19 +111,6 @@ https://en.wikipedia.org/wiki/Library_catalog
 
 <br> 
 
-
-### 4 AI is starting to become "copilots" and enablers
-
-![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
-
-
-An example is an aspect of copilot demo’s often in doc #238 
-where I ask “COP[4]: is there yet another way to post?”
-(“COP” = copilot).
-Copilot **analyzes my code** and gives me the code to change/insert.
-These bots are getting better and better at recognizing the human world.
-
-<br> 
 
 ## 5 AI is drastically raising human capabilities
 
