@@ -65,25 +65,23 @@ Ai does not learn.
 Its catalogs, that’s why it needs huge data centers.
 Huge amounts of “training” (I’ve studied it a bit).
 
-Glorified card catalog.
+Its basically an extremely large and complex card catalog. Soemthing a human could never manage.
 https://en.wikipedia.org/wiki/Library_catalog 
 
 <br> 
 
 
-### 4 But AI is incredibly useful
+### 4 AI is starting to become "copilots"
 
 ![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)
 
-
-And ai is a set of technologies that together drastically do well what humans can not.
-
 An example is an aspect of copilot demo’s often in doc #238 
-“COP[4]: is there yet another way to post?”
-(ABOVE : “COP” = copilot, and my question )
-Copilot analyzes my code and gives me the code to change/insert
-(not just a card catalog, but truly a copilot).
+where I ask “COP[4]: is there yet another way to post?”
+(“COP” = copilot).
+Copilot **analyzes my code** and gives me the code to change/insert.
+These bots are getting better and better at recognizing the human world.
 
+### xxxxxxxx
 
 That’s what it’s all about 
 $500 billion = one giant card catalog.
