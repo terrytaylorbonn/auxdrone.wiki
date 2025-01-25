@@ -26,6 +26,7 @@ But the above do not
 Copilot does. 
 I am not a full stack dev.
 But I was able, without human assistance, to get this running because of AI.
+Most interesting, though, was just how much I enjoyed "chatting" with Copilot while trying to implement things.
 
 
 <br> 
