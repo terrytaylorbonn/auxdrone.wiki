@@ -18,8 +18,8 @@
   - [Docs/tutorials](Getting-started)
 
 [About the author](API-sandbox-background) 
-  - [Jan '25 focus on API dev AI](What-is-AI)
-  - [Sep '24 focus on APIs](Why-the-switch-from-drones-to-APIs)
+  - [API dev/docs + AI](What-is-AI)
+  - [AI drones](Why-the-switch-from-drones-to-APIs)
 
 
 
