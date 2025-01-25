@@ -25,7 +25,7 @@ I used Copilot to figure out how to implement the button, API POST endpoint, DB 
 
 Enter json in frontend and click on button.
  
-![image](https://github.com/user-attachments/assets/623287b3-c605-431e-b9e1-0f0d1c8ec36e)
+![image](https://github.com/user-attachments/assets/cc9b5420-48e0-40bc-b526-21f7f133595c)
 
  
 
