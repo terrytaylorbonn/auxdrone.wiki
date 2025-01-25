@@ -18,8 +18,8 @@
   - [Docs/tutorials](Getting-started)
 
 [Background](API-sandbox-background) 
-  - [Why the switch (from drones back to APIs)](Why-the-switch-from-drones-to-APIs)
   - [AI](What-is-AI)
+  - [Why the switch (from drones back to APIs)](Why-the-switch-from-drones-to-APIs)
   - [About the author](About-the-author)
 
 
