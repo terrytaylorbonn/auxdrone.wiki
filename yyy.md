@@ -6,7 +6,7 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment
 
 talks about how I set up very basic demo of the following and deployed to render.
 
-picccccccccccccccccccccc
+![image](https://github.com/user-attachments/assets/6e7d4081-ad34-4160-8940-7c39e0ab933d)
 
 
 
