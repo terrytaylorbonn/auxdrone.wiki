@@ -19,7 +19,7 @@
 
 [About the author](API-sandbox-background) 
   - [Jan '25 focus on API dev AI](What-is-AI)
-  - [Sep '24 switch back to APIs](Why-the-switch-from-drones-to-APIs)
+  - [Sep '24 focus on APIs](Why-the-switch-from-drones-to-APIs)
 
 
 
