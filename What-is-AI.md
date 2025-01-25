@@ -16,7 +16,7 @@ This is also true now of tech courses. after a few decades I took a sw dev cours
 
 They ddid not seem to realize that students
 
-#### want to konw how to do things
+#### -1 want to konw how to do things
 
 ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
@@ -30,10 +30,10 @@ To build full stack apps with Apis.. thanks to AI.
 
 
 
-#### get a job
+#### -2 get a job
 
 
-The now Goal of all this API sandbox article is to 
+The now Goal of all this API sandbox is to 
 - Make my demos public 
 - Document and write about it 
 - Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
