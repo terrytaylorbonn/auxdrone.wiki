@@ -4,8 +4,6 @@
 
 This page describes the end goal of this site (a set of portfolio deployments; see the [current list](Portfolio-deployment-list)).
 
-- 1 The latest evolutionary iteration of SW dev
-- 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
 
 <!-- 
 - 2 My (ever evolving) goals with the API sandbox 
@@ -14,24 +12,13 @@ This page describes the end goal of this site (a set of portfolio deployments; s
 
 <br>
 
-## 1 The latest evolutionary iteration of SW dev  
-
-The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
-
-
-![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
-
-https://youtu.be/aTXdXIEFx6c?t=479
-
-<br>
-
-![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
+## 1 AI tools (Copilot, GPT, etc)
 
 
 <br>
 
 
-## 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
+## 2 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
 
 How to get your product docs / API-docs optimized for AI code tools (Copilot, ChatGPT, etc). Something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools.
 
