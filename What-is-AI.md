@@ -36,12 +36,16 @@ The now Goal of all this API sandbox is to
 <br> 
 
 
-The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
 
 Page [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment) describes how I set up a very basic demo full stack demo (frontend, backend, database; deployed the FE/BE to Render) with extensive use of Copilot
 ([Gdrive doc #238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes my setup steps; search “COP[“ for copilot prompts).
 
 ![image](https://github.com/user-attachments/assets/48ccdb6d-9562-4b6f-9b69-af64be009473)
+
+
+
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment .
+
 
 <br>
 
