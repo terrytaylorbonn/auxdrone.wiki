@@ -4,6 +4,30 @@
 
 (VERY DRAFT) 
 
+
+### 0 The API sandbox 
+
+![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
+
+
+College course.
+
+The sandbox has experienced a bit of “mission creep”.
+Originally it was going to focus on API docs.
+But I started to realize that it was possible for me in my kitchen with no assistance
+To build full stack apps with Apis.. thanks to AI.
+
+The now Goal of all this API sandbox article is to 
+- Make my demos public 
+- Document and write about it 
+- Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
+NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
+
+
+
+<br> 
+
+
 <br> 
 
 
@@ -35,28 +59,6 @@ I gradually started to realize I was talking with a librarian, a very capable on
 
 <br> 
 
-
-### 0 The API sandbox 
-
-![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
-
-
-College course.
-
-The sandbox has experienced a bit of “mission creep”.
-Originally it was going to focus on API docs.
-But I started to realize that it was possible for me in my kitchen with no assistance
-To build full stack apps with Apis.. thanks to AI.
-
-The now Goal of all this API sandbox article is to 
-- Make my demos public 
-- Document and write about it 
-- Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
-NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
-
-
-
-<br> 
 
 ### 2 AI has no intelligence
 
