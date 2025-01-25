@@ -30,7 +30,7 @@ TERRY: Make this diagram with multiples.
 
 
 
-The [TLDR summary](deployments) (a minimal summary of this site)
+The [TLDR summary](deployments) (a minimal summary of the API sandbox)
   - Ecosystem (FE, BE, DE)
   - Workflows
   - Example deployment
