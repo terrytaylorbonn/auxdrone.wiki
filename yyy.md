@@ -1,3 +1,6 @@
+
+<br> 
+
 ### 1 AI drastically empowers devs
 
 This doc is a modified version of wiki page.
@@ -34,6 +37,9 @@ I am not a full stack dev.
 But I was able, without human assistance, to get this running because of AI.
 
 
+<br> 
+
+
 ### 2 AI has absolutely no intelligence
 
 Human mind = intelligent.
@@ -62,6 +68,9 @@ This is what the current AI hype is . hype that sells, makes profit.
 Geniuses that did not understand what intelligence is.
 Writing this article is much harder than what AI does
 
+<br> 
+
+
 ### 3 AI “training” = building a card catalog
 
 Training = misused ai term.
@@ -71,6 +80,9 @@ Huge amounts of “training” (I’ve studied it a bit).
 
 Glorified card catalog.
 https://en.wikipedia.org/wiki/Library_catalog 
+
+<br> 
+
 
 ### 4 But AI is incredibly useful
 
@@ -87,6 +99,9 @@ That’s what it’s all about
 $500 billion = one giant card catalog.
 With the tools to get required into to you. 
 In situ, in context, asap, dirt cheap.
+
+<br> 
+
 
 ### 5 The API sandbox 
 
