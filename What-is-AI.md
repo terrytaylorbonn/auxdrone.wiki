@@ -33,7 +33,7 @@ But the above do not
 
 Copilot does. 
 Gdrive https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO 
-doc #238 for most details BE  doc #238 search “COP\[“ for copilot prompts, about 20
+doc #238 for most details BE  doc #238 search “COP“ for copilot prompts, about 20
 #267 for FE
 
 
@@ -90,7 +90,7 @@ https://en.wikipedia.org/wiki/Library_catalog
 And ai is a set of technologies that together drastically do well what humans can not.
 
 An example is an aspect of copilot demo’s often in doc #238 
-“COP/[4/]: is there yet another way to post?”
+“COP{4}]: is there yet another way to post?”
 (ABOVE : “COP” = copilot, and my question )
 Copilot analyzes my code and gives me the code to change/insert
 (not just a card catalog, but truly a copilot).
