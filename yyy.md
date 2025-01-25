@@ -1,4 +1,4 @@
-1 AI drastically empowers devs
+## 1 AI drastically empowers devs
 
 This doc is a modified version of wiki page.
 
@@ -6,7 +6,7 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment
 
 talks about how I set up very basic demo of the following and deployed to render.
 
- 
+picccccccccccccccccccccc
 
 
 
@@ -33,8 +33,8 @@ doc #238 for most details BE  doc #238 search “COP“ for copilot prompts, abo
 I am not a full stack dev.
 But I was able, without human assistance, to get this running because of AI.
 
- 
 
+## 2 AI has absolutely no intelligence
 
 Human mind = intelligent.
 
@@ -61,8 +61,8 @@ This is what the current AI hype is . hype that sells, makes profit.
 
 Geniuses that did not understand what intelligence is.
 Writing this article is much harder than what AI does
- 
-xxxxxxxxxxxxxxxx AI “training” = building a card catalog
+
+## 3 AI “training” = building a card catalog
 
 Training = misused ai term.
 Ai does not learn.
@@ -72,8 +72,7 @@ Huge amounts of “training” (I’ve studied it a bit).
 Glorified card catalog.
 https://en.wikipedia.org/wiki/Library_catalog 
 
- 
-xxxxxxxxxxxxxxxxx But AI is incredibly useful
+## 4 But AI is incredibly useful
 
 And ai is a set of technologies that together drastically do well what humans can not.
 
@@ -89,8 +88,7 @@ $500 billion = one giant card catalog.
 With the tools to get required into to you. 
 In situ, in context, asap, dirt cheap.
 
- 
-xxxxxxxxxxxxxxxxx The API sandbox 
+## 5 The API sandbox 
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
@@ -102,3 +100,4 @@ The now Goal of all this API sandbox article is to
 =Document and write about it 
 =Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
 NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
+
