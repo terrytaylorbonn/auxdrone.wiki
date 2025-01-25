@@ -6,8 +6,7 @@
 
 ### 1 AI drastically empowers devs
 
-This page talks about how I set up very basic demo of the following and deployed to render.
-With extensive use of Copilot
+Page [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment) describes how I set up a very basic demo full stack demo (frontend, backend, database; deployed the FE/BE to Render) with extensive use of Copilot
 ([Gdrive doc #238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes my setup steps; search “COP[“ for copilot prompts).
 
 ![image](https://github.com/user-attachments/assets/48ccdb6d-9562-4b6f-9b69-af64be009473)
