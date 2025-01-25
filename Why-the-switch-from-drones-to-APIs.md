@@ -1,5 +1,7 @@
 24.1231 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+# Sep '24 switch back to APIs
+
 This page summarizes why I switched from drones back to APIs.
 - Sep '23: AI/drones in Kyiv.
 - Spring '24: Test flying drones in my kitchen.
