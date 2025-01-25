@@ -7,7 +7,8 @@
 
 ### 1 AI is better than gov-run education 
 
-![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
+![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)  ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
+
 
 I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
 
@@ -28,8 +29,6 @@ The now Goal of all this API sandbox article is to
 - Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
 
 
-
-
 <br> 
 
 
@@ -37,14 +36,11 @@ The now Goal of all this API sandbox article is to
 ### 2 AI drastically empowers devs
 
 
-The latest evolutionary iteration of SW dev  
-
-The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
-
-
 ![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
 
 https://youtu.be/aTXdXIEFx6c?t=479
+
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
 
 Page [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment) describes how I set up a very basic demo full stack demo (frontend, backend, database; deployed the FE/BE to Render) with extensive use of Copilot
 ([Gdrive doc #238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes my setup steps; search “COP[“ for copilot prompts).
