@@ -28,7 +28,7 @@ TERRY: Make this diagram with multiples.
 <br>
 
 ## Wiki overview
-First the [API deployments overview](deployments)
+First the [TLDR summary](deployments) (a minimal summary of this site)
   - Ecosystem (FE, BE, DE)
   - Workflows
   - Example deployment
@@ -36,7 +36,7 @@ First the [API deployments overview](deployments)
   - AI tools (use whenever possible)
   - Docs/tutorials
 
-The rest of the wiki is basically (for now) my working notes. 
+The rest of the API sandbox wiki are the details. 
 
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
