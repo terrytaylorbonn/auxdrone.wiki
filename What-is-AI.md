@@ -7,10 +7,7 @@
 
 ### 1 AI is better than gov-run education 
 
-![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)  ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
-
-
-https://youtu.be/aTXdXIEFx6c?t=479
+![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0) 
 
 I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
 
@@ -19,6 +16,11 @@ This is also true now of tech courses. after a few decades I took a sw dev cours
 They ddid not seem to realize that students
 - want to konw how to do things
 - get a job
+
+![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
+
+https://youtu.be/aTXdXIEFx6c?t=479
+
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
