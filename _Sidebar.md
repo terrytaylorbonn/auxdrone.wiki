@@ -19,8 +19,8 @@
 
 [Background](API-sandbox-background) 
   - [About the author](About-the-author) 
-  - [Why the Jan '25 focus on AI](What-is-AI)
-  - [Why the Sep '24 switch to APIs)](Why-the-switch-from-drones-to-APIs)
+  - [Jan '25 focus on AI](What-is-AI)
+  - [Sep '24 switch to APIs)](Why-the-switch-from-drones-to-APIs)
 
 
 
