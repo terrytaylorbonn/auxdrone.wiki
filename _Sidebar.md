@@ -8,6 +8,7 @@
 ------------
 
 **[API sandbox](API-sandbox)**
+  - [AI = !(TLDR)](What-is-AI)
   - [About the author](About-the-author)
 
 **[TLDR summary](deployments)**
