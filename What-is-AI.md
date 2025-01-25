@@ -92,10 +92,11 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-### 4 ITS WHERE THE MONEY IS 
+### 4 Recent PrIVATE sector investment confirms this 
 
 
-The recent $500 billion AI investment announced by Trump will be money well spent.
+The recent $500 billion private sector AI investment announced by Trump will be money well spent
+(better than most gov-run uni courses).
 On a giant card catalog with librarian bots.
 Tools that will drastically raise productivity.
 Enable humans to do more than they ever thought possible.
