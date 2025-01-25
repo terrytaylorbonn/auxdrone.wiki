@@ -51,21 +51,12 @@ The latest generation of "AI" (search and code-complete) tools will change SW de
 
 <br>
 
-### 2 meanwhile, in gov-run tech education /////  A lot of professionals need AI // is better than gov-run education 
-
-![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0) 
-
-I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
-
-This is also true now of tech courses. after a few decades I took a sw dev course in fall 24 at a local college. It was a major disappointment. Focus on low-level coding, disorganized, no big picture, but about all they frowned heavily on using AI. They wanted you to stay in the same level of code dev (makes sense, easier for a gov-funded organization to teach). 
-
-
 
 
 <br> 
 
 
-### 3 AI is starting to become "copilots" and enablers
+### 2 AI is starting to become "copilots" and enablers
 
 I’ve written a lot of Api docs, 
 I wrote docs that really show how to use (NO TDLR).
@@ -98,7 +89,7 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-### 4 Recent PrIVATE sector investment confirms this 
+### 3 Recent PrIVATE sector investment confirms this 
 
 
 The recent $500 billion private sector AI investment announced by Trump will be money well spent
@@ -119,9 +110,20 @@ Without human assistance.
 
 
 
-### 5 GETTING PAST THE HYPE
+### 4 Getting smart about AI
 
 AI is actually mroe interesting once you understand it enough and can get past the hype (and scams). A few of my own convictions about this tech that many think  will one day replacement all human workers (something the likes of Gates and Zberg say to get attention).
+
+
+#### meanwhile, in gov-run tech education /////  A lot of professionals need AI // is better than gov-run education 
+
+![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0) 
+
+I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
+
+This is also true now of tech courses. after a few decades I took a sw dev course in fall 24 at a local college. It was a major disappointment. Focus on low-level coding, disorganized, no big picture, but about all they frowned heavily on using AI. They wanted you to stay in the same level of code dev (makes sense, easier for a gov-funded organization to teach). 
+
+
 
 
 
