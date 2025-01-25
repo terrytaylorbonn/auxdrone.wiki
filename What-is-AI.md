@@ -27,6 +27,7 @@ Copilot does.
 I am not a full stack dev.
 But I was able, without human assistance, to get this running because of AI.
 Most interesting, though, was just how much I enjoyed "chatting" with Copilot while trying to implement things.
+I gradually started to realize I was talking with a librarian, a very capable one, who was steering me to the sounces of info I reuired.
 
 
 <br> 
