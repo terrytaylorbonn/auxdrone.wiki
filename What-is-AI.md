@@ -92,7 +92,7 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-### 4 ITS WHERE THE MONEY IS .... AI is drastically raising human capabilities
+### 4 ITS WHERE THE MONEY IS 
 
 
 The recent $500 billion AI investment announced by Trump will be money well spent.
