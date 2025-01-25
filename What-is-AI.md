@@ -34,6 +34,16 @@ NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
 
 ### 1 AI drastically empowers devs
 
+
+The latest evolutionary iteration of SW dev  
+
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
+
+
+![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
+
+https://youtu.be/aTXdXIEFx6c?t=479
+
 Page [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment) describes how I set up a very basic demo full stack demo (frontend, backend, database; deployed the FE/BE to Render) with extensive use of Copilot
 ([Gdrive doc #238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes my setup steps; search “COP[“ for copilot prompts).
 
