@@ -33,7 +33,7 @@ But the above do not
 
 Copilot does. 
 Gdrive https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO 
-doc #238 for most details BE  doc #238 search “COP[“ for copilot prompts, about 20
+doc #238 for most details BE  doc #238 search “COP\[“ for copilot prompts, about 20
 #267 for FE
 
 
