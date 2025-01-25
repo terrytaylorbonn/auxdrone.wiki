@@ -15,17 +15,20 @@ This is also true now of tech courses. after a few decades I took a sw dev cours
 
 They ddid not seem to realize that students
 - want to konw how to do things
-- get a job
-
 ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 https://youtu.be/aTXdXIEFx6c?t=479
-
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
 But I started to realize that it was possible for me in my kitchen with no assistance
 To build full stack apps with Apis.. thanks to AI.
+
+
+
+
+- get a job
+
 
 The now Goal of all this API sandbox article is to 
 - Make my demos public 
