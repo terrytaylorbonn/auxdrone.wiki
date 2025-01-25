@@ -1,13 +1,12 @@
 25.0122 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-<br>
-
-I started the API sandbox [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs) in Sep 2024, focusing on API/API-doc tech demos.
-- [About myself](About-the-author)
+<!-- [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs)  -->
 
 <br>
 
-The current goal (for mid 2025) is a set of **tech demo** deployments API/API-doc ecosystems. These ecosystems ("stacks") are shown in the diagram below as "linked"
+- [About the author](About-the-author)
+
+Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of **tech demo** deployments API/API-doc ecosystems. These ecosystems ("stacks") are shown in the diagram below as "linked"
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
