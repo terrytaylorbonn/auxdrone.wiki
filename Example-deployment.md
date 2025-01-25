@@ -15,7 +15,7 @@ NOTE:
 
 I used Copilot to figure out how to implement the button, API POST endpoint, DB connection, etc. 
 
-![basic-demo-v01-25 0125 drawio](https://github.com/user-attachments/assets/8f1fd45e-7e56-475b-a138-0800c4d1b335)
+![image](https://github.com/user-attachments/assets/982176ca-ee38-4f39-93a3-907f1e8affc5)
 
 
 
