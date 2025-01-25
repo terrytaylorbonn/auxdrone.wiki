@@ -44,6 +44,11 @@ The [TLDR summary](deployments) (a minimal summary of this site)
 
 <br>
 
+
+[Background](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-background) (why the API sandbox, what is AI, about the author)
+
+<br>
+
 The details, tech notes, etc. 
 
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
