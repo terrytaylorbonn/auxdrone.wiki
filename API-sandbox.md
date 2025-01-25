@@ -4,7 +4,7 @@
 
 <br>
 
-[About the author](About-the-author)
+[About the API sandbox author](About-the-author)
 
 <br>
 
