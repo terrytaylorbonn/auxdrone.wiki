@@ -2,7 +2,7 @@
 
 # About the author
 
-Current professional focus:
+Recent activities:
 - [Stacks + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Stacks-and-AI)
 - [API dev/docs + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
 - [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-the-switch-from-drones-to-APIs)
