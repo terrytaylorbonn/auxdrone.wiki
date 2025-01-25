@@ -10,7 +10,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
 
-TERRY: Make this diagram with multiples.
+<br>
 
 ![image](https://github.com/user-attachments/assets/a8184f11-0da1-4c54-bb98-d2397565057d)
 
