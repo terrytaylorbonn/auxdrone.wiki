@@ -8,8 +8,6 @@
 ------------
 
 **[API sandbox](API-sandbox)**
-  - [AI = !(TLDR)](What-is-AI)
-  - [About the author](About-the-author)
 
 **[TLDR summary](deployments)**
   - [Ecosystem](Ecosystem)
@@ -19,6 +17,11 @@
       - [Test deployment list](Deployment-history)
   - [AI tools](Portfolio-deployments)
   - [Docs/tutorials](Getting-started)
+
+  - [AI = !(TLDR)](What-is-AI)
+  - [About the author](About-the-author)
+
+
 
 <!--   
   - [Frontend / Backend list](Inventory)
