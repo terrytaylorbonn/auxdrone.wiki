@@ -10,5 +10,6 @@
 
 <br>
 
-  - [AI](What-is-AI)
-  - [Why the switch (from drones back to APIs)](Why-the-switch-from-drones-to-APIs)
+Changes in professional focus:
+- [Jan '25 focus on AI](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
+- [Sep '24 switch back to APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-the-switch-from-drones-to-APIs)
