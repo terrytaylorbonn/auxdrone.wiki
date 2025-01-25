@@ -36,7 +36,7 @@ I gradually started to realize I was talking with a librarian, a very capable on
 <br> 
 
 
-## 0 The API sandbox 
+### 0 The API sandbox 
 
 ![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
 
@@ -57,6 +57,7 @@ NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
 
 
 <br> 
+
 ### 2 AI has no intelligence
 
 ![image](https://github.com/user-attachments/assets/741bbd2b-8443-4f99-b51d-8c1796b0549b)
