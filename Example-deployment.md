@@ -25,15 +25,13 @@ Enter json in frontend and click on button.
 ![image](https://github.com/user-attachments/assets/623287b3-c605-431e-b9e1-0f0d1c8ec36e)
 
  
-### BE
-
-#### API
+### BE / API
 
  
 ![image](https://github.com/user-attachments/assets/50a05063-9ab9-47e7-b468-9f932ec25a14)
 
 
-#### Swagger ([render-flask-deployment-qg5s.onrender.com/swagger](https://render-flask-deployment-qg5s.onrender.com/swagger))
+#### BE / Swagger ([render-flask-deployment-qg5s.onrender.com/swagger](https://render-flask-deployment-qg5s.onrender.com/swagger))
 
  
 ![image](https://github.com/user-attachments/assets/49d074ca-ea00-4dac-bebf-a870c415a032)
