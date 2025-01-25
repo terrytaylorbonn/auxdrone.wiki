@@ -9,7 +9,9 @@ NOTE:
 -	Takes ~1 min for render deploy to spin up.
 -	This is very basic.. just tech proof of concept. Enter json in FE text box, click submit, then verify in DB. 
 
-### AI (copilot)
+<br>
+
+## AI (copilot)
 
 I used Copilot to figure out how to implement the button, API POST endpoint, DB connection, etc. 
 
