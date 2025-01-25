@@ -1,12 +1,50 @@
 25.0125
 
 
+
+
+# Basic demo on Render 25.0124 
+
+NOTE:
+-	Takes ~1 min for render deploy to spin up.
+-	This is very basic.. just tech proof of concept. Enter json in FE text box, click submit, then verify in DB. 
+
+### AI (copilot)
+
+I used Copilot to figure out how to implement the button, API POST endpoint, DB connection, etc. 
+
 ![basic-demo-v01-25 0125 drawio](https://github.com/user-attachments/assets/8f1fd45e-7e56-475b-a138-0800c4d1b335)
 
 
 
+### FE ([two67-tailwind.onrender.com](https://two67-tailwind.onrender.com/))
+
+Enter json in frontend and click on button.
+
+ 
+![image](https://github.com/user-attachments/assets/d1e8e9db-430a-4934-9412-c03a583f7e66)
 
 
+ 
+### BE
+
+#### API
+
+ 
+![image](https://github.com/user-attachments/assets/50a05063-9ab9-47e7-b468-9f932ec25a14)
+
+
+#### Swagger ([render-flask-deployment-qg5s.onrender.com/swagger](https://render-flask-deployment-qg5s.onrender.com/swagger))
+
+ 
+![image](https://github.com/user-attachments/assets/842c7f42-79e2-46d0-9f8e-6d46129509dd)
+
+
+### DB
+
+Shown in DB. Also has (a skeleton) swagger.
+
+![image](https://github.com/user-attachments/assets/0423a79c-5c6f-4f52-a5ef-431e031f1c0c)
 
 
 
