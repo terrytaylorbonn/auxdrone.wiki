@@ -28,11 +28,7 @@ TERRY: Make this diagram with multiples.
 
 <br>
 
-Background
-- [AI = !(TLDR)](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
-- [About the author](About-the-author)
 
-<br>
 
 The [TLDR summary](deployments) (a minimal summary of this site)
   - Ecosystem (FE, BE, DE)
