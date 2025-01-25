@@ -4,6 +4,7 @@
 
 (VERY DRAFT) 
 
+<br>
 
 ### 1 AI is better than gov-run education 
 
@@ -108,6 +109,9 @@ Without human assistance.
 <br>
 
 ![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
+
+<br>
+
 
 
 ### 5 GETTING PAST THE HYPE
