@@ -81,13 +81,20 @@ where I ask “COP[4]: is there yet another way to post?”
 Copilot **analyzes my code** and gives me the code to change/insert.
 These bots are getting better and better at recognizing the human world.
 
-### AI is drastically raising value
+<br> 
+
+## AI is drastically raising human capabilities
+
+![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
+
 
 The recent $500 billion AI investment announced by Trump will be money well spent.
 On a giant card catalog with librarian bots.
 Tools that will drastically raise productivity.
-I never imagined that that these tools would enable me to get up to speed so quickl in subjects I knew little about. 
+Enable humans to do more than they ever thought possible.
+I never imagined that that these tools would enable me to get up to speed so quickly in subjects that I was not an expert in. 
 Without human assistance.
+
 
 <br> 
 
