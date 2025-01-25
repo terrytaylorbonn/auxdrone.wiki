@@ -12,7 +12,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 TERRY: Make this diagram with multiples.
 
-![image](https://github.com/user-attachments/assets/4072c799-988b-48f5-a8a2-c446b54e3e45)
+![image](https://github.com/user-attachments/assets/a8184f11-0da1-4c54-bb98-d2397565057d)
 
 
 
