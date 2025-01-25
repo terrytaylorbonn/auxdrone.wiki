@@ -35,6 +35,9 @@ I gradually started to realize I was talking with a librarian, a very capable on
 
 ### 2 AI has absolutely no intelligence
 
+![image](https://github.com/user-attachments/assets/741bbd2b-8443-4f99-b51d-8c1796b0549b)
+
+
 I also gradually realzied the librarian i was talking to was not intelligent.
 Human mind = intelligent.
 
