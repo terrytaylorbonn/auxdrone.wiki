@@ -72,17 +72,7 @@ Writing this article is much harder than what AI does
  
 <br>
 
-## 3 AI “training” = building a card catalog
 
-Training = misused ai term.
-Ai does not learn.
-Its catalogs, that’s why it needs huge data centers.
-Huge amounts of “training” (I’ve studied it a bit).
-
-Glorified card catalog.
-https://en.wikipedia.org/wiki/Library_catalog 
-
-<br>
  
 ## 4 But AI is incredibly useful
 
