@@ -58,8 +58,7 @@ I remember 40 years ago supposedly brilliant programmers seriously claiming that
 
 ### 3 AI “training” = building a card catalog
 
-![image](https://github.com/user-attachments/assets/df0a3d3e-07c7-4aa1-8e85-5cbe08ff09d1)
-
+![image](https://github.com/user-attachments/assets/0a13e063-b396-4f4d-b1e3-1d6ca77e3691)
 
 Training = misused ai term.
 Ai does not learn.
