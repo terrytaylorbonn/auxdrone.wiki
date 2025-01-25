@@ -19,26 +19,36 @@ I used Copilot to figure out how to implement the button, API POST endpoint, DB 
 
 
 
-### FE ([two67-tailwind.onrender.com](https://two67-tailwind.onrender.com/))
+<br>
+
+## FE ([two67-tailwind.onrender.com](https://two67-tailwind.onrender.com/))
 
 Enter json in frontend and click on button.
  
 ![image](https://github.com/user-attachments/assets/623287b3-c605-431e-b9e1-0f0d1c8ec36e)
 
  
-### BE / API
+
+<br>
+
+## BE / API
 
  
 ![image](https://github.com/user-attachments/assets/50a05063-9ab9-47e7-b468-9f932ec25a14)
 
 
-#### BE / Swagger ([render-flask-deployment-qg5s.onrender.com/swagger](https://render-flask-deployment-qg5s.onrender.com/swagger))
+
+<br>
+
+## BE / Swagger ([render-flask-deployment-qg5s.onrender.com/swagger](https://render-flask-deployment-qg5s.onrender.com/swagger))
 
  
 ![image](https://github.com/user-attachments/assets/49d074ca-ea00-4dac-bebf-a870c415a032)
 
 
-### DB
+<br>
+
+## DB
 
 Shown in DB. Also has (a skeleton) swagger.
 
