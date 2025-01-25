@@ -26,10 +26,14 @@ TERRY: Make this diagram with multiples.
 
 ## Wiki overview
 
+<br>
+
 Background
 - [AI = !(TLDR)](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
 - [About the author](About-the-author)
 - [Why the switch from drones back to APIs](Why-the-switch-from-drones-to-APIs) 
+
+<br>
 
 The [TLDR summary](deployments) (a minimal summary of this site)
   - Ecosystem (FE, BE, DE)
@@ -38,6 +42,8 @@ The [TLDR summary](deployments) (a minimal summary of this site)
   - Deployment list (with URLs)
   - AI tools (use whenever possible)
   - Docs/tutorials
+
+<br>
 
 The details, tech notes, etc. 
 
