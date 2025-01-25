@@ -82,7 +82,7 @@ These bots are getting better and better at recognizing the human world.
 
 <br> 
 
-## AI is drastically raising human capabilities
+## 5 AI is drastically raising human capabilities
 
 ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
 
