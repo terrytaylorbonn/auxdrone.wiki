@@ -1,4 +1,4 @@
-24.1231
+24.1231 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This page summarizes why I switched from drones back to APIs.
 - Sep '23: AI/drones in Kyiv.
