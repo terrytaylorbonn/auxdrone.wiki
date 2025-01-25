@@ -4,10 +4,6 @@
 
 <br>
 
-- [AI = !(TLDR)](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
-- [About the API sandbox author](About-the-author)
-
-<br>
 
 Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of **tech demo** deployments API/API-doc ecosystems. These ecosystems ("stacks") are shown in the diagram below
 - Frontends (each with links to multiple backends (data and swagger))
@@ -29,7 +25,13 @@ TERRY: Make this diagram with multiples.
 <br>
 
 ## Wiki overview
-First the [TLDR summary](deployments) (a minimal summary of this site)
+
+Background
+- [AI = !(TLDR)](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
+- [About the author](About-the-author)
+- [Why the switch from drones back to APIs](Why-the-switch-from-drones-to-APIs) 
+
+The [TLDR summary](deployments) (a minimal summary of this site)
   - Ecosystem (FE, BE, DE)
   - Workflows
   - Example deployment
@@ -37,7 +39,7 @@ First the [TLDR summary](deployments) (a minimal summary of this site)
   - AI tools (use whenever possible)
   - Docs/tutorials
 
-Then the details, tech notes, etc. 
+The details, tech notes, etc. 
 
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
