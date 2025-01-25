@@ -5,12 +5,17 @@
 (VERY DRAFT) 
 
 
-### 1 The API sandbox 
+### 1 AI is better than gov-run education 
 
 ![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
 
+I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
 
-College course.
+This is also true now of tech courses. after a few decades I took a sw dev course in fall 24 at a local college. It was a major disappointment. Focus on low-level coding, disorganized, no big picture, but about all they frowned heavily on using AI. They wanted you to stay in the same level of code dev (makes sense, easier for a gov-funded organization to teach). 
+
+They ddid not seem to realize that students
+- want to konw how to do things
+- get a job
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
@@ -21,11 +26,8 @@ The now Goal of all this API sandbox article is to
 - Make my demos public 
 - Document and write about it 
 - Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
-NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
 
 
-
-<br> 
 
 
 <br> 
