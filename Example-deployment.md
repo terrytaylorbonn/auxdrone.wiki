@@ -20,7 +20,6 @@ I used Copilot to figure out how to implement the button, API POST endpoint, DB 
 ### FE ([two67-tailwind.onrender.com](https://two67-tailwind.onrender.com/))
 
 Enter json in frontend and click on button.
-
  
 ![image](https://github.com/user-attachments/assets/623287b3-c605-431e-b9e1-0f0d1c8ec36e)
 
