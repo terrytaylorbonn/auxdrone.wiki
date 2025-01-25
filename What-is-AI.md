@@ -112,6 +112,10 @@ Without human assistance.
 
 ### 5 GETTING PAST THE HYPE
 
+AI is actually mroe interesting once you understand it enough and can get past the hype (and scams). A few of my own convictions about this tech that many think  will one day replacement all human workers (something the likes of Gates and Zberg say to get attention).
+
+
+
 #### AI has no intelligence
 
 ![image](https://github.com/user-attachments/assets/741bbd2b-8443-4f99-b51d-8c1796b0549b)
