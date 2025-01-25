@@ -74,7 +74,35 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-### 2 AI has no intelligence
+### 5 ITS WHERE THE MONEY IS .... AI is drastically raising human capabilities
+
+
+The recent $500 billion AI investment announced by Trump will be money well spent.
+On a giant card catalog with librarian bots.
+Tools that will drastically raise productivity.
+Enable humans to do more than they ever thought possible.
+I never imagined that that these tools would enable me to get up to speed so quickly in subjects that I was not an expert in. 
+Without human assistance.
+
+
+
+The latest evolutionary iteration of SW dev  
+
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
+
+
+![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
+
+https://youtu.be/aTXdXIEFx6c?t=479
+
+<br>
+
+![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
+
+
+### GETTING PAST THE HYPE
+
+#### 2 AI has no intelligence
 
 ![image](https://github.com/user-attachments/assets/741bbd2b-8443-4f99-b51d-8c1796b0549b)
 
@@ -97,7 +125,7 @@ I remember 40 years ago supposedly brilliant programmers seriously claiming that
 <br> 
 
 
-### 3 AI “training” = building a card catalog
+#### 3 AI “training” = building a card catalog
 
 ![image](https://github.com/user-attachments/assets/0a13e063-b396-4f4d-b1e3-1d6ca77e3691)
 
@@ -111,37 +139,5 @@ https://en.wikipedia.org/wiki/Library_catalog
 
 <br> 
 
-
-## 5 AI is drastically raising human capabilities
-
-
-
-The recent $500 billion AI investment announced by Trump will be money well spent.
-On a giant card catalog with librarian bots.
-Tools that will drastically raise productivity.
-Enable humans to do more than they ever thought possible.
-I never imagined that that these tools would enable me to get up to speed so quickly in subjects that I was not an expert in. 
-Without human assistance.
-
-
-<br> <br><br><br><br><br><br> 
-
-
-----
-
-
-
-The latest evolutionary iteration of SW dev  
-
-The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
-
-
-![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
-
-https://youtu.be/aTXdXIEFx6c?t=479
-
-<br>
-
-![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
 
 
