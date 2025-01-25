@@ -10,6 +10,8 @@
 ![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)  ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 
+https://youtu.be/aTXdXIEFx6c?t=479
+
 I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
 
 This is also true now of tech courses. after a few decades I took a sw dev course in fall 24 at a local college. It was a major disappointment. Focus on low-level coding, disorganized, no big picture, but about all they frowned heavily on using AI. They wanted you to stay in the same level of code dev (makes sense, easier for a gov-funded organization to teach). 
@@ -36,9 +38,6 @@ The now Goal of all this API sandbox article is to
 ### 2 AI drastically empowers devs
 
 
-![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
-
-https://youtu.be/aTXdXIEFx6c?t=479
 
 The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
 
