@@ -105,6 +105,8 @@ In situ, in context, asap, dirt cheap.
  
 # 5 The API sandbox 
 
+## 1 AI drastically empowers devs
+
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
 But I started to realize that it was possible for me in my kitchen with no assistance
