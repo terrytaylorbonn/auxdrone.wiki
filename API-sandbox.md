@@ -66,7 +66,7 @@ The details, tech notes, etc.
 <br>
 
 
-![image](https://github.com/user-attachments/assets/fd9ea6f7-4d72-4d1e-94df-6db591859b95)
+    ![image](https://github.com/user-attachments/assets/fd9ea6f7-4d72-4d1e-94df-6db591859b95)
 
 <br><br>
 
