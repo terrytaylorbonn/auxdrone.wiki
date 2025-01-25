@@ -58,6 +58,9 @@ I remember 40 years ago supposedly brilliant programmers seriously claiming that
 
 ### 3 AI “training” = building a card catalog
 
+![image](https://github.com/user-attachments/assets/df0a3d3e-07c7-4aa1-8e85-5cbe08ff09d1)
+
+
 Training = misused ai term.
 Ai does not learn.
 Its catalogs, that’s why it needs huge data centers.
