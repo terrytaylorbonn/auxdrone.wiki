@@ -2,7 +2,7 @@
 
 # TLDR summary (of API sandbox)
 
-
+A short summary of the API sandbox (TDLR = too long, didn't read)
 
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Example)
