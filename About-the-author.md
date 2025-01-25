@@ -1,6 +1,6 @@
 25.0120 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-Contact email in page footer.
+[terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
 
 <br>
 
