@@ -33,7 +33,7 @@ I gradually started to realize I was talking with a librarian, a very capable on
 <br> 
 
 
-### 2 AI has absolutely no intelligence
+### 2 AI has no intelligence
 
 ![image](https://github.com/user-attachments/assets/741bbd2b-8443-4f99-b51d-8c1796b0549b)
 
@@ -72,6 +72,9 @@ https://en.wikipedia.org/wiki/Library_catalog
 
 
 ### 4 But AI is incredibly useful
+
+![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)
+
 
 And ai is a set of technologies that together drastically do well what humans can not.
 
