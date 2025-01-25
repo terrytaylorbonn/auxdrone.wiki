@@ -34,7 +34,7 @@ I am not a full stack dev.
 But I was able, without human assistance, to get this running because of AI.
 
  
-2 AI has absolutely no intelligence
+
 
 Human mind = intelligent.
 
@@ -62,7 +62,7 @@ This is what the current AI hype is . hype that sells, makes profit.
 Geniuses that did not understand what intelligence is.
 Writing this article is much harder than what AI does
  
-3 AI “training” = building a card catalog
+xxxxxxxxxxxxxxxx AI “training” = building a card catalog
 
 Training = misused ai term.
 Ai does not learn.
@@ -73,7 +73,7 @@ Glorified card catalog.
 https://en.wikipedia.org/wiki/Library_catalog 
 
  
-4 But AI is incredibly useful
+xxxxxxxxxxxxxxxxx But AI is incredibly useful
 
 And ai is a set of technologies that together drastically do well what humans can not.
 
@@ -90,7 +90,7 @@ With the tools to get required into to you.
 In situ, in context, asap, dirt cheap.
 
  
-5 The API sandbox 
+xxxxxxxxxxxxxxxxx The API sandbox 
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
