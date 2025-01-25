@@ -43,7 +43,7 @@ Enter json in frontend and click on button.
 
 Shown in DB. Also has (a skeleton) swagger.
 
-![image](https://github.com/user-attachments/assets/0423a79c-5c6f-4f52-a5ef-431e031f1c0c)
+![image](https://github.com/user-attachments/assets/f58bfc27-b310-4216-bedf-e61d30801f8d)
 
 
 
