@@ -1,3 +1,3 @@
   - [Why the switch (from drones back to APIs)](Why-the-switch-from-drones-to-APIs)
-  - [AI = !(TLDR)](What-is-AI)
+  - [AI](What-is-AI)
   - [About the author](About-the-author)
