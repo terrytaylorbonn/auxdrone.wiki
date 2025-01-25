@@ -6,7 +6,7 @@
 
 <br>
 
-![image](https://github.com/user-attachments/assets/173d6b3d-7f23-43ac-898c-2fe465271614)
+![image](https://github.com/user-attachments/assets/45fe386e-e940-45d4-acd8-650ecacb1a07)
 
 <br>
 
