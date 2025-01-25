@@ -35,6 +35,7 @@ I gradually started to realize I was talking with a librarian, a very capable on
 
 ### 2 AI has absolutely no intelligence
 
+I also gradually realzied the librarian i was talking to was not intelligent.
 Human mind = intelligent.
 
 Computers, ai = dumb binary machines.
