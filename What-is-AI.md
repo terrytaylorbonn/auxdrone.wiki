@@ -2,9 +2,9 @@
 
 (VERY DRAFT) 
 
-<br>
+<br> 
 
-## 1 AI drastically empowers devs
+### 1 AI drastically empowers devs
 
 This doc is a modified version of wiki page.
 
@@ -12,8 +12,7 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment
 
 talks about how I set up very basic demo of the following and deployed to render.
 
- 
-![image](https://github.com/user-attachments/assets/9b21f29f-ea44-4025-b52a-e9df8091e60b)
+![image](https://github.com/user-attachments/assets/6e7d4081-ad34-4160-8940-7c39e0ab933d)
 
 
 
@@ -21,14 +20,14 @@ I’ve written a lot of Api docs,
 I wrote docs that really show how to use (NO TDLR).
 
 I could do that because 
-- critical company experts help (minimal required, but critical at times), 
-- google, StackOverflow, YouTube videos
-- search algorithms to find by keyword
+=critical company experts help (minimal required, but critical at times), 
+=google, StackOverflow, YouTube videos
+=search algorithms to find by keyword
 
 
 But the above do not 
-- answer questions, or 
-- tell how to modify my existing code (the details).
+=answer questions, or 
+=tell how to modify my existing code (the details).
 
 
 Copilot does. 
@@ -40,9 +39,11 @@ doc #238 for most details BE  doc #238 search “COP“ for copilot prompts, abo
 I am not a full stack dev.
 But I was able, without human assistance, to get this running because of AI.
 
-<br>
- 
-## 2 AI has absolutely no intelligence
+
+<br> 
+
+
+### 2 AI has absolutely no intelligence
 
 Human mind = intelligent.
 
@@ -69,11 +70,11 @@ This is what the current AI hype is . hype that sells, makes profit.
 
 Geniuses that did not understand what intelligence is.
 Writing this article is much harder than what AI does
- 
-<br>
+
+<br> 
 
 
-## 3 AI “training” = building a card catalog
+### 3 AI “training” = building a card catalog
 
 Training = misused ai term.
 Ai does not learn.
@@ -83,14 +84,15 @@ Huge amounts of “training” (I’ve studied it a bit).
 Glorified card catalog.
 https://en.wikipedia.org/wiki/Library_catalog 
 
-<br>
+<br> 
 
-## 4 But AI is incredibly useful
+
+### 4 But AI is incredibly useful
 
 And ai is a set of technologies that together drastically do well what humans can not.
 
 An example is an aspect of copilot demo’s often in doc #238 
-“COP4: is there yet another way to post?”
+“COP[4]: is there yet another way to post?”
 (ABOVE : “COP” = copilot, and my question )
 Copilot analyzes my code and gives me the code to change/insert
 (not just a card catalog, but truly a copilot).
@@ -101,9 +103,10 @@ $500 billion = one giant card catalog.
 With the tools to get required into to you. 
 In situ, in context, asap, dirt cheap.
 
-<br>
- 
-## 5 the api sandbox
+<br> 
+
+
+### 5 The API sandbox 
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
@@ -111,11 +114,8 @@ But I started to realize that it was possible for me in my kitchen with no assis
 To build full stack apps with Apis.. thanks to AI.
 
 The now Goal of all this API sandbox article is to 
-- Make my demos public 
-- Document and write about it 
-- Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
-
+=Make my demos public 
+=Document and write about it 
+=Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
 NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
 
-
-    
