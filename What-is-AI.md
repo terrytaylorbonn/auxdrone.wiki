@@ -14,7 +14,9 @@ I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlat
 This is also true now of tech courses. after a few decades I took a sw dev course in fall 24 at a local college. It was a major disappointment. Focus on low-level coding, disorganized, no big picture, but about all they frowned heavily on using AI. They wanted you to stay in the same level of code dev (makes sense, easier for a gov-funded organization to teach). 
 
 They ddid not seem to realize that students
-- want to konw how to do things
+
+#### want to konw how to do things
+
 ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 https://youtu.be/aTXdXIEFx6c?t=479
@@ -27,7 +29,7 @@ To build full stack apps with Apis.. thanks to AI.
 
 
 
-- get a job
+#### get a job
 
 
 The now Goal of all this API sandbox article is to 
