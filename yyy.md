@@ -14,14 +14,14 @@ I’ve written a lot of Api docs,
 I wrote docs that really show how to use (NO TDLR).
 
 I could do that because 
--	critical company experts help (minimal required, but critical at times), 
--	google, StackOverflow, YouTube videos
--	search algorithms to find by keyword
+=critical company experts help (minimal required, but critical at times), 
+=google, StackOverflow, YouTube videos
+=search algorithms to find by keyword
 
 
 But the above do not 
--	answer questions, or 
--	tell how to modify my existing code (the details).
+=answer questions, or 
+=tell how to modify my existing code (the details).
 
 
 Copilot does. 
@@ -98,7 +98,7 @@ But I started to realize that it was possible for me in my kitchen with no assis
 To build full stack apps with Apis.. thanks to AI.
 
 The now Goal of all this API sandbox article is to 
--	Make my demos public 
--	Document and write about it 
--	Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
+=Make my demos public 
+=Document and write about it 
+=Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
 NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
