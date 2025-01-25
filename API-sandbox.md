@@ -2,8 +2,8 @@
 
 <br>
 
-
-[About the author](About-the-author)
+I started the API sandbox [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs) in Sep 2024, focusing on tech demos.
+- [About myself](About-the-author)
 
 <br>
 
