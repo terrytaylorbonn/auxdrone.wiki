@@ -48,11 +48,11 @@ Shown in DB. Also has (a skeleton) swagger.
 
 
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 -----------------------
 
-# Example deployment
+# Notes
 
 ## 5 Deployment examples (currently very basic)
 
