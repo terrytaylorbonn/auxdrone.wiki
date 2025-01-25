@@ -100,22 +100,3 @@ That’s what it’s all about
 $500 billion = one giant card catalog.
 With the tools to get required into to you. 
 In situ, in context, asap, dirt cheap.
-
-
-<br>
- 
-## 5 The API sandbox 
-
-The sandbox has experienced a bit of “mission creep”.
-Originally it was going to focus on API docs.
-But I started to realize that it was possible for me in my kitchen with no assistance
-To build full stack apps with Apis.. thanks to AI.
-
-The now Goal of all this API sandbox article is to 
-- Make my demos public 
-- Document and write about it 
-- Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
-
-NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
-
-
