@@ -5,7 +5,7 @@
 (VERY DRAFT) 
 
 
-### 0 The API sandbox 
+### 1 The API sandbox 
 
 ![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
 
@@ -32,7 +32,7 @@ NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
 
 
 
-### 1 AI drastically empowers devs
+### 2 AI drastically empowers devs
 
 
 The latest evolutionary iteration of SW dev  
@@ -70,7 +70,7 @@ I gradually started to realize I was talking with a librarian, a very capable on
 <br> 
 
 
-### 4 AI is starting to become "copilots" and enablers
+### 3 AI is starting to become "copilots" and enablers
 
 ![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
 
@@ -84,7 +84,7 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-### 5 ITS WHERE THE MONEY IS .... AI is drastically raising human capabilities
+### 4 ITS WHERE THE MONEY IS .... AI is drastically raising human capabilities
 
 
 The recent $500 billion AI investment announced by Trump will be money well spent.
@@ -96,16 +96,14 @@ Without human assistance.
 
 
 
-https://youtu.be/aTXdXIEFx6c?t=479
-
 <br>
 
 ![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
 
 
-### GETTING PAST THE HYPE
+### 5 GETTING PAST THE HYPE
 
-#### 2 AI has no intelligence
+#### AI has no intelligence
 
 ![image](https://github.com/user-attachments/assets/741bbd2b-8443-4f99-b51d-8c1796b0549b)
 
@@ -128,7 +126,7 @@ I remember 40 years ago supposedly brilliant programmers seriously claiming that
 <br> 
 
 
-#### 3 AI “training” = building a card catalog
+#### AI “training” = building a card catalog
 
 ![image](https://github.com/user-attachments/assets/0a13e063-b396-4f4d-b1e3-1d6ca77e3691)
 
