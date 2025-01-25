@@ -4,7 +4,9 @@
 
 <br>
 
-- [About the author](About-the-author)
+[About the author](About-the-author)
+
+<br>
 
 Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of **tech demo** deployments API/API-doc ecosystems. These ecosystems ("stacks") are shown in the diagram below as "linked"
 - Frontends (each with links to multiple backends (data and swagger))
