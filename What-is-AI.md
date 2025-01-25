@@ -9,7 +9,7 @@
 
 
 
-### 2 AI drastically empowers devs
+### 1 AI drastically empowers devs
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
@@ -51,7 +51,7 @@ The latest generation of "AI" (search and code-complete) tools will change SW de
 
 <br>
 
-### 1 A lot of professionals need AI // is better than gov-run education 
+### 2 meanwhile, in gov-run tech education /////  A lot of professionals need AI // is better than gov-run education 
 
 ![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0) 
 
