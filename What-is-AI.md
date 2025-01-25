@@ -56,6 +56,13 @@ I could do that because
 - google, StackOverflow, YouTube videos
 - search algorithms to find by keyword
 
+
+
+<br> 
+
+
+### 3 AI is starting to become "copilots" and enablers
+
 But the above do not 
 - answer questions, or 
 - tell how to modify my existing code (the details).
@@ -66,11 +73,6 @@ But I was able, without human assistance, to get this running because of AI.
 Most interesting, though, was just how much I enjoyed "chatting" with Copilot while trying to implement things.
 I gradually started to realize I was talking with a librarian, a very capable one, who was steering me to the sounces of info I reuired.
 
-
-<br> 
-
-
-### 3 AI is starting to become "copilots" and enablers
 
 ![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
 
