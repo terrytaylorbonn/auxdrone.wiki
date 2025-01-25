@@ -81,17 +81,20 @@ where I ask “COP[4]: is there yet another way to post?”
 Copilot **analyzes my code** and gives me the code to change/insert.
 These bots are getting better and better at recognizing the human world.
 
-### xxxxxxxx
+### AI is drastically raising value
 
-That’s what it’s all about 
-$500 billion = one giant card catalog.
-With the tools to get required into to you. 
-In situ, in context, asap, dirt cheap.
+The recent $500 billion AI investment announced by Trump will be money well spent.
+On a giant card catalog with librarian bots.
+Tools that will drastically raise productivity.
+I never imagined that that these tools would enable me to get up to speed so quickl in subjects I knew little about. 
+Without human assistance.
 
 <br> 
 
 
 ### 5 The API sandbox 
+
+College course.
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
