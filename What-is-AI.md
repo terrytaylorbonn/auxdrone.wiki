@@ -6,15 +6,12 @@
 
 <br>
 
-### 1 AI is better than gov-run education 
 
-![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0) 
 
-I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
 
-This is also true now of tech courses. after a few decades I took a sw dev course in fall 24 at a local college. It was a major disappointment. Focus on low-level coding, disorganized, no big picture, but about all they frowned heavily on using AI. They wanted you to stay in the same level of code dev (makes sense, easier for a gov-funded organization to teach). 
+### 2 AI drastically empowers devs
 
-They ddid not seem to realize that students
+devs 
 
 #### -1 want to konw how to do things
 
@@ -26,9 +23,6 @@ The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
 But I started to realize that it was possible for me in my kitchen with no assistance
 To build full stack apps with Apis.. thanks to AI.
-
-
-
 
 #### -2 get a job
 
@@ -42,17 +36,22 @@ The now Goal of all this API sandbox is to
 <br> 
 
 
-
-### 2 AI drastically empowers devs
-
-
-
 The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
 
 Page [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment) describes how I set up a very basic demo full stack demo (frontend, backend, database; deployed the FE/BE to Render) with extensive use of Copilot
 ([Gdrive doc #238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes my setup steps; search “COP[“ for copilot prompts).
 
 ![image](https://github.com/user-attachments/assets/48ccdb6d-9562-4b6f-9b69-af64be009473)
+
+<br>
+
+### 1 A lot of professionals need AI // is better than gov-run education 
+
+![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0) 
+
+I speak sevearl languages. And AI tools (google xlate, text to speech, auto xlate in youtube, etc) have made the university style classes obsolete. You can learn more at home (if you have the initiative).
+
+This is also true now of tech courses. after a few decades I took a sw dev course in fall 24 at a local college. It was a major disappointment. Focus on low-level coding, disorganized, no big picture, but about all they frowned heavily on using AI. They wanted you to stay in the same level of code dev (makes sense, easier for a gov-funded organization to teach). 
 
 
 
