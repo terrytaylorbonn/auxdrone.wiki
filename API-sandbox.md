@@ -31,7 +31,6 @@ TERRY: Make this diagram with multiples.
 Background
 - [AI = !(TLDR)](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
 - [About the author](About-the-author)
-- [Why the switch from drones back to APIs](Why-the-switch-from-drones-to-APIs) 
 
 <br>
 
