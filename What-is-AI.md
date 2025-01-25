@@ -95,10 +95,13 @@ I never imagined that that these tools would enable me to get up to speed so qui
 Without human assistance.
 
 
-<br> 
+<br> <br><br><br><br><br><br> 
 
 
-### 5 The API sandbox 
+----
+
+
+## 5 The API sandbox 
 
 ![image](https://github.com/user-attachments/assets/d56c25c0-9e25-4b48-a53f-4ab0fb3626b0)
 
@@ -115,4 +118,19 @@ The now Goal of all this API sandbox article is to
 - Document and write about it 
 - Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
 NOTE: Work in progress (WIP).. I started on the API sandbox in sep 2024.
+
+
+The latest evolutionary iteration of SW dev  
+
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment (the recently announced $500 billion investment in AI is just the beginning).
+
+
+![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
+
+https://youtu.be/aTXdXIEFx6c?t=479
+
+<br>
+
+![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
+
 
