@@ -17,8 +17,7 @@
   - [AI tools](Portfolio-deployments)
   - [Docs/tutorials](Getting-started)
 
-[Background](API-sandbox-background) 
-  - [About the author](About-the-author) 
+[About the author](API-sandbox-background) 
   - [Jan '25 focus on AI](What-is-AI)
   - [Sep '24 switch to APIs](Why-the-switch-from-drones-to-APIs)
 
@@ -26,6 +25,8 @@
 
 
 <!--   
+  - [About the author](About-the-author) 
+
   - [Frontend / Backend list](Inventory)
   - [Goals](API-sandbox-goals)  
   - [Rabbit holes](Rabbit-holes) 
