@@ -11,18 +11,20 @@
 
 ### 2 AI drastically empowers devs
 
-devs 
+The sandbox has experienced a bit of “mission creep”.
+Originally it was going to focus on API docs.
 
 #### -1 want to konw how to do things
+
+
+
+But I started to realize that it was possible for me in my kitchen with no assistance
+To build full stack apps with Apis.. thanks to AI.
 
 ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 https://youtu.be/aTXdXIEFx6c?t=479
 
-The sandbox has experienced a bit of “mission creep”.
-Originally it was going to focus on API docs.
-But I started to realize that it was possible for me in my kitchen with no assistance
-To build full stack apps with Apis.. thanks to AI.
 
 #### -2 get a job
 
