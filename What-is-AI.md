@@ -95,9 +95,10 @@ https://en.wikipedia.org/wiki/Library_catalog
 <br> 
 
 
-### 4 AI is starting to become "copilots"
+### 4 AI is starting to become "copilots" and enablers
 
-![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)
+![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
+
 
 An example is an aspect of copilot demo’s often in doc #238 
 where I ask “COP[4]: is there yet another way to post?”
@@ -109,7 +110,6 @@ These bots are getting better and better at recognizing the human world.
 
 ## 5 AI is drastically raising human capabilities
 
-![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
 
 
 The recent $500 billion AI investment announced by Trump will be money well spent.
