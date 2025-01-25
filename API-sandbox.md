@@ -4,7 +4,8 @@
 
 <br>
 
-[About the API sandbox author](About-the-author)
+- [AI = !(TLDR)](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
+- [About the API sandbox author](About-the-author)
 
 <br>
 
