@@ -36,7 +36,7 @@ Enter json in frontend and click on button.
 #### Swagger ([render-flask-deployment-qg5s.onrender.com/swagger](https://render-flask-deployment-qg5s.onrender.com/swagger))
 
  
-![image](https://github.com/user-attachments/assets/842c7f42-79e2-46d0-9f8e-6d46129509dd)
+![image](https://github.com/user-attachments/assets/49d074ca-ea00-4dac-bebf-a870c415a032)
 
 
 ### DB
