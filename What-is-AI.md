@@ -38,29 +38,17 @@ I gradually started to realize I was talking with a librarian, a very capable on
 I also gradually realzied the librarian i was talking to was not intelligent.
 Human mind = intelligent.
 
-Computers, ai = dumb binary machines.
-Must be done perfect or crashes.
-Level of abstraction
-1 what customization I need
-2 how much my brain can handle
-
+Computers are dumb binary machines and so is any app that runs on them.
 Dev tools: first compiler = big deal.
 Search engines, code complete.
 And now AI (SI)
-
-These are still dumb binary machines 
+ 
 artificial Sweetener created a sweet taste.
 Artificial colors, flavors actually created colors and flavors.
-
 But AI only simulates intelligence (SI).
-The AI is a marketing gimmick that has been used for decades.
-I remember 40 years ago supposedly brilliant programmers seriously claiming that their primitive binary computer programs were intelligent and could one day replace humans. .
-https://en.wikipedia.org/wiki/Tron
-1982 based on some bizarre idea that computers back then were intelligent enough to “digitalize” a human that now lives in the computer system. It’s funny looking back on such silliness (created to profit from the lack of understanding of the general public). 
-This is what the current AI hype is . hype that sells, makes profit.
 
-Geniuses that did not understand what intelligence is.
-Writing this article is much harder than what AI does
+AI is a marketing gimmick that has been used for decades.
+I remember 40 years ago supposedly brilliant programmers seriously claiming that their primitive binary computer programs were intelligent and could one day replace humans. 40 years ago the movie [Tron](https://en.wikipedia.org/wiki/Tron) was based on some bizarre idea that computers back then were intelligent enough to “digitalize” a human that would then live in the computer system. It was good marketing hype. This is what the current AI hype is . hype that sells, makes profit.
 
 <br> 
 
