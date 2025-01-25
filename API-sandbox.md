@@ -5,7 +5,7 @@
 <br>
 
 
-Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of **tech demo** deployments API/API-doc ecosystems. These ecosystems ("stacks") are shown in the diagram below
+Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of [demo deployments](Portfolio-deployment-list) consisting of
 - Frontends (each with links to multiple backends (data and swagger))
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
