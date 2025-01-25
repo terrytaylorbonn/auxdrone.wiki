@@ -10,24 +10,18 @@ This page talks about how I set up very basic demo of the following and deployed
 With extensive use of Copilot
 ([Gdrive doc #238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes my setup steps; search “COP[“ for copilot prompts).
 
-
 ![image](https://github.com/user-attachments/assets/6e7d4081-ad34-4160-8940-7c39e0ab933d)
-
-
 
 I’ve written a lot of Api docs, 
 I wrote docs that really show how to use (NO TDLR).
-
 I could do that because 
 - critical company experts help (minimal required, but critical at times), 
 - google, StackOverflow, YouTube videos
 - search algorithms to find by keyword
 
-
 But the above do not 
 - answer questions, or 
 - tell how to modify my existing code (the details).
-
 
 Copilot does. 
 I am not a full stack dev.
