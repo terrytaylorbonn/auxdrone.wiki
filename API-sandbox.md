@@ -36,7 +36,7 @@ First the [TLDR summary](deployments) (a minimal summary of this site)
   - AI tools (use whenever possible)
   - Docs/tutorials
 
-The rest of the API sandbox wiki are the details. 
+Then the details, tech notes, etc. 
 
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
