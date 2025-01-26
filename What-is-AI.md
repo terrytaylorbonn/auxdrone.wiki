@@ -37,12 +37,8 @@ The sandbox has experienced a bit of “mission creep”. Originally it was goin
 
 ## 2 AI answers specific questions and gives recommendations for my actual code
 
-I’ve written a lot of Api docs, 
-I wrote docs that really show how to use (NO TDLR).
-I could do that because 
-- critical company experts help (minimal required, but critical at times), 
-- google, StackOverflow, YouTube videos
-- search algorithms to find by keyword
+I write tech and API docs that show clearly how to use a product (no TDLR). 
+
 
 
 But the above do not 
@@ -56,6 +52,7 @@ Most interesting, though, was just how much I enjoyed "chatting" with Copilot wh
 I gradually started to realize I was talking with a librarian, a very capable one, who was steering me to the sounces of info I reuired.
 
 The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment .
+
 
 
 <br> 
@@ -77,7 +74,10 @@ These bots are getting better and better at recognizing the human world.
 
 <br> 
 
-
+<!-- I could do that because 
+- critical company experts help (minimal required, but critical at times), 
+- google, StackOverflow, YouTube videos
+- search algorithms to find by keyword -->
 
 
 
