@@ -22,7 +22,7 @@ https://youtu.be/aTXdXIEFx6c?t=479
 
 ## 1 The API sandbox uses AI (Copilot, ChatGPT) as much as possible 
 
-The sandbox has experienced a bit of “mission creep”. Originally it was going to focus on API docs. But then I realized I could build APIs, API-docs, and stacks with the help of AI (Copilot, ChatGPT). 
+The sandbox has experienced a bit of “mission creep”. Originally it was going to focus on API docs. But then I realized I could build APIs, API-docs, and stacks with the help of AI (Copilot, ChatGPT). And I realized that perhaps AI (LLMs) should be a key focus itself.
 
 <!-- The current goal of this API sandbox is to 
 - Make my demos public 
