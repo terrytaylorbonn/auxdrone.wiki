@@ -2,6 +2,62 @@
 
 Content for LinkedIn article only
 
+
+
+
+## 2 AI is starting to become "copilots" and enablers
+
+I’ve written a lot of Api docs, 
+I wrote docs that really show how to use (NO TDLR).
+I could do that because 
+- critical company experts help (minimal required, but critical at times), 
+- google, StackOverflow, YouTube videos
+- search algorithms to find by keyword
+
+
+But the above do not 
+- answer questions, or 
+- tell how to modify my existing code (the details).
+
+Copilot does. 
+I am not a full stack dev.
+But I was able, without human assistance, to get this running because of AI.
+Most interesting, though, was just how much I enjoyed "chatting" with Copilot while trying to implement things.
+I gradually started to realize I was talking with a librarian, a very capable one, who was steering me to the sounces of info I reuired.
+
+
+![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
+
+
+An example is an aspect of copilot demo’s often in doc #238 
+where I ask “COP[4]: is there yet another way to post?”
+(“COP” = copilot).
+Copilot **analyzes my code** and gives me the code to change/insert.
+These bots are getting better and better at recognizing the human world.
+
+<br> 
+
+
+## 3 Recent PRIVATE sector investment confirms this 
+
+
+The recent $500 billion private sector AI investment announced by Trump will be money well spent
+(better than most gov-run uni courses).
+On a giant card catalog with librarian bots.
+Tools that will drastically raise productivity.
+Enable humans to do more than they ever thought possible.
+I never imagined that that these tools would enable me to get up to speed so quickly in subjects that I was not an expert in. 
+Without human assistance.
+
+
+
+<br>
+
+![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
+
+<br>
+
+
 ### 4 Getting smart about AI
 
 AI is actually mroe interesting once you understand it enough and can get past the hype (and scams). A few of my own convictions about this tech that many think  will one day replacement all human workers (something the likes of Gates and Zberg say to get attention).
