@@ -19,6 +19,7 @@
 
 [About the author](API-sandbox-background) 
   - [APIs/API-docs/stacks using AI](What-is-AI)
+    - [LIN ONLY](LIN-only)
   - [AI drones](Why-the-switch-from-drones-to-APIs)
 
 <!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
