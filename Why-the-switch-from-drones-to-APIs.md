@@ -2,7 +2,7 @@
 
 # AI drones
 
-This page summarizes why I switched from drones back to APIs.
+This page summarizes my AI drone experience.
 - Sep '23: AI/drones in Kyiv.
 - Spring '24: Test flying drones in my kitchen.
 - Summer '24: Successful flight test of AI drone.
