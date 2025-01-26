@@ -35,7 +35,7 @@ The sandbox has experienced a bit of “mission creep”. Originally it was goin
 
 <br>
 
-2 AI answers specific questions and gives recommendations for my actual code
+## 2 AI answers specific questions and gives recommendations for my actual code
 
 I’ve written a lot of Api docs, 
 I wrote docs that really show how to use (NO TDLR).
