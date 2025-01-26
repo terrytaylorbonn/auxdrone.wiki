@@ -24,7 +24,7 @@ https://youtu.be/aTXdXIEFx6c?t=479
 
 The sandbox has experienced a bit of “mission creep”. Originally it was going to focus on API docs. But then I realized I could build APIs, API-docs, and stacks with the help of AI (Copilot, ChatGPT). 
 
-<-- The current goal of this API sandbox is to 
+<!-- The current goal of this API sandbox is to 
 - Make my demos public 
 - Document and write about it 
 - Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025) -->
