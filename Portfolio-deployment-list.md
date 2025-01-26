@@ -16,8 +16,10 @@
 <br> 
 
 The diagrams / tables below list the
-- 1 Frontends and any "linked" backends (linked = displayed in frontend UI)
-- 2 Backends and any "linked" databases
+- 1 Frontends (and any "linked" (displayed in FE UI) backends)
+- 2 Backends and any "linked" DBs
+- 2a APIs (REST/GQL)
+- 2b Swagger (GQL)
 - 3 DBs 
 
 These demos are currently quite basic. My goal is to have something ready around mid-2025.
@@ -64,6 +66,16 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 | 244 | Flask | Lhost? | ?? | xxx | ?? |
 | 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | xxx |
 | 261 | ENM | Render | OK | xxx | xxx |
+
+<br>
+
+### 2a APIs (REST/GQL)
+
+| Backend | Type | URL |
+| ------------- | ---- | ------- | 
+| xxx | xxx  | xxx |
+
+
 
 <br>
 
