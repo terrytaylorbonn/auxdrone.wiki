@@ -9,6 +9,8 @@
 
 # Deployment list
 
+**NOTE: This is DRAFT. At first I did a lot of hands-on demos, just to explore. Now going back, doing inventory, .. will take a while.**
+
 The diagrams / tables below list the
 - 1 Frontends and any "linked" backends (linked = displayed in frontend UI)
 - 2 Backends and any "linked" databases
