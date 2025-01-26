@@ -52,8 +52,8 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
-| 901 | EN | Render | OK | xxx | xxx|
-| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
+| 901 | EN | Render | OK | xxx | 901 |
+| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | xxx |
 | 261 | ENM | Render | OK | xxx | xxx |
 
 <br>
@@ -62,7 +62,9 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
-| 901 | swagger  | nine01-devtamin.onrender.com/api/products
+| 901 | swagger  | nine01-devtamin.onrender.com/api/products |
+| 238 | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
+
 
 <br>
 
