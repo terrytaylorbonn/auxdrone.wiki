@@ -15,12 +15,7 @@
 
 <br> 
 
-The diagrams / tables below list the
-- 1 Frontends (and any "linked" (displayed in FE UI) backends)
-- 2 Backends and any "linked" DBs
-- **2a APIs (REST/GQL)**
-- **2b Swagger (GQL)**
-- 3 DBs 
+
 
 These demos are currently quite basic. My goal is to have something ready around mid-2025.
 
@@ -49,7 +44,12 @@ These demos are currently quite basic. My goal is to have something ready around
 
 ## Tables 
 
-
+The tables below list the
+- 1 Frontends (and any "linked" (displayed in FE UI) backends)
+- 2 Backends and any "linked" DBs
+- **2a APIs (REST/GQL)**
+- **2b Swagger (GQL)**
+- 3 DBs 
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
