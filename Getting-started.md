@@ -1,6 +1,16 @@
-25.0122 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0126 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 # Docs/tutorials
+
+25.0126 add this somewhere
+- start with Dave etc demo, or from vercel
+- git backups
+- docs all stuff, docxs and wiki
+- mix and match
+- top down
+- avoid coding, use AI wherever possible
+
+
 
 <!--
 <br>
