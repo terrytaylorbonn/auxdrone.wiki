@@ -1,9 +1,10 @@
 25.0125 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+<!-- 
 - https://nine01-devtamin.onrender.com
 - https://nine01-devtamin.onrender.com/api/products
 - FRONT2 (FULL) https://nine01-2b-react-for-node-api.onrender.com/
-- MONGO devtamin:<password>@cluster0.kgsq0z2.mongodb.net/Node-API
+- MONGO devtamin:<password>@cluster0.kgsq0z2.mongodb.net/Node-API -->
 
 
 # Deployment list
