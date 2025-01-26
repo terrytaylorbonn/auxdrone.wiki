@@ -47,11 +47,15 @@ For example, in doc [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_b
 
 AI SW copilots will be able to do 2 things in the future:
 
-3.1 Near-term: Take over low-level SW tasks. You simple describe what you need, and the copilot implements it (accurately).
+### 3.1 Near-term
+
+The copilot will take over low-level SW tasks. You simple describe what you need, and the copilot implements it (accurately).
 
 ![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  
 
-3.2 Long-term: The copilot can read your non-typing input. Verbal, with context awareness by tracking eye movement, etc. 
+### 3.2 Long-term
+
+The man-machine interface will evolve. The copilot will accurately interpret non-typing input (verbal, eye movement, etc). 
 
 *Below: The latest tech for robot tracking of human input.* 
 
