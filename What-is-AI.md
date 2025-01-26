@@ -2,7 +2,7 @@
 
 # APIs/API-docs/stacks using AI
 
-**I use AI whenever possible. Demonstrating AI tools is a key goal of this site.*
+**Demonstrating AI tools is a key goal of this site.*
 
 - 1 AI drastically empowers devs
 - 2 AI skills are critical job skills 
