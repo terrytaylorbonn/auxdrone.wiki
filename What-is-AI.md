@@ -10,7 +10,6 @@ https://youtu.be/aTXdXIEFx6c?t=479
 
 <br>
 
-**Demonstrating AI tools is a key goal of this site.**
 
 - 1 The API sandbox uses AI as much as possible
 - 2 AI is starting to become "copilots" and enablers  
