@@ -74,7 +74,7 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
 | 901 | REST | nine01-devtamin.onrender.com/api/products |
-| 240 FE | REST | LH:8000/exampels/external-api |
+| 240 FE | REST | LH:8000/example/external-api |
 | 244 | REST | LH:8080/products-api/v1/products |
 
 
