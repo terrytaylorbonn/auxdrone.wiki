@@ -1,10 +1,9 @@
-25.0125 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0126 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 # About the author
 
 Recent activities:
-- [Stacks + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Stacks-and-AI)
-- [API dev/docs + AI](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
+- [APIs/API-docs/stacks using AI](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
 - [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-the-switch-from-drones-to-APIs)
 
 <br>
