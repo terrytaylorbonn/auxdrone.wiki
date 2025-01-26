@@ -41,9 +41,10 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
-| 901 | React   | Render | OK     | https://nine01-devtamin.onrender.com     | 901               |
-| 267 button "Swagger" in footer | React   | Render | OK     | https://two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
-| 261 | React   | Render | OK     | https://technotes-msxi.onrender.com      | 261               |
+| 901a | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
+| 901b | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
+| 267 button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
+| 261 | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
 
 <br>
 
@@ -51,9 +52,17 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
-| 901 | ENM | Render | OK | https://xxx | xxx|
-| 238 | Flask | Render | OK | https://render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
-| 261 | ENM | Render | OK | https://xxx | xxx |
+| 901 | EN | Render | OK | xxx | xxx|
+| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/swagger  | xxx |
+| 261 | ENM | Render | OK | xxx | xxx |
+
+<br>
+
+### 2 Swagger (GQL)
+
+| Backend | Type | URL |
+| ------------- | ---- | ------- | 
+| 901 | swagger  | nine01-devtamin.onrender.com/api/products
 
 <br>
 
@@ -61,9 +70,9 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 *Maybe in future mix and match these; for now just list with the backend*
 
-| DB  | Type | Deploy | 
+| DB  | Type | Connect (delete this col?) | 
 | ------------- | ------- | ------ |
-| xx | xx | xx |
+| 901 | M | cluster0.kgsq0z2.mongodb.net/Node-API |
 | xx | xx | xx |
 
 
