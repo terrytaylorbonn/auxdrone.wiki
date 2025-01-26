@@ -24,11 +24,7 @@ https://youtu.be/aTXdXIEFx6c?t=479
 
 The sandbox has experienced a bit of “mission creep”. Originally it was going to focus on API docs. But then I realized I could build APIs, API-docs, and stacks with the help of AI (Copilot, ChatGPT). And I realized that perhaps AI (LLMs) should be a key focus itself.
 
-<!-- The current goal of this API sandbox is to 
-- Make my demos public 
-- Document and write about it 
-- Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025) -->
- 
+
 [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment) describes how I set up a very basic demo full stack demo (frontend, backend, database; deployed the FE/BE to Render) with extensive use of Copilot ([Gdrive doc #238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes my setup steps; search “COP[“ for copilot prompts).
 
 ![image](https://github.com/user-attachments/assets/48ccdb6d-9562-4b6f-9b69-af64be009473)
@@ -37,31 +33,15 @@ The sandbox has experienced a bit of “mission creep”. Originally it was goin
 
 ## 2 AI answers specific questions and gives recommendations for my actual code
 
-I write tech and API docs that show clearly how to use a product (no TDLR). 
+I write tech and API docs that show clearly how to use a product (no TDLR). But docs do not 
+- answer a specific question posed by a reader or
+- show exactly how to modify the reader's specific code.
 
-
-
-But the above do not 
-- answer questions, or 
-- tell how to modify my existing code (the details).
-
-Copilot does. 
-I am not a full stack dev.
-But I was able, without human assistance, to get this running because of AI.
-Most interesting, though, was just how much I enjoyed "chatting" with Copilot while trying to implement things.
-I gradually started to realize I was talking with a librarian, a very capable one, who was steering me to the sounces of info I reuired.
-
-The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment .
-
-
+Copilot does. Most interesting was just how enjoyable and fast-paced it is to "chat" with Copilot while coding/debugging. You gradually start to realize you are talking with a (very capable) librarian who can navigate the entire online library of mankind's knowledge. At lightspeed and for a ridiculously low cost.
 
 <br> 
 
-
 ## 3 The near term emergence of true AI "copilots"
-
-
-
 
 ![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
 
@@ -78,6 +58,12 @@ These bots are getting better and better at recognizing the human world.
 - critical company experts help (minimal required, but critical at times), 
 - google, StackOverflow, YouTube videos
 - search algorithms to find by keyword -->
+
+<!-- The current goal of this API sandbox is to 
+- Make my demos public 
+- Document and write about it 
+- Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025) -->
+ 
 
 
 
