@@ -11,9 +11,8 @@ https://youtu.be/aTXdXIEFx6c?t=479
 <br>
 
 
-- 1 The API sandbox uses AI as much as possible
-- 2 AI is starting to become "copilots" and enablers  
-- 3 Recent PRIVATE sector investment confirms this 
+- 1 The API sandbox uses AI as much as possible (it just makes sense)
+- 2 Preparing for near-term job market shifts  
 
 <br>
 
@@ -39,7 +38,6 @@ Page [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Examp
 
 
 
-The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment .
 
 
 <br>
@@ -82,23 +80,8 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-## 3 Recent PRIVATE sector investment confirms this 
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment .
 
 
-The recent $500 billion private sector AI investment announced by Trump will be money well spent
-(better than most gov-run uni courses).
-On a giant card catalog with librarian bots.
-Tools that will drastically raise productivity.
-Enable humans to do more than they ever thought possible.
-I never imagined that that these tools would enable me to get up to speed so quickly in subjects that I was not an expert in. 
-Without human assistance.
-
-
-
-<br>
-
-![image](https://github.com/user-attachments/assets/daeff7bd-987f-4322-93b3-0020db5cda38)
-
-<br>
 
 
