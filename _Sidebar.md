@@ -18,9 +18,10 @@
   - [Docs/tutorials](Getting-started)
 
 [About the author](API-sandbox-background) 
-  - [Stacks + AI (TODO)](Stacks-and-AI)
-  - [API dev/docs + AI](What-is-AI)
+  - [AI for API dev/docs, stacks](What-is-AI)
   - [AI drones](Why-the-switch-from-drones-to-APIs)
+
+<!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
 
 
 
