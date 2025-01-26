@@ -1,6 +1,6 @@
 25.0126 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This wiki focuses on APIs and AI drones.
+This wiki focuses on APIs (and web stacks, AI) and AI drones.
 
 <br>
 
