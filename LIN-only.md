@@ -3,6 +3,7 @@
 Content for LinkedIn article only
 
 
+The latest generation of "AI" (search and code-complete) tools will change SW dev. The number of dev workers will increase (not decrease) as SW dev tools go through another evolutionary iteration (a process that has been going on for decades; the rapid decline in assembly level programmer jobs decades ago did not lead to the end of SW dev jobs). Human activity in SW dev will move to a higher abstraction level with higher levels of productivity and employment .
 
 
 ## 2 AI is starting to become "copilots" and enablers
