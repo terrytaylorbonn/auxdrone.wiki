@@ -73,7 +73,7 @@ About the last 2 bullets above:
 After returning to the US, I decided to focus on API/API-doc dev because of the following: 
 - Better job prospects.
 - Higher productivity. I was spending the majority of my time with AI drones not exploring AI and autonomous fly (as originally planned), but rather hacking around to find solutions to low level drone hardware/firmware problems. Originally the drone was supposed to be just the carrier platform for the AI, but instead had become itself the focus of my efforts. 
--  
+- I needed to move to a better AI companion computer than the Jetson Nano. The logical step up was the Orin Nano. However, the web reviews for the Orin Nano were not good (a lot of posts talked in detail about how the complexity of configuring the operating system was even worse than the Jetson Nano).
 
 
 
