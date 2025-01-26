@@ -2,23 +2,26 @@
 
 # Deployment list
 
-
-![image](https://github.com/user-attachments/assets/b0f4990c-7b76-4c4e-86a7-d3bb75af6741)
-
-
-
-
-
-<br>
-
-
-These demos are currently quite basic. My goal is to have something ready around mid-2025.
-
-
-The tables below list the
+The diagrams / tables below list the
 - 1 Frontends and any "linked" backends (linked = displayed in frontend UI)
 - 2 Backends and any "linked" databases
 - 3 DBs 
+
+These demos are currently quite basic. My goal is to have something ready around mid-2025.
+
+<br>
+
+## Diagram
+
+<br>
+
+![image](https://github.com/user-attachments/assets/e0a43c51-5054-46a0-af2d-72f273f1dc9f)
+
+<br>
+
+## Tables 
+
+
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
