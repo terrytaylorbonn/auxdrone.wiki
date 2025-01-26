@@ -2,7 +2,11 @@
 
 # APIs/API-docs/stacks using AI
 
-(VERY DRAFT) 
+**I use AI whenever possible. Demonstrating AI tools is a key goal of this site.*
+
+- 1 AI drastically empowers devs
+- 2 AI skills are critical job skills 
+- 3 Recent PRIVATE sector investment confirms this 
 
 <br>
 
@@ -26,7 +30,7 @@ To build full stack apps with Apis.. thanks to AI.
 https://youtu.be/aTXdXIEFx6c?t=479
 
 
-#### -2 get a job
+#### -2 AI skills are critical job skills 
 
 
 The now Goal of all this API sandbox is to 
@@ -89,7 +93,7 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-### 3 Recent PrIVATE sector investment confirms this 
+### 3 Recent PRIVATE sector investment confirms this 
 
 
 The recent $500 billion private sector AI investment announced by Trump will be money well spent
