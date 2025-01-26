@@ -34,7 +34,7 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 <br>
 
-![image](https://github.com/user-attachments/assets/3d5032dd-5e1f-47f6-854c-79919a18482c)
+![image](https://github.com/user-attachments/assets/bc30775b-7e3c-404a-a620-898270f4bd98)
 
 <br>
 
