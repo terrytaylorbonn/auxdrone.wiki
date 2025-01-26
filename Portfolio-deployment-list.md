@@ -99,8 +99,8 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 | DB  | Type | Connect (delete this col?) | 
 | ------------- | ------- | ------ |
-| 901 | M | cluster0.kgsq0z2.mongodb.net/Node-API |
-| xx | xx | xx |
+| 901 | Mongo | cluster0.kgsq0z2.mongodb.net/Node-API |
+| 238 | Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 
 
 <br><br><br>
