@@ -39,6 +39,8 @@ I write tech and API docs that show clearly how to use a product (no TDLR). But 
 
 Copilot does. Most interesting was just how enjoyable and fast-paced it is to "chat" with Copilot while coding/debugging. You gradually start to realize you are talking with a (very capable) librarian who can navigate the entire online library of mankind's knowledge. At lightspeed and for a ridiculously low cost.
 
+Example: In doc [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) I ask Copilot "is there yet another way to post?”. Copilot **analyzes my code** and gives me the code to change/insert.
+
 <br> 
 
 ## 3 The near term emergence of true AI "copilots"
@@ -46,11 +48,6 @@ Copilot does. Most interesting was just how enjoyable and fast-paced it is to "c
 ![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
 
 
-An example is an aspect of copilot demo’s often in doc #238 
-where I ask “COP[4]: is there yet another way to post?”
-(“COP” = copilot).
-Copilot **analyzes my code** and gives me the code to change/insert.
-These bots are getting better and better at recognizing the human world.
 
 <br> 
 
