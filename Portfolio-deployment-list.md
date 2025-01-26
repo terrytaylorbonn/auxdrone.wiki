@@ -1,6 +1,12 @@
-25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0125 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 # Deployment list
+
+
+![image](https://github.com/user-attachments/assets/b0f4990c-7b76-4c4e-86a7-d3bb75af6741)
+
+
+
 
 
 <br>
