@@ -4,8 +4,8 @@
 
 **Demonstrating AI tools is a key goal of this site.*
 
-- 1 AI drastically empowers devs
-- 2 The API sandbox uses AI as much as possible  
+- 1 The API sandbox uses AI as much as possible
+- 2 AI is starting to become "copilots" and enablers  
 - 3 Recent PRIVATE sector investment confirms this 
 
 <br>
