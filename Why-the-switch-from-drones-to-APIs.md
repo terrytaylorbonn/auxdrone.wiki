@@ -70,10 +70,15 @@ About the last 2 bullets above:
 
 <!-- Being an absolute newbie in both of the last 2 bullets above, I'd need a team for support and lots of free time. I had neither (need a paying job). in any case, the key to stay at the forefront of the development is the control SW algorithms. The fiber optic spool and basic electronics is something the Chinese will take over quickly (you cant compete with them; I worked there for years, speak and read the language quite well; what they are not good at is full systems engineering). -->
 
-After returning to the US, I decided that it was time to go back to APIs because of better job prospects and (surprisingly) more interesting to work on (than open source software and Chinese hardware). My focus now is on
-- API docs
-- API dev
-- Full stack dev (MERN, etc)
+After returning to the US, I decided that API/API-doc dev offered
+- better job prospects and 
+- more job satisfaction (than working on open source software and Chinese hardware). 
+
+
+
+<!-- ===============================================================================  --> 
+<!-- ===============================================================================  --> 
+<!-- ===============================================================================  --> 
 
 <!-- 
 
