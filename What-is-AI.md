@@ -22,16 +22,7 @@ https://youtu.be/aTXdXIEFx6c?t=479
 
 ## 1 The API sandbox uses AI as much as possible 
 
-The sandbox has experienced a bit of “mission creep”.
-Originally it was going to focus on API docs.
-
-But I started to realize that it was possible for me in my kitchen with no assistance
-To build full stack apps with Apis.. thanks to AI.
-
-
-
-
-The now Goal of all this API sandbox is to 
+The sandbox has experienced a bit of “mission creep”. Originally it was going to focus on API docs. But then I realized I could build APIs, API-docs, and stacks with the help of AI (Copilot, ChatGPT). The current goal of this API sandbox is to 
 - Make my demos public 
 - Document and write about it 
 - Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025)
