@@ -45,11 +45,20 @@ For example, in doc [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_b
 
 ## 3 The near term emergence of true AI "copilots"
 
-![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  ![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
+AI SW copilots will be able to do 2 things in the future:
+
+3.1 Near-term: Take over low-level SW tasks. You simple describe what you need, and the copilot implements it (accurately).
+
+![image](https://github.com/user-attachments/assets/7cc3a32a-4b2d-4201-8b5d-6af89a20b363)  
+
+3.2 Long-term: The copilot can read your non-typing input. Verbal, with context awareness by tracking eye movement, etc. 
+
+*Below: The latest tech for robot tracking of human input.* 
+
+![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
 
 
 
-<br> 
 
 <!-- I could do that because 
 - critical company experts help (minimal required, but critical at times), 
