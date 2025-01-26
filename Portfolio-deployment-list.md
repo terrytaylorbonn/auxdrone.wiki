@@ -52,7 +52,7 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 | --- | ---     | ---    | ---    | ---                                      | ---               |
 | 901a | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
 | 901b | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
-| 240 | Django | Vercel | ??     | ??     | 244               |
+| 240 | Django (Vercel template) | Lhost? | ??     | ??     | 244               |
 | 267 button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
 | 261 | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
 
