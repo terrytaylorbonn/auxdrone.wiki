@@ -64,7 +64,7 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 | ------------- | ------- | ------ | --- | --- | --- |
 | 901 | EN | Render | OK | xxx | 901 |
 | 244 | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
-| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | xxx |
+| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
 | 261 | ENM | Render | OK | xxx | xxx |
 
 <br>
