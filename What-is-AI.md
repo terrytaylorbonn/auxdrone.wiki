@@ -5,7 +5,7 @@
 **Demonstrating AI tools is a key goal of this site.*
 
 - 1 AI drastically empowers devs
-- 2 AI skills are critical job skills 
+- 2 The API sandbox uses AI as much as possible  
 - 3 Recent PRIVATE sector investment confirms this 
 
 <br>
@@ -13,14 +13,10 @@
 
 
 
-## 1 AI drastically empowers devs
+## 1 The API sandbox uses AI as much as possible 
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
-
-### -1 want to konw how to do things
-
-
 
 But I started to realize that it was possible for me in my kitchen with no assistance
 To build full stack apps with Apis.. thanks to AI.
@@ -28,9 +24,6 @@ To build full stack apps with Apis.. thanks to AI.
 ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 https://youtu.be/aTXdXIEFx6c?t=479
-
-
-### -2 AI skills are critical job skills 
 
 
 The now Goal of all this API sandbox is to 
