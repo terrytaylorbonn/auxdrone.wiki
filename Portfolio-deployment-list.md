@@ -73,7 +73,7 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
-| xxx | xxx  | xxx |
+| 901 | REST | nine01-devtamin.onrender.com/api/products |
 
 
 
@@ -83,7 +83,7 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
-| 901 | swagger  | nine01-devtamin.onrender.com/api/products |
+| 901 | swagger  | nine01-devtamin.onrender.com/api-docs |
 | 244 | swagger | ??  |
 | 238 | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
 
