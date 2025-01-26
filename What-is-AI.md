@@ -13,12 +13,12 @@
 
 
 
-### 1 AI drastically empowers devs
+## 1 AI drastically empowers devs
 
 The sandbox has experienced a bit of “mission creep”.
 Originally it was going to focus on API docs.
 
-#### -1 want to konw how to do things
+### -1 want to konw how to do things
 
 
 
@@ -30,7 +30,7 @@ To build full stack apps with Apis.. thanks to AI.
 https://youtu.be/aTXdXIEFx6c?t=479
 
 
-#### -2 AI skills are critical job skills 
+### -2 AI skills are critical job skills 
 
 
 The now Goal of all this API sandbox is to 
@@ -60,7 +60,7 @@ The latest generation of "AI" (search and code-complete) tools will change SW de
 <br> 
 
 
-### 2 AI is starting to become "copilots" and enablers
+## 2 AI is starting to become "copilots" and enablers
 
 I’ve written a lot of Api docs, 
 I wrote docs that really show how to use (NO TDLR).
@@ -93,7 +93,7 @@ These bots are getting better and better at recognizing the human world.
 <br> 
 
 
-### 3 Recent PRIVATE sector investment confirms this 
+## 3 Recent PRIVATE sector investment confirms this 
 
 
 The recent $500 billion private sector AI investment announced by Trump will be money well spent
