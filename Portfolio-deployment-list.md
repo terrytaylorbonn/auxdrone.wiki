@@ -78,9 +78,6 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 | 244 | REST | LH:8080/products-api/v1/products |
 
 
-
-
-
 <br>
 
 ### 2b Swagger (GQL)
@@ -88,7 +85,7 @@ To add: #283 express Dave 260mins, #101 dave nest.js + swag, #209 express node 1
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
 | 901 | swagger  | nine01-devtamin.onrender.com/api-docs |
-| 244 | swagger | ??  |
+| 244 | swagger | LH:8080/products-api/v1/ui/#/Products/get_all_products  |
 | 238 | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
 
 
