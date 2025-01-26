@@ -2,6 +2,16 @@
 
 # Workflows
 
+25.0126 add this somewhere
+- start with Dave etc demo, or from vercel
+- git backups
+- docs all stuff, docxs and wiki
+- mix and match
+- top down
+- avoid coding, use AI wherever possible
+
+
+
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
 - 1 Backend
