@@ -75,6 +75,7 @@ The tables below list the
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
+| 290 | EN | Render | OK | two90-express-vite-neupane.onrender.com | 290 |
 | 901 | EN | Render | OK | xxx | 901 |
 | 244 | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
 | 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
@@ -86,6 +87,7 @@ The tables below list the
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
+| 290 | REST | two90-express-vite-neupane.onrender.com/api/create |
 | 901 | REST | nine01-devtamin.onrender.com/api/products |
 | 240 FE | REST | LH:8000/example/external-api |
 | 244 | REST | LH:8080/products-api/v1/products |
@@ -99,6 +101,7 @@ The tables below list the
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
+| 290 | Swagger | two90-express-vite-neupane.onrender.com/api-docs | 290 |
 | 901 | swagger  | nine01-devtamin.onrender.com/api-docs |
 | 244 | swagger | LH:8080/products-api/v1/ui/#/Products/get_all_products  |
 | 238 | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
