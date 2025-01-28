@@ -49,8 +49,8 @@ These demos are currently quite basic. My goal is to have something ready around
 ## CURRENT (tables) 
 
 The tables below list the
-- **1 APIs (REST/GQL)**
-- **2 Swagger (GQL)**
+- **1 Swagger (GQL)**
+- **2 APIs (REST/GQL)**
 - 3 Backends and any "linked" DBs
 - 4 DBs 
 - 5 Frontends (and any "linked" (displayed in FE UI) backends)
@@ -60,7 +60,21 @@ The tables below list the
 
 <br>
 
-### 1 APIs (REST/GQL)
+### 1 Swagger (GQL)
+
+| Backend | Type | URL |
+| ------------- | ---- | ------- | 
+| 290 | Swagger | two90-express-vite-neupane.onrender.com/api-docs | 290 |
+| 901 | swagger  | nine01-devtamin.onrender.com/api-docs |
+| 244 | swagger | LH:8080/products-api/v1/ui/#/Products/get_all_products  |
+| 238 | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
+
+
+<br>
+
+
+
+### 2 APIs (REST/GQL)
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
@@ -70,18 +84,6 @@ The tables below list the
 | 244 | REST | LH:8080/products-api/v1/products |
 | 238 | REST | POST render-flask-deployment-qg5s.onrender.com/add |
 
-
-
-<br>
-
-### 2 Swagger (GQL)
-
-| Backend | Type | URL |
-| ------------- | ---- | ------- | 
-| 290 | Swagger | two90-express-vite-neupane.onrender.com/api-docs | 290 |
-| 901 | swagger  | nine01-devtamin.onrender.com/api-docs |
-| 244 | swagger | LH:8080/products-api/v1/ui/#/Products/get_all_products  |
-| 238 | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
 
 
 <br>
