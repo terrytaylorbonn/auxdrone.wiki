@@ -56,7 +56,7 @@ The tables below list the
 - 5 Frontends (and any "linked" (displayed in FE UI) backends)
 
 
-*NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
+### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans)
 
 <br>
 
