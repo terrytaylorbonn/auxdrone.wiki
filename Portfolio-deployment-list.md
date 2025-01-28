@@ -42,7 +42,7 @@ These demos are currently quite basic. My goal is to have something ready around
 
 
 
-![image](https://github.com/user-attachments/assets/bc30775b-7e3c-404a-a620-898270f4bd98)
+![image](https://github.com/user-attachments/assets/7efaa5bd-74de-4ae1-93fa-f51963978037)
 
 <br>
 
