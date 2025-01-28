@@ -49,18 +49,18 @@ These demos are currently quite basic. My goal is to have something ready around
 ## CURRENT (tables) 
 
 The tables below list the
-- **2a APIs (REST/GQL)**
-- **2b Swagger (GQL)**
-- 2 Backends and any "linked" DBs
-- 3 DBs 
-- 1 Frontends (and any "linked" (displayed in FE UI) backends)
+- **1 APIs (REST/GQL)**
+- **2 Swagger (GQL)**
+- 3 Backends and any "linked" DBs
+- 4 DBs 
+- 5 Frontends (and any "linked" (displayed in FE UI) backends)
 
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
 <br>
 
-### 2a APIs (REST/GQL)
+### 1 APIs (REST/GQL)
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
@@ -74,7 +74,7 @@ The tables below list the
 
 <br>
 
-### 2b Swagger (GQL)
+### 2 Swagger (GQL)
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
@@ -87,7 +87,7 @@ The tables below list the
 <br>
 
 
-### 2 Backends
+### 3 Backends
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
@@ -99,7 +99,7 @@ The tables below list the
 
 <br>
 
-### 3 DBs
+### 4 DBs
 
 *Maybe in future mix and match these; for now just list with the backend*
 
@@ -110,7 +110,7 @@ The tables below list the
 
 <br>
 
-### 1 Frontends
+### 5 Frontends
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
