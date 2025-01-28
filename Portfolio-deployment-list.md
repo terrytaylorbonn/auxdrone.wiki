@@ -51,9 +51,10 @@ These demos are currently quite basic. My goal is to have something ready around
 The tables below list the
 - **2a APIs (REST/GQL)**
 - **2b Swagger (GQL)**
-- 1 Frontends (and any "linked" (displayed in FE UI) backends)
 - 2 Backends and any "linked" DBs
 - 3 DBs 
+- 1 Frontends (and any "linked" (displayed in FE UI) backends)
+
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
 
@@ -85,17 +86,6 @@ The tables below list the
 
 <br>
 
-### 1 Frontends
-
-| Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
-| --- | ---     | ---    | ---    | ---                                      | ---               |
-| 901a | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
-| 901b | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
-| 240 | Django (gen'd from Vercelemplate) | Lhost? | ??     | ??     | 244               |
-| 267 button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
-| 261 | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
-
-<br>
 
 ### 2 Backends
 
@@ -117,6 +107,20 @@ The tables below list the
 | ------- | ------ |
 | Mongo | cluster0.kgsq0z2.mongodb.net/Node-API |
 | Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
+
+<br>
+
+### 1 Frontends
+
+| Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
+| --- | ---     | ---    | ---    | ---                                      | ---               |
+| 901a | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
+| 901b | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
+| 240 | Django (gen'd from Vercelemplate) | Lhost? | ??     | ??     | 244               |
+| 267 button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
+| 261 | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
+
+
 
 
 <br><br><br>
