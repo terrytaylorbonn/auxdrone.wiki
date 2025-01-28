@@ -101,8 +101,8 @@ The tables below list the
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
-| 290 | EN | Render | OK | two90-express-vite-neupane.onrender.com | 290 |
-| 901 | EN | Render | OK | xxx | 901 |
+| 290 | EN | Render | OK | two90-express-vite-neupane.onrender.com | techNotesDB |
+| 901 | EN | Render | OK | xxx | ?? |
 | 244 | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
 | 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
 | 261 | ENM | Render | OK | xxx | xxx |
@@ -113,10 +113,10 @@ The tables below list the
 
 *Maybe in future mix and match these; for now just list with the backend*
 
-| DB  | Type | Connect (delete this col?) | 
-| ------------- | ------- | ------ |
-| 901 | Mongo | cluster0.kgsq0z2.mongodb.net/Node-API |
-| 238 | Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
+| Type | DB | 
+| ------- | ------ |
+| Mongo | cluster0.kgsq0z2.mongodb.net/Node-API |
+| Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 
 
 <br><br><br>
