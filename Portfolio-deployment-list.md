@@ -76,6 +76,8 @@ The tables below list the
 
 ### 2 APIs (REST/GQL)
 
+Most API are incomplete (limited endpoints). See the swagger for which endpoints are implemented.
+
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
 | 290 | REST | two90-express-vite-neupane.onrender.com/api/create |
