@@ -49,37 +49,13 @@ These demos are currently quite basic. My goal is to have something ready around
 ## CURRENT (tables) 
 
 The tables below list the
-- 1 Frontends (and any "linked" (displayed in FE UI) backends)
-- 2 Backends and any "linked" DBs
 - **2a APIs (REST/GQL)**
 - **2b Swagger (GQL)**
+- 1 Frontends (and any "linked" (displayed in FE UI) backends)
+- 2 Backends and any "linked" DBs
 - 3 DBs 
 
 *NOTE: URLs below may take up to 1 minute to spin up the first time (free plans).* 
-
-<br>
-
-### 1 Frontends
-
-| Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
-| --- | ---     | ---    | ---    | ---                                      | ---               |
-| 901a | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
-| 901b | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
-| 240 | Django (gen'd from Vercelemplate) | Lhost? | ??     | ??     | 244               |
-| 267 button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
-| 261 | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
-
-<br>
-
-### 2 Backends
-
-| Backend | Type | Deploy | Status | URL | Linked DB |
-| ------------- | ------- | ------ | --- | --- | --- |
-| 290 | EN | Render | OK | two90-express-vite-neupane.onrender.com | 290 |
-| 901 | EN | Render | OK | xxx | 901 |
-| 244 | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
-| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
-| 261 | ENM | Render | OK | xxx | xxx |
 
 <br>
 
@@ -106,6 +82,30 @@ The tables below list the
 | 244 | swagger | LH:8080/products-api/v1/ui/#/Products/get_all_products  |
 | 238 | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
 
+
+<br>
+
+### 1 Frontends
+
+| Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
+| --- | ---     | ---    | ---    | ---                                      | ---               |
+| 901a | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
+| 901b | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
+| 240 | Django (gen'd from Vercelemplate) | Lhost? | ??     | ??     | 244               |
+| 267 button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
+| 261 | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
+
+<br>
+
+### 2 Backends
+
+| Backend | Type | Deploy | Status | URL | Linked DB |
+| ------------- | ------- | ------ | --- | --- | --- |
+| 290 | EN | Render | OK | two90-express-vite-neupane.onrender.com | 290 |
+| 901 | EN | Render | OK | xxx | 901 |
+| 244 | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
+| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
+| 261 | ENM | Render | OK | xxx | xxx |
 
 <br>
 
