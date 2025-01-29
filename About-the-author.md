@@ -3,8 +3,8 @@
 
 
 Recent activities:
-- [APIs/API-docs/stacks using AI](https://github.com/terrytaylorbonn/auxdrone/wiki/What-is-AI)
-- [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-the-switch-from-drones-to-APIs)
+- [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
+- [AI drones](AI-drones)
 
 <br>
 
