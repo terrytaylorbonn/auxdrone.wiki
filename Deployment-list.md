@@ -7,8 +7,6 @@
 - MONGO devtamin:<password>@cluster0.kgsq0z2.mongodb.net/Node-API -->
 
 
-# Deployment list
-
 ### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans). If the URL does not work, try again a minute later.
 
 <!-- 
