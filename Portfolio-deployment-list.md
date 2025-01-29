@@ -107,7 +107,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 ### 4 DBs
 
-*Maybe in future mix and match these; for now just list with the backend*
+
 
 | Type | DB | 
 | ------- | ------ |
