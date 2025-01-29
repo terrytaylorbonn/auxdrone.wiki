@@ -11,7 +11,7 @@
 
 <br> 
 
-### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans)
+### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans). If the URL does not work, try again a minute later.
 
 <!-- 
 *This is DRAFT. At first I did a lot of hands-on demos, just to explore. Now going back, (1) doing inventory, (2) adding API to BE, (3) using API in FE, (4) adding swagger, (5) deploying, (6) updating existing docx's and this page, etc etc .... will take a while.*  -->
@@ -58,7 +58,7 @@ The tables below list the
 
 <br>
 
-### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans)
+### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans). If the URL does not work, try again a minute later.
 
 <br>
 
