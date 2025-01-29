@@ -21,3 +21,10 @@
 - ** Build Anything With ChatGPT, Here’s How [David Ondrej](https://www.youtube.com/@DavidOndrej) https://www.youtube.com/watch?v=N_P4pJjVTKc
 - Build Anything with Claude Agents, Here’s How
  [David Ondrej](https://www.youtube.com/@DavidOndrej) https://www.youtube.com/watch?v=5CmAKm1wWW0
+
+### Group3 API the docs
+- Neelesh Pateriya: AI in Action–10 Transformative Use Cases in API Documentation & Developer Portals [API the Docs](https://www.youtube.com/@apithedocs2017) https://www.youtube.com/watch?v=zQCKQuCNqc0
+- Marsh Gardiner: What changes when everyone can code? Rethinking API product journeys in an LLM-world [API the Docs](https://www.youtube.com/@apithedocs2017) https://www.youtube.com/watch?v=31lTdVjw21M
+- ChatGPT Crash Course | 10 Practical Use Cases For Developers [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=o_joulYVndM&t=1637s
+
+
