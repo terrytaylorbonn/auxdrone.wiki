@@ -5,7 +5,7 @@
 <br>
 
 
-Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of [demo deployments](Portfolio-deployment-list) consisting of
+Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list) consisting of
 - Frontends (each with links to multiple backend APIs and Swagger docs)
 - Backends (with Swagger / GraphQL) (each with links to multiple DBs)
 - DBs
