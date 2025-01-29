@@ -4,7 +4,7 @@ This wiki focuses on APIs (and web stacks, AI) and AI drones.
 
 <br>
 
-- **[API sandbox](API-sandbox)**. I started the API sandbox [(after spending a year building AI drones)](AI-drones) in Sep 2024, focusing on tech demos for APIs, API-docs, and the surrounding ecosystem. Main sections:
+- **[API sandbox](API-sandbox)**. I started the API sandbox (after spending a year building [AI drones](AI-drones)) in Sep 2024, focusing on tech demos for APIs, API-docs, and the surrounding ecosystem. Main sections:
   - TLDR summary, about the author  
   - 1 APIs/API-docs 
   - 2 Stacks/frameworks 
