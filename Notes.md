@@ -10,3 +10,14 @@
 - How to Integrate TailwindCSS in React with Vite | Vite Project with React and TailwindCSS [Arpan Neupane](https://www.youtube.com/@ArpanNeupaneProductions) https://www.youtube.com/watch?v=0ExsWFYgyvU
 - https://beeceptor.com/ Deploy a mock API in a few seconds
 - How to Create a Express/Node + React Project with Vite | Node Backend + React Frontend [Arpan Neupane](https://www.youtube.com/@ArpanNeupaneProductions) https://www.youtube.com/watch?v=mKmxc8TcWQ8
+
+### Group2 google
+- https://cloud.google.com/document-ai/docs, https://cloud.google.com/document-ai/docs/overview, https://cloud.google.com/vertex-ai/generative-ai/docs/start/express-mode/overview
+- The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert] (https://www.youtube.com/@KevinStratvert) https://www.youtube.com/watch?v=3cvczHJSRNs
+- https://aistudio.google.com/starter-apps/spatial
+- https://console.cloud.google.com/billing/linkedaccount?project=gen-lang-client-0770329982&inv=1&invt=AboI0Q
+- https://developers.google.com/codelabs/solutions/ai-gemini-101/codelab-2  Exporting prompts from AI Studio to JavaScript and writing NodeJS scripts with the Gemini API 
+- https://ai.google.dev/gemini-api/docs/quickstart?lang=node https://ai.google.dev/gemini-api/docs/quickstart?lang=node
+- ** Build Anything With ChatGPT, Here’s How [David Ondrej](https://www.youtube.com/@DavidOndrej) https://www.youtube.com/watch?v=N_P4pJjVTKc
+- Build Anything with Claude Agents, Here’s How
+ [David Ondrej](https://www.youtube.com/@DavidOndrej) https://www.youtube.com/watch?v=5CmAKm1wWW0
