@@ -9,7 +9,7 @@
 **[API sandbox](API-sandbox)**
   - [*(Notes)*](Notes)
 
-**[TLDR summary](deployments)**
+**[TLDR summary](TLDR-summary-(of-API-sandbox))**
   - [Ecosystem](Ecosystem)
   - [Workflows](Example)
   - [Example deployment](Example-deployment)
