@@ -14,7 +14,7 @@
 
 <br>
 
-These demos are currently quite basic. My goal is to have some really good demos up and running by mid-2025.
+These demos are currently quite basic (see the [Test deployment list](Test-deployments) for more demos). My goal is to have some really good demos up and running by mid-2025.
 
 
 - CURRENT (diagram)
