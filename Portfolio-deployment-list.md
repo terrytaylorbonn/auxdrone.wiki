@@ -18,7 +18,7 @@
 
 <br>
 
-These demos are currently quite basic. My goal is to have something ready around mid-2025.
+These demos are currently quite basic. My goal is to have some really good demos up and running by mid-2025.
 
 - TODO
 - CURRENT (diagram)
