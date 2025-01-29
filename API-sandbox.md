@@ -30,7 +30,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 
 
-The [TLDR summary](deployments) (a minimal summary of the API sandbox)
+The [TLDR summary](TLDR-summary-(of-API-sandbox)) (a minimal summary of the API sandbox)
   - Ecosystem (FE, BE, DE)
   - Workflows
   - Example deployment
