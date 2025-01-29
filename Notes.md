@@ -26,5 +26,9 @@
 - Neelesh Pateriya: AI in Action–10 Transformative Use Cases in API Documentation & Developer Portals [API the Docs](https://www.youtube.com/@apithedocs2017) https://www.youtube.com/watch?v=zQCKQuCNqc0
 - Marsh Gardiner: What changes when everyone can code? Rethinking API product journeys in an LLM-world [API the Docs](https://www.youtube.com/@apithedocs2017) https://www.youtube.com/watch?v=31lTdVjw21M
 - ChatGPT Crash Course | 10 Practical Use Cases For Developers [Traversy Media](https://www.youtube.com/@TraversyMedia) https://www.youtube.com/watch?v=o_joulYVndM&t=1637s
-
-
+- AI Agents Tutorial For Beginners [codebasics](https://www.youtube.com/@codebasics) https://www.youtube.com/watch?v=EUey9L9sgzE
+- Build Anything with Claude Agents, Here’s How [David Ondrej](https://www.youtube.com/@DavidOndrej) https://www.youtube.com/watch?v=5CmAKm1wWW0
+- Anthropic's Model Context Protocol (MCP) is a GAME CHANGER for AI [Chris Hay](https://www.youtube.com/@chrishayuk) https://www.youtube.com/watch?v=VNb4tGAHgos
+- https://groq.com/
+- MERN Stack Tutorials [by Dave Gray](https://www.youtube.com/@DaveGrayTeachesCode)https://www.youtube.com/playlist?list=PL0Zuz27SZ-6P4dQUsoDatjEGpmBpcOW8V
+- https://courses.davegray.codes/web-dev-roadmap-for-beginners
