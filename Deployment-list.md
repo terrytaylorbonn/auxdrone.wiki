@@ -1,4 +1,4 @@
-25.0128 The 3-digit numbers on this page refer to docx's on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0129 The 3-digit numbers on this page refer to docx's on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- 
 - https://nine01-devtamin.onrender.com
@@ -28,8 +28,6 @@ These demos are currently quite basic. My goal is to have some really good demos
 
 
 ![image](https://github.com/user-attachments/assets/7efaa5bd-74de-4ae1-93fa-f51963978037)
-
-<br>
 
 ## CURRENT (tables) 
 
