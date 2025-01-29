@@ -3,6 +3,16 @@
 A short summary of the API sandbox (TDLR = too long, didn't read)
 
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
+- [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
+- [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment)
+- [DEPLOYMENT LIST (URLs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list)
+  - [Test deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Test-deployments)
+- [AI tools](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tools)
+- [Docs/tutorials](https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials)
+
+
+<!--
+- [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Example)
 - [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment)
 - [Deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Portfolio-deployment-list)
@@ -12,7 +22,7 @@ A short summary of the API sandbox (TDLR = too long, didn't read)
 
 
 
-<!--
+
 Deliverables of the API sandbox project include
 - This wiki (a conceptual and organizational framework).
 - [The goal: Portfolio deployments](Portfolio-deployments) (lists (WIP) frontends, backends, and DBs)
