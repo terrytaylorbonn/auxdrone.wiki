@@ -16,7 +16,7 @@
   - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
       - [Test deployment list](Test-deployments)
   - [AI tools](AI-tools)
-  - [Docs/tutorials](Getting-started)
+  - [Docs/tutorials](Docs-tutorials)
 
 [About the author](API-sandbox-background) 
   - [APIs/API-docs/stacks using AI](What-is-AI)
