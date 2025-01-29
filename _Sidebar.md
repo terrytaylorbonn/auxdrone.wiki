@@ -13,7 +13,7 @@
   - [Ecosystem](Ecosystem)
   - [Workflows](Workflows)
   - [Example deployment](Example-deployment)
-  - [**DEPLOYMENT LIST (URLs)**](Portfolio-deployment-list)
+  - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
       - [Test deployment list](Deployment-history)
   - [AI tools](Portfolio-deployments)
   - [Docs/tutorials](Getting-started)
