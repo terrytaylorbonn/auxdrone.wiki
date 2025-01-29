@@ -12,7 +12,7 @@ The goal is to create a set of portfolio deployments using AI wherever possible.
 
 
 
-**The focus is on using [AI tools](Portfolio-deployments) to quickly spin up flexible deployments of interlinked frontends, backends, and DBs.**
+**The focus is on using [AI tools](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tools) to quickly spin up flexible deployments of interlinked frontends, backends, and DBs.**
 
 
 
