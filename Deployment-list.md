@@ -64,11 +64,11 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
-| 290 | REST | two90-express-vite-neupane.onrender.com/api/create |
-| 901 | REST | nine01-devtamin.onrender.com/api/products |
-| 240 FE | REST | LH:8000/example/external-api |
-| 244 | REST | LH:8080/products-api/v1/products |
-| 238 | REST | POST render-flask-deployment-qg5s.onrender.com/add |
+| [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | two90-express-vite-neupane.onrender.com/api/create |
+| [#901](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | nine01-devtamin.onrender.com/api/products |
+| [#240 FE](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | LH:8000/example/external-api |
+| [#244](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | LH:8080/products-api/v1/products |
+| [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | POST render-flask-deployment-qg5s.onrender.com/add |
 
 
 
@@ -79,11 +79,11 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
-| 290 | EN | Render | OK | two90-express-vite-neupane.onrender.com | techNotesDB |
-| 901 | EN | Render | OK | xxx | ?? |
-| 244 | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
-| 238 | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
-| 261 | ENM | Render | OK | xxx | xxx |
+| [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | EN | Render | OK | two90-express-vite-neupane.onrender.com | techNotesDB |
+| [#901](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | EN | Render | OK | xxx | ?? |
+| [#244](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
+| [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
+| [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | ENM | Render | OK | xxx | xxx |
 
 <br>
 
@@ -102,22 +102,22 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
-| 901a | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
-| 901b | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
-| 240 | Django (gen'd from Vercelemplate) | Lhost? | ??     | ??     | 244               |
-| 267 button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
-| 261 | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
+| [#901a](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
+| [#901b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
+| [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | Django (gen'd from Vercelemplate) | Lhost? | ??     | ??     | 244               |
+| [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
+| [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
 
 
 <br>
 
 ## TODO
 
-- #283 express Dave 260mins
-- #101 dave nest.js + swag
-- #209 express node 15mins steele
-- #112 django dave 200mins (includes #109)
-- #114 Dj Swag Lhost
+- [#283](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) express Dave 260mins
+- [#101](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) dave nest.js + swag
+- [#209](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) express node 15mins steele
+- [#112](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) django dave 200mins (includes #109)
+- [#114](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Dj Swag Lhost
 - Angular, Vue, Postgres
 
 
