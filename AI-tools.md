@@ -1,10 +1,11 @@
 25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-This page describes the end goal of this site (a set of portfolio deployments; see the [current list](Portfolio-deployment-list)).
 
 
 <!-- 
+This page describes the end goal of this site (a set of portfolio deployments; see the [current list](Portfolio-deployment-list)).
+
 - 2 My (ever evolving) goals with the API sandbox 
 - 4 Implementation (9 steps)
 - 5 Deployment examples (currently very basic)  -->
