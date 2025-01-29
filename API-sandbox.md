@@ -41,7 +41,7 @@ The [TLDR summary](TLDR-summary-(of-API-sandbox)) (a minimal summary of the API 
 <br>
 
 
-[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/API-sandbox-background)
+[About the author](About-the-author)
 
 <br>
 
@@ -61,7 +61,7 @@ The details, tech notes, etc.
   - CI/CD.
 - [4 API AI assist](4-API-AI-assist) (something like [apisjson.org](https://apisjson.org))
 - [5 API management](4-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
-- [6 Other](5-Other) (Git, other AWS, etc).
+- [6 Other](6-Other) (Git, other AWS, etc).
 
 <br>
 
