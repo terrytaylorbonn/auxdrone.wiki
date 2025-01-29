@@ -16,22 +16,10 @@
 
 These demos are currently quite basic. My goal is to have some really good demos up and running by mid-2025.
 
-- TODO
+
 - CURRENT (diagram)
 - CURRENT (tables) 
-
-
-<br>
-
-## TODO
-
-- #283 express Dave 260mins
-- #101 dave nest.js + swag
-- #209 express node 15mins steele
-- #112 django dave 200mins (includes #109)
-- #114 Dj Swag Lhost
-- Angular, Vue, Postgres
-
+- TODO
 
 <br>
 
@@ -124,6 +112,21 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 
 <br>
+
+## TODO
+
+- #283 express Dave 260mins
+- #101 dave nest.js + swag
+- #209 express node 15mins steele
+- #112 django dave 200mins (includes #109)
+- #114 Dj Swag Lhost
+- Angular, Vue, Postgres
+
+
+<br>
+
+
+
 
 <!--
 <br><br><br>
