@@ -38,7 +38,7 @@ The tables below list the
 - 4 DBs 
 - 5 Frontends (and any "linked" (displayed in FE UI) backends)
 
-<br>
+
 
 ### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans). If the URL does not work, try again a minute later.
 
