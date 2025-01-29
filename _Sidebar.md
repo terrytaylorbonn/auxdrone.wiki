@@ -19,7 +19,7 @@
   - [Docs/tutorials](Docs-tutorials)
 
 [About the author](About-the-author) 
-  - [APIs/API-docs/stacks using AI](What-is-AI)
+  - [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
     - [*(LIN ONLY)*](LIN-only)
   - [AI drones](Why-the-switch-from-drones-to-APIs)
 
