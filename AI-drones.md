@@ -1,6 +1,6 @@
 25.0126 (24.1231) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-# AI drones
+
 
 This page summarizes my AI drone experience.
 - Sep '23: AI/drones in Kyiv.
