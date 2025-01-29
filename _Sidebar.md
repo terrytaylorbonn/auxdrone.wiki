@@ -83,11 +83,11 @@
 **[5 API management](5-API-management)**
 
 
-**[6 Other](5-Other)**
-  - [6.1 Git](5.1-Git)
-  - [6.2 AWS](5.2-AWS)
-    - [*(AWS notes)*](5.2c-AWS-todo)
-  - [*(6.3 Notes)*](5.3-Etc)
+**[6 Other](6-Other)**
+  - [6.1 Git](6.1-Git)
+  - [6.2 AWS](6.2-AWS)
+    - [*(6.2b AWS certification)*](6.2b-AWS-certification)
+  - [*(6.3 Notes)*](6.3-Notes)
 
 
 
