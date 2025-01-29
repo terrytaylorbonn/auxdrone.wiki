@@ -20,7 +20,6 @@
 
 [About the author](About-the-author) 
   - [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
-    - [*(LIN ONLY)*](LIN-only)
   - [AI drones](AI-drones)
 
 <!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
@@ -88,7 +87,7 @@
   - [6.2 AWS](6.2-AWS)
     - [*(6.2b AWS certification)*](6.2b-AWS-certification)
   - [*(6.3 Notes)*](6.3-Notes)
-
+    - [*(LIN ONLY)*](LIN-only)
 
 
 
