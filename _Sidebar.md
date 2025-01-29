@@ -21,7 +21,7 @@
 [About the author](About-the-author) 
   - [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
     - [*(LIN ONLY)*](LIN-only)
-  - [AI drones](Why-the-switch-from-drones-to-APIs)
+  - [AI drones](AI-drones)
 
 <!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
 
