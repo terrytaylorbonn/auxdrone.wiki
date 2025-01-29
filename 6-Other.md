@@ -2,10 +2,11 @@
 
 add postman, thunder, etc
 
-- [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-Git)
-- [5.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2-AWS)
-  - [5.2c AWS notes](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2c-AWS-todo)
-- [5.3 Etc](https://github.com/terrytaylorbonn/auxdrone/wiki/5.3-Etc)
+- [6.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/6.1-Git)
+- [6.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/6.2-AWS)
+  - [(6.2b AWS certification)](https://github.com/terrytaylorbonn/auxdrone/wiki/6.2b-AWS-certification)
+- [(6.3 Notes)](https://github.com/terrytaylorbonn/auxdrone/wiki/6.3-Notes)
+
 
 
 
@@ -13,6 +14,13 @@ add postman, thunder, etc
 <br>
 
 <!-- 
+
+
+- [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/5.1-Git)
+- [5.2 AWS](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2-AWS)
+  - [5.2c AWS notes](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2c-AWS-todo)
+- [5.3 Etc](https://github.com/terrytaylorbonn/auxdrone/wiki/5.3-Etc)
+
   - [5.2b AWS certification](https://github.com/terrytaylorbonn/auxdrone/wiki/5.2b-AWS-certification)
 
 - [5.1 Git](https://github.com/terrytaylorbonn/auxdrone/wiki/3.4-Git) (a lot of functionality in Git)
