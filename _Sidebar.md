@@ -14,7 +14,7 @@
   - [Workflows](Workflows)
   - [Example deployment](Example-deployment)
   - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
-      - [Test deployment list](Deployment-history)
+      - [Test deployment list](Test-deployments)
   - [AI tools](Portfolio-deployments)
   - [Docs/tutorials](Getting-started)
 
