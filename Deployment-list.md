@@ -18,7 +18,7 @@ These demos are currently quite basic. My goal is to have some really good demos
 
 
 - CURRENT (diagram)
-- CURRENT (tables) 
+- CURRENT (tables with public URLs) 
 - TODO
 
 <br>
@@ -29,7 +29,7 @@ These demos are currently quite basic. My goal is to have some really good demos
 
 ![image](https://github.com/user-attachments/assets/7efaa5bd-74de-4ae1-93fa-f51963978037)
 
-## CURRENT (tables) 
+## CURRENT (tables with public URLs) 
 
 The tables below list the
 - **1 Swagger (GQL)**
