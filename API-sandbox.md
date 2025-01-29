@@ -60,7 +60,7 @@ The details, tech notes, etc.
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
 - [4 API AI assist](4-API-AI-assist) (something like [apisjson.org](https://apisjson.org))
-- [5 API management](4-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+- [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [6 Other](6-Other) (Git, other AWS, etc).
 
 <br>
