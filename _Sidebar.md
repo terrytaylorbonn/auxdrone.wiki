@@ -15,7 +15,7 @@
   - [Example deployment](Example-deployment)
   - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
       - [Test deployment list](Test-deployments)
-  - [AI tools](Portfolio-deployments)
+  - [AI tools](AI-tools)
   - [Docs/tutorials](Getting-started)
 
 [About the author](API-sandbox-background) 
