@@ -18,7 +18,7 @@
   - [AI tools](AI-tools)
   - [Docs/tutorials](Docs-tutorials)
 
-[About the author](API-sandbox-background) 
+[About the author](About-the-author) 
   - [APIs/API-docs/stacks using AI](What-is-AI)
     - [*(LIN ONLY)*](LIN-only)
   - [AI drones](Why-the-switch-from-drones-to-APIs)
