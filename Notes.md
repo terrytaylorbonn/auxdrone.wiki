@@ -1,5 +1,7 @@
 25.0129
 
+(my internal notes)
+
 ### Group1 (Neupane)
 - https://two85-hoobank2.onrender.com/  The API sandbox Vue website
 - React Tutorial - useEffect In Less Than 8 Minutes [Arpan Neupane](https://www.youtube.com/@ArpanNeupaneProductions) https://www.youtube.com/watch?v=FIkLJYDDWX0
