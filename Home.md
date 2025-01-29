@@ -8,7 +8,7 @@ This wiki focuses on APIs (and web stacks, AI) and AI drones.
   - TLDR summary, about the author  
   - 1 APIs/API-docs 
   - 2 Stacks/frameworks 
-  - 3 Deployment (of the APIs/API-docs, stacks/frameworks; [deployment history](Deployment-history))  
+  - 3 Deployment (of the APIs/API-docs, stacks/frameworks; see the [deployment list](Deployment-list))  
   - 4 API AI assist
   - 5 API management 
 
