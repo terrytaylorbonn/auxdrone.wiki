@@ -39,6 +39,8 @@ The goal is to step-by-step build all components
 
 ![image](https://github.com/user-attachments/assets/7efaa5bd-74de-4ae1-93fa-f51963978037)
 
+<br>
+
 ## CURRENT (tables with public URLs) 
 
 The tables below list the
