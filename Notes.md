@@ -15,6 +15,7 @@
   - https://hub.docker.com/r/openapitools/openapi-generator-cli
   - https://www.youtube.com/watch?v=9MuEP01h1XU
 - https://www.tutorialspoint.com/nodejs/nodejs-mongodb-query.htm
+- Learn Hono Framework by Building API Authentication | Tested in Postman [The Dev Corner](https://www.youtube.com/@thedevcorners) https://www.youtube.com/watch?v=doZ6Y0oub_8
 
 # 25.0129
 
