@@ -1,6 +1,19 @@
-25.0129
+(internal notes)
 
-(my internal notes)
+# 25.0130 openapi
+
+- openapis.org
+  - https://learn.openapis.org/specification/paths.html *****
+  - https://learn.openapis.org/examples/
+- apidog
+
+- openapi generator
+  - https://hub.docker.com/r/openapitools/openapi-generator-online 
+  - https://hub.docker.com/r/openapitools/openapi-generator-cli
+  - https://www.youtube.com/watch?v=9MuEP01h1XU
+- https://www.tutorialspoint.com/nodejs/nodejs-mongodb-query.htm
+
+# 25.0129
 
 ### Group1 (Neupane)
 - https://two85-hoobank2.onrender.com/  The API sandbox Vue website
