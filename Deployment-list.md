@@ -16,40 +16,38 @@
 
 These demos are currently quite basic *(see the [Test deployment list](Test-deployments) for a historical list of old test demos)*. My goal is to have some really good demos up and running by mid-2025.
 
+- 1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo deployment (WIP)
+- 2 CURRENT (diagram)
+- 3 CURRENT (tables with public URLs) 
+- 4 TODO
 
-- CURRENT (diagram)
-- CURRENT (tables with public URLs) 
-- TODO
 
-<br>
 
-## CURRENT (diagram)
-
-### [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo deployment (WIP)
+## 1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo deployment (WIP)
 
 Diagram shows the different components/tech that are part of the main demo (based on the Neupane example #290). 
 The goal is to step-by-step build all components  
 - focusing on demo'ing all aspect of the API-docs/APIs and  
 - using CPLT (Copilot) as much as possible,
 
-
-
 ![image](https://github.com/user-attachments/assets/941bf091-c72b-457b-9ecf-c7e8476dab34)
 
-### List of all deployments
+<br>
+
+## 2 CURRENT (diagram) deployments
 
 ![image](https://github.com/user-attachments/assets/7efaa5bd-74de-4ae1-93fa-f51963978037)
 
 <br>
 
-## CURRENT (tables with public URLs) 
+## 3 CURRENT (tables with public URLs) 
 
 The tables below list the
-- **1 Swagger (GQL)**
-- **2 APIs (REST/GQL)**
-- 3 Backends and any "linked" DBs
-- 4 DBs 
-- 5 Frontends (and any "linked" (displayed in FE UI) backends)
+- **3.1 Swagger (GQL)**
+- **3.2 APIs (REST/GQL)**
+- 3.3 Backends and any "linked" DBs
+- 3.4 DBs 
+- 3.5 Frontends (and any "linked" (displayed in FE UI) backends)
 
 
 
@@ -57,7 +55,7 @@ The tables below list the
 
 <br>
 
-### 1 Swagger (GQL)
+### 3.1 Swagger (GQL)
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
@@ -71,7 +69,7 @@ The tables below list the
 
 
 
-### 2 APIs (REST/GQL)
+### 3.2 APIs (REST/GQL)
 
 Most API are incomplete (limited endpoints). See the swagger for which endpoints are implemented.
 
@@ -88,7 +86,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 <br>
 
 
-### 3 Backends
+### 3.3 Backends
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
@@ -100,7 +98,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 <br>
 
-### 4 DBs
+### 3.4 DBs
 
 
 
@@ -111,7 +109,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 <br>
 
-### 5 Frontends
+### 3.5 Frontends
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
@@ -124,7 +122,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 <br>
 
-## TODO
+## 4 TODO
 
 - [#283](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) express Dave 260mins
 - [#101](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) dave nest.js + swag
