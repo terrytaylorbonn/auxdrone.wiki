@@ -5,6 +5,7 @@
 - openapis.org
   - https://learn.openapis.org/specification/paths.html *****
   - https://learn.openapis.org/examples/
+- https://support.smartbear.com/swaggerhub/docs/en/get-started/openapi-3-0-tutorial.html
 - apidog
 - openapi generator
   - https://hub.docker.com/r/openapitools/openapi-generator-online 
