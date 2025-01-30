@@ -2,6 +2,10 @@
 
 # 25.0130 openapi
 
+- API Testing - Mock Api for QA Engineers and SDET [Codemify](https://www.youtube.com/@Codemify) https://www.youtube.com/watch?v=SSzg8KgTZnE
+- Complete API Tutorial (from design to implementation with OpenAPI) [Marco Lenzo](https://www.youtube.com/@MarcoLenzo) https://www.youtube.com/watch?v=YJK03LdXwfQ&t=755s
+
+xxxx
 - openapis.org
   - https://learn.openapis.org/specification/paths.html *****
   - https://learn.openapis.org/examples/
