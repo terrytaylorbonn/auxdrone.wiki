@@ -19,7 +19,7 @@ NOTE:
 # LATEST
 
 
-- 25.0130 #293 https://render.com/docs/deploy-jekyll 
+- 25.0130 #293 https://two93-just-the-docs-template.onrender.com/ 
 
 <br><br> 
 
