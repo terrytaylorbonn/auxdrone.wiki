@@ -88,6 +88,7 @@
     - [*(6.2b AWS certification)*](6.2b-AWS-certification)
   - [*(6.3 Notes)*](6.3-Notes)
     - [*(LIN ONLY)*](LIN-only)
+  - [Reverse engineering (APIs/sites)](Reverse-engineering)
 
 
 
