@@ -25,6 +25,12 @@ These demos are currently quite basic *(see the [Test deployment list](Test-depl
 
 ## CURRENT (diagram)
 
+### [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo (WIP)
+
+Diagram shows the different parts of the main demo (based on the Neupane example). 
+
+### List of all deployments
+
 ![image](https://github.com/user-attachments/assets/bc7f8ef7-ecd4-4e07-abd3-4e04a1977ae0)
 
 
