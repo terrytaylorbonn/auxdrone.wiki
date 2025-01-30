@@ -6,7 +6,6 @@
   - https://learn.openapis.org/specification/paths.html *****
   - https://learn.openapis.org/examples/
 - apidog
-
 - openapi generator
   - https://hub.docker.com/r/openapitools/openapi-generator-online 
   - https://hub.docker.com/r/openapitools/openapi-generator-cli
