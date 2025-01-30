@@ -1,6 +1,6 @@
 25.0130 (0112) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-- 25.0130 #293 https://render.com/docs/deploy-jekyll 
+
 
 
 This page lists the public URLs of the ZiptieAI and tech demo deployments (WIP). 
@@ -13,6 +13,13 @@ This page lists the public URLs of the ZiptieAI and tech demo deployments (WIP).
 NOTE: 
 - Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
 - See the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (#123 etc) for deployment details (these are my detailed internal docs). 
+
+<br><br> 
+
+# LATEST
+
+
+- 25.0130 #293 https://render.com/docs/deploy-jekyll 
 
 <br><br> 
 
