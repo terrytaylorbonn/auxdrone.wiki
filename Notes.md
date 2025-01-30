@@ -7,6 +7,9 @@
   - https://learn.openapis.org/examples/
 - https://support.smartbear.com/swaggerhub/docs/en/get-started/openapi-3-0-tutorial.html
 - apidog
+  - https://apidog.com/blog/run-deepseek-r1-locally-with-ollama/
+  - https://app.apidog.com/project/781228
+  - https://apidog.com/blog/top-postman-alternative-open-source/ ****
 - openapi generator
   - https://hub.docker.com/r/openapitools/openapi-generator-online 
   - https://hub.docker.com/r/openapitools/openapi-generator-cli
