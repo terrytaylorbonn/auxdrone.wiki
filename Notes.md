@@ -58,8 +58,7 @@ xxxx
 - https://courses.davegray.codes/web-dev-roadmap-for-beginners
 
 
-----------
-
+<!--
 (internal notes)
 
 # 25.0130 openapi
@@ -186,3 +185,4 @@ API Testing - Mock Api for QA Engineers and SDET
 - https://courses.davegray.codes/web-dev-roadmap-for-beginners
 
 xxxx
+-->
