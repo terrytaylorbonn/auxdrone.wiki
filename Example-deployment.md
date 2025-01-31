@@ -1,3 +1,12 @@
+25.0131 
+
+This page no longer maintained.
+I reord'g the deployment pages. 
+See [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments)
+
+
+-----------
+
 25.0125 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
