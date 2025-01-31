@@ -29,7 +29,7 @@ These demos are currently quite basic *(see the [Test deployment list](Test-depl
 
 ## 1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo deployment (WIP)
 
-Diagram shows the different components/tech that are part of the main demo (based on the Neupane example #290). See [Main](Main-deployment) for details. 
+Diagram shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). See [Main](Main-deployment) for details. 
 
 
 ![image](https://github.com/user-attachments/assets/0635d95e-9a24-4264-8ccb-05b2998c0ee3)
