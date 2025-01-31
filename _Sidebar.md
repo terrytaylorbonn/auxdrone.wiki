@@ -18,11 +18,14 @@
 **[TLDR concepts](TLDR-summary-(of-API-sandbox))**
   - [Ecosystem](Ecosystem)
   - [Workflows](Workflows)
+  - [AI tools](AI-tools)
+  - [Docs/tutorials](Docs-tutorials)
+
+<!-- 
   - [Example deployment](Example-deployment)
   - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
       - [Test deployment list](Test-deployments)
-  - [AI tools](AI-tools)
-  - [Docs/tutorials](Docs-tutorials)
+-->
 
 [About the author](About-the-author) 
   - [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
