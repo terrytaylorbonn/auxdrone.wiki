@@ -1,14 +1,11 @@
-25.0129 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0131 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <!-- [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs)  -->
 
 <br>
 
 
-Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list) consisting of
-- Frontends (each with links to multiple backend APIs and Swagger docs)
-- Backends (with Swagger / GraphQL) (each with links to multiple DBs)
-- DBs
+Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. The current goal (for mid 2025) is a set of tech demo [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list).
 
 <br>
 
