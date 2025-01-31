@@ -15,7 +15,7 @@
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
 
-**[Concepts](TLDR-summary-(of-API-sandbox))**
+**[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [Ecosystem](Ecosystem)
   - [Workflows](Workflows)
   - [AI tools](AI-tools)
