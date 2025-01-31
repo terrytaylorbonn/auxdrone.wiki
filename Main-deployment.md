@@ -60,7 +60,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 4 DB Mongo 
 
-![image](https://github.com/user-attachments/assets/02fe07f4-fedc-485a-b3dd-5d53371ef92c)
+![image](https://github.com/user-attachments/assets/1712dac6-ccb2-42be-a5bb-a47b5a0e6837)
 
 
 <br>
