@@ -77,4 +77,11 @@ Simple return data from api root.
 
 ![image](https://github.com/user-attachments/assets/b3690239-e8cf-4333-a308-d6377d3a3256)
 
+Entering URL, HTTP VERB, JSON and POST
+
+![image](https://github.com/user-attachments/assets/947ff86f-48b5-43ab-9a49-3a00cdef3a8b)
+
+![image](https://github.com/user-attachments/assets/e055f47c-de28-43d1-904e-fc70b46ea5f2)
+
+
 
