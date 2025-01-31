@@ -10,7 +10,10 @@ The diagram below shows the different components/tech that are part of the main 
 
 <br>
 
-URLs 
+### URLs 
+
+NOTE: URLs below may take up to 1 minute to spin up the first time (free plans). If the URL does not work, try again a minute later.
+
 | # | Type | URL |
 | ---- | ---- | ---- |
 | 1a | Swagger doc | two90-express-vite-neupane.onrender.com/api-docs |
