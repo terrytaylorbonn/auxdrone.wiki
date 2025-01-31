@@ -1,9 +1,3 @@
-# LATEST
-
-
-- 25.0130 #293 https://two93-just-the-docs-template.onrender.com/ 
-
-<br><br> 
 
 
 25.0131 The 3-digit numbers on this page refer to docx's on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
@@ -27,8 +21,9 @@ These demos are currently quite basic *(see the [Test deployment list](Test-depl
 - 1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo deployment (WIP)
 - 2 CURRENT (diagram)
 - 3 CURRENT (tables with public URLs) 
-- 0 ZiptieAI sites
-- 2 Current deployments
+- 4 ZiptieAI sites
+- 5 Current deployments
+- 6 New (incoming) 
 
 <br>
 
@@ -126,23 +121,14 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 | [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
 | [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
 
+<br><br>
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+------------
 
-
-
-
-
-
---------
------------
------------
--------------
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br>
 
 
-# 0 ZiptieAI sites
+# 4 ZiptieAI sites
 - ziptieai.com
   - **25.0112 Prototype Vue/Tailwind site for API sandbox** @ [apisandbox3.ziptieai.com](https://apisandbox3.ziptieai.com/) (forwards to https://two85-hoobank2.onrender.com/). See [#285_(OK)\_react_tailwind_render_JSMASTERY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for setup. I'd like this to eventually look like https://konghq.com. <br> ![image](https://github.com/user-attachments/assets/d1e7850d-0e75-4e60-9a56-78e9716584f1)
   - apisandbox.ziptieai.com (sites.google.com simple test)
@@ -158,7 +144,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 
 
-# 2 Current deployments
+# 5 Current deployments
 
 <br> 
 
@@ -238,4 +224,13 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
 <br>
+
+# 6 New (incoming)
+
+
+- 25.0130 #293 https://two93-just-the-docs-template.onrender.com/ 
+
+<br><br> 
+
+
 <!-- ======================================================================================== -->
