@@ -17,14 +17,40 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 | # | Type | URL |
 | ---- | ---- | ---- |
 | 1a | Swagger doc | [two90-express-vite-neupane.onrender.com/api-docs](https://two90-express-vite-neupane.onrender.com/api-docs/) |
-| 1b | GraphQL doc | (localhost:8080/graphql) |
-| 2a | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
+| 1b | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
+| 2a | GraphQL doc | (localhost:8080/graphql) |
 | 2b | GraphQL API | (localhost:8080/graphql) |
 | 3 | Backend | [two90-express-vite-neupane.onrender.com](https://two90-express-vite-neupane.onrender.com/) |
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 | 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
 
 
+
+<br>
+
+## 1a Swagger doc
+
+<br>
+
+## 1b REST API
+
+<br>
+
+## 2a GraphQL doc
+
+<br>
+
+## 2b GraphQL API
+
+<br>
+
+## 3 Backend 
+
+<br>
+
+## 4 DB Mongo 
+
+<br>
 
 ## 5 Frontend
 
