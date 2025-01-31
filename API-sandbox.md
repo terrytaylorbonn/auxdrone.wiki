@@ -33,13 +33,16 @@ The current goal (for mid 2025) is a set of tech demo [deployments](Deployments)
 
 
 
-The [TLDR summary](TLDR-summary-(of-API-sandbox)) (a minimal summary of the API sandbox)
+The main API Sandbox [concepts](TLDR-summary-(of-API-sandbox))
   - Ecosystem (FE, BE, DE)
   - Workflows
-  - Example deployment
-  - Deployment list (with URLs)
   - AI tools (use whenever possible)
   - Docs/tutorials
+
+<!--
+  - Example deployment
+  - Deployment list (with URLs)
+-->
 
 <br>
 
