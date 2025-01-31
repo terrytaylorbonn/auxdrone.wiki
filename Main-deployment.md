@@ -49,7 +49,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 2b GraphQL API
 
-![image](https://github.com/user-attachments/assets/86d46491-67dc-4f6b-8304-2e6991934c69)
+![image](https://github.com/user-attachments/assets/c7723b30-ef0a-4784-904a-ad4171c4c82a)
 
 
 <br>
