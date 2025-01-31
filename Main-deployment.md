@@ -22,6 +22,6 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 | 2b | GraphQL API | (localhost:8080/graphql) |
 | 3 | Backend | two90-express-vite-neupane.onrender.com |
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
-| 5 | Frontend (none) | --- |
+| 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
 
 
