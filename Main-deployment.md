@@ -7,7 +7,6 @@ The goal is to step-by-step build all components
 - focusing on demo'ing all aspect of the API-docs/APIs and  
 - using AI (Copilot) as much as possible,
 
-![image](https://github.com/user-attachments/assets/b19a65c7-fb22-46a9-9cb3-b66569ec26ca)
-
+![image](https://github.com/user-attachments/assets/ba41d50a-ea1c-47ba-9521-1bbb16c6dfb2)
 
 <br>
