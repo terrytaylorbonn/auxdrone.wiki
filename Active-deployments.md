@@ -38,7 +38,7 @@ Diagram shows the different components/tech that are part of the main demo (base
 
 ## 2 CURRENT (diagram) deployments
 
-![image](https://github.com/user-attachments/assets/7efaa5bd-74de-4ae1-93fa-f51963978037)
+![image](https://github.com/user-attachments/assets/15bb4054-e0e6-447b-b9e5-1e3654541cf7)
 
 <br>
 
