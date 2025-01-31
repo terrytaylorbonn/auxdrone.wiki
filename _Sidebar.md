@@ -10,7 +10,7 @@
   - [*(Notes)*](Notes)
 
 [Deployments](Deployments)
-  - **[Main](Main-deployment)**
+  - **[MAIN](Main-deployment)**
   - [Active](Active-deployments)
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
