@@ -18,7 +18,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 | ---- | ---- | ---- |
 | 1a | Swagger doc | [two90-express-vite-neupane.onrender.com/api-docs](https://two90-express-vite-neupane.onrender.com/api-docs/) |
 | 1b | GraphQL doc | (localhost:8080/graphql) |
-| 2a | REST API | two90-express-vite-neupane.onrender.com/api/create |
+| 2a | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
 | 2b | GraphQL API | (localhost:8080/graphql) |
 | 3 | Backend | two90-express-vite-neupane.onrender.com |
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
