@@ -1,6 +1,6 @@
 25.0131 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-A short summary of the API sandbox (TDLR = too long, didn't read)
+A short summary of the API sandbox concepts (TDLR = too long, didn't read)
 
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
