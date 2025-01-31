@@ -1,3 +1,15 @@
+25.0131 
+
+I reorg'd the deployment pages. 
+See [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments)
+
+This page no longer maintained.
+
+<br>
+
+-----------
+
+<br>
 25.0130 The 3-digit numbers on this page refer to docx's on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- 
