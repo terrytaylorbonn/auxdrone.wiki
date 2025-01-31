@@ -32,8 +32,7 @@ These demos are currently quite basic *(see the [Test deployment list](Test-depl
 Diagram shows the different components/tech that are part of the main demo (based on the Neupane example #290). See [Main](Main-deployment) for details. 
 
 
-![image](https://github.com/user-attachments/assets/941bf091-c72b-457b-9ecf-c7e8476dab34)
-
+![image](https://github.com/user-attachments/assets/0635d95e-9a24-4264-8ccb-05b2998c0ee3)
 <br>
 
 ## 2 CURRENT (diagram) deployments
