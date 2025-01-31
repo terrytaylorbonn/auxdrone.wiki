@@ -42,7 +42,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 2a GraphQL doc
 
-![image](https://github.com/user-attachments/assets/b4e79584-444e-42f6-8f69-a55c58c8987a)
+![image](https://github.com/user-attachments/assets/842b7a39-8e36-4801-9114-15491f97c5b2)
 
 
 <br>
