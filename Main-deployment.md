@@ -36,6 +36,8 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 1b REST API
 
+![image](https://github.com/user-attachments/assets/6b41b6db-a57e-477f-b559-992fd9c46d8a)
+
 <br>
 
 ## 2a GraphQL doc
@@ -57,6 +59,9 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 <br>
 
 ## 4 DB Mongo 
+
+![image](https://github.com/user-attachments/assets/02fe07f4-fedc-485a-b3dd-5d53371ef92c)
+
 
 <br>
 
