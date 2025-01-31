@@ -83,7 +83,7 @@ Entering URL, HTTP VERB, JSON and POST
 
 ![image](https://github.com/user-attachments/assets/947ff86f-48b5-43ab-9a49-3a00cdef3a8b)
 
-![image](https://github.com/user-attachments/assets/e055f47c-de28-43d1-904e-fc70b46ea5f2)
+![image](https://github.com/user-attachments/assets/d05b007b-7e38-4e11-a183-2440c0d8205f)
 
 ### GraphQL mutation (written to Mongo)
 
