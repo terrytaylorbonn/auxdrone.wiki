@@ -36,7 +36,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 1b REST API
 
-![image](https://github.com/user-attachments/assets/6b41b6db-a57e-477f-b559-992fd9c46d8a)
+![image](https://github.com/user-attachments/assets/6a60a8db-cbd2-4d69-ba1c-0e78c788463f)
 
 <br>
 
