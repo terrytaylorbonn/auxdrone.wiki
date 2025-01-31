@@ -1,3 +1,11 @@
+# LATEST
+
+
+- 25.0130 #293 https://two93-just-the-docs-template.onrender.com/ 
+
+<br><br> 
+
+
 25.0131 The 3-digit numbers on this page refer to docx's on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <!-- 
@@ -133,29 +141,6 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br>
 
-25.0130 (0112) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-
-
-
-
-This page lists the public URLs of the ZiptieAI and tech demo deployments (WIP). 
-- 0 ZiptieAI sites
-- 2 Current deployments
-
-
-
-NOTE: 
-- Some links require 1+ mins to spin up on the first request (free hosting plan limitations).
-- See the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (#123 etc) for deployment details (these are my detailed internal docs). 
-
-<br><br> 
-
-# LATEST
-
-
-- 25.0130 #293 https://two93-just-the-docs-template.onrender.com/ 
-
-<br><br> 
 
 # 0 ZiptieAI sites
 - ziptieai.com
