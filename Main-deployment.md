@@ -30,6 +30,8 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 1a Swagger doc
 
+![image](https://github.com/user-attachments/assets/6487e852-e67f-457b-98da-ffdcaa2cc360)
+
 <br>
 
 ## 1b REST API
@@ -38,9 +40,15 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 2a GraphQL doc
 
+![image](https://github.com/user-attachments/assets/b4e79584-444e-42f6-8f69-a55c58c8987a)
+
+
 <br>
 
 ## 2b GraphQL API
+
+![image](https://github.com/user-attachments/assets/86d46491-67dc-4f6b-8304-2e6991934c69)
+
 
 <br>
 
