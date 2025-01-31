@@ -10,7 +10,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 <br>
 
-### URLs 
+## URLs 
 
 NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on Render after a short period of inactivity. So the first time you try to open the URL it may take up to 1 minute to spin up.
 
@@ -23,5 +23,15 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 | 3 | Backend | [two90-express-vite-neupane.onrender.com](https://two90-express-vite-neupane.onrender.com/) |
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 | 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
+
+
+
+## 5 Frontend
+
+![image](https://github.com/user-attachments/assets/db22d3bc-b5d0-4df0-8129-e15424058214)
+
+Simple return data from api root.
+
+![image](https://github.com/user-attachments/assets/b3690239-e8cf-4333-a308-d6377d3a3256)
 
 
