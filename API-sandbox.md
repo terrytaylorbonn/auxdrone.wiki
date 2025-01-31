@@ -18,7 +18,7 @@ The current goal (for mid 2025) is a set of tech demo [deployments](https://gith
 
 <br>
 
-![image](https://github.com/user-attachments/assets/a8184f11-0da1-4c54-bb98-d2397565057d)
+![image](https://github.com/user-attachments/assets/f2f2ebdf-8b10-4929-b022-c55fe0a6c2ff)
 
 
 
