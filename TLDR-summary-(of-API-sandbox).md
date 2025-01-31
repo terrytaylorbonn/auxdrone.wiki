@@ -1,17 +1,19 @@
-25.0125 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0131 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 A short summary of the API sandbox (TDLR = too long, didn't read)
 
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
-- [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment)
-- [DEPLOYMENT LIST (URLs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list)
-  - [Test deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Test-deployments)
 - [AI tools](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tools)
 - [Docs/tutorials](https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials)
 
 
 <!--
+
+- [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment)
+- [DEPLOYMENT LIST (URLs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list)
+  - [Test deployment list](https://github.com/terrytaylorbonn/auxdrone/wiki/Test-deployments)
+
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Example)
 - [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment)
