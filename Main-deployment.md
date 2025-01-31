@@ -87,7 +87,7 @@ Entering URL, HTTP VERB, JSON and POST
 
 ![image](https://github.com/user-attachments/assets/cad93a63-f550-4ea8-8143-1d5ca6e7918a)
 
-![image](https://github.com/user-attachments/assets/e68f6c8c-b8e9-4147-aef9-fbb7dcb901a4)
+![image](https://github.com/user-attachments/assets/d85dcedb-4fbc-4378-96aa-009309ffe849)
 
 
 
