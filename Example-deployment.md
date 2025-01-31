@@ -1,9 +1,10 @@
 25.0131 
 
-This page no longer maintained.
-I reord'g the deployment pages. 
+
+I reorg'd the deployment pages. 
 See [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments)
 
+This page no longer maintained.
 
 -----------
 
