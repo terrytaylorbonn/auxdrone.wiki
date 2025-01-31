@@ -30,7 +30,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 ## 1a Swagger doc
 
-![image](https://github.com/user-attachments/assets/6487e852-e67f-457b-98da-ffdcaa2cc360)
+![image](https://github.com/user-attachments/assets/d120195e-6467-4cd7-9ac3-33053013172a)
 
 <br>
 
