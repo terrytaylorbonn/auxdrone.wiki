@@ -15,7 +15,7 @@
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
 
-**[TLDR concepts](TLDR-summary-(of-API-sandbox))**
+**[Concepts](TLDR-summary-(of-API-sandbox))**
   - [Ecosystem](Ecosystem)
   - [Workflows](Workflows)
   - [AI tools](AI-tools)
