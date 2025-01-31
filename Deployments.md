@@ -1,6 +1,6 @@
 25.0131
 
-Deployments
+One of the main goals of this site are tech demo deployments.
 
 - [Main](Main-deployment). The main example deployment (WIP) that will demo as much as possible. 
 - [Active](Active-deployments). All active deployments.
