@@ -9,12 +9,12 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-## Wiki content
+## Wiki overview
 
 <br>
 
 
-The current goal (for mid 2025) is a set of tech demo [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list).
+The current goal (for mid 2025) is a set of tech demo [deployments](Deployments).
 
 <br>
 
