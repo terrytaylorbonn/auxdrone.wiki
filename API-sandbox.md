@@ -33,7 +33,7 @@ The current goal (for mid 2025) is a set of tech demo [deployments](Deployments)
 
 
 
-The main API Sandbox [concepts](Concepts-(API-sandbox))
+The main API Sandbox [concepts](Concepts-(API-sandbox)) are
   - Ecosystem (FE, BE, DE)
   - Workflows
   - AI tools (use whenever possible)
