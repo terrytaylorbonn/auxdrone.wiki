@@ -1,5 +1,10 @@
 (internal notes)
 
+# 25.0131
+
+
+- https://account.fusionauth.io/account/free-trial/start?source=site
+
 # 25.0130 openapi
 
 - API Testing - Mock Api for QA Engineers and SDET [Codemify](https://www.youtube.com/@Codemify) https://www.youtube.com/watch?v=SSzg8KgTZnE
