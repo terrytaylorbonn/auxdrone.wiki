@@ -12,14 +12,14 @@ The diagram below shows the different components/tech that are part of the main 
 
 ### URLs 
 
-NOTE: URLs below may take up to 1 minute to spin up the first time (free plans). If the URL does not work, try again a minute later.
+NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on Render after a short period of inactivity. So the first time you try to open the URL it may take up to 1 minute to spin up.
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| 1a | Swagger doc | two90-express-vite-neupane.onrender.com/api-docs |
-| 1b | GraphQL doc | --- |
+| 1a | Swagger doc | [two90-express-vite-neupane.onrender.com/api-docs](https://two90-express-vite-neupane.onrender.com/api-docs/) |
+| 1b | GraphQL doc | (localhost:8080/graphql) |
 | 2a | REST API | two90-express-vite-neupane.onrender.com/api/create |
-| 2b | GraphQL API | --- |
+| 2b | GraphQL API | (localhost:8080/graphql) |
 | 3 | Backend | two90-express-vite-neupane.onrender.com |
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 | 5 | Frontend (none) | --- |
