@@ -41,7 +41,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
   - Simple return data from api root.
   - REST endpoints
   - GraphQL mutation (written to Mongo)
-6 Security
+- 6 Security
   - JWT (basic demo working 25.0201)
   - Authentication (TODO)
   - Authorization (TODO)
