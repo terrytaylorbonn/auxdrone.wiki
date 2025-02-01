@@ -31,9 +31,9 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 <br>
 
 # Implemented (very basic) thus far
-- 1a Swagger doc
+- 1a Swagger UI
 - 1b REST API
-- 2a GraphQL doc
+- 2a GraphiQL UI
 - 2b GraphQL API
 - 3 Backend 
 - 4 DB Mongo 
