@@ -41,7 +41,10 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
   - Simple return data from api root.
   - REST endpoints
   - GraphQL mutation (written to Mongo)
-
+6 Security
+  - JWT (basic demo working 25.0201)
+  - Authentication (TODO)
+  - Authorization (TODO)
 
 
 
@@ -108,5 +111,17 @@ Entering URL, HTTP VERB, JSON and POST
 
 ![image](https://github.com/user-attachments/assets/d85dcedb-4fbc-4378-96aa-009309ffe849)
 
+## 6 Security
 
+
+### JWT (basic demo working 25.0201)
+
+
+![image](https://github.com/user-attachments/assets/645438ff-bef6-428b-9c4b-50162fe58f65)  ![image](https://github.com/user-attachments/assets/c5163cf7-14dc-4181-a953-eb978f5296b5)
+
+
+
+### Authentication (TODO)
+
+### Authorization (TODO)
 
