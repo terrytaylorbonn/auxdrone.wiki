@@ -30,7 +30,7 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 
 <br>
 
-# Implemented (very basic)
+# Implemented (very basic) thus far
 - 1a Swagger doc
 - 1b REST API
 - 2a GraphQL doc
