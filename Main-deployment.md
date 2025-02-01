@@ -116,6 +116,7 @@ Entering URL, HTTP VERB, JSON and POST
 
 ### JWT (basic demo working 25.0201)
 
+A basic demo of JWT login. Some rough edges, but works, and all done following Copilot prompts. 
 
 ![image](https://github.com/user-attachments/assets/645438ff-bef6-428b-9c4b-50162fe58f65)  ![image](https://github.com/user-attachments/assets/c5163cf7-14dc-4181-a953-eb978f5296b5)
 
