@@ -16,7 +16,9 @@ The diagram below shows the different components/tech that are part of the main 
 
 # URLs 
 
-NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on Render after a short period of inactivity. So the first time you try to open the URL it may take up to 1 minute to spin up.
+NOTE: 
+- This demo is deployed on a Render.com free plan. The URL goes inactive on Render after a short period of inactivity. So the first time you try to open the URL it may take up to 1 minute to spin up.
+- Some functional updates may not have been deploymed to onrender.com yet.
 
 | # | Type | URL |
 | ---- | ---- | ---- |
