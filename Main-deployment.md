@@ -14,7 +14,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 <br>
 
-## URLs 
+# URLs 
 
 NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on Render after a short period of inactivity. So the first time you try to open the URL it may take up to 1 minute to spin up.
 
@@ -27,6 +27,23 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
 | 3 | Backend | [two90-express-vite-neupane.onrender.com](https://two90-express-vite-neupane.onrender.com/) |
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 | 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
+
+<br>
+
+# Implemented (very basic)
+- 1a Swagger doc
+- 1b REST API
+- 2a GraphQL doc
+- 2b GraphQL API
+- 3 Backend 
+- 4 DB Mongo 
+- 5 Frontend
+  - Simple return data from api root.
+  - REST endpoints
+  - GraphQL mutation (written to Mongo)
+
+
+
 
 
 
