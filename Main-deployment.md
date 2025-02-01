@@ -45,6 +45,8 @@ NOTE: This demo is deployed on a Render.com free plan. The URL goes inactive on 
   - JWT (basic demo working 25.0201)
   - Authentication (TODO)
   - Authorization (TODO)
+- 7 Mocking (TODO)
+- 8 API management (?) (TODO)
 
 
 
