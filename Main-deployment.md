@@ -109,11 +109,11 @@ NOTE:
 
 ![image](https://github.com/user-attachments/assets/db22d3bc-b5d0-4df0-8129-e15424058214)
 
-Simple return data from api root.
+### Simple return data from api root.
 
 ![image](https://github.com/user-attachments/assets/b3690239-e8cf-4333-a308-d6377d3a3256)
 
-### REST endpoints
+### Basic code box 
 
 Entering URL, HTTP VERB, JSON and POST
 
