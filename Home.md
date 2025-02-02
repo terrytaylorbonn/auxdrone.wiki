@@ -1,6 +1,6 @@
 25.0202 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This wiki focuses on APIs (and web stacks, AI) and AI drones.
+This wiki focuses on the following 2 main topics:
 
 <br>
 
@@ -16,7 +16,7 @@ This wiki focuses on APIs (and web stacks, AI) and AI drones.
 
 <br>
 
-- **[AI drone epics](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
+- **[AI drones](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
   - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
