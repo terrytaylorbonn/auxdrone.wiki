@@ -41,9 +41,8 @@ NOTE:
 - 3 Backend 
 - 4 DB Mongo 
 - 5 Frontend
-  - Simple return data from api root 25.0131
-  - REST endpoints 25.0131
-  - GraphQL mutation (written to Mongo) 25.0131
+  - Basic code box REST endpoints (written to MongoDB) 25.0131
+  - Basic code box GraphQL (written to Mongo) 25.0131
 - 6 Security
   - JWT 25.0201
   - Authentication (TODO)
