@@ -22,10 +22,10 @@ NOTE:
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| 1a | Swagger doc | [two90-express-vite-neupane.onrender.com/api-docs](https://two90-express-vite-neupane.onrender.com/api-docs/) |
-| 1b | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
-| 2a | GraphQL doc | (localhost:8080/graphql) |
-| 2b | GraphQL API | (localhost:8080/graphql) |
+| 1a | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
+| 1b | Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/api-docs](https://two90-express-vite-neupane.onrender.com/api-docs/) |
+| 2a | GraphQL API | (localhost:8080/graphql) |
+| 2b | GraphQL doc | (localhost:8080/graphql) |
 | 3 | Backend | [two90-express-vite-neupane.onrender.com](https://two90-express-vite-neupane.onrender.com/) |
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 | 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
