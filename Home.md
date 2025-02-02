@@ -7,7 +7,7 @@ This wiki focuses on the following 2 main topics:
 <br>
 
 - **[API sandbox](API-sandbox)**. I started the API sandbox (after spending a year building [AI drones](AI-drones)) in Sep 2024, focusing on tech demos for APIs, API-docs, and the surrounding ecosystem. Main sections:
-  - [Deployments](Deployments) (especially the [main demo deployment](Main-deployment)
+  - [Deployments](Deployments) (especially the [main demo deployment](Main-deployment))
   - [Concepts](Concepts-(API-sandbox)) and [About the author](About-the-author)
   - 1 APIs/API-docs 
   - 2 Stacks/frameworks 
