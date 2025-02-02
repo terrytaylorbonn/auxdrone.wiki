@@ -107,7 +107,7 @@ NOTE:
 
 ## 5 Frontend
 
-![image](https://github.com/user-attachments/assets/db22d3bc-b5d0-4df0-8129-e15424058214)
+![image](https://github.com/user-attachments/assets/883f158f-37ef-47f4-b378-12522b66f25f)
 
 ### Simple return data from api root.
 
