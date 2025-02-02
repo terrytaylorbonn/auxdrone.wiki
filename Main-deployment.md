@@ -10,7 +10,7 @@ The diagram below shows the different components/tech that are part of the main 
 - focusing on demo'ing all aspects of the API-docs/APIs and  
 - using AI (Copilot) as much as possible.
 
-![image](https://github.com/user-attachments/assets/642bea98-6036-4485-81e3-2b846bcf9291)
+![image](https://github.com/user-attachments/assets/c6cec5e2-1ff5-4a36-8ada-66b989c1635d)
 
 <br>
 
