@@ -9,7 +9,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-## API sandbox wiki overview
+## AI API sandbox wiki overview
 
 <br>
 
