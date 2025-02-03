@@ -42,9 +42,9 @@ The main AI API Sandbox [concepts](Concepts-(API-sandbox)) are
   - Auto maintain API-docs for API updates
   - Integrate with AI tools (user can use ChatGPT, Copilot, etc to get instructions for API use; implement Retrieval-Augmented Generation (RAG) (similar to SEO concepts))
 - APIs/API-docs (building, publishing) 
-- Ecosystem (FE, BE, DE)
-- Workflows
-- Docs/tutorials (on [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- Ecosystem (Frontend, Backend, DB, etc; all the components)
+- Workflows (that I used for demo deployments)
+- Docs/tutorials (my lab notes [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (some of these may be converted to docs/tutorials in the future)
 
 
 <!--
