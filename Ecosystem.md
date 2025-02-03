@@ -4,9 +4,11 @@
 
 <br>
 
+The following diagram 
+
 The goal is to create a set of portfolio deployments using AI wherever possible. Frontends that connect to multiple backends that connect to multiple DBs. With APIs and API-docs.
 
-
+<br>
 
 ![image](https://github.com/user-attachments/assets/e7c60719-af06-493b-85a2-c7beb0863c59)
 
