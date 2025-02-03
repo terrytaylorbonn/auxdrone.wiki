@@ -21,7 +21,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 <br>
 
-FUTURE: In addition to using AI to BUILD deployment, then use AI for the "documentation". Docs not in the traditional sendse, but prompt reponses (detailed instructions to questions). Maybe using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
+FUTURE: In addition to using AI to BUILD deployment, then use AI for the "documentation". Docs not in the traditional sense, but prompt reponses (detailed instructions to questions). Maybe using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
 
 ![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
 
