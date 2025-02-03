@@ -28,7 +28,7 @@ https://www.k2view.com/blog/rag-genai/#Enter-RAG
 
 "[Retrieval-Augmented Generation](https://www.k2view.com/what-is-retrieval-augmented-generation) (RAG) is a generative AI framework that enhances the response capabilities of an LLM by retrieving and injecting into the LLM, fresh, trusted data from your very own knowledge bases and enterprise systems.Essentially, RAG enables LLMs to integrate public, external information with private, internal data to instantly formulate the most accurate answer possible.With RAG, LLMs can gain deep understanding into specific areas without having to be retrained – making it an efficient and cost-effective method to keep LLMs current, relevant, accurate, and helpful in various situations."
 
-![image](https://github.com/user-attachments/assets/885b4264-2768-4700-b267-e4171b6a8398)
+![image](https://github.com/user-attachments/assets/ab8849ff-8ae5-4f35-baab-6010f109cd50)
 
 
 
