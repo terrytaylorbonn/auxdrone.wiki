@@ -43,7 +43,7 @@ NOTE:
 | 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
 | 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
 
-<br>
+<br><br>
 
 # 3 Deployment status (some localhost only) + screenshots
 - 1a REST API 25.0201
