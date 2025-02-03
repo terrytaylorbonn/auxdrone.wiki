@@ -16,7 +16,7 @@
   - [Deleted](Deleted-deployments)
 
 **[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
-  - [AI](AI-tools)
+  - [AI](AI-(for-APIs-API‐docs)
   - [APIs/API-docs](APIs-API‐docs)
   - [Ecosystem](Ecosystem)
   - [Workflows](Workflows)
