@@ -6,7 +6,7 @@ This is just the concepts overview. Topic (will be) covered in detail in
 - [4 API AI assist](https://github.com/terrytaylorbonn/auxdrone/wiki/4-API-AI-assist) (WIP)
 
 
-![image](https://github.com/user-attachments/assets/16aebe22-ccb2-45a1-9721-38e3b787bb19)
+![image](https://github.com/user-attachments/assets/fbd2bd4d-8a6e-4bb4-bc8b-f392acb88f58)
 
 https://www.youtube.com/shorts/FJtFZwbvkI4
 
