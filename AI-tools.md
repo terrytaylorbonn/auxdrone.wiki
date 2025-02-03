@@ -1,4 +1,4 @@
-25.0123 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0203 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 
@@ -18,7 +18,12 @@ This page describes the end goal of this site (a set of portfolio deployments; s
 <br>
 
 
-## 2 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
+## 2 AI agents
+
+<br>
+
+
+## 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
 
 How to get your product docs / API-docs optimized for AI code tools (Copilot, ChatGPT, etc). Something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools.
 
