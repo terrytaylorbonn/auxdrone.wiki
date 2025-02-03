@@ -37,14 +37,14 @@ The goal (for mid 2025) is a set of [demo deployments](https://github.com/terryt
 
 
 The main AI API Sandbox [concepts](Concepts-(API-sandbox)) are
-- AI. Use to 
+- **AI**. Use to 
   - Speedup API/API-doc dev
   - Auto maintain API-docs for API updates
   - Integrate with AI tools (user can use ChatGPT, Copilot, etc to get instructions for API use; implement Retrieval-Augmented Generation (RAG) (similar to SEO concepts))
-- APIs/API-docs (building, publishing) 
-- Ecosystem (Frontend, Backend, DB, etc; all the components)
-- Workflows (that I used for demo deployments)
-- Docs/tutorials (my lab notes on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO); some of these may be converted to docs/tutorials in the future)
+- **APIs/API-docs** (building, publishing) 
+- **Ecosystem** (Frontend, Backend, DB, etc; all the components)
+- **Workflows** (that I used for demo deployments)
+- **Docs/tutorials** (my lab notes on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO); some of these may be converted to docs/tutorials in the future)
 
 
 <!--
