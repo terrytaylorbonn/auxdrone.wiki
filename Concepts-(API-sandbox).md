@@ -2,7 +2,7 @@
 
 A short summary of the AI API sandbox concepts:
 
-- [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tools)
+- [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-(for-APIs-API%E2%80%90docs))
 - [APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs-API%E2%80%90docs)
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
