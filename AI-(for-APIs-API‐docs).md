@@ -5,6 +5,12 @@
 This is just the concepts overview. Topic (will be) covered in detail in 
 - [4 API AI assist](https://github.com/terrytaylorbonn/auxdrone/wiki/4-API-AI-assist) (WIP)
 
+
+![image](https://github.com/user-attachments/assets/16aebe22-ccb2-45a1-9721-38e3b787bb19)
+
+https://www.youtube.com/shorts/FJtFZwbvkI4
+
+
 <!-- 
 This page describes the end goal of this site (a set of portfolio deployments; see the [current list](Portfolio-deployment-list)).
 
