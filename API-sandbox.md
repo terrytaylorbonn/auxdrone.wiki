@@ -5,7 +5,7 @@
 <br>
 
 
-Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. 
+Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. Starting on 25.0203 I am (gradually) changing the concept to "AI API sandbox". 
 
 <br>
 
@@ -13,7 +13,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-See the **[MAIN demo deployment](Main-deployment)**. The goal (for mid 2025) is a set of tech demo [deployments](Deployments).
+The goal (for mid 2025) is a **[MAIN demo deployment](Main-deployment)** and a set of tech demo [deployments](Deployments).
 
 <br>
 
