@@ -44,7 +44,7 @@ The main AI API Sandbox [concepts](Concepts-(API-sandbox)) are
 - APIs/API-docs (building, publishing) 
 - Ecosystem (FE, BE, DE)
 - Workflows
-- Docs/tutorials (on [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- Docs/tutorials (on [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
 <!--
