@@ -17,7 +17,7 @@ The goal (for mid 2025) is a **[MAIN demo deployment](Main-deployment)** and a s
 
 <br>
 
-![image](https://github.com/user-attachments/assets/f2f2ebdf-8b10-4929-b022-c55fe0a6c2ff)
+![image](https://github.com/user-attachments/assets/73aca4d4-be3f-41ed-b7ef-455a73294386)  ![image](https://github.com/user-attachments/assets/f2f2ebdf-8b10-4929-b022-c55fe0a6c2ff)
 
 
 
