@@ -17,7 +17,7 @@
 
 **[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [AI](AI-tools)
-  - [APIs/API-docs](APIs-API‐docs)
+  - [APIs/API-docs](AI-tools)
   - [Ecosystem](Ecosystem)
   - [Workflows](Workflows)
   - [Docs/tutorials](Docs-tutorials)
