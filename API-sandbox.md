@@ -36,12 +36,12 @@ The goal (for mid 2025) is a set of [demo deployments](https://github.com/terryt
 
 
 
-The main API Sandbox [concepts](Concepts-(API-sandbox)) are
+The main AI API Sandbox [concepts](Concepts-(API-sandbox)) are
 - AI. Use to 
   - Speedup API/doc dev
   - Auto maintain update
   - Integrate with API tools (similar to SEO concepts)
-- APIs/API-docs
+- APIs/API-docs (building, publishing) 
 - Ecosystem (FE, BE, DE)
 - Workflows
 - Docs/tutorials
