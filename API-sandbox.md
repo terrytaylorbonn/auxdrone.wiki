@@ -44,7 +44,7 @@ The main AI API Sandbox [concepts](Concepts-(API-sandbox)) are
 - APIs/API-docs (building, publishing) 
 - Ecosystem (Frontend, Backend, DB, etc; all the components)
 - Workflows (that I used for demo deployments)
-- Docs/tutorials (my lab notes [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (some of these may be converted to docs/tutorials in the future)
+- Docs/tutorials (my lab notes on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO); some of these may be converted to docs/tutorials in the future)
 
 
 <!--
