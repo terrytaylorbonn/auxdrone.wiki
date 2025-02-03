@@ -1,6 +1,8 @@
 25.0203 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-Will be covered in detail in 
+<br>
+
+This is just the concepts overview. Topic (will be) covered in detail in 
 - [4 API AI assist](https://github.com/terrytaylorbonn/auxdrone/wiki/4-API-AI-assist) (WIP)
 
 <!-- 
