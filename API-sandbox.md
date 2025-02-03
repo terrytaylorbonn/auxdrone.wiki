@@ -18,6 +18,9 @@ The goal (for mid 2025) is a set of [demo deployments](https://github.com/terryt
 
 ![image](https://github.com/user-attachments/assets/62d1f53b-c6a2-440b-b991-ca62dda4032d)
 
+RAG? Integrating API-docs with LLMs for answers to prompts on how to use the APIs.
+
+![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
 
 
 
