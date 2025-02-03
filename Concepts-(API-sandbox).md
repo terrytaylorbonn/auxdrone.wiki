@@ -1,10 +1,11 @@
 25.0131 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-A short summary of the API sandbox concepts:
+A short summary of the AI API sandbox concepts:
 
+- [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tools)
+- [APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs-API%E2%80%90docs)
 - [Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
 - [Workflows](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
-- [AI tools](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tools)
 - [Docs/tutorials](https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials)
 
 
