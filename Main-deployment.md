@@ -12,6 +12,13 @@ The diagram below shows the different components/tech that are part of the main 
 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
 
+
+<br>
+
+NOTE: A key aspect should also be RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
+
+![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
+
 <br>
 
 # URLs 
