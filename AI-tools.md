@@ -20,6 +20,8 @@ This page describes the end goal of this site (a set of portfolio deployments; s
 
 ## 2 AI agents
 
+How to Build Effective AI Agents in Pure Python - Beginner Course [Dave Ebbelaar](https://www.youtube.com/@daveebbelaar) https://www.youtube.com/watch?v=bZzyPscbtI8
+
 <br>
 
 ## 3 RAG
