@@ -8,14 +8,14 @@
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
 - focusing on demo'ing all aspects of the API-docs/APIs and  
-- using AI (Copilot) as much as possible.
+- using AI (Copilot) as much as possible (to BUILD the deployment).
 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
 
 
 <br>
 
-NOTE: A key aspect should also be RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
+NOTE: In addition to using AI to BUILD deployment, then use AI for the "documentation". Docs not in the traditional sendse, but prompt reponses (detailed instructions to questions). Maybe using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
 
 ![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
 
