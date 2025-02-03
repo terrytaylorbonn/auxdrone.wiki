@@ -6,7 +6,7 @@
 
 ------------
 
-**[API sandbox](API-sandbox)**
+**[AI API sandbox](API-sandbox)**
   - [*(Notes)*](Notes)
 
 [Deployments](Deployments)
