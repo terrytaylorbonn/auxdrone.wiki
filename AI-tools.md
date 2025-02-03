@@ -22,8 +22,12 @@ This page describes the end goal of this site (a set of portfolio deployments; s
 
 <br>
 
+## 3 RAG
 
-## 3 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
+<br>
+
+
+## 4 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
 
 How to get your product docs / API-docs optimized for AI code tools (Copilot, ChatGPT, etc). Something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools.
 
