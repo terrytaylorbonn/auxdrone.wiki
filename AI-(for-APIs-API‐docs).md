@@ -34,7 +34,29 @@ https://www.k2view.com/blog/rag-genai/#Enter-RAG
 
 ![image](https://github.com/user-attachments/assets/ab8849ff-8ae5-4f35-baab-6010f109cd50)
 
+### Google "rag ai"
 
+Retrieval-Augmented Generation (RAG) is an AI technique that combines generative AI models with information retrieval systems. This technique improves the accuracy and relevance of AI-generated text. 
+
+How it works
+
+- Search: RAG uses search algorithms to query external data sources, such as databases, knowledge bases, and web pages. 
+- Pre-process: RAG pre-processes the retrieved information. 
+- Integrate: RAG incorporates the pre-processed information into a pre-trained large language model (LLM). 
+- Generate: The LLM uses the retrieved information to generate a response. 
+
+Benefits
+
+- RAG can produce more accurate and relevant responses. 
+- RAG can be used to extend the capabilities of LLMs to specific domains. 
+- RAG can be used to improve the output of LLMs without retraining the model. 
+
+Limitations 
+
+- The accuracy of RAG's responses depends on the quality of the data it pulls from.
+- RAG can be computationally expensive.
+- Adding a retrieval step to an LLM can increase latency.
+- RAG can be used in many applications, including customer service, sales, marketing, and commerce. 
 
 <br>
 
