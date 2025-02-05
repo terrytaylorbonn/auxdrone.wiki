@@ -15,7 +15,7 @@ Doc [#299_(OK)\_rag_ai_pydantic_COLE_.docx](https://drive.google.com/drive/folde
 
 ## Why RAG?
 
-(many of the following ideas below are my own, so not sure how much sense they make)
+(many of the following ideas below are my own non-expert concepts; not sure if they are correct)
 
 I want to get local docs that I create "injected" into ChatGPT. The user can use GPT instead of reading my docs. I could wait for GPT crawlers to get the info, but I thought there might be a better way.
 
