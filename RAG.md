@@ -31,7 +31,7 @@ After a few days of searching the internet, I think found what I am looking for:
 
 The normal method.
 
-![image](https://github.com/user-attachments/assets/80718a68-c3b4-4e2d-b1fd-678259d90ead)
+![image](https://github.com/user-attachments/assets/1f360612-3f6b-4295-805a-d30a4ed2ed0f)
 
 <br>
 
