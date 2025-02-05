@@ -25,9 +25,13 @@ After a few days of searching the internet, I think found what I am looking for:
 
 ## My diagrams (first draft)
 
+This is the normal method.
 
 ![image](https://github.com/user-attachments/assets/80718a68-c3b4-4e2d-b1fd-678259d90ead)
 
+Here RAG adds local context to the response.
+
+![image](https://github.com/user-attachments/assets/7ab13bac-6605-48f8-ba6a-3cd871d0ce34)
 
 
 
