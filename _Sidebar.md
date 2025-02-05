@@ -11,7 +11,7 @@
 
 [Deployments](Deployments)
   - **[MAIN](Main-deployment)**
-    - [RAG](RAG)
+    - [RAG](RAG) 25.0205
   - [Active](Active-deployments)
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
