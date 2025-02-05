@@ -21,7 +21,12 @@ After a few days of searching the internet, I think found what I am looking for:
 - R = Retrieve my content (that I put into a custom Supabase DB using my own crawler; demo'd in [#299](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 
 
- 
+<br><br>
+
+## My diagrams (first draft)
+
+
+![image](https://github.com/user-attachments/assets/80718a68-c3b4-4e2d-b1fd-678259d90ead)
 
 
 
