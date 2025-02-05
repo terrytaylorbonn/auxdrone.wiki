@@ -37,7 +37,7 @@ The normal method.
 
 With RAG added local context to the response.
 
-![image](https://github.com/user-attachments/assets/dfe0d2db-a5b1-4fb2-ae9a-f2a5858a8767)
+![image](https://github.com/user-attachments/assets/675374d8-13be-4440-a87f-d2667a95728d)
 
 
 
