@@ -1,4 +1,6 @@
-25.0202 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0205 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+This page (created 25.0205) describes my plan to add RAG (retrieval augmented generation) to the ([MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) deployment. 
 
 <br><br>
 
