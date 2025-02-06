@@ -4,25 +4,17 @@
 
 <br>
 
-This is just the concepts overview. Topic (will be) covered in detail in 
-- [4 API AI assist](https://github.com/terrytaylorbonn/auxdrone/wiki/4-API-AI-assist) (WIP)
 
+
+<br>
+
+## 1 LLMs 
 
 ![image](https://github.com/user-attachments/assets/fbd2bd4d-8a6e-4bb4-bc8b-f392acb88f58)
 
 https://www.youtube.com/shorts/FJtFZwbvkI4
 
 
-<!-- 
-This page describes the end goal of this site (a set of portfolio deployments; see the [current list](Portfolio-deployment-list)).
-
-- 2 My (ever evolving) goals with the API sandbox 
-- 4 Implementation (9 steps)
-- 5 Deployment examples (currently very basic)  -->
-
-<br>
-
-## 1 AI tools (Copilot, GPT, etc)
 
 
 <br>
