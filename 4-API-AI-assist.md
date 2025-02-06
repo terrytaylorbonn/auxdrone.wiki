@@ -29,7 +29,7 @@ Content
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
   - [4.3 Gemini/Google](4.3-Google-AI)
-  - [4.4 Other](4.4-Other-AI) (Claude, HuggingFace, TheNeo, etc)
+  - [4.4 Claude / HuggingFace](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Other-AI)
 
 
 <!--
