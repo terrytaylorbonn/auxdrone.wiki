@@ -1,10 +1,15 @@
 25.0206
 
+If you cant beat 'em, join 'em. Rather than building your own from scratch, use something like Provonix (HUNGARY / DRUPAL).
+
+At least as a quick starter or for inspiration.
+
+----------
+
+
 https://devportals.pronovix.com/api-catalog
 
-Pronovix (HUNGARY) builds custom-fit developer platforms in Drupal, a proven enterprise-ready technology with a large consultant and developer community.
-
-If you cant beat 'em, join 'em. Rather than building your own from scratch, use something like Provonix (at least as a quick starter).
+Pronovix builds custom-fit developer platforms in Drupal, a proven enterprise-ready technology with a large consultant and developer community.
 
 
 
