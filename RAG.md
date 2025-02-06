@@ -12,7 +12,7 @@ Doc [#299_(OK)\_rag_ai_pydantic_COLE_.docx](https://drive.google.com/drive/folde
 
 ### With RAG (localhost) 
 
-![image](https://github.com/user-attachments/assets/bc34a3b7-8b0d-4e7e-a09a-dc3a88366333)
+![image](https://github.com/user-attachments/assets/8f347262-1531-417f-8649-d620bafcf57a)
 
 ![image](https://github.com/user-attachments/assets/13f4b007-0b7c-4af6-b2ca-5e8123510aff)
 
