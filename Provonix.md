@@ -4,6 +4,14 @@ If you cant beat 'em, join 'em. Rather than building your own from scratch, use 
 
 At least as a quick starter or for inspiration.
 
+But... there is a big negative ...
+https://www.drupal.org/forum/support/converting-to-drupal/2023-12-14/sadly-it-is-goodbye-drupal-for-me.
+
+In any case, I include Drupal for the great example sites they have. As inspiration.
+
+
+
+
 ----------
 
 
