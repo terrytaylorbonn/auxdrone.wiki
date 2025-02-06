@@ -10,6 +10,16 @@ This page (created 25.0205) describes my plan to add RAG (retrieval augmented ge
 
 Doc [#299_(OK)\_rag_ai_pydantic_COLE_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes how I did the RAG (retrieval augmented generation) demo from Cole Medin "The Future of RAG is Agentic - Learn this Strategy NOW" [Cole Medin](https://www.youtube.com/@ColeMedin) @ https://www.youtube.com/watch?v=_R-ff4ZMLC8.
 
+### With RAG (localhost) 
+
+![image](https://github.com/user-attachments/assets/bc34a3b7-8b0d-4e7e-a09a-dc3a88366333)
+
+![image](https://github.com/user-attachments/assets/13f4b007-0b7c-4af6-b2ca-5e8123510aff)
+
+### Without RAG 
+
+![image](https://github.com/user-attachments/assets/7ad33cb8-62f0-4f53-b292-a2daae17fc90)
+
 
 <br><br>
 
