@@ -1,5 +1,7 @@
 25.0203 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+# CONCEPTS
+
 <br>
 
 This is just the concepts overview. Topic (will be) covered in detail in 
