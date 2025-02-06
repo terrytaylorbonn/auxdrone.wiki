@@ -1,4 +1,4 @@
-25.0123 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.020506 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 WIP
 
@@ -24,8 +24,8 @@ Goal of this part is to show how to use AI tools to speed up the other parts
 
 Content  
   - [4.0 Concepts](4.0-AI-concepts)
-  - [AIEO (AI engine optimization) (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-API-AI-optimization)
   - [AI agents (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-agents)
+    - [AIEO (AI engine optimization) (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-API-AI-optimization)
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
   - [4.3 Gemini/Google](4.3-Google-AI)
