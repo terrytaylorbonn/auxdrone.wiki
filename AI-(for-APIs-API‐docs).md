@@ -57,15 +57,6 @@ Limitations
 - Adding a retrieval step to an LLM can increase latency.
 - RAG can be used in many applications, including customer service, sales, marketing, and commerce. 
 
-<br>
-
-
-## 4 AI engine optimization [(AIEO)](4.0-API-AI-optimization)
-
-How to get your product docs / API-docs optimized for AI code tools (Copilot, ChatGPT, etc). Something like apisjson.org to allow crawlers to find/integrate good structured content about the API into training data for major AI tools.
-
-
-<br>
 
 
 
