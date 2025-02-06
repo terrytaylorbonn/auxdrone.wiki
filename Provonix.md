@@ -2,12 +2,9 @@
 
 If you cant beat 'em, join 'em. Rather than building your own from scratch, use something like Provonix (HUNGARY / DRUPAL).
 
-At least as a quick starter or for inspiration.
+Well, probably not a good idea. Unless you are OK with lockin.  https://www.drupal.org/forum/support/converting-to-drupal/2023-12-14/sadly-it-is-goodbye-drupal-for-me. Sounds like a Drupal-based system means lock-in (to Provonix).
 
-But... there is a big negative ...
-https://www.drupal.org/forum/support/converting-to-drupal/2023-12-14/sadly-it-is-goodbye-drupal-for-me.
-
-In any case, I include Drupal for the great example sites they have. As inspiration.
+In any case, I include Drupal for the great example sites they have. As inspiration. 
 
 <br>
 
