@@ -86,7 +86,7 @@
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
   - [4.3 Gemini/Google](4.3-Google-AI)
-  - [4.4 Other](4.4-Other-AI)
+  - [4.4 Claude / HuggingFace](4.4-Other-AI)
   - [*(4.5 Notes)*](4.5-Notes-AI)
 
 
