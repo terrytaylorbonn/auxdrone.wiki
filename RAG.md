@@ -20,6 +20,8 @@ Doc [#299_(OK)\_rag_ai_pydantic_COLE_.docx](https://drive.google.com/drive/folde
 
 ![image](https://github.com/user-attachments/assets/7ad33cb8-62f0-4f53-b292-a2daae17fc90)
 
+![image](https://github.com/user-attachments/assets/de963214-14a3-43ad-819f-01889a76bc4e)
+
 
 <br><br>
 
