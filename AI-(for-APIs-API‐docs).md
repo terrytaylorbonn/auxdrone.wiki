@@ -1,8 +1,7 @@
-25.0203 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0206 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-# CONCEPTS
+This page is concepts only
 
-<br>
 
 
 
