@@ -5,14 +5,13 @@
 My approach to creating docs and tutorials.
 - No AI (requires real intelligence).
 - First create lab notes (docx's in [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) during hands-on exploration of topics.
-- Convert the lab notes into user docs (docx's).
-- Publish docx user docs as webcontent.
+- After organization and content have stabilized (requires time): 
+  - Convert the lab notes into user docs (docx's).
+  - Publish docx user docs as webcontent.
+  - Train the LLM on the docx, swagger, UI, etc content (see [5 AI LLM (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LLM)).
 
 <br> 
 
-Note: Later train the LLM on the docx, swagger, UI, etc content (see [5 AI LLM (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LLM)).
-
-<br> 
 
 My tutorial style: 
 - Start with Youtube video, templates (from Vercel, etc), or simple GPT/Copilot
