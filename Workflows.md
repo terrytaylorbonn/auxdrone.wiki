@@ -2,7 +2,7 @@
 
 <br>
 
-# AI MERN
+# AI-assisted MERN
 
 <br>
 
