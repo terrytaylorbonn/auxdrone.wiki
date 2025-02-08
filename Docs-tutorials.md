@@ -3,9 +3,9 @@
 
 
 No AI (requires real intelligence).
-First exploration lab notes.
-Redo the lab notes into user docs (docx's).
-Publish docx content in web.
+- First exploration lab notes.
+- Redo the lab notes into user docs (docx's).
+- Publish docx content in web.
 
 
 
