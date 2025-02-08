@@ -62,12 +62,11 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
 
 AI API Sandbox [concepts](Concepts-(API-sandbox)) focuses on building the API/API-doc deployment stack and documentation.
 
-[About the author](About-the-author).
+[About the author](About-the-author) is a short resume.
 
 <br>
 
-The details, tech notes, etc. 
-
+The remaining 6 sections are basically my lab notes.
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
