@@ -18,11 +18,12 @@ The goal (for mid 2025) is a set of [demo deployments](https://github.com/terryt
 
 ![image](https://github.com/user-attachments/assets/62d1f53b-c6a2-440b-b991-ca62dda4032d)
 
+<!-- 
 RAG? Integrating API-docs with LLMs for answers to prompts on how to use the APIs.
 
 ![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
 
-
+-->
 
 
 <!-- 
@@ -39,7 +40,10 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
 
 
 
-The main AI API Sandbox [concepts](Concepts-(API-sandbox)) are
+AI API Sandbox [concepts](Concepts-(API-sandbox))
+
+<!--
+ are
 - **AI** (see #297_()_ai_agent_python_EBBELAAR on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Use to 
   - Speedup API/API-doc dev
   - Auto maintain API-docs for API updates
@@ -50,7 +54,6 @@ The main AI API Sandbox [concepts](Concepts-(API-sandbox)) are
 - **Docs/tutorials** (my lab notes on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO); some of these may be converted to docs/tutorials in the future)
 
 
-<!--
   - Example deployment
   - Deployment list (with URLs)
 -->
