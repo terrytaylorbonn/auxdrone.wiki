@@ -4,12 +4,17 @@ REORG'D 25.0208
 
 Summary of the AI API sandbox concepts:
 
-- [1 Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
-- [2 AI MERN (was "Workflows")](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
-- [3 AI API/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-(for-APIs-API%E2%80%90docs))
-  - [Provonix API catalog](https://github.com/terrytaylorbonn/auxdrone/wiki/Provonix)
-- [4 Docs/tutorials (for LLM)](https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials)
-- [5 AI LLM (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LLM)
+- [1 Ecosystem](Ecosystem). Designing the system. No AI (requires real intelligence).
+- [2 AI MERN (was "Workflows")](Workflows). Workflows to get there (using AI wherever possible).
+- [3 AI API/API-docs](AI-(for-APIs-API%E2%80%90docs)). Creating API and API-docs (Swagger, websites, etc) using AI wherever possible.
+  - [Provonix API catalog](Provonix). Good example site design (but not implementation; uses Drupal).
+- [4 Docs/tutorials (for LLM)](Docs-tutorials). No AI (requires real intelligence).
+  - First exploration lab notes.
+  - Redo the lab notes into user docs (docx's). 
+  - Publish docx content in web.
+- [5 AI LLM (TODO)](AI-LLM) (WIP). Goal is AI docs with with Agent/RAG (localized). User submits prompts (in local UI) instead of reading docs. 2 options (?):
+  - Public LLM (costs per submission)
+  - Private LLM 
 
 
 <!--
