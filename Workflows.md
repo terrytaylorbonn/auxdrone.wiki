@@ -1,13 +1,6 @@
-25.0124 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0208 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-
-25.0126 add this somewhere
-- start with Dave etc demo, or from vercel
-- git backups
-- docs all stuff, docxs and wiki
-- mix and match
-- top down
-- avoid coding, use AI wherever possible
+# AI MERN
 
 
 
@@ -28,7 +21,20 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 ![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
 
 
-<br>
+<br><br><br>
+
+---------
+
+<br><br><br>
+
+25.0126 add this somewhere
+- start with Dave etc demo, or from vercel
+- git backups
+- docs all stuff, docxs and wiki
+- mix and match
+- top down
+- avoid coding, use AI wherever possible
+
 
 
 
