@@ -1,6 +1,7 @@
 25.0208 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
+
 No AI (requires real intelligence).
 First exploration lab notes.
 Redo the lab notes into user docs (docx's).
@@ -16,7 +17,7 @@ Publish docx content in web.
 - top down
 - avoid coding, use AI wherever possible
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>
 
 -----
 
