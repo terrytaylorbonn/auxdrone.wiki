@@ -2,6 +2,8 @@
 
 AI LLM concepts.
 
+<br>
+
 GOAL1:
 - Agent/RAG for ChatGPT 
 - retrieves local doc/website for augmentation
@@ -15,6 +17,14 @@ GOAL2:
 
 
 <br>
+<br>
+<br>
+<br>
+
+-----------------------
+
+<br>
+
 
 ## 1 LLMs 
 
