@@ -15,7 +15,7 @@ These will no be part of the MERN (?):
 - front and doc websites (that are not in MERN)
 - LLM and UI
 
-
+<br>
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
 - 1 Backend
