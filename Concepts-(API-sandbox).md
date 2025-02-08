@@ -1,5 +1,7 @@
 25.0208 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+REORG'D 25.0208
+
 Summary of the AI API sandbox concepts:
 
 - [1 Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
