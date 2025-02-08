@@ -18,10 +18,10 @@ My tutorial style:
 - GIT code backups
 - The goal of lab notes is enabling to reproduce later
 - Eventually mix the content of docx's (future)
-- Top down approach to doing/doc'ing demos (see below). 
+- Top down approach to creating demo content (see "CREATING (REPLICATING) / DOCUMENTING DEMOS" below). 
   - First deploy a minimal viable app.
-  - Then fill out the app (deploy often to verify).
-- Use AI wherever possible.
+  - Then fill out the app in stages (deploy often to verify).
+  - Use AI wherever possible.
 
 <br><br><br><br><br><br>
 
@@ -29,7 +29,7 @@ My tutorial style:
 
 
 
-# NEED TO REORG
+# CREATING (REPLICATING) / DOCUMENTING DEMOS
 
 <!--
 <br>
