@@ -18,7 +18,7 @@
 
 
 
-**[Concepts (REORG'D 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
+**[Concepts (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [1 Ecosystem](Ecosystem)
   - [2 AI MERN (was "Workflows")](Workflows)
   - [3 AI API/API-docs](AI-(for-APIs-API‐docs))
