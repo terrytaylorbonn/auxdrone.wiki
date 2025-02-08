@@ -20,11 +20,11 @@
 
 **[Concepts (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [1 Ecosystem](Ecosystem)
-  - [2 AI MERN (was "Workflows")](Workflows)
-  - [3 AI API/API-docs](AI-(for-APIs-API‐docs))
+  - [2 AI-assisted MERN](Workflows)
+  - [3 AI-assisted API/API-docs](AI-(for-APIs-API‐docs))
     - [Provonix API catalog](Provonix)
   - [4 Docs/tutorials (for LLM)](Docs-tutorials)
-  - [5 AI LLM](AI-LLM) 
+  - [5 LLM](AI-LLM) 
 
 <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
 **[Concepts (OLD)](Concepts-(API-sandbox)-OLD)**
