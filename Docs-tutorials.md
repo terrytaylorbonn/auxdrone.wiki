@@ -1,21 +1,20 @@
 25.0208 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+My approach to creating docs and tutorials.
+- No AI (requires real intelligence).
+- First create lab notes (docx's in [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) during hands-on exploration of topics.
+- Convert the lab notes into user docs (docx's).
+- Publish docx user docs as webcontent.
 
+Note: Later train the LLM on the docx, swagger, UI, etc content (see [5 AI LLM (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LLM)).
 
-No AI (requires real intelligence).
-- First exploration lab notes.
-- Redo the lab notes into user docs (docx's).
-- Publish docx content in web.
-
-
-
-25.0126 add this somewhere
-- start with Dave etc demo, or from vercel
-- git backups
-- docs all stuff, docxs and wiki
-- mix and match
-- top down
-- avoid coding, use AI wherever possible
+My tutorial style: 
+- Start with Youtube video, templates (from Vercel, etc), or simple GPT/Copilot
+- GIT code backups
+- The goal of lab notes is enabling to reproduce later
+- Eventually mix the content of docx's (future)
+- Top down approach to doing/doc'ing demos (see below)
+- Avoid coding, use AI wherever possible.
 
 <br><br><br><br><br><br>
 
