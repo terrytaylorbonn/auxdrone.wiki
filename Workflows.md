@@ -1,7 +1,19 @@
 25.0208 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+<br>
+
 # AI MERN
 
+<br>
+
+Goal of this page is to describe how to create the MERN "stack" that will host the 
+- API
+- API-docs (Swagger, etc)
+
+These will no be part of the MERN (?):
+- Gdrive/docx's
+- front and doc websites (that are not in MERN)
+- LLM and UI
 
 
 
