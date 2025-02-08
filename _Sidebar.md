@@ -18,18 +18,7 @@
 
 
 
-
 **[Concepts (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
-  - [AI](AI-(for-APIs-API‐docs))
-  - [APIs/API-docs](APIs-API‐docs)
-    - [Provonix API catalog](Provonix)
-  - [Ecosystem](Ecosystem)
-  - [Workflows](Workflows)
-  - [Docs/tutorials](Docs-tutorials)
-
-
-
-**[Concepts (OLD)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [1 Ecosystem](Ecosystem)
   - [2 Docs/tutorials](Docs-tutorials)
   - [3 MERN (build; was "Workflows")](Workflows)
@@ -37,6 +26,19 @@
   - [AI](AI-(for-APIs-API‐docs))
   - [APIs/API-docs](APIs-API‐docs)
     - [Provonix API catalog](Provonix)
+
+
+<!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ -->
+
+
+**[Concepts (OLD)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
+  - [AI](AI-(for-APIs-API‐docs))
+  - [APIs/API-docs](APIs-API‐docs)
+    - [Provonix API catalog](Provonix)
+  - [Ecosystem](Ecosystem)
+  - [Workflows](Workflows)
+  - [Docs/tutorials](Docs-tutorials)
+
 
 
 
