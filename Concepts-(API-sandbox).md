@@ -1,6 +1,16 @@
-25.0203 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0208 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-A short summary of the AI API sandbox concepts:
+Summary of the AI API sandbox concepts:
+
+- [1 Ecosystem](https://github.com/terrytaylorbonn/auxdrone/wiki/Ecosystem)
+- [2 AI MERN (was "Workflows")](https://github.com/terrytaylorbonn/auxdrone/wiki/Workflows)
+- [3 AI API/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-(for-APIs-API%E2%80%90docs))
+  - [Provonix API catalog](https://github.com/terrytaylorbonn/auxdrone/wiki/Provonix)
+- [4 Docs/tutorials (for LLM)](https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials)
+- [5 AI LLM (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LLM)
+
+
+<!--
 
 - [AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-(for-APIs-API%E2%80%90docs))
 - [APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs-API%E2%80%90docs)
@@ -9,7 +19,7 @@ A short summary of the AI API sandbox concepts:
 - [Docs/tutorials](https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials)
 
 
-<!--
+
 
 - [Example deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/Example-deployment)
 - [DEPLOYMENT LIST (URLs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployment-list)
