@@ -23,8 +23,8 @@
   - [2 AI MERN (was "Workflows")](Workflows)
   - [3 AI API/API-docs](AI-(for-APIs-API‐docs))
     - [Provonix API catalog](Provonix)
-  - [4 AI LLM](AI-LLM)
-  - [5 Docs/tutorials (to LLM)](Docs-tutorials)
+  - [4 Docs/tutorials (for LLM)](Docs-tutorials)
+  - [5 AI LLM](AI-LLM)
 
 <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ -->
 **[Concepts (OLD)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
