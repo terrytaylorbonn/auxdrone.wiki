@@ -9,6 +9,8 @@ GOAL1:
 - retrieves local doc/website for augmentation
 - (must pay for tokens)
 
+<br>
+
 GOAL2: 
 - UI interface to 
 - local LLM 
