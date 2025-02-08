@@ -21,7 +21,7 @@ No AI (requires real intelligence).
 
 -----
 
-<br><br>
+
 
 # NEED TO REORG
 
@@ -45,7 +45,7 @@ How I did the 8 hour video
 
 ## My approach
 
--->
+------------------------------------------     -->
 
   - Docx files in the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (these are for now basically my lab notes)
   - [Git repos](https://github.com/terrytaylorbonn?tab=repositories)
