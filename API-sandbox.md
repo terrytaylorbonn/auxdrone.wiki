@@ -36,11 +36,8 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
   - [Selected deployment examples](Selected-deploy-examples) -->
 
 <br>
+<br>
 
-
-
-
-AI API Sandbox [concepts](Concepts-(API-sandbox))
 
 <!--
  are
@@ -58,7 +55,16 @@ AI API Sandbox [concepts](Concepts-(API-sandbox))
   - Deployment list (with URLs)
 -->
 
+
+
+
+
+
+AI API Sandbox [concepts](Concepts-(API-sandbox))
+
+
 <br>
+
 
 
 [About the author](About-the-author)
