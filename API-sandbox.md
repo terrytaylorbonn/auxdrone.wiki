@@ -9,6 +9,12 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
+![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
+
+
+
+<br>
+
 ## AI API sandbox wiki overview
 
 <br>
@@ -88,11 +94,7 @@ The final 6 sections are basically my lab notes.
 
    ![image](https://github.com/user-attachments/assets/fd9ea6f7-4d72-4d1e-94df-6db591859b95)
 
-<br><br>
-
-![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
-
-
+<br>
 
 
 
