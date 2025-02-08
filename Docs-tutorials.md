@@ -8,7 +8,7 @@ My approach to creating docs and tutorials.
 - After organization and content have stabilized (requires time): 
   - Convert the lab notes into user docs (docx's).
   - Publish docx user docs as webcontent.
-  - Train the LLM on the docx, swagger, UI, etc content (see [5 AI LLM (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LLM)).
+  - **Train the LLM on the docx, swagger, UI, etc content** (see [5 AI LLM (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LLM)).
 
 <br> 
 
