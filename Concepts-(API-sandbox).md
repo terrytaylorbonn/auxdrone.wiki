@@ -5,7 +5,7 @@ This is the new REORG'D VERSION 25.0208.
 Summary of the AI API sandbox concepts:
 
 - [1 Ecosystem](Ecosystem). Designing the system. No AI (requires real intelligence).
-- [2 AI MERN (was "Workflows")](Workflows). Workflows to get there (using AI wherever possible).
+- [2 AI MERN (was "Workflows")](Workflows). Workflows to build the MERN "backbone" (using AI wherever possible).
 - [3 AI API/API-docs](AI-(for-APIs-API%E2%80%90docs)). Creating API and API-docs (Swagger, websites, etc) using AI wherever possible.
   - [Provonix API catalog](Provonix). Good example site design (but not implementation; uses Drupal).
 - [4 Docs/tutorials (for LLM)](Docs-tutorials). No AI (requires real intelligence).
