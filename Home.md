@@ -11,7 +11,7 @@ This wiki focuses on the following 2 main topics:
   - [Concepts](Concepts-(API-sandbox)) and [About the author](About-the-author)
   - 1 APIs/API-docs 
   - 2 Stacks/frameworks 
-  - 3 Deployment (of the APIs/API-docs, stacks/frameworks; see the [deployment list](Deployment-list) and [test deployment list](Test-deployments))  
+  - 3 Deployment (of the APIs/API-docs, stacks/frameworks)  
   - 4 API AI assist
   - 5 API management 
 
