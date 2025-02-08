@@ -2,6 +2,16 @@
 
 AI LLM concepts.
 
+GOAL1:
+- Agent/RAG for ChatGPT 
+- retrieves local doc/website for augmentation
+- (must pay for tokens)
+
+GOAL2: 
+- UI interface to 
+- local LLM 
+- trained on API sandbox doc/website content
+- (free, no tokens)
 
 
 <br>
