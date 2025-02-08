@@ -60,14 +60,9 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
 
 
 
-AI API Sandbox [concepts](Concepts-(API-sandbox))
+AI API Sandbox [concepts](Concepts-(API-sandbox)) focuses on building the API/API-doc deployment stack and documentation.
 
-
-<br>
-
-
-
-[About the author](About-the-author)
+[About the author](About-the-author).
 
 <br>
 
