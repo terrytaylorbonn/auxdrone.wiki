@@ -8,6 +8,9 @@ Describe creating
 - API docs
 - using AI where possible (ask Copilot how to do things)
 
+These are deployed on the 
+- MERN
+- possilbly API docs on separate websites (?)
 
 <!--
 draw.io
