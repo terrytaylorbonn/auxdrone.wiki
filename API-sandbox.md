@@ -66,7 +66,7 @@ AI API Sandbox [concepts](Concepts-(API-sandbox)) focuses on building the API/AP
 
 <br>
 
-The remaining 6 sections are basically my lab notes.
+The final 6 sections are basically my lab notes.
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
