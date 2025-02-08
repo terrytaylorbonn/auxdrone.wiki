@@ -16,7 +16,10 @@
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
 
-**[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
+
+
+
+**[Concepts (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [AI](AI-(for-APIs-API‐docs))
   - [APIs/API-docs](APIs-API‐docs)
     - [Provonix API catalog](Provonix)
@@ -24,7 +27,18 @@
   - [Workflows](Workflows)
   - [Docs/tutorials](Docs-tutorials)
 
-<!-- 
+**[Concepts (OLD)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
+  - [AI](AI-(for-APIs-API‐docs))
+  - [APIs/API-docs](APIs-API‐docs)
+    - [Provonix API catalog](Provonix)
+  - [Ecosystem](Ecosystem)
+  - [Workflows](Workflows)
+  - [Docs/tutorials](Docs-tutorials)
+
+
+
+
+<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$4
   - [Example deployment](Example-deployment)
   - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
       - [Test deployment list](Test-deployments)
