@@ -15,6 +15,11 @@ These will no be part of the MERN (?):
 - front and doc websites (that are not in MERN)
 - LLM and UI
 
+<br>
+
+![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
+
+
 <br><br>
 
 My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
@@ -28,10 +33,6 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 - 8 API docs (for complete REST API descriptions (what swagger does not cover) or for GraphQL)
 - 9 AIEO (AI engine optimization)
  
-<br>
-
-![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
-
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
