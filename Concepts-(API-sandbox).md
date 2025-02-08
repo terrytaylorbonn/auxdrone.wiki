@@ -1,6 +1,6 @@
 25.0208 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-REORG'D 25.0208
+This is the new REORG'D VERSION 25.0208.
 
 Summary of the AI API sandbox concepts:
 
