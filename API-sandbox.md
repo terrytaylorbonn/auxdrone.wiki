@@ -1,4 +1,4 @@
-25.0208 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0209 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <!-- [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs)  -->
 
@@ -19,10 +19,13 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-The goal (for mid 2025) is a set of [demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments) (the following shows the **[MAIN demo deployment](Main-deployment)**).
+The goal (for mid 2025) is the **[MAIN demo deployment](Main-deployment)**).
 
 
 ![image](https://github.com/user-attachments/assets/62d1f53b-c6a2-440b-b991-ca62dda4032d)
+
+a set of [demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments) (the following shows
+
 
 <!-- 
 RAG? Integrating API-docs with LLMs for answers to prompts on how to use the APIs.
