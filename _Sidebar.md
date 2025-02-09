@@ -46,7 +46,7 @@
 -->
 
 [About the author](About-the-author) 
-  - [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
+  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
   - [AI drones](AI-drones)
 
 <!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
