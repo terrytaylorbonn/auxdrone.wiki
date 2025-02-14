@@ -2,17 +2,20 @@
 
 There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))).
 
-- [Phase #1 dev (ecosystem)](1-Dev-concepts). Use AI (Copilot) wherever possible. 
+*Note: "scraped" = input AI RAG scraped from planning docs, docx's (my lab notes).*
+
+- [Phase #1 dev (ecosystem)](1-Dev-concepts). Use AI (Copilot) wherever possible.   
   - Build MERN
   - Add API
-  - Build API docs scaffolding (scrape content from planning/docx's?)
-  - Build text doc sites scaffolding (scrape content from planning/docx's?)
+  - Build API docs scaffolding (scraped?)
+  - Build text doc sites scaffolding (scraped?)
 - [Phase #2 docs](2-Doc-org-content). 
-  - Use LLM reasoning to search public and "scrape" private text sources to AI-create docs.
+  - AI-create docs.
+  - Use LLM reasoning to search public and scrape private text sources.
   - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
 - [Phase #3 chatbot](3-ChatMAQ). 
   - Copilot-style chat bot using LLM/RAG.
-  - Innput scraped from phase #2 docs.
+  - Scraped from phase #2 docs.
 
 <br>
 
