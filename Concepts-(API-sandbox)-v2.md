@@ -13,10 +13,7 @@ TERRY: I reorg'd (yet again) the concepts.
   - API doc sites. API doc sites can get complex with endpoint testing boxes, etc.     
   - Text doc sites. Setting up the "scaffolding" for the docs (the various web sites, etc).
 - [Phase #2 Doc org/content](2-Doc-org-content)
-  - 
-
-
-
+  - xxx 
 - [Phase #3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
 <br><br> 
