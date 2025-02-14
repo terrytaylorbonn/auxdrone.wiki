@@ -1,4 +1,4 @@
-- [Phase #3 Chat (MAQ/LLM/RAG)](3-ChatMAQ). Use LLM "chat" (on the left in diagram below) (I've been working on learning-by-demo).
+- [Phase #3 Chat (MAQ/LLM/RAG)](3-ChatMAQ). Use LLM "chat" (on the middle in diagram below) (I've been working on learning-by-demo).
   - Use LLM/RAG and the "scraped" text from phase #2.
   - Create a "MAQ" (my asked questions) with LLM+RAG to create a Copilot-style chat bot.
 
