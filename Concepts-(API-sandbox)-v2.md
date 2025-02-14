@@ -1,8 +1,8 @@
 25.0214 (0214 reorg) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))).
+There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))). *See my note below about using AI.*
 
-*"scraped" = input scraped (using AI RAG) from planning docs, docx's (my lab notes).*
+
 
 - [Phase #1 dev (ecosystem)](1-Dev-concepts). Use AI (Copilot) wherever possible.   
   - Build MERN
@@ -16,6 +16,18 @@ There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbon
 - [Phase #3 chatbot](3-ChatMAQ). 
   - Copilot-style chat bot using LLM/RAG.
   - Scraped from phase #2 docs.
+
+Note: 
+- "scraped" = input scraped (using AI RAG) from planning docs, docx's (my lab notes).
+
+About using AI:
+- If you automate too much of dev and writing with AI, then you might end up like someone with an AI driven (battery powered) car:
+  - You have no control over whats under the hood.
+  - Only a real expert can fix anything.
+  - The AI may fail (and leave you stranded or worse).
+- I want to get as much AI as currently is reasonable.
+
+
 
 <br>
 
