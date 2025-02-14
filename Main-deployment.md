@@ -1,16 +1,23 @@
-25.0203 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br>
 
 #### This deployment is a WIP.
 
-- 1 Overview
+- 1 GOAL
 - 2 URLs 
 - 3 Deployment status (some localhost only) + screenshots
 
 <br>
 
-# 1 Overview
+# 1 GOAL 
+
+
+The [Concepts v2 (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) describe the 3 main goals of an AI API sandbox deployment:
+- [1 Dev (ecosystem) (Copilot)](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-concepts)
+- [2 Doc org/content](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Doc-org-content)
+- [3 Chat (MAQ/LLM/RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-ChatMAQ)
+
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
 - focusing on demo'ing all aspects of the API-docs/APIs and  
