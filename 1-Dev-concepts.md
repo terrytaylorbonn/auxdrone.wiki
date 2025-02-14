@@ -10,13 +10,6 @@
 
 
 
-25.0208 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-
-NEED TO ADD
-- LLM
-- docs/tutorial (GDrive)
-
-
 <br>
 
 The following diagram (of the [MAIN](Main-deployment)) deployment) shows the ecosystem (AI agents, etc to be added).
