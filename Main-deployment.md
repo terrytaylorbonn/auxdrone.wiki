@@ -12,12 +12,12 @@
 
 # 1 GOAL 
 
-The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main goals of an AI API sandbox deployment:
-- [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
-- [#2 Doc org/content](2-Doc-org-content)
-- [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main phases of an AI API sandbox deployment:
+- Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
+- Phase [#2 Doc org/content](2-Doc-org-content)
+- Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
-## [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
+## Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
 
 
 
@@ -28,7 +28,7 @@ The diagram below shows the different components/tech that are part of the main 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
 
 
-## [#2 Doc org/content](2-Doc-org-content)
+## Phase [#2 Doc org/content](2-Doc-org-content)
 
 *See docx's [#304](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [#314](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), and [#315](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for my (failed) attempts 25.0213 to get demos for this to work (missing details).*
 
@@ -38,7 +38,7 @@ The diagram below shows the different components/tech that are part of the main 
 ![image](https://github.com/user-attachments/assets/5105e3d7-fb14-42fb-bddb-8d96c11faabd)
 
 
-## [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+## Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
 FUTURE: Use AI for chatBOT (detailed instructions to questions) using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
 
