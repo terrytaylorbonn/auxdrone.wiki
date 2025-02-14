@@ -11,4 +11,4 @@ That last point shows the immense value of AI that I have discovered while putti
 
 <br><br> 
 
-![image](https://github.com/user-attachments/assets/1a9ea6b7-5223-42eb-b098-4caabdabc0ca)
+![image](https://github.com/user-attachments/assets/94f429f0-a537-4226-82d3-6b685b94d7d2)
