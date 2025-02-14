@@ -1,8 +1,7 @@
 25.0214 (0214 reorg) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-There are 4 sub-sections for v2 of the concepts.
+There are 3 sub-sections for v2 of the concepts.
 
-- [0 AI](0-AI-concepts). I use AI wherever its a useful and practical tool (just like I use search and code-completion).  
 - [Phase #1 dev (ecosystem)](1-Dev-concepts). MERN, API, API docs, and text doc sites. Copilot is indispensible for dev.
 - [Phase #2 docs](2-Doc-org-content). Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
 - [Phase #3 chatbot](3-ChatMAQ). Copilot-style chat bot using LLM/RAG with input scraped from phase #2 docs.
