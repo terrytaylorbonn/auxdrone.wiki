@@ -147,6 +147,7 @@ Limitations
 - Adding a retrieval step to an LLM can increase latency.
 - RAG can be used in many applications, including customer service, sales, marketing, and commerce. 
 
+<br>
 
 ## Other diagrams
 
