@@ -18,10 +18,12 @@
 
 
 **[(WIP) Concepts v2 (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)**
-  - [0 AI](0-AI-concepts)
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+
+<!--   - [0 AI](0-AI-concepts) -->
+
 
 **[Concepts v1 (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [1 Ecosystem](Ecosystem)
