@@ -28,12 +28,20 @@ The diagram below shows the different components/tech that are part of the main 
 
 ## [#2 Doc org/content](2-Doc-org-content)
 
+
+
+![image](https://github.com/user-attachments/assets/c1d5df63-c11f-40d5-ba8e-ee3e1f5f474e)
+
+![image](https://github.com/user-attachments/assets/5105e3d7-fb14-42fb-bddb-8d96c11faabd)
+
+
 ## [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
 FUTURE: Use AI for chatBOT (detailed instructions to questions) using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
 
 ![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
 
+![image](https://github.com/user-attachments/assets/80c91cf1-6dde-4f6d-bf22-a0fdd236818c)
 
 
 
