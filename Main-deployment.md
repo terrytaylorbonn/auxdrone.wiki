@@ -19,7 +19,6 @@ The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main goals of a
 
 ## [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
 
-*See docx's [#314](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#315](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for my (failed) attempts 25.0213 to get demos for this to work (missing details).*
 
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
@@ -31,6 +30,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 ## [#2 Doc org/content](2-Doc-org-content)
 
+*See docx's [#314](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#315](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for my (failed) attempts 25.0213 to get demos for this to work (missing details).*
 
 
 ![image](https://github.com/user-attachments/assets/c1d5df63-c11f-40d5-ba8e-ee3e1f5f474e)
