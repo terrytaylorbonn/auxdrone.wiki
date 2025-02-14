@@ -5,8 +5,8 @@ There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbon
 - [Phase #1 dev (ecosystem)](1-Dev-concepts). Use AI (Copilot) wherever possible. 
   - Build MERN
   - Add API
-  - Build API docs scaffolding (scrape content from docx's?)
-  - Build text doc sites scaffolding (scrape content from docx's?)
+  - Build API docs scaffolding (scrape content from planning/docx's?)
+  - Build text doc sites scaffolding (scrape content from planning/docx's?)
 - [Phase #2 docs](2-Doc-org-content). 
   - Use LLM reasoning to search public and "scrape" private text sources to AI-create docs.
   - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
