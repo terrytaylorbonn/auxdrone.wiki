@@ -52,24 +52,6 @@ With RAG added local context to the response.
 
 <br><br>
 
-## Other diagrams
-
-From: https://www.solulab.com/what-is-retrieval-augmented-generation/
-
-![image](https://github.com/user-attachments/assets/b83ddccd-ee7f-445c-8ff1-69a21ac042cf)
-
-![image](https://github.com/user-attachments/assets/5fe80f16-de2d-4f50-94c7-6f506b906e44)
-
-![image](https://github.com/user-attachments/assets/3fc36d7f-5198-41b0-9dd8-251042b6dbe8)
-
-<!--
-![image](https://github.com/user-attachments/assets/ad583264-b41a-44a2-824a-326e7a72eaf1)
-
-![image](https://github.com/user-attachments/assets/89d39955-1125-4256-977c-b6e7ab21ad14)
--->
-
-<br><br>
-
 -------------------------
 
 
@@ -165,6 +147,24 @@ Limitations
 - Adding a retrieval step to an LLM can increase latency.
 - RAG can be used in many applications, including customer service, sales, marketing, and commerce. 
 
+
+## Other diagrams
+
+From: https://www.solulab.com/what-is-retrieval-augmented-generation/
+
+![image](https://github.com/user-attachments/assets/b83ddccd-ee7f-445c-8ff1-69a21ac042cf)
+
+![image](https://github.com/user-attachments/assets/5fe80f16-de2d-4f50-94c7-6f506b906e44)
+
+![image](https://github.com/user-attachments/assets/3fc36d7f-5198-41b0-9dd8-251042b6dbe8)
+
+<!--
+![image](https://github.com/user-attachments/assets/ad583264-b41a-44a2-824a-326e7a72eaf1)
+
+![image](https://github.com/user-attachments/assets/89d39955-1125-4256-977c-b6e7ab21ad14)
+-->
+
+<br><br>
 
 
 
