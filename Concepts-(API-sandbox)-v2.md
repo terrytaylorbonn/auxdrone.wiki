@@ -12,9 +12,16 @@ TERRY: I reorg'd (yet again) the concepts.
   - API (adding to the backend). Same note as for MERN: I need API demos, so they are an integral part of the AI API sandbox.
   - API doc sites. API doc sites can get complex with endpoint testing boxes, etc.     
   - Text doc sites. Setting up the "scaffolding" for the docs (the various web sites, etc).
-- [Phase #2 Doc org/content](2-Doc-org-content)
-  - xxx 
-- [Phase #3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+- [Phase #2 Doc org/content](2-Doc-org-content). This where the tech writer, product owner, marketing etc write the text/diagrams. 
+  - This wiki and the Gdrive lab notes are the basis for much of the "starter" text.
+  - API text. Detailed tech descriptions of API usage (I typically wrote much of the original on my previous projects after extensive Postman testing).
+  - Web site text. The non-API text.  
+- [Phase #3 Chat (MAQ/LLM/RAG)](3-ChatMAQ) (I've been working on learning-by-demo) 
+  - Use LLM/RAG and the "scraped" text from phase #2.
+  - Create a "MAQ" (my asked questions) with LLM+RAG to create a Copilot-style chat bot.
+
+That last point shows the immense value of AI that I have discovered while putting together the AI API sandbox. AI helps extract the useful content and give it to me in "MAQ" (my own term) style: My asked questions answered specifically (including recommendations for my code). I don't have to spend hours/days sifting through endless verbiage that does not show me how to use the product. I simple ask Copilot. Revolutionary. NOTE: AI was not so useful when creating AI drones, because my real challenges were with the open-source-SW / Chinese-component drones that had limited useful documentation for the AI to "scrape".
+
 
 <br><br> 
 
