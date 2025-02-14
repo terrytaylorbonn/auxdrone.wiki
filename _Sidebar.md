@@ -17,6 +17,18 @@
   - [Deleted](Deleted-deployments)
 
 
+**[Concepts (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)**
+  - [0 AI](0-AI-concepts)
+  - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
+  - [2 Doc org/content](2-Doc-org-content)
+    - [Provonix API catalog](Provonix)
+  - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+
+
+
+
+
+
 
 **[Concepts (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [1 Ecosystem](Ecosystem)
@@ -25,6 +37,9 @@
     - [Provonix API catalog](Provonix)
   - [4 Docs/tutorials (for LLM)](Docs-tutorials)
   - [5 LLM](AI-LLM) 
+
+
+
 
 <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
 **[Concepts (OLD)](Concepts-(API-sandbox)-OLD)**
