@@ -12,8 +12,7 @@
 
 # 1 GOAL 
 
-
-The [Concepts v2 (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) describe the 3 main goals of an AI API sandbox deployment:
+The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main goals of an AI API sandbox deployment:
 - [1 Dev (ecosystem) (Copilot)](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-concepts)
 - [2 Doc org/content](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Doc-org-content)
 - [3 Chat (MAQ/LLM/RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-ChatMAQ)
