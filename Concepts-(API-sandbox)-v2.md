@@ -14,4 +14,6 @@ There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbon
   - Copilot-style chat bot using LLM/RAG.
   - Innput scraped from phase #2 docs.
 
+![image](https://github.com/user-attachments/assets/866460dc-eae1-4c28-9369-c2f08e151eec)
+
 
