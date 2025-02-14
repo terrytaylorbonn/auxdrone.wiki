@@ -7,18 +7,17 @@ There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbon
 - [Phase #1 dev (ecosystem)](1-Dev-concepts). Use AI (Copilot) wherever possible.   
   - Build MERN
   - Add API
-  - Build API docs scaffolding (scraped?)
-  - Build text doc sites scaffolding (scraped?)
+  - Build API docs scaffolding (with AI?)
+  - Build text doc sites scaffolding (with AI?)
 - [Phase #2 docs](2-Doc-org-content). 
   - AI-create docs.
-  - Use LLM reasoning to search public and scrape private text sources.
+  - Use LLM reasoning to search public and scrape* private text sources.
   - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
 - [Phase #3 chatbot](3-ChatMAQ). 
   - Copilot-style chat bot using LLM/RAG.
-  - Scraped from phase #2 docs.
+  - Scraped* from phase #2 docs.
 
-Note: 
-- "scraped" = input scraped (using AI RAG) from planning docs, docx's (my lab notes).
+* "scrape" = use AI tools to crawl over info sources (planning docs, docx's, lab notes) to collect info.
 
 About using AI:
 - If you automate too much of dev and writing with AI, then you might end up like someone with an AI driven (battery powered) car:
