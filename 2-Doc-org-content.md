@@ -13,9 +13,8 @@
     - Dev site (developer.xxx.com) 
     - Main webpage (marketing) 
 
+<br> 
 
-
-
-<br><br> 
+Note: I am currently investigating how to use AI (RAG/LLMs) to "scrape" text from wiki/docx's to auto-create the above text (wherever possible). This tech is new and a challenge to get working :) , but is really promising.
 
 ![image](https://github.com/user-attachments/assets/b3f4ead4-9bb1-4cf5-af54-b80a348e29a8)
