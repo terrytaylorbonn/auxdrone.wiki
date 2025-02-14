@@ -11,11 +11,11 @@
 
 [Deployments](Deployments)
   - **[MAIN](Main-deployment)**
-    - [RAG](RAG) 25.0205
   - [Active](Active-deployments)
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
 
+<!--     - [RAG](RAG) 25.0205 -->
 
 **[Concepts v2 (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)**
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
