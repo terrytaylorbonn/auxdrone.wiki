@@ -2,7 +2,7 @@
 
 There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))).
 
-*"scraped" = input AI RAG scraped from planning docs, docx's (my lab notes).*
+*"scraped" = input scraped (using AI RAG) from planning docs, docx's (my lab notes).*
 
 - [Phase #1 dev (ecosystem)](1-Dev-concepts). Use AI (Copilot) wherever possible.   
   - Build MERN
