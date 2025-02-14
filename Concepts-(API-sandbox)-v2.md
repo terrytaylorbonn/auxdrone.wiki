@@ -17,7 +17,7 @@ There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbon
   - Copilot-style chat bot using LLM/RAG.
   - Scraped* from phase #2 docs.
 
-* "scrape" = use AI tools to crawl over info sources (planning docs, docx's, lab notes) to collect info.
+\* "scrape" = use AI tools to crawl over info sources (planning docs, docx's, lab notes) to collect info.
 
 About using AI:
 - If you automate too much of dev and writing with AI, then you might end up like someone with an AI driven (battery powered) car:
