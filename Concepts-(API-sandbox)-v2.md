@@ -1,6 +1,6 @@
 25.0214 (0214 reorg) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))). *See my note below about using AI.*
+There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))). 
 
 
 
