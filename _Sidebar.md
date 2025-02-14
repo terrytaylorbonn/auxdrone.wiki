@@ -24,6 +24,8 @@
 
 <!--   - [0 AI](0-AI-concepts) -->
 
+<!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+
 
 **[Concepts v1 (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [1 Ecosystem](Ecosystem)
@@ -36,7 +38,6 @@
 
 
 
-<!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
 **[Concepts (OLD)](Concepts-(API-sandbox)-OLD)**
   - [AI](AI-(for-APIs-API‐docs))
   - [APIs/API-docs](APIs-API‐docs)
