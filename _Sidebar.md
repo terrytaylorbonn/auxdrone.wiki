@@ -21,7 +21,6 @@
   - [0 AI](0-AI-concepts)
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
-    - [Provonix API catalog](Provonix)
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
 **[Concepts (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
