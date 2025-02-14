@@ -15,7 +15,7 @@
 
 <br> 
 
-# Building with AI (LLM reasoning)
+# Generate docs with AI (LLM reasoning)
 
 Use LLM "reasoning" (on the right in diagram below) to research/collect/create initial doc content.
 
