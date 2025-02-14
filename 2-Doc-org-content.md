@@ -19,9 +19,11 @@ Note: I am currently investigating how to use AI (RAG/LLMs) to "scrape" text fro
 
 ![image](https://github.com/user-attachments/assets/b3f4ead4-9bb1-4cf5-af54-b80a348e29a8)
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ----------
+
+# NOTES
 
 GOAL1:
 - Agent/RAG for ChatGPT 
