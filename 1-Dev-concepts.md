@@ -25,9 +25,9 @@ The following diagram (of the [MAIN](Main-deployment)) deployment) shows the eco
 <br>
 
 
-## AI-assisted MERN dev
+## AI-assisted dev
 
-<br>
+<!-- <br>
 
 How to create the MERN "stack" that will host the 
 - API
@@ -36,7 +36,7 @@ How to create the MERN "stack" that will host the
 These will no be part of the MERN (?):
 - Gdrive/docx's
 - front and doc websites (that are not in MERN)
-- LLM and UI
+- LLM and UI  -->
 
 <br>
 
