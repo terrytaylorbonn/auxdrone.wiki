@@ -19,12 +19,12 @@ There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbon
 
 \* "scrape" = use AI tools to crawl over info sources (planning docs, docx's, lab notes) to collect info.
 
-About using AI:
-- If you automate too much of dev and writing with AI, then you might end up like someone with an AI driven (battery powered) car:
+About using AI: If you automate too much of dev and writing with AI, then you might end up like someone with an AI driven (battery powered) car:
   - You have no control over whats under the hood.
   - Only a real expert can fix anything.
   - The AI may fail (and leave you stranded or worse).
-- I want to get as much AI as currently is reasonable.
+
+I want to use only as much AI as currently is reasonable (with eyes on the future).
 
 
 
