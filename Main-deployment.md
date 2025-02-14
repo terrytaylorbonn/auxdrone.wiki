@@ -28,13 +28,11 @@ The diagram below shows the different components/tech that are part of the main 
 
 ## [#2 Doc org/content](2-Doc-org-content)
 
-FUTURE: In addition to using AI to BUILD deployment, then use AI for the "documentation". Docs not in the traditional sense, but prompt reponses (detailed instructions to questions). Maybe using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
+## [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
-See [RAG](https://github.com/terrytaylorbonn/auxdrone/wiki/RAG).
+FUTURE: Use AI for chatBOT (detailed instructions to questions) using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
 
 ![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
-
-## [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
 
 
