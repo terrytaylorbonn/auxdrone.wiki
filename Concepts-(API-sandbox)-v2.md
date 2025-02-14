@@ -3,20 +3,19 @@
 TERRY: I reorg'd (yet again) the concepts. 
 
 
-- [0 AI](0-AI-concepts). I am 100% AI focused. That means using unintelligent AI where its a useful and practical tool (just like using search and code-complete) that greatly assists real (human) intelligence. 
-  - Phase #1 dev: Use Copilot (thats obvious)
-  - Phase #2 doc: Use LLM "reasoning" (on the right in diagram below) to research/collect/create initial doc content
-  - Phase #3 chat (MAQ): Use LLM "chat" (on the left in diagram below)
-- [Phase #1 Dev (ecosystem) (Copilot)](1-Dev-concepts). 
+- [0 AI](0-AI-concepts). I use (unintelligent) AI where its a useful and practical tool (just like using search and code-complete) that greatly assists real (human) intelligence. 
+
+The following describes the 3 main phases of what I am building, and how I use AI in each phase.
+- [Phase #1 Dev (ecosystem) (Copilot)](1-Dev-concepts). Use Copilot (thats obvious).
   - MERN. Frontend, backend, and DB. The core functional parts. Note: My focus is on API-docs and AI (LLMs). But the basics of MERN (and other "stacks") are important to understand when creating API-docs (and I need examples stacks anyway for my demos).
   - API (adding to the backend). Same note as for MERN: I need API demos, so they are an integral part of the AI API sandbox.
   - API doc sites. API doc sites can get complex with endpoint testing boxes, etc.     
   - Text doc sites. Setting up the "scaffolding" for the docs (the various web sites, etc).
-- [Phase #2 Doc org/content](2-Doc-org-content). This where the tech writer, product owner, marketing etc write the text/diagrams. 
+- [Phase #2 Doc org/content](2-Doc-org-content). Use LLM "reasoning" (on the right in diagram below) to research/collect/create initial doc content. This where the tech writer, product owner, marketing etc write the text/diagrams. 
   - This wiki and the Gdrive lab notes are the basis for much of the "starter" text.
   - API text. Detailed tech descriptions of API usage (I typically wrote much of the original on my previous projects after extensive Postman testing).
   - Web site text. The non-API text.  
-- [Phase #3 Chat (MAQ/LLM/RAG)](3-ChatMAQ) (I've been working on learning-by-demo) 
+- [Phase #3 Chat (MAQ/LLM/RAG)](3-ChatMAQ). Use LLM "chat" (on the left in diagram below) (I've been working on learning-by-demo).
   - Use LLM/RAG and the "scraped" text from phase #2.
   - Create a "MAQ" (my asked questions) with LLM+RAG to create a Copilot-style chat bot.
 
