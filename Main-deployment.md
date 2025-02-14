@@ -17,7 +17,10 @@ The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main goals of a
 - [#2 Doc org/content](2-Doc-org-content)
 - [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
-## [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
+## [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
+
+*See docx's [#314](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#315](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for my (failed) attempts 25.0213 to get demos for this to work (missing details).*
+
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
 - focusing on demo'ing all aspects of the API-docs/APIs and  
