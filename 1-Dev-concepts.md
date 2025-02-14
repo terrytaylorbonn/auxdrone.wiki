@@ -21,19 +21,15 @@ The following diagram (of the [MAIN](Main-deployment)) deployment) shows the eco
 ![image](https://github.com/user-attachments/assets/e7c60719-af06-493b-85a2-c7beb0863c59)
 
 
-<br>
-<br>
-
-------------------------
 
 <br>
 
 
-## AI-assisted MERN
+## AI-assisted MERN dev
 
 <br>
 
-Goal of this page is to describe how to create the MERN "stack" that will host the 
+How to create the MERN "stack" that will host the 
 - API
 - API-docs (Swagger, etc)
 
