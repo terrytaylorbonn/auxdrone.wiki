@@ -13,10 +13,11 @@
 # 1 GOAL 
 
 The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main goals of an AI API sandbox deployment:
-- [#1 Dev (ecosystem) (Copilot)](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-concepts)
-- [#2 Doc org/content](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Doc-org-content)
-- [#3 Chat (MAQ/LLM/RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-ChatMAQ)
+- [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
+- [#2 Doc org/content](2-Doc-org-content)
+- [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
+## [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
 - focusing on demo'ing all aspects of the API-docs/APIs and  
@@ -25,13 +26,18 @@ The diagram below shows the different components/tech that are part of the main 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
 
 
-<br>
+## [#2 Doc org/content](2-Doc-org-content)
 
 FUTURE: In addition to using AI to BUILD deployment, then use AI for the "documentation". Docs not in the traditional sense, but prompt reponses (detailed instructions to questions). Maybe using RAG (Integrating API-docs with LLMs for answers to prompts on how to use the APIs).
 
 See [RAG](https://github.com/terrytaylorbonn/auxdrone/wiki/RAG).
 
 ![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
+
+## [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+
+
+
 
 <br><br>
 
