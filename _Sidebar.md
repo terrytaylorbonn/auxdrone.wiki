@@ -17,13 +17,13 @@
   - [Deleted](Deleted-deployments)
 
 
-**[(WIP) Concepts (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)**
+**[(WIP) Concepts v2 (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)**
   - [0 AI](0-AI-concepts)
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
-**[Concepts (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
+**[Concepts v1 (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
   - [1 Ecosystem](Ecosystem)
   - [2 AI-assisted MERN](Workflows)
   - [3 AI-assisted API/API-docs](AI-(for-APIs-API‐docs))
