@@ -27,7 +27,7 @@ Note: I am currently investigating how to use AI (RAG/LLMs) to "scrape" text fro
 <br> 
 
 
-## RAG/LLM NOTES
+# RAG/LLM NOTES
 
 GOAL1:
 - Agent/RAG for ChatGPT 
