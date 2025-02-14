@@ -2,3 +2,8 @@
   - This wiki and the Gdrive lab notes are the basis for much of the "starter" text.
   - API text. Detailed tech descriptions of API usage (I typically wrote much of the original on my previous projects after extensive Postman testing).
   - Web site text. The non-API text.  
+
+
+<br><br> 
+
+![image](https://github.com/user-attachments/assets/1a9ea6b7-5223-42eb-b098-4caabdabc0ca)
