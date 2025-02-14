@@ -17,6 +17,10 @@
 
 # Generate docs with AI (LLM reasoning)
 
+**See docx's [#314](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#315](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for my (failed) attempts 25.0213 to get demos for this working.**
+
+
+
 Use LLM "reasoning" (on the right in diagram below) to research/collect/create initial doc content.
 
 
