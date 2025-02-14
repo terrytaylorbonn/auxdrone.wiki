@@ -1,4 +1,5 @@
-25.0214 
+25.0214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
 
 I use (unintelligent) AI where its a useful and practical tool (just like using search and code-complete) that greatly assists real (human) intelligence. 
 
