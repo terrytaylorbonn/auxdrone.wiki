@@ -5,7 +5,7 @@
 <br>
 
 
-Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. I started (gradually) changing the concept to "AI API sandbox" on 25.0203. 
+Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. I changed the name to "AI API sandbox" on 25.0203. 
 
 Why?
 
