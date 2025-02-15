@@ -6,7 +6,7 @@
 <br> 
 
 
-Goal of this part is to show how to use AI tools to speed up the other parts
+AI tools (used for the 3 workflow phases) 
 - [0.0 Concepts](4.0-AI-concepts)
 - [0.1 Dev](0.1-AI-dev)
 - [0.2 Doc](0.2-AI-doc)
