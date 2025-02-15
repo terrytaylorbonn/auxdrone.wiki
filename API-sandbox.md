@@ -11,9 +11,6 @@ Why?
 
 While working on the [MAIN](Main-deployment), I was impressed by the usefulness of Copilot and ChatGPT. And convinced that new AI tools will become indispensible for those focusing on productivity and maintainability. Not only for [stack, API, API-doc, and website dev](1-Dev-concepts), but also for the [documentation creation](2-Doc-org-content) and for [customized AI chatbots and search](3-ChatMAQ).  
 
-[2 Doc org/content]
-
-[3 Chat (MAQ/LLM/RAG)]
 
 <br>
 
