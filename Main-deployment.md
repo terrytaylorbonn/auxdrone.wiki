@@ -17,9 +17,9 @@ The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main phases of 
 - Phase [#2 Doc org/content](2-Doc-org-content)
 - Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
+<br>
+
 ## Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
-
-
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
 - focusing on demo'ing all aspects of the API-docs/APIs and  
@@ -27,6 +27,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
 
+<br>
 
 ## Phase [#2 Doc org/content](2-Doc-org-content)
 
@@ -37,6 +38,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 ![image](https://github.com/user-attachments/assets/5105e3d7-fb14-42fb-bddb-8d96c11faabd)
 
+<br>
 
 ## Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
