@@ -29,6 +29,9 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 
 [Concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) focuses on building the API/API-doc deployment stack and documentation.
+- [1 Dev (ecosystem) (Copilot)](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Dev-concepts)
+- [2 Doc org/content](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Doc-org-content)
+- [3 Chat (MAQ/LLM/RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/3-ChatMAQ)
 
 [0 API sandbox AI](4-API-AI-assist) explains how AI is used for the 
 
