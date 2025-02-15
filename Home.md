@@ -10,7 +10,7 @@ This wiki focuses on the following 2 main topics:
   - [About the author](About-the-author)
   - [Deployments](Deployments) (especially the **[MAIN demo deployment](Main-deployment)**)
   - Workflow phases
-  - 0 AI
+  - 0 AI (tools/techniques used during the workflow phases)
   - 1 APIs/API-docs 
   - 2 Stacks/frameworks 
   - 3 Deployment (of the APIs/API-docs, stacks/frameworks)  
