@@ -19,6 +19,10 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
+[About the author](About-the-author) is a short resume.
+
+<br>
+
 The goal (for mid 2025) is the **[MAIN demo deployment](Main-deployment)**).
 
 
@@ -30,12 +34,8 @@ There will also be a complete set of [demo deployments](https://github.com/terry
 <br><br>
 
 
-
-
-
 AI API Sandbox section [concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) focuses on building the API/API-doc deployment stack and documentation.
 
-[About the author](About-the-author) is a short resume.
 
 - [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 
