@@ -31,7 +31,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-[Concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) focuses on building the API/API-doc deployment stack and documentation.
+[Workflow phases (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) (for building stack and docs)
 - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
 - [2 Doc org/content](2-Doc-org-content)
 - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
