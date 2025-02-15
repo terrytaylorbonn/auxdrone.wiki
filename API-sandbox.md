@@ -27,7 +27,7 @@ That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandb
 
 <br>
 
-[About the author](About-the-author) is a short resume.
+[About the author](About-the-author).
 
 <br>
 
