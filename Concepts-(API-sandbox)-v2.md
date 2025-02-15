@@ -1,8 +1,8 @@
 25.0214 (0214 reorg) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+<br>
+
 There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))). 
-
-
 
 - [Phase #1 dev (ecosystem)](1-Dev-concepts). Use AI (Copilot) wherever possible.   
   - Build MERN
@@ -16,6 +16,8 @@ There are 3 sub-sections for concepts v2 ([v1](https://github.com/terrytaylorbon
 - [Phase #3 chatbot](3-ChatMAQ). 
   - Copilot-style chat bot using LLM/RAG.
   - Scraped* from phase #2 docs.
+
+<br>
 
 \* "scrape" = use AI tools to crawl over info sources (planning docs, docx's, lab notes) to collect info.
 
