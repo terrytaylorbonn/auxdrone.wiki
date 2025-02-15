@@ -5,6 +5,11 @@
 **[AI API sandbox](API-sandbox)**
   - [*(Notes)*](Notes)
 
+[About the author](About-the-author) 
+  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
+  - [AI drones](AI-drones)
+
+
 [Deployments](Deployments)
   - **[MAIN](Main-deployment)**
   - [Active](Active-deployments)
@@ -310,9 +315,6 @@
       - [Test deployment list](Test-deployments)
 -->
 
-[About the author](About-the-author) 
-  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
-  - [AI drones](AI-drones)
 
 <!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
 
