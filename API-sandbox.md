@@ -9,9 +9,9 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 Why?
 
-While working on the [MAIN](Main-deployment) deployment, I was impressed by the usefulness of Copilot and ChatGPT. And convinced that new AI tools will become indispensible for those focusing on productivity and maintainability. Not only for [stack, API, API-doc, and website dev](1-Dev-concepts), but also for the actual core focus of the sandbox: 
-- [documentation creation](2-Doc-org-content) and 
-- [customized AI chatbots and search](3-ChatMAQ).  
+While working on the [MAIN](Main-deployment) deployment, I was impressed by the usefulness of Copilot and ChatGPT. And convinced that new AI tools will become indispensible for those focusing on productivity and maintainability. Not only for [stack, API, API-doc, and website dev](1-Dev-concepts) (workflow phase #1), but also for the actual core focus of the sandbox:
+- [documentation creation](2-Doc-org-content) (workflow phase #2)
+- [customized AI chatbots and search](3-ChatMAQ) (workflow phase #3)
 
 
 <br>
