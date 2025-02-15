@@ -5,16 +5,17 @@
 **[AI API sandbox](API-sandbox)**
   - [*(Notes)*](Notes)
 
-[About the author](About-the-author) 
-  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
-  - [AI drones](AI-drones)
-
 
 [Deployments](Deployments)
   - **[MAIN](Main-deployment)**
   - [Active](Active-deployments)
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
+
+[About the author](About-the-author) 
+  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
+  - [AI drones](AI-drones)
+
 
 **[Concepts](Concepts-(API-sandbox)-v2) (v2 REORG 25.0214)**
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
