@@ -1,4 +1,4 @@
-25.0214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0215 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <!-- [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs)  -->
 
@@ -73,9 +73,12 @@ AI API Sandbox section [concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts
 
 [About the author](About-the-author) is a short resume.
 
+- [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+
+
 <br><br>
 
-The final 6 sections are basically my lab notes.
+The final 5 sections are basically my lab notes.
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
@@ -89,7 +92,6 @@ The final 6 sections are basically my lab notes.
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
 - [4 API AI assist](4-API-AI-assist) (something like [apisjson.org](https://apisjson.org))
-- [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [6 Other](6-Other) (Git, other AWS, etc).
 
 <br>
