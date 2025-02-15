@@ -27,7 +27,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 ![image](https://github.com/user-attachments/assets/cf6fdaa5-3e39-411a-8bee-779f23380fd1)
 
-![image](https://github.com/user-attachments/assets/62d1f53b-c6a2-440b-b991-ca62dda4032d)
+
 
 <br>
 
