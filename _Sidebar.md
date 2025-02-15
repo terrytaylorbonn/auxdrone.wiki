@@ -21,11 +21,14 @@
   - [4.0 Concepts](4.0-AI-concepts)
   - [4.0 AI agents (WIP)](4.0-AI-agents)  
     - [AIEO (AI engine optimization) (WIP)](4.0-API-AI-optimization)  
+  - [*(4.5 Notes)*](4.5-Notes-AI)
+
+<!-- 
   - [4.1 Copilot/Git](4.1-Git-AI)
   - [4.2 GPT/OpenAI](4.2-OpenAI)
   - [4.3 Gemini/Google](4.3-Google-AI)
   - [4.4 Claude / HuggingFace](4.4-Other-AI)
-  - [*(4.5 Notes)*](4.5-Notes-AI)
+-->
 
 
 **[1 APIs/API-docs](1-APIs-and-API-docs)**  
