@@ -51,7 +51,7 @@ That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandb
 
 <br>
 
-The final 5 sections are basically my lab notes.
+The final 6 sections are basically my lab notes.
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
