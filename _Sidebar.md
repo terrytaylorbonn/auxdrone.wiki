@@ -5,6 +5,11 @@
 **[AI API sandbox](API-sandbox)**
   - [*(Notes)*](Notes)
 
+[About the author](About-the-author) 
+  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
+  - [AI drones](AI-drones)
+
+
 
 [Deployments](Deployments)
   - **[MAIN](Main-deployment)**
@@ -17,10 +22,6 @@
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
-
-[About the author](About-the-author) 
-  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
-  - [AI drones](AI-drones)
 
 
 **[0 API sandbox AI](4-API-AI-assist) (reorg 25.0215)**
