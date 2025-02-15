@@ -21,17 +21,21 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 [About the author](About-the-author) is a short resume.
 
+<br>
 
 **[MAIN demo deployment](Main-deployment)** is the goal (for mid 2025). [Demo deployments](Deployments) includes all other deployments (active and past).
 
 
 ![image](https://github.com/user-attachments/assets/62d1f53b-c6a2-440b-b991-ca62dda4032d)
 
+<br>
 
 [Concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) focuses on building the API/API-doc deployment stack and documentation.
 - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
 - [2 Doc org/content](2-Doc-org-content)
 - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+
+<br>
 
 [0 API sandbox AI](4-API-AI-assist) explains how AI is used for the 
 - [0.1 Dev](0.1-AI-dev)
