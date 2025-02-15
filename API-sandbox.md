@@ -13,11 +13,7 @@ While working on the [MAIN](Main-deployment) deployment, I was impressed by the 
 - [documentation creation](2-Doc-org-content) (workflow phase #2)
 - [customized AI chatbots and search](3-ChatMAQ) (workflow phase #3)
 
-This conceptual framework is my own, and is a work in progress (WIP).
-
-<br>
-
-![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
+This conceptual framework is my own, and is a work in progress (WIP). <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
 
 
 
