@@ -17,10 +17,10 @@
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
 
-**[4 API AI assist](4-API-AI-assist) (WIP)**
-  - [4.0 Concepts](4.0-AI-concepts)
-  - [4.0 AI agents (WIP)](4.0-AI-agents)  
-  - [*(4.5 Notes)*](4.5-Notes-AI)
+**[0 API AI assist](4-API-AI-assist) (WIP)**
+  - [0.0 Concepts](4.0-AI-concepts)
+  - [0.0 Incoming](4.0-AI-agents)  
+  - [*(0.5 Notes)*](4.5-Notes-AI)
 
 <!-- 
     - [AIEO (AI engine optimization) (WIP)](4.0-API-AI-optimization)  
