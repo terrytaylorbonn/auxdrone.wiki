@@ -23,7 +23,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-**[MAIN demo deployment](Main-deployment)** is the goal (for mid 2025). [Demo deployments](Deployments) includes all other deployments (active and past).
+**[MAIN demo deployment](Main-deployment)** is the goal for mid 2025 ([Demo deployments](Deployments) includes all other deployments active and past).
 
 
 ![image](https://github.com/user-attachments/assets/62d1f53b-c6a2-440b-b991-ca62dda4032d)
