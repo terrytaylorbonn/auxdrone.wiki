@@ -7,19 +7,16 @@
 
 
 Goal of this part is to show how to use AI tools to speed up the other parts
-- 1 APIs/API-docs
-- 2 Stacks/frameworks
-- 3 Deployment 
-- 5 API management (you need AI for these tools; the supplied docs are less than adequate)
+- [0.0 Concepts](4.0-AI-concepts)
+- [0.1 Dev](0.1-AI-dev)
+- [0.2 Doc](0.2-AI-doc)
+- [0.3 Chat](0.3-AI-chat)
+- [0.4 Other](0.4-AI-other)
+- [(0.5 Notes)](4.5-Notes-AI)
 
-Content  
-  - [4.0 Concepts](4.0-AI-concepts)
-  - [AI agents (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-agents)
-    - [AIEO (AI engine optimization) (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-API-AI-optimization)
-  - [4.1 Copilot/Git](4.1-Git-AI)
-  - [4.2 GPT/OpenAI](4.2-OpenAI)
-  - [4.3 Gemini/Google](4.3-Google-AI)
-  - [4.4 Claude / HuggingFace](https://github.com/terrytaylorbonn/auxdrone/wiki/4.4-Other-AI)
+
+
+
 
 
 <!--
