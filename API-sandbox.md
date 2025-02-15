@@ -17,7 +17,7 @@ The much hyped binary-algorithm-based AI tools will never replace human intellig
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and released products.
 
-That is opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
+That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
 
 
 
