@@ -21,7 +21,6 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 [About the author](About-the-author) is a short resume.
 
-<br>
 
 **[MAIN demo deployment](Main-deployment)** is the goal (for mid 2025).
 
@@ -35,7 +34,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 
 
-<br><br>
+<br>
 
 The final 5 sections are basically my lab notes.
 - [0 API sandbox AI](4-API-AI-assist) (something like [apisjson.org](https://apisjson.org))
