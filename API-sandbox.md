@@ -27,43 +27,7 @@ The goal (for mid 2025) is the **[MAIN demo deployment](Main-deployment)**).
 There will also be a complete set of [demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments).
 
 
-<!-- 
-RAG? Integrating API-docs with LLMs for answers to prompts on how to use the APIs.
-
-![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
-
--->
-
-
-<!-- 
-... and a set of tech demo [deployments](Deployments).
-![image](https://github.com/user-attachments/assets/f2f2ebdf-8b10-4929-b022-c55fe0a6c2ff)
-
-
- - ["AI"](AI). Raising productivity to a new level.
- - [Stackoverflow survey 2024](Stackoverflow-survey-2024). The most popular tools and tech.
-  - [Selected deployment examples](Selected-deploy-examples) -->
-
-<br>
-<br>
-
-
-<!--
- are
-- **AI** (see #297_()_ai_agent_python_EBBELAAR on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Use to 
-  - Speedup API/API-doc dev
-  - Auto maintain API-docs for API updates
-  - Integrate with AI tools (user can use ChatGPT, Copilot, etc to get instructions for API use; implement Retrieval-Augmented Generation (RAG) (similar to SEO concepts)). Agentic workflows.
-- **APIs/API-docs** (building, publishing) 
-- **Ecosystem** (Frontend, Backend, DB, etc; all the components)
-- **Workflows** (that I used for demo deployments)
-- **Docs/tutorials** (my lab notes on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO); some of these may be converted to docs/tutorials in the future)
-
-
-  - Example deployment
-  - Deployment list (with URLs)
--->
-
+<br><br>
 
 
 
@@ -203,5 +167,42 @@ Recent deployment [examples](https://github.com/terrytaylorbonn/auxdrone/wiki/De
 - [Github repos](https://github.com/terrytaylorbonn)  
 - [Gdrive docs](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 (described in the [\_API_deployment_history_.docx (WIP)](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm) doc) -->
+
+
+<!-- 
+RAG? Integrating API-docs with LLMs for answers to prompts on how to use the APIs.
+
+![image](https://github.com/user-attachments/assets/1114a832-cfe0-4e34-b614-51419ef5cf68)
+
+-->
+
+
+<!-- 
+... and a set of tech demo [deployments](Deployments).
+![image](https://github.com/user-attachments/assets/f2f2ebdf-8b10-4929-b022-c55fe0a6c2ff)
+
+
+ - ["AI"](AI). Raising productivity to a new level.
+ - [Stackoverflow survey 2024](Stackoverflow-survey-2024). The most popular tools and tech.
+  - [Selected deployment examples](Selected-deploy-examples) -->
+
+
+
+<!--
+ are
+- **AI** (see #297_()_ai_agent_python_EBBELAAR on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Use to 
+  - Speedup API/API-doc dev
+  - Auto maintain API-docs for API updates
+  - Integrate with AI tools (user can use ChatGPT, Copilot, etc to get instructions for API use; implement Retrieval-Augmented Generation (RAG) (similar to SEO concepts)). Agentic workflows.
+- **APIs/API-docs** (building, publishing) 
+- **Ecosystem** (Frontend, Backend, DB, etc; all the components)
+- **Workflows** (that I used for demo deployments)
+- **Docs/tutorials** (my lab notes on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO); some of these may be converted to docs/tutorials in the future)
+
+
+  - Example deployment
+  - Deployment list (with URLs)
+-->
+
 
 
