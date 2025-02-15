@@ -1,8 +1,4 @@
-
-
 **[Wiki home](Home)** 
-
-
 
 ------------
 
@@ -15,64 +11,21 @@
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
 
-<!--     - [RAG](RAG) 25.0205 -->
-
 **[Concepts v2 (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)**
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
-<!--   - [0 AI](0-AI-concepts) -->
 
-<!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
-
-
-**[Concepts v1 (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
-  - [1 Ecosystem](Ecosystem)
-  - [2 AI-assisted MERN](Workflows)
-  - [3 AI-assisted API/API-docs](AI-(for-APIs-API‐docs))
-    - [Provonix API catalog](Provonix)
-  - [4 Docs/tutorials (for LLM)](Docs-tutorials)
-  - [5 LLM](AI-LLM) 
-
-
-
-
-**[Concepts (OLD)](Concepts-(API-sandbox)-OLD)**
-  - [AI](AI-(for-APIs-API‐docs))
-  - [APIs/API-docs](APIs-API‐docs)
-    - [Provonix API catalog](Provonix)
-  - [Ecosystem](Ecosystem)
-  - [Workflows](Workflows)
-  - [Docs/tutorials](Docs-tutorials)
--->
-
-
-
-
-<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$4
-  - [Example deployment](Example-deployment)
-  - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
-      - [Test deployment list](Test-deployments)
--->
-
-[About the author](About-the-author) 
-  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
-  - [AI drones](AI-drones)
-
-<!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
-
-
-
-
-<!--   
-  - [About the author](About-the-author) 
-
-  - [Frontend / Backend list](Inventory)
-  - [Goals](API-sandbox-goals)  
-  - [Rabbit holes](Rabbit-holes) 
-  - [*(Notes)*](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
-- [Stackoverflow survey 2024](Stackoverflow-survey-2024) -->
+**[4 API AI assist](4-API-AI-assist) (WIP)**
+  - [4.0 Concepts](4.0-AI-concepts)
+  - [4.0 AI agents (WIP)](4.0-AI-agents)  
+    - [AIEO (AI engine optimization) (WIP)](4.0-API-AI-optimization)  
+  - [4.1 Copilot/Git](4.1-Git-AI)
+  - [4.2 GPT/OpenAI](4.2-OpenAI)
+  - [4.3 Gemini/Google](4.3-Google-AI)
+  - [4.4 Claude / HuggingFace](4.4-Other-AI)
+  - [*(4.5 Notes)*](4.5-Notes-AI)
 
 
 **[1 APIs/API-docs](1-APIs-and-API-docs)**  
@@ -80,10 +33,6 @@
   - [1.1 APIs](1.1-APIs) 
   - [1.2 API-docs](1.2-API-docs)
   - [*(1.4 Notes)*](1.4-Notes)
-
-<!--   - xxx[1.3 API-doc annotations](1.3-API-and-API-doc-integration) 
-    - [API concepts](1.0-API-concepts) -->
-
 
 
 **[2 Stacks/frameworks](2-Stacks-and-frameworks)**
@@ -106,17 +55,6 @@
   - [*(3.6 Notes)*](3.6-Notes)
 
 
-**[4 API AI assist](4-API-AI-assist) (WIP)**
-  - [4.0 Concepts](4.0-AI-concepts)
-  - [4.0 AI agents (WIP)](4.0-AI-agents)  
-    - [AIEO (AI engine optimization) (WIP)](4.0-API-AI-optimization)  
-  - [4.1 Copilot/Git](4.1-Git-AI)
-  - [4.2 GPT/OpenAI](4.2-OpenAI)
-  - [4.3 Gemini/Google](4.3-Google-AI)
-  - [4.4 Claude / HuggingFace](4.4-Other-AI)
-  - [*(4.5 Notes)*](4.5-Notes-AI)
-
-
 **[5 API management](5-API-management)**
 
 
@@ -128,113 +66,6 @@
     - [*(LIN ONLY)*](LIN-only)
   - [Reverse engineering (APIs/sites)](Reverse-engineering)
 
-
-
-<!-- ========================================================= -->
-<!-- ========================================================= -->
-<!-- ========================================================= -->
-<!-- ========================================================= -->
-
-<!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
-<!-- - Updated [15.1 AI Kamikadze](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) 24.1224 -->
-
-
-<!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
-<!--
-    - [2.5b AWS CodeCatalyst](2.5b-AWS-CodeCatalyst)   -->
-<!--    - [*(astro.build)*](astro.build)
-    - [*(Django)*](django-vercel) -->
-<!--  - [Deployment examples](Sandbox-components) 
-  - [Concepts](API-sandbox-concepts)
-  - [Rabbit holes](Rabbit-holes)
-  - [1.1 API-docs](1.1-API-doc-only) 24.1214
-
--->
-
-<!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) 
-    - [*5.2b AWS certification*](5.2b-AWS-certification)
-
-
-
-
-
-
-**[1 Dev local](1-APIs-and-API-docs)**  
-  - [1.1 API-docs](1.1-API-doc-only) 
-  - [1.2 API](1.2-API-only) 
-  - [1.3 API + API-docs](1.3-API-with-API-doc) 
-  - [1.4 Swagger](3.1-Swagger)
-  - [*(1.5 API todo)*](1.5-API-todo)
-    - [*(astro.build)*](astro.build)
-    - [*(Django)*](django-vercel)
-
-
-**[2 Deploy](2-AWS)**
-  - [2.1 Non-AWS/GCP](1.4-Deploy-(non‐AWS)) 
-  - [2.2 AWS](2.1-AWS-hosted-web-with-API-docs) 
-  - [2.3 GCP](2.3-GCP)
-  - [2.4 Terraform](2.1b-Terraform)
-  - [2.5 CI/CD](3.5-CICD)
-    - [2.5b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
-  - [2.4 Terraform](2.1b-Terraform)
-  - [2.5 CI/CD](3.5-CICD)
-    - [2.5b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
-  - [*(2.6 Deploy todo)*](2.4-Deploy-todo)
-
-**[3 API management](3-API-management)**
-
-  - [*(2.6 Deploy todo)*](2.4-Deploy-todo)
-
-**[3 API management](3-API-management)**
-   - [*(IBM/Mule/Apigee/Kong)*](API-management)
-
-**[4 Front ends](4-Front-end)**
-
-**[5 Other](3-Code)**
-  - [5.1 Git](3.4-Git)
-  - [5.2 AWS](2.2-AWS-other)
-    - [*AWS certification*](2.4-AWS-certification)
-    - [*AWS todo*](2.5-AWS-todo)
-  - [5.3 Etc](3.6-Etc)
-
-
-
-
-
-
-
-
-
--->
-
-<!-- was 61 -->
-<!-- - [The goal](The-goal) -->
-
-
-<!-- was 63 
-  - [1.0 Django](1.1b-Django) 
--->
-<!-- 
-  - [63.0a Demos](63.0a-Demos) 
-  - [63.0b Concepts](63.0b-Concepts) 
-  - [63.3 GraphQL](63.3-GraphQL) 
-  - [63.4 Test (Postman)](63.4-Postman) 
-  - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
-  - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
-  - [Notes](63.X-Notes) 
-
--->
-
-<!-- was 62 -->
-
-<!--
-  - [3.3 Python](3.3-Python)
-  - [3.4 JavaScript](3.2-JavaScript)
-
-
-  - [3.3 Python (WSGI/Django/Flask/FastAPI)](3.3-Python)
-  - [3.4 JS/TS (NodeJS/NextJS/NextJS)](3.2-JavaScript)
--->
 
 
 
@@ -436,5 +267,165 @@
   - [62.2 AWS](62.1-Cloud) 
   - [62.4 Python dev](62.2-Python) 
 -->  
+
+
+<!--   - [0 AI](0-AI-concepts) -->
+
+<!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+
+
+**[Concepts v1 (REORG 25.0208)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox))**
+  - [1 Ecosystem](Ecosystem)
+  - [2 AI-assisted MERN](Workflows)
+  - [3 AI-assisted API/API-docs](AI-(for-APIs-API‐docs))
+    - [Provonix API catalog](Provonix)
+  - [4 Docs/tutorials (for LLM)](Docs-tutorials)
+  - [5 LLM](AI-LLM) 
+
+
+
+
+**[Concepts (OLD)](Concepts-(API-sandbox)-OLD)**
+  - [AI](AI-(for-APIs-API‐docs))
+  - [APIs/API-docs](APIs-API‐docs)
+    - [Provonix API catalog](Provonix)
+  - [Ecosystem](Ecosystem)
+  - [Workflows](Workflows)
+  - [Docs/tutorials](Docs-tutorials)
+-->
+
+
+
+
+<!-- $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$4
+  - [Example deployment](Example-deployment)
+  - [**DEPLOYMENT LIST (URLs)**](Deployment-list)
+      - [Test deployment list](Test-deployments)
+-->
+
+[About the author](About-the-author) 
+  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
+  - [AI drones](AI-drones)
+
+<!--   - [Stacks + AI (TODO)](Stacks-and-AI) -->
+
+
+
+
+<!--   
+  - [About the author](About-the-author) 
+
+  - [Frontend / Backend list](Inventory)
+  - [Goals](API-sandbox-goals)  
+  - [Rabbit holes](Rabbit-holes) 
+  - [*(Notes)*](https://github.com/terrytaylorbonn/auxdrone/wiki/Selected-deploy-examples)
+- [Stackoverflow survey 2024](Stackoverflow-survey-2024) -->
+
+
+<!--   - xxx[1.3 API-doc annotations](1.3-API-and-API-doc-integration) 
+    - [API concepts](1.0-API-concepts) -->
+
+
+<!--     - [RAG](RAG) 25.0205 -->
+
+
+
+
+<!-- NEW 24.0622 xxxxpm see file _wiki_pagename_cleanup_24.0622_ -->
+<!-- - Updated [15.1 AI Kamikadze](https://github.com/terrytaylorbonn/auxdrone/wiki/15.1-AI-Kamikadze) 24.1224 -->
+
+
+<!--   - [*(IBM/Mule/Apigee/Kong)*](API-management) -->
+<!--
+    - [2.5b AWS CodeCatalyst](2.5b-AWS-CodeCatalyst)   -->
+<!--    - [*(astro.build)*](astro.build)
+    - [*(Django)*](django-vercel) -->
+<!--  - [Deployment examples](Sandbox-components) 
+  - [Concepts](API-sandbox-concepts)
+  - [Rabbit holes](Rabbit-holes)
+  - [1.1 API-docs](1.1-API-doc-only) 24.1214
+
+-->
+
+<!--  - [62.5 Projects/patterns](Part-62.5-AWS-Patterns) 
+    - [*5.2b AWS certification*](5.2b-AWS-certification)
+
+
+**[1 Dev local](1-APIs-and-API-docs)**  
+  - [1.1 API-docs](1.1-API-doc-only) 
+  - [1.2 API](1.2-API-only) 
+  - [1.3 API + API-docs](1.3-API-with-API-doc) 
+  - [1.4 Swagger](3.1-Swagger)
+  - [*(1.5 API todo)*](1.5-API-todo)
+    - [*(astro.build)*](astro.build)
+    - [*(Django)*](django-vercel)
+
+
+**[2 Deploy](2-AWS)**
+  - [2.1 Non-AWS/GCP](1.4-Deploy-(non‐AWS)) 
+  - [2.2 AWS](2.1-AWS-hosted-web-with-API-docs) 
+  - [2.3 GCP](2.3-GCP)
+  - [2.4 Terraform](2.1b-Terraform)
+  - [2.5 CI/CD](3.5-CICD)
+    - [2.5b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
+  - [2.4 Terraform](2.1b-Terraform)
+  - [2.5 CI/CD](3.5-CICD)
+    - [2.5b AWS CodeCatalyst](2.3-AWS-CodeCatalyst)
+  - [*(2.6 Deploy todo)*](2.4-Deploy-todo)
+
+**[3 API management](3-API-management)**
+
+  - [*(2.6 Deploy todo)*](2.4-Deploy-todo)
+
+**[3 API management](3-API-management)**
+   - [*(IBM/Mule/Apigee/Kong)*](API-management)
+
+**[4 Front ends](4-Front-end)**
+
+**[5 Other](3-Code)**
+  - [5.1 Git](3.4-Git)
+  - [5.2 AWS](2.2-AWS-other)
+    - [*AWS certification*](2.4-AWS-certification)
+    - [*AWS todo*](2.5-AWS-todo)
+  - [5.3 Etc](3.6-Etc)
+
+
+
+
+
+
+
+
+
+-->
+
+<!-- was 61 -->
+<!-- - [The goal](The-goal) -->
+
+
+<!-- was 63 
+  - [1.0 Django](1.1b-Django) 
+-->
+<!-- 
+  - [63.0a Demos](63.0a-Demos) 
+  - [63.0b Concepts](63.0b-Concepts) 
+  - [63.3 GraphQL](63.3-GraphQL) 
+  - [63.4 Test (Postman)](63.4-Postman) 
+  - [63.6 API deploy (maybe + built-in doc)](63.6-API-deploy) 
+  - [63.7 Other (Pypi, SDKs, etc)](63.7-SDKs) 
+  - [Notes](63.X-Notes) 
+
+-->
+
+<!-- was 62 -->
+
+<!--
+  - [3.3 Python](3.3-Python)
+  - [3.4 JavaScript](3.2-JavaScript)
+
+
+  - [3.3 Python (WSGI/Django/Flask/FastAPI)](3.3-Python)
+  - [3.4 JS/TS (NodeJS/NextJS/NextJS)](3.2-JavaScript)
+-->
 
 
