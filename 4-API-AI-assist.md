@@ -8,9 +8,9 @@
 
 AI tools (used for the 3 workflow phases) 
 - [0.0 Concepts](4.0-AI-concepts)
-- [0.1 Dev](0.1-AI-dev)
-- [0.2 Doc](0.2-AI-doc)
-- [0.3 Chat](0.3-AI-chat)
+- [0.1 Dev](0.1-AI-dev) (phase #1) 
+- [0.2 Doc](0.2-AI-doc) (phase #2) 
+- [0.3 Chat](0.3-AI-chat) (phase #3) 
 - [(0.5 Notes)](4.5-Notes-AI)
 
 <!-- - [0.4 Other](0.4-AI-other) -->
