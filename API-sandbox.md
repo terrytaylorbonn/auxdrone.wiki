@@ -64,6 +64,7 @@ The final 5 sections are basically my lab notes.
 
 <br>
 
+![image](https://github.com/user-attachments/assets/eab831f0-7515-468f-8e06-975adf20159a)
 
    ![image](https://github.com/user-attachments/assets/fd9ea6f7-4d72-4d1e-94df-6db591859b95)
 
