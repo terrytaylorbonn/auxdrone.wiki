@@ -23,26 +23,22 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-The goal (for mid 2025) is the **[MAIN demo deployment](Main-deployment)**).
+**[MAIN demo deployment](Main-deployment)** is the goal (for mid 2025).
 
 
 ![image](https://github.com/user-attachments/assets/62d1f53b-c6a2-440b-b991-ca62dda4032d)
 
-There will also be a complete set of [demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments).
+[Demo deployments](Deployments) includes all other deployments (active and past).
+
+[Concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) focuses on building the API/API-doc deployment stack and documentation.
 
 
-<br><br>
-
-
-AI API Sandbox section [concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) focuses on building the API/API-doc deployment stack and documentation.
-
-
-- [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 
 
 <br><br>
 
 The final 5 sections are basically my lab notes.
+- [0 API sandbox AI](4-API-AI-assist) (something like [apisjson.org](https://apisjson.org))
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
@@ -55,7 +51,7 @@ The final 5 sections are basically my lab notes.
   - Dedicated hosting platforms (Netlify, Vercel, Render, etc).
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
-- [4 API AI assist](4-API-AI-assist) (something like [apisjson.org](https://apisjson.org))
+- [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [6 Other](6-Other) (Git, other AWS, etc).
 
 <br>
