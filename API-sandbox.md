@@ -13,7 +13,9 @@ Copilot and ChatGPT have been indispensible for research and [test deployments](
 - [documentation creation](2-Doc-org-content) (workflow phase #2)
 - [customized AI chatbots and search](3-ChatMAQ) (workflow phase #3)
 
-The much hyped binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will be a indispensible part of the dev toolset and released products.
+The much hyped binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+- raise the level of abstraction and
+- become a indispensible part of the dev toolset and released products.
 
 That is opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
 
