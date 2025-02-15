@@ -21,14 +21,14 @@
 **[Workflow phases](Concepts-(API-sandbox)-v2) (v2 REORG 25.0214)**
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
-  - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
+  - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
 
 
 **[0 AI (for workflow phases)](4-API-AI-assist) (reorg 25.0215)**
   - [0.0 Concepts](4.0-AI-concepts)
   - [0.1 Dev](0.1-AI-dev)
   - [0.2 Doc](0.2-AI-doc)
-  - [0.3 Chat](0.3-AI-chat)
+  - [0.3 Chat (CusSup)](0.3-AI-chat)
   - [*(0.5 Notes)*](4.5-Notes-AI)
 
 <!-- 
