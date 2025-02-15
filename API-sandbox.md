@@ -30,13 +30,13 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 [Concepts (v2)](Concepts-(API-sandbox)-v2) ([v1](Concepts-(API-sandbox))) focuses on building the API/API-doc deployment stack and documentation.
 
+[0 API sandbox AI](4-API-AI-assist) explains how AI is used for the 
 
 
 
 <br>
 
 The final 5 sections are basically my lab notes.
-- [0 API sandbox AI](4-API-AI-assist) (something like [apisjson.org](https://apisjson.org))
 - [1 APIs/API-docs](1-APIs-and-API-docs) 
   - Creating APIs (REST, GraphQL) and API-docs on the local PC.
   - Tests with API tools (Swagger, Postman, etc).  
