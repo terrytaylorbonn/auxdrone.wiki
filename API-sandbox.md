@@ -9,7 +9,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 Why?
 
-While working on the [MAIN](Main-deployment) deployment, Copilot and ChatGPT were indispensible productivity and maintainability. Not only for [stack, API, API-doc, and website dev](1-Dev-concepts) (workflow phase #1), but also for the actual core focus of the sandbox:
+Copilot and ChatGPT have been indispensible for research and [test deployments](Deployments). Not only for [stack, API, API-doc, and website dev](1-Dev-concepts) (workflow phase #1), but also for the core focus of the sandbox:
 - [documentation creation](2-Doc-org-content) (workflow phase #2)
 - [customized AI chatbots and search](3-ChatMAQ) (workflow phase #3)
 
