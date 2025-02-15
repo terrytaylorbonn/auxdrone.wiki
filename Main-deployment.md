@@ -12,7 +12,7 @@
 
 # 1 GOAL 
 
-The [Concepts](Concepts-(API-sandbox)-v2) section describe the 3 main phases of an AI API sandbox deployment:
+The [Concepts](Concepts-(API-sandbox)-v2) section describes the 3 main phases of an AI API sandbox deployment:
 - Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
 - Phase [#2 Doc org/content](2-Doc-org-content)
 - Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
