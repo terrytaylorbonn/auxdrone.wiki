@@ -38,10 +38,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-[0 API sandbox AI](4-API-AI-assist) explains how AI is used for the 
-- [0.1 Dev](0.1-AI-dev)
-- [0.2 Doc](0.2-AI-doc)
-- [0.3 Chat](0.3-AI-chat)
+[0 AI](4-API-AI-assist) explains how AI is used for the 3 workflow phases.
 
 
 <br>
