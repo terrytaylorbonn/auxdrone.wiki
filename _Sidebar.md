@@ -11,7 +11,7 @@
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
 
-**[Concepts v2 (REORG 25.0214)](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)**
+**[Concepts](Concepts-(API-sandbox)-v2) (v2 REORG 25.0214)**
   - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
