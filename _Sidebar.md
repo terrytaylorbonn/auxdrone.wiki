@@ -24,7 +24,7 @@
   - [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
 
-**[0 API sandbox AI](4-API-AI-assist) (reorg 25.0215)**
+**[0 AI](4-API-AI-assist) (reorg 25.0215)**
   - [0.0 Concepts](4.0-AI-concepts)
   - [0.1 Dev](0.1-AI-dev)
   - [0.2 Doc](0.2-AI-doc)
