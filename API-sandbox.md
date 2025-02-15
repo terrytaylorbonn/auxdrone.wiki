@@ -29,7 +29,7 @@ This conceptual framework is my own, and is a work in progress (WIP). <br><br> !
 
 **[MAIN demo deployment](Main-deployment)** is the goal for mid 2025 ([Demo deployments](Deployments) includes all other deployments active and past).
 
-![image](https://github.com/user-attachments/assets/cf6fdaa5-3e39-411a-8bee-779f23380fd1)
+   ![image](https://github.com/user-attachments/assets/cf6fdaa5-3e39-411a-8bee-779f23380fd1)
 
 
 
