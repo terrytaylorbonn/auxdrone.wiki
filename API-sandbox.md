@@ -7,6 +7,10 @@
 
 Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. I started (gradually) changing the concept to "AI API sandbox" on 25.0203. 
 
+Why?
+
+
+
 <br>
 
 ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b)
