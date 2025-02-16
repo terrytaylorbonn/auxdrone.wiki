@@ -24,14 +24,12 @@ Use AI to
 -------------------------------------
 
 
-# Docs/tutorials (for LLM)
+# My traditional approach to creating docs and tutorials
 
 from https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials
 
 <br> 
 
-My approach to creating docs and tutorials.
-- No AI (requires real intelligence).
 - First create lab notes (docx's in [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) during hands-on exploration of topics.
 - After organization and content have stabilized (requires time): 
   - Convert the lab notes into user docs (docx's).
