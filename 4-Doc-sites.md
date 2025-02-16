@@ -1,9 +1,14 @@
-25.0215 
+25.0216
 
 Creating the non-programmatic doc sites.
 
 Use AI to 
-- create scaffolding
+- create scaffolding for 
+  - QS
+  - GS
+  - dev website
+  - concepts
+  -main webpage
 - scrape, package, and deploy content (to scaffolding)
 
 <br>
