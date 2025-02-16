@@ -1,6 +1,6 @@
 25.0216 (0208) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-Creating the non-programmatic doc sites.
+Create the non-programmatic content (text/diagrams) of the doc sites.
 
 Use AI to 
 - 1 create scaffolding for 
