@@ -22,9 +22,9 @@ Use AI to
 <br>
 
 -------------------------------------
+# NOTES / TODO
 
-
-# My approach to creating docs and tutorials
+## My approach to creating docs and tutorials
 
 from https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials
 
@@ -55,14 +55,14 @@ My tutorial style:
 
 
 
-# CREATING (REPLICATING) / DOCUMENTING DEMOS
+## CREATING (REPLICATING) / DOCUMENTING DEMOS
 
 (need to update this section)
 
 <!--
 <br>
 
-## How traditional videos teach API sandbox topics 
+### How traditional videos teach API sandbox topics 
 
  ![image](https://github.com/user-attachments/assets/eb9efc24-da1d-442c-b2eb-5c730644f21b) 
 
@@ -77,7 +77,7 @@ How I did the 8 hour video
 
 <br>
 
-## My approach
+### My approach
 
 ------------------------------------------     -->
 
@@ -156,7 +156,7 @@ In other words, on day 1 start a demo focusing on the minimum required to make a
 
 --------------
 
-# Notes
+# Notes2
 
 I'd reinterpret some common concepts. For example: An detailed explanation (draft) of an MVC implementation example that explains the confusing terminology (see #901 for details). 
 
