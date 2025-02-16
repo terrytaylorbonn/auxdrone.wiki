@@ -23,9 +23,6 @@ Use AI to
 
 -------------------------------------
 
-<br>
-<br>
-
 
 # Docs/tutorials (for LLM)
 
