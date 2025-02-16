@@ -24,7 +24,7 @@ Use AI to
 -------------------------------------
 
 
-# My traditional approach to creating docs and tutorials
+# My approach to creating docs and tutorials
 
 from https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials
 
