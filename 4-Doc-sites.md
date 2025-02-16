@@ -1,15 +1,22 @@
-25.0216
+25.0216 25.0208 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 Creating the non-programmatic doc sites.
 
 Use AI to 
-- create scaffolding for 
+- 1 create scaffolding for 
   - QS
   - GS
   - dev website
   - concepts
   -main webpage
-- scrape, package, and deploy content (to scaffolding)
+- 2 create the content
+  - search / scrape anything possible
+    - from the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's
+    - from github code (let AI describe it)
+  - ask AI to create org, concepts, etc (just for initial version)
+- 3 redo the content
+  - reorg
+  - write the final intro/concepts material
 
 <br>
 <br>
@@ -20,14 +27,10 @@ Use AI to
 <br>
 <br>
 
-
-
-from https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials
-
-
-25.0208 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 # Docs/tutorials (for LLM)
+
+from https://github.com/terrytaylorbonn/auxdrone/wiki/Docs-tutorials
 
 <br> 
 
