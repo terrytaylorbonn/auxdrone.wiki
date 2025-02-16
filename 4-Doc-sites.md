@@ -20,6 +20,14 @@ Use AI to
 
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 -------------------------------------
 # NOTES / TODO
@@ -49,7 +57,7 @@ My tutorial style:
   - Then fill out the app in stages (deploy often to verify).
   - Use AI wherever possible.
 
-<br><br><br>
+<br>
 
 -----
 
