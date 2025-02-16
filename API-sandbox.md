@@ -12,7 +12,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 - Phase [#2 doc org/content](2-Doc-org-content)
 - Phase [#3 customized AI chatbots and search](3-ChatMAQ)
 
-The much hyped binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases.
 
