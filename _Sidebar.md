@@ -29,6 +29,7 @@
   - [0.1 Dev](0.1-AI-dev)
   - [0.2 Doc](0.2-AI-doc)
   - [0.3 Chat (CusSup)](0.3-AI-chat)
+  - [0.4 Vector DB, etc](0.4-Vector-DB)
   - [*(0.5 Notes)*](4.5-Notes-AI)
 
 <!-- 
