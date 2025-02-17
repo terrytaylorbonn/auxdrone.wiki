@@ -42,11 +42,6 @@
 -->
 
 
-**[1 APIs/API-docs](1-APIs-and-API-docs)**  
-  - [1.0 Concepts](1.0-API-and-API-doc-concepts)
-  - [1.1 APIs](1.1-APIs) 
-  - [1.2 API-docs](1.2-API-docs)
-  - [*(1.4 Notes)*](1.4-Notes)
 
 
 **[2 Stacks/frameworks](2-Stacks-and-frameworks)**
@@ -58,6 +53,11 @@
   - [2.5 Auth/security](2.5-Auth-security)
   - [*(2.6 Notes)*](2.5-Notes)
 
+**[1 APIs/API-docs](1-APIs-and-API-docs)**  
+  - [1.0 Concepts](1.0-API-and-API-doc-concepts)
+  - [1.1 APIs](1.1-APIs) 
+  - [1.2 API-docs](1.2-API-docs)
+  - [*(1.4 Notes)*](1.4-Notes)
 
 
 **[3 API deployment](3-Deployment)**
