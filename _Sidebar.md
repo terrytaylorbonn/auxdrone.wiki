@@ -69,7 +69,7 @@
   - [*(3.6 Notes)*](3.6-Notes)
 
 
-**[4 Doc sites](4-Doc-sites)**
+**[4 Doc/chat sites](4-Doc-sites)**
 
 **[5 API management](5-API-management)**
 
