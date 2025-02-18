@@ -5,7 +5,9 @@
 <br>
 
 
-Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. I changed the name to "AI API sandbox" on 25.0203. I never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the AI drone wiki. Likewise for "AI APIs and API-docs" (or just "APIs and API docs)" and the AI API sandbox wiki.
+Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. I changed the name to "AI API sandbox" on 25.0203. 
+
+I never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the AI drone wiki. Likewise for "AI APIs and API-docs" (or just "APIs and API docs)" and the AI API sandbox wiki.
 
 (AI dev tools) Copilot and ChatGPT have been indispensible in the 3 [dev phases](Concepts-(API-sandbox)-v2) of building sandbox [deployments](Deployments)
 - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev)
