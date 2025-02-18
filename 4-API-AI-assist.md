@@ -6,7 +6,7 @@ When I started the API Sandbox (Sep 2024), it did not include AI. At that time I
 
 Now AI is a central focus of the (renamed in Jan '25) AI API Sandbox.
 
-The goal of this section is to describe (demo) AI usage that could possibly be used in the [3 workflow phases](Concepts-(API-sandbox)-v2) (sections 0.1 - 0.4. Later I will use a few of these demos as the basis for AI usage demos in the [MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) deployment.
+The goal of this section is to describe demos (see sections 0.1 - 0.4) AI usage that could possibly be used in section [3 workflow phases](Concepts-(API-sandbox)-v2). Later I will use a few of these demos as the basis for AI usage demos in the [MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) deployment.
 
 
 <br> 
