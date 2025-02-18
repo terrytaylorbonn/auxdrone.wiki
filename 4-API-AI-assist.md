@@ -12,12 +12,19 @@ The goal of this section is to describe (demo) AI usage that could possibly be u
 <br> 
 
 
-AI tools (used for the 3 workflow phases) 
+Concepts/notes
 - [0.0 Concepts](4.0-AI-concepts)
-- [0.1 Dev](0.1-AI-dev) (phase #1) 
-- [0.2 Doc](0.2-AI-doc) (phase #2) 
-- [0.3 Chat](0.3-AI-chat) (phase #3) 
 - [(0.5 Notes)](4.5-Notes-AI)
+
+AI tools (used for the 3 workflow phases) 
+
+- [0.1 Dev assist](https://github.com/terrytaylorbonn/auxdrone/wiki/0.1-AI-dev)
+- [0.2 Doc gen](https://github.com/terrytaylorbonn/auxdrone/wiki/0.2-AI-doc) 25.0218
+- [0.3 Query/Chat (CusSup)](https://github.com/terrytaylorbonn/auxdrone/wiki/0.3-AI-chat) 25.0218
+- [0.4 Etc (routers, vectorDB](https://github.com/terrytaylorbonn/auxdrone/wiki/0.4-Vector-DB) 25.0218
+
+
+
 
 <!-- - [0.4 Other](0.4-AI-other) -->
 
