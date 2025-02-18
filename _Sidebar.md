@@ -26,8 +26,8 @@
 
 **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)**
   - [0.0 Concepts](4.0-AI-concepts)
-  - [0.1 Dev](0.1-AI-dev)
-  - [0.2 Doc](0.2-AI-doc)
+  - [0.1 Dev assist](0.1-AI-dev)
+  - [0.2 Doc gen](0.2-AI-doc)
   - [0.3 Query/Chat (CusSup)](0.3-AI-chat)
   - [0.4 Vector DB, etc](0.4-Vector-DB)
   - [*(0.5 Notes)*](4.5-Notes-AI)
