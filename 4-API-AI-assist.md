@@ -6,15 +6,11 @@ When I started the API Sandbox (Sep 2024), it did not include AI. At that time I
 
 Now AI is a central focus of the (renamed in Jan '25) AI API Sandbox.
 
-The goal of this section is to describe (demo) AI usage that could possibly be used in the [3 workflow phases](Concepts-(API-sandbox)-v2).  Sections 0.1, 0.2, and 0.3 I will contain links to demos I have done. Later I will use a few of these demos as the basis for AI usage demos in the [MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) deployment.
+The goal of this section is to describe (demo) AI usage that could possibly be used in the [3 workflow phases](Concepts-(API-sandbox)-v2) (sections 0.1 - 0.4. Later I will use a few of these demos as the basis for AI usage demos in the [MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) deployment.
 
 
 <br> 
 
-
-Concepts/notes
-- [0.0 Concepts](4.0-AI-concepts)
-- [(0.5 Notes)](4.5-Notes-AI)
 
 AI tools (used for the 3 workflow phases) 
 
@@ -23,6 +19,10 @@ AI tools (used for the 3 workflow phases)
 - [0.3 Query/Chat (CusSup)](https://github.com/terrytaylorbonn/auxdrone/wiki/0.3-AI-chat) 25.0218
 - [0.4 Etc (routers, vectorDB](https://github.com/terrytaylorbonn/auxdrone/wiki/0.4-Vector-DB) 25.0218
 
+
+Concepts/notes
+- [0.0 Concepts](4.0-AI-concepts)
+- [(0.5 Notes)](4.5-Notes-AI)
 
 
 
