@@ -64,7 +64,7 @@ The tables below list the
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
 | [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | Swagger | two90-express-vite-neupane.onrender.com/api-docs | 290 |
-| [#901](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | swagger  | nine01-devtamin.onrender.com/api-docs |
+| [#290b (#901)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | swagger  | nine01-devtamin.onrender.com/api-docs |
 | [#244](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | swagger | LH:8080/products-api/v1/ui/#/Products/get_all_products  |
 | [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | swagger | render-flask-deployment-qg5s.onrender.com/swagger  |
 
@@ -80,7 +80,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
 | [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | two90-express-vite-neupane.onrender.com/api/create |
-| [#901](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | nine01-devtamin.onrender.com/api/products |
+| [#290b (#901)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | nine01-devtamin.onrender.com/api/products |
 | [#240 FE](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | LH:8000/example/external-api |
 | [#244](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | LH:8080/products-api/v1/products |
 | [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | REST | POST render-flask-deployment-qg5s.onrender.com/add |
@@ -95,7 +95,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
 | [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | EN | Render | OK | two90-express-vite-neupane.onrender.com | techNotesDB |
-| [#901](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | EN | Render | OK | xxx | ?? |
+| [#290b (#901)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | EN | Render | OK | xxx | ?? |
 | [#244](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | Flask (gen'd by SwaggerHub from yaml) | Lhost? | ?? | xxxx | ?? |
 | [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | Flask | Render | OK | render-flask-deployment-qg5s.onrender.com/?  | --- |
 | [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | ENM | Render | OK | xxx | xxx |
@@ -117,8 +117,8 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
-| [#901a](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
-| [#901b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
+| [#290b-a (#901a)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React | Render | OK     | nine01-devtamin.onrender.com     | 901               |
+| [#290b-b (#901b)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React | Render | OK     | nine01-2b-react-for-node-api.onrender.com     | 901               |
 | [#240](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | Django (gen'd from Vercelemplate) | Lhost? | ??     | ??     | 244               |
 | [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) button "Swagger" in footer | React   | Render | OK     | two67-tailwind.onrender.com      | 238 /swagger (25.0122)   |
 | [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) | React   | Render | OK     | technotes-msxi.onrender.com      | 261               |
