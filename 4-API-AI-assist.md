@@ -1,6 +1,6 @@
-25.0215 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0218 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-# 0 AI
+# 0 AI mini-sandbox
 
 When I started the API Sandbox (Sep 2024), it did not include AI. At that time I was also taking a local college course in SW dev (python), and AI was discouraged, considered to be cheating (although it was obvious the prof himself was using it). 
 
