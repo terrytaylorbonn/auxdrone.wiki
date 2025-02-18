@@ -17,7 +17,7 @@ AI tools (used for the 3 workflow phases)
 - [0.1 Dev assist](https://github.com/terrytaylorbonn/auxdrone/wiki/0.1-AI-dev)
 - [0.2 Doc gen](https://github.com/terrytaylorbonn/auxdrone/wiki/0.2-AI-doc) 25.0218
 - [0.3 Query/Chat (CusSup)](https://github.com/terrytaylorbonn/auxdrone/wiki/0.3-AI-chat) 25.0218
-- [0.4 Etc (routers, vectorDB](https://github.com/terrytaylorbonn/auxdrone/wiki/0.4-Vector-DB) 25.0218
+- [0.4 Etc (routers, vectorDB)](https://github.com/terrytaylorbonn/auxdrone/wiki/0.4-Vector-DB) 25.0218
 
 
 Concepts/notes
