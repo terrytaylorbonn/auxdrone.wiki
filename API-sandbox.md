@@ -11,9 +11,13 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 I never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the [AI drone wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones). For the same reason I created this AI API sandbox wiki.
 
-I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->  
+I have 2 main goals 
 - Stack [deployments](Deployments)
-- [Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)
+- [Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) which include
+  - 1 Sites + site docs
+  - 2 Postman docs
+  - 3 AI generated doc content (from my lab note docx files on the Gdrive)
+  - 4 AI chat (using local/remote models with RAG)
 
   ![image](https://github.com/user-attachments/assets/c4673140-f552-42a8-a084-91cb8dd40de6)
 
@@ -40,11 +44,7 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 
   
 
-[Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) include:
-- 1 Sites + site docs
-- 2 Postman docs
-- 3 AI generated doc content (from my lab note docx files on the Gdrive)
-- 4 AI chat (using local/remote models with RAG)
+[Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2).
 
 
 <!--
