@@ -41,10 +41,10 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 <br>
 
 [Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) include:
-- Sites + site docs
-- Postman docs
-- AI generated doc content (from my lab note docx files on the Gdrive)
-- AI chat (using local/remote models with RAG)
+- 1 Sites + site docs
+- 2 Postman docs
+- 3 AI generated doc content (from my lab note docx files on the Gdrive)
+- 4 AI chat (using local/remote models with RAG)
 
 <br>
 
