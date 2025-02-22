@@ -14,9 +14,7 @@
 
 [Stack deployments](Deployments)
   - **[MAIN](Main-deployment) (MERN with API/API-docs)** 25.0222
-  - [Active](Active-deployments)
-  - [Todo](TODO-deployments)
-  - [Deleted](Deleted-deployments)
+  - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
 
 **[Non-stack doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
