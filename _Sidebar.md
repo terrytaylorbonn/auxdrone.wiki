@@ -24,8 +24,6 @@
   - [2 Postman](2-Postman-docs)
   - [3 AI-gen doc content](3-AI-gen-doc-content)
   - [4 AI chat (local/remote model)](4-AI-chat)
-
-
   - Old
     - [2 Doc org/content](2-Doc-org-content)
     - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
