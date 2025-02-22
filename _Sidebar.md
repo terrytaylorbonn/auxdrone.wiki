@@ -73,7 +73,6 @@
   - [4 AI chat (local/remote model)](4-AI-chat)
     - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
   - [*(0.5 Notes)*](4.5-Notes-AI)
-  - Old
     - [0.4 Etc (routers, vectorDB](0.4-Vector-DB) 25.0218
 
 <!-- 
