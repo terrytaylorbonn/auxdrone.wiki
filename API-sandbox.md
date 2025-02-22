@@ -61,6 +61,10 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 -->
 
 The final 6 sections are basically my lab notes.
+<!--   ![image](https://github.com/user-attachments/assets/fd9ea6f7-4d72-4d1e-94df-6db591859b95) -->
+
+<br>
+
 - [2 Stacks/frameworks](2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
   - Base tech (HTML/JS/CSS).
   - Front ends (React, Vue, Angular, etc), what the end-user uses to access the backend.
@@ -77,9 +81,7 @@ The final 6 sections are basically my lab notes.
 - [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [6 Other](6-Other) (Git, other AWS, etc). <br><br>   ![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
 
-<!--   ![image](https://github.com/user-attachments/assets/fd9ea6f7-4d72-4d1e-94df-6db591859b95) -->
 
-<br>
 
 
 
