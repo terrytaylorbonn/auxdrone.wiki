@@ -22,7 +22,7 @@ I have 2 main goals
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases.
 
-<br>
+
 
 ## Lab notes
 
