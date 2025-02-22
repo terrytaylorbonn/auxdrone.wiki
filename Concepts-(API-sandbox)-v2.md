@@ -2,20 +2,26 @@
 
 # Non-stack doc deployments
 
+I classify docs as mainly 2 types:
+- Stack. stack docs (for example, annotations for swagger doc gen) are part of the code. To modify these docs, you must go through the dev processes.
+- Non-stack = all docs that are not part of the MERN code base. This includes web sites, but could also include swagger docs if the actual doc source is a separate JSON file that is not technically part of the codebase.
+
+
+
 <br>
 
-- [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts). Use AI (Copilot) wherever possible.   
-  - Build MERN
-  - Add API
-  - Build API docs scaffolding (with AI?)
-  - Build text doc sites scaffolding (with AI?)
-- [Phase #2 docs](2-Doc-org-content). 
-  - AI-create docs.
+Non-stack docs include
+- 1 Web Sites and docs. Non-AI organization and concepts.
+- 2 Postman collections, docs (and from similar tools).
+- 3 AI reasoning generated. Scrape from Gdrive docx's. Use RAG.
   - Use LLM reasoning to search public and scrape* private text sources.
-  - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
-- [Phase #3 chatbot](3-ChatMAQ). 
-  - Copilot-style chat bot using LLM/RAG.
-  - Scraped* from phase #2 docs.
+  - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). - 4 Chat with 
+    - local model
+    - RAG + GPT, etc (registered user with key)
+    - Copilot-style chat bot using LLM/RAG.
+    - Scraped* from phase #2 docs.
+
+
 
 <br>
 
