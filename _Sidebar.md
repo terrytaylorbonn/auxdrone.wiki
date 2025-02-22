@@ -19,7 +19,7 @@
   - [Deleted](Deleted-deployments)
 
 
-**[Doc (non-stack) deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
+**[Non-stack doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
   - [2 Doc org/content](2-Doc-org-content)
   - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
 
