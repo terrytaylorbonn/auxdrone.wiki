@@ -35,13 +35,10 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 
 [About the author](About-the-author).
 
-<br>
 
 **[MAIN stack deployment](Main-deployment)** is the goal for mid 2025 ([Stack deployments](Deployments) lists all deployments active and past).
 
-<br>
-   
-
+  
 
 [Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) include:
 - 1 Sites + site docs
@@ -49,7 +46,6 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 - 3 AI generated doc content (from my lab note docx files on the Gdrive)
 - 4 AI chat (using local/remote models with RAG)
 
-<br>
 
 <!--
 [Workflow phases (v2)](Concepts-(API-sandbox)-v2) ([v1 "Concepts"](Concepts-(API-sandbox)-OLD)) (for building stack and docs)
