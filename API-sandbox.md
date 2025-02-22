@@ -62,7 +62,7 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 
 The final 6 sections are basically my lab notes. 
 
-<br><br>   ![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
+   ![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
 
 
    
