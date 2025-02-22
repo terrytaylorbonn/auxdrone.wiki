@@ -18,7 +18,7 @@
   - [Deleted](Deleted-deployments)
 
 
-**[Dev phases](Concepts-(API-sandbox)-v2) (v2 REORG 25.0214)**
+**[Dev phases](Concepts-(API-sandbox)-v2) (v3 REORG 25.0222)**
   - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
   - [2 Doc org/content](2-Doc-org-content)
   - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
