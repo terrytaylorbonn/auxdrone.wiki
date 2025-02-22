@@ -32,13 +32,14 @@
 
 **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)**
 
-  - [0.1 Dev assist](0.1-AI-dev)
   - [0.2 Doc gen](0.2-AI-doc) 25.0218
   - [0.3 Query/Chat (CusSup)](0.3-AI-chat) 25.0218
   - [0.4 Etc (routers, vectorDB](0.4-Vector-DB) 25.0218
   - [*(0.5 Notes)*](4.5-Notes-AI)
 
 <!-- 
+  - [0.1 Dev assist](0.1-AI-dev)
+
   - [0.4 Other](0.4-AI-other)
   - [0.0 Incoming](4.0-AI-agents)  
     - [AIEO (AI engine optimization) (WIP)](4.0-API-AI-optimization)  
