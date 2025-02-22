@@ -20,8 +20,15 @@
 
 
 **[Non-stack doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
-  - [2 Doc org/content](2-Doc-org-content)
-  - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
+  - [1 Sites + docs](1-Sites-and-docs)
+  - [2 Postman](2-Postman-docs)
+  - [3 AI-gen doc content](3-AI-gen-doc-content)
+  - [4 AI chat (local/remote model)](4-AI-chat)
+
+
+  - Old
+    - [2 Doc org/content](2-Doc-org-content)
+    - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
 
 
 **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)**
