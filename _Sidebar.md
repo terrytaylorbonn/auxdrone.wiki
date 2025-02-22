@@ -14,7 +14,6 @@
 
 [Stack deployments](Deployments)
   - **[MAIN](Main-deployment) (MERN with API/API-docs)** 25.0222
-     - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
   - [Active](Active-deployments)
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
@@ -25,6 +24,7 @@
   - [Other](Other-doc-deployments)
 
 <!-- 
+     - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
   - [0.1 Dev assist](0.1-AI-dev)
 
   - [0.4 Other](0.4-AI-other)
