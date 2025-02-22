@@ -1,5 +1,7 @@
 25.0218 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
+# AI API Sandbox 
+
 <!-- [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs)  -->
 
 <br>
@@ -9,11 +11,10 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 I never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the AI drone wiki. Likewise for "AI APIs and API-docs" (or just "APIs and API docs)" and the AI API sandbox wiki.
 
-(AI dev tools) Copilot and ChatGPT have been indispensible in the 3 [dev phases](Concepts-(API-sandbox)-v2) of building sandbox [deployments](Deployments)
+(AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building sandbox [deployments](Deployments). <!--
 - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev)
 - Phase [#2 doc org/content](2-Doc-org-content)
-- Phase [#3 customized AI chatbots and search](3-ChatMAQ)
-
+- Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> 
 These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases.
