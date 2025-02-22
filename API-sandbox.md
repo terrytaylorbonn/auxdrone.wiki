@@ -35,7 +35,7 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 **[MAIN stack deployment](Main-deployment)** is the goal for mid 2025 ([Stack deployments](Deployments) lists all deployments active and past).
 
    
-   ![image](https://github.com/user-attachments/assets/e7d14c27-e338-49e9-a299-233e41ab8175)
+   ![image](https://github.com/user-attachments/assets/3844da19-9b2a-4520-b24a-8393e475ea99)
 
 
    ![image](https://github.com/user-attachments/assets/cf6fdaa5-3e39-411a-8bee-779f23380fd1)
