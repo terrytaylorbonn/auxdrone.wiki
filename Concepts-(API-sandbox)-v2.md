@@ -36,11 +36,7 @@ I want to use only as much AI as currently is reasonable (with eyes on the futur
 
 
 
-<br>
-
-![image](https://github.com/user-attachments/assets/33386998-8b32-4e79-b3bb-9fd598959356)
-
-<br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ![image](https://github.com/user-attachments/assets/fa4e994b-943f-4a81-b91c-a44d20c020c1)
 
