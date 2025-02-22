@@ -1,22 +1,29 @@
 25.0222 (0208) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-Create the doc sites that accompany the API/API-docs (API-docs = swagger, in-code annotations, etc).
-
-Docs
+Create the non-MERN docs
   - [4.1 Sites + docs](1-Sites-and-docs)
-    - **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)** 
   - [4.2 Postman](2-Postman-docs)
   - [4.3 AI-gen doc content](3-AI-gen-doc-content)
-    - [2 Doc org/content](2-Doc-org-content)
   - [4.4 AI chat (local/remote model)](4-AI-chat)
-    - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
   - [*(4.5 Notes)*](4.5-Notes-AI)
-    - [0.4 Etc (routers, vectorDB](0.4-Vector-DB) 25.0218
 
 
 
 
 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+-------------------------------------
 
 
 
@@ -37,32 +44,6 @@ Use AI to
   - reorg
   - write the final intro/concepts material
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
 -------------------------------------
 
