@@ -11,10 +11,10 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 I ([About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)) never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the [AI drone wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones). For the same reason I created this AI API sandbox wiki.
 
-(AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building 
+I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->  
 - Stack [deployments](Deployments)
 - [Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2)
-<!-- - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev) - Phase [#2 doc org/content](2-Doc-org-content) - Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+<!-- - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev) - Phase [#2 doc org/content](2-Doc-org-content) - Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> (AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases.
 
