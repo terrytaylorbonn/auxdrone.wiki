@@ -1,18 +1,18 @@
-25.0214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0222 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br>
 
 #### This deployment is a WIP.
 
-- 1 GOAL
+- 1 Stack overview 
 - 2 URLs 
 - 3 Deployment status (some localhost only) + screenshots
 
 <br>
 
-# 1 GOAL 
+# 1 Stack overview
 
-The [Concepts](Concepts-(API-sandbox)-v2) section describes the 3 main phases of an AI API sandbox deployment:
+<!-- The [Concepts](Concepts-(API-sandbox)-v2) section describes the 3 main phases of an AI API sandbox deployment:
 - Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
 - Phase [#2 Doc org/content](2-Doc-org-content)
 - Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
@@ -20,6 +20,8 @@ The [Concepts](Concepts-(API-sandbox)-v2) section describes the 3 main phases of
 <br>
 
 ## Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
+-->
+
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
 - focusing on demo'ing all aspects of the API-docs/APIs and  
