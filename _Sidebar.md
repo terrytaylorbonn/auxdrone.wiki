@@ -37,7 +37,7 @@
 
 
 
-**[2 Stacks/frameworks](2-Stacks-and-frameworks)**
+**[#2 Stacks/frameworks](2-Stacks-and-frameworks)**
   - [2.0 Concepts](2.0-Stacks-and-frameworks-concepts)
   - [2.1 Base](2.1-Base) (HTML,JS,CSS)
   - [2.2 Frontend](2.2-Frontend) (React, Vue, Angular)
@@ -46,7 +46,7 @@
   - [2.5 Auth/security](2.5-Auth-security)
   - [*(2.6 Notes)*](2.5-Notes)
 
-**[1 Stack APIs/API-docs](1-APIs-and-API-docs)**  
+**[#1 Stack APIs/API-docs](1-APIs-and-API-docs)**  
   - [1.0 Concepts](1.0-API-and-API-doc-concepts)
   - [1.1 APIs](1.1-APIs) 
   - [1.2 API-docs](1.2-API-docs)
