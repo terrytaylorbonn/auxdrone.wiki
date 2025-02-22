@@ -12,7 +12,7 @@
 
 
 [Stack deployments](Deployments)
-  - **[MAIN](Main-deployment) (MERN + API + API-docs)** 25.0222
+  - **[MAIN](Main-deployment) (MERN + API/API-docs)** 25.0222
      - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
   - [Active](Active-deployments)
   - [Todo](TODO-deployments)
