@@ -72,7 +72,7 @@ The final 6 sections are basically my lab notes.
   - Dedicated hosting platforms (Netlify, Vercel, Render, etc).
   - AWS/GCP/Azure (also using Terraform).
   - CI/CD.
-- [4 Doc/chat sites (WIP)](4-Doc-sites)
+- [4 (Non-MERN, non-code) Doc/chat sites (WIP)](4-Doc-sites)
 - [5 API management](5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [6 Other](6-Other) (Git, other AWS, etc). <br><br>   ![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
 
