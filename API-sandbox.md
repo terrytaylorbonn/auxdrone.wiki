@@ -32,14 +32,21 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 
 <br>
 
-**[MAIN demo deployment](Main-deployment)** is the goal for mid 2025 ([Demo deployments](Deployments) includes all other deployments active and past).
+**[MAIN stack deployment](Main-deployment)** is the goal for mid 2025 ([Stack deployments](Deployments) includes all other deployments active and past).
 
    ![image](https://github.com/user-attachments/assets/cf6fdaa5-3e39-411a-8bee-779f23380fd1)
 
+<br>
 
+[Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) include:
+- Sites + site docs
+- Postman docs
+- AI generated doc content (from my lab note docx files on the Gdrive)
+- AI chat (using local/remote models with RAG)
 
 <br>
 
+<!--
 [Workflow phases (v2)](Concepts-(API-sandbox)-v2) ([v1 "Concepts"](Concepts-(API-sandbox)-OLD)) (for building stack and docs)
 - [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
 - [2 Doc org/content](2-Doc-org-content)
@@ -49,18 +56,18 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 
 [0 AI](4-API-AI-assist) explains how AI is used for the 3 workflow phases.
 
-
 <br>
+-->
 
 The final 6 sections are basically my lab notes.
-- [1 APIs/API-docs](1-APIs-and-API-docs) 
-  - Creating APIs (REST, GraphQL) and API-docs on the local PC.
-  - Tests with API tools (Swagger, Postman, etc).  
 - [2 Stacks/frameworks](2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
   - Base tech (HTML/JS/CSS).
   - Front ends (React, Vue, Angular, etc), what the end-user uses to access the backend.
   - Full stack (MERN).
   - Any other backend / server-side frameworks (Javascript, Python).
+- [1 APIs/API-docs](1-APIs-and-API-docs) 
+  - Creating APIs (REST, GraphQL) and API-docs on the local PC.
+  - Tests with API tools (Swagger, Postman, etc).  
 - [3 Deployment](3-Deployment). Deployment on remote hosts including
   - Dedicated hosting platforms (Netlify, Vercel, Render, etc).
   - AWS/GCP/Azure (also using Terraform).
