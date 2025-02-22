@@ -53,7 +53,7 @@
   - [*(1.4 Notes)*](1.4-Notes)
 
 
-**[3 Stack (API) deployment](3-Deployment)**
+**[#3 Stack (API) deployment](3-Deployment)**
   - [3.1 Free (not AWS/GCP)](3.1-Free-deployment-(not-AWS-GCP)) 
   - [3.2 AWS](3.2-AWS-deployment)
   - [3.3 GCP (/Azure)](3.3-GCP-deployment)
@@ -62,7 +62,7 @@
   - [*(3.6 Notes)*](3.6-Notes)
 
 
-**[4 Non-stack doc/API/AI (WIP)](4-Doc-sites)**
+**[#4 Non-stack doc/API/AI (WIP)](4-Doc-sites)**
   - [4.1 Sites + docs](1-Sites-and-docs)
     - **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)** 
   - [4.2 Postman](2-Postman-docs)
