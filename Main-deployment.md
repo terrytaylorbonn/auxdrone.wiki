@@ -29,6 +29,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
 
+<!-- 
 <br>
 
 ## Phase [#2 Doc org/content](2-Doc-org-content)
@@ -50,7 +51,7 @@ FUTURE: Use AI for chatBOT (detailed instructions to questions) using RAG (Integ
 
 ![image](https://github.com/user-attachments/assets/80c91cf1-6dde-4f6d-bf22-a0fdd236818c)
 
-
+-->
 
 <br><br>
 
