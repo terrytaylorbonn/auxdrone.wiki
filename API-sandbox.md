@@ -2,17 +2,14 @@
 
 # AI API Sandbox 
 
-<!-- [(after spending a year building AI drones)](Why-the-switch-from-drones-to-APIs)  -->
-
 <br>
-
 
 Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. I changed the name to "AI API sandbox" on 25.0203. 
 
 I never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the [AI drone wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones). For the same reason I created this AI API sandbox wiki.
 
 I have 2 main goals 
-- Stack [deployments](Deployments)
+- **[MAIN stack deployment](Main-deployment)** is the goal for mid 2025 ([Stack deployments](Deployments) lists all deployments active and past).
 - [Non-stack doc deployments](Concepts-(API-sandbox)-v2) which include
   - 1 Sites + site docs
   - 2 Postman docs
@@ -21,54 +18,11 @@ I have 2 main goals
 
   ![image](https://github.com/user-attachments/assets/c4673140-f552-42a8-a084-91cb8dd40de6)
 
-<br>
+<br><br>
 
-<!-- - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev) - Phase [#2 doc org/content](2-Doc-org-content) - Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> (AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
-- raise the level of abstraction and
-- become a indispensible part of the dev toolset and product releases.
-
-<!-- That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b) -->
-
-
-
-<br>
-
-## AI API sandbox wiki overview
-
-
-
-[About the author](About-the-author).
-
-
-**[MAIN stack deployment](Main-deployment)** is the goal for mid 2025 ([Stack deployments](Deployments) lists all deployments active and past).
-
-  
-
-[Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2).
-
-
-<!--
-[Workflow phases (v2)](Concepts-(API-sandbox)-v2) ([v1 "Concepts"](Concepts-(API-sandbox)-OLD)) (for building stack and docs)
-- [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
-- [2 Doc org/content](2-Doc-org-content)
-- [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
-
-<br>
-
-[0 AI](4-API-AI-assist) explains how AI is used for the 3 workflow phases.
-
-<br>
--->
-
-<br>
-
-The final 6 sections are basically my lab notes. 
+## The final 6 sections are basically my lab notes. 
 
    ![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
-
-
-   
-
 
 - [2 Stacks/frameworks](2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
   - Base tech (HTML/JS/CSS).
@@ -228,5 +182,22 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
   - Deployment list (with URLs)
 -->
 
+<!--
+[Workflow phases (v2)](Concepts-(API-sandbox)-v2) ([v1 "Concepts"](Concepts-(API-sandbox)-OLD)) (for building stack and docs)
+- [1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
+- [2 Doc org/content](2-Doc-org-content)
+- [3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
+<br>
+
+[0 AI](4-API-AI-assist) explains how AI is used for the 3 workflow phases.
+
+<br>
+-->
+
+<!-- - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev) - Phase [#2 doc org/content](2-Doc-org-content) - Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> (AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+- raise the level of abstraction and
+- become a indispensible part of the dev toolset and product releases.
+
+<!-- That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b) -->
 
