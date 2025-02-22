@@ -22,13 +22,13 @@ I have 2 main goals
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases.
 
+<br>
 
+###= Lab notes
 
-<br><br>
+The final 6 sections are basically my lab notes. 
 
-### Lab notes
-
-The final 6 sections are basically my lab notes. <br>  ![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
+![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
 
 - [2 Stacks/frameworks](2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
   - Base tech (HTML/JS/CSS).
