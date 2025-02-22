@@ -31,7 +31,7 @@ I have 2 main goals <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -->
 
 ## AI API sandbox wiki overview
 
-<br>
+
 
 [About the author](About-the-author).
 
