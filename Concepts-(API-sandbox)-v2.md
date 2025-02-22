@@ -27,6 +27,7 @@ Non-stack docs include
     - Copilot-style chat bot using LLM/RAG.
     - Scraped* from phase #2 docs.
 
+![image](https://github.com/user-attachments/assets/10527458-7591-4ed3-bb06-ee8c986aa2ed)
 
 
 <br>
