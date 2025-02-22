@@ -21,7 +21,7 @@
 
 
 **[Non-stack doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
-  - [MAIN doc](Main-doc-deployments)
+  - **[MAIN](Main-doc-deployments)**
   - [Other](Other-doc-deployments)
 
 <!-- 
