@@ -28,7 +28,7 @@ I have 2 main goals
 
 The final 6 sections are basically my lab notes. 
 
-![image](https://github.com/user-attachments/assets/7e42ddfb-260b-45f8-ab15-1ad21e9bfc12)
+![image](https://github.com/user-attachments/assets/d1b8bebd-ee54-4e4b-a3a0-b20f07a54d09)
 
 - [2 Stacks/frameworks](2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. This part focuses on 
   - Base tech (HTML/JS/CSS).
