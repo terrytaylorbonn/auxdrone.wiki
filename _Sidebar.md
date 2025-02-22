@@ -46,14 +46,14 @@
   - [2.5 Auth/security](2.5-Auth-security)
   - [*(2.6 Notes)*](2.5-Notes)
 
-**[1 APIs/API-docs](1-APIs-and-API-docs)**  
+**[1 Stack APIs/API-docs](1-APIs-and-API-docs)**  
   - [1.0 Concepts](1.0-API-and-API-doc-concepts)
   - [1.1 APIs](1.1-APIs) 
   - [1.2 API-docs](1.2-API-docs)
   - [*(1.4 Notes)*](1.4-Notes)
 
 
-**[3 API deployment](3-Deployment)**
+**[3 Stack (API) deployment](3-Deployment)**
   - [3.1 Free (not AWS/GCP)](3.1-Free-deployment-(not-AWS-GCP)) 
   - [3.2 AWS](3.2-AWS-deployment)
   - [3.3 GCP (/Azure)](3.3-GCP-deployment)
