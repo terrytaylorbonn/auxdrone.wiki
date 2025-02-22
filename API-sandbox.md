@@ -24,7 +24,7 @@ I have 2 main goals
 
 <br>
 
-###= Lab notes
+## Lab notes
 
 The final 6 sections are basically my lab notes. 
 
