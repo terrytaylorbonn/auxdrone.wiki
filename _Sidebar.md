@@ -12,7 +12,7 @@
 
 
 [Deployments](Deployments)
-  - **[MAIN](Main-deployment) (+ API + API-docs)**
+  - **[MAIN](Main-deployment) (incl API/API-docs)**
   - [Active](Active-deployments)
   - [Todo](TODO-deployments)
   - [Deleted](Deleted-deployments)
