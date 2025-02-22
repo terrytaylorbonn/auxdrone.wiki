@@ -3,7 +3,7 @@
 ------------
 
 **[AI API sandbox](API-sandbox)**
-  - [Why AI? (0.0 Concepts)](4.0-AI-concepts)
+  - [**Core concepts** (0.0 Concepts)](4.0-AI-concepts)
   - [*(Notes)*](Notes)
 
 [About the author](About-the-author) 
