@@ -2,6 +2,10 @@
 
 # Non-stack doc deployments
 
+- [MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
+- [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-doc-deployments)
+
+
 I classify docs as mainly 2 types:
 - Stack. stack docs (for example, annotations for swagger doc gen) are part of the code. To modify these docs, you must go through the dev processes.
 - Non-stack = all docs that are not part of the MERN code base. This includes web sites, but could also include swagger docs if the actual doc source is a separate JSON file that is not technically part of the codebase.
