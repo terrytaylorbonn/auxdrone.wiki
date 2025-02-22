@@ -18,6 +18,12 @@ I have 2 main goals
 
   ![image](https://github.com/user-attachments/assets/c4673140-f552-42a8-a084-91cb8dd40de6)
 
+(AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+- raise the level of abstraction and
+- become a indispensible part of the dev toolset and product releases.
+
+
+
 <br><br>
 
 ## The final 6 sections are basically my lab notes. 
@@ -195,9 +201,7 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
 <br>
 -->
 
-<!-- - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev) - Phase [#2 doc org/content](2-Doc-org-content) - Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> (AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
-- raise the level of abstraction and
-- become a indispensible part of the dev toolset and product releases.
+<!-- - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev) - Phase [#2 doc org/content](2-Doc-org-content) - Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> 
 
 <!-- That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b) -->
 
