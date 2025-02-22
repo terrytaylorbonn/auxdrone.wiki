@@ -1,4 +1,4 @@
-25.0218 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0222 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 # AI API Sandbox 
 
@@ -9,7 +9,7 @@
 
 Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos. I changed the name to "AI API sandbox" on 25.0203. 
 
-I ([About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)) never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the [AI drone wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones). For the same reason I created this wiki about AI API docs.
+I ([About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)) never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the [AI drone wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones). For the same reason I created this AI API sandbox wiki.
 
 (AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building 
 - Stack [deployments](Deployments)
