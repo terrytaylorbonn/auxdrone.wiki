@@ -13,7 +13,7 @@
 
 
 [Stack deployments](Deployments)
-  - **[MAIN](Main-deployment) (MERN with API/API-docs)** 25.0222
+  - **[MAIN (MERN with API/API-docs)](Main-deployment)** 25.0222
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
 
