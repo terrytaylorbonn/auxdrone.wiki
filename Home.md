@@ -1,4 +1,4 @@
-25.0215 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0221 [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br>
 
@@ -9,10 +9,10 @@ This wiki focuses on the following 2 main topics:
 - **[AI API sandbox](API-sandbox)**. I started the sandbox in Sep 2024 (after spending a year building [AI drones](AI-drones)), focusing on tech demos for APIs, API-docs, and the surrounding ecosystem. Main sections:
   - [About the author](About-the-author)
   - Deployments (especially the **[MAIN demo deployment](Main-deployment)**)
-  - Workflow phases
-  - 0 AI (tools/techniques used during the workflow phases)
-  - 1 APIs/API-docs 
+  - Dev phases
+  - 0 AI mini-sandbox 
   - 2 Stacks/frameworks 
+  - 1 APIs/API-docs 
   - 3 Deployment (of the APIs/API-docs, stacks/frameworks)  
   - 4 Doc sites 
   - 5 API management 
