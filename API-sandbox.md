@@ -13,7 +13,7 @@ I never found a useful "AI drone getting started" (or even just a "drone GS"), a
 
 I have 2 main goals 
 - Stack [deployments](Deployments)
-- [Non-stack doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2) which include
+- [Non-stack doc deployments](Concepts-(API-sandbox)-v2) which include
   - 1 Sites + site docs
   - 2 Postman docs
   - 3 AI generated doc content (from my lab note docx files on the Gdrive)
