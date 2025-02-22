@@ -10,6 +10,7 @@ I classify docs as mainly 2 types:
 - Stack. stack docs (for example, annotations for swagger doc gen) are part of the code. To modify these docs, you must go through the dev processes.
 - Non-stack = all docs that are not part of the MERN code base. This includes web sites, but could also include swagger docs if the actual doc source is a separate JSON file that is not technically part of the codebase.
 
+   ![image](https://github.com/user-attachments/assets/81fc44fd-d731-4d9c-8db9-5cc93e860820)
 
 
 <br>
@@ -26,7 +27,6 @@ Non-stack docs include
     - Copilot-style chat bot using LLM/RAG.
     - Scraped* from phase #2 docs.
 
-   ![image](https://github.com/user-attachments/assets/81fc44fd-d731-4d9c-8db9-5cc93e860820)
 
 
 <br>
