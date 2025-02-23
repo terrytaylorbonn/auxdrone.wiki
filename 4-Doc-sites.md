@@ -10,6 +10,10 @@ Create the non-MERN docs
 - [(4.7 Notes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5-Notes-AI)
 
 
+![image](https://github.com/user-attachments/assets/6845d384-94a3-436d-b5a1-fd02e14c71b2)
+
+
+
 <!--
   - [4.1 Sites + docs](1-Sites-and-docs)
   - [4.2 Postman](2-Postman-docs)
