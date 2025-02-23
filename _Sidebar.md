@@ -72,7 +72,7 @@
     - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
   - [*(4.5 Notes)*](4.5-Notes-AI)
     - [0.4 Etc (routers, vectorDB](0.4-Vector-DB) 25.0218
-
+    [(0.5 Notes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5-Notes-AI)
 <!-- 
     - [0.2 Doc gen](0.2-AI-doc) 25.0218
     - [0.3 Query/Chat (CusSup)](0.3-AI-chat) 25.0218
