@@ -63,7 +63,8 @@
 
 
 **[#4 Non-stack doc/API/AI (WIP)](4-Doc-sites)**
-  - [4.1 Sites + docs](1-Sites-and-docs)
+  - [4.1a Sites](1-Sites-and-docs)
+  - [4.1b Docs](1b-Docs)
   - [4.2 Postman](2-Postman-docs)
   - [4.3 AI-gen doc content](3-AI-gen-doc-content)
   - [4.4 AI chat (local/remote model)](4-AI-chat)
