@@ -29,7 +29,7 @@ I have 2 main goals
 
 ## Lab notes
 
-The final 6 sections are basically my lab notes. 
+The final 6 sections are basically my lab notes (*I hope to feed some version of these into an AI RAG to either generate docs or for chat*). 
 
 ![image](https://github.com/user-attachments/assets/d1b8bebd-ee54-4e4b-a3a0-b20f07a54d09)
 
