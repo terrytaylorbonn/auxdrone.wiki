@@ -14,15 +14,20 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 ### Main deployment goals (2) 
 
-- **[MAIN stack deployment](Main-deployment)** is the goal for mid 2025 ([Stack deployments](Deployments) lists all deployments active and past).
+MAIN is the goal for mid 2025 ([Stack deployments](Deployments) lists all deployments active and past)
+
+- [MAIN stack deployment](Main-deployment).
+  - #2 Stack
+  - #1 APIs/API-docs
+  - #3 Deployment 
 - [MAIN non-stack doc deployments](Concepts-(API-sandbox)-v2) which include
-  - 1 Sites + site docs
-  - 2 Postman docs
-  - 3 AI generated doc content (from my lab note docx files on the Gdrive)
-  - 4 AI chat (using local/remote models with RAG)
+  - #4.1 Sites + site docs
+  - #4.2 Postman docs
+  - #4.3 AI generated doc content (from my lab note docx files on the Gdrive)
+  - #4.4 AI chat (using local/remote models with RAG)
 
   ![image](https://github.com/user-attachments/assets/8b11084c-0e6c-4bd6-849f-1c729d1a1242)
-  ![image](https://github.com/user-attachments/assets/c4673140-f552-42a8-a084-91cb8dd40de6)
+
 
 <!-- (AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
 - raise the level of abstraction and
