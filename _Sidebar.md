@@ -69,9 +69,9 @@
   - [4.3 AI-gen doc content](3-AI-gen-doc-content)
   - [4.4 AI chat (local/remote model)](4-AI-chat)
   - [4.5 RAG](3-ChatMAQ)
-    - [4.5b RAG notes/diagrams](4.5b-RAG-notes-diagrams) 
   - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB) 25.0218
   - [*(4.7 Notes)*](4.5-Notes-AI)
+    - [4.7b RAG notes/diagrams](4.5b-RAG-notes-diagrams) 
 <!-- 
     - [2 Doc org/content](2-Doc-org-content)
     - **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)** 
