@@ -13,13 +13,13 @@
   - [4.1 Sites + docs](1-Sites-and-docs)
   - [4.2 Postman](2-Postman-docs)
   - [4.3 AI-gen doc content](3-AI-gen-doc-content)
-    - [2 Doc org/content](2-Doc-org-content)
   - [4.4 AI chat (local/remote model)](4-AI-chat)
     - [3 Chat (CusSup) (MAQ/LLM/RAG)](3-ChatMAQ)
   - [*(4.5 Notes)*](4.5-Notes-AI)
     - [0.4 Etc (routers, vectorDB](0.4-Vector-DB) 25.0218
     - [(0.5 Notes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5-Notes-AI)
 <!-- 
+    - [2 Doc org/content](2-Doc-org-content)
     - **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)** 
     - [0.2 Doc gen](0.2-AI-doc) 25.0218
     - [0.3 Query/Chat (CusSup)](0.3-AI-chat) 25.0218
