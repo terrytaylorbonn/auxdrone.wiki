@@ -1,8 +1,10 @@
-25.0214 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0223 (0214) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+# 4.5 RAG
 
 (was 3 Chat (CusSup) (MAQ/LLM/RAG))
 
-# Why RAG?
+## Why RAG?
 
 (many of the following ideas below are my own non-expert concepts; not sure if they are correct)
 
