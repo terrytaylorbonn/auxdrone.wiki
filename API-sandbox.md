@@ -25,7 +25,7 @@ I never found a useful "AI drone getting started" (or even just a "drone GS"), a
 
   ![image](https://github.com/user-attachments/assets/c4673140-f552-42a8-a084-91cb8dd40de6)
 
-<!-- (AI dev tools) Copilot and ChatGPT have been indispensible for <!-- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of --> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+<!-- (AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases. -->
 
