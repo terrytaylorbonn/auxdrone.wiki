@@ -16,8 +16,7 @@
   - [4.4 AI chat (local/remote model)](4-AI-chat)
   - [4.5 RAG (was 3 Chat (CusSup) (MAQ/LLM/RAG))](3-ChatMAQ)
   - [4.6 Etc (routers, vectorDB](0.4-Vector-DB) 25.0218
-  - [*(4.5 Notes)*](4.5-Notes-AI)
-    - [(0.5 Notes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5-Notes-AI)
+  - [*(4.7 Notes)*](4.5-Notes-AI)
 <!-- 
     - [2 Doc org/content](2-Doc-org-content)
     - **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)** 
