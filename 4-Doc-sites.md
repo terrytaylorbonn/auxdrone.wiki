@@ -2,7 +2,7 @@
 
 Create the non-MERN docs
 - [4.1 Sites + docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-Sites-and-docs)
-- [4.2 Postman](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Postman-docs)
+- [4.2 Postman / API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Postman-docs)
 - [4.3 AI-gen doc content](https://github.com/terrytaylorbonn/auxdrone/wiki/3-AI-gen-doc-content)
 - [4.4 AI chat (local/remote model)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-AI-chat)
 - [4.5 RAG](https://github.com/terrytaylorbonn/auxdrone/wiki/3-ChatMAQ)
