@@ -198,3 +198,89 @@ API Testing - Mock Api for QA Engineers and SDET
 
 xxxx
 -->
+
+---------------
+
+25.0215 (0121) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+# 0.0 Concepts
+
+
+<br> 
+
+what ai is not: They Are Lying To You... [Awesome](https://www.youtube.com/@awesome-coding) https://www.youtube.com/watch?v=m0J8smwFvPI
+
+but, ai could eventually avoid tool lock in:  https://youtu.be/aTXdXIEFx6c?t=524
+
+![image](https://github.com/user-attachments/assets/db0e03a8-7d7a-41ed-8573-b4ec1197c2b1)
+
+
+
+
+
+<br> <br> <br> <br> <br> <br> <br> <br> <br> 
+
+----------------------
+
+Content
+- 1 AI search engines are priceless
+- 2 Can AI cover Swagger / GraphQL ?
+- 3 Integrate LLM into site
+- 4 Train LLM against site docs
+
+<br> 
+
+### 1 AI search engines are priceless
+
+The binary algorithms of AI have 0 intelligence and could never have created the API sandbox (or ZiptieAI drone) wikis (AI "training" and "learning" also  have nothing in common with human training and learning). But they could now "train" on the content, repackage, add TTS and STT (speech to text), OCR, etc, and then make it much easier to replicate these wikis. 
+
+These AI tools are still basically **glorified search engines** (with genAI to patch things together) with TTS/STT front end. Note that the Google AI websites are STILL the typical google chaos, with no AI to help get started :) . Copilot focues on code, adding all the real intelligence that went in to building compilers.
+
+**But that search engine aspect is priceless**. AI does all the searching through the endless verbose and confusing official documentation so that you dont have to. AI tools simply give you
+- Answers to your questions
+- Real-world examples (based on your existing code!)
+
+For those who repack manufacturers content into user-friendly instructions, AI is a real threat:
+- The End of Tutorials? This Free AI Changes How You Learn Software Forever | Google AI Studio [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) https://youtu.be/3cvczHJSRNs?t=429
+
+
+<br>
+
+
+### 2 Can AI cover Swagger / GraphQL ?
+
+- Swagger does not provide complete API directions.. could AI do this? (I have always done this in documentation; but readers always go to the Swagger as source of truth).
+- How to train AI to provide exact GraphQL query to exact questions?
+
+
+<br>
+
+### 3 Integrate LLM into site
+
+- Searching the site ??? how?
+- Can I train an LLM against my own website docs / API-docs?
+- The goal: AI assist for the website product
+
+
+<br>
+
+### 4 Train LLM against site docs
+
+https://apisjson.org/
+
+![image](https://github.com/user-attachments/assets/a0be1a52-74c5-45ef-9305-1d91fea8e5f2)
+
+<br><br>
+
+![image](https://github.com/user-attachments/assets/afd782d7-9a69-4453-8fb8-28464c49fe9f)
+
+
+## AIEO (AI engine optimization; not seen this term anywhere, but makes sense)
+
+How to get your product docs / API-docs optimized for AI code tools (Copilot, ChatGPT, etc).
+
+https://apisjson.org/
+
+As I understand such a JSON file for a site would define the API in a much more complete format than Swagger or GraphQL. THe webcrawlers discover this file, train thair AI tool on it, then users can use standard AI tools (Copilot, GPT, Gemini, Claude.ai, etc) to get detailed targetedanswers to specific API use cases for your site. BINGO!
+
+
