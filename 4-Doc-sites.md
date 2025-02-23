@@ -10,6 +10,7 @@ Create the non-MERN docs
 - [4.3 AI-gen doc content](https://github.com/terrytaylorbonn/auxdrone/wiki/3-AI-gen-doc-content)
 - [4.4 AI chat (local/remote model)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-AI-chat)
 - [4.5 RAG](https://github.com/terrytaylorbonn/auxdrone/wiki/3-ChatMAQ)
+  - [4.5b RAG notes/diagrams](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5b-RAG-notes-diagrams)
 - [4.6 Etc (routers, vectorDB)](https://github.com/terrytaylorbonn/auxdrone/wiki/0.4-Vector-DB) 25.0218
 - [(4.7 Notes)](https://github.com/terrytaylorbonn/auxdrone/wiki/4.5-Notes-AI)
 
