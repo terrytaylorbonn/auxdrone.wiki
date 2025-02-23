@@ -1,9 +1,13 @@
 25.0218 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
+# 4.3 AI-gen doc content
+
+----------------
+
 <br> 
 
-# Generate docs with AI (LLM reasoning)
+## Generate docs with AI (LLM reasoning)
 
 Use LLM "reasoning" (on the right in diagram below) to research/collect/create initial doc content.
 
