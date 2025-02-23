@@ -14,9 +14,9 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 ### Main deployment goals (2) 
 
-MAIN is the goal for mid 2025 ([Stack deployments](Deployments) lists all deployments active and past)
+MAIN is the goal for mid 2025.
 
-- [MAIN stack deployment](Main-deployment).
+- [MAIN stack deployment](Main-deployment)  ([Stack deployments](Deployments) lists all deployments active and past)
   - #2 Stack
   - #1 APIs/API-docs
   - #3 Deployment 
