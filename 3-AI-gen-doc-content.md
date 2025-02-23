@@ -39,7 +39,7 @@ Note: I am currently investigating how to use AI (RAG/LLMs) to "scrape" text fro
 - 1 query
 
 
-## 1 QUERY [#317](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+## 1 QUERY [MOVIE DB #317](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 ### 1.1 local DB
