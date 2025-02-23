@@ -7,7 +7,7 @@
   - [About the author](About-the-author) 
     - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
     - [AI drones](AI-drones)
-  - [*(Notes)*](Notes)
+
 
 
 
@@ -90,7 +90,7 @@
   - [*(6.3 Notes)*](6.3-Notes)
     - [*(LIN ONLY)*](LIN-only)
   - [Reverse engineering (APIs/sites)](Reverse-engineering)
-
+  - [*(Notes)*](Notes)
 
 
 
