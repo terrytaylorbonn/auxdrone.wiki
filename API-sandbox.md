@@ -12,7 +12,6 @@ I never found a useful "AI drone getting started" (or even just a "drone GS"), a
 
 ### AI API sandbox [core concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts)
 
-
 <br>
 
 ### Main deployment goals (2) 
