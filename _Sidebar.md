@@ -4,11 +4,11 @@
 
 **[AI API sandbox](API-sandbox)**
   - [**Core concepts**](4.0-AI-concepts)
+  - [About the author](About-the-author) 
+    - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
+    - [AI drones](AI-drones)
   - [*(Notes)*](Notes)
 
-[About the author](About-the-author) 
-  - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
-  - [AI drones](AI-drones)
 
 
 
