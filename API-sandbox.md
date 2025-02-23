@@ -8,7 +8,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-### AI API sandbox [core concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts)
+### AI API sandbox [core concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts) 
 
 <br>
 
@@ -16,11 +16,11 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 MAIN is the goal for mid 2025.
 
-- [MAIN stack deployment](Main-deployment)  ([Stack deployments](Deployments) lists all deployments active and past)
+- [MAIN stack deployment](Main-deployment) ([Stack deployments](Deployments) lists all deployments active and past) includes
   - #2 Stack
   - #1 APIs/API-docs
   - #3 Deployment 
-- [MAIN non-stack doc deployments](Concepts-(API-sandbox)-v2) which include
+- [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) includes
   - #4.1 Sites + site docs
   - #4.2 Postman docs
   - #4.3 AI generated doc content (from my lab note docx files on the Gdrive)
