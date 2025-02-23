@@ -1,8 +1,13 @@
 25.0218 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+# 4.4 AI chat
 
 
-# Phase #3 Chat (MAQ/LLM/RAG)
+---------
+
+
+
+## Phase #3 Chat (MAQ/LLM/RAG)
 
 Use LLM "chat" (on the middle in diagram below) (I've been working on learning-by-demo).
   - Use LLM/RAG and the "scraped" text from phase #2.
