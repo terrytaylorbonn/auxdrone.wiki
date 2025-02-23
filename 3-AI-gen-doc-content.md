@@ -1,7 +1,7 @@
 25.0218 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 - 1 query
-- 2 chat
+
 
 ## 1 QUERY [#317](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
@@ -31,7 +31,3 @@ Note: limited results because vectors only for limited DB entries to avoid costs
 ![image](https://github.com/user-attachments/assets/926ed1e4-e056-44cb-acfb-8241e37fbbc4)
 
 
-
-
-
-## 2 CHAT
