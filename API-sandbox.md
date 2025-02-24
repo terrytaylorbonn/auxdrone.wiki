@@ -25,6 +25,7 @@ The following 2 deployments are the goal for mid 2025.
   - #4.2 Postman docs
   - #4.3 AI generated doc content (from my lab note docx files on the Gdrive)
   - #4.4 AI chat (using local/remote models with RAG)
+  - #4.5 RAG
 
   ![image](https://github.com/user-attachments/assets/8b11084c-0e6c-4bd6-849f-1c729d1a1242)
 
