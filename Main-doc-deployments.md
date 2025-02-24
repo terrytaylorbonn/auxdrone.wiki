@@ -1,8 +1,11 @@
 25.0223 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-On this page put links to the main doc deployments
+This page lists the (non-stack) doc deployments.
 
-- 1 Web Sites and docs
+- 1 Web Sites and docs (these are test or out of date; they will be updated in March 2025) 
+  - 1.1 ziptieai.com. Main site. Jekyll-based hosted on Github. Currently the old version of the drone website.
+  - 1.2 blog.ziptieai.com. A simple Hugo test deployment hosted on Github.
+  - 1.3 docs.ziptieai.com. An RTD (ReadTheDocs) deployment.
 - 2 Postman collections, docs (and from similar tools)
 - 3 AI reasoning generated
 - 4 Chat 
@@ -17,6 +20,13 @@ On this page put links to the main doc deployments
 ## 1.2 blog.ziptieai.com
 
 ![image](https://github.com/user-attachments/assets/551ea636-820d-4091-80f8-95f3f9f506da)
+
+Note: I was really impressed by the simple style of the blog at lilianweng.github.io (AI topics). It was created with Hugo. I dont have the source files for Lilian's blogsite, so it might take some time to format my blog to look like hers. Not a fan of Hugo, but since she is using it I thought it might be worth a try.
+
+![image](https://github.com/user-attachments/assets/89885061-b993-486f-b86f-9e6266c2c0fa)
+
+
+
 
 ## 1.3 docs.ziptieai.com
 
