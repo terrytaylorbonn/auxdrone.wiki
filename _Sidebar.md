@@ -18,9 +18,9 @@
 
 **[Non-stack doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
   - **[MAIN](Main-doc-deployments)**
-  - [Other](Other-doc-deployments)
 
 <!-- 
+  - [Other](Other-doc-deployments)
      - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
   - [0.1 Dev assist](0.1-AI-dev)
 
