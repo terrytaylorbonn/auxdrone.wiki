@@ -43,8 +43,15 @@ An RTD (ReadTheDocs) deployment.
 
 # 2 Postman collections, docs (and from similar tools)
 
+Not sure what this would look like. Just provide a collection.... 
 
 ![image](https://github.com/user-attachments/assets/322cbf27-6d17-4854-9016-8e467959fa3a)
+
+... or publish docs on the web (under ziptieai.com subdomain).
+
+![image](https://github.com/user-attachments/assets/b570813e-0005-405d-8786-fa20fe2cef52)
+
+
 
 
 
