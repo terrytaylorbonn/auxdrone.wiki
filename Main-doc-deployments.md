@@ -49,6 +49,9 @@ Not sure what this would look like. Just provide a collection....
 
 ... or publish docs on the web (under ziptieai.com subdomain).
 
+![image](https://github.com/user-attachments/assets/40316907-1170-4a79-92c6-71480d714376)
+
+
 ![image](https://github.com/user-attachments/assets/b570813e-0005-405d-8786-fa20fe2cef52)
 
 
