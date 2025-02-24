@@ -34,17 +34,13 @@ Note: I was really impressed by the simple style of the blog at lilianweng.githu
 
 ![image](https://github.com/user-attachments/assets/89885061-b993-486f-b86f-9e6266c2c0fa)
 
-
-
-
 ## 1.3 docs.ziptieai.com
 
 An RTD (ReadTheDocs) deployment.
 
 ![image](https://github.com/user-attachments/assets/7e8c5411-2694-416a-9688-8fa38414f51c)
 
-
-
+<br>
 
 # 2 Postman collections, docs (and from similar tools)
 
@@ -56,21 +52,18 @@ An RTD (ReadTheDocs) deployment.
 
 ![image](https://github.com/user-attachments/assets/40316907-1170-4a79-92c6-71480d714376)
 
-
 ![image](https://github.com/user-attachments/assets/b570813e-0005-405d-8786-fa20fe2cef52)
 
-
-
-
-
+<br>
 
 # 3 AI reasoning generated
 
+<br>
 
 # 4 Chat 
 
 
-
+<br>
 
 
 
