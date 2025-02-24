@@ -14,6 +14,8 @@ This page lists the (non-stack) doc deployments.
 
 ** with RAG content scraped from Gdrive docx's?
 
+<br><br>
+
 # 1 Web Sites and docs
 
 ## 1.1 ziptieai.com
