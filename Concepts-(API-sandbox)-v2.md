@@ -3,7 +3,7 @@
 # Non-stack doc deployments
 
 - [MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
-- [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-doc-deployments)
+<!-- - [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/Other-doc-deployments) -->
 
 
 I classify docs as mainly 2 types:
