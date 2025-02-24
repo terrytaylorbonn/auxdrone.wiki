@@ -7,9 +7,12 @@ This page lists the (non-stack) doc deployments.
   - 1.2 blog.ziptieai.com. A simple Hugo test deployment hosted on Github.
   - 1.3 docs.ziptieai.com. An RTD (ReadTheDocs) deployment.
 - 2 Postman collections, docs (and from similar tools)
-- 3 AI reasoning generated
-- 4 Chat 
+  - 2.1 Provide a collection 
+  - 2.2 Publish docs (ziptieai.com subdomain)
+- 3 AI-generated doc content **  
+- 4 AI chat **
 
+** with RAG content scraped from Gdrive docx's?
 
 # 1 Web Sites and docs
 
@@ -43,11 +46,11 @@ An RTD (ReadTheDocs) deployment.
 
 # 2 Postman collections, docs (and from similar tools)
 
-Not sure what this would look like. Just provide a collection.... 
+## 2.1 Provide a collection 
 
 ![image](https://github.com/user-attachments/assets/322cbf27-6d17-4854-9016-8e467959fa3a)
 
-... or publish docs on the web (under ziptieai.com subdomain).
+## 2.2 Publish docs (ziptieai.com subdomain)
 
 ![image](https://github.com/user-attachments/assets/40316907-1170-4a79-92c6-71480d714376)
 
