@@ -18,7 +18,7 @@ On this page put links to the main doc deployments
 
 ![image](https://github.com/user-attachments/assets/551ea636-820d-4091-80f8-95f3f9f506da)
 
-## 1.3 docs.ziptai.com
+## 1.3 docs.ziptieai.com
 
 ![image](https://github.com/user-attachments/assets/7e8c5411-2694-416a-9688-8fa38414f51c)
 
