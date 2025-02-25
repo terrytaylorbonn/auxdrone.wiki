@@ -8,7 +8,7 @@ This page lists the (non-stack) doc deployments.
   - 1.3 [docs.ziptieai.com](https://docs.ziptieai.com). An RTD (ReadTheDocs) deployment.
 - 2 Postman collections, docs (and from similar tools)
   - 2.1 Provide a collection 
-  - 2.2 Publish docs (ziptieai.com subdomain)
+  - 2.2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
 - 3 AI-generated doc content **  
 - 4 AI chat **
 - 5 Agents / RAG
