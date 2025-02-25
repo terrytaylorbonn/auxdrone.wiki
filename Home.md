@@ -12,7 +12,7 @@ This wiki focuses on 2 topics.
   - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-disclaimers)
   - [About the author](About-the-author)
   - Stack deployments (especially the **[MAIN STACK](Main-deployment)**)
-  - Doc deployments ([MAIN DOC](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments))
+  - Doc deployments (**[MAIN DOC](Main-doc-deployments)**)
   - Lab notes 
     - #2 Stacks/frameworks 
     - #1 APIs/API-docs 
