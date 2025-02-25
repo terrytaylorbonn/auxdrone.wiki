@@ -47,9 +47,11 @@ AI excels at tasks that humans dont, and will enable humans (unburdened by cumbe
 <br>
 
 
+
+
 ### EMBRACE THE FUTURE! 
 
-
+I recently took a community college class that discouraged AI usage. It was the typical class where I was supposed to spend hours figuring out how to do low level assignments to earn "points". Outdated demos with limited info (that I was supposed to struggle for). No more. I not only use AI, but its a primary focus. 
 
 <!-- 
 Thus this AI API sandbox
