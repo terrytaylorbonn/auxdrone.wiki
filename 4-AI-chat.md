@@ -3,9 +3,13 @@
 # 4.4 AI chat
 
 
+![image](https://github.com/user-attachments/assets/e8038854-3653-4743-b3ed-20ed4dc8f162)
+
+<br> <br> 
+
 ---------
 
-
+<br> <br> 
 
 ## Phase #3 Chat (MAQ/LLM/RAG)
 
