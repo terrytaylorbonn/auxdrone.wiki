@@ -94,7 +94,8 @@ The man-machine interface will evolve. The copilot will accurately interpret non
 
 *Below: The latest tech for robot tracking of human input.* 
 
-![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)
+![image](https://github.com/user-attachments/assets/a51daeca-324d-4002-8d5f-506261010e71)  ![image](https://github.com/user-attachments/assets/bcad61a1-0342-47d8-a75c-d18c944c811a)
+
 
 
 
