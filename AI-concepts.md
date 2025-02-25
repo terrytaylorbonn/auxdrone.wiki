@@ -2,7 +2,7 @@
 
 People are only human. 
 
-And AI is only a misnomer for binary logic that only simulates intelligence. 
+And AI is only a misnomer for binary logic can only simulate intelligence. 
 
 
 
