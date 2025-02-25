@@ -1,4 +1,4 @@
-25.0223 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+25.0224 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 # AI API Sandbox 
 
@@ -27,7 +27,7 @@ The following 2 deployments are the goal for mid 2025.
   - #4.4 AI chat (using local/remote models with RAG)
   - #4.5 RAG
 
-  ![image](https://github.com/user-attachments/assets/8b11084c-0e6c-4bd6-849f-1c729d1a1242)
+  ![image](https://github.com/user-attachments/assets/97722cc4-39d9-4899-97aa-1251b587809e)
 
 
 <!-- (AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
