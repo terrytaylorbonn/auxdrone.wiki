@@ -4,8 +4,7 @@ Contact:
 - [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/terry-taylor-biz)
 
-Recent projects:
-- AI API sandbox
+Other recent projects:
 - [AI drones](AI-drones)
 
 <br>
