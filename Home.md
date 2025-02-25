@@ -11,8 +11,8 @@ This wiki focuses on 2 topics.
   - [Sandbox concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts)
   - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-disclaimers)
   - [About the author](About-the-author)
-  - Stack deployments (especially the **[MAIN demo deployment](Main-deployment) (MERN)**)
-  - Non-stack doc deployments 
+  - Stack deployments (especially the **[MAIN STACK](Main-deployment) (MERN)**)
+  - Doc deployments ([MAIN DOC](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) 
   - 2 Stacks/frameworks 
   - 1 APIs/API-docs 
   - 3 Deployment (of the APIs/API-docs, stacks/frameworks)  
