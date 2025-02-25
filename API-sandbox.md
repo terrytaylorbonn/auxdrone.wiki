@@ -29,12 +29,14 @@ The following 2 deployments are the main goal for mid 2025.
   - #2 Stack (FrontEnd (FE), Backend (BE), and database (DB))
   - #1 APIs / API-docs (code annotations)
   - #3 Deployment 
-- [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) includes
+- [Doc deployments (MAIN)](Main-doc-deployments) includes
   - #4.1 Sites + site docs
   - #4.2 API docs (json/yaml) / Postman
   - #4.3 AI generated doc content (from my lab note docx files on the Gdrive)
   - #4.4 AI chat (using local/remote models with RAG)
   - #4.5 RAG
+
+<!-- [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) -->
 
   ![image](https://github.com/user-attachments/assets/4f6c1990-ceae-483c-8534-bb9ce664ce22)
 
