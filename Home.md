@@ -14,11 +14,11 @@ This wiki focuses on 2 topics.
   - Stack deployments (especially the **[MAIN STACK](Main-deployment)**)
   - Doc deployments ([MAIN DOC](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments))
   - Lab notes 
-    - 2 Stacks/frameworks 
-    - 1 APIs/API-docs 
-    - 3 Deployment (of the APIs/API-docs, stacks/frameworks)  
-    - 4 Doc/chat sites 
-    - 5 API management 
+    - #2 Stacks/frameworks 
+    - #1 APIs/API-docs 
+    - #3 Deployment (of the APIs/API-docs, stacks/frameworks)  
+    - #4 Doc/chat sites 
+    - #5 API management 
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
