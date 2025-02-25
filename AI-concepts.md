@@ -12,10 +12,11 @@ My personal take on AI:
 
 ![image](https://github.com/user-attachments/assets/7b1cc3fe-e643-4823-a955-03ec4dace801)
 
-
 LLM (large language models) are basically a digital version of the old library card catalogs. But a vastly larger catalog (with thousands of indexing dimensions) that works at light speed. It has no intelligence. Garbage in, garbage out.  AI could not have created this wiki. But without AI, neither could I (or it would have taken me literally at least 10 times longer). Everything I talk about on this wiki runs on dumb binary logic that wont run unless all the details are correctly setup.
 
 <br><br>
+
+
 
 ![image](https://github.com/user-attachments/assets/e1dc30fd-447e-4e86-918e-2d903de2dec9)
 
