@@ -7,7 +7,9 @@ This wiki focuses on 2 topics.
 <br>
 
 
-- **[AI API sandbox](API-sandbox)**. I started the sandbox in Sep 2024 (after spending a year building [AI drones](AI-drones)), focusing on tech demos for APIs, API-docs, and the surrounding ecosystem. Main sections:
+- **[AI API sandbox](API-sandbox)**. I started the sandbox in Sep 2024 (after spending a year building [AI drones](AI-drones)), focusing on tech demos for APIs, API-docs, and the surrounding ecosystem. 
+
+<!-- Main sections:
   - [Sandbox concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts)
   - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-disclaimers)
   - [About the author](About-the-author)
@@ -18,7 +20,7 @@ This wiki focuses on 2 topics.
     - #1 APIs/API-docs 
     - #3 Deployment (of the APIs/API-docs, stacks/frameworks)  
     - #4 Doc/chat sites 
-    - #5 API management 
+    - #5 API management -->
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
