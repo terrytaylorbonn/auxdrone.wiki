@@ -9,6 +9,9 @@ LLM (large language models) are basically a digital version of the old library c
 
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers. Without programming skills you are at their mercy (and Jensen knows that).
 
+![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
+
+
 AI excels at tasks that humans dont, and will enable humans to focus on a much broader range of activity (SW dev activity that AI will never master in our lifetimes). Summed up well a Youtube [video](https://youtu.be/aTXdXIEFx6c):
 
    ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
