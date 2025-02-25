@@ -1,6 +1,8 @@
-25.0126 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0225 (0126) [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-
+Contact:
+- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/terry-taylor-biz)
 
 Recent activities:
 - [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
