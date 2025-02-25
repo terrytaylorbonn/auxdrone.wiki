@@ -1,4 +1,4 @@
-25.0223 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0225 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This page lists the (non-stack) doc deployments.
 
@@ -57,6 +57,10 @@ An RTD (ReadTheDocs) deployment.
 <br>
 
 # 3 AI reasoning generated
+
+![image](https://github.com/user-attachments/assets/f5c003ee-a5be-4df2-b32a-5e97e97a3f79)
+
+
 
 <br>
 
