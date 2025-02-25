@@ -3,8 +3,8 @@
 ------------
 
 **[AI API sandbox](API-sandbox)**
-  - [**Core sandbox concepts**](4.0-AI-concepts)
-  - [Core AI concepts](AI-disclaimers) 25.0225
+  - [**Sandbox concepts**](4.0-AI-concepts)
+  - [AI concepts](AI-disclaimers) 25.0225
   - [About the author](About-the-author) 
     - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
     - [AI drones](AI-drones)
