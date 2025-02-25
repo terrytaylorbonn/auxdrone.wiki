@@ -29,7 +29,7 @@ The following 2 deployments are the main goal for mid 2025.
   - #2 Stack (FrontEnd (FE), Backend (BE), and database (DB))
   - #1 APIs / API-docs (code annotations)
   - #3 Deployment 
-- [Doc deployments (MAIN)](Main-doc-deployments) includes
+- [Doc deployments (MAIN)](Main-doc-deployments) include
   - #4.1 Sites + site docs
   - #4.2 API docs (json/yaml) / Postman
   - #4.3 AI generated doc content (from my lab note docx files on the Gdrive)
