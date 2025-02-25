@@ -5,6 +5,9 @@ My personal take on AI:
 - AI is only a misnomer for binary logic that only simulates intelligence. 
 - Together they are magic.
 
+![image](https://github.com/user-attachments/assets/7f521391-d649-4427-96dc-2ca5599a045e)
+
+
 LLM (large language models) are basically a digital version of the old library card catalogs. But a vastly larger catalog (with thousands of indexing dimensions) that works at light speed. It has no intelligence. Garbage in, garbage out.  AI could not have created this wiki. But without AI, neither could I (or it would have taken me literally at least 10 times longer). Everything I talk about on this wiki runs on dumb binary logic that wont run unless all the details are correctly setup.
 
 ![image](https://github.com/user-attachments/assets/e1dc30fd-447e-4e86-918e-2d903de2dec9)
