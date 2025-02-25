@@ -74,10 +74,7 @@ An RTD (ReadTheDocs) deployment.
 
 # 5 Agents / RAG
 
-
-
-![image](https://github.com/user-attachments/assets/556b952a-b398-4fcb-b06e-24be409e0ff2)
-
+![image](https://github.com/user-attachments/assets/baf0ac62-8733-4212-8fd6-6a637a4285f9)
 
 
 
