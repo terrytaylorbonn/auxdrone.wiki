@@ -21,7 +21,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-### Main deployment goal 
+### Deployments
 
 The following 2 deployments are the goal for mid 2025.
 
