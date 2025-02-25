@@ -1,10 +1,11 @@
 25.0225 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-People are only human. 
+My personal take on AI:
+- People are only human. 
+- AI is only a misnomer for binary logic that only simulates intelligence. 
+- Together they are magic.
 
-And AI is only a misnomer for binary logic can only simulate intelligence. 
-
-
+Jensen Huang (Nvidia founder) recently said that 
 
 
 
