@@ -23,9 +23,9 @@ AI has no intelligence. Garbage in, garbage out.  AI could not have created this
 
 <br><br>
 
-![image](https://github.com/user-attachments/assets/9d5818cc-2c92-4021-b3cf-704b4c75ce96)
-
 But AI helps me avoid "Garbage in" from the sorry state of most SW product docs. It used to take days or weeks to sift through doc verbiage to find the answer to a small problem. The docs were written by tech writers who did not use the product with input from dev/marketing. To get answers to questions you have to pay (a lot of) $ and wait for an expert. Now AI answers your questions anytime for free.
+
+![image](https://github.com/user-attachments/assets/9d5818cc-2c92-4021-b3cf-704b4c75ce96)
 
 <br><br>
 
