@@ -7,6 +7,9 @@ My personal take on AI:
 
 LLM (large language models) are basically a digital version of the old library card catalogs. But a vastly larger catalog (with thousands of indexing dimensions) that works at light speed. It has no intelligence. Garbage in, garbage out.  AI could not have created this wiki. But without AI, neither could I (or it would have taken me literally at least 10 times longer). Everything I talk about on this wiki runs on dumb binary logic that wont run unless all the details are correctly setup.
 
+![image](https://github.com/user-attachments/assets/e1dc30fd-447e-4e86-918e-2d903de2dec9)
+
+
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers. Without programming skills you are at their mercy (and Jensen knows that).
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
