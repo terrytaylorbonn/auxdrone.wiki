@@ -5,9 +5,13 @@ My personal take on AI:
 - AI is only a misnomer for binary logic that only simulates intelligence. 
 - Together they are magic.
 
-Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required.
+Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required.   
 
-Yea, right. Sounds like those that said we'd all have self-driving cars in a few years. 
+Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers. 
+
+LLM (large language models) are basically a digital version of the old library card catalogs. But a vastly larger catalog (with thousands of indexing dimensions) that works at light speed. It has no intelligence. Garbage in, garbage out. 
+
+AI could not have created this wiki. But without AI, neither could I (or it would have taken me literally at least 10 times longer).
 
 
 
