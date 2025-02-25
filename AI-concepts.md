@@ -18,7 +18,7 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
 
 
-AI excels at tasks that humans dont, and will enable humans to focus on a much broader range of activity (SW dev activity that AI will never master in our lifetimes). Summed up well a Youtube [video](https://youtu.be/aTXdXIEFx6c?t=506):
+AI excels at tasks that humans dont, and will enable humans to focus on a much broader range of activity (SW dev activity that AI will never master in our lifetimes). Summed up well in a Youtube [video](https://youtu.be/aTXdXIEFx6c?t=506), future programmers will have to 
 
    ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
