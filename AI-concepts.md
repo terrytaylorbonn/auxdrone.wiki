@@ -47,7 +47,7 @@ AI excels at tasks that humans dont, and will enable humans (unburdened by cumbe
 <br>
 
 
-#### EMBRACE THE FUTURE! 
+### EMBRACE THE FUTURE! 
 
 
 
