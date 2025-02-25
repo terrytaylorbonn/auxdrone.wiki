@@ -32,6 +32,7 @@ https://youtu.be/aTXdXIEFx6c?t=479
 
 ----
 
+# NOTES
 
 
 
