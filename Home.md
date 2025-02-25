@@ -2,7 +2,7 @@
 
 <br>
 
-This wiki focuses on the following 2 main topics:
+This wiki focuses on 2 topics.
 
 <br>
 
