@@ -17,6 +17,9 @@ This page lists the (non-stack) doc deployments.
 
 *Note about # 3 and 5 above: I would probably not trust AI generated doc content or agents to do much automatically without human supervision (just like I would not trust a self-driving car). At least at the current stage of development. But realistic applications are endless as shown in the last screenshot on this page.*
 
+![image](https://github.com/user-attachments/assets/19800db3-c1d2-4450-bed2-15009e94a960)
+
+
 
 <br>
 
