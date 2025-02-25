@@ -2,7 +2,7 @@
 
 This page sums up my personal take on AI.
 
-<br><br>
+<br>
 
 - People are only human. 
 - AI is only a misnomer for binary logic that only simulates intelligence. 
