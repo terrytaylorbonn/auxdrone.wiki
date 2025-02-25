@@ -28,8 +28,12 @@ AI excels at tasks that humans dont, and will enable humans (unburdened by cumbe
 
    ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
+Thus this AI API sandbox
+- Focuses on API-docs (and APIs)
+- Uses AI tools wherever possible
+- A sandbox that strives to get hands-on experience with as many tools as possible
 
-
+![image](https://github.com/user-attachments/assets/90490d04-e820-4bb1-abc1-346bc7106359)
 
 
 
