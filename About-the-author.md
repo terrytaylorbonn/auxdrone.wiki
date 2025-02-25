@@ -4,8 +4,8 @@ Contact:
 - [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/terry-taylor-biz)
 
-Recent activities:
-- [APIs/API-docs/stacks using AI](APIs-API‐docs-stacks-using-AI)
+Recent projects:
+- AI API sandbox
 - [AI drones](AI-drones)
 
 <br>
