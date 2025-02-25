@@ -15,7 +15,7 @@ This page lists the (non-stack) doc deployments.
 
 ** With RAG content scraped from Gdrive docx's by agents?
 
-Note about # 3 and 5 above: I would probably not trust AI generated doc content or agents to do much automatically without human supervision (just like I would not trust a self-driving car). At least at the current stage of development. But realistic applications are endless as shown in the last pic on this page.
+*Note about # 3 and 5 above: I would probably not trust AI generated doc content or agents to do much automatically without human supervision (just like I would not trust a self-driving car). At least at the current stage of development. But realistic applications are endless as shown in the last screenshot on this page.*
 
 
 <br>
