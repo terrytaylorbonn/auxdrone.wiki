@@ -68,7 +68,7 @@
   - [4.2 Postman / API docs](2-Postman-docs)
   - [4.3 AI-gen doc content](3-AI-gen-doc-content)
   - [4.4 AI chat (local/remote model)](4-AI-chat)
-  - [4.5 RAG](3-ChatMAQ)
+  - [4.5 RAG / Agents](3-ChatMAQ)
     - [4.5b RAG notes/diagrams](4.5b-RAG-notes-diagrams) 
   - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB) 25.0218
   - [*(4.7 Notes)*](4.5-Notes-AI)
