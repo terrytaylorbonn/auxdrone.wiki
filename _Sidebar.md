@@ -14,12 +14,12 @@
 
 
 [Stack deployments](Deployments)
-  - **[MAIN stack](Main-deployment)** 25.0222
+  - **[MAIN STACK](Main-deployment)** 25.0222
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
 
 **[Doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
-  - **[MAIN docs](Main-doc-deployments) 25.0224**
+  - **[MAIN DOC](Main-doc-deployments) 25.0224**
 
 <!--  (MERN with API/API-docs)
   - [Other](Other-doc-deployments)
