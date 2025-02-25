@@ -4,7 +4,7 @@
 
 **[AI API sandbox](API-sandbox)**
   - [**Core concepts**](4.0-AI-concepts)
-  - [AI disclaimers](AI-disclaimers) 25.0225
+  - [AI: The good, bad, ugly](AI-disclaimers) 25.0225
   - [About the author](About-the-author) 
     - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)
     - [AI drones](AI-drones)
