@@ -23,6 +23,3 @@ Non-stack docs include
   - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
 - 4.4 Copilot-style chat bot using LLM/RAG with local or remote model (registered user with key)
 - 4.5 Agent / RAG 
-
-![image](https://github.com/user-attachments/assets/10527458-7591-4ed3-bb06-ee8c986aa2ed)
-
