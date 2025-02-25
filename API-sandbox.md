@@ -12,7 +12,9 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 
 <br>
 
-### AI API sandbox [core concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts) 
+### AI API sandbox [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts) 
+
+and [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) / [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 
 <br>
 
