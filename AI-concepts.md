@@ -14,12 +14,6 @@ LLM (large language models) are basically a digital version of the old library c
 AI could not have created this wiki. But without AI, neither could I (or it would have taken me literally at least 10 times longer).
 
 
-
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
-----
-
 ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 https://youtu.be/aTXdXIEFx6c?t=479
@@ -32,6 +26,12 @@ https://youtu.be/aTXdXIEFx6c?t=479
 - 3 The near term emergence of true AI "copilots"  
 
 <br>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+----
+
 
 
 
