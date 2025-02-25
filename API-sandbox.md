@@ -27,7 +27,7 @@ The following 2 deployments are the goal for mid 2025.
   - #4.4 AI chat (using local/remote models with RAG)
   - #4.5 RAG
 
-  ![image](https://github.com/user-attachments/assets/97722cc4-39d9-4899-97aa-1251b587809e)
+  ![image](https://github.com/user-attachments/assets/4f6c1990-ceae-483c-8534-bb9ce664ce22)
 
 
 <!-- (AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
