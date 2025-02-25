@@ -23,19 +23,17 @@ That last point shows the immense value of AI that I have discovered while putti
 NOTE: AI was not so useful when creating AI drones, because my real challenges were with the open-source-SW / Chinese-component drones that had limited useful documentation for the AI to "scrape".
 
 
-
-
-![image](https://github.com/user-attachments/assets/94f429f0-a537-4226-82d3-6b685b94d7d2)
+![image](https://github.com/user-attachments/assets/03806ec1-dd8a-405b-8345-984618526aa1)
 
 <br><br> <br><br> <br><br> <br><br> <br><br> <br><br> <br><br> 
 
 
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+<!-- 
 When I started the API Sandbox (Sep 2024), it did not include AI. At that time I was also taking a local college course in SW dev (python), and AI was discouraged, considered to be cheating (although it was obvious the prof himself was using it).
 
 Now AI is a central focus of the (renamed in Jan '25) AI API Sandbox.
 
 The goal of this section is to describe demos (see sections 0.1 - 0.4) AI usage that could possibly be used in section [3 workflow phases](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts-(API-sandbox)-v2). Later I will use a few of these demos as the basis for AI usage demos in the [MAIN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) deployment.
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+-->
 
 
