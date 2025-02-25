@@ -33,7 +33,8 @@ Thus this AI API sandbox
 - Uses AI tools wherever possible
 - A sandbox that strives to get hands-on experience with as many tools as possible
 
-![image](https://github.com/user-attachments/assets/90490d04-e820-4bb1-abc1-346bc7106359)
+![image](https://github.com/user-attachments/assets/90490d04-e820-4bb1-abc1-346bc7106359) ![image](https://github.com/user-attachments/assets/31603732-ce84-49b0-a52f-d6e0f2ab99db)
+
 
 
 
