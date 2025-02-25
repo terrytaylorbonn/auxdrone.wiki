@@ -10,34 +10,34 @@ This page sums up my personal take on AI.
 
 ![image](https://github.com/user-attachments/assets/7f521391-d649-4427-96dc-2ca5599a045e)
 
-<br><br>
+<br>
 
 
 LLM (large language models) are basically a digital version of the old library card catalogs. But a vastly larger catalog (with thousands of indexing dimensions) that works at light speed. without AI, neither could I (or it would have taken me literally at least 10 times longer). Everything I talk about on this wiki runs on dumb binary logic that wont run unless all the details are correctly setup. I need info quick, and AI delivers.
 
 ![image](https://github.com/user-attachments/assets/7b1cc3fe-e643-4823-a955-03ec4dace801)
 
-<br><br>
+<br>
 
 AI has no intelligence. Garbage in, garbage out.  AI could not have created this wiki.
 
 ![image](https://github.com/user-attachments/assets/e1dc30fd-447e-4e86-918e-2d903de2dec9)
 
 
-<br><br>
+<br>
 
 But AI helps me avoid "Garbage in" from the sorry state of most SW product docs. It used to take days or weeks to sift through doc verbiage to find the answer to a small problem. The docs were written by tech writers who did not use the product with input from dev/marketing. To get answers to questions you have to pay (a lot of) $ and wait for an expert. Now AI answers your questions anytime for free.
 
 ![image](https://github.com/user-attachments/assets/9d5818cc-2c92-4021-b3cf-704b4c75ce96)
 
-<br><br>
+<br>
 
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?). Without programming skills you are at their mercy ("vendor lockin", one of Jensen's favorite concepts).
 
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
 
-<br><br>
+<br>
 
 
 AI excels at tasks that humans dont, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. As summed up well in this [video](https://youtu.be/aTXdXIEFx6c?t=506), future devs will 
