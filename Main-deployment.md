@@ -29,9 +29,10 @@ The diagram below shows the different components/tech that are part of the main 
 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
 
+![image](https://github.com/user-attachments/assets/e038de15-50fb-4060-9d4e-b9eb681300dc)
 
 
-<!-- 
+<!-- ===================================================
 <br>
 
 ## Phase [#2 Doc org/content](2-Doc-org-content)
