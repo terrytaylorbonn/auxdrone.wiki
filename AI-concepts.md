@@ -5,7 +5,9 @@ My personal take on AI:
 - AI is only a misnomer for binary logic that only simulates intelligence. 
 - Together they are magic.
 
-Jensen Huang (Nvidia founder) recently said that 
+Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required.
+
+Yea, right. Sounds like those that said we'd all have self-driving cars in a few years. 
 
 
 
