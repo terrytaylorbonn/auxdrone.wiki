@@ -52,7 +52,7 @@ An RTD (ReadTheDocs) deployment.
 
 ![image](https://github.com/user-attachments/assets/322cbf27-6d17-4854-9016-8e467959fa3a)
 
-## 2.2 Publish docs (ziptieai.com subdomain)
+## 2.2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
 
 ![image](https://github.com/user-attachments/assets/40316907-1170-4a79-92c6-71480d714376)
 
