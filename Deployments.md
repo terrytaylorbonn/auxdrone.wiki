@@ -9,7 +9,6 @@ One of the main goals of this site are tech demo deployments.
 - [Todo](TODO-deployments). Localhost deployments that have not been deployed.
 - [Deleted](Deleted-deployments). Deployments that were deleted (mainly AWS to save costs).
 
-![image](https://github.com/user-attachments/assets/e038de15-50fb-4060-9d4e-b9eb681300dc)
 
 
 
