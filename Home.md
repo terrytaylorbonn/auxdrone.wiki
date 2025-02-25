@@ -31,10 +31,10 @@ This wiki focuses on 2 topics.
   - Drone simulation 
   - FPV and Pixhawk drone builds
   - Drone AI / autonomous flight (I flight tested a Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
-  - Web media
+<!--   - Web media
     - [ziptieai.com](https://ziptieai.com/) (AI drones main site)
     - [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs)
-    - [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) 
+    - [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) -->
 
 
    ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
