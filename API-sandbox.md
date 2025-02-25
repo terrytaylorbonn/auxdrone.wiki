@@ -17,7 +17,7 @@ Work on the API sandbox started in Sep 2024, focusing on API/API-doc tech demos.
 The following 2 deployments are the goal for mid 2025.
 
 - [MAIN stack deployment](Main-deployment) ([Stack deployments](Deployments) lists all deployments active and past) includes
-  - #2 Stack
+  - #2 Stack (FrontEnd (FE), Backend (BE), and database (DB))
   - #1 APIs/API-docs
   - #3 Deployment 
 - [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) includes
