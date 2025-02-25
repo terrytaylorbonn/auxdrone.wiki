@@ -1,18 +1,21 @@
 25.0225 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-My personal take on AI:
+This page sums up my personal take on AI.
+
+<br><br>
+
 - People are only human. 
 - AI is only a misnomer for binary logic that only simulates intelligence. 
 - Together (with good data) they are magic.
 
 ![image](https://github.com/user-attachments/assets/7f521391-d649-4427-96dc-2ca5599a045e)
 
-<br><br><br>
+<br><br>
 
-
-![image](https://github.com/user-attachments/assets/7b1cc3fe-e643-4823-a955-03ec4dace801)
 
 LLM (large language models) are basically a digital version of the old library card catalogs. But a vastly larger catalog (with thousands of indexing dimensions) that works at light speed. without AI, neither could I (or it would have taken me literally at least 10 times longer). Everything I talk about on this wiki runs on dumb binary logic that wont run unless all the details are correctly setup. I need info quick, and AI delivers.
+
+![image](https://github.com/user-attachments/assets/7b1cc3fe-e643-4823-a955-03ec4dace801)
 
 <br><br>
 
