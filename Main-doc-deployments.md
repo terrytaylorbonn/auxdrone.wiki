@@ -22,13 +22,13 @@ This page lists the (non-stack) doc deployments.
 
 # 1 Web Sites and docs
 
-## 1.1 ziptieai.com
+## 1.1 [ziptieai.com](https://www.ziptieai.com)
 
 Main site. Jekyll-based hosted on Github. Currently the old version of the drone website.
 
 ![image](https://github.com/user-attachments/assets/76ae876e-a451-4185-b3da-e8ebb11542b8)
 
-## 1.2 blog.ziptieai.com
+## 1.2 [blog.ziptieai.com](https://blog.ziptieai.com)
 
 A simple Hugo test deployment hosted on Github.
 
@@ -38,7 +38,7 @@ Note: I was really impressed by the simple style of the blog at lilianweng.githu
 
 ![image](https://github.com/user-attachments/assets/89885061-b993-486f-b86f-9e6266c2c0fa)
 
-## 1.3 docs.ziptieai.com
+## 1.3 [docs.ziptieai.com](https://docs.ziptieai.com)
 
 An RTD (ReadTheDocs) deployment.
 
