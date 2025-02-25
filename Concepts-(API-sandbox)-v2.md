@@ -21,8 +21,11 @@ Non-stack docs include
 - 3 AI reasoning generated. Scrape from Gdrive docx's. Use RAG.
   - Use LLM reasoning to search public and scrape* private text sources.
   - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
-- 4 Chat with 
-    - local model
+- 4 Chat with local or remote model
+- 5 Agent / RAG 
+
+
+Chat with local or remote model
     - RAG + GPT, etc (registered user with key)
     - Copilot-style chat bot using LLM/RAG.
     - Scraped* from phase #2 docs.
