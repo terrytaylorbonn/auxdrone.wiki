@@ -11,8 +11,9 @@ This page lists the (non-stack) doc deployments.
   - 2.2 Publish docs (ziptieai.com subdomain)
 - 3 AI-generated doc content **  
 - 4 AI chat **
+- 5 Agents / RAG
 
-** with RAG content scraped from Gdrive docx's?
+** With RAG content scraped from Gdrive docx's by agents?
 
 <br>
 
@@ -69,6 +70,13 @@ An RTD (ReadTheDocs) deployment.
 
 ![image](https://github.com/user-attachments/assets/c60c2028-f7c9-4fd9-bf42-649f6354e1ea)
 
+<br>
+
+# 5 Agents / RAG
+
+
+
+![image](https://github.com/user-attachments/assets/556b952a-b398-4fcb-b06e-24be409e0ff2)
 
 
 
