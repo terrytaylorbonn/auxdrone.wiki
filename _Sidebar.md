@@ -16,7 +16,7 @@
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
 
-**[Non-stack doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
+**[(Non-stack) doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
   - **[MAIN](Main-doc-deployments) 25.0224**
 
 <!-- 
