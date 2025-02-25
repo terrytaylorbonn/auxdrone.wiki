@@ -18,11 +18,6 @@ AI excels at tasks that humans dont, and will enable humans to focus on a much b
 <br>
 
 
-- 1 The API sandbox uses AI (Copilot, ChatGPT) as much as possible (it just makes sense)
-- 2 AI answers specific questions and gives recommendations for my actual code
-- 3 The near term emergence of true AI "copilots"  
-
-<br>
 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
@@ -33,6 +28,11 @@ AI excels at tasks that humans dont, and will enable humans to focus on a much b
 
 
 
+- 1 The API sandbox uses AI (Copilot, ChatGPT) as much as possible (it just makes sense)
+- 2 AI answers specific questions and gives recommendations for my actual code
+- 3 The near term emergence of true AI "copilots"  
+
+<br>
 
 ## 1 The API sandbox uses AI (Copilot, ChatGPT) as much as possible 
 
