@@ -12,20 +12,11 @@ One of the main goals of this site are tech demo deployments.
 
 
 
-
+<br>
 
 ## AI-assisted dev
 
-<!-- <br>
-
-How to create the MERN "stack" that will host the 
-- API
-- API-docs (Swagger, etc)
-
-These will no be part of the MERN (?):
-- Gdrive/docx's
-- front and doc websites (that are not in MERN)
-- LLM and UI  -->
+The following summarizes the typical components for a stack.
 
 <br>
 
@@ -44,4 +35,17 @@ My initial thinking is there will be 9 possible stages of building the infrastru
 - 7 GraphQL UI 
 - 8 API docs (for complete REST API descriptions (what swagger does not cover) or for GraphQL)
 - 9 AIEO (AI engine optimization)
+
+
+
+<!-- <br>
+
+How to create the MERN "stack" that will host the 
+- API
+- API-docs (Swagger, etc)
+
+These will no be part of the MERN (?):
+- Gdrive/docx's
+- front and doc websites (that are not in MERN)
+- LLM and UI  -->
  
