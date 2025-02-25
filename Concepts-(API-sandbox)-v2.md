@@ -16,19 +16,13 @@ I classify docs as mainly 2 types:
 <br>
 
 Non-stack docs include
-- 1 Web Sites and docs. Non-AI organization and concepts.
-- 2 Postman collections, docs (and from similar tools).
-- 3 AI reasoning generated. Scrape from Gdrive docx's. Use RAG.
+- 4.1 Web Sites and docs. Non-AI organization and concepts.
+- 4.2 Postman collections, docs (and from similar tools).
+- 4.3 AI reasoning generated. Scrape from Gdrive docx's. Use RAG.
   - Use LLM reasoning to search public and scrape* private text sources.
   - Text/diagrams written by the tech writer, product owner, marketing manager, etc (wiki, Gdrive, API test, web site text). 
-- 4 Chat with local or remote model
-- 5 Agent / RAG 
-
-
-Chat with local or remote model
-    - RAG + GPT, etc (registered user with key)
-    - Copilot-style chat bot using LLM/RAG.
-    - Scraped* from phase #2 docs.
+- 4.4 Copilot-style chat bot using LLM/RAG with local or remote model (registered user with key)
+- 4.5 Agent / RAG 
 
 ![image](https://github.com/user-attachments/assets/10527458-7591-4ed3-bb06-ee8c986aa2ed)
 
