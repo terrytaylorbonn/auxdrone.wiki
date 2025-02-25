@@ -26,22 +26,3 @@ Non-stack docs include
 
 ![image](https://github.com/user-attachments/assets/10527458-7591-4ed3-bb06-ee8c986aa2ed)
 
-
-<br>
-
-\* "scrape" = use AI tools to crawl over info sources (planning docs, docx's, lab notes) to collect info.
-
-About using AI: If you automate too much of dev and writing with AI, then you might end up like someone with an AI driven (battery powered) car:
-  - You have no control over whats under the hood.
-  - Only a real expert can fix anything.
-  - The AI may fail (and leave you stranded or worse).
-
-I want to use only as much AI as currently is reasonable (with eyes on the future).
-
-
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
-![image](https://github.com/user-attachments/assets/fa4e994b-943f-4a81-b91c-a44d20c020c1)
-
-
