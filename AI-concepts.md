@@ -3,7 +3,7 @@
 My personal take on AI:
 - People are only human. 
 - AI is only a misnomer for binary logic that only simulates intelligence. 
-- Together they are magic.
+- Together (with good data) they are magic.
 
 ![image](https://github.com/user-attachments/assets/7f521391-d649-4427-96dc-2ca5599a045e)
 
