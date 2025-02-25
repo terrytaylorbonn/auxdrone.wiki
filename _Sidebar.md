@@ -14,14 +14,14 @@
 
 
 [Stack deployments](Deployments)
-  - **[MAIN (MERN with API/API-docs)](Main-deployment)** 25.0222
+  - **[MAIN stack](Main-deployment)** 25.0222
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
 
-**[(Non-stack) doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
-  - **[MAIN](Main-doc-deployments) 25.0224**
+**[Doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
+  - **[MAIN docs](Main-doc-deployments) 25.0224**
 
-<!-- 
+<!--  (MERN with API/API-docs)
   - [Other](Other-doc-deployments)
      - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
   - [0.1 Dev assist](0.1-AI-dev)
