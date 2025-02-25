@@ -25,8 +25,6 @@ NOTE: AI was not so useful when creating AI drones, because my real challenges w
 
 ![image](https://github.com/user-attachments/assets/03806ec1-dd8a-405b-8345-984618526aa1)
 
-<br><br> <br><br> <br><br> <br><br> <br><br> <br><br> <br><br> 
-
 
 <!-- 
 When I started the API Sandbox (Sep 2024), it did not include AI. At that time I was also taking a local college course in SW dev (python), and AI was discouraged, considered to be cheating (although it was obvious the prof himself was using it).
