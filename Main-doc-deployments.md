@@ -76,7 +76,7 @@ An RTD (ReadTheDocs) deployment.
 
 # 4 Chat 
 
-![image](https://github.com/user-attachments/assets/c60c2028-f7c9-4fd9-bf42-649f6354e1ea)
+![image](https://github.com/user-attachments/assets/4fbc0eca-4298-4782-a44f-2d00b37bb6f4)
 
 <br>
 
