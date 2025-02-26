@@ -69,7 +69,7 @@ An RTD (ReadTheDocs) deployment.
 
 ![image](https://github.com/user-attachments/assets/f5c003ee-a5be-4df2-b32a-5e97e97a3f79)
 
-![image](https://github.com/user-attachments/assets/a0b94653-4857-44de-8b3e-1c3f42bb06a4)
+![image](https://github.com/user-attachments/assets/e8f8c268-43cb-4365-94ea-89c687332e19)
 
 
 <br>
