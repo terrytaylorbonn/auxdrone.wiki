@@ -1,4 +1,4 @@
-25.0225 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0226 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This page sums up my personal take on AI.
 
@@ -37,7 +37,7 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79) ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
-<br><br>
+<br>
 
 The following is the Google AI explanation of AI "hallucinations". The word "hallucination" is a carefully chosen marketing term. AI runs on binary machines, and does not have any consciousness. So if you input something that does not compute, the "simulation" of intelligence breaks down. Fails. The simulation fails.
 
@@ -47,7 +47,7 @@ A more accurate description for this can be found in the old space travel movies
 
 ![image](https://github.com/user-attachments/assets/45bc3a36-ac01-40ce-8a7f-9686879b5f29)
 
-<br><br>
+<br>
 
 I recently took a community college class that discouraged AI usage. It was the typical class where I was supposed to spend hours figuring out how to do low level assignments to earn "points". Outdated demos with limited info (that I was supposed to struggle for). No more. I not only use AI, but its a primary focus. 
 
@@ -62,13 +62,10 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
 
 <br><br>
 
-
-
-
 ## EMBRACE THE FUTURE! 
 
 
-<!-- 
+<!--  =====================================================================================
 Thus this AI API sandbox
 - Focuses on API-docs (and APIs)
 - Uses AI tools wherever possible
