@@ -39,7 +39,13 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 
 <br><br>
 
-![image](https://github.com/user-attachments/assets/072b27f1-03e7-474e-976f-3f9de0ebdebc)
+The following is the Google AI explanation of AI "hallucinations". The word "hallucination" is a carefully chosen marketing term. AI runs on binary machines, and does not have any consciousness. So if you input something that does not compute, the "simulation" of intelligence breaks down. Fails. The simulation fails.
+
+![image](https://github.com/user-attachments/assets/364dabb1-6d37-4e13-aa6a-42ee37252411)
+
+A more accurate description for this can be found in the old space travel movies of the 1950's (when Robby the Robot babbled ["Does not compute, does not compute"](https://www.youtube.com/watch?v=sNhfT5Kg8Oc)). 
+
+https://www.youtube.com/watch?v=sNhfT5Kg8Oc
 
 <br><br>
 
