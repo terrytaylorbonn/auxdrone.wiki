@@ -39,6 +39,7 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 
 <br>
 
+I recently took a community college class that discouraged AI usage. It was the typical class where I was supposed to spend hours figuring out how to do low level assignments to earn "points". Outdated demos with limited info (that I was supposed to struggle for). No more. I not only use AI, but its a primary focus. 
 
 AI excels at tasks that humans dont, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. As summed up well in this [video](https://youtu.be/aTXdXIEFx6c?t=506), future devs will 
 
@@ -46,14 +47,7 @@ AI excels at tasks that humans dont, and will enable humans (unburdened by cumbe
 
 <br>
 
-
-
-
-
-
-I recently took a community college class that discouraged AI usage. It was the typical class where I was supposed to spend hours figuring out how to do low level assignments to earn "points". Outdated demos with limited info (that I was supposed to struggle for). No more. I not only use AI, but its a primary focus. 
-
-### EMBRACE THE FUTURE! 
+## EMBRACE THE FUTURE! 
 
 
 <!-- 
