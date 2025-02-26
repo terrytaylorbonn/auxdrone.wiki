@@ -45,7 +45,7 @@ The following is the Google AI explanation of AI "hallucinations". The word "hal
 
 A more accurate description for this can be found in the old space travel movies of the 1950's (when Robby the Robot babbled ["Does not compute, does not compute"](https://www.youtube.com/watch?v=sNhfT5Kg8Oc)). 
 
-https://www.youtube.com/watch?v=sNhfT5Kg8Oc
+![image](https://github.com/user-attachments/assets/b6cec416-2bb5-4ffa-a74b-727672462863)
 
 <br><br>
 
