@@ -39,6 +39,10 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 
 <br><br>
 
+![image](https://github.com/user-attachments/assets/072b27f1-03e7-474e-976f-3f9de0ebdebc)
+
+<br><br>
+
 I recently took a community college class that discouraged AI usage. It was the typical class where I was supposed to spend hours figuring out how to do low level assignments to earn "points". Outdated demos with limited info (that I was supposed to struggle for). No more. I not only use AI, but its a primary focus. 
 
 AI excels at tasks that humans dont, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. A dev team I was working with a few years ago had a meeting where they discussed the new Git Copilot AI tool. They noted 2 main things
@@ -49,6 +53,10 @@ The meeting focusd on the second point.
 This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software dev in an AI world. In the future devs will 
 
    ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
+
+<br><br>
+
+
 
 
 ## EMBRACE THE FUTURE! 
