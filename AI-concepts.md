@@ -56,6 +56,8 @@ AI excels at tasks that humans dont, and will enable humans (unburdened by cumbe
 - 2 Copilot might mean the end of THEIR future. All that low-level tech expertise that took them years to acquire was now available to anyone.
 The meeting focusd on the second point.
 
+<br>
+
 This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software dev in an AI world. In the future devs will 
 
    ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
