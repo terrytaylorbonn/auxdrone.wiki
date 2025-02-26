@@ -26,7 +26,7 @@ This wiki focuses on 2 topics.
     - #4 Doc/chat sites 
     - #5 API management -->
 
-  ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
+   ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
 <br>
 
