@@ -37,7 +37,7 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79) ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
-<br>
+<br><br>
 
 I recently took a community college class that discouraged AI usage. It was the typical class where I was supposed to spend hours figuring out how to do low level assignments to earn "points". Outdated demos with limited info (that I was supposed to struggle for). No more. I not only use AI, but its a primary focus. 
 
