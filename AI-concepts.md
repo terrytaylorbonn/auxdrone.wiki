@@ -35,7 +35,8 @@ But AI helps me avoid "Garbage in" from the sorry state of most SW product docs.
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?). Without programming skills you are at their mercy ("vendor lockin", one of Jensen's favorite concepts).
 
 
-![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
+![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79) ![image](https://github.com/user-attachments/assets/4794e3da-cf8d-45ee-bfcb-ec45b33b30c5)
+
 
 <br>
 
