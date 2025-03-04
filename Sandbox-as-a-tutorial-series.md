@@ -20,6 +20,7 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
 ### The gist of this approach
 
 - You learn by doing. THE HARD PART IS KNOWING FIRST-HAND THE WORKFLOWS AND WHAT BUTTONS TO PRESS.
+- **The most important thing is to not get bogged down with errors.**
 - Start from the top and work your way down.
   - Focus on simple demos for a complete dev chain. 
   - Avoid coding whenever possible.
