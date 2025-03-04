@@ -91,7 +91,7 @@ Then you branch out to variations of the above (different stacks, etc.)
 
 I find such approaches typically only on Youtube (and thus thats my learning focus). I wish could find this more often in print. 
 
-I thought about creating a video tutorial series (probably not... no time) after taking a college course in sw dev last fall (first course in decades!) that was (for lack of a better word) a disaster. The typical "lets start out learning what tuples are", then jump around, jump around, concepts, concepts, resources, resources, NO AI ALLOWED!!, building a huge Django project start-to-finish for weeks and ONLY THEN after the project is complete (bloated) do we try to deploy (deployment failed). I spent most of my time confused. Paid $600 for the pleasure of it all. 
+I thought about creating a video tutorial series (probably not... no time) after taking a college course in sw dev last fall (first college course in more than a decade!) that was (for lack of a better word) a disaster. The typical "lets start out learning what tuples are", then jump around, jump around, concepts, concepts, resources, resources, NO AI ALLOWED!!, building a huge Django project start-to-finish for weeks and ONLY THEN after the project is complete (bloated) do we try to deploy (deployment failed). I spent most of my time confused. Paid $600 for the pleasure of it all. 
 
 Never again.
 
