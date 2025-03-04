@@ -92,13 +92,10 @@ Then you branch out to variations of the above (different stacks, etc.)
 
 # Summary
 
-I started out writing assembly language code for embedded 8086 systems with ICE (in-ciruit emulation). No operating system. I knew exactly what the code was doing. I loved that job... I spent my day implementing algorithms, not trying to struggling to use someone else's high level abstractions. Nowadays its all abstractions. High level code, APIs, dev tools, cloud app platforms, etc. You dont really know what going on under the hood (like I did when I started out). 
+I started out writing assembly language code for embedded 8086 systems with ICE (in-ciruit emulation). No operating system. I knew exactly what the code was doing. I loved that job... I spent my day implementing algorithms, not struggling to understand someone else's high level abstractions. Nowadays its all abstractions. High level code, APIs, dev tools, cloud app platforms, etc. You dont really know what going on under the hood. 
 
 So dont over-analyze, over-complicate things with endless verbiage. Just give me a working demo so that I understand the idiosyncracies of your high-level tool. I find such an approach usually only on Youtube (and thus thats my learning focus; I wish could find this more often in print). 
 
 I thought about creating a video tutorial series after taking a college course in SW dev last fall (first college course in more than a decade!) that was a disappointment. The typical "lets start out learning what tuples are", then jump around, jump around, concepts, concepts, resources, resources, NO AI ALLOWED!, building a huge Django project start-to-finish for weeks and only trying to deploy after the project is "complete" (the deployment failed). I spent most of my time confused. I paid $600 for the pleasure of it all. 
 
-Never again.
-
-
-
+Never again. Don't do this to YOUR prospective customers. 
