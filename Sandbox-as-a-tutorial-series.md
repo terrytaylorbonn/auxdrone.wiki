@@ -31,9 +31,9 @@ Note: Right now the sandbox is my dev notes. Not tutorials. What I am suggesting
 
 <br>
 
-## PART 1: CREATE SIMPLE SPECIFIC: STACK, API, API-docs, deploy, SITES
+## PART 1: Replicate simple minimalist specific demo (stack, API, API-docs, deploy, docs sites)
 
-Note: You are constantly verifying that the entire chain still works after making changes. And learning GIT etc along the way.
+While constantly verifying that the entire chain still works after making changes. learning GIT etc along the way.
 
 ### #2 Stacks
 
