@@ -32,7 +32,7 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
 
 # Example of using this approach
 
-Note: Right now the sandbox is my dev notes. Not tutorials. What I am suggesting is in the future creating a tutorial series (or college courses) based on the org of the sandbox with some of my lab notes converted into minimalist step-by-step specific demos. 
+Note: My focus is on API-docs and docs in general. And currently the sandbox contains my lab notes (not end-user docs). What I am suggesting is in the future creating a tutorial series (or college courses) based on the org of the sandbox with some of my lab notes converted into minimalist step-by-step specific demos. 
 
 <br>
 
