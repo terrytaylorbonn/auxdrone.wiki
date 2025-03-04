@@ -41,15 +41,22 @@ Start to finish create a stack and run locally.
 
 Add APIs and API-docs. Still running locally.
 
+![image](https://github.com/user-attachments/assets/b80f8f6f-81ac-461c-9de3-af75f85bf0c6)
+
+
 ### #3 Stack deploy
 
 Deploy using several methods. Demo DNS setup, etc.
 
-### #2 Non-stack SITES / DOCS / AI
+![image](https://github.com/user-attachments/assets/e78b99e2-35eb-4af1-b5d9-d10b50938137)
+
+### #4 Non-stack SITES / DOCS / AI
 
 - doc sites.
 - docs 
-- AI (for creating docs and AI assist)
+- (maybe) AI (for creating docs and AI assist)
+
+![image](https://github.com/user-attachments/assets/c72b28a0-9ff7-4a05-97e7-1a8aafcccc2f)
 
 <br>
 
