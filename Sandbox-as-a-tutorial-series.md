@@ -10,6 +10,8 @@ I added this page 25.0304 to explain how this sandbox is a unique (and what I co
 - stack deployment (#3), and 
 - non-stack components (docs, sites, customer AI assist) (#4).
 
+![image](https://github.com/user-attachments/assets/148c922e-f0c5-4119-9ad6-af38bdf59364)
+
 ### The gist of my approach
 
 - You learn by doing. 
