@@ -14,7 +14,6 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
 
 ![image](https://github.com/user-attachments/assets/148c922e-f0c5-4119-9ad6-af38bdf59364)
 
-*This general approach is the best way for potential and existing customers to understand first-hand how a SW tool could be an indispensible part of their strategic toolset (ASAP).*
 
 <br>
 
@@ -27,6 +26,7 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
   - Avoid coding whenever possible.
   - Use AI wherever possible. Its NOT a matter of not letting AI become a crutch (that makes as much sense as saying dont use IDE's because they become a crutch). Any crutches you will yourself throw away as you learn to walk. AND YOU CANT DEPEND ON AI, BECAUSE AI CANT DO EVERYTHING FOR YOU.
 
+*This general approach is often (always?) the best way for potential customers to understand first-hand how a SW tool could be an indispensible part of their strategic toolset (ASAP).*
 
 
 <br>
