@@ -38,7 +38,7 @@ Note: My focus is on API-docs and docs in general. And currently the sandbox con
 
 ## PART 1: Replicate simple minimalist specific demo (stack, API, API-docs, deploy, docs sites)
 
-While constantly verifying that the entire chain still works after making changes. learning GIT etc along the way.
+While constantly verifying that the entire chain still works after making changes. Learning GIT and other tools along the way.
 
 ### #2 Stacks
 
