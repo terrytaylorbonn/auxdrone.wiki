@@ -29,7 +29,7 @@ Note: Right now the sandbox is my dev notes. Not low-level tutorials. What I sug
 
 <br>
 
-## PART 1 
+## PART 1: CREATE SIMPLE SPECIFIC: STACK, API, API-docs, deploy, SITES
 
 ### #2 Stacks
 
