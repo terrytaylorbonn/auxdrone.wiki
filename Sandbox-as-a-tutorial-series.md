@@ -14,14 +14,14 @@ I added this page 25.0304 to explain how this sandbox is a unique (and what I co
 
 ### The gist of my approach
 
-- You learn by doing. 
+- You learn by doing. THE HARD PART IS KNOWING WORKFLOWS AND WHAT BUTTONS TO PRESS. The vast majority of experts-become-teachers have long forgotten this crucial aspect.
 - Starting out by teaching low-level concepts (what are arrays, data types, MVC, etc) is MAKES NO SENSE.
 - Start from the top and work your way down.
   - Focus on simple demos for a complete dev chain. 
   - Avoid coding. 
   - Use AI wherever possible. Its NOT a matter of not letting AI become a crutch (that makes as much sense as saying dont use IDE's because they become a crutch). Any crutches you will yourself throw away as you learn to walk. AND YOU CANT DEPEND ON AI, BECAUSE AI CANT DO EVERYTHING FOR YOU.
 
-THE HARD PART IS KNOWING WORKFLOWS AND WHAT BUTTONS TO PRESS. 
+
 
 <br>
 
