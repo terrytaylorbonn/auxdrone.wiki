@@ -14,6 +14,7 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
 
 *This approach is also what I consider to be the best way to teach potential and existing customers how to learn how to immediately gain a very concise understanding of how a SW tool could become an indispensible part of their strategic toolset (its a vastly better approach than the typical "barrage them with text and resources" approach).*
 
+<br>
 
 ### The gist of my approach
 
