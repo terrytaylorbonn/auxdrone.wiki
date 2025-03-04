@@ -66,7 +66,7 @@ Deploy using Render. DNS setup with Squarespace.
 
 ## PART 2: DRILL DOWN
 
-After having done the above for a specific example, you drill down WITHIN THAT EXAMPLE. You learn coding piecemeal AS YOU NEED IT.
+After having done the above for a specific example, you drill down WITHIN THAT EXAMPLE by doing enhancements/mods. You learn coding piecemeal AS YOU NEED IT.
 
 <br>
 
