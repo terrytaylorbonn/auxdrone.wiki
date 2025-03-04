@@ -2,6 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/458c935c-f12d-41a7-9264-637370246f85)
 
+<br>
 
 I added this page 25.0304 to explain how this sandbox is a unique (and what I consider the best) way to approach teaching 
 - stacks (#2), 
@@ -19,6 +20,8 @@ I added this page 25.0304 to explain how this sandbox is a unique (and what I co
   - Use AI wherever possible. Its NOT a matter of not letting AI become a crutch (that makes as much sense as saying dont use IDE's because they become a crutch). Any crutches you will yourself throw away as you learn to walk. AND YOU CANT DEPEND ON AI, BECAUSE AI CANT DO EVERYTHING FOR YOU.
 
 THE HARD PART IS KNOWING WORKFLOWS AND WHAT BUTTONS TO PRESS. 
+
+<br>
 
 # Example of using this approach
 
