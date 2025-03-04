@@ -10,9 +10,10 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
 - stack deployment (#3), and 
 - non-stack components (docs, sites, customer AI assist) (#4).
 
-This approach is also what I consider to be the best way to teach potential and existing customers how to learn how to immediately gain a very concise understanding of how a SW tool is what they need to get their job done (its a vastly better approach than the typical "barrage them with text and resoures" approach).
-
 ![image](https://github.com/user-attachments/assets/148c922e-f0c5-4119-9ad6-af38bdf59364)
+
+*This approach is also what I consider to be the best way to teach potential and existing customers how to learn how to immediately gain a very concise understanding of how a SW tool could become an indispensible part of their strategic toolset (its a vastly better approach than the typical "barrage them with text and resources" approach).*
+
 
 ### The gist of my approach
 
