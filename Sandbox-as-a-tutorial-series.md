@@ -92,9 +92,9 @@ Then you branch out to variations of the above (different stacks, etc.)
 
 # Summary
 
-I started out writing assembly language code for embedded 8086 systems with ICE (in-ciruit emulation). No operating system. I knew exactly what the code was doing. I loved. Nowadays: Using Python, JS, libraries, APIs, dev tools, IDE's, cloud app platforms, shells, UI dialogs... its all the same to me. You dont really know what going on under the hood (like I did when I started out). So dont over-analyze, over-complicate things with endless verbiage. 
+I started out writing assembly language code for embedded 8086 systems with ICE (in-ciruit emulation). No operating system. I knew exactly what the code was doing. I loved that job... I spent my day implementing algorithms, not trying to struggling to use someone else's high level abstractions. Nowadays its all abstractions. High level code, APIs, dev tools, cloud app platforms, etc. You dont really know what going on under the hood (like I did when I started out). 
 
-So give me a working demo so that I really understand how to get things working with the high-level tools that someone else created to abstract away from the details. I find such approaches typically only on Youtube (and thus thats my learning focus). I wish could find this more often in print. 
+So dont over-analyze, over-complicate things with endless verbiage. Give me a working demo so that I really understand how to get things working with the high-level tools that someone else created to abstract away from the details. I find such approaches typically only on Youtube (and thus thats my learning focus). I wish could find this more often in print. 
 
 I thought about creating a video tutorial series (probably not... no time) after taking a college course in sw dev last fall (first college course in more than a decade!) that was (for lack of a better word) a disaster. The typical "lets start out learning what tuples are", then jump around, jump around, concepts, concepts, resources, resources, NO AI ALLOWED!!, building a huge Django project start-to-finish for weeks and ONLY THEN after the project is complete (bloated) do we try to deploy (deployment failed). I spent most of my time confused. Paid $600 for the pleasure of it all. 
 
