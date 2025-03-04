@@ -27,7 +27,7 @@ I added this page 25.0304 to explain how this sandbox is a unique (and what I co
 
 # Example of using this approach
 
-Note: Right now the sandbox is my dev notes. Not tutorials. What I am suggesting is in the future creating a tutorial series (or college courses) based on the org of the sandbox with some of my lab notes converted into simple high level demos. 
+Note: Right now the sandbox is my dev notes. Not tutorials. What I am suggesting is in the future creating a tutorial series (or college courses) based on the org of the sandbox with some of my lab notes converted into minimalist step-by-step specific demos. 
 
 <br>
 
