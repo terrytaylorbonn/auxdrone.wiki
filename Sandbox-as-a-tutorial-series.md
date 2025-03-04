@@ -62,9 +62,9 @@ Deploy using Render. DNS setup with Squarespace.
 
 ### #4 Non-stack SITES / DOCS / AI
 
-- doc sites.
-- docs 
-- (maybe) AI (for creating docs and AI assist)
+- Create (product).com site.
+- Create docs.(product).com site.
+- Create step-by-step downloadable docs. 
 
 ![image](https://github.com/user-attachments/assets/c72b28a0-9ff7-4a05-97e7-1a8aafcccc2f)
 
