@@ -20,9 +20,41 @@ I added this page 25.0304 to explain how this sandbox is a unique (and what I co
 
 THE HARD PART IS KNOWING WORKFLOWS AND WHAT BUTTONS TO PRESS. 
 
+# Example of using this approach
 
+Note: Right now the sandbox is my dev notes. Not low-level tutorials. What I suggesting is in the future creating a tutorial series (or college courses) based on the org of the sandbox with some of my lab notes converted into simple high level demos. 
+
+## PART 1 
+
+### #2 Stacks
+
+Start to finish create a stack and run locally.
 
 ![image](https://github.com/user-attachments/assets/6a546a7d-9cc4-4cc9-90d0-4b741284289b)
+
+### #1 APIs/API-docs
+
+Add APIs and API-docs. Still running locally.
+
+### #3 Stack deploy
+
+Deploy using several methods. Demo DNS setup, etc.
+
+### #2 Non-stack SITES / DOCS / AI
+
+- doc sites.
+- docs 
+- AI (for creating docs and AI assist)
+
+## PART 2: DRILL DOWN
+
+After having done the above for a specific example, you drill down.
+
+## PART 3: BRANCH OUT 
+
+Then you branch out to variations of the above (different stacks, etc.)
+
+
 
 
 
