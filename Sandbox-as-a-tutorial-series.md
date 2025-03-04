@@ -33,9 +33,9 @@ Note: Right now the sandbox is my dev notes. Not low-level tutorials. What I sug
 
 ### #2 Stacks
 
-Start to finish create a stack and run locally.
+Start to finish create a stack and run locally. 
 
-![image](https://github.com/user-attachments/assets/6a546a7d-9cc4-4cc9-90d0-4b741284289b)
+![image](https://github.com/user-attachments/assets/2162a454-4b6b-4697-93c4-0be684739adc)
 
 ### #1 APIs/API-docs
 
