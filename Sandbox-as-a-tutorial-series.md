@@ -31,6 +31,8 @@ Note: Right now the sandbox is my dev notes. Not low-level tutorials. What I sug
 
 ## PART 1: CREATE SIMPLE SPECIFIC: STACK, API, API-docs, deploy, SITES
 
+Note: You are constantly verifying that the entire chain still works after making changes. And learning GIT etc along the way.
+
 ### #2 Stacks
 
 Start to finish create a stack and run locally. 
@@ -39,14 +41,14 @@ Start to finish create a stack and run locally.
 
 ### #1 APIs/API-docs
 
-Add APIs and API-docs. Still running locally.
+Add a few REST API endpoints and simple swagger. Still running locally.
 
 ![image](https://github.com/user-attachments/assets/3edd8957-797a-4783-88ed-6f3697204570)
 
 
 ### #3 Stack deploy
 
-Deploy using several methods. Demo DNS setup, etc.
+Deploy using Render. DNS setup with Squarespace.  
 
 ![image](https://github.com/user-attachments/assets/e78b99e2-35eb-4af1-b5d9-d10b50938137)
 
@@ -70,6 +72,10 @@ After having done the above for a specific example, you drill down.
 
 Then you branch out to variations of the above (different stacks, etc.)
 
+- #2 Add auth/sec, try other frameworks for FE, BE.
+- #1 More REST endpoints, GraphQL, more API doc types.
+- #3 GIT actions, AWS and others, Terraform, etc.
+- #4 Add some end user AI assistance and generated docs.
 
 
 
