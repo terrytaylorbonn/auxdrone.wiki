@@ -4,7 +4,7 @@
 
 <br>
 
-I added this page 25.0304 to explain how this sandbox is a unique (and what I consider the best) way to approach teaching 
+I added this page 25.0304 to explain how this sandbox could be used (as an excellent way) to teach 
 - stacks (#2), 
 - APIs/API-docs (#1), 
 - stack deployment (#3), and 
