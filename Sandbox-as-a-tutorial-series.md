@@ -8,7 +8,7 @@ I added this page 25.0304 to explain how this sandbox is a unique (and what I co
 - stacks (#2), 
 - APIs/API-docs (#1), 
 - stack deployment (#3), and 
-- non-stack components (docs, sites, AI) (#4).
+- non-stack components (docs, sites, customer AI assist) (#4).
 
 ### The gist of my approach
 
