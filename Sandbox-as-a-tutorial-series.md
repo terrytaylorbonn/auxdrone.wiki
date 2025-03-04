@@ -83,7 +83,7 @@ Then you branch out to variations of the above (different stacks, etc.)
 
 # Summary
 
-The above is the proper way to teach. I might even try to create a vidoe series for this (probably not... no time). I really thought about this a lot after taking a college course in sw dev that was a disaster... the typical start out with what tuples are, then jump around, jump around, concepts, concepts, NO AI allowed!!, build a huge Django project and THEN AT THE END DEPLOY (did not work), and spending my time totally confused. And paying $600n for the pleasure of it all. 
+The above is the proper way to teach. I might even try to create a vidoe series for this (probably not... no time). I really thought about this a lot after taking a college course in sw dev that was a disaster... the typical start out with what tuples are, then jump around, jump around, concepts, concepts, NO AI allowed!!, build a huge Django project and THEN AT THE END DEPLOY (did not work), and spending my time totally confused. And paying $600 for the pleasure of it all. 
 
 Never again.
 
