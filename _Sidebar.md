@@ -66,7 +66,7 @@
 
 
 
-**[#4 Non-stack doc/API/AI (WIP)](4-Doc-sites)**
+**[#4 Non-stack SITES/DOCS/AI](4-Doc-sites)**
   - [4.1a Sites](1-Sites-and-docs)
   - [4.1b Docs](1b-Docs)
   - [4.2 Postman / API docs](2-Postman-docs)
