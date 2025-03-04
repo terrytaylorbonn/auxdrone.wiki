@@ -27,6 +27,8 @@ THE HARD PART IS KNOWING WORKFLOWS AND WHAT BUTTONS TO PRESS.
 
 Note: Right now the sandbox is my dev notes. Not low-level tutorials. What I suggesting is in the future creating a tutorial series (or college courses) based on the org of the sandbox with some of my lab notes converted into simple high level demos. 
 
+<br>
+
 ## PART 1 
 
 ### #2 Stacks
@@ -49,9 +51,13 @@ Deploy using several methods. Demo DNS setup, etc.
 - docs 
 - AI (for creating docs and AI assist)
 
+<br>
+
 ## PART 2: DRILL DOWN
 
 After having done the above for a specific example, you drill down.
+
+<br>
 
 ## PART 3: BRANCH OUT 
 
