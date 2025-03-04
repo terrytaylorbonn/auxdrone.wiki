@@ -41,7 +41,7 @@ Start to finish create a stack and run locally.
 
 Add APIs and API-docs. Still running locally.
 
-![image](https://github.com/user-attachments/assets/b80f8f6f-81ac-461c-9de3-af75f85bf0c6)
+![image](https://github.com/user-attachments/assets/3edd8957-797a-4783-88ed-6f3697204570)
 
 
 ### #3 Stack deploy
