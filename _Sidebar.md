@@ -4,6 +4,7 @@
 
 **[AI API sandbox](API-sandbox)**
   - [**Sandbox concepts**](4.0-AI-concepts)
+  - [Sandbox as a tutorial concepts](Sandbox-as-a-tutorial-concepts) 25.0225
   - [AI concepts](AI-concepts) 25.0225
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
