@@ -24,7 +24,7 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
 - Start from the top and work your way down.
   - Focus on simple demos for a complete dev chain. 
   - Avoid (low level) coding whenever possible.
-  - Use AI wherever possible. Its NOT a matter of not letting AI become a crutch (that makes as much sense as saying dont use IDE's because they become a crutch). Any crutches you will yourself throw away as you learn to walk (and you might find out that AI is not a crutch, but a future standard tool, as are IDEs). AND YOU CANT DEPEND ON AI, BECAUSE AI IS A DUMB TOOL WITH NO INTELLIGENCE.
+  - Use AI wherever possible. Its NOT a matter of not letting AI become a crutch (that makes as much sense as saying dont use IDE's because they become a crutch). Any crutches you will yourself throw away as you learn to walk (and you might find out that AI is not a crutch, but a future standard tool, as are IDEs). AND YOU CANT DEPEND ON AI (at least for the foreseeable future), BECAUSE AI IS A DUMB TOOL WITH NO INTELLIGENCE.
 
 *This general approach is often (always?) the best way for potential customers to understand first-hand how a SW tool could be an indispensible part of their strategic toolset (ASAP).*
 
