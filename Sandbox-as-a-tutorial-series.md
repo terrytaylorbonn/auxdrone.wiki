@@ -18,7 +18,7 @@ I added this page 25.0304 to explain how I would use this sandbox to teach
 
 <br>
 
-### The gist of my approach
+### The gist of this approach
 
 - You learn by doing. THE HARD PART IS KNOWING WORKFLOWS AND WHAT BUTTONS TO PRESS. The vast majority of experts-become-teachers have long forgotten this crucial aspect.
 - THIS IS NONSENSE: Starting out by teaching low-level concepts (what are arrays, data types, MVC, etc).
