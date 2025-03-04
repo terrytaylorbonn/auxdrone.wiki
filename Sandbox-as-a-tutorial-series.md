@@ -99,3 +99,5 @@ So dont over-analyze, over-complicate things with endless verbiage. Just give me
 I thought about creating a video tutorial series after taking a college course in SW dev last fall (first college course in more than a decade!) that was a disappointment. The typical "lets start out learning what tuples are", then jump around, jump around, concepts, concepts, resources, resources, NO AI ALLOWED!, building a huge Django project start-to-finish for weeks and only trying to deploy after the project is "complete" (the deployment failed). I spent most of my time confused. I paid $600 for the pleasure of it all. 
 
 Never again. Don't do this to YOUR prospective customers. 
+
+<br>
