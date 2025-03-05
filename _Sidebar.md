@@ -15,8 +15,8 @@
 
 
 [Stack deployments](Deployments)
-  - **[MAIN #290 MERN NEUPANE](Main-deployment)** 25.0222
-  - **[MAIN #262 MERN TRAVERSY](Main-deployment-2)** 25.0305
+  - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
+  - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
 
