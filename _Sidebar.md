@@ -15,12 +15,13 @@
 
 
 [Stack deployments](Deployments)
-  - **[MAIN STACK](Main-deployment)** 25.0222
+  - **[MAIN #290 MERN NEUPANE](Main-deployment)** 25.0222
+  - **[MAIN #262 MERN TRAVERSY](Main-deployment-2)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
 
 <!-- **[Doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)** -->
-**[Doc deployments (MAIN)](Main-doc-deployments) 25.0224**
+**[Doc deployments](Main-doc-deployments) 25.0224**
 
 <!--  (MERN with API/API-docs)
   - [Other](Other-doc-deployments)
