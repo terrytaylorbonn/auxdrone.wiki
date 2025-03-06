@@ -3,6 +3,32 @@
 
 
 
+
+
+
+
+## 1.3 FE requirements
+
+recall the early dev of windows
+
+FE should feel like windows app. to appreciate what this means, think about the evolution of a windows app.
+
+- (left) at first in 1980s only had a screen with fixed lines of text. DOS.
+- (middle) then added pixelation (not sure what tech term for this is) and graphics, where the OS adjusts pixels to show graphics and fonts in any format anywhere on screen (grayscaled pixel corners, etc).
+- (right) with windows you had multiple apps displayed on screen at one time. with popup windows you could move, etc. that was a revolution (early 90s?). its all taken for granted nowadays.
+
+![image](https://github.com/user-attachments/assets/bfea54bb-5dee-49b5-ad97-871a9775284e)
+
+need same windows functionality in the browser
+
+- should feel like windows app
+- app is running locally, only goes to backend when need something
+- has popups, toolbar, independent components (react, vue)
+- fits to screen, auto adjust, fonts adjust, etc. (bootstrap)
+
+![image](https://github.com/user-attachments/assets/cab75cd4-16f1-41a1-87aa-1e6e18dbe149)
+
+
 ## 1.4 FE setup (vue)
 
 Use #273 as example. Vue front end. 
@@ -28,4 +54,4 @@ how vue structure (right) corresponds to browser frontend (left) requirements as
 ![image](https://github.com/user-attachments/assets/0de01000-da36-4c68-9a18-c24355b46187)
 
 
-2 BE (todo)
+# 2 BE (todo)
