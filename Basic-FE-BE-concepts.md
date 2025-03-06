@@ -50,10 +50,12 @@ FE should feel like windows app. to appreciate what this means, think about the 
 
 need same windows functionality in the browser
 
-- should feel like windows app
-- app is running locally, only goes to backend when need something
+- should have look and feel like windows app
+- app is running locally (in a browser tab), only goes to backend when need something (and only retrieve that something)
 - has popups, toolbar, independent components (react, vue)
 - fits to screen, auto adjust, fonts adjust, etc. (bootstrap)
+
+a browser tab corresponds to a single app window in windows.
 
 ![image](https://github.com/user-attachments/assets/cab75cd4-16f1-41a1-87aa-1e6e18dbe149)
 
