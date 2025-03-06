@@ -3,8 +3,7 @@
 
 
 
-1.4 FE setup (vue)
-
+## 1.4 FE setup (vue)
 
 Use #273 as example. Vue front end. 
 
@@ -21,10 +20,7 @@ Use #273 as example. Vue front end.
 - components (Hero, HomeCards, JobListings).
 
 
-![image](https://github.com/user-attachments/assets/659d291c-f63b-4de6-bd2b-55c280e61af3)
-
-
-![image](https://github.com/user-attachments/assets/da7a16a5-7f86-4757-8640-a156d8904d4f)
+![image](https://github.com/user-attachments/assets/659d291c-f63b-4de6-bd2b-55c280e61af3) ![image](https://github.com/user-attachments/assets/0076be85-40f8-4ced-943c-a4e09d4b85f5)
     
 
 how vue structure (right) corresponds to browser frontend (left) requirements as described in (3).
