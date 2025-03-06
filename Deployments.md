@@ -1,13 +1,17 @@
-25.0225 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0306 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 # Stack deployments
 
 One of the main goals of this site are tech demo deployments.
 
-- [MAIN](Main-deployment). The main demo deployment (WIP) that will demo as much as possible.
-- [Active](Active-deployments). All active deployments.
-- [Todo](TODO-deployments). Localhost deployments that have not been deployed.
-- [Deleted](Deleted-deployments). Deployments that were deleted (mainly AWS to save costs).
+- [Basic FE/BE concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Basic-FE-BE-concepts)
+- 2-3 main deployments (WIP) that will demo as much as possible.
+  - [MAIN-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) 25.0222
+  - [MAIN-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN) 25.0305
+- Other
+  - [Active](Active-deployments). All active deployments.
+  - [Todo](TODO-deployments). Localhost deployments that have not been deployed.
+  - [Deleted](Deleted-deployments). Deployments that were deleted (mainly AWS to save costs).
 
 
 
