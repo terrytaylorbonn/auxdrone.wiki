@@ -1,3 +1,14 @@
+25.0306
+
+This page describes FE/BE concepts. This is my (Terry) own conceptual understanding (best guess). I wrote this because I did not find any similar explanation.
+
+TOC
+- 1 FE
+  - 1.1 browser-based FE concepts
+  - 1.2 why a browser?
+  - 1.3 FE requirements
+  - 1.4 FE setup (vue)
+- 2 BE (todo)
 
 
 
