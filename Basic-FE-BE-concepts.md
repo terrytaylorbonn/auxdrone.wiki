@@ -10,7 +10,7 @@ TOC
   - 1.4 FE setup (vue)
 - 2 BE (todo)
 
-
+<br>
 
 # 1 FE
  
@@ -25,6 +25,8 @@ right: windows app.
 
 ![image](https://github.com/user-attachments/assets/9d859962-8a97-4bc2-90b8-daf928cb83a2)
 
+<br>
+
 ## 1.2 why a browser?
 
 - HTTP connection to BE (backend), DB, other computers. before HTTP(S) it was really hard to connect securely to a remote computer. 
@@ -33,6 +35,7 @@ right: windows app.
 
 ![image](https://github.com/user-attachments/assets/b745656f-bac8-410f-b8b5-23a55de7edaf)
 
+<br>
 
 ## 1.3 FE requirements
 
@@ -55,6 +58,7 @@ need same windows functionality in the browser
 
 ![image](https://github.com/user-attachments/assets/cab75cd4-16f1-41a1-87aa-1e6e18dbe149)
 
+<br>
 
 ## 1.4 FE setup (vue)
 
