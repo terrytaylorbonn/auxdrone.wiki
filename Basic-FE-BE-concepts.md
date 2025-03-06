@@ -1,6 +1,6 @@
 25.0306
 
-This page describes FE/BE concepts. This is my (Terry) own conceptual understanding (best guess). I wrote this because I did not find any similar explanation.
+This page describes FE/BE (frontend/backend) concepts. This is my own conceptual understanding (best guess). I wrote this because I did not find any similar explanation.
 
 TOC
 - 1 FE
