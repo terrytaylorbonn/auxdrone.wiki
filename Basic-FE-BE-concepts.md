@@ -3,7 +3,7 @@
 This page describes FE/BE (frontend/backend) concepts. This is my own conceptual understanding (best guess). I wrote this because I did not find any similar explanation.
 
 TOC
-- 1 FE
+- 1 1 FE (using [#273](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example)
   - 1.1 browser-based FE compared to windows app
   - 1.2 why a browser?
   - 1.3 FE requirements
@@ -12,7 +12,7 @@ TOC
 
 <br>
 
-# 1 FE
+# 1 FE (using [#273](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example)
 
 ![image](https://github.com/user-attachments/assets/b33d2a8f-f3bd-4f64-9a5c-8c156f075ffd)
 
