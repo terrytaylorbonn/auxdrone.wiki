@@ -4,7 +4,7 @@ This page describes FE/BE (frontend/backend) concepts. This is my own conceptual
 
 TOC
 - 1 FE
-  - 1.1 browser-based FE concepts
+  - 1.1 browser-based FE compared to app window
   - 1.2 why a browser?
   - 1.3 FE requirements
   - 1.4 FE setup (vue)
@@ -14,7 +14,7 @@ TOC
 
 # 1 FE
  
-## 1.1 browser-based FE concepts
+## 1.1 browser-based FE compared to app window
 
 AI: Vue is an open-source JavaScript framework for building user interfaces (UIs) and single-page applications (SPAs). It's used to develop websites and web apps. 
 
