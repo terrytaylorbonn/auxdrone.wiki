@@ -39,7 +39,6 @@ right: windows app.
 
 ## 1.3 FE requirements
 
-recall the early dev of windows
 
 FE should feel like windows app. to appreciate what this means, think about the evolution of a windows app.
 
