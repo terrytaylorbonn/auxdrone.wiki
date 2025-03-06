@@ -13,6 +13,9 @@ TOC
 <br>
 
 # 1 FE
+
+![image](https://github.com/user-attachments/assets/b33d2a8f-f3bd-4f64-9a5c-8c156f075ffd)
+
  
 ## 1.1 browser-based FE compared to windows app
 
