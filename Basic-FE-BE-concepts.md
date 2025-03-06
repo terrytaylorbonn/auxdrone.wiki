@@ -85,6 +85,9 @@ how vue structure (right) corresponds to browser frontend (left) requirements as
 
 ![image](https://github.com/user-attachments/assets/0de01000-da36-4c68-9a18-c24355b46187)
 
+![image](https://github.com/user-attachments/assets/09985482-984c-432f-9d40-6209c5b82802)
+
+
 <br>
 
 # 2 BE (todo)
