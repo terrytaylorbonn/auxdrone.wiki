@@ -12,8 +12,7 @@ AI: React is a JavaScript library primarily used for building user interfaces, p
 left: vue front end (FE).
 right: windows app.
 
-
-![image](https://github.com/user-attachments/assets/fee23192-fdf1-42c5-9f6f-f7fe1cc5170c)
+![image](https://github.com/user-attachments/assets/9d859962-8a97-4bc2-90b8-daf928cb83a2)
 
 ## 1.2 why a browser?
 
