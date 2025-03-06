@@ -1,10 +1,27 @@
 
 
 
+# 1 FE
+ 
+## 1.1 browser-based FE concepts
+
+AI: Vue is an open-source JavaScript framework for building user interfaces (UIs) and single-page applications (SPAs). It's used to develop websites and web apps. 
+
+AI: React is a JavaScript library primarily used for building user interfaces, particularly for single-page applications where content updates frequently without requiring a page reload. It allows developers to create reusable UI components, manage application state efficiently, and handle user interactions. React utilizes a virtual DOM, which optimizes updates and rendering, leading to improved performance. It follows a component-based architecture, where the UI is divided into independent and reusable pieces.
+
+left: vue front end (FE).
+right: windows app.
 
 
+![image](https://github.com/user-attachments/assets/fee23192-fdf1-42c5-9f6f-f7fe1cc5170c)
 
+## 1.2 why a browser?
 
+- HTTP connection to BE (backend), DB, other computers. before HTTP(S) it was really hard to connect securely to a remote computer. 
+- browser = vm. browser like a vm, shielded from os
+- javascipt allows programming . scripts we can program with scripts. run dev (not compile). browser tab = app.
+
+![image](https://github.com/user-attachments/assets/b745656f-bac8-410f-b8b5-23a55de7edaf)
 
 
 ## 1.3 FE requirements
