@@ -5,7 +5,7 @@
 One of the main goals of this site are tech demo deployments.
 
 - [Basic FE/BE concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Basic-FE-BE-concepts)
-- 2-3 main deployments (WIP) that will demo as much as possible.
+- 2-3 main deployments (WIP) that will demo as much as possible (I did plan to have just one complete MAIN deployment, but its complicated putting everything into one app, and I'd like to have a backup app or 2).
   - [MAIN-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) 25.0222
   - [MAIN-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN) 25.0305
 - Other
