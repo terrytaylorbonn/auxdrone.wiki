@@ -30,8 +30,8 @@ right: windows app.
 ## 1.2 why a browser?
 
 - HTTP connection to BE (backend), DB, other computers. before HTTP(S) it was really hard to connect securely to a remote computer. 
-- browser = vm. browser like a vm, shielded from os
-- javascipt allows programming . scripts we can program with scripts. run dev (not compile). browser tab = app.
+- browser = vm. shielded from os
+- javascipt allows programming. run dev (not compile). browser tab = app.
 
 ![image](https://github.com/user-attachments/assets/b745656f-bac8-410f-b8b5-23a55de7edaf)
 
