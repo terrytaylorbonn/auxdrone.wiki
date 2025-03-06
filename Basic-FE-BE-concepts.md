@@ -14,11 +14,11 @@ TOC
 
 # 1 FE
  
-## 1.1 browser-based FE compared to app window
+## 1.1 browser-based FE compared to windows app window
 
-AI: Vue is an open-source JavaScript framework for building user interfaces (UIs) and single-page applications (SPAs). It's used to develop websites and web apps. 
-
-AI: React is a JavaScript library primarily used for building user interfaces, particularly for single-page applications where content updates frequently without requiring a page reload. It allows developers to create reusable UI components, manage application state efficiently, and handle user interactions. React utilizes a virtual DOM, which optimizes updates and rendering, leading to improved performance. It follows a component-based architecture, where the UI is divided into independent and reusable pieces.
+a couple of AI blurbs: 
+- Vue is an open-source JavaScript framework for building user interfaces (UIs) and single-page applications (SPAs). It's used to develop websites and web apps. 
+- React is a JavaScript library primarily used for building user interfaces, particularly for single-page applications where content updates frequently without requiring a page reload. .... the UI is divided into independent and reusable pieces (components).
 
 left: vue front end (FE).
 right: windows app.
