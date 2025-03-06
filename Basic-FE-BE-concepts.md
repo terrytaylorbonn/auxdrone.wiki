@@ -81,7 +81,7 @@ Use #273 as example. Vue front end.
 - components (Hero, HomeCards, JobListings).
 
 
-![image](https://github.com/user-attachments/assets/659d291c-f63b-4de6-bd2b-55c280e61af3) ![image](https://github.com/user-attachments/assets/59dd3eab-7cb6-49ff-9e6b-a1793739c099) ![image](https://github.com/user-attachments/assets/0076be85-40f8-4ced-943c-a4e09d4b85f5)
+![image](https://github.com/user-attachments/assets/659d291c-f63b-4de6-bd2b-55c280e61af3) ![image](https://github.com/user-attachments/assets/074e6222-073d-48c6-add4-f4aea14a3bdc) ![image](https://github.com/user-attachments/assets/0076be85-40f8-4ced-943c-a4e09d4b85f5)
     
 
 how vue structure (right) corresponds to browser frontend (left) requirements as described in (3).
