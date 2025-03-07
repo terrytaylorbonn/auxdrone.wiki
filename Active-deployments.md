@@ -153,11 +153,10 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 ## Render 
 
 #### [#267](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 25.0102 Tailwind CSS https://two67-tailwind.onrender.com <br>
-  - Based on a 3-hour video from Dave Gray.<br>
-  ![image](https://github.com/user-attachments/assets/451f32b8-065d-4524-b83d-ab28771a586c) ![image](https://github.com/user-attachments/assets/8b63545a-d8f4-4a34-9c74-b4fb0bb9b9b3)
+  - Based on a 3-hour video from Dave Gray.
 #### [#261](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) MERN (Mongo, Express, React, Node)  https://technotes-msxi.onrender.com. 
   - Based on an 8 hour video tutorial (required a week to get running).<br>
-  ![image](https://github.com/user-attachments/assets/9c35669b-eaf4-4f60-8679-84070d68a536) ![image](https://github.com/user-attachments/assets/d4d24f49-a153-4d03-b4cb-4850ad51b004)
+  
 #### [#238](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Flask 24.1209 https://render-flask-deployment-qg5s.onrender.com.
 
 <br>
