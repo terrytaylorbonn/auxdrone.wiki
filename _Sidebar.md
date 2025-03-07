@@ -13,28 +13,23 @@
 
 
 <!-- ===================================================================== 
-
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 [Stack deployments](Deployments)
   - [Basic FE/BE concepts](Basic-FE-BE-concepts)
-  - **[Stack-1 #290 MERN](Main-deployment)** 25.0222
-  - **[Stack-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
-  - [Stack-3 #290b MERN Devtamin CRUD](Stack-3-290b-MERN-Devtamin) (TODO)
-  - [Stack-4 #267 TW Dave Rocketman](Stack-3-290b-MERN-Devtamin) (TODO)
-  - [Stack-5 #261 Dave DDRepairs](Stack-3-290b-MERN-Devtamin) (TODO)
-  - [Stack-6 #285 Hoobank](Stack-3-290b-MERN-Devtamin) (TODO)
-
-
-
-
+  - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
+  - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-
  NEW ---------------------------------------------------------------- -->
 
 [Deployments](Deployments)
 - [Stacks](Stack-deployments)
   - [Stack concepts](Stack-concepts)
-  - **[MAIN-1 #290 MERN](Main-deployment)**
-  - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
+  - **[Stack-1 #290 MERN](Main-deployment)**
+  - **[Stack-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
+  - [Stack-3 #290b MERN Devtamin CRUD](Stack-3-290b-MERN-Devtamin) (TODO)
+  - [Stack-4 #267 TW Dave Rocketman](Stack-3-290b-MERN-Devtamin) (TODO)
+  - [Stack-5 #261 Dave DDRepairs](Stack-3-290b-MERN-Devtamin) (TODO)
+  - [Stack-6 #285 Hoobank](Stack-3-290b-MERN-Devtamin) (TODO)
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
