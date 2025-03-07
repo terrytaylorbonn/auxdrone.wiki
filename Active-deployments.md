@@ -1,20 +1,11 @@
-
-
-25.0131 The 3-digit numbers on this page refer to docx's on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0307 (0131) The 3-digit numbers on this page refer to docx's on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 ### 25.0218 #901 (devtamin) renamed to 290b
-
-<!-- 
-- https://nine01-devtamin.onrender.com
-- https://nine01-devtamin.onrender.com/api/products
-- FRONT2 (FULL) https://nine01-2b-react-for-node-api.onrender.com/
-- MONGO devtamin:<password>@cluster0.kgsq0z2.mongodb.net/Node-API -->
 
 
 #### NOTE: URLs below may take up to 1 minute to spin up the first time (free plans). If the URL does not work, try again a minute later.
 
-<!-- 
-*This is DRAFT. At first I did a lot of hands-on demos, just to explore. Now going back, (1) doing inventory, (2) adding API to BE, (3) using API in FE, (4) adding swagger, (5) deploying, (6) updating existing docx's and this page, etc etc .... will take a while.*  -->
+
 
 <br>
 
@@ -235,3 +226,12 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 
 <!-- ======================================================================================== -->
+
+<!-- 
+- https://nine01-devtamin.onrender.com
+- https://nine01-devtamin.onrender.com/api/products
+- FRONT2 (FULL) https://nine01-2b-react-for-node-api.onrender.com/
+- MONGO devtamin:<password>@cluster0.kgsq0z2.mongodb.net/Node-API -->
+<!-- 
+*This is DRAFT. At first I did a lot of hands-on demos, just to explore. Now going back, (1) doing inventory, (2) adding API to BE, (3) using API in FE, (4) adding swagger, (5) deploying, (6) updating existing docx's and this page, etc etc .... will take a while.*  -->
+
