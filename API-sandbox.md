@@ -2,7 +2,7 @@
 
 <br>
 
-Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) started in Sep 2024, focusing on API/API-doc tech demos. I changed the name to "AI API sandbox" on 25.0203.
+Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) started in Sep 2024, focusing on API/API-doc tech demos. 
 
 
 <br>
