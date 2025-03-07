@@ -16,7 +16,7 @@
 
 FE screenshot:
 
-![image](https://github.com/user-attachments/assets/adc36a97-d9f6-4ac5-850b-67821f5bd31b)
+![image](https://github.com/user-attachments/assets/d280ad04-31bf-4068-af59-c7e4776c8897)
 
 
 
