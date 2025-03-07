@@ -26,10 +26,10 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
   - [Stack concepts](Stack-concepts)
   - **[Stack-1 #290 MERN](Main-deployment)**
   - **[Stack-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
-  - [Stack-3 #290b Devtamin CRUD](Stack-3-290b-MERN-Devtamin) (TODO)
+  - [Stack-3 #290b Devtamin CRUD](Stack-3-290b-MERN-Devtamin)
   - [Stack-4 #267 TW Dave Rocketman](Stack-4-267-TW-Dave-Rocketman)
   - [Stack-5 #261 Dave DDRepairs](Stack-5-261-Dave-DDRepairs)
-  - [Stack-6 #285 Hoobank](Stack-3-290b-MERN-Devtamin) (TODO)
+  - [Stack-6 #285 Hoobank](Stack-6-285-Hoobank)
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
