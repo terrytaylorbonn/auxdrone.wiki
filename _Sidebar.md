@@ -92,7 +92,7 @@
   - [4.4 AI chat (local/remote model)](4-AI-chat)
   - [4.5 RAG / Agents](3-ChatMAQ)
     - [4.5b RAG notes/diagrams](4.5b-RAG-notes-diagrams) 
-  - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB) 25.0218
+  - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB)
   - [*(4.7 Notes)*](4.5-Notes-AI)
 <!-- 
     - [2 Doc org/content](2-Doc-org-content)
