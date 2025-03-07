@@ -27,6 +27,7 @@ The main goal of this site are demos for
 - Web-based docs (web sites)
 - AI-generated content 
 - AI chat (for customer support)
+
 URLs for the demos of the above are listed for  
 - [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3)
 - [Doc (website) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) (4.1-4.5)
