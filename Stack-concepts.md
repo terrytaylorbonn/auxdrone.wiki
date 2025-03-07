@@ -23,7 +23,7 @@ TOC
 
 
 
-The following summarizes the typical components for a stack.
+Another viewpoint.
 
 
 ![t1-3_components_v01_25 0122 drawio](https://github.com/user-attachments/assets/070cba66-ce2c-42f5-956d-2223afb62d47)
