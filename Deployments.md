@@ -9,7 +9,7 @@ One of the main goals of this site are tech demo deployments for
 
 <br>
 
-![image](https://github.com/user-attachments/assets/a33b29cd-ce4b-4d8f-be58-46c7cd7b04d6)
+![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
 
 <br>
 
