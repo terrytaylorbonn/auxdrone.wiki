@@ -23,10 +23,9 @@ Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912
 # Deployments (the main goal)
 
 The main goal of this site are demos for 
-- API docs (Swagger, GraphQL)
-- Web-based docs (web sites)
-- AI-generated content 
-- AI chat (for customer support)
+- Stack-based API docs (Swagger, GraphQL) (1)
+- Web-based docs (web sites) (4.1-4.2)
+- AI-generated content and AI chat (4.3-4.5)
 
 URLs for the demos of the above are listed for  
 - [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3)
