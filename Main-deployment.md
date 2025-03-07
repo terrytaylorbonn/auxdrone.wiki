@@ -1,4 +1,4 @@
-25.0222 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0306 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 # MAIN STACK
 
@@ -30,13 +30,6 @@ The diagram below shows the different components/tech that are part of the main 
 - using AI (Copilot) as much as possible (to BUILD the deployment).
 
 ![image](https://github.com/user-attachments/assets/6320848b-1399-46eb-b6c0-230cdd63abb2)
-
-<br>
-
-Stack and non-stack overview
-
-
-![image](https://github.com/user-attachments/assets/e038de15-50fb-4060-9d4e-b9eb681300dc)
 
 
 <!-- ===================================================
