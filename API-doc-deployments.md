@@ -1,0 +1,17 @@
+25.0306 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+This page lists Postman collections, docs (and from similar tools)
+  - 1 Provide a collection 
+  - 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
+
+
+# 1 Provide a collection 
+
+![image](https://github.com/user-attachments/assets/322cbf27-6d17-4854-9016-8e467959fa3a)
+
+# 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
+
+![image](https://github.com/user-attachments/assets/40316907-1170-4a79-92c6-71480d714376)
+
+![image](https://github.com/user-attachments/assets/b570813e-0005-405d-8786-fa20fe2cef52)
+
