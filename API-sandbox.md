@@ -32,25 +32,6 @@ One of the main goals of this site are tech demo deployments for
 ![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
 
 
-<!-- 
-- [MAIN stack deployment](Main-deployment) ([Stack deployments](Deployments) lists all deployments active and past) includes
-  - #2 Stack (FrontEnd (FE), Backend (BE), and database (DB))
-  - #1 APIs / API-docs (code annotations)
-  - #3 Deployment 
-- [Doc deployments (MAIN)](Main-doc-deployments) include
-  - #4.1 Sites + site docs
-  - #4.2 API docs (json/yaml) / Postman
-  - #4.3 AI generated doc content (from my lab note docx files on the Gdrive)
-  - #4.4 AI chat (using local/remote models with RAG)
-  - #4.5 RAG
-
- [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) 
-
-  ![image](https://github.com/user-attachments/assets/4f6c1990-ceae-483c-8534-bb9ce664ce22)
-
-(AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
-- raise the level of abstraction and
-- become a indispensible part of the dev toolset and product releases. -->
 
 <br>
 
@@ -81,7 +62,33 @@ The final 6 sections are basically my lab notes (*I hope to feed some version of
 
 
 
+
+<!-- ==================+++++++++++++++++++++++++++++++++++++++++++++++=========================
+
+- [MAIN stack deployment](Main-deployment) ([Stack deployments](Deployments) lists all deployments active and past) includes
+  - #2 Stack (FrontEnd (FE), Backend (BE), and database (DB))
+  - #1 APIs / API-docs (code annotations)
+  - #3 Deployment 
+- [Doc deployments (MAIN)](Main-doc-deployments) include
+  - #4.1 Sites + site docs
+  - #4.2 API docs (json/yaml) / Postman
+  - #4.3 AI generated doc content (from my lab note docx files on the Gdrive)
+  - #4.4 AI chat (using local/remote models with RAG)
+  - #4.5 RAG
+
+ [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) 
+
+  ![image](https://github.com/user-attachments/assets/4f6c1990-ceae-483c-8534-bb9ce664ce22)
+
+(AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+- raise the level of abstraction and
+- become a indispensible part of the dev toolset and product releases. -->
+
+
 <!-- ##############################################################################
+
+
+
 
 ## Finally 
 - [5 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/5-Other) ([gdrive](https://drive.google.com/drive/folders/1gyG6wro13TIKs88v4bslll_FmlghzKFD)).  (Git/Github, etc).
