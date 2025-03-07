@@ -1,6 +1,8 @@
 25.0307 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-# MAIN-1 #290 MERN
+# MAIN-1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) MERN
+
+#290_deployment_main_v06_25.0202.docx
 
 <br>
 
