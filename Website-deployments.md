@@ -1,4 +1,4 @@
-25.0306 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0307 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 Web Sites and docs (these are test or out of date; they will be updated in March 2025) 
   - 1 [ziptieai.com](https://www.ziptieai.com). Main site. Jekyll-based hosted on Github. Currently the old version of the drone website.
