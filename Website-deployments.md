@@ -11,7 +11,7 @@ Web Sites and docs (these are test or out of date; they will be updated in March
 
 Main site. Jekyll-based hosted on Github. 
 
-![image](https://github.com/user-attachments/assets/b1e1e991-e152-4512-8808-aac80deee5a5)
+![image](https://github.com/user-attachments/assets/f2b174ce-36ca-412e-bd8a-edbc56c0eedc)
 
 # 2 [blog.ziptieai.com](https://blog.ziptieai.com)
 
