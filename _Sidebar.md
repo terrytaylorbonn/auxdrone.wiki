@@ -24,12 +24,12 @@
 
 
 [Deployments](Deployments)
-- [Stack](Stack-deployments)
+- [Stacks](Stack-deployments)
   - [Basic FE/BE concepts](Basic-FE-BE-concepts)
   - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
   - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- [Doc](Doc-deployments)
+- [Docs](Doc-deployments)
   - [Website](Website-deployments)
   - [API docs](API-doc-deployments)
   - [AI docs](AI-docs)
