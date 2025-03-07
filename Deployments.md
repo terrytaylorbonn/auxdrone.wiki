@@ -39,7 +39,8 @@ The following summarizes the typical components for a stack.
 
 <br>
 
-My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs: 
+<!-- My initial thinking is there will be 9 possible stages of building the infrastructure, API, and API docs:  -->
+
 - 1 Backend
 - 2 DB
 - 3 REST API
