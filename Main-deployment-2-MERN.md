@@ -21,7 +21,7 @@
 
 
 
-The diagram below shows the different components/tech that are part of the main demo [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
+The diagram below (NEEDS UPDATE) shows the different components/tech that are part of the main demo [#262](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
 - focusing on demo'ing all aspects of the API-docs/APIs and  
 - using AI (Copilot) as much as possible (to BUILD the deployment).
 
