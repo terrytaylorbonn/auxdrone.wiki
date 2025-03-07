@@ -21,7 +21,7 @@ Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912
 
 <br>
 
-## Deployments
+# Deployments
 
 One of the main goals of this site are tech demo deployments for 
 
@@ -55,7 +55,7 @@ One of the main goals of this site are tech demo deployments for
 
 <br>
 
-## Lab notes
+# Lab notes
 
 The final 6 sections are basically my lab notes (*I hope to feed some version of these into an AI RAG to either generate docs or for chat*). 
 
