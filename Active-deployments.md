@@ -11,8 +11,11 @@
 
 These demos are currently quite basic *(see the [Test deployment list](Test-deployments) for a historical list of old test demos)*. My goal is to have some really good demos up and running by mid-2025.
 
+<!-- 
 - 1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo deployment (WIP)
 - 2 CURRENT (diagram)
+-->
+
 - 3 CURRENT (tables with public URLs) 
 - 4 ZiptieAI sites
 - 5 Current deployments
@@ -20,6 +23,7 @@ These demos are currently quite basic *(see the [Test deployment list](Test-depl
 
 <br>
 
+<!-- 
 ## 1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) Main demo deployment (WIP)
 
 Diagram shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). See [Main](Main-deployment) for details. 
@@ -34,6 +38,8 @@ Diagram shows the different components/tech that are part of the main demo [#290
 ![image](https://github.com/user-attachments/assets/15bb4054-e0e6-447b-b9e5-1e3654541cf7)
 
 <br>
+
+-->
 
 ## 3 CURRENT (tables with public URLs) 
 
