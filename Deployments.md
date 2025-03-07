@@ -4,8 +4,12 @@
 
 One of the main goals of this site are tech demo deployments.
 
-- [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)
-- [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
+- [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3)
+- [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) (4.1-4.5)
+
+![image](https://github.com/user-attachments/assets/76982ddc-65d0-4eff-b41d-d27a7858ef23)
+
+
 
 
 <!-- 
