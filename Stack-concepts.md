@@ -1,6 +1,9 @@
-25.0306 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0307 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This page describes FE/BE (frontend/backend) concepts. This is my own conceptual understanding (best guess). I wrote this because I did not find any similar explanation.
+
+![image](https://github.com/user-attachments/assets/756ab7a7-21b5-47cb-a7de-9f08a7bd28ac)
+
 
 TOC
 - 1 1 FE (using [#273](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example)
