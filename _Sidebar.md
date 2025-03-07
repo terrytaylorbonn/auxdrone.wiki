@@ -29,7 +29,7 @@
   - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
-  - [Website](Website-deployments)
+  - [Websites](Website-deployments)
   - [API docs](API-doc-deployments)
   - [AI docs](AI-docs)
 
