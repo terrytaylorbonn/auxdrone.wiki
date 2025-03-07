@@ -27,7 +27,6 @@ One of the main goals of this site are tech demo deployments.
 
 <br>
 
-## AI-assisted dev
 
 The following summarizes the typical components for a stack.
 
