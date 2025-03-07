@@ -14,6 +14,7 @@
 
 
 <br>
+<br>
 
 
 The following summarizes the typical components for a stack.
