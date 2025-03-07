@@ -23,7 +23,7 @@
 <!-- NEW ---------------------------------------------------------------- -->
 
 
-[Deployment](Deployments)
+[Deployments](Deployments)
 - [Stack](Stack-deployments)
   - [Basic FE/BE concepts](Basic-FE-BE-concepts)
   - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
