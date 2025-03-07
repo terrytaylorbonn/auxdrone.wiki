@@ -11,10 +11,9 @@ These demos are currently quite basic *(see the [Test deployment list](Test-depl
 - 2 CURRENT (diagram)
 -->
 
-- 3 CURRENT (tables with public URLs) 
-- 4 ZiptieAI sites
-- 5 Current deployments
-- 6 New (incoming) 
+- 1 CURRENT (tables with public URLs) 
+- 2 ZiptieAI sites
+- 3 Current deployments
 
 <br>
 
@@ -36,7 +35,7 @@ Diagram shows the different components/tech that are part of the main demo [#290
 
 -->
 
-## 3 CURRENT (tables with public URLs) 
+## 1 CURRENT (tables with public URLs) 
 
 The tables below list the
 - **3.1 Swagger (GQL)**
@@ -51,7 +50,7 @@ The tables below list the
 
 <br>
 
-### 3.1 Swagger (GQL)
+### 1.1 Swagger (GQL)
 
 | Backend | Type | URL |
 | ------------- | ---- | ------- | 
@@ -65,7 +64,7 @@ The tables below list the
 
 
 
-### 3.2 APIs (REST/GQL)
+### 1.2 APIs (REST/GQL)
 
 Most API are incomplete (limited endpoints). See the swagger for which endpoints are implemented.
 
@@ -82,7 +81,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 <br>
 
 
-### 3.3 Backends
+### 1.3 Backends
 
 | Backend | Type | Deploy | Status | URL | Linked DB |
 | ------------- | ------- | ------ | --- | --- | --- |
@@ -94,7 +93,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 <br>
 
-### 3.4 DBs
+### 1.4 DBs
 
 
 
@@ -105,7 +104,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 <br>
 
-### 3.5 Frontends
+### 1.5 Frontends
 
 | Frontend   | Type    | Deploy | Status | URL                                      | Linked backend |
 | --- | ---     | ---    | ---    | ---                                      | ---               |
@@ -122,7 +121,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 <br><br>
 
 
-# 4 ZiptieAI sites
+# 2 ZiptieAI sites
 - ziptieai.com
   - **25.0112 Prototype Vue/Tailwind site for API sandbox** @ [apisandbox3.ziptieai.com](https://apisandbox3.ziptieai.com/) (forwards to https://two85-hoobank2.onrender.com/). See [#285_(OK)\_react_tailwind_render_JSMASTERY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for setup. I'd like this to eventually look like https://konghq.com. 
   - apisandbox.ziptieai.com (sites.google.com simple test)
@@ -138,7 +137,7 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
 
 
 
-# 5 Current deployments
+# 3 Current deployments
 
 <br> 
 
@@ -216,12 +215,6 @@ ZiptieAI was originally created as the documentation site for the AI drones I bu
 
 <!-- 2_#221_(OK-TODO)_(62.1)_aws_ec2_flask_VINCENT_v01_24.1017.docx (22.05) Creating a Flask Web Server in EC2 -->
 
-<br>
-
-# 6 New (incoming)
-
-
-- 25.0130 #293 https://two93-just-the-docs-template.onrender.com/ 
 
 <br><br> 
 
