@@ -1,6 +1,6 @@
 25.0306 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This page lists the (non-stack) doc deployments. *Doc deployments are very much a WIP. Although the docs are the main focus, they are the last part of the sandbox to be completed.*
+This page lists the (non-stack) doc deployments. *Doc deployments are very much a WIP. Although the docs are the main focus (and what I have the most experience with), they will be the last part of the sandbox to be completed.*
 
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments) (4.1)
 - [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
