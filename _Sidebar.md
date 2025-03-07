@@ -15,7 +15,7 @@
 <!-- ===================================================================== 
 
 [Stack deployments](Deployments)
-  - [Stack concepts](Stack-concepts)
+  - [Basic FE/BE concepts](Basic-FE-BE-concepts)
   - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
   - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
@@ -24,7 +24,7 @@
 
 [Deployments](Deployments)
 - [Stacks](Stack-deployments)
-  - [Basic FE/BE concepts](Basic-FE-BE-concepts)
+  - [Stack concepts](Stack-concepts)
   - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
   - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
