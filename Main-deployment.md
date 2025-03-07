@@ -10,6 +10,8 @@
 - 2 URLs 
 - 3 Deployment status (some localhost only) + screenshots
 
+FE screenshot:
+
 ![image](https://github.com/user-attachments/assets/d01d7835-5316-418a-a8d3-318a0a61b9af)
 
 
