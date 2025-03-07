@@ -2,7 +2,7 @@
 
 <br>
 
-One of the main goals of this site are tech demo deployments.
+One of the main goals of this site are tech demo deployments for 
 
 - [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3)
 - [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) (4.1-4.5)
