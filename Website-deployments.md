@@ -5,15 +5,15 @@ Web Sites and docs (these are test or out of date; they will be updated in March
   - 2 [blog.ziptieai.com](https://blog.ziptieai.com). A simple Hugo test deployment hosted on Github.
   - 3 [docs.ziptieai.com](https://docs.ziptieai.com). An RTD (ReadTheDocs) deployment.
 
-# 1 Web Sites and docs
 
-## 1 [ziptieai.com](https://www.ziptieai.com)
+
+# 1 [ziptieai.com](https://www.ziptieai.com)
 
 Main site. Jekyll-based hosted on Github. Currently the old version of the drone website.
 
 ![image](https://github.com/user-attachments/assets/76ae876e-a451-4185-b3da-e8ebb11542b8)
 
-## 2 [blog.ziptieai.com](https://blog.ziptieai.com)
+# 2 [blog.ziptieai.com](https://blog.ziptieai.com)
 
 A simple Hugo test deployment hosted on Github.
 
@@ -23,7 +23,7 @@ Note: I was really impressed by the simple style of the blog at lilianweng.githu
 
 ![image](https://github.com/user-attachments/assets/89885061-b993-486f-b86f-9e6266c2c0fa)
 
-## 3 [docs.ziptieai.com](https://docs.ziptieai.com)
+# 3 [docs.ziptieai.com](https://docs.ziptieai.com)
 
 An RTD (ReadTheDocs) deployment.
 
