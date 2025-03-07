@@ -2,9 +2,9 @@
 
 This page lists the (non-stack) doc deployments.
 
-- [Website](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
-- [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
-- [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
+- [Website](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments) (4.1)
+- [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
+- [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3-5)
 
 <br>
 
