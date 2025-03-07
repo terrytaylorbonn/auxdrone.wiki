@@ -4,8 +4,8 @@
 
 **[AI API sandbox](API-sandbox)**
   - [**Sandbox concepts**](4.0-AI-concepts)
-  - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 25.0304
-  - [AI concepts](AI-concepts) 25.0225
+  - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
+  - [AI concepts](AI-concepts) 
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
 
@@ -25,7 +25,7 @@
 [Deployments](Deployments)
 - [Stacks](Stack-deployments)
   - [Stack concepts](Stack-concepts)
-  - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
+  - **[MAIN-1 #290 MERN](Main-deployment)**
   - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
