@@ -132,6 +132,8 @@ Most API are incomplete (limited endpoints). See the swagger for which endpoints
   - ziptieai.net (AWS; shut down everthing to save costs)
   - ziptieai.org
  
+other
+- 25.0130 #293 https://two93-just-the-docs-template.onrender.com/ 
 
 <br><br> 
 
