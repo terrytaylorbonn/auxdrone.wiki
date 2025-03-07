@@ -9,9 +9,9 @@ Web Sites and docs (these are test or out of date; they will be updated in March
 
 # 1 [ziptieai.com](https://www.ziptieai.com)
 
-Main site. Jekyll-based hosted on Github. Currently the old version of the drone website.
+Main site. Jekyll-based hosted on Github. 
 
-![image](https://github.com/user-attachments/assets/76ae876e-a451-4185-b3da-e8ebb11542b8)
+![image](https://github.com/user-attachments/assets/b1e1e991-e152-4512-8808-aac80deee5a5)
 
 # 2 [blog.ziptieai.com](https://blog.ziptieai.com)
 
