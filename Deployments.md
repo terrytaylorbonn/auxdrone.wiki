@@ -1,6 +1,5 @@
 25.0306 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-# Deployments
 
 One of the main goals of this site are tech demo deployments.
 
@@ -9,7 +8,7 @@ One of the main goals of this site are tech demo deployments.
 
 ![image](https://github.com/user-attachments/assets/76982ddc-65d0-4eff-b41d-d27a7858ef23)
 
-
+<br>
 
 
 <!-- 
