@@ -6,6 +6,7 @@ This page describes FE/BE (frontend/backend) concepts. This is my own conceptual
 
 
 TOC
+- Overview
 - 1 1 FE (using [#273](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example)
   - 1.1 browser-based FE compared to windows app
   - 1.2 why a browser?
@@ -15,7 +16,7 @@ TOC
 
 <br>
 
-# OVERVIEW
+# Overview
 
 
 ![image](https://github.com/user-attachments/assets/f9ac3925-58d1-49f5-aa59-043fb45478a9)
