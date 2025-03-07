@@ -3,7 +3,7 @@
 <br>
 
 Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) started in Sep 2024, focusing on API/API-doc tech demos. I changed the name to "AI API sandbox" on 25.0203.
-<!--  I never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the [AI drone wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones). For the same reason I created this AI API sandbox wiki. -->
+
 
 <br>
 
@@ -84,6 +84,7 @@ The final 6 sections are basically my lab notes (*I hope to feed some version of
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases. -->
 
+<!--  I never found a useful "AI drone getting started" (or even just a "drone GS"), and so I created the [AI drone wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones). For the same reason I created this AI API sandbox wiki. -->
 
 <!-- ##############################################################################
 
