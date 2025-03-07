@@ -25,9 +25,6 @@ Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912
 
 ### Deployments
 
-The following 2 deployments are the main goal for mid 2025.
-
-
 One of the main goals of this site are tech demo deployments for 
 
 - [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3)
