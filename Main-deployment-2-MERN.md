@@ -15,6 +15,10 @@
 - 2 URLs 
 - 3 Deployment status (some localhost only) + screenshots
 
+![image](https://github.com/user-attachments/assets/adc36a97-d9f6-4ac5-850b-67821f5bd31b)
+
+
+
 <br>
 
 # 1 Stack overview
