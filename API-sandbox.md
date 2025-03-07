@@ -27,6 +27,18 @@ Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912
 
 The following 2 deployments are the main goal for mid 2025.
 
+
+One of the main goals of this site are tech demo deployments for 
+
+- [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3)
+- [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) (4.1-4.5)
+
+<br>
+
+![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
+
+
+<!-- 
 - [MAIN stack deployment](Main-deployment) ([Stack deployments](Deployments) lists all deployments active and past) includes
   - #2 Stack (FrontEnd (FE), Backend (BE), and database (DB))
   - #1 APIs / API-docs (code annotations)
@@ -38,12 +50,11 @@ The following 2 deployments are the main goal for mid 2025.
   - #4.4 AI chat (using local/remote models with RAG)
   - #4.5 RAG
 
-<!-- [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) -->
+ [MAIN non-stack doc deployment](Concepts-(API-sandbox)-v2) 
 
   ![image](https://github.com/user-attachments/assets/4f6c1990-ceae-483c-8534-bb9ce664ce22)
 
-
-<!-- (AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
+(AI dev tools) Copilot and ChatGPT have been indispensible for <!- in the 3 [dev phases](Concepts-(API-sandbox)-v2) of -> building these deployments. These binary-algorithm-based AI tools will never replace human intelligence (or replace programmers). But (as with high level languages, IDE's, code completion assistants, and search engines) they will 
 - raise the level of abstraction and
 - become a indispensible part of the dev toolset and product releases. -->
 
