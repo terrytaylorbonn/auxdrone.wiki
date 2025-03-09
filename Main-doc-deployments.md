@@ -33,6 +33,11 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 | [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
 | [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
 | [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
+| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
+| [www](https://www.ziptieai.com) | ttb.github.io | main site |
+| [](https://.ziptieai.com) | zzz | zzz |
+| [](https://.ziptieai.com) | zzz | zzz |
+| [](https://.ziptieai.com) | zzz | zzz |
 | [](https://.ziptieai.com) | zzz | zzz |
 
 
