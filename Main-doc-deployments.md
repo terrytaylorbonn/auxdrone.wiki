@@ -29,7 +29,7 @@ ziptieai.com subdomains
 | ------------- | ---- | ------- | 
 | [www](https://www.ziptieai.com) | ttb.github.io | main site |
 | [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
-| [blog](https:/blog.ziptieai.com) | j-k-.github.io | My New Hugo Site |
+| [blog](https://blog.ziptieai.com) | j-k-.github.io | My New Hugo Site |
 | (TEST) [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | xxx |
 
 .ziptieai.com redirects (mostly tests)
