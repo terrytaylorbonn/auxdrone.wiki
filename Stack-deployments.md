@@ -9,7 +9,7 @@ The main purpose of the stack deployments (1-6) is to host stack-based
 - APIs and the 
 - API docs (Swagger, GraphQL) for those APIs. 
 
-These stacks are WIP.
+These stacks are WIP (and probably always will be).
 - [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
 - [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment)
 - [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN)
