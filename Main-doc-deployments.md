@@ -38,7 +38,7 @@ ziptieai.com subdomains
 | [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
 
 
-## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3)
+## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3-4.5)
 
 (TODO)
 
