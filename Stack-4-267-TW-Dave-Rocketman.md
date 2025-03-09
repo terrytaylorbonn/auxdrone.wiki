@@ -1,1 +1,3 @@
+25.0309 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
 ![image](https://github.com/user-attachments/assets/451f32b8-065d-4524-b83d-ab28771a586c) ![image](https://github.com/user-attachments/assets/8b63545a-d8f4-4a34-9c74-b4fb0bb9b9b3)
