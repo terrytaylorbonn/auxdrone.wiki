@@ -12,7 +12,7 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 
 
 
-| ZAI url| redirect | comments |
+| .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
 | [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | API sandbox vue website |
 
