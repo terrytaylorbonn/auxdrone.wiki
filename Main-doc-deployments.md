@@ -28,14 +28,15 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
-| xx[apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
-| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
-| [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
-| [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
-| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
-| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
 | [www](https://www.ziptieai.com) | ttb.github.io | main site |
+| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
+| [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
+| [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
+| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
+---
+| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
 | [ziptieai2](https://ziptieai2.ziptieai.com) | ziptieai.github.io | jekyll test site junk |
+| xx[apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
 
 <!-- 
 | [](https://.ziptieai.com) | zzz | zzz |
