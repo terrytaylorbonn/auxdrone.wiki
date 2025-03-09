@@ -2,7 +2,7 @@
 
 <br>
 
-Click on "Doc URLs" or "Stack URLs" above to view a list of demo URLs. Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) started in Sep 2024, focusing on API/API-doc tech demos. 
+Click on "Doc URLs" or "Stack URLs" above to view a list of demo deployment URLs. Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) started in Sep 2024, focusing on API/API-doc tech demos. 
 
 
 <br>
