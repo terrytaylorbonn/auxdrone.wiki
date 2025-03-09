@@ -37,7 +37,7 @@ ziptieai.com subdomains
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
 | [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
-| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
+| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook [Starter Template](https://gitbook.ziptieai.com/webinar-test-site/basics/openapi) |
 
 
 ## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3-4.5)
