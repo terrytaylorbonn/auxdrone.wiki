@@ -19,6 +19,8 @@ There are 3 main types of docs:
 
 # Doc URL master list
 
+<br>
+
 ## [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments) (4.1)
 
 ziptieai.com subdomains
@@ -39,6 +41,7 @@ ziptieai.com subdomains
 | [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | #273 traversy vue FE |
 | [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
 
+<br>
 
 ## [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
 
@@ -49,12 +52,13 @@ Note: Swagger and GraphQL generated on the stack are considered part of the stac
 | [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
 | [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook [Starter Template](https://gitbook.ziptieai.com/webinar-test-site/basics/openapi) |
 
+<br>
 
 ## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3-4.5)
 
 (TODO)
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ---------------
 
