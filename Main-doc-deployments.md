@@ -17,7 +17,7 @@ There are 3 main types of docs:
 
 # URL list
 
-## [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
+## [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments) (4.1)
 
 ziptieai.com subdomains
 
@@ -30,7 +30,7 @@ ziptieai.com subdomains
 
 
 
-## [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
+## [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
 
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
@@ -38,7 +38,7 @@ ziptieai.com subdomains
 | [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
 
 
-## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
+## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3)
 
 (TODO)
 
