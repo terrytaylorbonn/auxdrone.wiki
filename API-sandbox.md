@@ -42,7 +42,7 @@ The main goal of this site are demos for
 
 <br>
 
-# Lab notes
+# Lab notes (wiki pages)
 
 The final 6 sections are basically my lab notes (*I hope to feed some version of these into an AI RAG to either generate docs or for chat*). 
 
