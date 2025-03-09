@@ -49,7 +49,7 @@ ziptieai.com subdomains
 ---------------
 
 
-## OTHER
+### NOTES
 
 .ziptieai.com redirects
 
