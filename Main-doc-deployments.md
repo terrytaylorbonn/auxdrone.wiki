@@ -69,6 +69,8 @@ junk
 | [apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
 
 
+25.0309 [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki), [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments), [ZiptieAI](https://ZiptieAI.com), [ZAI blog](https://blog.ZiptieAI.com), [ZAI docs](https://docs.ziptieai.com), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Git](https://github.com/terrytaylorbonn?tab=repositories), [Author](About-the-author)
+
 
 
 
