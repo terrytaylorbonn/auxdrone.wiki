@@ -1,10 +1,4 @@
-25.0307 [Deployments (URLs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-
-See below on this page for a list of all deployment URLs for 
-- Stacks
-- Docs
-
-<br>
+25.0309 [Deployments (URLs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br>
 
@@ -15,6 +9,15 @@ THe main goal of this site are primarily API and website docs hosted on
 <br>
 
 ![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
+
+# Deployment URL master list
+
+For 
+- Stacks
+- Docs
+
+<br>
+
 
 <br>
 
