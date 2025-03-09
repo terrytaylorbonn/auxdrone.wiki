@@ -27,19 +27,24 @@ These stacks are WIP.
 
 # Stack URL master list 
 
-NOTE: 
+Note: 
 - Most stacks run on render.com free plans. The first time you try to open the URL it may take up to 1 minute to spin up.
 - My priorities are API docs, then APIs, then everything else. If a link doesn't work, probably means I changed something and messed something up. See the wiki page (in list above the diagram) for the stack that will show screenshots of when things were working.
 
 ## [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment)
 
+Note: 
+- Front end has code boxes for REST API, GraphQL API, and authentication.
+- The swagger-yaml (source = yaml file) and swagger-json (source = code annotations) can not be run at the same time. Which swagger is running is determined by a ENV var in Render. So only one of the 2 links will work.
+
 | # | Type | URL |
 | ---- | ---- | ---- |
 | 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
 | 1a | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
-| 1b | Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/api-docs](https://two90-express-vite-neupane.onrender.com/api-docs/) |
-| 2a | GraphQL API | (localhost:8080/graphql) |
-| 2b | GraphQL doc | (localhost:8080/graphql) |
+| 1b | Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/swagger-js](https://two90-express-vite-neupane.onrender.com/swagger-js/) |
+| 1c | Swagger doc (from yaml) | [two90-express-vite-neupane.onrender.com/swagger-yaml](https://two90-express-vite-neupane.onrender.com/swagger-yaml/) |
+| 2a | GraphQL API | [two90-express-vite-neupane.onrender.com/graphql](https://two90-express-vite-neupane.onrender.com/graphql) |
+
 
 ## [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN)
 ## [Stack-3 WIP #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b-MERN-Devtamin)
