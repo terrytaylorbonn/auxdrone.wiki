@@ -25,13 +25,13 @@ Click on "Doc URLs" or "Stack URLs" above to view a list of demo deployment URLs
 # Deployments (the main goal)
 
 The main goal of this site are demos for 
-- [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3) that contain
-  - Stack-based API docs (Swagger, GraphQL) (1)
-- [Doc (website) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) that contain
-  - Web-based docs (web sites) (4.1-4.2)
-  - AI-generated content and AI chat (4.3-4.5)
-
- 
+- [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3) that include
+  - APIs
+  - Swagger / GraphQL docs
+- [Doc (website) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) that include
+  - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments) (4.1)
+  - [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
+  - [AI docs (TODO)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3-4.5)
 
 
 <br>
