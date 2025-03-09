@@ -30,10 +30,7 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 | [svelte](https://svelte.ziptieai.com) | 328my-svelte-appb.vercel.app | #328 simple hello world |
 | [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | #273 traversy vue FE |
 | [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
-| [](https://.ziptieai.com) | xxx | xxx |
-| [](https://.ziptieai.com) | xxx | xxx |
-| [](https://.ziptieai.com) | xxx | xxx |
-| [](https://.ziptieai.com) | xxx | xxx |
+
 
 ### junk
 
