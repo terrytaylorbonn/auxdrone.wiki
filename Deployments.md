@@ -12,8 +12,37 @@ THe main goal of this site are primarily API and website docs hosted on
 
 <br>
 
+### ziptieai.com subdomains
 
-<!-- 
+| .ziptieai.com | custom record data | comments |
+| ------------- | ---- | ------- | 
+| [www](https://www.ziptieai.com) | ttb.github.io | main site |
+| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
+| [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
+| [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
+| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
+| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
+
+### .ziptieai.com redirects
+
+| .ziptieai.com | redirect | comments |
+| ------------- | ---- | ------- | 
+| [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | #285 API sandbox vue website |
+| [svelte](https://svelte.ziptieai.com) | 328my-svelte-appb.vercel.app | #328 simple hello world |
+| [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | #273 traversy vue FE |
+| [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
+
+
+### junk
+
+| .ziptieai.com | custom record data | comments |
+| ------------- | ---- | ------- | 
+| [ziptieai2](https://ziptieai2.ziptieai.com) | ziptieai.github.io | jekyll test site junk |
+| [apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
+
+
+
+<!-- ==================================================================================
 - [Basic FE/BE concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Basic-FE-BE-concepts)
 - 2-3 main deployments (WIP) that will demo as much as possible (I did plan to have just one complete MAIN deployment, but its complicated putting everything into one app, and I'd like to have a backup app or 2).
   - [MAIN-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) 25.0222
