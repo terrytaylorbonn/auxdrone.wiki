@@ -25,10 +25,7 @@ For
 ## [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)
 
 
-## [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
-
-
-### [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
+## [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
 
 ziptieai.com subdomains
 
@@ -41,7 +38,7 @@ ziptieai.com subdomains
 
 
 
-### [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
+## [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
 
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
@@ -49,20 +46,14 @@ ziptieai.com subdomains
 | [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
 
 
-### [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
+## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
+
+(WIP)
+
+---------------
 
 
-
-
-
-
-
-<br>
-
-
-<br>
-
-### .ziptieai.com redirects
+## .ziptieai.com redirects
 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
@@ -72,7 +63,7 @@ ziptieai.com subdomains
 | [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
 
 
-### junk
+## junk
 
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
