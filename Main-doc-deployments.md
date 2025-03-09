@@ -29,17 +29,17 @@ ziptieai.com subdomains
 | ------------- | ---- | ------- | 
 | [www](https://www.ziptieai.com) | ttb.github.io | main site |
 | [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
-| [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
+| [blog](https:/blog.ziptieai.com) | j-k-.github.io | My New Hugo Site |
 | [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | (TEST) |
 
 .ziptieai.com redirects (mostly tests)
 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
-| [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | #285 API sandbox vue website |
-| [svelte](https://svelte.ziptieai.com) | 328my-svelte-appb.vercel.app | #328 simple hello world |
-| [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | #273 traversy vue FE |
-| [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
+| [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | (TEST) #285 API sandbox vue website |
+| [svelte](https://svelte.ziptieai.com) | 328my-svelte-appb.vercel.app | (TEST) #328 simple hello world |
+| [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | (TEST) #273 traversy vue FE |
+| [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | (TEST) #273 traversy vue FE netlify|
 
 <br>
 
@@ -49,8 +49,8 @@ Note: Swagger and GraphQL generated on the stack are considered part of the stac
 
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
-| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
-| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook [Starter Template](https://gitbook.ziptieai.com/webinar-test-site/basics/openapi) |
+| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | (TEST) scalar gs api docs |
+| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | (TEST) GitBook [Starter Template](https://gitbook.ziptieai.com/webinar-test-site/basics/openapi) |
 
 <br>
 
