@@ -14,10 +14,10 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
-| [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | API sandbox vue website |
-| [svelte](https://svelte.ziptieai.com) | xxx | xxx |
-| [vue](https://vue.ziptieai.com) | xxx | xxx |
-| [vue-netlify](https://vue-netlify.ziptieai.com) | xxx | xxx |
+| [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | #285 API sandbox vue website |
+| [svelte](https://svelte.ziptieai.com) | 328my-svelte-appb.vercel.app | #328 simple hello world |
+| [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | #273 traversy vue FE |
+| [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
 | [](https://.ziptieai.com) | xxx | xxx |
 | [](https://.ziptieai.com) | xxx | xxx |
 | [](https://.ziptieai.com) | xxx | xxx |
