@@ -35,15 +35,15 @@ Note:
 
 Note: 
 - Front end has code boxes for REST API, GraphQL API, and authentication.
-- **The swagger-yaml (source = yaml file) and swagger-json (source = code annotations) can not be run at the same time. Which swagger is running is determined by a ENV var in Render. So only one of the 2 links will work.
+- ** The swagger-yaml (source = yaml file) and swagger-json (source = code annotations) can not be run at the same time. Which swagger is running is determined by a ENV var in Render. So only one of the 2 links will work.
 - GraphiQL (note the "i") provides a UI interface to the GraphQL API. 
 
 | # | Type | URL |
 | ---- | ---- | ---- |
 | 5 | Frontend (REST, GraphQL, Auth) | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
 | 1a | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
-| 1b | **Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/swagger-js](https://two90-express-vite-neupane.onrender.com/swagger-js/) |
-| 1c | **Swagger doc (from yaml) | [two90-express-vite-neupane.onrender.com/swagger-yaml](https://two90-express-vite-neupane.onrender.com/swagger-yaml/) |
+| 1b | ** Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/swagger-js](https://two90-express-vite-neupane.onrender.com/swagger-js/) |
+| 1c | ** Swagger doc (from yaml) | [two90-express-vite-neupane.onrender.com/swagger-yaml](https://two90-express-vite-neupane.onrender.com/swagger-yaml/) |
 | 2a | GraphiQL API | [two90-express-vite-neupane.onrender.com/graphql](https://two90-express-vite-neupane.onrender.com/graphql) |
 
 ## [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN) (WIP)
