@@ -11,33 +11,6 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 ![image](https://github.com/user-attachments/assets/19800db3-c1d2-4450-bed2-15009e94a960)
 
 
-### ziptieai.com subdomains
-
-| .ziptieai.com | custom record data | comments |
-| ------------- | ---- | ------- | 
-| [www](https://www.ziptieai.com) | ttb.github.io | main site |
-| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
-| [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
-| [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
-| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
-| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
-
-### .ziptieai.com redirects
-
-| .ziptieai.com | redirect | comments |
-| ------------- | ---- | ------- | 
-| [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | #285 API sandbox vue website |
-| [svelte](https://svelte.ziptieai.com) | 328my-svelte-appb.vercel.app | #328 simple hello world |
-| [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | #273 traversy vue FE |
-| [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
-
-
-### junk
-
-| .ziptieai.com | custom record data | comments |
-| ------------- | ---- | ------- | 
-| [ziptieai2](https://ziptieai2.ziptieai.com) | ziptieai.github.io | jekyll test site junk |
-| [apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
 
 
 
