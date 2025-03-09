@@ -2,7 +2,8 @@
 
 #### See the doc URL master list below the diagram.
 
-This page lists the doc deployments (WIP). *The docs are the main focus (and what I have the most experience with), but will be the last part of the sandbox to be completed.*
+There are 3 main types of docs: 
+<!-- this page lists the doc deployments (WIP). *The docs are the main focus (and what I have the most experience with), but will be the last part of the sandbox to be completed.* -->
 
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments) (4.1)
 - [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
