@@ -35,7 +35,7 @@ Note:
 
 Note: 
 - Front end has code boxes for REST API, GraphQL API, and authentication.
-- ** The swagger-yaml (source = yaml file) and swagger-json (source = code annotations) can not be run at the same time. Which swagger is running is determined by a ENV var in Render. So only one of the 2 links will work.
+- ** **The swagger-yaml (source = yaml file) and swagger-json (source = code annotations) can not be run at the same time. Which swagger is running is determined by a ENV var in Render. So only one of the 2 links will work.**
 - GraphiQL (note the "i") provides a UI interface to the GraphQL API. 
 
 | # | Type | URL |
