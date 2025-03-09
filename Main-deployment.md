@@ -1,4 +1,4 @@
-25.0307 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0309 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # MAIN-1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) MERN
 
@@ -11,9 +11,11 @@
 
 #### This deployment is a WIP.
 
+For URLs, see https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments (below the diagram).
+
+
 - 1 Stack overview 
-- 2 URLs 
-- 3 Deployment status (some localhost only) + screenshots
+- 2 Functionality overview
 
 FE screenshot:
 
@@ -68,13 +70,7 @@ FUTURE: Use AI for chatBOT (detailed instructions to questions) using RAG (Integ
 
 <br><br>
 
-# 2 URLs 
-
-See https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments (below the diagram).
-
-<br><br>
-
-# 3 Functionality overview
+# 2 Functionality overview
 
 <!--
 - 1a REST API 25.0201
