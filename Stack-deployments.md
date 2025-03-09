@@ -39,7 +39,7 @@ Note:
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
+| 5 | Frontend (REST, GraphQL, Auth) | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
 | 1a | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
 | 1b | Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/swagger-js](https://two90-express-vite-neupane.onrender.com/swagger-js/) |
 | 1c | Swagger doc (from yaml) | [two90-express-vite-neupane.onrender.com/swagger-yaml](https://two90-express-vite-neupane.onrender.com/swagger-yaml/) |
