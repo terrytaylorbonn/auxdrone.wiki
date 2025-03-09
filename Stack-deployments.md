@@ -28,8 +28,9 @@ These stacks are WIP (and probably always will be).
 # Stack URL master list 
 
 Note: 
+- See the wiki pages Stack-1, etc (in the list above) for screenshots of stack dialogs.
 - Most stacks run on render.com free plans. The first time you try to open the URL it may take up to 1 minute to spin up.
-- My priorities are API docs, then APIs, then everything else. If a link doesn't work, probably means I changed something and messed something up. See the wiki page (in list above the diagram) for the stack that will show screenshots of when things were working.
+- My priorities are API docs, then APIs, then everything else. If a link doesn't work, probably means I changed something. 
 
 ## [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) 25.0309
 
