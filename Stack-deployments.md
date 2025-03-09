@@ -6,10 +6,10 @@
 
 
 The main purpose of the stack deployments (1-6) is to host stack-based 
-- APIs and the 
-- API docs (Swagger, GraphQL) for those APIs. 
+- APIs and
+- Swagger / GraphQL docs. 
 
-These stacks are WIP (and probably always will be).
+The following pages describe each stack (with screenshots):
 - [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
 - [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment)
 - [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN)
@@ -25,10 +25,9 @@ These stacks are WIP (and probably always will be).
 
 <br>
 
-# Stack URL master list 
+# Stack URL list 
 
 Note: 
-- See the wiki pages Stack-1, etc (in the list above) for screenshots of stack dialogs.
 - Most stacks run on render.com free plans. The first time you try to open the URL it may take up to 1 minute to spin up.
 - My priorities are API docs, then APIs, then everything else. If a link doesn't work, probably means I changed something. 
 
