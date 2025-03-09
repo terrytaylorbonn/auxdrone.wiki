@@ -48,7 +48,9 @@ ziptieai.com subdomains
 
 ## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
 
-(WIP)
+(TODO)
+
+<br><br><br><br><br><br><br><br><br><br>
 
 ---------------
 
