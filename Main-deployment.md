@@ -1,25 +1,14 @@
 25.0309 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# MAIN-1 [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) MERN
+# [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment)N
 
 #290_deployment_main_v06_25.0202.docx
-
-![image](https://github.com/user-attachments/assets/c9eb404a-aaff-4ff4-adb5-a754507ee6bc)
-
-
-<br>
-
-#### This deployment is a WIP.
 
 For URLs, see https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments (below the diagram).
 
 
 - 1 Stack overview 
 - 2 Functionality overview
-
-FE screenshot:
-
-![image](https://github.com/user-attachments/assets/d01d7835-5316-418a-a8d3-318a0a61b9af)
 
 
 <br>
