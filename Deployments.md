@@ -55,7 +55,9 @@ ziptieai.com subdomains
 ---------------
 
 
-## .ziptieai.com redirects
+## OTHER
+
+.ziptieai.com redirects
 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
@@ -65,7 +67,7 @@ ziptieai.com subdomains
 | [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
 
 
-## junk
+junk
 
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
