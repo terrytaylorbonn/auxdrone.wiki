@@ -38,6 +38,8 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 
 #### junk
 
+| .ziptieai.com | custom record data | comments |
+| ------------- | ---- | ------- | 
 | [ziptieai2](https://ziptieai2.ziptieai.com) | ziptieai.github.io | jekyll test site junk |
 | xx[apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
 
