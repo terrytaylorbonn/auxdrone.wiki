@@ -32,6 +32,8 @@ ziptieai.com subdomains
 | [blog](https://blog.ziptieai.com) | j-k-.github.io | My New Hugo Site |
 | (TEST) [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | xxx |
 
+<br>
+
 .ziptieai.com redirects (mostly tests)
 
 | .ziptieai.com | redirect | comments |
