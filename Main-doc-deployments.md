@@ -34,6 +34,8 @@ ziptieai.com subdomains
 
 ## [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
 
+Note: Swagger and GraphQL generated on the stack are considered part of the stack and not listed here. See [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments).
+
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
 | [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
