@@ -15,6 +15,16 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
 | [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | API sandbox vue website |
+| [svelte](https://svelte.ziptieai.com) | xxx | xxx |
+| [vue](https://vue.ziptieai.com) | xxx | xxx |
+| [vue-netlify](https://vue-netlify.ziptieai.com) | xxx | xxx |
+| [](https://.ziptieai.com) | xxx | xxx |
+| [](https://.ziptieai.com) | xxx | xxx |
+| [](https://.ziptieai.com) | xxx | xxx |
+| [](https://.ziptieai.com) | xxx | xxx |
+
+
+
 
 
 
