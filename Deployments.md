@@ -14,7 +14,7 @@ THe main goal of this site are primarily API and website docs hosted on
 
 # Deployment URL master list
 
-For 
+For
 - [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)
 - [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
   - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
@@ -22,6 +22,11 @@ For
   - [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
 
 
+## [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)
+## [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
+### [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
+### [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
+### [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
 
 
 
