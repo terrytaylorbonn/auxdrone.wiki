@@ -11,7 +11,7 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 ![image](https://github.com/user-attachments/assets/19800db3-c1d2-4450-bed2-15009e94a960)
 
 
-### Redirect
+### .ziptieai.com redirects
 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
@@ -24,7 +24,7 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 | [](https://.ziptieai.com) | xxx | xxx |
 | [](https://.ziptieai.com) | xxx | xxx |
 
-### ziptai.com
+### ziptieai.com subdomains
 
 | .ziptieai.com | custom record data | comments |
 | ------------- | ---- | ------- | 
@@ -33,8 +33,11 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 | [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
 | [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
 | [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
-| --- | --- | --- |
 | [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
+
+
+#### junk
+
 | [ziptieai2](https://ziptieai2.ziptieai.com) | ziptieai.github.io | jekyll test site junk |
 | xx[apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
 
