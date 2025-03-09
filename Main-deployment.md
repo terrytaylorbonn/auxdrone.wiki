@@ -4,9 +4,10 @@
 
 #290_deployment_main_v06_25.0202.docx
 
-For URLs, see https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments (below the diagram).
+For URLs, see [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (below the diagram).
 
 
+This page describes
 - 1 Stack overview 
 - 2 Functionality overview
 
