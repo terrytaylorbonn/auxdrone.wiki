@@ -23,9 +23,32 @@ For
 
 
 ## [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)
+
+
 ## [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
+
+
 ### [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
+
+ziptieai.com subdomains
+
+| .ziptieai.com | custom record data | comments |
+| ------------- | ---- | ------- | 
+| [www](https://www.ziptieai.com) | ttb.github.io | main site |
+| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
+| [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
+| [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
+
+
+
 ### [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
+
+| .ziptieai.com | custom record data | comments |
+| ------------- | ---- | ------- | 
+| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
+| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
+
+
 ### [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
 
 
@@ -38,17 +61,6 @@ For
 
 
 <br>
-
-### ziptieai.com subdomains
-
-| .ziptieai.com | custom record data | comments |
-| ------------- | ---- | ------- | 
-| [www](https://www.ziptieai.com) | ttb.github.io | main site |
-| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
-| [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
-| [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
-| [scalar](https://scalar.ziptieai.com) | dns.scalar.com | scalar gs api docs |
-| [gitbook](https://gitbook.ziptieai.com) | f1ea07ffb6-hosting.gitbook.io | GitBook Starter Template |
 
 ### .ziptieai.com redirects
 
