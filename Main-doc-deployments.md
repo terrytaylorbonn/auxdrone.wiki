@@ -28,20 +28,16 @@ ziptieai.com subdomains
 | [www](https://www.ziptieai.com) | ttb.github.io | main site |
 | [docs](https://docs.ziptieai.com) | readthedocs.io | Zip tie AI docs |
 | [blog](https:/blog.ziptieai.com) | josephkulve.github.io | My New Hugo Site |
+| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | (TEST) |
 
-test sites (mostly redirects)
-
-.ziptieai.com redirects
+.ziptieai.com redirects (mostly tests)
 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
-| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
 | [apisandbox3](https://apisandbox3.ziptieai.com) | two85-hoobank2.onrender.com | #285 API sandbox vue website |
 | [svelte](https://svelte.ziptieai.com) | 328my-svelte-appb.vercel.app | #328 simple hello world |
 | [vue](https://vue.ziptieai.com) | two73-vue-crash-2024.onrender.com | #273 traversy vue FE |
 | [vue-netlify](https://vue-netlify.ziptieai.com) | 273-vue-crash-6.netlify.app | #273 traversy vue FE netlify|
-
-
 
 
 ## [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
