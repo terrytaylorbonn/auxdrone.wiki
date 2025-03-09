@@ -30,12 +30,18 @@ These stacks are not polished and probably will not be (at least in the near-ter
 
 ![image](https://github.com/user-attachments/assets/e038de15-50fb-4060-9d4e-b9eb681300dc)
 
-<!-- 
-- [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
-- [MAIN-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) 25.0222
-- [MAIN-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN) 25.0305
-- Other ([Active](https://github.com/terrytaylorbonn/auxdrone/wiki/Active-deployments), [Todo](https://github.com/terrytaylorbonn/auxdrone/wiki/TODO-deployments), [Deleted](https://github.com/terrytaylorbonn/auxdrone/wiki/Deleted-deployments))
--->
 
+
+# 2 URLs 
+
+NOTE: Most stacks run on render.com free plans. The first time you try to open the URL it may take up to 1 minute to spin up.
+
+| # | Type | URL |
+| ---- | ---- | ---- |
+| 5 | Frontend | [two90b-vite-neupane.onrender.com](https://two90b-vite-neupane.onrender.com/) |
+| 1a | REST API | [two90-express-vite-neupane.onrender.com/api](https://two90-express-vite-neupane.onrender.com/api) |
+| 1b | Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/api-docs](https://two90-express-vite-neupane.onrender.com/api-docs/) |
+| 2a | GraphQL API | (localhost:8080/graphql) |
+| 2b | GraphQL doc | (localhost:8080/graphql) |
 
 
