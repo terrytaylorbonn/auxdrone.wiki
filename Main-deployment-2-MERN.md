@@ -1,4 +1,4 @@
-25.0307 [(Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+25.0307 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 
@@ -11,13 +11,7 @@
 #### This deployment is a WIP.
 
 - 1 Stack overview 
-- 2 URLs 
-- 3 Deployment status (some localhost only) + screenshots
-
-FE screenshot:
-
-![image](https://github.com/user-attachments/assets/d280ad04-31bf-4068-af59-c7e4776c8897)
-
+- 2 Functionl overview
 
 
 <br>
@@ -35,34 +29,14 @@ The diagram below (NEEDS UPDATE) shows the different components/tech that are pa
 
 <br><br>
 
-# 2 URLs 
-
-NOTE: 
-- This demo is deployed on a Render.com free plan. The URL goes inactive on Render after a short period of inactivity. So the first time you try to open the URL it may take up to 1 minute to spin up.
-- **Some functional updates may not have been deployed to onrender.com yet.**
-
-| # | Type | URL |
-| ---- | ---- | ---- |
-| 1a | REST API | [xxx](https://two90-express-vite-neupane.onrender.com/api) |
-| 1b | Swagger doc (from code) | [xxx](https://two90-express-vite-neupane.onrender.com/api-docs/) |
-| 2a | GraphQL API | (localhost:8080/graphql) |
-| 2b | GraphQL doc | (localhost:8080/graphql) |
-| 3 | Backend | [xxx](https://two90-express-vite-neupane.onrender.com/) |
-| 4 | DB Mongo | cluster0.elj3r.mongodb.net/techNotesDB |
-| 5 | Frontend | [xxx](https://two90b-vite-neupane.onrender.com/) |
-
-<br><br>
 
 # 3 Deployment status (some localhost only) + screenshots
-- 1a REST API 2
-- 2a GraphQL API 
-- 3 Backend 
-- 4 DB Mongo 
-- 5 Frontend
-- 6 Security
-- 7 Mocking (TODO)
-- 8 API management (?) (TODO)
 
+
+
+FE screenshot:
+
+![image](https://github.com/user-attachments/assets/d280ad04-31bf-4068-af59-c7e4776c8897)
 
 
 
