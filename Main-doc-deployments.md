@@ -11,6 +11,7 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 ![image](https://github.com/user-attachments/assets/19800db3-c1d2-4450-bed2-15009e94a960)
 
 
+### Redirect
 
 | .ziptieai.com | redirect | comments |
 | ------------- | ---- | ------- | 
@@ -23,6 +24,16 @@ This page lists the (non-stack) doc deployments. *Doc deployments are very much 
 | [](https://.ziptieai.com) | xxx | xxx |
 | [](https://.ziptieai.com) | xxx | xxx |
 
+### ziptai.com
+
+| .ziptieai.com | custom record data | comments |
+| ------------- | ---- | ------- | 
+| xx[apisandbox2](https://apisandbox2.ziptieai.com) | two85-hoobank2.onrender.com. | cloudflare / DNS resolution error |
+| [apisandbox](https://apisandbox.ziptieai.com) | ghs.googlehosted.com | sandbox test site |
+| [](https://.ziptieai.com) | zzz | zzz |
+| [](https://.ziptieai.com) | zzz | zzz |
+| [](https://.ziptieai.com) | zzz | zzz |
+| [](https://.ziptieai.com) | zzz | zzz |
 
 
 
