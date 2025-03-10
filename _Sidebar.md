@@ -3,7 +3,8 @@
 ------------
 
 **[AI API sandbox](API-sandbox)**
-  - [**Sandbox concepts**](4.0-AI-concepts)
+  - [**Sandbox concepts**](Sandox-concepts)
+<!--  - [**Sandbox concepts**](4.0-AI-concepts) -->
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
   - [AI concepts](AI-concepts) 
   - [About the author](About-the-author) 
