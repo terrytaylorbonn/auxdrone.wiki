@@ -11,8 +11,8 @@ The main purpose of the stack deployments (1-6) is to host stack-based
 
 The following pages describe each stack (with screenshots):
 - [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
-- [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-1-290)
-- [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-2-262)
+- [Stack-1 #290 Express/Vite](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-1-290)
+- [Stack-2 #262 GraphQL Trav](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-2-262)
 - [Stack-3 #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b)
 - [Stack-4 #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267)
 - [Stack-5 #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261)
@@ -31,12 +31,13 @@ Note:
 - **Most stacks run on render.com free plans. The first time you try to open the URL it may take up to 1 minute to spin up.**
 - My priorities are API docs, then APIs, then everything else. If a link doesn't work, probably means I changed something. 
 
-## [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-1-290) 25.0309
+## [Stack-1 #290 Express/Vite](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-1-290) 25.0309
 
 Note: 
 - Front end has code boxes for REST API, GraphQL API, and authentication.
 - ** **The swagger-yaml (source = yaml file) and swagger-json (source = code annotations) can not be run at the same time. Which swagger is running is determined by a ENV var in Render. So only one of the 2 links will work.**
 - GraphiQL (note the "i") provides a UI interface to the GraphQL API. 
+
 
 | # | Type | URL |
 | ---- | ---- | ---- |
@@ -46,7 +47,8 @@ Note:
 | 1c | ** Swagger doc (from yaml) | [two90-express-vite-neupane.onrender.com/swagger-yaml](https://two90-express-vite-neupane.onrender.com/swagger-yaml/) |
 | 2a | GraphiQL API | [two90-express-vite-neupane.onrender.com/graphql](https://two90-express-vite-neupane.onrender.com/graphql) |
 
-## [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN)
+
+## [Stack-2 #262 GraphQL Trav](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-2-262)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
@@ -54,7 +56,7 @@ Note:
 | x | (https://two62b-client.onrender.com/) | frontend |
 
 
-## [Stack-3 WIP #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b-MERN-Devtamin)
+## [Stack-3 #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
@@ -62,7 +64,7 @@ Note:
 | x | (https://nine01-2b-react-for-node-api.onrender.com/) | FE |
 
 
-## [Stack-4 WIP #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267-TW-Dave-Rocketman) 
+## [Stack-4 #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267) 
 
 | # | Type | URL |
 | ---- | ---- | ---- |
@@ -70,15 +72,14 @@ Note:
 | x | x | x |
 
 
-
-
-## [Stack-5 WIP #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261-Dave-DDRepairs) 
+## [Stack-5 #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
 | x | x | x |
 
-## [Stack-6 WIP #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285-Hoobank)
+
+## [Stack-6 #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
