@@ -2,7 +2,7 @@
 
 <br>
 
-The main goals of the AI API sandbox are
+The main goals of the AI API sandbox ([video intro](https://www.youtube.com/watch?v=E9C912Omm7U)) are
 
 - Demo [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments):
   - [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (with APIs and API-docs (Swagger/GraphiQL))
@@ -11,7 +11,7 @@ The main goals of the AI API sandbox are
 - Tech docs 
   - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
   - Wiki pages
-    - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. 
+    - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks).  
     - [1 APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) 
     - [3 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Deployment). Deployment on remote hosts.
     - [4 Doc/chat sites (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites) (Non-MERN, non-code) 
@@ -19,7 +19,10 @@ The main goals of the AI API sandbox are
 
 - Hands-on experience with a wide range of tools
 
-See the [video overview](https://www.youtube.com/watch?v=E9C912Omm7U) for details.
+See also 
+- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+- [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
+- [Sandbox as a tutorial series](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-as-a-tutorial-series)
 
 
 <br>
@@ -28,12 +31,14 @@ See the [video overview](https://www.youtube.com/watch?v=E9C912Omm7U) for detail
 
 <br>
 
+
+<!--
 ### Overview
 
 - [Sandbox concepts](Sandbox-concepts)
 - [Sandbox as a tutorial series](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-as-a-tutorial-series)
 - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
-- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)  -->
 
 <!-- I added this page 25.0304 to explain how this sandbox is a unique (and what I consider the best) way to approach teaching stacks (#2), APIs/API-docs (#1), stack deployment (#3), and non-stack components (docs, sites, AI) (#4). -->
 
