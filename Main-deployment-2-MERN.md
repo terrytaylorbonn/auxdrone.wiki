@@ -11,7 +11,7 @@
 #### This deployment is a WIP.
 
 - 1 Stack overview 
-- 2 Functionl overview
+- 2 Functional overview
 
 
 <br>
@@ -30,7 +30,7 @@
 <br><br>
 
 
-# 3 Deployment status (some localhost only) + screenshots
+# 2 Functional overview
 
 
 
