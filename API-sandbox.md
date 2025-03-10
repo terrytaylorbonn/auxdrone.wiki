@@ -19,7 +19,7 @@
 
 - Hands-on experience with a wide range of tools
 
-<br>
+
 
 #### See also 
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
