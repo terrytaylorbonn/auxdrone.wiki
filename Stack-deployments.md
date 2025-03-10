@@ -54,6 +54,7 @@ Note:
 | ---- | ---- | ---- |
 |  | Graphql API | https://two62a-server.onrender.com/graphql |
 |  | FE | https://two62b-client.onrender.com |
+|  | DB | (cluster0.kgsq0z2.mongodb.net/mgmt_db) |
 
 
 ## [Stack-3 #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b)
@@ -62,6 +63,7 @@ Note:
 | ---- | ---- | ---- |
 |  | Swagger | https://nine01-devtamin.onrender.com/api-docs |
 |  | FE  | https://nine01-2b-react-for-node-api.onrender.com |
+|  | DB  | (cluster0.kgsq0z2.mongodb.net/Node-API) |
 
 
 ## [Stack-4 #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267) 
@@ -76,7 +78,9 @@ Note:
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| x | x | x |
+| | FE | https://technotes-msxi.onrender.com |
+| | BE | https://technotes-api-2b45.onrender.com |
+| | DB | (cluster0.elj3r.mongodb.net/techNotesDB) 
 
 
 ## [Stack-6 #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285)
