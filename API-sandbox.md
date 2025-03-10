@@ -4,8 +4,8 @@
 
 The main goals of the AI API sandbox are
 - Demo [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments):
-  - [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) 
   - [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) 
+  - [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) 
 - Tech docs 
   - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
   - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. 
