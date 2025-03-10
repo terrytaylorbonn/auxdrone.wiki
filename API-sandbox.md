@@ -8,6 +8,24 @@ The main goals of the AI API sandbox are
   - [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) 
 - Tech docs 
   - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+  - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. 
+  - [1 APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) 
+  - [3 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Deployment). Deployment on remote hosts.
+  - [4 Doc/chat sites (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites) (Non-MERN, non-code) 
+  - [5 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 - Hands-on experience with a wide range of tools
 
@@ -48,7 +66,7 @@ The main goal of this site are demos for
 ![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
 
 
-
+<!-- 
 <br>
 
 # Lab notes (wiki pages)
@@ -73,7 +91,7 @@ The final 6 sections are basically my lab notes (*I hope to feed some version of
 - [5 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 - [6 Other](https://github.com/terrytaylorbonn/auxdrone/wiki/6-Other) (Git, other AWS, etc). 
 
-
+-->
 
 
 
