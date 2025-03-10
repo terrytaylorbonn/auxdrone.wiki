@@ -1,4 +1,4 @@
-25.0309 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0310 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 #### The stack URL list is below the diagram.
 
@@ -50,7 +50,11 @@ Note:
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| x | x | x |
+| x | (https://two62a-server.onrender.com/graphql) | graphql api |
+| x | (https://two62b-client.onrender.com/) | frontend |
+
+
+
 
 ## [Stack-3 WIP #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b-MERN-Devtamin) (WIP)
 
