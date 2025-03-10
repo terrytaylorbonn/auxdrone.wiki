@@ -11,12 +11,13 @@ The main purpose of the stack deployments (1-6) is to host stack-based
 
 The following pages describe each stack (with screenshots):
 - [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
-- [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment)
-- [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN)
-- [Stack-3 WIP #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b-MERN-Devtamin)
-- [Stack-4 WIP #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267-TW-Dave-Rocketman)
-- [Stack-5 WIP #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261-Dave-DDRepairs)
-- [Stack-6 WIP #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285-Hoobank)
+- [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
+- [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-1-290)
+- [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-2-262)
+- [Stack-3 #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b)
+- [Stack-4 #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267)
+- [Stack-5 #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261)
+- [Stack-6 #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285)
 - Other ([Active](https://github.com/terrytaylorbonn/auxdrone/wiki/Active-deployments), [Todo](https://github.com/terrytaylorbonn/auxdrone/wiki/TODO-deployments), [Deleted](https://github.com/terrytaylorbonn/auxdrone/wiki/Deleted-deployments))
 
 <br>
