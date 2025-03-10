@@ -12,7 +12,7 @@
 [Deployments](Deployments)
 - [Stacks](Stack-deployments)
   - [Stack concepts](Stack-concepts)
-  - **[Stack-1 #290 MERN](Stack-1-290)**
+  - **[Stack-1 #290 Express/Vite](Stack-1-290)**
   - **[Stack-2 #262 MERN](Stack-2-262)**
   - [Stack-3 #290b Devtamin CRUD](Stack-3-290b)
   - [Stack-4 #267 TW Dave Rocketman](Stack-4-267)
