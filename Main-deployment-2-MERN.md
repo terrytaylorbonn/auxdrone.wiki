@@ -52,13 +52,18 @@ FE screenshot:
 
 ## -2a GraphQL API
 
+![image](https://github.com/user-attachments/assets/e85d740f-cf95-4e1f-8861-c46e54607387)
 
+mutation
+
+![image](https://github.com/user-attachments/assets/95d8169d-70db-42e9-b6ea-86c784931045)
 
 
 <br>
 
 ### =2b GraphQL doc
 
+![image](https://github.com/user-attachments/assets/8df49646-50ae-4b4a-a2ce-7c40c7654cce)
 
 
 
@@ -73,15 +78,23 @@ FE screenshot:
 
 ![image](https://github.com/user-attachments/assets/1712dac6-ccb2-42be-a5bb-a47b5a0e6837)
 
+![image](https://github.com/user-attachments/assets/4f063167-a851-4432-8c06-90c6fc63f3ee)
+
+
 
 <br>
 
 ## -5 Frontend
 
+![image](https://github.com/user-attachments/assets/17b26473-475e-475d-98cf-d3ee5586538a)
+
+![image](https://github.com/user-attachments/assets/1ca52e4d-76f5-4208-a7c2-2752765923a3)
+
 
 
 ### Simple return data from api root.
 
+![image](https://github.com/user-attachments/assets/6696c639-8352-4af6-ac45-c995aab87600)
 
 
 ### Basic code box 
@@ -91,6 +104,8 @@ Entering URL, HTTP VERB, JSON and POST
 
 
 ### GraphQL mutation (written to Mongo)
+
+![image](https://github.com/user-attachments/assets/5f38d0b6-aefe-45ad-bf0b-3271188e2ac6)
 
 
 ## -6 Security
