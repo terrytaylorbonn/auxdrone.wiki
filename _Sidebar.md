@@ -24,11 +24,7 @@
   - [API docs](API-doc-deployments)
   - [AI docs](AI-docs)
 
-
- 
-
 ------------
-
 
 **[#2 Stacks/frameworks](2-Stacks-and-frameworks)**
   - [2.0 Concepts](2.0-Stacks-and-frameworks-concepts)
@@ -46,7 +42,6 @@
   - [1.2 API-docs](1.2-API-docs)
   - [*(1.4 Notes)*](1.4-Notes)
 
-
 **[#3 Stack (API) deployment](3-Deployment)**
   - [3.1 Free (not AWS/GCP)](3.1-Free-deployment-(not-AWS-GCP)) 
   - [3.2 AWS](3.2-AWS-deployment)
@@ -54,8 +49,6 @@
   - [3.4 Terraform](3.4-Terraform)
   - [3.5 CI/CD](3.5-CICD)
   - [*(3.6 Notes)*](3.6-Notes)
-
-
 
 **[#4 Non-stack SITES/DOCS/AI](4-Doc-sites)**
   - [4.1a Sites](1-Sites-and-docs)
@@ -68,12 +61,9 @@
   - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB)
   - [*(4.7 Notes)*](4.5-Notes-AI)
 
-
-
 ------------
 
 **xx[5 API management](5-API-management)**
-
 
 **[6 Other](6-Other)**
   - [6.1 Git](6.1-Git)
@@ -84,13 +74,8 @@
   - [Reverse engineering (APIs/sites)](Reverse-engineering)
   - [*(Notes)*](Notes)
 
-
-
 -------------------------------------------------------------------------------------------------
 -------------------------------------------------------------------------------------------------
-
-
-
 
 **[AI DRONE EPICS](AI-drone-overview)** 
 <!-- [Dont waste your time](Dont-waste-your-time) 24.0818 -->
@@ -102,7 +87,6 @@
   - [Blog (old)](Blog-(old))
 - [Conferences](Conferences) 
 
-
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
 
 **(0) [Reference](Reference)**
@@ -112,7 +96,6 @@
 - [0.4 Config files](Config-files)
 
 ----------------------
-
 
 **EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)**
 
