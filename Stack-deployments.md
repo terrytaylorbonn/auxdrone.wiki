@@ -52,16 +52,16 @@ Note:
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| x | (https://two62a-server.onrender.com/graphql) | graphql api |
-| x | (https://two62b-client.onrender.com/) | frontend |
+|  | Graphql API | https://two62a-server.onrender.com/graphql |
+|  | FE | https://two62b-client.onrender.com |
 
 
 ## [Stack-3 #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| x | (https://nine01-devtamin.onrender.com/api-docs/) | swagger |
-| x | (https://nine01-2b-react-for-node-api.onrender.com/) | FE |
+|  | Swagger | https://nine01-devtamin.onrender.com/api-docs |
+|  | FE  | https://nine01-2b-react-for-node-api.onrender.com |
 
 
 ## [Stack-4 #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267) 
