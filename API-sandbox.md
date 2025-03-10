@@ -2,7 +2,14 @@
 
 <br>
 
-Click on "Doc URLs" or "Stack URLs" above to view a list of demo deployment URLs. Work on the API sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) started in Sep 2024, focusing on API/API-doc tech demos. 
+# Sandbox project goals
+
+The main goals of this project are
+- Demo [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments) (click on "Doc URLs" or "Stack URLs" above to view a list of demo deployment URLs)
+- Hands-on experience with a wide range of tools
+- Useful tech docs (on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
+
+[Video overview](https://www.youtube.com/watch?v=E9C912Omm7U)).
 
 
 <br>
