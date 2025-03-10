@@ -8,11 +8,12 @@ The main goals of the AI API sandbox are
   - [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) 
 - Tech docs 
   - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-  - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. 
-  - [1 APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) 
-  - [3 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Deployment). Deployment on remote hosts.
-  - [4 Doc/chat sites (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites) (Non-MERN, non-code) 
-  - [5 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+  - Wiki pages
+    - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks). The APIs/API-docs were created for the backend. Now need to be integrated into a complete stack. 
+    - [1 APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) 
+    - [3 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Deployment). Deployment on remote hosts.
+    - [4 Doc/chat sites (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites) (Non-MERN, non-code) 
+    - [5 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
 
 
 
