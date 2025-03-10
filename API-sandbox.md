@@ -7,7 +7,7 @@ The main goals of the AI API sandbox are
 - Hands-on experience with a wide range of tools
 - Useful tech docs (on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
 
-[Video overview](https://www.youtube.com/watch?v=E9C912Omm7U)).
+See the [video overview](https://www.youtube.com/watch?v=E9C912Omm7U).
 
 
 <br>
