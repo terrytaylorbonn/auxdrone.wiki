@@ -13,9 +13,9 @@
   - Wiki pages
     - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks).  
     - [1 APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) 
-    - [3 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Deployment). Deployment on remote hosts.
-    - [4 Doc/chat sites (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites) (Non-MERN, non-code) 
-    - [5 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/5-API-management) (AWS, Gravitee.io, Kong, Kubernetes Gateway, Apigee, Mulesoft, IBM).
+    - [3 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Deployment) (Render, etc)
+    - [4 Doc/chat sites (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites)  
+    - [5 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/5-API-management)
 
 - Hands-on experience with a wide range of tools
 
