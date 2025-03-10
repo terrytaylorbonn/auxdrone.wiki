@@ -9,18 +9,6 @@
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
 
-<!--     - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)  -->
-
-
-<!-- ===================================================================== 
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-[Stack deployments](Deployments)
-  - [Basic FE/BE concepts](Basic-FE-BE-concepts)
-  - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
-  - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
-  - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
- NEW ---------------------------------------------------------------- -->
-
 [Deployments](Deployments)
 - [Stacks](Stack-deployments)
   - [Stack concepts](Stack-concepts)
@@ -38,24 +26,6 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 
  
-<!-- ===================================================================== -->
-
-<!-- **[Doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
-**[Doc deployments](Main-doc-deployments) 25.0224** -->
-
-<!--  (MERN with API/API-docs)
-  - [Other](Other-doc-deployments)
-     - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
-  - [0.1 Dev assist](0.1-AI-dev)
-
-  - [0.4 Other](0.4-AI-other)
-  - [0.0 Incoming](4.0-AI-agents)  
-    - [AIEO (AI engine optimization) (WIP)](4.0-API-AI-optimization)  
-  - [4.1 Copilot/Git](4.1-Git-AI)
-  - [4.2 GPT/OpenAI](4.2-OpenAI)
-  - [4.3 Gemini/Google](4.3-Google-AI)
-  - [4.4 Claude / HuggingFace](4.4-Other-AI)
--->
 
 ------------
 
@@ -97,13 +67,8 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     - [4.5b RAG notes/diagrams](4.5b-RAG-notes-diagrams) 
   - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB)
   - [*(4.7 Notes)*](4.5-Notes-AI)
-<!-- 
-    - [2 Doc org/content](2-Doc-org-content)
-    - **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)** 
-    - [0.2 Doc gen](0.2-AI-doc) 25.0218
-    - [0.3 Query/Chat (CusSup)](0.3-AI-chat) 25.0218
 
--->
+
 
 ------------
 
@@ -475,6 +440,47 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
   - [3.3 Python (WSGI/Django/Flask/FastAPI)](3.3-Python)
   - [3.4 JS/TS (NodeJS/NextJS/NextJS)](3.2-JavaScript)
+-->
+
+
+
+<!-- ===================================================================== -->
+
+
+<!--     - [AI APIs/API-docs/stacks](APIs-API‐docs-stacks-using-AI)  -->
+
+
+<!-- ===================================================================== 
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+[Stack deployments](Deployments)
+  - [Basic FE/BE concepts](Basic-FE-BE-concepts)
+  - **[MAIN-1 #290 MERN](Main-deployment)** 25.0222
+  - **[MAIN-2 #262 MERN](Main-deployment-2-MERN)** 25.0305
+  - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
+ NEW ---------------------------------------------------------------- -->
+
+<!-- **[Doc deployments](Concepts-(API-sandbox)-v2) (v3_25.0222)**
+**[Doc deployments](Main-doc-deployments) 25.0224** -->
+
+<!--  (MERN with API/API-docs)
+  - [Other](Other-doc-deployments)
+     - [1 API/API-doc ecosystem (Copilot)](1-Dev-concepts)
+  - [0.1 Dev assist](0.1-AI-dev)
+
+  - [0.4 Other](0.4-AI-other)
+  - [0.0 Incoming](4.0-AI-agents)  
+    - [AIEO (AI engine optimization) (WIP)](4.0-API-AI-optimization)  
+  - [4.1 Copilot/Git](4.1-Git-AI)
+  - [4.2 GPT/OpenAI](4.2-OpenAI)
+  - [4.3 Gemini/Google](4.3-Google-AI)
+  - [4.4 Claude / HuggingFace](4.4-Other-AI)
+-->
+<!-- 
+    - [2 Doc org/content](2-Doc-org-content)
+    - **[0 AI mini-sandbox](4-API-AI-assist) (reorg 25.0215)** 
+    - [0.2 Doc gen](0.2-AI-doc) 25.0218
+    - [0.3 Query/Chat (CusSup)](0.3-AI-chat) 25.0218
+
 -->
 
 
