@@ -1,6 +1,6 @@
 25.0310 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment)
+<!-- # [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) -->
 
 #290_deployment_main_v06_25.0202.docx
 
