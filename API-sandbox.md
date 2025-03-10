@@ -2,7 +2,7 @@
 
 <br>
 
-#### The main goals of the AI API sandbox ([video intro](https://www.youtube.com/watch?v=E9C912Omm7U)) are
+### The main goals of the AI API sandbox ([video intro](https://www.youtube.com/watch?v=E9C912Omm7U)) are
 
 - Demo [deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments):
   - [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (with APIs and API-docs (Swagger/GraphiQL))
