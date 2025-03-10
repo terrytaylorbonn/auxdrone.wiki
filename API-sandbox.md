@@ -23,9 +23,9 @@
 
 #### See also 
 - [Youtube (video overview)](https://www.youtube.com/watch?v=E9C912Omm7U)
-- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
 - [Sandbox as a tutorial series](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-as-a-tutorial-series)
+- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 
 
 <br><br>
