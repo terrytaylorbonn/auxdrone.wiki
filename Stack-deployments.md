@@ -31,7 +31,7 @@ Note:
 - **Most stacks run on render.com free plans. The first time you try to open the URL it may take up to 1 minute to spin up.**
 - My priorities are API docs, then APIs, then everything else. If a link doesn't work, probably means I changed something. 
 
-## [Stack-1 #290](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment) 25.0309
+## [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-1-290) 25.0309
 
 Note: 
 - Front end has code boxes for REST API, GraphQL API, and authentication.
