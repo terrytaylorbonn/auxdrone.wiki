@@ -51,43 +51,43 @@ Note:
 
 ## [Stack-2 #262 GraphQL Trav](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-2-262)
 
-| # | Type | URL |
-| ---- | ---- | ---- |
-|  | Graphql API | https://two62a-server.onrender.com/graphql |
-|  | FE | https://two62b-client.onrender.com |
-|  | DB | (cluster0.kgsq0z2.mongodb.net/mgmt_db) |
+| Type | URL |
+| ---- | ---- |
+| Graphql API | https://two62a-server.onrender.com/graphql |
+| FE | https://two62b-client.onrender.com |
+| DB | (cluster0.kgsq0z2.mongodb.net/mgmt_db) |
 
 
 ## [Stack-3 #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b)
 
-| # | Type | URL |
-| ---- | ---- | ---- |
-|  | Swagger | https://nine01-devtamin.onrender.com/api-docs |
-|  | FE  | https://nine01-2b-react-for-node-api.onrender.com |
-|  | DB  | (cluster0.kgsq0z2.mongodb.net/Node-API) |
+| Type | URL |
+| ---- | ---- |
+| Swagger | https://nine01-devtamin.onrender.com/api-docs |
+| FE  | https://nine01-2b-react-for-node-api.onrender.com |
+| DB  | (cluster0.kgsq0z2.mongodb.net/Node-API) |
 
 
 ## [Stack-4 #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267) 
 
-| # | Type | URL |
-| ---- | ---- | ---- |
-|  | Swagger (on **Flask** BE) | https://render-flask-deployment-qg5s.onrender.com/swagger |
-|  | React FE | https://two67-tailwind.onrender.com |
+| Type | URL |
+| ---- | ---- |
+| Swagger (on **Flask** BE) | https://render-flask-deployment-qg5s.onrender.com/swagger |
+| React FE | https://two67-tailwind.onrender.com |
 
 
 ## [Stack-5 #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261)
 
-| # | Type | URL |
-| ---- | ---- | ---- |
-| | FE | https://technotes-msxi.onrender.com |
-| | BE | https://technotes-api-2b45.onrender.com |
-| | DB | (cluster0.elj3r.mongodb.net/techNotesDB) 
+| Type | URL |
+| ---- | ---- |
+| FE | https://technotes-msxi.onrender.com |
+| BE | https://technotes-api-2b45.onrender.com |
+| DB | (cluster0.elj3r.mongodb.net/techNotesDB) 
 
 
 ## [Stack-6 #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285)
 
-| # | Type | URL |
-| ---- | ---- | ---- |
-| x | x | x |
+| Type | URL |
+| ---- | ---- |
+| x | x |
 
 
