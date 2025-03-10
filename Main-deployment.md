@@ -16,15 +16,7 @@ This page describes
 
 # 1 Stack overview
 
-<!-- The [Concepts](Concepts-(API-sandbox)-v2) section describes the 3 main phases of an AI API sandbox deployment:
-- Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
-- Phase [#2 Doc org/content](2-Doc-org-content)
-- Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
-<br>
-
-## Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
--->
 
 
 The diagram below shows the different components/tech that are part of the main demo [#290](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The goal is to step-by-step build all components  
@@ -42,7 +34,7 @@ The diagram below shows the different components/tech that are part of the main 
 
 FE screenshot
 
-![image](https://github.com/user-attachments/assets/257b69f4-1e33-429f-94a9-a47051835a8a)
+![image](https://github.com/user-attachments/assets/6a6c1227-8157-431c-ba93-e16bc05e4f30)
 
 <br>
 
@@ -177,5 +169,13 @@ FUTURE: Use AI for chatBOT (detailed instructions to questions) using RAG (Integ
 - 7 Mocking (TODO)
 - 8 API management (?) (TODO)
 -->
+<!-- The [Concepts](Concepts-(API-sandbox)-v2) section describes the 3 main phases of an AI API sandbox deployment:
+- Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts)
+- Phase [#2 Doc org/content](2-Doc-org-content)
+- Phase [#3 Chat (MAQ/LLM/RAG)](3-ChatMAQ)
 
+<br>
+
+## Phase [#1 Dev (ecosystem) (Copilot)](1-Dev-concepts) (WIP)
+-->
 
