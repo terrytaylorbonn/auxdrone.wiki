@@ -62,22 +62,23 @@ Note:
 | x | (https://nine01-2b-react-for-node-api.onrender.com/) | FE |
 
 
-## [Stack-4 WIP #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267-TW-Dave-Rocketman) (WIP)
+## [Stack-4 WIP #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267-TW-Dave-Rocketman) 
 
 | # | Type | URL |
 | ---- | ---- | ---- |
 | x | x | x |
 
-## [Stack-5 WIP #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261-Dave-DDRepairs) (WIP)
+## [Stack-5 WIP #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261-Dave-DDRepairs) 
 
 | # | Type | URL |
 | ---- | ---- | ---- |
 | x | x | x |
 
-## [Stack-6 WIP #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285-Hoobank) (WIP)
+<!--
+## [Stack-6 WIP #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285-Hoobank)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
 | x | x | x |
-
+-->
 
