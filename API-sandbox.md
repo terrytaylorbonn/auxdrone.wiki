@@ -1,4 +1,4 @@
-25.0309 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0310 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -13,7 +13,7 @@ Click on "Doc URLs" or "Stack URLs" above to view a list of demo deployment URLs
 
 ### Overview
 
-- [Sandbox concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts) 
+- [Sandbox concepts](Sandbox-concepts)
 - [Sandbox as a tutorial series](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-as-a-tutorial-series)
 - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
