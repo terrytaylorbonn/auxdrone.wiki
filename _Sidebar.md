@@ -4,11 +4,12 @@
 
 **[AI API sandbox](API-sandbox)**
   - [**Sandbox concepts**](Sandbox-concepts)
-<!--  - [**Sandbox concepts**](4.0-AI-concepts) -->
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
   - [AI concepts](AI-concepts) 
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
+
+<!--  - [**Sandbox concepts**](4.0-AI-concepts) -->
 
 [Deployments](Deployments)
 - [Stacks](Stack-deployments)
