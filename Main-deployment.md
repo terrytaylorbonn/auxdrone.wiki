@@ -9,7 +9,7 @@ For URLs, see [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wi
 
 This page describes
 - 1 Stack overview 
-- 2 Functionality overview
+- 2 Functional overview
 
 
 <br>
@@ -60,7 +60,7 @@ FUTURE: Use AI for chatBOT (detailed instructions to questions) using RAG (Integ
 
 <br><br>
 
-# 2 Functionality overview
+# 2 Functional overview
 
 <!--
 - 1a REST API 25.0201
