@@ -2,7 +2,7 @@
 
 
 
-# [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN)
+<!-- # [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN) -->
 
 #262_(OK)_graphql_render_TRAVERSY_v03_25.0305_24.1230.docx
 
