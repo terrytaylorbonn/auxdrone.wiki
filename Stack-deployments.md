@@ -11,7 +11,6 @@ The main purpose of the stack deployments (1-6) is to host stack-based
 
 The following pages describe each stack (with screenshots):
 - [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
-- [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
 - [Stack-1 #290 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-1-290)
 - [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-2-262)
 - [Stack-3 #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b)
