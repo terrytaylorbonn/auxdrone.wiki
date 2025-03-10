@@ -54,7 +54,7 @@ Note:
 | x | (https://two62b-client.onrender.com/) | frontend |
 
 
-## [Stack-3 WIP #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b-MERN-Devtamin) (WIP)
+## [Stack-3 WIP #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b-MERN-Devtamin)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
@@ -67,6 +67,10 @@ Note:
 | # | Type | URL |
 | ---- | ---- | ---- |
 | x | x | x |
+| x | x | x |
+
+
+
 
 ## [Stack-5 WIP #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261-Dave-DDRepairs) 
 
