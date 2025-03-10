@@ -11,7 +11,7 @@
 - Tech docs 
   - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
   - Wiki pages
-    - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks).  
+    - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks)
     - [1 APIs/API-docs](https://github.com/terrytaylorbonn/auxdrone/wiki/1-APIs-and-API-docs) 
     - [3 Deployment](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Deployment) (Render, etc)
     - [4 Non-stack SITES/DOCS/AI](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites)
