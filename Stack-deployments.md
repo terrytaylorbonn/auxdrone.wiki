@@ -46,6 +46,7 @@ Note:
 | 1b | ** Swagger doc (from code) | [two90-express-vite-neupane.onrender.com/swagger-js](https://two90-express-vite-neupane.onrender.com/swagger-js/) |
 | 1c | ** Swagger doc (from yaml) | [two90-express-vite-neupane.onrender.com/swagger-yaml](https://two90-express-vite-neupane.onrender.com/swagger-yaml/) |
 | 2a | GraphiQL API | [two90-express-vite-neupane.onrender.com/graphql](https://two90-express-vite-neupane.onrender.com/graphql) |
+|  | DB | (cluster0.elj3r.mongodb.net/techNotesDB) (created in Stack-5 Dave DDR) |
 
 
 ## [Stack-2 #262 GraphQL Trav](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-2-262)
