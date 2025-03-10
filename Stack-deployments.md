@@ -68,8 +68,8 @@ Note:
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| x | x | x |
-| x | x | x |
+|  | React FE | https://two67-tailwind.onrender.com |
+|  | **Flask** BE | https://render-flask-deployment-qg5s.onrender.com/swagger |
 
 
 ## [Stack-5 #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261)
