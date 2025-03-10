@@ -74,11 +74,10 @@ Note:
 | ---- | ---- | ---- |
 | x | x | x |
 
-<!--
 ## [Stack-6 WIP #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285-Hoobank)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
 | x | x | x |
--->
+
 
