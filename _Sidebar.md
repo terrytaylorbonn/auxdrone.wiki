@@ -3,10 +3,10 @@
 ------------
 
 **[AI API sandbox](API-sandbox)**
-  - [About the author](About-the-author) 
-    - [AI drones](AI-drones)
   - [AI concepts](AI-concepts) 
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
+  - [About the author](About-the-author) 
+    - [AI drones](AI-drones)
 
 <!--  
   - [**Sandbox concepts**](Sandbox-concepts)
