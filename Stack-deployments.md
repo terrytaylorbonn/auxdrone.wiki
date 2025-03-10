@@ -46,7 +46,7 @@ Note:
 | 1c | ** Swagger doc (from yaml) | [two90-express-vite-neupane.onrender.com/swagger-yaml](https://two90-express-vite-neupane.onrender.com/swagger-yaml/) |
 | 2a | GraphiQL API | [two90-express-vite-neupane.onrender.com/graphql](https://two90-express-vite-neupane.onrender.com/graphql) |
 
-## [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN) (WIP)
+## [Stack-2 #262 MERN](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-deployment-2-MERN)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
@@ -54,13 +54,13 @@ Note:
 | x | (https://two62b-client.onrender.com/) | frontend |
 
 
-
-
 ## [Stack-3 WIP #290b Devtamin CRUD](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-3-290b-MERN-Devtamin) (WIP)
 
 | # | Type | URL |
 | ---- | ---- | ---- |
-| x | x | x |
+| x | (https://nine01-devtamin.onrender.com/api-docs/) | swagger |
+| x | (https://nine01-2b-react-for-node-api.onrender.com/) | FE |
+
 
 ## [Stack-4 WIP #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267-TW-Dave-Rocketman) (WIP)
 
