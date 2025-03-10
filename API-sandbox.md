@@ -48,6 +48,8 @@ See the [video overview](https://www.youtube.com/watch?v=E9C912Omm7U) for detail
 
 <!-- I added this page 25.0304 to explain how this sandbox is a unique (and what I consider the best) way to approach teaching stacks (#2), APIs/API-docs (#1), stack deployment (#3), and non-stack components (docs, sites, AI) (#4). -->
 
+
+<!-- 
 <br>
 
 # Deployments (the main goal)
@@ -65,7 +67,7 @@ The main goal of this site are demos for
 <br>
 
 ![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
-
+-->
 
 <!-- 
 <br>
