@@ -5,22 +5,24 @@ This page lists Postman collections, docs (and from similar tools)
   - 1 Provide a collection 
   - 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
 
-# 0a extract from source and display on website pages
+# 0 display on website pages
+
+## 0a extract from source and display on website pages
 
 
-## #273 vue
+### #273 vue
 
 ![image](https://github.com/user-attachments/assets/94fa18a6-6f62-4ca8-bea3-69213daa3433)
 
 
-# 0b put swagger into webpage
+## 0b put swagger into webpage
 
-## #273 vue
+### #273 vue
 
 
 ![image](https://github.com/user-attachments/assets/abe70092-3a03-4f1d-8903-2f3dc19cb866)
 
-# 0c extract from postman collections? 
+## 0c extract from postman collections? 
 
 ![image](https://github.com/user-attachments/assets/534a1485-c95e-4fb8-b09c-73c43cebbea9)
 
