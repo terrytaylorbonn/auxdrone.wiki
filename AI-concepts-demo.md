@@ -1,5 +1,7 @@
 25.0312 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br>
+
 # Overview
 
 This page describes how I created a stack frontend (FE) with Copilot that 
@@ -10,6 +12,8 @@ This page describes how I created a stack frontend (FE) with Copilot that
 Notes: 
 - The backend runs on a free Render plan. Inital delays in URL responses can take 1 minute.
 - In "tab 7 Markdown" the idea was to convert the swagger annotations to markdown files and then use these to create API docs. But Vue (used to create the site) and markdown together is problematic... need to solve some errors.
+
+<br>
 
 # Screenshots (localhost)
 
@@ -37,6 +41,9 @@ Allows API testing using Swagger in the UI
 
 
 ![image](https://github.com/user-attachments/assets/bc48aeea-73b9-4769-876e-1353d05efd01)
+
+<br>
+
 
 # Screenshots (render deployment, previous version)
 
