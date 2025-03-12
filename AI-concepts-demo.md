@@ -15,7 +15,9 @@ Notes:
 
 ### 4 ApiDoc
 
-![image](https://github.com/user-attachments/assets/c97dab86-b1fe-4d84-8822-6a993a35a662)
+Documents an API (implemented on an existing backend) by importing API annotations from the code (if you change the annotations, this page auto-changes).
+
+![image](https://github.com/user-attachments/assets/5d874caf-4162-49fa-9e7a-fe22727796d3)
 
 ### 5 DbApi
 
