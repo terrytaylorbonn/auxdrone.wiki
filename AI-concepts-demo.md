@@ -17,11 +17,12 @@ Notes:
 
 # Screenshots (localhost)
 
-The demos are very basic and need a lot of work, but prove the basic concepts. And all created with Copilot (had to manually tweek some things for "4 ApiDoc"; could not come up with a prompt that caused Copilot to give me what I wanted).
+The demos are very basic and need a lot of work, but prove the basic concepts. And all created with Copilot.
 
 ### 4 ApiDoc
 
-Documents an API (implemented on an existing backend) by importing API annotations from the code (if you change the annotations, this page auto-changes).
+Documents an API (implemented on an existing backend) by importing API annotations from the code (if you change the annotations, this page auto-changes).  I had to manually tweek some things (could not come up with a prompt that caused Copilot to give me what I wanted). Demo below needs scripts to autoformat btter, but demos the basic concept. I'm sure there are professional apps that do this, but I wanted to create a basic self-made version.
+
 
 ![image](https://github.com/user-attachments/assets/5d874caf-4162-49fa-9e7a-fe22727796d3)
 
