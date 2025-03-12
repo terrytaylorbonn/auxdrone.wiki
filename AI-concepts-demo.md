@@ -29,9 +29,12 @@ I told Copilot what the endpoint and the params were, and got this. Not bad. The
 
 ### 6 SwaggerDoc
 
-![image](https://github.com/user-attachments/assets/fb98effd-ab37-495e-9a7d-5aad55b2dbb8)
+Allows API testing using Swagger in the UI
+
+![image](https://github.com/user-attachments/assets/8eebdbef-6b40-4ff3-b462-6ec31f2c0f52)
 
 ### 7 Markdown (fails)
+
 
 ![image](https://github.com/user-attachments/assets/bc48aeea-73b9-4769-876e-1353d05efd01)
 
