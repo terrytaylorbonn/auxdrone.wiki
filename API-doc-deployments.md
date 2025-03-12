@@ -8,6 +8,8 @@ This page lists Postman collections, docs (and from similar tools)
   - 1 Provide a collection 
   - 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
 
+<br><br>
+
 # 0 display on website pages
 
 ## 0a extract from source and display on website pages
@@ -29,10 +31,13 @@ This page lists Postman collections, docs (and from similar tools)
 
 ![image](https://github.com/user-attachments/assets/534a1485-c95e-4fb8-b09c-73c43cebbea9)
 
+<br><br>
 
 # 1 Provide a collection 
 
 ![image](https://github.com/user-attachments/assets/322cbf27-6d17-4854-9016-8e467959fa3a)
+
+<br><br>
 
 # 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
 
