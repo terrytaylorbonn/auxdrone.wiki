@@ -11,6 +11,8 @@ This page lists Postman collections, docs (and from similar tools)
 
 # 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
 
+See #288.
+
 ### postman3.ziptieai.com
 
 ![image](https://github.com/user-attachments/assets/5bb3ecbd-221f-4fd4-98cc-300f77d62572)
