@@ -5,9 +5,11 @@
 The basic idea of this page is to list (and demo) various methods for publishing API docs 
 - in web
 - as collections (or other types of files)
+
 But NOT using proprietary publishing tools, rather using React, Vue, etc to 
 - extract or import proprietary source files (swagger, postman, yaml swagger, etc)
 - format (using JS) and publish (tailwindcss)
+
 All the while using GPT/Copilot etc to do the low level code as much as possible.
 
 
