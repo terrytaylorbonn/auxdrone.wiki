@@ -1,4 +1,4 @@
-25.0306 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0313 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 This page lists Postman collections, docs (and from similar tools)
   - 1 Provide a collection 
@@ -10,6 +10,19 @@ This page lists Postman collections, docs (and from similar tools)
 ![image](https://github.com/user-attachments/assets/322cbf27-6d17-4854-9016-8e467959fa3a)
 
 # 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
+
+### postman3.ziptieai.com
+
+![image](https://github.com/user-attachments/assets/5bb3ecbd-221f-4fd4-98cc-300f77d62572)
+
+
+
+### postman4.ziptieai.com
+
+![image](https://github.com/user-attachments/assets/7c7c41dd-b48c-49a1-8874-5678d2d8054c)
+
+
+-------------
 
 ![image](https://github.com/user-attachments/assets/40316907-1170-4a79-92c6-71480d714376)
 
