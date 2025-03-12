@@ -17,6 +17,7 @@ The following pages describe each stack (with screenshots):
 - [Stack-4 #267 TW Dave Rocketman](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-4-267)
 - [Stack-5 #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261)
 - [Stack-6 #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285)
+- [Stack-7 #273 Vue test (FE)](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-7-273)
 - Other ([Active](https://github.com/terrytaylorbonn/auxdrone/wiki/Active-deployments), [Todo](https://github.com/terrytaylorbonn/auxdrone/wiki/TODO-deployments), [Deleted](https://github.com/terrytaylorbonn/auxdrone/wiki/Deleted-deployments))
 
 <br>
@@ -91,3 +92,8 @@ Note:
 | Vue FE | https://two85-hoobank2.onrender.com/ |
 
 
+## [Stack-7 #273 Vue test (FE)](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-7-273)
+
+| Type | URL |
+| ---- | ---- |
+| Vue FE | https://two73-vue-crash-2024.onrender.com/ |
