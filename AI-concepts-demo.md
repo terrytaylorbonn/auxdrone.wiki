@@ -29,9 +29,9 @@ Notes:
 
 ![image](https://github.com/user-attachments/assets/bc48aeea-73b9-4769-876e-1353d05efd01)
 
-# Screenshots (render deployment)
+# Screenshots (render deployment, previous version)
 
-Still need to update this. There are a few problems still need to figure out.
+Still need to deploy latest version. There are a few problems when deployed to Render that I still need to figure out.
 
 ![image](https://github.com/user-attachments/assets/59e8c7cb-a21f-46af-91ff-6233f662ad87)
 
