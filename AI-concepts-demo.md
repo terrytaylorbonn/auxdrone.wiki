@@ -4,10 +4,10 @@
 
 # Overview
 
-This page provides an overview of creating a Vue stack frontend (FE) with Copilot that 
-- (tab "4 ApiDoc") documents an API (implemented on an existing backend) by importing API annotations from the code, 
-- (tab "5 DbApi") allows API testing in the UI (call the API) in a customized UI interface, and 
-- (tab "6 SwaggerDoc") allows API testing using Swagger in the UI.
+This page provides an overview of how I added the following tabs to a Vue stack frontend (FE) using only Copilot:
+- "4 ApiDoc": Documents an API (implemented on an existing backend) by importing API annotations from the code.
+- "5 DbApi": Allows API testing in the UI (call the API) in a customized UI interface.
+- "6 SwaggerDoc": Allows API testing using Swagger in the UI.
 
 Notes: 
 - The backend runs on a free Render plan. Initial delays in REST responses can last 1 minute.
