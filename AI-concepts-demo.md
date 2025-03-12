@@ -11,7 +11,7 @@ This page describes how I created a stack frontend (FE) with Copilot that
 
 Notes: 
 - The backend runs on a free Render plan. Initial delays in REST responses can last 1 minute.
-- In "tab 7 Markdown" the idea was to convert the swagger annotations to markdown files and then use these to create API docs. But Vue (used to create the site) and markdown together is problematic... need to solve some errors.
+- "tab 7 Markdown" fails. 
 
 <br>
 
@@ -40,6 +40,7 @@ Allows API testing using Swagger in the UI
 
 ### 7 Markdown (fails)
 
+The idea is to convert the swagger annotations to markdown files and then use these to create API docs. But for some reason importing markdown in Vue (used to create the site) seems to be rather complex. Maybe just forget this. Or try in the React version.
 
 ![image](https://github.com/user-attachments/assets/bc48aeea-73b9-4769-876e-1353d05efd01)
 
