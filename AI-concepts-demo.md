@@ -23,7 +23,9 @@ Documents an API (implemented on an existing backend) by importing API annotatio
 
 ### 5 DbApi
 
-![image](https://github.com/user-attachments/assets/bb888054-134d-441d-81f0-1852fb084fac)
+I told Copilot what the endpoint and the params were, and got this. Not bad. The API calls work.
+
+![image](https://github.com/user-attachments/assets/c371476b-061a-4a60-a72a-34b6726bfade)
 
 ### 6 SwaggerDoc
 
