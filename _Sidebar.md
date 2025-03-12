@@ -4,7 +4,7 @@
 
 **[AI API sandbox](API-sandbox)**
   - [AI concepts](AI-concepts) 
-    - [AI concepts demo](AI-concepts-demo) 
+    - [AI concepts demo](AI-concepts-demo) 25.0312
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
