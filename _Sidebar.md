@@ -22,7 +22,7 @@
   - [Stack-4 #267 TW Dave Rocketman](Stack-4-267)
   - [Stack-5 #261 Dave DDRepairs](Stack-5-261)
   - [Stack-6 #285 Hoobank (FE)](Stack-6-285)
-  - [Stack-7 #273 Vue test (FE)](Stack-7-273) 25.0313
+  - [Stack-7 #273 Vue test (FE)](Stack-7-273) 25.0312
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
