@@ -13,6 +13,17 @@ This page lists Postman collections, docs (and from similar tools)
 
 # 0 display on website pages
 
+
+
+## 0a extract from embedded swagger and display on website pages
+
+
+### #273 vue
+
+
+![image](https://github.com/user-attachments/assets/93142ab7-9d81-4283-8dda-725070cf8965)
+
+
 ## 0a extract from source and display on website pages
 
 
