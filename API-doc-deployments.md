@@ -6,7 +6,7 @@ This page lists Postman collections, docs (and from similar tools)
     - 0-5 extract from source and display on website pages
     - 0-6 put swagger into webpage
     - 0-6b extract from postman collections?
-    - 0-7 markdown? 
+    - 0-7 display markdown file? 
   - 1 Provide a collection 
   - 2 Publish [Postman API docs](https://documenter.getpostman.com/view/8936762/2sAYdeKWQG) (ziptieai.com subdomain)
 
@@ -44,7 +44,7 @@ This page lists Postman collections, docs (and from similar tools)
 
 ![image](https://github.com/user-attachments/assets/534a1485-c95e-4fb8-b09c-73c43cebbea9)
 
-## 0-7 markdown? 
+## 0-7 display markdown file? 
 
 
 ![image](https://github.com/user-attachments/assets/93c4d278-50a6-4d5d-ad65-0dcdbfa6d157)
