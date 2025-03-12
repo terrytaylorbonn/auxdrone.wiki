@@ -13,6 +13,8 @@ Notes:
 
 # Screenshots (localhost)
 
+The demos are very basic and need a lot of work, but prove the basic concepts. And all created with Copilot (had to manually tweek some things for "4 ApiDoc"; could not come up with a prompt that caused Copilot to give me what I wanted).
+
 ### 4 ApiDoc
 
 Documents an API (implemented on an existing backend) by importing API annotations from the code (if you change the annotations, this page auto-changes).
