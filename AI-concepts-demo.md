@@ -25,7 +25,7 @@ Documents an API (implemented on an existing backend) by importing API annotatio
 
 I told Copilot what the endpoint and the params were, and got this. Not bad. The API calls work.
 
-![image](https://github.com/user-attachments/assets/c371476b-061a-4a60-a72a-34b6726bfade)
+![image](https://github.com/user-attachments/assets/1a19ccc3-d901-444c-bc54-99a0c83c45ce)
 
 ### 6 SwaggerDoc
 
