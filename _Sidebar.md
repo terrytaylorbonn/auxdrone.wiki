@@ -9,10 +9,6 @@
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
 
-<!--  
-  - [**Sandbox concepts**](Sandbox-concepts)
-- [**Sandbox concepts**](4.0-AI-concepts) -->
-
 [Deployments](Deployments)
 - [Stacks](Stack-deployments)
   - [Stack concepts](Stack-concepts)
@@ -23,20 +19,12 @@
   - [Stack-5 #261 Dave DDRepairs](Stack-5-261)
   - [Stack-6 #285 Hoobank (FE)](Stack-6-285)
   - [Stack-7 #273 Vue test (FE)](Stack-7-273) 25.0312
+  - [Stack-8 #266_react_TRAV (FE)](Stack-8-266) (WIP)
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
   - [API docs](API-doc-deployments) 25.0312
   - [AI docs](AI-docs)
-
-<!-- 25.0310 OLD
-  - **[Stack-1 #290 MERN](Main-deployment)**
-  - **[Stack-2 #262 MERN](Main-deployment-2-MERN)**
-  - [Stack-3 WIP #290b Devtamin CRUD](Stack-3-290b-MERN-Devtamin)
-  - [Stack-4 WIP #267 TW Dave Rocketman](Stack-4-267-TW-Dave-Rocketman)
-  - [Stack-5 WIP #261 Dave DDRepairs](Stack-5-261-Dave-DDRepairs)
-  - [Stack-6 WIP #285 Hoobank](Stack-6-285-Hoobank)
--->
 
 ------------
 
@@ -89,6 +77,18 @@
   - [*(Notes)*](Notes)
 
 -------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
 -------------------------------------------------------------------------------------------------
 
 **[AI DRONE EPICS](AI-drone-overview)** 
@@ -480,4 +480,14 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 -->
 
-
+<!-- 25.0310 OLD
+  - **[Stack-1 #290 MERN](Main-deployment)**
+  - **[Stack-2 #262 MERN](Main-deployment-2-MERN)**
+  - [Stack-3 WIP #290b Devtamin CRUD](Stack-3-290b-MERN-Devtamin)
+  - [Stack-4 WIP #267 TW Dave Rocketman](Stack-4-267-TW-Dave-Rocketman)
+  - [Stack-5 WIP #261 Dave DDRepairs](Stack-5-261-Dave-DDRepairs)
+  - [Stack-6 WIP #285 Hoobank](Stack-6-285-Hoobank)
+-->
+<!--  
+  - [**Sandbox concepts**](Sandbox-concepts)
+- [**Sandbox concepts**](4.0-AI-concepts) -->
