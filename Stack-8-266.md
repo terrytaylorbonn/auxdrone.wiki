@@ -5,7 +5,7 @@
 
 # Master diagram
 
-![image](https://github.com/user-attachments/assets/23a0c15b-bc77-4164-a6e4-b6a39262fdcf)
+![image](https://github.com/user-attachments/assets/34be7841-7fea-487f-9d86-37b518aca5e8)
 
 
 <br><br> 
