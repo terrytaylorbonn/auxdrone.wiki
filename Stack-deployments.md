@@ -98,3 +98,13 @@ Note:
 | Type | URL |
 | ---- | ---- |
 | Vue FE | https://two73-vue-crash-2024.onrender.com/ |
+
+
+## [Stack-8 #266(/#322) AI test](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266)
+
+| Type | URL |
+| ---- | ---- |
+| React FE | https://two66-react-crash-2024.onrender.com/post-request |
+
+
+
