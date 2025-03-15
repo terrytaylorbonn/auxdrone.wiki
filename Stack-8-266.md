@@ -1,4 +1,4 @@
-25.0315
+25.0315 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 This "stack" is actually
 - #322 Ollama Mistral LLM backend (running on my local PC)
@@ -9,13 +9,13 @@ It is the first demo of one of my goals:
 - Note: This demo does not include RAG
 
 Sections below
-- 1 Master diagram
+- 1 Master diagram (with this demo in red boxes)
 - 2 This demo (4.5 RAG TODO)
-- 3 POST prompt results (I will probably not keep this running all the time on my local PC)
+- 3 POST prompt example (I will probably not keep this running all the time on my local PC)
 
 <br><br> 
 
-# 1 Master diagram
+# 1 Master diagram (with this demo in red boxes)
 
 ![image](https://github.com/user-attachments/assets/34be7841-7fea-487f-9d86-37b518aca5e8)
 
@@ -28,7 +28,7 @@ Sections below
 
 <br><br> 
 
-# 3 POST prompt
+# 3 POST prompt example
 
 <br> 
 
