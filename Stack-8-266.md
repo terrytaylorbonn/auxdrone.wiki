@@ -32,8 +32,7 @@ Sections below
 
 <br> 
 
-## FE
-
+## 3.1 FE
 
 <br> 
 
@@ -42,13 +41,13 @@ Sections below
 
 <br> 
 
-## BE
+## 3.2 BE
 
 ![image](https://github.com/user-attachments/assets/7038d72e-8a63-4321-b518-89ab5127c04b)
 
 <br> 
 
-## Ngrok
+## 3.3 Ngrok
 
 ![image](https://github.com/user-attachments/assets/055cf731-bd52-4576-b1f2-b50bccffb15e)
 
