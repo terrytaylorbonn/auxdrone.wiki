@@ -19,7 +19,7 @@
   - [Stack-5 #261 Dave DDRepairs](Stack-5-261)
   - [Stack-6 #285 Hoobank (FE)](Stack-6-285)
   - [Stack-7 #273 Vue test (FE)](Stack-7-273) 25.0312
-  - [Stack-8 #266_react_TRAV (FE)](Stack-8-266) (WIP)
+  - [Stack-8 #266_react_TRAV (FE)](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
