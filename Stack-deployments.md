@@ -104,7 +104,7 @@ Note:
 
 | Type | URL |
 | ---- | ---- |
-| React FE | https://two66-react-crash-2024.onrender.com/post-request |
+| React FE | https://two66-react-crash-2024.onrender.com , click on Post Request |
 
 
 
