@@ -1,22 +1,34 @@
 25.0315
 
+This "stack" is actually
+- #322 Ollama Mistral LLM backend (running on my local PC)
+- #266 React frontend (deployed on Render)
+
+It is the first demo of one of my goals:
+- 4.4 AI chat with RAG input integrated into the FE
+- Note: This demo does not include RAG
+
+Sections below
+- 1 Master diagram
+- 2 This demo (4.5 RAG TODO)
+- 3 POST prompt results (I will probably not keep this running all the time on my local PC)
 
 <br><br> 
 
-# Master diagram
+# 1 Master diagram
 
 ![image](https://github.com/user-attachments/assets/34be7841-7fea-487f-9d86-37b518aca5e8)
 
 
 <br><br> 
 
-# This demo (4.5 RAG TODO)
+# 2 This demo (4.5 RAG TODO)
 
 ![image](https://github.com/user-attachments/assets/902265db-01b5-4fec-9d5e-b5d909ed371c)
 
 <br><br> 
 
-# POST prompt
+# 3 POST prompt
 
 <br> 
 
