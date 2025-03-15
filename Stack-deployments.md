@@ -18,6 +18,7 @@ The following pages describe each stack (with screenshots):
 - [Stack-5 #261 Dave DDRepairs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-5-261)
 - [Stack-6 #285 Hoobank](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-6-285)
 - [Stack-7 #273 Vue test (FE)](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-7-273)
+- [Stack-8 #266_react_TRAV (FE)](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266) 25.0315
 - Other ([Active](https://github.com/terrytaylorbonn/auxdrone/wiki/Active-deployments), [Todo](https://github.com/terrytaylorbonn/auxdrone/wiki/TODO-deployments), [Deleted](https://github.com/terrytaylorbonn/auxdrone/wiki/Deleted-deployments))
 
 <br>
