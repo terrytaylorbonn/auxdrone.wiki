@@ -2,13 +2,11 @@
 
 <br>
 
-This "stack" is actually
+This is my first demo of AI chat integrated into a frontend. The "stack" is actually
 - #322 Ollama Mistral LLM backend (running on my local PC)
 - #266 React frontend (deployed on Render)
 
-It is the first demo of one of my goals:
-- 4.4 AI chat with RAG input integrated into the FE
-- Note: This demo does not include RAG
+Note: This demo does not include RAG
 
 Sections below
 - 1 Master diagram (with this demo in red boxes)
