@@ -30,6 +30,10 @@ Sections below
 
 # 3 POST prompt example
 
+- 3.1 FE
+- 3.2 BE
+- 3.3 Ngrok
+
 <br> 
 
 ## 3.1 FE
