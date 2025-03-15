@@ -9,8 +9,8 @@ This is my first demo of AI chat integrated into a frontend. The "stack" is actu
 Note: This demo does not include RAG
 
 Sections below
-- 1 Master diagram (with this demo in red boxes)
-- 2 This demo (4.5 RAG TODO)
+- 1 "Master" diagram (with parts from this demo in red boxes)
+- 2 Diagram of this demo (4.5 RAG TODO)
 - 3 POST prompt example (I will probably not keep this running all the time on my local PC)
 
 <br><br> 
