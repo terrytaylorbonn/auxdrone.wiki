@@ -36,9 +36,12 @@ A simplified diagram of only what is demo'd in this stack 8.
 
 
 This is the basic workflow:
-- 3.1 FE. Enter a prompt (asking something about the target product; the data is from the product docs which was added to the model using RAG (adding RAG content is the next demo I will be working on; this demo merely uses a model that I downloaded)).
-- 3.2 BE
-- 3.3 Ngrok
+- 3.1 FE. On the frontend enter a prompt (asking something about the target product; the data is from the product docs which was added to the model using RAG (adding RAG content is the next demo I will be working on; this demo merely uses a model that I downloaded)).
+- 3.2 Ngrok. The request goes through Ngrok to the backend running on my personal PC (this is usually turned off, so wont work if you try).
+- 3.3 BE. The backend sends the prompt to the AI model.
+- 3.4 AI model (Mistral). Running 100% on my PC (not fast, but free). Formulates the response. In a future setup I want to customize the model content (with RAG) to cover topics specific to the documented product..
+
+The response is then sent back to the FE. 
 
 <br> 
 
