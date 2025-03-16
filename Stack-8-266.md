@@ -26,6 +26,8 @@ This "master" diagram gives a complete overview of the functionality I want to d
 
 # 2 This demo (4.5 RAG TODO)
 
+A simplified diagram of only what is demo'd in this stack 8.
+
 ![image](https://github.com/user-attachments/assets/902265db-01b5-4fec-9d5e-b5d909ed371c)
 
 <br><br> 
