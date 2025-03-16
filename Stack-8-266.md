@@ -45,7 +45,7 @@ The response is then sent back to the FE.
 
 <br> 
 
-## 3.1 FE
+## 3.1 FE (3)
 
 <br> 
 
@@ -68,7 +68,7 @@ The response is then sent back to the FE.
 
 <br> 
 
-## 3.3 AI model (Mistral)
+## 3.3 AI model (Mistral) (4.4)
 
 See #322 for details.
 
@@ -81,7 +81,7 @@ Ollama pull Mistral.
 ![image](https://github.com/user-attachments/assets/b5beaade-9aef-4647-a84e-be1d5864ec24)
 
 
-## 3.4 BE
+## 3.4 BE (1)
 
 Simple python program that calls the Mistral API.
 
