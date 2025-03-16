@@ -17,6 +17,8 @@ Sections below
 
 # 1 Master diagram (with this demo in red boxes)
 
+This "master" diagram gives a complete overview of the functionality I want to demo in the demo stacks.
+
 ![image](https://github.com/user-attachments/assets/34be7841-7fea-487f-9d86-37b518aca5e8)
 
 
