@@ -38,8 +38,8 @@ A simplified diagram of only what is demo'd in this stack 8.
 This is the basic workflow:
 - 3.1 FE. On the frontend enter a prompt (asking something about the target product; the data is from the product docs which was added to the model using RAG (adding RAG content is the next demo I will be working on; this demo merely uses a model that I downloaded)).
 - 3.2 Ngrok. The request goes through Ngrok to the backend running on my personal PC (this is usually turned off, so wont work if you try).
-- 3.3 BE. The backend sends the prompt to the AI model.
-- 3.4 AI model (Mistral). Running 100% on my PC (not fast, but free). Formulates the response. In a future setup I want to customize the model content (with RAG) to cover topics specific to the documented product..
+- 3.3 AI model (Mistral). Running 100% on my PC (not fast, but free). Formulates the response. In a future setup I want to customize the model content (with RAG) to cover topics specific to the documented product..
+- 3.4 BE. The backend sends the prompt to the AI model.
 
 The response is then sent back to the FE. 
 
@@ -66,13 +66,9 @@ The response is then sent back to the FE.
 
 ![image](https://github.com/user-attachments/assets/802f37b5-dfe2-4abf-a080-b18aae63e864)
 
-## 3.3 BE
-
-![image](https://github.com/user-attachments/assets/7038d72e-8a63-4321-b518-89ab5127c04b)
-
 <br> 
 
-3.4 AI model (Mistral)
+## 3.3 AI model (Mistral)
 
 See #322 for details.
 
@@ -84,11 +80,20 @@ Ollama pull Mistral.
 
 ![image](https://github.com/user-attachments/assets/b5beaade-9aef-4647-a84e-be1d5864ec24)
 
+
+## 3.4 BE
+
 Simple python program that calls the Mistral API.
+
 
 ![image](https://github.com/user-attachments/assets/72483601-8a13-424c-8ba2-654f3aece88c)
 
-![image](https://github.com/user-attachments/assets/d7c9e717-7898-47cd-8c4a-925f140d76e0)
+![image](https://github.com/user-attachments/assets/7038d72e-8a63-4321-b518-89ab5127c04b)
+
+<br> 
+
+
+
 
 
 
