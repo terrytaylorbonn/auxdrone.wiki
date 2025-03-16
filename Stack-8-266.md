@@ -54,20 +54,21 @@ The response is then sent back to the FE.
 
 <br> 
 
-## 3.2 BE
-
-![image](https://github.com/user-attachments/assets/7038d72e-8a63-4321-b518-89ab5127c04b)
-
-<br> 
-
-## 3.3 Ngrok
+## 3.2 Ngrok
 
 ![image](https://github.com/user-attachments/assets/055cf731-bd52-4576-b1f2-b50bccffb15e)
 
 ![image](https://github.com/user-attachments/assets/802f37b5-dfe2-4abf-a080-b18aae63e864)
 
+## 3.3 BE
 
+![image](https://github.com/user-attachments/assets/7038d72e-8a63-4321-b518-89ab5127c04b)
 
+<br> 
+
+3.4 AI model (Mistral)
+
+(no screenshot)
 
 
 
