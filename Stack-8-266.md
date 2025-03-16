@@ -51,6 +51,12 @@ The response is then sent back to the FE.
 
 ![image](https://github.com/user-attachments/assets/e9d34942-a144-436b-b6c1-78a092b5b629)
 
+### Note: Posting with Postman
+
+![image](https://github.com/user-attachments/assets/cbdf076d-6d2c-423b-8ef9-9f994fe47e83)
+
+
+
 
 <br> 
 
