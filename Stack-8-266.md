@@ -1,4 +1,4 @@
-25.0315 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0316 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -8,6 +8,7 @@ This is my first demo of AI chat integrated into a frontend. The "stack" is actu
 
 Note: 
 - This demo does not include RAG (thats the next goal).
+  - **Something like demo'd in [RAG #311](https://github.com/terrytaylorbonn/auxdrone/wiki/RAG-311) (had a very big delay, but ran all locally)**
 - Or: For production you might instead spend the money to custom train a model for the product?
 
 <br>
