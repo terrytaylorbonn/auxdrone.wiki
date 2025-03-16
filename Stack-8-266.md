@@ -34,7 +34,9 @@ A simplified diagram of only what is demo'd in this stack 8.
 
 # 3 POST prompt example
 
-- 3.1 FE
+
+This is the basic workflow:
+- 3.1 FE. Enter a prompt (asking something about the target product; the data is from the product docs which was added to the model using RAG (adding RAG content is the next demo I will be working on; this demo merely uses a model that I downloaded)).
 - 3.2 BE
 - 3.3 Ngrok
 
