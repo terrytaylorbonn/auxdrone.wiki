@@ -10,7 +10,9 @@ Note:
 - This demo does not include RAG (thats the next goal).
 - Or: For production you might instead spend the money to custom train a model for the product?
 
-Sections below
+<br>
+
+TOC
 - 1 "Master" diagram (with parts from this demo in red boxes)
 - 2 Diagram of this demo (4.5 RAG TODO)
 - 3 POST prompt example (I will probably not keep this running all the time on my local PC)
