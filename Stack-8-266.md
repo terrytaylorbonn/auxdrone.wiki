@@ -74,7 +74,21 @@ The response is then sent back to the FE.
 
 3.4 AI model (Mistral)
 
-(no screenshot)
+See #322 for details.
+
+Installing Ollama in WSL (Windows Linux).
+
+![image](https://github.com/user-attachments/assets/fe06abc5-8fa5-4e96-88a1-f811cceb177f)
+
+Ollama pull Mistral.
+
+![image](https://github.com/user-attachments/assets/b5beaade-9aef-4647-a84e-be1d5864ec24)
+
+Simple python program that calls the Mistral API.
+
+![image](https://github.com/user-attachments/assets/72483601-8a13-424c-8ba2-654f3aece88c)
+
+![image](https://github.com/user-attachments/assets/d7c9e717-7898-47cd-8c4a-925f140d76e0)
 
 
 
