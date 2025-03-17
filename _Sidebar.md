@@ -26,6 +26,7 @@
   - [API docs](API-doc-deployments) 25.0312
   - [AI docs](AI-docs) (chat/gen)
      - [RAG #311](RAG-311) 25.0316
+     - [Mistral local / ngrok #322](Mistral-322) 25.0317
 - [Notes 25.0316](Notes-250316)
 
 ------------
