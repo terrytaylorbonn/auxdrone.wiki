@@ -2,9 +2,7 @@
 
 <br>
 
-# This BE [#322](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-
-demos local model (NO RAG).
+This BE [#322](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) demos local model (NO RAG).
 
 Note: 
 - This demo does not include RAG (thats the next goal).
