@@ -16,7 +16,7 @@ Note:
 # FE integrations
 
 
-## FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266)
+## 1 FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266)
 
 ![image](https://github.com/user-attachments/assets/8ee5ff9a-5250-4ee8-8f27-2ab5ed82c9ae)
 
@@ -25,16 +25,16 @@ Note:
 
 
 This is the basic workflow:
-- 1 FE (3). On the frontend enter a prompt (asking something about the target product; the data is from the product docs which was added to the model using RAG (adding RAG content is the next demo I will be working on; this demo merely uses a model that I downloaded)).
-- 2 Ngrok. The request goes through Ngrok to the backend running on my personal PC (this is usually turned off, so wont work if you try).
-- 3 AI model (Mistral) (4.4). Running 100% on my PC (not fast, but free). Formulates the response. In a future setup I want to customize the model content (with RAG) to cover topics specific to the documented product..
-- 4 BE (1). The backend sends the prompt to the AI model.
+- 1.1 FE (3). On the frontend enter a prompt (asking something about the target product; the data is from the product docs which was added to the model using RAG (adding RAG content is the next demo I will be working on; this demo merely uses a model that I downloaded)).
+- 1.2 Ngrok. The request goes through Ngrok to the backend running on my personal PC (this is usually turned off, so wont work if you try).
+- 1.3 AI model (Mistral) (4.4). Running 100% on my PC (not fast, but free). Formulates the response. In a future setup I want to customize the model content (with RAG) to cover topics specific to the documented product..
+- 1.4 BE (1). The backend sends the prompt to the AI model.
 
 The response is then sent back to the FE. 
 
 <br> 
 
-### 1 FE (3)
+### 1.1 FE (3)
 
 <br> 
 
@@ -49,7 +49,7 @@ The response is then sent back to the FE.
 
 <br> 
 
-### 2 Ngrok
+### 1.2 Ngrok
 
 ![image](https://github.com/user-attachments/assets/055cf731-bd52-4576-b1f2-b50bccffb15e)
 
@@ -57,7 +57,7 @@ The response is then sent back to the FE.
 
 <br> 
 
-### 3 AI model (Mistral) (4.4)
+### 1.3 AI model (Mistral) (4.4)
 
 See #322 for details.
 
@@ -70,7 +70,7 @@ Ollama pull Mistral.
 ![image](https://github.com/user-attachments/assets/b5beaade-9aef-4647-a84e-be1d5864ec24)
 
 
-### 4 BE (1)
+### 1.4 BE (1)
 
 Simple python program that calls the Mistral API.
 
