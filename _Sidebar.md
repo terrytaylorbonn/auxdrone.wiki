@@ -10,16 +10,16 @@
     - [AI drones](AI-drones)
 
 [Deployments](Deployments)
-- [Stacks](Stack-deployments)
+- [Stacks/FEs](Stack-deployments)
   - [Stack concepts](Stack-concepts)
-  - **[Stack-1 #290 Express/Vite](Stack-1-290)**
-  - **[Stack-2 #262 GraphQL Trav](Stack-2-262)**
-  - [Stack-3 #290b Devtamin CRUD](Stack-3-290b)
-  - [Stack-4 #267 TW Dave Rocketman](Stack-4-267)
-  - [Stack-5 #261 Dave DDRepairs](Stack-5-261)
-  - [Stack-6 #285 Hoobank (FE)](Stack-6-285)
-  - [Stack-7 #273 Vue test (FE)](Stack-7-273) 25.0312
-  - [Stack-8 #266_react_TRAV (FE)](Stack-8-266) 25.0315
+  - **[S1 #290 Express/Vite](Stack-1-290)**
+  - **[S2 #262 GraphQL Trav](Stack-2-262)**
+  - [S3 #290b Devtamin CRUD](Stack-3-290b)
+  - [S4 #267 TW Dave Rocketman](Stack-4-267)
+  - [S5 #261 Dave DDRepairs](Stack-5-261)
+  - [FE6 #285 Hoobank](Stack-6-285)
+  - [FE7 #273 Vue test](Stack-7-273) 25.0312
+  - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
