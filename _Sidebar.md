@@ -24,7 +24,7 @@
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
   - [API docs](API-doc-deployments) 25.0312
-  - [AI docs (chat/gen)](AI-docs)
+  - [AI docs](AI-docs) (chat/gen)
      - [RAG #311](RAG-311) 25.0316
 - [Notes 25.0316](Notes-250316)
 
