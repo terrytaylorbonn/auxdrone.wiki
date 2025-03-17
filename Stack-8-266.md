@@ -6,7 +6,7 @@
 
 This is #266 React frontend (deployed on Render).
 
-![image](https://github.com/user-attachments/assets/234a8b03-9332-4fed-8e19-440fb8b00d57)
+![image](https://github.com/user-attachments/assets/ad48ef9c-74aa-4179-acdc-199e87c44249)
 
 <br>
 
