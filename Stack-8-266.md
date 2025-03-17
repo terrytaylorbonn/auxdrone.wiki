@@ -10,8 +10,13 @@ This is #266 React frontend (deployed on Render).
 
 <br>
 
+# BE integrations
 
-## 3.1 FE (3)
+
+## 1 https://github.com/terrytaylorbonn/auxdrone/wiki/Mistral-322-(NO-RAG)
+
+
+
 
 <br> 
 
