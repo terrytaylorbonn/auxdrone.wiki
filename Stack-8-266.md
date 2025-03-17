@@ -15,7 +15,7 @@ This is #266 React frontend (deployed on Render).
 
 ## 1 #322 
 
-For details see BE https://github.com/terrytaylorbonn/auxdrone/wiki/BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-(LHost)
+For details see BE [BE 322 Uvicorn AI‐chat‐Mistral (LHost)](https://github.com/terrytaylorbonn/auxdrone/wiki/BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-(LHost)).
 
 [Mistral-322-(NO-RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/Mistral-322-(NO-RAG)).
 
