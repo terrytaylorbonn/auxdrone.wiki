@@ -6,3 +6,68 @@ This BE [#322](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYa
 See FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266) for details.
 
 ![image](https://github.com/user-attachments/assets/8ee5ff9a-5250-4ee8-8f27-2ab5ed82c9ae)
+
+
+
+# 3 POST prompt example
+
+
+This is the basic workflow:
+- 3.1 FE (3). On the frontend enter a prompt (asking something about the target product; the data is from the product docs which was added to the model using RAG (adding RAG content is the next demo I will be working on; this demo merely uses a model that I downloaded)).
+- 3.2 Ngrok. The request goes through Ngrok to the backend running on my personal PC (this is usually turned off, so wont work if you try).
+- 3.3 AI model (Mistral) (4.4). Running 100% on my PC (not fast, but free). Formulates the response. In a future setup I want to customize the model content (with RAG) to cover topics specific to the documented product..
+- 3.4 BE (1). The backend sends the prompt to the AI model.
+
+The response is then sent back to the FE. 
+
+<br> 
+
+## 3.1 FE (3)
+
+<br> 
+
+![image](https://github.com/user-attachments/assets/e9d34942-a144-436b-b6c1-78a092b5b629)
+
+### Note: Posting with Postman
+
+![image](https://github.com/user-attachments/assets/cbdf076d-6d2c-423b-8ef9-9f994fe47e83)
+
+
+
+
+<br> 
+
+## 3.2 Ngrok
+
+![image](https://github.com/user-attachments/assets/055cf731-bd52-4576-b1f2-b50bccffb15e)
+
+![image](https://github.com/user-attachments/assets/802f37b5-dfe2-4abf-a080-b18aae63e864)
+
+<br> 
+
+## 3.3 AI model (Mistral) (4.4)
+
+See #322 for details.
+
+Installing Ollama in WSL (Windows Linux).
+
+![image](https://github.com/user-attachments/assets/fe06abc5-8fa5-4e96-88a1-f811cceb177f)
+
+Ollama pull Mistral.
+
+![image](https://github.com/user-attachments/assets/b5beaade-9aef-4647-a84e-be1d5864ec24)
+
+
+## 3.4 BE (1)
+
+Simple python program that calls the Mistral API.
+
+
+![image](https://github.com/user-attachments/assets/72483601-8a13-424c-8ba2-654f3aece88c)
+
+![image](https://github.com/user-attachments/assets/7038d72e-8a63-4321-b518-89ab5127c04b)
+
+<br> 
+
+
+
