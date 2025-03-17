@@ -10,7 +10,7 @@
     - [AI drones](AI-drones)
 
 [Deployments](Deployments)
-- ["Stacks" (FE+BE+DB)](Stack-deployments)
+- ["Stacks" (FE+(BE)+(DB))](Stack-deployments)
   - [Stack concepts](Stack-concepts)
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
