@@ -16,11 +16,12 @@ Note:
 
 ## 1 FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266) React
 
+
+
+<!--
 ![image](https://github.com/user-attachments/assets/e6026e97-ec6f-454f-802a-b5aa745c1e49)
-
-
 ![image](https://github.com/user-attachments/assets/74e1c254-916e-4893-b43a-d33b69e8914a)
-
+-->
 
 
 This is the basic workflow:
