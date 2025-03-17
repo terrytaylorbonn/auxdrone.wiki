@@ -17,8 +17,7 @@ Note:
 
 ## 1 FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266) React
 
-![image](https://github.com/user-attachments/assets/0f01aba5-d2c6-41ac-95bd-09d65f15dfe3)
-
+![image](https://github.com/user-attachments/assets/71b7bd79-1cf5-4aba-9b81-f105455a44ca)
 
 <!--
 ![image](https://github.com/user-attachments/assets/e6026e97-ec6f-454f-802a-b5aa745c1e49)
