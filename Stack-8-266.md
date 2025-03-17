@@ -2,14 +2,18 @@
 
 <br>
 
-This is my first demo of AI chat integrated into a frontend. The "stack" is actually
-- #322 Ollama Mistral LLM backend (running on my local PC)
-- #266 React frontend (deployed on Render)
+This is #266 React frontend (deployed on Render).
 
-Note: 
-- This demo does not include RAG (thats the next goal).
-  - **Something like demo'd in [RAG #311](https://github.com/terrytaylorbonn/auxdrone/wiki/RAG-311) (had a very big delay, but ran all locally)**
-- Or: For production you might instead spend the money to custom train a model for the product?
+![image](https://github.com/user-attachments/assets/78dc2958-30cf-4286-a58c-5ebba04e187d)
+
+
+# Backend integrations
+
+## #322 Ollama Mistral LLM backend (running on my local PC)
+
+This is my first demo of AI chat integrated into a frontend. 
+
+- 
 
 <br>
 
