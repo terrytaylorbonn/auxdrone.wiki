@@ -16,12 +16,10 @@ Note:
 # FE integrations
 
 
-## 1 FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266)
+## 1 FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266) POST prompt
 
 ![image](https://github.com/user-attachments/assets/8ee5ff9a-5250-4ee8-8f27-2ab5ed82c9ae)
 
-
-## POST prompt example
 
 
 This is the basic workflow:
