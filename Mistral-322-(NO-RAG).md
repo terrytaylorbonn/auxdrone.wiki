@@ -3,13 +3,20 @@
 
 This BE [#322](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) demos local model (NO RAG).
 
-See FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266) for details.
+Note: 
+- This demo does not include RAG (thats the next goal).
+  - **Something like demo'd in [RAG #311](https://github.com/terrytaylorbonn/auxdrone/wiki/RAG-311) (had a very big delay, but ran all locally)**
+- Or: For production you might instead spend the money to custom train a model for the product?
+
+# FE integrations
+
+
+## FE [#266](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-8-266)
 
 ![image](https://github.com/user-attachments/assets/8ee5ff9a-5250-4ee8-8f27-2ab5ed82c9ae)
 
 
-
-# POST prompt example
+## POST prompt example
 
 
 This is the basic workflow:
@@ -22,7 +29,7 @@ The response is then sent back to the FE.
 
 <br> 
 
-## 1 FE (3)
+### 1 FE (3)
 
 <br> 
 
@@ -37,7 +44,7 @@ The response is then sent back to the FE.
 
 <br> 
 
-## 2 Ngrok
+### 2 Ngrok
 
 ![image](https://github.com/user-attachments/assets/055cf731-bd52-4576-b1f2-b50bccffb15e)
 
@@ -45,7 +52,7 @@ The response is then sent back to the FE.
 
 <br> 
 
-## 3 AI model (Mistral) (4.4)
+### 3 AI model (Mistral) (4.4)
 
 See #322 for details.
 
@@ -58,7 +65,7 @@ Ollama pull Mistral.
 ![image](https://github.com/user-attachments/assets/b5beaade-9aef-4647-a84e-be1d5864ec24)
 
 
-## 4 BE (1)
+### 4 BE (1)
 
 Simple python program that calls the Mistral API.
 
