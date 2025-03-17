@@ -8,6 +8,8 @@ This is #266 React frontend (deployed on Render).
 
 ![image](https://github.com/user-attachments/assets/78dc2958-30cf-4286-a58c-5ebba04e187d)
 
+<br>
+
 
 # Backend integrations
 
