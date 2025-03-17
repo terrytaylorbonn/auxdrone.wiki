@@ -10,10 +10,7 @@ This is #266 React frontend (deployed on Render).
 
 <br>
 
-
-# Backend integrations
-
-## #322 Ollama Mistral LLM backend (running on my local PC)
+<!-- --------------------------------------------
 
 This is my first demo of AI chat integrated into a frontend. 
 
@@ -57,6 +54,19 @@ This is the basic workflow:
 The response is then sent back to the FE. 
 
 <br> 
+
+
+
+
+
+
+
+# Backend integrations
+
+## #322 Ollama Mistral LLM backend (running on my local PC)
+
+https://github.com/terrytaylorbonn/auxdrone/wiki/Mistral-322-(NO-RAG)
+
 
 ## 3.1 FE (3)
 
@@ -106,7 +116,7 @@ Simple python program that calls the Mistral API.
 <br> 
 
 
-
+-->
 
 
 
