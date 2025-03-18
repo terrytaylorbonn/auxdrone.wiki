@@ -28,7 +28,7 @@
      - [BE #311 RAG](RAG-311) 25.0316
      - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
-     - [#327 OpenAI Responses Ebbelaar](327-OpenAI-Responses) 25.0318
+     - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 - [Notes 25.0316](Notes-250316)
 
 ------------
