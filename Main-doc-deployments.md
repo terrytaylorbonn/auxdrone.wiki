@@ -13,6 +13,11 @@ There are 3 main types of docs:
 
 <br>
 
+![image](https://github.com/user-attachments/assets/cd77fafd-7879-468a-b37f-6a50aaaae12c)
+
+
+<br>
+
 ![image](https://github.com/user-attachments/assets/19800db3-c1d2-4450-bed2-15009e94a960)
 
 <br>
