@@ -22,7 +22,7 @@
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
-  - 4.0 [Core intel (?)](Core-intel) (docs,wiki,postman)
+  - 4.0 [Core intel (?)](Core-intel) (docx,wiki,postman)
   - 4.1 [Websites](Website-deployments)
   - 4.2 [API docs](API-doc-deployments) 25.0312
   - 4.4 [AI docs: CHAT](AI-docs) 
