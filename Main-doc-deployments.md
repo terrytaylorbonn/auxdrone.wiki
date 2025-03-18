@@ -20,7 +20,7 @@ I asked GPT about api docs (dont remember the exact prompt) and got something ba
 (I rearranged and used as the basis for the "Docs" section in the wiki right panel). 
 I might investigate in the future the blue box content (templates (actually using this already) and test/maintain using AI).
 
-![image](https://github.com/user-attachments/assets/b337ac34-5c8a-4b6c-aef3-e2e0b6b2bc94)
+![image](https://github.com/user-attachments/assets/3613933c-ea77-4b01-94ba-69549a84e576)
 
 <br>
 
