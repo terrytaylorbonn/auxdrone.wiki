@@ -22,12 +22,12 @@
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - [Docs](Main-doc-deployments)
-  - [Websites](Website-deployments)
-  - [API docs](API-doc-deployments) 25.0312
-  - [AI docs: CHAT](AI-docs) 
+  - 4.1 [Websites](Website-deployments)
+  - 4.2 [API docs](API-doc-deployments) 25.0312
+  - 4.4 [AI docs: CHAT](AI-docs) 
      - [BE #311 RAG](RAG-311) 25.0316
      - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
-  - [AI docs: REASON-GEN](AI-docs-reasoning-generate)
+  - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
 - [Notes 25.0316](Notes-250316)
 
 ------------
