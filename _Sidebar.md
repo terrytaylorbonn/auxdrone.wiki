@@ -30,6 +30,7 @@
      - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
+  - 4.6 [AI test/maintain](AI-test-maintain)
 - [Notes 25.0316](Notes-250316)
 
 ------------
