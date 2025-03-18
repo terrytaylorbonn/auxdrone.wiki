@@ -32,7 +32,7 @@ Main system overview.
 
 <br>
 
-## [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments) (4.1)
+## (4.1) [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
 
 ziptieai.com subdomains
 
@@ -56,7 +56,7 @@ ziptieai.com subdomains
 
 <br>
 
-## [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments) (4.2)
+## (4.2) [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
 
 Note: Swagger and GraphQL generated on the stack are considered part of the stack and not listed here. See [Stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments).
 
@@ -67,7 +67,13 @@ Note: Swagger and GraphQL generated on the stack are considered part of the stac
 
 <br>
 
-## [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) (4.3-4.5)
+## (4.4) [AI docs: CHAT](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
+
+<br>
+
+## (4.3) [AI docs: REASON-GEN](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs-reasoning-generate)
+
+
 
 (TODO)
 
