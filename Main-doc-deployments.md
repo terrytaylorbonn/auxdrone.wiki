@@ -9,7 +9,7 @@ There are 3 main types of docs:
 
 - (4.1) [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
 - (4.2) [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
-- (4.4) [AI docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) 
+- (4.4) [AI docs: CHAT](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) 
 - (4.3) [AI docs: REASON-GEN](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs-reasoning-generate)
 
 
