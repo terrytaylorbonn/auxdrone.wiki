@@ -1,5 +1,8 @@
 25.0318 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+EXAMPLES:
+- [#327 OpenAI Ebbelaar](https://github.com/terrytaylorbonn/auxdrone/wiki/327-OpenAI-Responses) 25.0318
+
 <br>
 
 ** With RAG content scraped from Gdrive docx's by agents?
