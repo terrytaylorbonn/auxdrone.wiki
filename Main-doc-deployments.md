@@ -13,6 +13,8 @@ There are 3 main types of docs:
 
 <br>
 
+I asked GPT about api docs (dont remember the exact prompt) and got something back like the following 
+(I rearranged and used as the basis for the "Docs" section in the wiki right panel).
 
 ![image](https://github.com/user-attachments/assets/049d787b-01cb-44e8-82f2-07e7784f30f5)
 
