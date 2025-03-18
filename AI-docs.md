@@ -22,12 +22,7 @@ This page lists the (non-stack) doc deployments.
 
 
 
-
-# 1 AI reasoning generated
-
-![image](https://github.com/user-attachments/assets/f5c003ee-a5be-4df2-b32a-5e97e97a3f79)
-
-![image](https://github.com/user-attachments/assets/e8f8c268-43cb-4365-94ea-89c687332e19)
+![image](https://github.com/user-attachments/assets/94bb13b5-ca3e-4e56-a0da-40c9acd64570)
 
 
 <br>
@@ -37,9 +32,5 @@ This page lists the (non-stack) doc deployments.
 ![image](https://github.com/user-attachments/assets/4fbc0eca-4298-4782-a44f-2d00b37bb6f4)
 
 <br>
-
-# 3 Agents / RAG
-
-![image](https://github.com/user-attachments/assets/baf0ac62-8733-4212-8fd6-6a637a4285f9)
 
 
