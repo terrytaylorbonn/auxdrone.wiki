@@ -1,4 +1,12 @@
-25.0307 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0318 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+<br>
+
+![image](https://github.com/user-attachments/assets/d7e7f4c2-4d01-437f-81f5-6a53bd81e384)
+
+<br>
+
+
 
 Web Sites and docs (these are test or out of date; they will be updated in March 2025) 
   - 1 [ziptieai.com](https://www.ziptieai.com). Main site. Jekyll-based hosted on Github. Currently the old version of the drone website.
