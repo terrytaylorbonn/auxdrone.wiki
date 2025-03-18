@@ -24,9 +24,10 @@
 - [Docs](Main-doc-deployments)
   - [Websites](Website-deployments)
   - [API docs](API-doc-deployments) 25.0312
-  - [AI docs](AI-docs) (chat/gen)
+  - [AI docs: CHAT](AI-docs) 
      - [BE #311 RAG](RAG-311) 25.0316
      - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
+  - [AI docs: REASON-GEN](AI-docs-reasoning-generate)
 - [Notes 25.0316](Notes-250316)
 
 ------------
