@@ -32,6 +32,8 @@
 
 ------------
 
+**SANDBOX LAB NOTES**
+
 **[#2 Stacks/frameworks](2-Stacks-and-frameworks)**
   - [2.0 Concepts](2.0-Stacks-and-frameworks-concepts)
   - [2.3 Stack](2.3-Stack) (MERN) 
