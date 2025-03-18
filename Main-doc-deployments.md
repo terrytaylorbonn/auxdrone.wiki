@@ -14,7 +14,7 @@ There are 3 main types of docs:
 <br>
 
 
-![image](https://github.com/user-attachments/assets/a0b2d07a-ecdd-4e15-a51e-a53a5afc2eb7)
+![image](https://github.com/user-attachments/assets/049d787b-01cb-44e8-82f2-07e7784f30f5)
 
 
 <br>
