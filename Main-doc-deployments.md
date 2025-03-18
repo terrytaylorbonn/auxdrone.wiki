@@ -22,6 +22,8 @@ I might investigate in the future the blue box content (templates (actually usin
 
 <br>
 
+Main system overview.
+
 ![image](https://github.com/user-attachments/assets/19800db3-c1d2-4450-bed2-15009e94a960)
 
 <br>
