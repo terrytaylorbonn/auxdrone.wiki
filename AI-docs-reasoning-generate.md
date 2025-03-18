@@ -6,6 +6,10 @@
 
 *I would probably not trust AI generated doc content or agents to do much automatically without human supervision (just like I would not trust a self-driving car). At least at the current stage of development.*
 
+<br>
+
+![image](https://github.com/user-attachments/assets/efac86ca-8b23-426f-b89a-4d53a48ca6e1)
+
 
 
 <br>
