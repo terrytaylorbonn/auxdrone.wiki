@@ -69,7 +69,6 @@
   - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB)
   - [*(4.7 Notes)*](4.5-Notes-AI)
 
-------------
 
 **xx[5 API management](5-API-management)**
 
