@@ -3,21 +3,6 @@
 # AP DOCS CHAT 
 
 
-
-This page lists the (non-stack) doc deployments.
-- 1 AI-generated doc content **  
-- 2 AI chat **
-- 3 Agents / RAG
-
-
-
-
-** With RAG content scraped from Gdrive docx's by agents?
-
-*I would probably not trust AI generated doc content or agents to do much automatically without human supervision (just like I would not trust a self-driving car). At least at the current stage of development. But realistic applications are endless as shown in the last screenshot on this page.*
-
-
-
 <br>
 
 
@@ -27,10 +12,9 @@ This page lists the (non-stack) doc deployments.
 
 <br>
 
-# 2 Chat 
 
 ![image](https://github.com/user-attachments/assets/4fbc0eca-4298-4782-a44f-2d00b37bb6f4)
 
-<br>
+
 
 
