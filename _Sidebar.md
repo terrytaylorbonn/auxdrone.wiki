@@ -3,7 +3,7 @@
 ------------
 
 **[AI API sandbox](API-sandbox)**
-  - [Youtube (video overview) 25.0319](https://www.youtube.com/watch?v=GA8k5JPQj0w)
+  - [Youtube (video overview)](https://www.youtube.com/watch?v=GA8k5JPQj0w) 25.0319
   - [AI concepts](AI-concepts) 
     - [AI concepts demo](AI-concepts-demo) 25.0312
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
