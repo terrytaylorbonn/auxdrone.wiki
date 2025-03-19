@@ -8,7 +8,7 @@
   - [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (with APIs and API-docs (Swagger/GraphiQL))
   - [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) (web sites)
 
-- Tech docs 
+- Sandbox lab notes
   - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
   - Wiki pages
     - [2 Stacks/frameworks](https://github.com/terrytaylorbonn/auxdrone/wiki/2-Stacks-and-frameworks)
