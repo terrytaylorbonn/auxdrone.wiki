@@ -27,5 +27,11 @@ Agents for AI tools
 - SuperAGI
 
 
+![image](https://github.com/user-attachments/assets/a8c79590-4399-4f6a-8d8c-15c7be7600e3)
+
+![image](https://github.com/user-attachments/assets/2d00d882-42af-486d-a7a6-52a7cc609b2a)
+
+
+
 
 ![image](https://github.com/user-attachments/assets/c2615ac3-7d67-4810-8077-1570cd205cfc)
