@@ -5,6 +5,10 @@ Agents for AI tools
 ## LangChain/Graph
 - #328_langchain_academy_LANGCHAIN_v01_25.0320.docx 
 - LangServe (deprecated??)
+- Build Your Own Auto-GPT Apps with LangChain (Python Tutorial) [Dave Ebbelaar](https://www.youtube.com/@daveebbelaar) https://www.youtube.com/watch?v=NYSWn1ipbgg <br> ![image](https://github.com/user-attachments/assets/b5e8d0f7-8c33-4cac-8e86-9e1720a1ff76)
+
+
+
 
 ## OpenAI
 - reasoning
