@@ -4,6 +4,7 @@ Agents for AI tools
 
 ## LangChain/Graph
 - #328_langchain_academy_LANGCHAIN_v01_25.0320.docx 
+- LangServe (deprecated??)
 
 ## OpenAI
 - reasoning
