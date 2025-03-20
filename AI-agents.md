@@ -6,7 +6,16 @@ Agents for AI tools
 - #328_langchain_academy_LANGCHAIN_v01_25.0320.docx 
 
 ## OpenAI
-
+- reasoning
+- multimodal interact
+- new safety
+- responses api ***********
+= built in tools
+  - web search
+  - file search 
+  - computer use
+- agents sdk **********
+- observation tools
 
 ## other
 - CrewAI
