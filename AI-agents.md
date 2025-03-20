@@ -29,6 +29,7 @@ Agents for AI tools
 https://github.com/msoedov
 
 ![image](https://github.com/user-attachments/assets/2d00d882-42af-486d-a7a6-52a7cc609b2a)
+![image](https://github.com/user-attachments/assets/640ec96d-bc14-4c9f-a67d-b94f3570e1e5)
 
 
 <br>
