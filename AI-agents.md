@@ -2,13 +2,15 @@
 
 Agents for AI tools
 
+<br><br>
+
 ## LangChain/Graph
 - #328_langchain_academy_LANGCHAIN_v01_25.0320.docx 
 - LangServe (deprecated??)
 - (23.04,30mins) Build Your Own Auto-GPT Apps with LangChain (Python Tutorial) [Dave Ebbelaar](https://www.youtube.com/@daveebbelaar) https://www.youtube.com/watch?v=NYSWn1ipbgg <br> ![image](https://github.com/user-attachments/assets/b5e8d0f7-8c33-4cac-8e86-9e1720a1ff76)
 - PATRICK https://www.youtube.com/watch?v=iFvCZD4iS2w
 
-
+<br><br>
 
 ## OpenAI
 - reasoning
@@ -22,6 +24,8 @@ Agents for AI tools
 - agents sdk **********
 - observation tools
 
+<br><br>
+
 ## other
 - CrewAI
 - Llama Index
@@ -30,6 +34,28 @@ Agents for AI tools
 - AutoGPT
 - AgentGPT
 - SuperAGI
+
+For building AI applications, particularly those leveraging Large Language Models (LLMs), alternatives to LangChain and LangGraph include platforms like LlamaIndex, FlowiseAI, n8n, and tools like Auto-GPT, AgentGPT, and SuperAGI. 
+Here's a more detailed look at some of these alternatives:
+Frameworks and Platforms:
+LlamaIndex:
+A data integration framework that helps connect LLMs with various data sources, both structured and unstructured. 
+FlowiseAI:
+A low-code platform with a drag-and-drop interface for building LLM applications and flows, offering integrations with various LLMs, including LangChain. 
+n8n:
+A workflow automation platform that can be used to orchestrate LLM applications and integrate with various services. 
+Langflow:
+An open-source visual framework that simplifies the process of building applications powered by LLMs. 
+Haystack:
+A framework by Deepset that allows developers to create search systems, question-answering applications, and conversational AI. 
+PromptChainer:
+A visual programming tool designed to make it easier to chain together multiple prompts for large language models. 
+GradientJ:
+A tool for developers looking to build and manage large language model applications. 
+
+
+
+<br><br>
 
 https://github.com/msoedov
 
