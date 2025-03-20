@@ -13,6 +13,7 @@ Agents for AI tools
 <br><br>
 
 ## OpenAI
+https://openai.com/index/new-tools-for-building-agents/
 - reasoning
 - multimodal interact
 - new safety
