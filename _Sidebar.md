@@ -10,7 +10,7 @@
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
 
-[AI agents](AI-agents) 25.0320
+**[AI agents](AI-agents) 25.0320**
 
 [Deployments](Deployments)
 - ["Stacks"](Stack-deployments) = FE+(BE)+(DB)
