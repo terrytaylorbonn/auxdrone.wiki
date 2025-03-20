@@ -8,7 +8,7 @@ Agents for AI tools
 - [#328_langchain_academy_LANGCHAIN](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - LangServe (deprecated??)
 - (23.04,30mins) Build Your Own Auto-GPT Apps with LangChain (Python Tutorial) [Dave Ebbelaar](https://www.youtube.com/@daveebbelaar) https://www.youtube.com/watch?v=NYSWn1ipbgg <br> ![image](https://github.com/user-attachments/assets/b5e8d0f7-8c33-4cac-8e86-9e1720a1ff76)
-- PATRICK https://www.youtube.com/watch?v=iFvCZD4iS2w (msoedov.. see at end of this page)
+- **#329 PIP FAIL** PATRICK https://www.youtube.com/watch?v=iFvCZD4iS2w (msoedov.. see at end of this page)
 - The LangChain Cookbook - Beginner Guide To 7 Essential Concepts [Greg Kamradt](https://www.youtube.com/@DataIndependent) https://www.youtube.com/watch?v=2xxziIWmaSA&t=967s <br>  ![image](https://github.com/user-attachments/assets/6f67a8e7-0dc2-4f58-9a4c-e2be4dd38035)
 
 
