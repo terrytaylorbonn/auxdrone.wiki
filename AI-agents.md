@@ -1,7 +1,18 @@
 25.0320 v1 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-### Agents for AI tools
+Agents for AI tools
 
-Docx's
+## LangChain/Graph
 - #328_langchain_academy_LANGCHAIN_v01_25.0320.docx 
 
+## OpenAI
+
+
+## other
+- CrewAI
+- Llama Index
+- Flowise AI
+- n8n
+- AutoGPT
+- AgentGPT
+- SuperAGI
