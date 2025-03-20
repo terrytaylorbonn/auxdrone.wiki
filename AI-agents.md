@@ -15,7 +15,7 @@ Agents for AI tools
 - multimodal interact
 - new safety
 - responses api ***********
-= built in tools
+- built in tools
   - web search
   - file search 
   - computer use
