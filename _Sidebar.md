@@ -11,6 +11,7 @@
     - [AI drones](AI-drones)
 
 **[AI agents](AI-agents) 25.0320**
+  - [MCP](MCP) 25.0321
 
 [Deployments](Deployments)
 - ["Stacks"](Stack-deployments) = FE+(BE)+(DB)
