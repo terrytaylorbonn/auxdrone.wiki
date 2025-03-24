@@ -10,11 +10,10 @@
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
 
-**[AI agents](AI-agents) 25.0320**
-  - [MCP](MCP) 25.0321
 
 [Deployments](Deployments)
-- D1 ["Stacks"](Stack-deployments) + REST/GQL APIs  <!-- = FE+(BE)+(DB) -->
+
+D1 ["Stacks"](Stack-deployments) + REST/GQL APIs  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
@@ -25,11 +24,16 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- D4 Agents (MCP / AI APIs)
-- D3 4.4 [AI docs: CHAT](AI-docs) 
+
+D4 Agents (MCP / AI APIs)
+  - [AI agents](AI-agents) 25.0320
+  - [MCP](MCP) 25.0321
+
+D3 4.4 [AI docs: CHAT](AI-docs) 
      - [BE #311 RAG](RAG-311) 25.0316
      - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
-- D2 Static [Docs](Main-doc-deployments)
+
+D2 Static [Docs](Main-doc-deployments)
   - 4.0 [Core intel (?)](Core-intel) (docx,wiki,postman)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
