@@ -41,9 +41,9 @@ D2 Static [Docs](Main-doc-deployments)
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-- D5 4.6 [AI test/maintain](AI-test-maintain)
+D5 4.6 [AI test/maintain](AI-test-maintain)
 
-- [Notes 25.0316](Notes-250316)
+[Notes 25.0316](Notes-250316)
 
 ------------
 
