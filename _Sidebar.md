@@ -13,7 +13,7 @@
 
 [Deployments](Deployments) (old page)
 
-D1 ["Stacks"](Stack-deployments) + REST/GQL APIs  <!-- = FE+(BE)+(DB) -->
+D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
