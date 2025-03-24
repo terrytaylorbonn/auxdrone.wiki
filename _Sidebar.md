@@ -30,8 +30,8 @@ D4 Agents (MCP / AI APIs)
   - [MCP](MCP) 25.0321
 
 D3 4.4 [AI docs: CHAT](AI-docs) 
-     - [BE #311 RAG](RAG-311) 25.0316
-     - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
+  - [BE #311 RAG](RAG-311) 25.0316
+  - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
 
 D2 Static [Docs](Main-doc-deployments)
   - 4.0 [Core intel (?)](Core-intel) (docx,wiki,postman)
@@ -40,7 +40,9 @@ D2 Static [Docs](Main-doc-deployments)
   - 4.2 [API docs](API-doc-deployments) 25.0312
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
+
 - D5 4.6 [AI test/maintain](AI-test-maintain)
+
 - [Notes 25.0316](Notes-250316)
 
 ------------
