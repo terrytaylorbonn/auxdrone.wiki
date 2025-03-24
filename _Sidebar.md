@@ -11,9 +11,9 @@
     - [AI drones](AI-drones)
 
 
-[Deployments](Deployments) (old page)
 
-[Deployments OVERVIEW](Deployments-overview) (25.0324)
+[Deployments](Deployments-overview) (NEW 25.0324)
+- [Deployments](Deployments) (old page)
 
 
 D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
