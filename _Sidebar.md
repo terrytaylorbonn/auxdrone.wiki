@@ -25,13 +25,13 @@ D1 ["Stacks"](Stack-deployments) + REST/GQL APIs  <!-- = FE+(BE)+(DB) -->
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 
-D4 Agents (MCP / AI APIs)
-  - [AI agents](AI-agents) 25.0320
-  - [MCP](MCP) 25.0321
-
-D3 4.4 [AI docs: CHAT](AI-docs) 
+D3 4.4 [AI CHAT](AI-docs) 
   - [BE #311 RAG](RAG-311) 25.0316
   - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
+
+D4 AI APIs
+  - [Agents](AI-agents) 25.0320
+  - [MCP](MCP) 25.0321
 
 D2 Static [Docs](Main-doc-deployments)
   - 4.1 [Websites](Website-deployments)
