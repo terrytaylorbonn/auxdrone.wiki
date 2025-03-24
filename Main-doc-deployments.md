@@ -7,10 +7,10 @@
 There following describes the main doc types: 
 <!-- this page lists the doc deployments (WIP). *The docs are the main focus (and what I have the most experience with), but will be the last part of the sandbox to be completed.* -->
 
-- (4.0) [Core intel (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-intel)
+- xxx(4.0) [Core intel (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-intel)
 - (4.1) [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
 - (4.2) [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
-- (4.4) [AI docs: CHAT (+RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) 
+- xxx(4.4) [AI docs: CHAT (+RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) 
 - (4.3) [AI docs: REASON-GEN](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs-reasoning-generate)
 
 
