@@ -11,7 +11,7 @@
     - [AI drones](AI-drones)
 
 
-[Deployments](Deployments)
+[Deployments](Deployments) (old page)
 
 D1 ["Stacks"](Stack-deployments) + REST/GQL APIs  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
