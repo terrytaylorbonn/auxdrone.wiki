@@ -34,7 +34,6 @@ D3 4.4 [AI docs: CHAT](AI-docs)
   - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
 
 D2 Static [Docs](Main-doc-deployments)
-  - 4.0 [Core intel (?)](Core-intel) (docx,wiki,postman)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
   - 4.2 [API docs](API-doc-deployments) 25.0312
@@ -44,7 +43,7 @@ D2 Static [Docs](Main-doc-deployments)
 D5 4.6 [AI test/maintain](AI-test-maintain)
 
 [Notes 25.0316](Notes-250316)
-
+  - 4.0 [Core intel (?)](Core-intel) (docx,wiki,postman)
 ------------
 
 **SANDBOX LAB NOTES**
