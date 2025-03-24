@@ -41,7 +41,7 @@ D4 Static [Docs](Main-doc-deployments)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
 
-[Other/notes 25.0316](Notes-250316)
+[Other/notes/todo](Notes-250316)
   - D5 4.6 [AI test/maintain](AI-test-maintain)
   - 4.0 [Core intel (?)](Core-intel) (docx,wiki,postman)
 ------------
