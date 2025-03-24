@@ -25,7 +25,7 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- D4 Agents
+- D4 Agents (MCP / AI APIs)
 - D3 4.4 [AI docs: CHAT](AI-docs) 
      - [BE #311 RAG](RAG-311) 25.0316
      - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
