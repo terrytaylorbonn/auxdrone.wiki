@@ -1,6 +1,6 @@
 25.0324 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-On 25.0324 I reorganized (yet again), after gaining a basic hands-on understanding of agents/MCP.
+25.0324 reorganized.
 
 Main Wiki sections:
 - D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
