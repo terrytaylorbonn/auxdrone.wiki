@@ -5,12 +5,12 @@ On 25.0324 I reorganized (yet again), after gaining a basic hands-on understandi
 Main Wiki sections:
 - D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - REST/GQL APIs "housed" in stacks (MERN) 
-- D2 4.4 [AI CHAT](AI-docs) 
-  - AI chat deployments
-- D3 AI APIs
-  - agents and MCP
-- D4 Static [Docs](Main-doc-deployments)
+- D2 Static [Docs](Main-doc-deployments)
   - Traditional static websites, swagger docs, etc.
+- D3 4.4 [AI CHAT](AI-docs) 
+  - AI chat deployments
+- D4 AI APIs
+  - agents and MCP
 
 For a conceptual overview, see doc #333_ai_api_concepts_ZAI_v03_25.0324 (in [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 
