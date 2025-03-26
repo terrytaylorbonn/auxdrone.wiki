@@ -29,13 +29,31 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 
 ### MCP
 
+- https://modelcontextprotocol.io/quickstart/server
 - https://modelcontextprotocol.io/examples
 - Get Started Example Servers A list of example servers and implementations // This page showcases various Model Context Protocol (MCP) servers that demonstrate the protocol’s capabilities and versatility. These servers enable Large Language Models (LLMs) to securely access tools and data sources. [​](https://modelcontextprotocol.io/examples#reference-implementations) // Reference implementations These official reference servers demonstrate core MCP features and SDK usage:
+- https://github.com/modelcontextprotocol/servers/tree/main/src/slack
+- C:\Users\terry\AppData\Roaming\Claude
 
+
+### ANTHROPIC
+
+- https://www.anthropic.com/news/model-context-protocol
+- API https://docs.anthropic.com/en/docs/initial-setup
+
+### DATACAMP
+- (25.03 44 mins) OpenAI Agents SDK | The Best Way to Build Agents? [DataCamp](https://www.youtube.com/@DataCamp) https://www.youtube.com/watch?v=gpz6C_2l5jI <br> ![image](https://github.com/user-attachments/assets/82adcf78-2459-4837-af5a-6207f3d42935)
+
+
+
+### IBM
+
+- RAG vs. CAG: Solving Knowledge Gaps in AI Models https://www.youtube.com/watch?v=HdafI0t3sEY
 
 ------------
 
 ### OTHER
+
 
 - (25.03,39mins) Learn MCP Servers with Python (EASY) [Alejandro AO - Software & Ai](https://www.youtube.com/@alejandro_ao) https://www.youtube.com/watch?v=Ek8JHgZtmcI  <br> ![image](https://github.com/user-attachments/assets/3741bb7f-36a4-48a9-bae7-df8f5fb5ddca)
 - (colab/github) build an Agent https://python.langchain.com/docs/tutorials/agents/ <br> ![image](https://github.com/user-attachments/assets/c7c083e5-b729-410c-9366-b3e1f0d20bc5)
