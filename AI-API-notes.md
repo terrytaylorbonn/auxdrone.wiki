@@ -7,6 +7,17 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 ### A16Z
 - A16Z https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/?fbclid=IwY2xjawJMIklleHRuA2FlbQIxMQABHa5kpdhf8m6pr2uIKMxnd65c5JCGxSv_s2s59WzP8AC3OJHjErV-ViOIKg_aem_Pnc1FW9v7seSzsv5QJwpnw <br> ![image](https://github.com/user-attachments/assets/264ec984-e6a4-4c40-812f-a0edf205fedc)
 
+### ebbelaar
+- OpenAI Just Changed Everything (Responses API Walkthrough) [Dave Ebbelaar](https://www.youtube.com/@daveebbelaar) https://www.youtube.com/watch?v=0pGxoubWI6s 
+
+### ***AI with Arnie ![image](https://github.com/user-attachments/assets/58b9a626-cf58-4a3c-9b6c-d8b87528f078)
+
+- 25.03 Die 10 besten AI Agenten Tools... Welches ist die #1? [AI mit Arnie](https://www.youtube.com/@Arnold-Oberleiter)
+
+
+
+### (CRAP??) Twarog
+- (23.06!, 19mins) OpenAI Embeddings and Vector Databases Crash Course [Adrian Twarog](https://www.youtube.com/@AdrianTwarog) https://www.youtube.com/watch?v=ySus5ZS0b94 <br> ![image](https://github.com/user-attachments/assets/882323cb-5956-4303-a93b-01717afb790e)
 
 
 
@@ -23,9 +34,12 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
      - Integrated [observability tools⁠(opens in a new window)](https://platform.openai.com/docs/guides/agents#orchestration) to trace and inspect agent workflow execution
 
 
-### ZYL
+### ZYL  ![image](https://github.com/user-attachments/assets/18e185ff-90a0-4ba3-aa62-43adb8cf52cb)
+
 
 - 25.03 Step-by-Step MCP Server Tutorial: Build Your Own! [Leon van Zyl](https://www.youtube.com/@leonvanzyl) https://www.youtube.com/watch?v=kGoJnWU6sYY
+- 25.03 OpenAI Responses API Tutorial for Beginners #2 - Analyze Images [Leon van Zyl](https://www.youtube.com/@leonvanzyl) https://www.youtube.com/watch?v=XKp2YrJJhn0 
+
 
 ### MCP
 
