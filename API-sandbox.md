@@ -23,7 +23,7 @@
 
 #### SANDBOX NOTES 
 
-- Lab notes (docx's) [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- (Lab notes (docx's) are on the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)))
 - AI APIs
   - [AI API notes](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-notes) 25.0326 (v01)
 - APIs
