@@ -15,7 +15,7 @@
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
 -->
 
-**[APIs (REST/GQL)[API-deployments]**
+**[APIs (REST/GQL)](API-deployments)**
 
 - D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
