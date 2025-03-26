@@ -5,10 +5,10 @@ Created this page 25.0326 to start to record the endless number of great videos 
 AI APIs are new to me, and even some experienced bloggers talk about how they struggle with the concepts. Need to collect url's and start to sort this out as i did with stacks/rest-apis. Long process.
 
 
-#### MANUS  https://manus.im/
+### MANUS  https://manus.im/
 - https://manus.im/share/jr5CKBMJJZDxvU2S5VdZLw?replay=1
 
-#### OpenAI 
+### OpenAI 
 
 25.03.11 New tools for building agents https://openai.com/index/new-tools-for-building-agents/ PLAYGROUND 
   - To address these challenges, we’re launching a new set of APIs and tools specifically designed to simplify the development of agentic applications:
