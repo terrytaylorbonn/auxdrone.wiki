@@ -10,9 +10,9 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 ### ebbelaar
 - OpenAI Just Changed Everything (Responses API Walkthrough) [Dave Ebbelaar](https://www.youtube.com/@daveebbelaar) https://www.youtube.com/watch?v=0pGxoubWI6s 
 
-### ***AI with Arnie ![image](https://github.com/user-attachments/assets/58b9a626-cf58-4a3c-9b6c-d8b87528f078)
+### ***AI with Arnie 
 
-- 25.03 Die 10 besten AI Agenten Tools... Welches ist die #1? [AI mit Arnie](https://www.youtube.com/@Arnold-Oberleiter)
+- 25.03 Die 10 besten AI Agenten Tools... Welches ist die #1? [AI mit Arnie](https://www.youtube.com/@Arnold-Oberleiter) https://www.youtube.com/watch?v=tOKk2kcJGow <br> ![image](https://github.com/user-attachments/assets/58b9a626-cf58-4a3c-9b6c-d8b87528f078)
 
 
 ### 01Coder 
