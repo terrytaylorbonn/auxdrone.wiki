@@ -15,7 +15,7 @@
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
 -->
 
-APIs (REST/GQL)
+**APIs (REST/GQL)**
 
 - D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
@@ -35,7 +35,7 @@ APIs (REST/GQL)
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-AI APIs
+**AI APIs**
 
 - D3 4.4 [AI CHAT](AI-docs) 
   - [BE #311 RAG](RAG-311) 25.0316
