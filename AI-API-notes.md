@@ -31,6 +31,7 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 
 ------------
 
+### OTHER
 
 - (25.03,39mins) Learn MCP Servers with Python (EASY) [Alejandro AO - Software & Ai](https://www.youtube.com/@alejandro_ao) https://www.youtube.com/watch?v=Ek8JHgZtmcI  <br> ![image](https://github.com/user-attachments/assets/3741bb7f-36a4-48a9-bae7-df8f5fb5ddca)
 - (colab/github) build an Agent https://python.langchain.com/docs/tutorials/agents/ <br> ![image](https://github.com/user-attachments/assets/c7c083e5-b729-410c-9366-b3e1f0d20bc5)
