@@ -40,6 +40,16 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
      - Integrated [observability tools⁠(opens in a new window)](https://platform.openai.com/docs/guides/agents#orchestration) to trace and inspect agent workflow execution
 
 
+### Продуктивный Совет
+- 25.13 16mins Manus – ИИ-Агент, который удивил всех! Как Использовать бесплатно? [Продуктивный Совет](https://www.youtube.com/@ProdAdvice) https://www.youtube.com/watch?v=nH0fpnBgluI <br> ![image](https://github.com/user-attachments/assets/e80ba02b-4f9f-4e76-81d6-eb0236b134d4)
+
+### Coding Crash Courses
+- 25.03 14mins Model Context Protocol (MCP): The Future of AI Tool Integration [Coding Crash Courses](https://www.youtube.com/@codingcrashcourses8533) https://www.youtube.com/watch?v=DjASqYqXs4g <br>  ![image](https://github.com/user-attachments/assets/acb9ea66-d608-4357-bfcb-6c329e4e3128)
+
+
+
+
+
 ### ZYL  ![image](https://github.com/user-attachments/assets/18e185ff-90a0-4ba3-aa62-43adb8cf52cb)
 
 
