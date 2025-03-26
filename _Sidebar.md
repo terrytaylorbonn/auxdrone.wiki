@@ -2,7 +2,8 @@
 
 ------------
 
-**[AI API sandbox](API-sandbox)**
+**[AI API sandbox](API-sandbox)** 
+  - [Deployments](Deployments-overview) (NEW 25.0324)
   - [Youtube (video overview)](https://www.youtube.com/watch?v=GA8k5JPQj0w) 25.0319
   - [AI concepts](AI-concepts) 
     - [AI concepts demo](AI-concepts-demo) 25.0312
@@ -12,8 +13,8 @@
 
 
 
-[Deployments](Deployments-overview) (NEW 25.0324)
-- [Deployments](Deployments) (old page)
+
+<!-- - [Deployments](Deployments) (old page) -->
 
 APIs (REST/GQL)
 
