@@ -52,7 +52,7 @@
 
 ------------
 
-**SANDBOX LAB NOTES**
+**SANDBOX NOTES**
 
 
 **AI APIs**
