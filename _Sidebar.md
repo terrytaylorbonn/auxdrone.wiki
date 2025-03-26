@@ -5,16 +5,18 @@
 **[AI API sandbox](API-sandbox)** 
   - [Deployments](Deployments-overview) (NEW 25.0324)
   - [Youtube (video overview)](https://www.youtube.com/watch?v=GA8k5JPQj0w) 25.0319
-  - [AI concepts](AI-concepts) 
-    - [AI concepts demo](AI-concepts-demo) 25.0312
-  - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
+  - [Concepts](AI-concepts) 
   - [About the author](About-the-author) 
     - [AI drones](AI-drones)
 
 
 
 
-<!-- - [Deployments](Deployments) (old page) -->
+<!-- - [Deployments](Deployments) (old page) 
+    - [AI concepts demo](AI-concepts-demo) 25.0312
+  - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
+
+-->
 
 APIs (REST/GQL)
 
