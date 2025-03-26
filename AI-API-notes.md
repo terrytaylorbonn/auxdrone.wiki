@@ -83,6 +83,12 @@ OpenAI’s BRAND NEW Agents SDK (Crash Course) [Cole Medin](https://www.youtube.
 
 ### OTHER
 
+- what is this ? Responses API https://colab.research.google.com/drive/1L8ncls4VyFZDEJgxjln9voEoQ6r2m2dN?usp=sharing
+
+
+- 24.08 LangGraph Deep Dive: Build Better Agents [James Briggs](https://www.youtube.com/@jamesbriggs) https://www.youtube.com/watch?v=usOmwLZNVuM&t=2224s <br> ![image](https://github.com/user-attachments/assets/cb487e3d-ca32-4215-a54f-0ac79aacd6fc)
+ 
+
 
 - OpenAI Agents SDK - Getting Started [Stream Developers](https://www.youtube.com/@streamdevelopers) https://www.youtube.com/watch?v=riq_QeYngsM <br> ![image](https://github.com/user-attachments/assets/7adb0e82-0b6a-47cb-aebc-ca48849620ab)
  
