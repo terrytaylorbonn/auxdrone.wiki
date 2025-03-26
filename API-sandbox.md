@@ -1,6 +1,13 @@
-25.0319 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0326 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
+
+OVERVIEW
+- [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments-overview) (NEW 25.0324)
+- [Youtube (video overview)](https://www.youtube.com/watch?v=GA8k5JPQj0w) 25.0319
+- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
+- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+
 
 ### The main goals of the AI API sandbox are
 
