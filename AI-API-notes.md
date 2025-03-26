@@ -15,6 +15,10 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 - 25.03 Die 10 besten AI Agenten Tools... Welches ist die #1? [AI mit Arnie](https://www.youtube.com/@Arnold-Oberleiter)
 
 
+### 01Coder https://www.youtube.com/@01coder30
+- 实战体验OpenAI全新AI应用开发套件 - Responses API与Agents SDK [01Coder](https://www.youtube.com/@01coder30) https://www.youtube.com/watch?v=YA2fwTZz0tU <br> ![image](https://github.com/user-attachments/assets/2472390d-0dbe-4aec-86bf-0fa51b5d8bcd)
+
+
 
 ### (CRAP??) Twarog
 - (23.06!, 19mins) OpenAI Embeddings and Vector Databases Crash Course [Adrian Twarog](https://www.youtube.com/@AdrianTwarog) https://www.youtube.com/watch?v=ySus5ZS0b94 <br> ![image](https://github.com/user-attachments/assets/882323cb-5956-4303-a93b-01717afb790e)
@@ -67,18 +71,30 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 
 - RAG vs. CAG: Solving Knowledge Gaps in AI Models https://www.youtube.com/watch?v=HdafI0t3sEY
 
+### COLE MEDIN
+
+OpenAI’s BRAND NEW Agents SDK (Crash Course) [Cole Medin](https://www.youtube.com/@ColeMedin) https://www.youtube.com/watch?v=e7qvd2bOITc <br>  
+![image](https://github.com/user-attachments/assets/97535864-a14b-4c3e-8238-e3e851a4ee07)
+
+
 ------------
 
 ### OTHER
 
 
+- OpenAI Agents SDK - Getting Started [Stream Developers](https://www.youtube.com/@streamdevelopers) https://www.youtube.com/watch?v=riq_QeYngsM <br> ![image](https://github.com/user-attachments/assets/7adb0e82-0b6a-47cb-aebc-ca48849620ab)
+ 
+
 - (25.03,39mins) Learn MCP Servers with Python (EASY) [Alejandro AO - Software & Ai](https://www.youtube.com/@alejandro_ao) https://www.youtube.com/watch?v=Ek8JHgZtmcI  <br> ![image](https://github.com/user-attachments/assets/3741bb7f-36a4-48a9-bae7-df8f5fb5ddca)
+- Is MCP Becoming The Next BIG Thing in AI [Rob Shocks](https://www.youtube.com/@RobShocks) https://www.youtube.com/watch?v=japoGcdbZGw <br> ![image](https://github.com/user-attachments/assets/1aea2300-fee2-4eff-b010-7e9421e35cd0)
 - (colab/github) build an Agent https://python.langchain.com/docs/tutorials/agents/ <br> ![image](https://github.com/user-attachments/assets/c7c083e5-b729-410c-9366-b3e1f0d20bc5)
    - https://python.langchain.com/api_reference/
    - By themselves, language models can't take actions - they just output text. A big use case for LangChain is creating agents. [Agents](https://python.langchain.com/docs/concepts/agents/) are systems that use [LLMs](https://python.langchain.com/docs/concepts/chat_models/) as reasoning engines to determine which actions to take and the inputs necessary to perform the action. After executing actions, the results can be fed back into the LLM to determine whether more actions are needed, or whether it is okay to finish. This is often achieved via [tool-calling](https://python.langchain.com/docs/concepts/tool_calling/).
   - In this tutorial we will build an agent that can interact with a search engine. You will be able to ask this agent questions, watch it call the search tool, and have conversations with it.
   - Build an Agent https://colab.research.google.com/github/langchain-ai/langchain/blob/master/docs/docs/tutorials/agents.ipynb#scrollTo=1df78a71
 - #328_langchain_academy_LANGCHAIN_v03_25.0326 DIR: LANGCHAIN-ACADEMY (NEED TO FINISH MODULES 2-6) https://academy.langchain.com/courses/take/intro-to-langgraph/lessons/58239232-lesson-6-agent
+
+
 
 
 
