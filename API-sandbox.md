@@ -28,7 +28,7 @@
 - [4 Non-stack SITES/DOCS/AI](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Doc-sites)
 - [5 API management](https://github.com/terrytaylorbonn/auxdrone/wiki/5-API-management)
 
-<br><br><br>
+<br><br>
 
 ![image](https://github.com/user-attachments/assets/187576ca-6ca9-41cc-9629-39a0db97581c)
 
