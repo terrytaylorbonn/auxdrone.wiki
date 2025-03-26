@@ -4,6 +4,12 @@ Created this page 25.0326 to start to record the endless number of great videos 
 
 AI APIs are new to me, and even some experienced bloggers talk about how they struggle with the concepts. Need to collect url's and start to sort this out as i did with stacks/rest-apis. Long process.
 
+### A16Z
+- A16Z https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/?fbclid=IwY2xjawJMIklleHRuA2FlbQIxMQABHa5kpdhf8m6pr2uIKMxnd65c5JCGxSv_s2s59WzP8AC3OJHjErV-ViOIKg_aem_Pnc1FW9v7seSzsv5QJwpnw
+![image](https://github.com/user-attachments/assets/264ec984-e6a4-4c40-812f-a0edf205fedc)
+
+
+
 
 ### MANUS  https://manus.im/
 - https://manus.im/share/jr5CKBMJJZDxvU2S5VdZLw?replay=1
@@ -20,6 +26,7 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 
 
 ------------
+
 
 - (25.03,39mins) Learn MCP Servers with Python (EASY) [Alejandro AO - Software & Ai](https://www.youtube.com/@alejandro_ao) https://www.youtube.com/watch?v=Ek8JHgZtmcI  <br> ![image](https://github.com/user-attachments/assets/3741bb7f-36a4-48a9-bae7-df8f5fb5ddca)
 - (colab/github) build an Agent https://python.langchain.com/docs/tutorials/agents/ <br> ![image](https://github.com/user-attachments/assets/c7c083e5-b729-410c-9366-b3e1f0d20bc5)
