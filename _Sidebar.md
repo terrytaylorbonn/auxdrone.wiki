@@ -49,12 +49,14 @@ AI APIs
 [Other/notes/todo](Notes-250316)
   - D5 4.6 [AI test/maintain](AI-test-maintain)
   - 4.0 [Core intel (?)](Core-intel) (docx,wiki,postman)
+
 ------------
 
 **SANDBOX LAB NOTES**
 
 
 **AI APIs**
+- [AI API notes](AI-API-notes) 25.0326 (v01)
 
 **APIs**
 
