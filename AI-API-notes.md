@@ -5,8 +5,7 @@ Created this page 25.0326 to start to record the endless number of great videos 
 AI APIs are new to me, and even some experienced bloggers talk about how they struggle with the concepts. Need to collect url's and start to sort this out as i did with stacks/rest-apis. Long process.
 
 ### A16Z
-- A16Z https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/?fbclid=IwY2xjawJMIklleHRuA2FlbQIxMQABHa5kpdhf8m6pr2uIKMxnd65c5JCGxSv_s2s59WzP8AC3OJHjErV-ViOIKg_aem_Pnc1FW9v7seSzsv5QJwpnw
-![image](https://github.com/user-attachments/assets/264ec984-e6a4-4c40-812f-a0edf205fedc)
+- A16Z https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/?fbclid=IwY2xjawJMIklleHRuA2FlbQIxMQABHa5kpdhf8m6pr2uIKMxnd65c5JCGxSv_s2s59WzP8AC3OJHjErV-ViOIKg_aem_Pnc1FW9v7seSzsv5QJwpnw <br> ![image](https://github.com/user-attachments/assets/264ec984-e6a4-4c40-812f-a0edf205fedc)
 
 
 
