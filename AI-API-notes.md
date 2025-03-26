@@ -23,6 +23,11 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
      - Integrated [observability tools⁠(opens in a new window)](https://platform.openai.com/docs/guides/agents#orchestration) to trace and inspect agent workflow execution
 
 
+### ZYL
+
+- 25.03 Step-by-Step MCP Server Tutorial: Build Your Own! [Leon van Zyl](https://www.youtube.com/@leonvanzyl) https://www.youtube.com/watch?v=kGoJnWU6sYY
+
+
 
 ------------
 
