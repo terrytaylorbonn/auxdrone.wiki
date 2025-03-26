@@ -8,8 +8,8 @@ This wiki focuses on 2 topics.
 
 
 - **[AI API sandbox](API-sandbox)**. I started the sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) in Sep 2024 focusing on tech demos for 
-  - APIs (Stacks with REST/GQL APIs and docs)
-  - AI APIs (AI chat, AI APIs, AI API docs)
+  - APIs (Stacks, APIs, docs)
+  - AI APIs (chat, APIs, docs)
 
 <!-- Main sections:
   - APIs
