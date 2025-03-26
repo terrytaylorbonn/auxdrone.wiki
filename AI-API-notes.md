@@ -7,7 +7,7 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 
 - (25.03,39mins) Learn MCP Servers with Python (EASY) [Alejandro AO - Software & Ai](https://www.youtube.com/@alejandro_ao) https://www.youtube.com/watch?v=Ek8JHgZtmcI  <br> ![image](https://github.com/user-attachments/assets/3741bb7f-36a4-48a9-bae7-df8f5fb5ddca)
 
-- (colab/github) build an Agent https://python.langchain.com/docs/tutorials/agents/ <br> ![image](https://github.com/user-attachments/assets/4d0ae0fd-64ff-431f-9f89-4932eb917efa)
+- (colab/github) build an Agent https://python.langchain.com/docs/tutorials/agents/ <br> ![image](https://github.com/user-attachments/assets/c7c083e5-b729-410c-9366-b3e1f0d20bc5)
    - By themselves, language models can't take actions - they just output text. A big use case for LangChain is creating agents. [Agents](https://python.langchain.com/docs/concepts/agents/) are systems that use [LLMs](https://python.langchain.com/docs/concepts/chat_models/) as reasoning engines to determine which actions to take and the inputs necessary to perform the action. After executing actions, the results can be fed back into the LLM to determine whether more actions are needed, or whether it is okay to finish. This is often achieved via [tool-calling](https://python.langchain.com/docs/concepts/tool_calling/).
 
 In this tutorial we will build an agent that can interact with a search engine. You will be able to ask this agent questions, watch it call the search tool, and have conversations with it.
