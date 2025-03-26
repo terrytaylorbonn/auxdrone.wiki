@@ -35,7 +35,7 @@
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-**AI APIs**
+**[AI APIs](AI-API-deployments)**
 
 - D3 4.4 [AI CHAT](AI-docs) 
   - [BE #311 RAG](RAG-311) 25.0316
