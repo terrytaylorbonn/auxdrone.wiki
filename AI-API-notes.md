@@ -15,6 +15,7 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
    - https://python.langchain.com/api_reference/
    - By themselves, language models can't take actions - they just output text. A big use case for LangChain is creating agents. [Agents](https://python.langchain.com/docs/concepts/agents/) are systems that use [LLMs](https://python.langchain.com/docs/concepts/chat_models/) as reasoning engines to determine which actions to take and the inputs necessary to perform the action. After executing actions, the results can be fed back into the LLM to determine whether more actions are needed, or whether it is okay to finish. This is often achieved via [tool-calling](https://python.langchain.com/docs/concepts/tool_calling/).
   - In this tutorial we will build an agent that can interact with a search engine. You will be able to ask this agent questions, watch it call the search tool, and have conversations with it.
+  - Build an Agent https://colab.research.google.com/github/langchain-ai/langchain/blob/master/docs/docs/tutorials/agents.ipynb#scrollTo=1df78a71
 - #328_langchain_academy_LANGCHAIN_v03_25.0326 DIR: LANGCHAIN-ACADEMY (NEED TO FINISH MODULES 2-6) https://academy.langchain.com/courses/take/intro-to-langgraph/lessons/58239232-lesson-6-agent
 
 
