@@ -3,7 +3,7 @@
 ------------
 
 **[AI API sandbox](API-sandbox)** 
-  - [Deployments](Deployments-overview) (NEW 25.0324)
+  - [Deployments](Deployments-overview) (25.0324)
   - [Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w) (OLD 25.0319)
   - [Concepts](AI-concepts) 
   - [About the author](About-the-author) 
