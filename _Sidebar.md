@@ -57,6 +57,7 @@
 
 **AI APIs**
 - [AI API notes](AI-API-notes) 25.0326 (v01)
+  - [Langchain](Langchain) 
 
 **APIs**
 
