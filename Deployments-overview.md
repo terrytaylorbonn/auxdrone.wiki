@@ -4,14 +4,6 @@
 
 <br>
 
-THe main goal of this site are primarily API and website docs hosted on  
-- [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (1-3)
-- [Doc deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) (4.1-4.5)
-
-<br>
-
-![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
-
 
 
 Main Wiki sections:
