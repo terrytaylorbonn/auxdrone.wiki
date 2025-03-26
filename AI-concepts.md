@@ -2,6 +2,14 @@
 
 <br>
 
+For a conceptual overview, see 
+- Substack post https://substack.com/home/post/p-159905032 <br> ![image](https://github.com/user-attachments/assets/7d2d2e2f-9629-4ba1-8e34-ad0887a69ecd)
+- doc #333_ai_api_concepts_ZAI_v03_25.0324 (in [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) <br> ![image](https://github.com/user-attachments/assets/d76e5731-00b7-43cb-9cf5-9454f9ee6c3c)
+
+
+
+<br>
+
 See also (these pages were deleted from the right panel 25.0326)
  - Substack post https://substack.com/home/post/p-159905032
  - [AI concepts demo](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts-demo) 25.0312
