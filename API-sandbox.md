@@ -8,11 +8,11 @@
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 
-#### APIs (REST/GQL)
+#### API deployments (REST/GQL)
 - D1 ["Stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
 - D2 Static [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
 
-#### AI APIs
+#### AI API deployments
 - D3 4.4 [AI CHAT](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
 - D4 AI APIs
 - D5 AI API docs
