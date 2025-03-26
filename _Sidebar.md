@@ -53,7 +53,12 @@ AI APIs
 
 **SANDBOX LAB NOTES**
 
-**[#2 Stacks/frameworks](2-Stacks-and-frameworks)**
+
+**AI APIs**
+
+**APIs**
+
+- **[#2 Stacks/frameworks](2-Stacks-and-frameworks)**
   - [2.0 Concepts](2.0-Stacks-and-frameworks-concepts)
   - [2.3 Stack](2.3-Stack) (MERN) 
   - [2.2 Frontend](2.2-Frontend) (React, Vue, Angular)
@@ -62,22 +67,19 @@ AI APIs
   - [2.5 Auth/security](2.5-Auth-security)
   - [2.1 Base](2.1-Base) (HTML,JS,CSS)
   - [*(2.6 Notes)*](2.5-Notes)
-
-**[#1 Stack APIs/API-docs](1-APIs-and-API-docs)**  
+- **[#1 Stack APIs/API-docs](1-APIs-and-API-docs)**  
   - [1.0 Concepts](1.0-API-and-API-doc-concepts)
   - [1.1 APIs](1.1-APIs) 
   - [1.2 API-docs](1.2-API-docs)
   - [*(1.4 Notes)*](1.4-Notes)
-
-**[#3 Stack (API) deployment](3-Deployment)**
+- **[#3 Stack (API) deployment](3-Deployment)**
   - [3.1 Free (not AWS/GCP)](3.1-Free-deployment-(not-AWS-GCP)) 
   - [3.2 AWS](3.2-AWS-deployment)
   - [3.3 GCP (/Azure)](3.3-GCP-deployment)
   - [3.4 Terraform](3.4-Terraform)
   - [3.5 CI/CD](3.5-CICD)
   - [*(3.6 Notes)*](3.6-Notes)
-
-**[#4 Non-stack SITES/DOCS/AI](4-Doc-sites)**
+- **[#4 Non-stack SITES/DOCS/AI](4-Doc-sites)**
   - [4.1a Sites](1-Sites-and-docs)
   - [4.1b Docs](1b-Docs)
   - [4.2 Postman / API docs](2-Postman-docs)
@@ -87,9 +89,7 @@ AI APIs
     - [4.5b RAG notes/diagrams](4.5b-RAG-notes-diagrams) 
   - [4.6 Etc (routers, vectorDB)](0.4-Vector-DB)
   - [*(4.7 Notes)*](4.5-Notes-AI)
-
-
-**xx[5 API management](5-API-management)**
+- **xx[5 API management](5-API-management)**
 
 **[6 Other](6-Other)**
   - [6.1 Git](6.1-Git)
