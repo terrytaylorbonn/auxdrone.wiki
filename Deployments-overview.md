@@ -2,7 +2,7 @@
 
 <br>
 
-Deployments for
+This sandbox is all about hands-on demos and example deployments. Deployments are organized into 2 main groups:
 - [APIs (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/API-deployments)
 - [AI APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-deployments)
 
