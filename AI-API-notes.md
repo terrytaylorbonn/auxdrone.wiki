@@ -29,6 +29,7 @@ AI APIs are new to me, and even some experienced bloggers talk about how they st
 
 ### MCP
 
+- https://github.com/modelcontextprotocol/servers
 - Tutorials Building MCP with LLMs https://modelcontextprotocol.io/tutorials/building-mcp-with-llms
   - https://modelcontextprotocol.io/llms-full.txt
 - https://modelcontextprotocol.io/quickstart/server
