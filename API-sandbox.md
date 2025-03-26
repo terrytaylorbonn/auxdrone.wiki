@@ -2,11 +2,28 @@
 
 <br>
 
-OVERVIEW
+#### INTRO
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments-overview) (NEW 25.0324)
 - [Youtube (video overview)](https://www.youtube.com/watch?v=GA8k5JPQj0w) 25.0319
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+
+#### APIs (REST/GQL)
+- D1 ["Stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
+- D2 Static [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
+
+#### AI APIs
+- D3 4.4 [AI CHAT](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
+- D4 AI APIs
+- D5 AI API docs
+
+#### [Other/notes/todo](https://github.com/terrytaylorbonn/auxdrone/wiki/Notes-250316)
+
+
+
+
+
+
 
 
 ### The main goals of the AI API sandbox are
