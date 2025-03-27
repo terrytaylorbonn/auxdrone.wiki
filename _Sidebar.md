@@ -58,7 +58,7 @@
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
   - [AI API deployments devplan](AI-API-deployments-devplan)
   - [AI API concepts docs](AP-API-concepts-docs)
-  - AUTHORS
+<!--     - AUTHORS
     - [OpenAi](Open-AI)
     - [Langchain](Langchain) 
     - [Anthropic](Anthropic)
@@ -72,7 +72,7 @@
     - [01](01-coder)
     - [Продуктивный Совет](Продуктивный-Совет)
 
-<!--    - [A16Z](AI-API-A16Z)
+ - [A16Z](AI-API-A16Z)
   - [Demoed (DONE)](AI-API-demoed)
  - [Incoming (TODO)](AI-API-notes-incoming)
 -->
