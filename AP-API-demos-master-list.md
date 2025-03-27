@@ -5,5 +5,8 @@
 #399_AI_API_demos_master_list_v14_25.0327
 
 doc org
+- interesting links put into ch1 "incoming"
+- those demoed and copied to gdrive are listed in ch2 "gdrive list"
+- ch3 "final org" will organize final list of demoes to put into D3-D5 on wiki
 
 ![image](https://github.com/user-attachments/assets/9d8c58c7-665b-4045-9a5e-850a9977b03f)
