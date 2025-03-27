@@ -15,7 +15,7 @@
   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
 -->
 
-**[APIs (REST/GQL)](API-deployments)**
+**[API (REST/GQL) deployments](API-deployments)**
 
 - D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
@@ -35,7 +35,7 @@
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-**[AI APIs](AI-API-deployments)**
+**[AI API deployments](AI-API-deployments)**
 
 - D3 4.4 [AI CHAT](AI-docs) 
   - [BE #311 RAG](RAG-311) 25.0316
@@ -55,11 +55,11 @@
 **SANDBOX NOTES**
 
 
-**AI APIs**
+**AI API notes**
 - [AI API notes](AI-API-notes) 25.0326 (v01)
   - [Langchain](Langchain) 
 
-**APIs**
+**API notes**
 
 - **[#2 Stacks/frameworks](2-Stacks-and-frameworks)**
   - [2.0 Concepts](2.0-Stacks-and-frameworks-concepts)
