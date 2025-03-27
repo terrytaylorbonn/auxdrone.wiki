@@ -62,7 +62,8 @@
   - [Langchain](Langchain) 
   - [Anthropic](Anthropic)
   - [modelcontextprotocol.io](modelcontextprotocol.io)
-  - -------------------
+  - [Manus](Manus)
+  - ====================
   - [Ebbelaar](Ebbelaar) 
   - [ZYL](AI-API-Zyl) 
   - [Cole](Cole)
