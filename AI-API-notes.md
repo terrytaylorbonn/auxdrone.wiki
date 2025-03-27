@@ -1,5 +1,6 @@
 25.0326 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br>
 
 - [AI API deployments devplan](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-deployments-devplan)
 - [AI API concepts docs](https://github.com/terrytaylorbonn/auxdrone/wiki/AP-API-concepts-docs)
