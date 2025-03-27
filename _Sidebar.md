@@ -57,6 +57,7 @@
 
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
   - [Demoed](AI-API-demoed)
+  - [TODO](AI-API-demos-TODO)
   - [Incoming](AI-API-notes-incoming)
   - ====================
   - [OpenAi](Open-AI)
