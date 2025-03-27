@@ -43,7 +43,7 @@
 - D4 AI APIs
   - [Agents](AI-agents) 25.0320
   - [MCP](MCP) 25.0321
-- D5 AI API docs
+- D5 AI API docs (TODO)
 
 
 [Other/notes/todo](Notes-250316)
@@ -55,9 +55,11 @@
 **SANDBOX NOTES**
 
 
-**AI API notes**
-- [AI API notes](AI-API-notes) 25.0326 (v01)
+**[AI API notes](AI-API-notes)** 25.0326 (v01)
+  - [Incoming](AI-API-notes-incoming)
+  - [Demoed]
   - [Langchain](Langchain) 
+  - [ZYL](AI-API-Zyl) 
 
 **API notes**
 
