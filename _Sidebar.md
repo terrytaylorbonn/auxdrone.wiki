@@ -56,7 +56,8 @@
 
 
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
-  - [AP API concepts docs](AP-API-concepts-docs)
+  - [AI API deployments devplan](AI-API-deployments-devplan)
+  - [AI API concepts docs](AP-API-concepts-docs)
   - ====================
   - [OpenAi](Open-AI)
   - [Langchain](Langchain) 
