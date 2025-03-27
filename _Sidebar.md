@@ -56,7 +56,7 @@
 
 
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
-  - [AP API demos master list](AP-API-demos-master-list)
+  - [AP API concepts docs](AP-API-concepts-docs)
   - ====================
   - [OpenAi](Open-AI)
   - [Langchain](Langchain) 
