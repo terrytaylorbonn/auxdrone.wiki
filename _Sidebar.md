@@ -60,6 +60,7 @@
   - [Demoed]
   - [OpenAi](Open-AI)
   - [Langchain](Langchain) 
+  - [modelcontextprotocol.io](modelcontextprotocol.io)
   - [ZYL](AI-API-Zyl) 
   - [01](01-coder)
   - [Продуктивный Совет](Продуктивный-Совет)
