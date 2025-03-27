@@ -1,5 +1,7 @@
 25.0327 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br>
+
 Experimented with demos a lot. Now need to try to organize the chaos.  
 Have never seen a good way to do this.
 
@@ -16,5 +18,7 @@ doc org
 - interesting links put into ch1 "incoming"
 - those demoed and copied to gdrive are listed in ch2 "gdrive list"
 - ch3 "final org" will organize final list of demoes to put into D3-D5 on wiki
+
+<br>
 
 ![image](https://github.com/user-attachments/assets/9d8c58c7-665b-4045-9a5e-850a9977b03f)
