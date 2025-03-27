@@ -52,10 +52,10 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**SANDBOX NOTES**
+**SANDBOX DEMOS (NOTES)**
 
 
-**[AI API notes](AI-API-notes)** 25.0326 (v01)
+**[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
   - [Demoed](AI-API-demoed)
   - [Incoming](AI-API-notes-incoming)
   - ====================
@@ -72,7 +72,7 @@
   - [Продуктивный Совет](Продуктивный-Совет)
 
 
-**API notes**
+**API demos (notes)**
 
 - **[#2 Stacks/frameworks](2-Stacks-and-frameworks)**
   - [2.0 Concepts](2.0-Stacks-and-frameworks-concepts)
