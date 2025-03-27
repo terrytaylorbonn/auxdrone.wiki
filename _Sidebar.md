@@ -69,6 +69,7 @@
   - [Ebbelaar](Ebbelaar) 
   - [ZYL](AI-API-Zyl) 
   - [Cole](Cole)
+  - [Coding Crash Courses](Coding-Crash-Courses)
   - [01](01-coder)
   - [Продуктивный Совет](Продуктивный-Совет)
 
