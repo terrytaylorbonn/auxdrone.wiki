@@ -58,19 +58,19 @@
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
   - [AI API deployments devplan](AI-API-deployments-devplan)
   - [AI API concepts docs](AP-API-concepts-docs)
-  - ====================
-  - [OpenAi](Open-AI)
-  - [Langchain](Langchain) 
-  - [Anthropic](Anthropic)
-  - [modelcontextprotocol.io](modelcontextprotocol.io)
-  - [Manus](Manus)
-  - ====================
-  - [Ebbelaar](Ebbelaar) 
-  - [ZYL](AI-API-Zyl) 
-  - [Cole](Cole)
-  - [Coding Crash Courses](Coding-Crash-Courses)
-  - [01](01-coder)
-  - [Продуктивный Совет](Продуктивный-Совет)
+  - AUTHORS
+    - [OpenAi](Open-AI)
+    - [Langchain](Langchain) 
+    - [Anthropic](Anthropic)
+    - [modelcontextprotocol.io](modelcontextprotocol.io)
+    - [Manus](Manus)
+    - ====================
+    - [Ebbelaar](Ebbelaar) 
+    - [ZYL](AI-API-Zyl) 
+    - [Cole](Cole)
+    - [Coding Crash Courses](Coding-Crash-Courses)
+    - [01](01-coder)
+   - [Продуктивный Совет](Продуктивный-Совет)
 
 <!--    - [A16Z](AI-API-A16Z)
   - [Demoed (DONE)](AI-API-demoed)
