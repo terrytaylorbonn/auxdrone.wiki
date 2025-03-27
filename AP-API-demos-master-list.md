@@ -2,9 +2,9 @@
 
 Experimented with demos a lot. Now need to try to organize the chaos.  
 Have never seen a good way to do this.
-Closest is doc from A16Z 
 
-•	A16Z https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/?fbclid=IwY2xjawJMIklleHRuA2FlbQIxMQABHa5kpdhf8m6pr2uIKMxnd65c5JCGxSv_s2s59WzP8AC3OJHjErV-ViOIKg_aem_Pnc1FW9v7seSzsv5QJwpnw
+Closest is doc from [A16Z](https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/?fbclid=IwY2xjawJMIklleHRuA2FlbQIxMQABHa5kpdhf8m6pr2uIKMxnd65c5JCGxSv_s2s59WzP8AC3OJHjErV-ViOIKg_aem_Pnc1FW9v7seSzsv5QJwpnw) 
+
  
 
 
