@@ -2,3 +2,10 @@
 
 See on Gdrive 
 AI_mini_sandbox_demo_list_v13_25.0327
+
+
+### MCP clients
+
+### Vector databases
+
+-#302 OK pinecone_PINECONE (PCONE DOCS) (DO RETRIEVAL DEMOS) (HOSTED MODELS)
