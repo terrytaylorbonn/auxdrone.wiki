@@ -7,7 +7,7 @@ Workflow
 - 4 (few) create DEPLOYMENTS with urls.
 
 for all of the above see on Gdrive 
-- #399_AI_API_deployments_planning_v14_25.0327
+- #399_AI_API_deployments_devplan_v14_25.0327
 
 
 <!-- The subpages of this page are scratchpads for noting down 
