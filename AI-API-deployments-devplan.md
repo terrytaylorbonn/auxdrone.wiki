@@ -3,8 +3,8 @@ Workflow
 - 4 (few) create DEPLOYMENTS with urls.
 - 3 create DEPLOYMENT ORG (D3-D5) (based on EXTRACTED CORE CONCEPTS).
   - from knowledge gained in #2, create org for the TODO DEPLOYMENTS 
-- 2 (not so many) create ATTEMPTED DEMOS (list in GDRIVE) (local host usually). Hopefully most are (OK).
-  - organize by tech (i want to explore the tech landscape)
+- 2b create DEMOS BY TECH list (or by AUTHOR). just try to org them all somehow (just a #xxx list, no details).
+- 2 (not so many) create ATTEMPTED (usually just on local host) DEMOS (list seq'ly by #xxx in GDRIVE). Hopefully most are (OK).
 - 1 (many) list INCOMING (CANDIDATE) DEMO LIST. interesting stuff found in internet.
 
 for all of the above see on Gdrive 
