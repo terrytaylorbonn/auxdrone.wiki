@@ -8,7 +8,7 @@ Have never seen a good way to do this.
 Closest is doc from [A16Z](https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/?fbclid=IwY2xjawJMIklleHRuA2FlbQIxMQABHa5kpdhf8m6pr2uIKMxnd65c5JCGxSv_s2s59WzP8AC3OJHjErV-ViOIKg_aem_Pnc1FW9v7seSzsv5QJwpnw) 
 
  
-<br><br>
+<br>
 
 My working doc for this is #399_AI_API_demos_master_list_v14_25.0327 on gdrive.
 
