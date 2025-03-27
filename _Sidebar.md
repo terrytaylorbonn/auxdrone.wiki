@@ -56,8 +56,7 @@
 
 
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
-  - [A16Z](AI-API-A16Z)
-  - [Demoed (DONE)](AI-API-demoed)
+  - [AP API demos master list](AP-API-demos-master-list)
   - ====================
   - [OpenAi](Open-AI)
   - [Langchain](Langchain) 
@@ -72,7 +71,9 @@
   - [01](01-coder)
   - [Продуктивный Совет](Продуктивный-Совет)
 
-<!--   - [Incoming (TODO)](AI-API-notes-incoming)
+<!--    - [A16Z](AI-API-A16Z)
+  - [Demoed (DONE)](AI-API-demoed)
+ - [Incoming (TODO)](AI-API-notes-incoming)
 -->
 
 
