@@ -56,8 +56,9 @@
 
 
 **[AI API notes](AI-API-notes)** 25.0326 (v01)
+  - [Demoed](AI-API-demoed)
   - [Incoming](AI-API-notes-incoming)
-  - [Demoed]
+  - ====================
   - [OpenAi](Open-AI)
   - [Langchain](Langchain) 
   - [Anthropic](Anthropic)
