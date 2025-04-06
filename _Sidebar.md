@@ -8,12 +8,7 @@
   - [Concepts](AI-concepts) (25.0324) 
   - [About the author](About-the-author) 
 
-<!-- 
-    - [AI drones](AI-drones)
-- [Deployments](Deployments) (old page) 
-    - [AI concepts demo](AI-concepts-demo) 25.0312
-  - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) 
--->
+<!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) -->
 
 **[API (REST/GQL) deployments](API-deployments)**
 
@@ -40,10 +35,9 @@
 - D3 4.4 [AI CHAT](AI-docs) 
   - [BE #311 RAG](RAG-311) 25.0316
   - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
-- D4 AI APIs
-  - [Agents](AI-agents) 25.0320
-  - [MCP](MCP) 25.0321
-- D5 AI API docs (TODO)
+- D4 [AI FWs (SDKs)](AI-agents) (LC,Anthro,OpenAI)
+- D5 [AI APIs (MCP)](MCP)
+- D6 (D5) AI API docs (TODO)
 
 
 [Other/notes/todo](Notes-250316)
