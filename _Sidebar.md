@@ -36,7 +36,7 @@
   - [BE #311 RAG](RAG-311) 25.0316
   - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
 - D4 [AI FWs (SDKs)](AI-agents) (LC,Anthro,OpenAI)
-- D5 [AI APIs (MCP)](MCP)
+- D5 [AI APIs](MCP) (MCP)
 - D6 AI API docs (TODO)
 
 
