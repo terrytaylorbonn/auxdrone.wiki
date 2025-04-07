@@ -30,7 +30,7 @@
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-**[AI API deployments v2](AI-API-deployments-v2)**
+**AI API deployments v2 (??)**
 
 - D3 Models, hosts
 - D4 Chat, agentic workflows
