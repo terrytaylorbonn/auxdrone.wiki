@@ -24,7 +24,7 @@
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
 - (routing)
-- (REST)
+- (api)
 - D2 Static [Docs](Main-doc-deployments)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
@@ -35,11 +35,13 @@
 **AI API deployments v2 (??)**
 
 - D3 Models, hosts
-- D4.1 chat
-- D4.2 agentic workflows
-- D5.1 RAG
-- D5.2 tools
-- D5.3 MCP
+- D4 (routing)
+  - 1 chat
+  - 2 agentic workflows
+- D5 (api)
+  - 1 RAG
+  - 2 tools
+  - 3 MCP
 - D6 docs
 
 
