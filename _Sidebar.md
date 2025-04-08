@@ -23,8 +23,8 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- (S2 routing/state)
-- (S3 api/transfer)
+- (S2 routing/state (done in S1))
+- (S3 api/transfer (done in S1))
 - D2 (S4) Static [Docs](Main-doc-deployments)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
