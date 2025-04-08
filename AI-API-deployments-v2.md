@@ -19,4 +19,10 @@ Note
   - A2 chat/workflows are done separately
   - A3 as are RAG/tools/MCP (getting outside data)
 
+NOTE FOR S1 below:
+- i see the model as just a DB with some added AI functionality (like mongo).
+- The AI agent manages the workflows (as does React). 
+
+
+
 ![image](https://github.com/user-attachments/assets/b3576dca-1abc-452e-99f3-596472a82c63)
