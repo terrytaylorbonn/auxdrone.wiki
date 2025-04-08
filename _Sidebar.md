@@ -34,7 +34,7 @@
 
 **AI API deployments v2 (??)**
 
-- A1 Models, hosts
+- A1 Models/hosts
 - A2 (routing/state)
   - 1 chat
   - 2 agentic workflows
