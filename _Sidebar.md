@@ -12,7 +12,7 @@
 
 **[API (REST/GQL) deployments](API-deployments)**
 
-- D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
+- D1 (S1) ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
@@ -23,9 +23,9 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- (routing/state)
-- (api/transfer)
-- D2 Static [Docs](Main-doc-deployments)
+- (S2 routing/state)
+- (S3 api/transfer)
+- D2 (S4) Static [Docs](Main-doc-deployments)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
   - 4.2 [API docs](API-doc-deployments) 25.0312
