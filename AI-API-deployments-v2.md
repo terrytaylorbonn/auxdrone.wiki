@@ -1,9 +1,22 @@
 25.0408
 
-I am trying to make the AI section a conceptual mirror of the stack section.
+I am trying to make the AI sections (A1-4) a conceptual mirror of the stack (S1-4) sections.
 
+commments
+- Maybe I am making this too complex, and i am an beginner with the AI stuff, but I instinctively try to find the parallels between MERN and AI.
+- Seems to me that this concept is totally missing from the AI world.
+- In general what makes the AI so confusing for me is this top level missing concepts.
 
+Then again maybe i am running around in circles.. if so, this will become apparent.
 
+Note
+- For stacks, 
+  - S1 the biggest part of the demos was building the stack. 
+  - S2 the routing/state was setup while building stack.
+  - S3 REST APIs were also built in demos while building stack
+- but For AI, 
+  - A1 you dont build the model (too complex).
+  - A2 chat/workflows are done separately
+  - A3 as are RAG/tools/MCP (getting outside data)
 
-
-![image](https://github.com/user-attachments/assets/7c03d139-bbdb-486e-8c02-e6c1e3260eca)
+![image](https://github.com/user-attachments/assets/b3576dca-1abc-452e-99f3-596472a82c63)
