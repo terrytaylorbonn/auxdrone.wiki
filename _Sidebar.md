@@ -23,8 +23,8 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- (routing)
-- (api)
+- (routing/state)
+- (api/transfer)
 - D2 Static [Docs](Main-doc-deployments)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
@@ -35,10 +35,10 @@
 **AI API deployments v2 (??)**
 
 - A1 Models, hosts
-- A2 (routing)
+- A2 (routing/state)
   - 1 chat
   - 2 agentic workflows
-- A3 (api)
+- A3 (api/transfer)
   - 1 RAG
   - 2 tools
   - 3 MCP
