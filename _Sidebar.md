@@ -34,15 +34,15 @@
 
 **AI API deployments v2 (??)**
 
-- D3 Models, hosts
-- D4 (routing)
+- A1 Models, hosts
+- A2 (routing)
   - 1 chat
   - 2 agentic workflows
-- D5 (api)
+- A3 (api)
   - 1 RAG
   - 2 tools
   - 3 MCP
-- D6 docs
+- A4 docs
 
 
 
