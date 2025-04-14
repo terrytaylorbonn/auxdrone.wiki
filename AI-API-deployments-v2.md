@@ -1,58 +1,14 @@
 ## 25.0414
 
-#### Core concepts
-- Table below shows core AI stack concepts.
-- my goal is to mirror corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere).
-- MERN demos were complete; AI "stacks" demos are not. piecemeal. 
-- AI stack Demos not include deployment. need to figure this out.
+# AI API (MCP/tools) deployments
 
-<br>
+MERN demos were complete; AI "stacks" demos are not. piecemeal.
+So start out piecemeal A0 demos.
+For details about all these demos, see 
+- #499_AI_API_deployments_devplan_v25_25.0409.docx
+- https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO
 
-![image](https://github.com/user-attachments/assets/fdd26b04-4a9d-4421-9408-687fe8a607a2)
-
-<br>
-
-#### doc #499 will have a table that shows all the demo docx's and what parts they include 
-
-<br>
-
-![image](https://github.com/user-attachments/assets/1415f7a2-5d6d-4e4b-b61c-0d150cbe817b)
-
-
-
-
-<br><br><br><br><br><br><br><br><br><br><br><br>
-
-
-------------------
-
-<br>
-
-## 25.0408 OLD
-
-I am trying to make the AI sections (A1-4) a conceptual mirror of the stack (S1-4) sections.
-
-commments
-- Maybe I am making this too complex, and i am an beginner with the AI stuff, but I instinctively try to find the parallels between MERN and AI.
-- Seems to me that this concept is totally missing from the AI world.
-- In general what makes the AI so confusing for me is this top level missing concepts.
-
-Then again maybe i am running around in circles.. if so, this will become apparent.
-
-Note
-- For stacks, 
-  - S1 the biggest part of the demos was building the stack. 
-  - S2 the routing/state was setup while building stack.
-  - S3 REST APIs were also built in demos while building stack
-- but For AI, 
-  - A1 you dont build the model (too complex).
-  - A2 chat/workflows are done separately
-  - A3 as are RAG/tools/MCP (getting outside data)
-
-NOTE FOR S1 below:
-- i see the model as just a DB with some added AI functionality (like mongo).
-- The AI agent manages the workflows (as does React). 
-
-
-
-![image](https://github.com/user-attachments/assets/b3576dca-1abc-452e-99f3-596472a82c63)
+Subsections:
+- A0 [Localhost partial "stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) (WIP)
+- A1 "Stack" deployments (FUTURE)
+- A2 Docs (FUTURE)
