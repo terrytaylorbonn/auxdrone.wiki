@@ -12,9 +12,11 @@
 
 <br>
 
-doc #499 will have a table that shows all the demo docx's and what parts they include 
+#### doc #499 will have a table that shows all the demo docx's and what parts they include 
 
-![image](https://github.com/user-attachments/assets/5e6c1e47-f25b-499a-b749-8b51ae8ccf7e)
+<br>
+
+![image](https://github.com/user-attachments/assets/1f4e81ce-305a-459c-8982-d7ef5a1a876a)
 
 
 
