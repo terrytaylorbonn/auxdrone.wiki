@@ -31,7 +31,7 @@
 
 **[AI "stacks"](AI-API-deployments-v2) 25.0414**
 - A0 [Localhost partial "stacks"](AI-localhost-tests) (WIP)
-- A1 Deployments (TODO)
+- A1 "Stack" deployments (FUTURE)
 - A2 Docs (FUTURE)
 
 ----
