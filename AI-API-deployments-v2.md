@@ -1,7 +1,8 @@
 ## 25.0414
 
 #### Core concepts
-- Table below show corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere).
+- Table below shows core AI stack concepts.
+- my goal is to mirror corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere).
 - MERN demos were complete; AI "stacks" demos are not. piecemeal. 
 - AI stack Demos not include deployment. need to figure this out.
 
