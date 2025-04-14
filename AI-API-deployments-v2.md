@@ -9,14 +9,14 @@
 
 ![image](https://github.com/user-attachments/assets/39ea135c-c447-4c76-8fc9-90d33e572817)
 
-<br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
 
 
 ------------------
 
 <br>
 
-## 25.0408
+## 25.0408 OLD
 
 I am trying to make the AI sections (A1-4) a conceptual mirror of the stack (S1-4) sections.
 
