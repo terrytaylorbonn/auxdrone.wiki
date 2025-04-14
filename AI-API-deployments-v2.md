@@ -1,7 +1,6 @@
 ## 25.0414
 
-![image](https://github.com/user-attachments/assets/8a6a4395-bf8c-47f4-8aaa-314d047513ed)
-
+![image](https://github.com/user-attachments/assets/1cc3c41b-2160-4c26-abff-779ae999f564)
 
 <br>
 
