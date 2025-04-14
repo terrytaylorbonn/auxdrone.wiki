@@ -30,7 +30,7 @@
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
 **[AI API (MCP/tools) deployments](AI-API-deployments-v2) 25.0414**
-- A0 Localhost partial "stacks" (WIP)
+- A0 [Localhost partial "stacks"](A0-localhost-partial-stacks) (WIP)
 - A1 "Stack" deployments (FUTURE)
 - A2 Docs (FUTURE)
 
