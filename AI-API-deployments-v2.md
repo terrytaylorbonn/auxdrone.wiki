@@ -10,6 +10,15 @@
 
 ![image](https://github.com/user-attachments/assets/39ea135c-c447-4c76-8fc9-90d33e572817)
 
+<br>
+
+doc #499 will have a table that shows all the demo docx's and what parts they include 
+
+![image](https://github.com/user-attachments/assets/5e6c1e47-f25b-499a-b749-8b51ae8ccf7e)
+
+
+
+
 <br><br><br><br><br><br><br><br><br><br><br><br>
 
 
