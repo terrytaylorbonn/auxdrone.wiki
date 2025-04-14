@@ -5,6 +5,8 @@
 - MERN demos were complete; AI "stacks" demos are not. piecemeal. 
 - AI stack Demos not include deployment. need to figure this out.
 
+<br>
+
 ![image](https://github.com/user-attachments/assets/39ea135c-c447-4c76-8fc9-90d33e572817)
 
 <br>
