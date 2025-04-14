@@ -4,10 +4,9 @@
 
 
 General plan: 
-1. Start out with A0 partial localhost demos <br> (MERN API demos were complete; AI API demos are all partial stack). <br> For details about these demos, see [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-1. Deploy.
-1. Build up expertise. 
-1. Eventually create A1 full stacks. 
+1. Start out with A0 partial localhost demos (current focus) <br> (MERN API demos were complete; AI API demos are all partial stack). <br> For details about these demos, see [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+1. Deploy (start doing this in May 2025). 
+1. Eventually create A1 full stacks (after gaining enough expertise to figure out myself how to). 
 1. Deploy.
 1. Finally create docs (need to determine what kind of docs to write for AI APIs).
 
