@@ -14,12 +14,9 @@
 - D2 Static [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
 
 #### [AI API (MCP/tools) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-deployments-v2) 25.0414
-- A0 [Localhost partial "stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-localhost-tests) (WIP)
-- A1 "Stack" deployments (FUTURE)
-- A2 Docs (FUTURE)
-
-
-
+A0 [Partial "stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) (WIP)
+A1 "Stack" deployments (FUTURE)
+A2 Docs (FUTURE)
 
 
 
