@@ -1,4 +1,16 @@
-25.0408
+## 25.0414
+
+![image](https://github.com/user-attachments/assets/8a6a4395-bf8c-47f4-8aaa-314d047513ed)
+
+
+<br>
+
+
+------------------
+
+<br>
+
+## 25.0408
 
 I am trying to make the AI sections (A1-4) a conceptual mirror of the stack (S1-4) sections.
 
