@@ -1,4 +1,4 @@
-25.0326 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0414 (0326) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -8,9 +8,21 @@
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 
-#### API deployments (REST/GQL)
+
+#### [API (REST/GQL) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/API-deployments)
 - D1 ["Stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
 - D2 Static [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
+
+#### [AI API (MCP/tools) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-deployments-v2) 25.0414
+- A0 [Localhost partial "stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-localhost-tests) (WIP)
+- A1 "Stack" deployments (FUTURE)
+- A2 Docs (FUTURE)
+
+
+
+
+
+
 
 #### AI API deployments
 - D3 4.4 [AI CHAT](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
