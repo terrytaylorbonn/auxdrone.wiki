@@ -8,7 +8,7 @@ General plan:
 1. Deploy (start doing this in May 2025). 
 1. Eventually create A1 full stacks (after gaining enough expertise to figure out myself how to). 
 1. Deploy.
-1. Finally create docs (need to determine what kind of docs to write for AI APIs).
+1. Finally create A2 docs (need to determine what kind of docs to write for AI APIs).
 
 
 Subsections:
