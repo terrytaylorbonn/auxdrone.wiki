@@ -23,13 +23,15 @@
 
 
 
-
+<!-- 
 #### AI API deployments
 - D3 4.4 [AI CHAT](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs)
 - D4 AI APIs
 - D5 AI API docs
 
 #### [Other/notes/todo](https://github.com/terrytaylorbonn/auxdrone/wiki/Notes-250316)
+-->
+
 
 ---------
 
