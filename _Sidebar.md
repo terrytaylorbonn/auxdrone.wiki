@@ -11,8 +11,7 @@
 <!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) -->
 
 **[API (REST/GQL) deployments](API-deployments)**
-
-- D1 (S1) ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
+- D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
@@ -23,37 +22,26 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- (S2 routing/state (done in S1))
-- (S3 api/transfer (done in S1))
-- D2 (S4) Static [Docs](Main-doc-deployments)
+- D2 Static [Docs](Main-doc-deployments)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
   - 4.2 [API docs](API-doc-deployments) 25.0312
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-**[AI API deployments v2](AI-API-deployments-v2) ?? 25.0408**
-
-- A1 Models/hosts
-- A2 (routing/state/memory)
-  - 1 chat
-  - 2 agentic workflows
-- A3 (api/transfer)
-  - 1 RAG
-  - 2 tools
-  - 3 MCP
-- A4 docs
+**[AI "stacks"](AI-API-deployments-v2) ?? 25.0408**
+- A0 Localhost tests (WIP)
+- A1 Deployments (TODO)
+- A2 Docs (FUTURE)
 
 
 
-**[AI API deployments](AI-API-deployments)**
-
+[AI API deployments (OLD)](AI-API-deployments)
 - D3 4.4 [AI CHAT](AI-docs) (host,agent,model)
   - [BE #311 RAG](RAG-311) 25.0316
   - [BE #322 LH Uvicorn/Mistral](BE-322-Uvicorn-AI%E2%80%90chat%E2%80%90Mistral-LHost) 25.0317
 - D4 [AI FWs (SDKs)](AI-agents) (LC,Anthro,OpenAI)
 - D5 [AI APIs](MCP) (MCP)
-- D6 AI API docs (TODO)
 
 
 [Other/notes/todo](Notes-250316)
