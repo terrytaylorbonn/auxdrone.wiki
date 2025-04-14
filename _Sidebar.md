@@ -29,12 +29,12 @@
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-**[AI "stacks"](AI-API-deployments-v2) ?? 25.0408**
+**[AI "stacks"](AI-API-deployments-v2) 25.0414**
 - A0 Localhost tests (WIP)
 - A1 Deployments (TODO)
 - A2 Docs (FUTURE)
 
-
+----
 
 [AI API deployments (OLD)](AI-API-deployments)
 - D3 4.4 [AI CHAT](AI-docs) (host,agent,model)
