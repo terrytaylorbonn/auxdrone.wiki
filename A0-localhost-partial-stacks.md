@@ -14,7 +14,7 @@
 
 <br>
 
-#### doc #499 will have a table that shows all the demo docx's and what parts they include 
+#### doc [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) has a table that shows all the demo docx's and what parts they include.
 
 <br>
 
