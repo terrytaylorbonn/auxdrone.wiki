@@ -8,7 +8,7 @@
 
 <br>
 
-![image](https://github.com/user-attachments/assets/39ea135c-c447-4c76-8fc9-90d33e572817)
+![image](https://github.com/user-attachments/assets/fdd26b04-4a9d-4421-9408-687fe8a607a2)
 
 <br>
 
