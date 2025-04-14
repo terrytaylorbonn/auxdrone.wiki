@@ -3,7 +3,7 @@
 #### Core concepts
 - Table below show corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere).
 - MERN demos were complete; AI "stacks" demos are not. piecemeal. 
-- Demos not include deployment. need to figure this out.
+- AI stack Demos not include deployment. need to figure this out.
 
 ![image](https://github.com/user-attachments/assets/39ea135c-c447-4c76-8fc9-90d33e572817)
 
