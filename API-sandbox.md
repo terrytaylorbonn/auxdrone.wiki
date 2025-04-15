@@ -5,7 +5,7 @@
 The API sandbox (originally focusing only on APIs) is about showing how to use AI to get things running. A sandbox. 
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
 
-AI means binary machines doing incredible things (just like they could in the 1970's, when my classmates and I marvelled at how a [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator could do math so quickly), making real (human) intelligence more important than ever (no more [slide rules](https://en.wikipedia.org/wiki/Slide_rule)). 
+AI means binary machines doing incredible things (just like they could in the 1970's, when my classmates and I marvelled at how a [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator could do math so quickly), freeing real (human) intelligence to do far more interesting and important things (no more [slide rules](https://en.wikipedia.org/wiki/Slide_rule)). 
 - [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". 
 
 @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
