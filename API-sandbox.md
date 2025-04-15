@@ -2,7 +2,7 @@
 
 <br>
 
-#### What is the AI API sandbox?
+### What is the AI API sandbox?
 
 The AI API sandbox is all about showing how to use basic AI tools. Its not about visionary concepts. 
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
@@ -14,7 +14,7 @@ AI means binary machines doing incredible things (just like they could in the 19
 
 <br>
 
-#### Content overview (right panel)
+### Content overview (right panel)
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments-overview) (NEW 25.0324)
 - [Youtube (video overview)](https://www.youtube.com/watch?v=GA8k5JPQj0w) 25.0319
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
