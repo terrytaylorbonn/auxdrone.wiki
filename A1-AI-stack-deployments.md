@@ -14,6 +14,6 @@ The idea for this section is to gradually
 
 2. And this table of all the demos I got working. Need to take the parts listed in this table and combine into complete stacks. This will take a while to figure out...
 - the devil is in the details
-- deploy the model? I would prefer to do this, will smaller models.
+- deploy the model? I would prefer to do this, with smaller models.
 
 ![image](https://github.com/user-attachments/assets/57f5e4f0-34bf-49b0-92f0-61009f821ee0)
