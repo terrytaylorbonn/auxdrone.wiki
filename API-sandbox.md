@@ -2,10 +2,10 @@
 
 <br>
 
-The API sandbox (originally focusing only on APIs) is about showing how to use things, to get things running. Down to earth. 
+The API sandbox (originally focusing only on APIs) is about showing how to use things, to get things running. A sandbox. 
 - [Linus Torvaldis claims not to be a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
 
-Especially with AI, which is binary machines doing incredible things (just like they could in the 1970's, when my classmates and I marvelled at how TI calculators could do math so quickly), making real (human) intelligence more important than ever. 
+Especially for AI. AI means binary machines doing incredible things (just like they could in the 1970's, when my classmates and I marvelled at how TI calculators could do math so quickly), making real (human) intelligence more important than ever. 
 - [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658)
 
 <br>
