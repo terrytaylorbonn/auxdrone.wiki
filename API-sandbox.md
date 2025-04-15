@@ -2,9 +2,11 @@
 
 <br>
 
-The API sandbox (originally focusing only on APIs) is about showing how to use things, to get things running. Down to earth. Especially with AI, which is nothing but binary machines doing binary things, with the visionaries trying to sell them as a replacement for humanity (reminds me of me and my classmates in the mid-1970s marveling at how TI calculators could do math so quickly). See 
-- [Linus Torvaldis](https://www.youtube.com/shorts/I-YL0BeWZyU)
-- [Strategies to Thrive as AIs get Better - Especially for programmers](https://www.youtube.com/watch?v=A_fOHpBqj50)
+The API sandbox (originally focusing only on APIs) is about showing how to use things, to get things running. Down to earth. 
+- [Linus Torvaldis claims not to be a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
+
+Especially with AI, which is binary machines doing incredible things (reminds me of me and my classmates in the mid-1970s marveling at how TI calculators could do math so quickly), making real intelligence (humanity) more important than ever. 
+- [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658)
 
 <br>
 
