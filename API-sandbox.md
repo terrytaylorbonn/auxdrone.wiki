@@ -2,9 +2,10 @@
 
 <br>
 
-THe API sandbox is about showing how to use things, to get things running. Down to earth.
+THe API sandbox is about showing how to use things, to get things running. Down to earth. Especially with AI, which is nothing but binary machines doing binary things, with the visionaries trying to sell them as a replacement for humanity. 
 https://www.youtube.com/shorts/I-YL0BeWZyU
 
+<br>
 
 #### OVERVIEW
 - [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Deployments-overview) (NEW 25.0324)
