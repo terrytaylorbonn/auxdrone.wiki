@@ -2,7 +2,7 @@
 
 <br>
 
-THe API sandbox is about showing how to use things, to get things running. Down to earth. Especially with AI, which is nothing but binary machines doing binary things, with the visionaries trying to sell them as a replacement for humanity. 
+THe API sandbox is about showing how to use things, to get things running. Down to earth. Especially with AI, which is nothing but binary machines doing binary things, with the visionaries trying to sell them as a replacement for humanity (reminds me of me and my classmates in the mid-1970s marvelling at how TI calculators could do math so quickly). 
 https://www.youtube.com/shorts/I-YL0BeWZyU
 
 <br>
