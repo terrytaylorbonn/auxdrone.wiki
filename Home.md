@@ -8,7 +8,7 @@ This wiki focuses on 2 topics.
 
 
 - **[AI API sandbox](API-sandbox)**. I started the sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) in Sep 2024 focusing on tech demos for 
-  - APIs (MERN stacks, APIs, docs)
+  - API (REST/GQL) deployments
   - AI APIs (AI "stacks", MCP/tools (AI APIs), docs)
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
