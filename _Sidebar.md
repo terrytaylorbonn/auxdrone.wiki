@@ -31,7 +31,7 @@
 
 **[AI API (MCP/tools) deployments](AI-API-deployments-v2) 25.0414**
 - A0 [Partial "stacks"](A0-localhost-partial-stacks) (WIP)
-- A1 ["Stack" deployments](A1-stack-deployments) (FUTURE)
+- A1 ["Stack" deployments](A1-AI-stack-deployments) (FUTURE)
 - A2 Docs (FUTURE)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
