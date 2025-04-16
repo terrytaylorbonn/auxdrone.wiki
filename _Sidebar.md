@@ -11,7 +11,7 @@
 <!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) -->
 
 **[API (REST/GQL) deployments](API-deployments)**
-- D1 ["Stacks"](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
+- D1 [Stack deployment](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
@@ -22,7 +22,7 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- D2 Static [Docs](Main-doc-deployments)
+- D2 [Stack docs](Main-doc-deployments)
   - 4.1 [Websites](Website-deployments)
     - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
   - 4.2 [API docs](API-doc-deployments) 25.0312
@@ -30,9 +30,9 @@
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
 **[AI API (MCP/tools) deployments](AI-API-deployments-v2) 25.0414**
-- A0 [Partial "AI stacks"](A0-localhost-partial-stacks) 25.0416
-- A1 ["AI stack" deployments](A1-AI-stack-deployments) (FUTURE)
-- A2 ["AI stack" docs](A2-AI-stack-docs) (FUTURE)
+- A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0416
+- A1 [AI stack deployments](A1-AI-stack-deployments) (FUTURE)
+- A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
