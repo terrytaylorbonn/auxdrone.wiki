@@ -2,27 +2,30 @@
 
 <br>
 
-### Core concepts
-- Table below shows core AI stack concepts.
-- my goal is to mirror corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere).
-- MERN demos were complete; AI "stacks" demos are not. piecemeal. 
-- AI stack Demos not include deployment. need to figure this out.
+## Core concepts
+- "1 AI stack diagram" below show core AI stack concepts.
+- "2 MERN stack diagram" shows corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere; not sure it makes sense).
+- "3 docx #499" shows the table of demo docx's in my #499 planning doc.
+
+Note:
+- MERN demos were complete; AI stack demos are not. all piecemeal. Take a while to create complete demo.
+- AI stack Demos do not include deployment. need to figure this out.
 
 <br>
 
-### AI stack
+## 1 AI stack diagram
 
 ![image](https://github.com/user-attachments/assets/45ae005a-b7cd-44a4-b8a8-8616c6d7aaa3)
 
 <br>
 
-### MERN stack
+### 2 MERN stack diagram
 
 ![image](https://github.com/user-attachments/assets/35dc8713-8920-45f3-aa3d-5b59d3ce72cd)
 
 <br>
 
-### docx #499 
+## 3 docx #499 
 
 [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) has a table that shows all the demo docx's and what parts they include.
 
