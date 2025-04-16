@@ -11,7 +11,7 @@
 <!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) -->
 
 **[API (REST/GQL) deployments](API-deployments)**
-- D1 [Stack deployment](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
+- D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - [Stack concepts](Stack-concepts)
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
