@@ -16,6 +16,10 @@ Subsections:
 - A1 ["AI stack" deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
 - A2 ["AI stack" docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
+![image](https://github.com/user-attachments/assets/e681c9a8-ef8a-4eb8-a274-726cff7fc5fe)
+
+
+
 <!-- 
 - A0 [Partial "stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) (WIP)
 - A1 "Stack" deployments (FUTURE)
