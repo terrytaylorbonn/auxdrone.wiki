@@ -11,3 +11,8 @@ So I've been wondering about AI stacks. Interoperability. Especially since many 
 - For example, I think that only Groq SDK (FE) can access the Groq model (BE). 
 
 ![image](https://github.com/user-attachments/assets/ca5c732f-dff3-409e-826a-a18833e79cc8)
+
+Maybe I am wrong, or they are adding combinations.... https://console.groq.com/home 
+
+![image](https://github.com/user-attachments/assets/e2bed25f-5b64-4544-89eb-7b8603a74ada)
+
