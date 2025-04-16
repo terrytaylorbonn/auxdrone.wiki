@@ -32,6 +32,7 @@
 
 **[AI stacks (AI APIs)](AI-API-deployments-v2) 25.0414**
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0416
+  - [AI stack FE/BE compatibility](AI-stack-FE/BE-compatibility) 25.0416
 - A1 [AI stack deployments](A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
