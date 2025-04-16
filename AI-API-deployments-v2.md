@@ -13,6 +13,7 @@
 
 ### Subsections
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 25.0416
+  - [AI stack FE/BE compatibility](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stack-FE-BE-compatibility) 25.0416
 - A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
