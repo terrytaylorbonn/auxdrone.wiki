@@ -25,7 +25,7 @@ Note:
 
 <br>
 
-## 3 docx #499 
+## 3 docx #499 (mostly Youtube) demo tables
 
 [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) has a table that shows all the demo docx's and what parts they include.
 
