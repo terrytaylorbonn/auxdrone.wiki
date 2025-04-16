@@ -8,9 +8,10 @@
   - [Concepts](AI-concepts) (25.0324) 
   - [About the author](About-the-author) 
 
-<!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) -->
+<!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
+ -->
 
-**[API (REST/GQL) deployments](API-deployments)**
+**[MERN stacks (REST/GQL APIs)](API-deployments)**
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - **[S1 #290 Express/Vite](Stack-1-290)**
@@ -29,7 +30,7 @@
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-**[AI API (MCP/tools) deployments](AI-API-deployments-v2) 25.0414**
+**[AI stacks (AI APIs)](AI-API-deployments-v2) 25.0414**
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0416
 - A1 [AI stack deployments](A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
