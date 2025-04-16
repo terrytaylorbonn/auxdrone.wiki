@@ -4,7 +4,7 @@
 
 ### What is the AI API sandbox?
 
-The AI API sandbox is all about showing how to use basic AI tools to solve problems. Its not about pie-in-the-sky visionary concepts (though it about understanding the main concepts). 
+The AI API sandbox is all about showing how to use basic AI tools to solve problems. Its not about pie-in-the-sky visionary concepts (though it is about understanding the main concepts). 
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
 
 AI means binary machines doing incredible things (just like they could in the 1970's, when my junior high classmates and I marvelled at how a [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator could do math so quickly), freeing real (human) intelligence to do far more interesting and important things (no more [slide rules](https://en.wikipedia.org/wiki/Slide_rule); imagine what SpaceX could accomplish with only slide rules). But it vastly changed engineering professions, which meant having to adapt. Same now:
