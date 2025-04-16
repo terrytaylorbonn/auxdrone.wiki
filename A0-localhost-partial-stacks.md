@@ -20,13 +20,15 @@
 
 ![image](https://github.com/user-attachments/assets/35dc8713-8920-45f3-aa3d-5b59d3ce72cd)
 
+<br>
 
+### docx #499 
 
-#### doc [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) has a table that shows all the demo docx's and what parts they include.
+[#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) has a table that shows all the demo docx's and what parts they include.
 
 <br>
 
-![image](https://github.com/user-attachments/assets/1415f7a2-5d6d-4e4b-b61c-0d150cbe817b)
+![image](https://github.com/user-attachments/assets/125d8513-59d6-43cc-8ed6-e3e74592aa90)
 
 
 
