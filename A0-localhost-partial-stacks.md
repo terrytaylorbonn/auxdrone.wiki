@@ -1,8 +1,8 @@
-25.0414 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0416 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 
-#### Core concepts
+### Core concepts
 - Table below shows core AI stack concepts.
 - my goal is to mirror corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere).
 - MERN demos were complete; AI "stacks" demos are not. piecemeal. 
@@ -10,9 +10,17 @@
 
 <br>
 
-![image](https://github.com/user-attachments/assets/fdd26b04-4a9d-4421-9408-687fe8a607a2)
+#### AI stack
+
+![image](https://github.com/user-attachments/assets/45ae005a-b7cd-44a4-b8a8-8616c6d7aaa3)
 
 <br>
+
+#### MERN stack
+
+![image](https://github.com/user-attachments/assets/35dc8713-8920-45f3-aa3d-5b59d3ce72cd)
+
+
 
 #### doc [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) has a table that shows all the demo docx's and what parts they include.
 
