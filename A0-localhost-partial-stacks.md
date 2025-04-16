@@ -10,13 +10,13 @@
 
 <br>
 
-#### AI stack
+### AI stack
 
 ![image](https://github.com/user-attachments/assets/45ae005a-b7cd-44a4-b8a8-8616c6d7aaa3)
 
 <br>
 
-#### MERN stack
+### MERN stack
 
 ![image](https://github.com/user-attachments/assets/35dc8713-8920-45f3-aa3d-5b59d3ce72cd)
 
