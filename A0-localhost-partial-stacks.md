@@ -13,7 +13,7 @@ Note:
 
 <br>
 
-## 1 AI stack diagram
+## 1 AI stack diagram (add LangSmith, LangFuse)
 
 ![image](https://github.com/user-attachments/assets/45ae005a-b7cd-44a4-b8a8-8616c6d7aaa3)
 
