@@ -19,7 +19,7 @@ Note:
 
 <br>
 
-### 2 MERN stack diagram
+### 2 MERN stack diagram (for comparison)
 
 ![image](https://github.com/user-attachments/assets/35dc8713-8920-45f3-aa3d-5b59d3ce72cd)
 
