@@ -14,7 +14,7 @@
 
  -->
 
-**[Tech stacks (+ RAG/Tools/MCP)](API-deployments)**
+**[Tech stacks (REST/GQL)](API-deployments)**
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - **[S1 #290 Express/Vite](Stack-1-290)**
@@ -33,7 +33,7 @@
   - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
      - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
 
-**[Tech stack (REST/GQL)](AI-API-deployments-v2) 25.0414**
+**[AI stacks (+RAG/Tools/MCP)](AI-API-deployments-v2) 25.0414**
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0416
   - [AI stack FE/BE compatibility](AI-stack-FE-BE-compatibility) 25.0416
 - A1 [AI stack deployments](A1-AI-stack-deployments) (FUTURE)
