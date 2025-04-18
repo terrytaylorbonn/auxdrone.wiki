@@ -17,13 +17,13 @@ Note:
 
 ## 1 AI stack diagram (add LangSmith, LangFuse)
 
-![image](https://github.com/user-attachments/assets/45ae005a-b7cd-44a4-b8a8-8616c6d7aaa3)
+![image](https://github.com/user-attachments/assets/55bd0807-c960-4280-a527-2e36e76beb98)
 
 <br>
 
 ### 2 MERN stack diagram (for comparison)
 
-![image](https://github.com/user-attachments/assets/56622152-e02a-4a3e-80c2-e3f384225eb3)
+![image](https://github.com/user-attachments/assets/489ca27f-8fe8-44f0-8dd8-1e8266c8c90b)
 
 <br>
 
