@@ -29,3 +29,12 @@
 - A2 Docs (FUTURE)
 
 -->
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+------
+
+
+[AI stack FE/BE compatibility](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stack-FE-BE-compatibility) 25.0416
+
