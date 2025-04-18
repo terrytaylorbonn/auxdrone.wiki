@@ -7,9 +7,9 @@ This wiki focuses on 2 topics.
 <br>
 
 
-- **[AI API sandbox](API-sandbox)**. I started the sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) in Sep 2024 focusing on tech demos for 
+- **[AI API sandbox](API-sandbox)**. I started the sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) in Sep 2024. THe current focus is on tech demos for 
   - MERN stacks (APIs)
-  - AI API (MCP/tools) deployments
+  - AI stacks (MCP/tools, APIs)
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
