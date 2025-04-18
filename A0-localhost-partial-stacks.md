@@ -23,7 +23,7 @@ Note:
 
 ### 2 MERN stack diagram (for comparison)
 
-![image](https://github.com/user-attachments/assets/489ca27f-8fe8-44f0-8dd8-1e8266c8c90b)
+![image](https://github.com/user-attachments/assets/fb1a43e1-5316-49f0-8aaa-752904d512f6)
 
 <br>
 
