@@ -15,7 +15,7 @@
 
  -->
 
-**[Tech stacks (REST/GQL)](API-deployments)**
+**[Tech stacks (REST/GQL)](API-deployments) (MERN)**
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - **[S1 #290 Express/Vite](Stack-1-290)**
