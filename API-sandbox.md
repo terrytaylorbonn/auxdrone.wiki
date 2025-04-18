@@ -21,6 +21,28 @@ AI means binary machines doing incredible things (just like they could in the 19
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 
 
+
+#### [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/API-deployments)
+- D0 [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
+- D1 [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
+- D2 [Stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
+
+#### [AI stacks (+RAG/Tools/MCP)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-deployments-v2) 25.0414
+- A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 25.0416
+- A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
+- A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
+
+
+
+
+
+
+
+
+
+
+<!-- 
+
 #### [API (REST/GQL) deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/API-deployments)
 - D1 ["Stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
 - D2 Static [Docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
@@ -30,7 +52,8 @@ AI means binary machines doing incredible things (just like they could in the 19
 - A1 ["AI stack" deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
 - A2 ["AI stack" docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
-<!-- 
+
+
 - A0 [Partial "stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) (WIP)
 - A1 "Stack" deployments (FUTURE)
 - A2 Docs (FUTURE)
