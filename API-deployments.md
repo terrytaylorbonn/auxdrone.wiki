@@ -15,4 +15,6 @@ The main goal of this site are primarily API and website docs hosted on
 
 ![image](https://github.com/user-attachments/assets/5b753fe8-7aa0-4817-9c0e-cb200ea86385)
 
-![image](https://github.com/user-attachments/assets/c81ffd6a-41b7-4c4c-bd38-e622b68c3889)
+25.0418
+
+![image](https://github.com/user-attachments/assets/b61ae78c-a758-4b49-a86f-5fdd3072bf6e)
