@@ -10,8 +10,8 @@
 - "3 docx #499" shows the table of demo docx's in my #499 planning doc.
 
 Note:
-- MERN demos were complete; AI stack demos are not. all piecemeal. Take a while to create complete demo.
-- AI stack Demos do not include deployment. need to figure this out.
+- MERN demos were complete; AI stack demos are not. all piecemeal. It will take a while to create a complete demo.
+- AI stack demos do not include deployment. I need to figure this out.
 
 <br>
 
