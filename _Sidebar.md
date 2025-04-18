@@ -11,6 +11,7 @@
 <!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
 **[MERN stacks (REST/GQL APIs)](API-deployments)**
 **[AI stacks (AI APIs)](AI-API-deployments-v2) 25.0414**
+  - [AI stack FE/BE compatibility](AI-stack-FE-BE-compatibility) 25.0416
 
  -->
 
@@ -35,7 +36,6 @@
 
 **[AI stacks (+RAG/Tools/MCP)](AI-API-deployments-v2) 25.0414**
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0416
-  - [AI stack FE/BE compatibility](AI-stack-FE-BE-compatibility) 25.0416
 - A1 [AI stack deployments](A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
