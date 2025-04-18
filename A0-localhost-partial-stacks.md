@@ -6,7 +6,7 @@
 
 ## Core concepts
 - "1 AI stack diagram" below show core AI stack concepts.
-- "2 MERN stack diagram" shows corresponding MERN stack concepts (comparing with MERN is my original idea, not seen it anywhere; not sure it makes sense).
+- "2 MERN stack diagram" shows corresponding MERN stack concepts (comparing with MERN is my original idea, not sure it makes sense).
 - "3 docx #499" shows the table of demo docx's in my #499 planning doc.
 
 Note:
