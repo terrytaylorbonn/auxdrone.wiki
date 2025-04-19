@@ -7,9 +7,9 @@ This wiki focuses on 2 topics.
 <br>
 
 
-- **[Tech/AI sandbox](API-sandbox)** (renamed from "AI API sandbox 25.0419). I started the sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) in Sep 2024. THe current focus is on tech demos for 
-  - Tech stacks (REST/GQL) (MERN)
+- **[AI/tech stack sandbox](API-sandbox)** (renamed from "AI API sandbox 25.0419). I started the sandbox ([video overview](https://www.youtube.com/watch?v=E9C912Omm7U)) in Sep 2024. The current focus is on tech demos for 
   - AI stacks (+RAG/Tools/MCP)
+  - Tech stacks (REST/GQL) (MERN)
 
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
