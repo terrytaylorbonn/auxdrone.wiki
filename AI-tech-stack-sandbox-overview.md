@@ -2,6 +2,11 @@
 
 <br>
 
+### Latest test demos
+- [#368_()_groq_cookbook_GROQ_v03_25.0418 (1).docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Going through the Groq cookbook.
+
+<br>
+
 ### What is the AI/tech stack sandbox?
 
 This sandbox is all about showing how to use basic AI tools to solve problems.  
