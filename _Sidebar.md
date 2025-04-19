@@ -24,6 +24,7 @@
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 **[Tech stacks (REST/GQL)](Tech-stacks) (MERN)**
+- [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - **[S1 #290 Express/Vite](Stack-1-290)**
