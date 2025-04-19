@@ -17,12 +17,12 @@
 
  -->
 
-**[AI stacks (+RAG/Tools/MCP)](AI-API-deployments-v2) 25.0414**
+**[AI stacks (+RAG/Tools/MCP)](AI-stacks)**
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0416
 - A1 [AI stack deployments](A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
-**[Tech stacks (REST/GQL)](API-deployments) (MERN)**
+**[Tech stacks (REST/GQL)](Tech-stacks) (MERN)**
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
   - **[S1 #290 Express/Vite](Stack-1-290)**
