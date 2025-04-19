@@ -7,7 +7,7 @@
 
 <br>
 
-### What is the AI/tech stack sandbox?
+## What is the AI/tech stack sandbox?
 
 This sandbox is all about showing how to use basic AI tools to solve problems.  
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
@@ -23,18 +23,18 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 
 <br>
 
-### Content overview (right panel)
+## Content overview (right panel)
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
 
-#### [AI stacks (+RAG/Tools/MCP)](AI-stacks)
+### [AI stacks (+RAG/Tools/MCP)](AI-stacks)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 25.0416
 - A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
 
-#### [Tech stacks (REST/GQL)](Tech-stacks)
+### [Tech stacks (REST/GQL)](Tech-stacks)
 - D0 [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
 - D1 [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
 - D2 [Stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
