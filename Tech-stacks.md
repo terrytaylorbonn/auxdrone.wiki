@@ -7,8 +7,7 @@ Tech stacks (REST/GQL)
 <br>
 
 
-### Goals
-The main goal of this site are primarily API and website docs hosted on  
+### Main sections
 - D0 [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
 - D1 [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
 - D2 [Stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
