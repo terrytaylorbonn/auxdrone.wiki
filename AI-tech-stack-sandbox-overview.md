@@ -13,7 +13,7 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
 - Going wide as a 
   - (technical, engineering) tech writer (hands-on experience with target products) and
-  - Product dev/design/owner.
+  - product dev/design/owner.
 - Delivering docs in AI formats (as chat bots, RAG, etc).
 
 <br>
