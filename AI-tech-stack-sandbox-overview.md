@@ -28,7 +28,7 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
 
-<br>
+
 
 ### [AI stacks (+RAG/Tools/MCP)](AI-stacks)
 This is the newer section, still in flux, changing.
@@ -36,7 +36,7 @@ This is the newer section, still in flux, changing.
 - A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
-<br>
+
 
 ### [Tech stacks (REST/GQL)](Tech-stacks)
 This section was the original focus (MERN).
