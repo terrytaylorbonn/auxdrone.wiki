@@ -2,9 +2,9 @@
 
 <br>
 
-### What is the AI API sandbox?
+### What is the AI/tech stack sandbox?
 
-The AI API sandbox is all about showing how to use basic AI tools to solve problems.  
+This sandbox is all about showing how to use basic AI tools to solve problems.  
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
 
 AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
