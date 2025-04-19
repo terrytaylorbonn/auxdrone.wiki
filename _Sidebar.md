@@ -3,12 +3,14 @@
 ------------
 
 **[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
-  - [Deployments](Deployments-overview) (25.0324)
-  - [Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w) (OLD 25.0319)
   - [Concepts](AI-concepts) (25.0324) 
   - [About the author](About-the-author) 
+  - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
 
-<!--     - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
+<!--     
+  - [Deployments](Deployments-overview) (25.0324)
+
+- [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
 **[MERN stacks (REST/GQL APIs)](API-deployments)**
 **[AI stacks (AI APIs)](AI-API-deployments-v2) 25.0414**
   - [AI stack FE/BE compatibility](AI-stack-FE-BE-compatibility) 25.0416
