@@ -2,6 +2,8 @@
 
 <br>
 
+(from [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author))
+
 I am self-studying Hebrew. 
 
 My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders/1ZfjHC_Mehl6sPrG893AEdDG3wpjyTkot).
