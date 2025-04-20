@@ -28,6 +28,8 @@ I usually get about 10 tabs of demo sentences. I then record an mp4 using freewa
 
 ![image](https://github.com/user-attachments/assets/05e58034-0909-4ba5-93a9-a76c58585d65)
 
+I do this daily (without exception). I then study at home, in my car, at the part, etc. A copy of the MP4 files are on my [Gdrive](https://drive.google.com/drive/folders/17Ps3cc9N3sYK-Ka-s4MnW3sCZv6UrmuS).
+
 ![image](https://github.com/user-attachments/assets/d6c3d515-abc4-4993-9479-f63145d31f95)
 
 ![image](https://github.com/user-attachments/assets/8f3993b7-9234-4f45-b6da-a63adf9dfecb)
