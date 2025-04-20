@@ -32,11 +32,18 @@ I do this daily (without exception). I then study at home, in my car, at the par
 
 ![image](https://github.com/user-attachments/assets/d6c3d515-abc4-4993-9479-f63145d31f95)
 
-I use 
+I use MPC player for playback.
+- The space key is pause/play. That makes it easy for me to pause so that my mind can catch up.
+- Auto-replay.
 
 ![image](https://github.com/user-attachments/assets/8f3993b7-9234-4f45-b6da-a63adf9dfecb)
 
 ![image](https://github.com/user-attachments/assets/91aa3aac-d259-41a7-98e2-056c04119d40)
+
+Its hard sometimes to focus, to not get distracted. Thats why I like studying the MP4s in the local park. At home I usually play a video of travelling by car in the Tibetan/China mountains (with no sound, no subtitles) while listening to my Hebrew MP4s. I can concentrate easily for an hour without getting tired or distracted. 
+
+![image](https://github.com/user-attachments/assets/6cc7b4e1-cd63-4898-9e88-59c12dba88c7)
+
 
 
 <!-- ![image](https://github.com/user-attachments/assets/11eed689-678a-47ac-ab3c-4365e3bf461a) -->
