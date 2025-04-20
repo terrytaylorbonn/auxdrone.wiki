@@ -2,7 +2,7 @@
 
 ------------
 
-**[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
+**[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** (25.0420)
   - [Concepts](AI-concepts) (25.0324) 
   - [About the author](About-the-author) 
   - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
