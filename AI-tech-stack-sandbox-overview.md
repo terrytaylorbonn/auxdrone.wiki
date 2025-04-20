@@ -21,6 +21,8 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
   - product dev/design/owner.
 - Delivering docs in AI formats (as chat bots, RAG, etc).
 
+PS: The above was about AI stacks... what about Tech stacks (MERN)? That was the original focus of the sandbox. That is shown below after the AI stacks part.
+
 <br>
 
 ## Content overview (right panel)
