@@ -47,7 +47,7 @@ I study MP4s at home, in my car, and in the park. I use MPC player for playback.
 
 ![image](https://github.com/user-attachments/assets/91aa3aac-d259-41a7-98e2-056c04119d40)
 
-At home I usually play a video of travelling by car in the Tibetan/China mountains (with no sound, no subtitles) in one brower window while watching/listening to my Hebrew MP4s in another. I can concentrate easily for an hour without getting tired or distracted. 
+At home I usually play a video of travelling by car in the Tibetan/China mountains (with no sound, no subtitles) in one brower window while watching/listening to my Hebrew MP4s in another. With this setup, I can concentrate easily for an hour without getting tired or distracted. 
 
 *Who needs Mars when you have landscapes like this on Earth.*
 
