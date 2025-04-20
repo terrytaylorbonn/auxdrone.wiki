@@ -26,7 +26,7 @@ Bing.com is my text-to-speech tool. I copy a demo sentence twice.
 
 ![image](https://github.com/user-attachments/assets/9ee52f57-9b6e-474a-96f5-20a90363b6bc)
 
-I usually get about 10 tabs of demo sentences. I then record an mp4 using freeware Active Presenter.
+I usually create about 10 Bing tabs of demo sentences. I then record them all to an mp4 using a freeware version of Active Presenter.
 
 ![image](https://github.com/user-attachments/assets/05e58034-0909-4ba5-93a9-a76c58585d65)
 
