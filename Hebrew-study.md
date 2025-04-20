@@ -30,7 +30,7 @@ I usually create about 10 Bing tabs of demo sentences. I then record them all to
 
 ![image](https://github.com/user-attachments/assets/05e58034-0909-4ba5-93a9-a76c58585d65)
 
-I do this once a daily. I study the daily MP4 at home, in my car, in the park, etc. A copy of the MP4 files are on my [Gdrive](https://drive.google.com/drive/folders/17Ps3cc9N3sYK-Ka-s4MnW3sCZv6UrmuS).
+I do this once a day. I study the day's MP4 at home, in my car, in the park, etc. A copy of the MP4 files are on my [Gdrive](https://drive.google.com/drive/folders/17Ps3cc9N3sYK-Ka-s4MnW3sCZv6UrmuS).
 
 ![image](https://github.com/user-attachments/assets/d6c3d515-abc4-4993-9479-f63145d31f95)
 
