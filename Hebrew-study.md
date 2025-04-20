@@ -1,5 +1,7 @@
 25.0420 (0225,0126) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br>
+
 I am self-studying Hebrew. 
 
 My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders/1ZfjHC_Mehl6sPrG893AEdDG3wpjyTkot).
