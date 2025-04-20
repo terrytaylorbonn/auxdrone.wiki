@@ -5,8 +5,8 @@
 ## Latest test demos
 
 - [#369_()_ai_cookbook_mcp_EBBELAAR_v01_25.0420.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Excellent demo of MCP. Contains the client side implementation that I having been wanting to implement, but this is the first demo I have found that has the detail I needed.
-- [#368_()_groq_cookbook_GROQ_v03_25.0418 (1).docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Going through the Groq cookbook.
-
+- [#368_()_groq_cookbook_GROQ_v03_25.0418 (1).docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Going through the Groq cookbook. My lab notes in this doc show that running AI without programming skills isn't going to happen anytime soon.
+ 
 <br>
 
 ## What is the AI/tech stack sandbox?
