@@ -4,8 +4,11 @@ I am self-studying Hebrew.
 
 My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders/17Ps3cc9N3sYK-Ka-s4MnW3sCZv6UrmuS).
 
+<br>
+
 ## My study method
 
+<br>
 
 
 ![image](https://github.com/user-attachments/assets/4c3107bd-857d-46b3-9749-16263adbef02)
