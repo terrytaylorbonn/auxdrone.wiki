@@ -6,4 +6,5 @@ My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders
 
 ### My study method
 
+![image](https://github.com/user-attachments/assets/11eed689-678a-47ac-ab3c-4365e3bf461a)
 
