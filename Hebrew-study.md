@@ -14,7 +14,11 @@ Until recently I'd look at the daily news on this site for inspiration, but then
 
 ![image](https://github.com/user-attachments/assets/4f023413-d1b9-44c1-b5f6-34b78f79ff9c)
 
+I use context.reverso.net as my online dictionary.
+
 ![image](https://github.com/user-attachments/assets/4c3107bd-857d-46b3-9749-16263adbef02)
+
+
 
 ![image](https://github.com/user-attachments/assets/9ee52f57-9b6e-474a-96f5-20a90363b6bc)
 
