@@ -28,9 +28,9 @@ PS: About tech stacks (MERN, etc): Tech stacks were the original focus of the sa
 <br>
 
 ## Content overview (right panel)
-- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
+- [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
 
 
 
