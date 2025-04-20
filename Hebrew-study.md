@@ -20,9 +20,9 @@ I use context.reverso.net as my online dictionary.
 
 ![image](https://github.com/user-attachments/assets/4c3107bd-857d-46b3-9749-16263adbef02)
 
-Bing.com is my translator. I copy a demo sentence twice. 
-- The first is separate words. The text-to-speech engine puts a pause between each word.
-- The second is a complete sentence that the text-to-speech engine speaks at full speed.
+Bing.com is my text-to-speech tool. I copy a demo sentence twice. 
+- The first is separate words. Bing puts a pause between each word.
+- The second is a complete sentence that Bing speaks at full speed.
 
 ![image](https://github.com/user-attachments/assets/9ee52f57-9b6e-474a-96f5-20a90363b6bc)
 
