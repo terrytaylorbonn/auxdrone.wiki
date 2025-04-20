@@ -6,6 +6,8 @@ Contact:
 
 Other recent projects:
 - [AI drones](AI-drones)
+
+Current hobby:
 - [Hebrew study](Hebrew-study)
 
 
