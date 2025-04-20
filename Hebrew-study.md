@@ -5,9 +5,11 @@
 <br>
 
 
-I am self-studying Hebrew. 
+I am currently self-studying Hebrew (I speak/read Chinese, Russian, Ukrainian, and German). Every language requires a unique approach depending on
+- whether or not you have contact with native speakers and
+- available technology (translation tools, text-to-speech, etc).
 
-My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders/1ZfjHC_Mehl6sPrG893AEdDG3wpjyTkot).
+This page describes how my method for studying Hebrew while living in the rural Midwest. My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders/1ZfjHC_Mehl6sPrG893AEdDG3wpjyTkot).
 
 <br>
 
