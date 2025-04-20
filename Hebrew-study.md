@@ -35,11 +35,11 @@ I usually create about 10 Bing tabs of demo sentences. I then record them all to
 
 ![image](https://github.com/user-attachments/assets/05e58034-0909-4ba5-93a9-a76c58585d65)
 
-I do this once a day. I study MP4s at home, in my car, and in the park. A copy of the MP4 files are on my [Gdrive](https://drive.google.com/drive/folders/1ZfjHC_Mehl6sPrG893AEdDG3wpjyTkot).
+I do this once a day. A copy of the MP4 files are on my [Gdrive](https://drive.google.com/drive/folders/1ZfjHC_Mehl6sPrG893AEdDG3wpjyTkot).
 
 ![image](https://github.com/user-attachments/assets/d6c3d515-abc4-4993-9479-f63145d31f95)
 
-I use MPC player for playback.
+I study MP4s at home, in my car, and in the park. I use MPC player for playback.
 - The space key is pause/play. That makes it easy to pause/play so that my mind can catch up.
 - Auto-replay.
 
