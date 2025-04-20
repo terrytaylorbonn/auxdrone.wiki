@@ -16,5 +16,9 @@ My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders
 
 ![image](https://github.com/user-attachments/assets/d6c3d515-abc4-4993-9479-f63145d31f95)
 
+![image](https://github.com/user-attachments/assets/8f3993b7-9234-4f45-b6da-a63adf9dfecb)
+
+![image](https://github.com/user-attachments/assets/91aa3aac-d259-41a7-98e2-056c04119d40)
+
 
 <!-- ![image](https://github.com/user-attachments/assets/11eed689-678a-47ac-ab3c-4365e3bf461a) -->
