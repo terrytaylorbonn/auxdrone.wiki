@@ -25,7 +25,7 @@ I use context.reverso.net as my online dictionary.
 
 ![image](https://github.com/user-attachments/assets/4c3107bd-857d-46b3-9749-16263adbef02)
 
-Bing.com is my text-to-speech tool. I copy a demo sentence twice. 
+Bing.com is my text-to-speech tool. I paste demo sentences twice to Bing. 
 - The first is separate words. Bing puts a pause between each word.
 - The second is a complete sentence that Bing speaks at full speed.
 
