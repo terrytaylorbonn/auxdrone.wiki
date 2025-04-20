@@ -24,6 +24,8 @@ Bing.com is my translator. I copy a demo sentence twice.
 
 ![image](https://github.com/user-attachments/assets/9ee52f57-9b6e-474a-96f5-20a90363b6bc)
 
+I usually get about 10 tabs of demo sentences. I then record an mp4 using freeware Active Presenter.
+
 ![image](https://github.com/user-attachments/assets/05e58034-0909-4ba5-93a9-a76c58585d65)
 
 ![image](https://github.com/user-attachments/assets/d6c3d515-abc4-4993-9479-f63145d31f95)
