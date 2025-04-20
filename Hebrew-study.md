@@ -42,7 +42,7 @@ I use MPC player for playback.
 
 ![image](https://github.com/user-attachments/assets/91aa3aac-d259-41a7-98e2-056c04119d40)
 
-At home I usually play a video of travelling by car in the Tibetan/China mountains (with no sound, no subtitles) while listening to my Hebrew MP4s. I can concentrate easily for an hour without getting tired or distracted. 
+At home I usually play a video of travelling by car in the Tibetan/China mountains (with no sound, no subtitles) in one brower window while watching/listening to my Hebrew MP4s in another. I can concentrate easily for an hour without getting tired or distracted. 
 
 ![image](https://github.com/user-attachments/assets/6cc7b4e1-cd63-4898-9e88-59c12dba88c7)
 
