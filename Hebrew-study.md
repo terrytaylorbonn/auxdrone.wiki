@@ -35,7 +35,7 @@ I do this once a day. I study the day's MP4 at home, in my car, in the park, etc
 ![image](https://github.com/user-attachments/assets/d6c3d515-abc4-4993-9479-f63145d31f95)
 
 I use MPC player for playback.
-- The space key is pause/play. That makes it easy for me to pause so that my mind can catch up.
+- The space key is pause/play. That makes it easy to pause/play so that my mind can catch up.
 - Auto-replay.
 
 ![image](https://github.com/user-attachments/assets/8f3993b7-9234-4f45-b6da-a63adf9dfecb)
