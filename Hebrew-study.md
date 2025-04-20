@@ -10,6 +10,8 @@ My MP4 files for study are on my [Gdrive](https://drive.google.com/drive/folders
 
 <br>
 
+Until recently I'd look at the daily news on this site for inspiration, but then it went dark.
+
 ![image](https://github.com/user-attachments/assets/4f023413-d1b9-44c1-b5f6-34b78f79ff9c)
 
 ![image](https://github.com/user-attachments/assets/4c3107bd-857d-46b3-9749-16263adbef02)
