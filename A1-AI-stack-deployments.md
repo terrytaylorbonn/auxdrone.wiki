@@ -1,12 +1,11 @@
 25.0508 (0415) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-## Latest (AI stack) deployments (RENDER)
-Note: These have been suspended (turned off).
+Latest (AI stack) deployments (on Render; these deployments have been suspended).
 
-[#382_(BINGO)_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-[#379_(OK)_mc(p)_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- [#379_(OK)_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-## There are lots of complete MERN stack deployment demos. But I have found not one for AI stack demos. The idea for this section is to gradually 
+There are lots of complete MERN stack deployment demos. But I have found not one for AI stack demos. The idea for this section is to gradually 
 1. Hack together (with GPT's help) some complete localhost demos.
 1. Deploy (on Render). 
 
