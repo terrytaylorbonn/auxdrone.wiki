@@ -6,6 +6,8 @@
 
 ### Deployments (RENDER)
 
+Note: These have been suspended (turned off).
+
 - #382_(BINGO)_examples_pydantic_render_GPT
 - #379_(OK)_mc(p)_render_GPT 
 
