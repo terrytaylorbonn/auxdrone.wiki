@@ -9,7 +9,7 @@ Latest (AI stack) deployments (on Render; these deployments have been suspended)
 
 <br>
 
-There are lots of complete MERN stack deployment demos. But I have found not one for AI stack demos. The idea for this section is to gradually 
+There are lots of complete MERN stack deployment demos. But I have found none for AI stack demos. The idea for this section is to gradually 
 1. Hack together (with GPT's help) some complete localhost demos.
 1. Deploy (on Render). 
 
