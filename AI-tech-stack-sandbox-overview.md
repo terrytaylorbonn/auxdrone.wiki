@@ -7,7 +7,7 @@
 Note: These have been suspended (turned off).
 
 ### [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-![image](https://github.com/user-attachments/assets/d6775504-20b8-4c88-b076-b3ee51918aa5) ![image](https://github.com/user-attachments/assets/f1a2013f-ca1a-481c-b74a-13a9182d69ad)
+![image](https://github.com/user-attachments/assets/0e47732d-94df-49ff-a14d-c02e975b9cfc) ![image](https://github.com/user-attachments/assets/f1a2013f-ca1a-481c-b74a-13a9182d69ad)
 
 
 
