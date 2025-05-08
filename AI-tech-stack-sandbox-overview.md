@@ -9,6 +9,8 @@ Note: These have been suspended (turned off).
 - [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - [#379_(OK)\_mc(p)_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
+<br>
+
 ## 2 Latest localhost test demos
 
 - [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
@@ -38,7 +40,7 @@ PS: About tech stacks (MERN, etc): Tech stacks were the original focus of the sa
 
 <br>
 
-## 5 Content overview (right panel)
+## 4 Content overview (right panel)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
