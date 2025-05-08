@@ -4,7 +4,7 @@
 
 ## 1 Latest (AI stack) deployments (RENDER)
 
-Note: These have been suspended (turned off).
+Both demos were created by following (roughly) GPT (ChatGPT) instructions. Note that these demos have been suspended (turned off).
 
 ### [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
    ![image](https://github.com/user-attachments/assets/0e47732d-94df-49ff-a14d-c02e975b9cfc) <br>
