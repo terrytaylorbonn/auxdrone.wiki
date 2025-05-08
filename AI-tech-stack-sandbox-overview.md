@@ -7,6 +7,8 @@
 Note: These have been suspended (turned off).
 
 - [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+   ![image](https://github.com/user-attachments/assets/94a55685-dcc7-4e48-a689-2589605f589f)
+ 
 - [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <br>
