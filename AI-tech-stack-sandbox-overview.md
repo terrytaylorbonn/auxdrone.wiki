@@ -2,7 +2,7 @@
 
 <br>
 
-## 1 Latest AI stack deployments (RENDER)
+## 1 Latest (AI stack) deployments (RENDER)
 
 Note: These have been suspended (turned off).
 
@@ -11,7 +11,7 @@ Note: These have been suspended (turned off).
 
 <br>
 
-## 2 Latest localhost test demos
+## 2 Latest (AI stack) localhost test demos
 
 - [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
 - [#377_()\_examples_PYDANTIC_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
