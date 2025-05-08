@@ -2,8 +2,19 @@
 
 <br>
 
-## Latest test demos
+## Latest 
 
+### Deployments (RENDER)
+
+- #382_(BINGO)_examples_pydantic_render_GPT
+- #379_(OK)_mc(p)_render_GPT 
+
+### Localhost test demos
+
+- #380_(OK)_research_agent_pydanticai_WITTEVEEN PydanticAI COLAB
+- #377_()_examples_PYDANTIC  
+- #373_(OK)_a2a+mcp_GERMAN  
+- #371_(OK)_agents_pydanticai_EBBELAAR  
 - [#369_()_ai_cookbook_mcp_EBBELAAR_v01_25.0420.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Excellent demo of MCP. Contains the client side implementation that I having been wanting to implement, but this is the first demo I have found that has the detail I needed.
 - [#368_()_groq_cookbook_GROQ_v03_25.0418 (1).docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Going through the Groq cookbook. My lab notes in this doc show that running AI without programming skills isn't going to happen anytime soon.
  
