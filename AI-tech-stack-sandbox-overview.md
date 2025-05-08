@@ -2,14 +2,14 @@
 
 <br>
 
-## Deployments (RENDER)
+## 1 Deployments (RENDER)
 
 Note: These have been suspended (turned off).
 
 - [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - [#379_(OK)\_mc(p)_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
-## Latest localhost test demos
+## 2 Latest localhost test demos
 
 - [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
 - [#377_()\_examples_PYDANTIC_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
@@ -20,7 +20,7 @@ Note: These have been suspended (turned off).
  
 <br>
 
-## What is the AI/tech stack sandbox?
+## 3 What is the AI/tech stack sandbox?
 
 This sandbox is all about showing how to use basic AI tools to solve problems.  
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
@@ -38,7 +38,7 @@ PS: About tech stacks (MERN, etc): Tech stacks were the original focus of the sa
 
 <br>
 
-## Content overview (right panel)
+## 5 Content overview (right panel)
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
 - [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
