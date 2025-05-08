@@ -4,7 +4,7 @@ There are lots of complete MERN stack deployment demos. But I have found not one
 1. Hack together (with GPT's help) some complete localhost demos.
 1. Deploy (on Render). 
 
-See [#499_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details like the following:
+See [#499_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details:
 
 1. This diagram that shows all the parts of a complete AI stack deployment (similar to MERN Stack).
 
