@@ -1,6 +1,7 @@
 25.0511 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-<br>>
+<br>
+
 - 1 Latest (AI stack) deployments (RENDER)
 - 2 Latest (AI stack) localhost test demos
 - 3 What is the AI/tech stack sandbox?
