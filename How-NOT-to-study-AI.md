@@ -18,3 +18,15 @@ A view had to add the outline. Outline is critical.
 My comment.
 
 ![image](https://github.com/user-attachments/assets/e2063ff7-7784-445c-9a32-2a4ba7cd6953)
+
+Its race like this guy says. Dont waste your time on low level stuff.
+
+![image](https://github.com/user-attachments/assets/81907ce0-5bd3-48bd-9731-311f24d4fca6)
+
+Focus on agentic workflows.
+
+![image](https://github.com/user-attachments/assets/f7058554-561e-4a13-a5a5-9a7136262d26)
+
+
+
+
