@@ -50,7 +50,7 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
  
 ![image](https://github.com/user-attachments/assets/d169ba25-ccce-4906-b20b-7b9b41ec63ac)
 
-3.4 The future? LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
+The future of AI? LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
 
 
 
