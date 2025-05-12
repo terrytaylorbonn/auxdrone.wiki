@@ -11,7 +11,7 @@ How I'd Learn ML/AI FAST If I Had to Start Over
 [Tech With Tim](https://www.youtube.com/@TechWithTim)
 https://www.youtube.com/watch?v=8xUher8-5_Q
 
-A view had to add the outline. Outline is critical. 
+A viewer added a comment with the outline. Outline is critical. 
 
 ![image](https://github.com/user-attachments/assets/2d8875b7-806c-42fe-99cb-875c74fdd2a8)
 
