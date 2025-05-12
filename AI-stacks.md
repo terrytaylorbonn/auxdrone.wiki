@@ -27,6 +27,11 @@
 <br><br><br><br><br>
 
 
+
+
+<!-- 
+
+
 ### [AI stacks (+RAG/Tools/MCP)](AI-stacks)
 This is the newer section, still in flux, changing. 
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
@@ -35,17 +40,6 @@ This is the newer section, still in flux, changing.
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
 
-
-### [Tech stacks (REST/GQL)](Tech-stacks)
-This section was the original focus (MERN). 
-- [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
-- D0 [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts)
-- D1 [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (REST/GQL APIs)
-- D2 [Stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments)
-
-
-
-<!-- 
 <br>
 
 ### Diagram
