@@ -22,7 +22,7 @@ An "AI stack" primarily means an
 See [#498b_ai_deep_dive_KARPATHY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details (the docx is a very draft WIP).
 
 
-Following diagram summarizes the  
+Following diagram (some details may be wrong; still working on this) summarizes the  
 - P1 Base model: The main token generator (takes input tokenized text and outputs single tokens)
 - P2 LLM model: Patch or “wrapper” around P1 that enables easier communication.
 - P3 Agent: Binary program (python) that drives script/human interaction.
