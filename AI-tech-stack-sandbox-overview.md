@@ -11,20 +11,12 @@
 ## What is the AI/tech stack sandbox?
 
 
-Overview sections: 
-- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
-- [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
-- [(OUTDATED) Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
-
-Tech demos and docs for  
-  - [AI stacks (+RAG/Tools/MCP)](AI-stacks). An "AI stack" primarily means an 
-    - LLM (ChatGPT, Gemini, etc). The source of the AI. 
-    - Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
-    - External add-on functionality (such as RAG/Tools/MCP).
-  - [Tech stacks (REST/GQL)](Tech-stacks). The unfortunately vague name "tech stack" means in this sandbox primarly the MERN stack, where
-    - M = Mongo DB.
-    - EN = Express server running on NodeJS.
-    - R = React (the UI with the pretty formatting that runs in the browser).
+- Overview sections: 
+  - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+  - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
+  - [(OUTDATED) Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
+- [AI stacks (+RAG/Tools/MCP)](AI-stacks).
+- [Tech stacks (REST/GQL)](Tech-stacks). 
 
 
 
