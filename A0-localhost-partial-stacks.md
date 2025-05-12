@@ -2,7 +2,7 @@
 
 # Main diagram (P1-P4)
 
-See #498b_ai_deep_dive_KARPATHY_.docx for details)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+See [#498b_ai_deep_dive_KARPATHY_.docx for details)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 Following diagram summarizes the  
 - P1 Base model: The main token generator (takes input tokenized text and outputs single tokens)
