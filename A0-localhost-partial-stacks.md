@@ -20,7 +20,7 @@ Following diagram summarizes the
 <br>
 
 
-## “AI” myths 
+## What is “AI”?
 
 =1 I studied the answer sheet for my Chinese drivers license
 I internalized the answer sheet. 
