@@ -6,8 +6,6 @@
 
 ## What is the AI/tech stack sandbox?
 
-I started the sandbox in Sep 2024. The current focus is on tech demos.
-
 - Overview sections
   - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
   - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
