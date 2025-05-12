@@ -6,6 +6,8 @@
 
 ## What is the AI/tech stack sandbox?
 
+Its all about AI "stacks" and the traditional "tech" stacks (mainly MERN).
+
 - Overview sections
   - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
   - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
