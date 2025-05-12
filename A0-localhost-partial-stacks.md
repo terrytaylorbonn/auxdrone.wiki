@@ -46,7 +46,12 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 
 
 
-<br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+------------------
+
+# OLD
 
 ## Core concepts
 - "1 AI stack diagram" below show core AI stack concepts.
