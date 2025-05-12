@@ -35,7 +35,7 @@ Following diagram (some details may be wrong; still working on this) summarizes 
 
 ## ChatGPT: The name says it all
 
-xxxx
+![image](https://github.com/user-attachments/assets/a11af789-8a4b-44d5-988a-0ee9d130e7ba)
 
 <br>
 
