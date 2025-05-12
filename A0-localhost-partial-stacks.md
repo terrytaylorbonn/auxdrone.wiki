@@ -2,11 +2,12 @@
 
 # Basic concepts 
 
+See [#498b_ai_deep_dive_KARPATHY_.docx)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
+
 <br>
 
 ## Main diagram (P1-P4)
 
-See [#498b_ai_deep_dive_KARPATHY_.docx)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 Following diagram summarizes the  
 - P1 Base model: The main token generator (takes input tokenized text and outputs single tokens)
