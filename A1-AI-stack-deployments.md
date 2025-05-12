@@ -2,6 +2,10 @@
 
 <br> 
 
+See 
+ - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+
+
 This section lists
 - 1 Latest (AI stack) deployments (RENDER)
 - 2 Latest (AI stack) localhost test demos
