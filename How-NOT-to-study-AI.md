@@ -16,7 +16,7 @@ But in this video he's telling others to first focus on the nitty gritty Python 
 
 ### Comments on his video
 
-A viewer added a comment with the outline. Outline is critical. 
+A viewer added a comment with the outline. Outline is critical. That will be the primary focus of my instructional style.
 
 ![image](https://github.com/user-attachments/assets/2d8875b7-806c-42fe-99cb-875c74fdd2a8)
 
