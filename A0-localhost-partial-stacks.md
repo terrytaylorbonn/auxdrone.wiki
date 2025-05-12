@@ -28,26 +28,25 @@ Following diagram summarizes the
 ## Note: My personal take on "AI"
 
 
-The AI stack half of the sandbox is all about showing how to use basic AI tools to solve problems. More of a practical approach (no hype) rather than visionary (hype). 
+1 The AI stack half of the sandbox is all about showing how to use basic AI tools to solve problems. More of a practical approach (no hype) rather than visionary (hype). 
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
 
-AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
+2 AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
 - [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
 
-<br>
+3 AI is a lot of hype
 
-## What is “AI”?
 
-=1 I studied the answer sheet for my Chinese drivers license
+3.1 I studied the answer sheet for my Chinese drivers license
 I internalized the answer sheet. 
 That’s what an LLM base model does. 
 Its “trained” (weights) on the answers, and can then answer the questions.
 That’s “AI”.
 
-=2 Mistakes from the LLM / exaggerations from the LLM devs
+3.2 Mistakes from the LLM / exaggerations from the LLM devs
 Reminds me of the blockhain industry.
 
-=3 Not fully understood how it works
+3.3 Not fully understood how it works
 
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
 
@@ -55,7 +54,7 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 ![image](https://github.com/user-attachments/assets/221972e6-da77-430f-9a9c-ff60467f9bb2)
 
 
-=3 The future: LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
+3.4 The future: LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
 
 
 
