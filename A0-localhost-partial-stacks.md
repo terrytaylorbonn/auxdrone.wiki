@@ -66,7 +66,7 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 ![image](https://github.com/user-attachments/assets/38e23578-d331-42d1-985b-d3fc79a0cf4b)
 
 
-
+### [How NOT to study AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
 
 
 
