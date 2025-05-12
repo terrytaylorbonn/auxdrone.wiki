@@ -1,6 +1,29 @@
-25.0418 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0511 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# A0 AI stack concepts
+# Main diagram (P1-P4)
+
+Following diagram summarizes the  
+- P1 Base model: The main token generator (takes input tokenized text and outputs single tokens)
+- P2 LLM model: Patch or “wrapper” around P1 that enables easier communication.
+- P3 Agent: Binary program (python) that drives script/human interaction.
+- P4 External: Various resources at disposal of agent.
+ 
+![image](https://github.com/user-attachments/assets/509fd059-3aac-470b-9ab0-17be839317ce)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br>
 
