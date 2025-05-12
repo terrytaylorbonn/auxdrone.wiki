@@ -2,7 +2,16 @@
 
 <br>
 
-AI stacks (+RAG/Tools/MCP)
+# AI stacks (+RAG/Tools/MCP)
+
+<br>
+
+### Main sections
+- [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 25.0416
+- A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
+- A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
+
 
 <br>
 
@@ -13,12 +22,6 @@ AI stacks (+RAG/Tools/MCP)
 1. Deploy.
 1. Finally create A2 docs (need to determine what kind of docs to write for AI APIs).
 
-<br>
-
-### Main sections
-- A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 25.0416
-- A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
-- A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
 
 <br><br><br><br><br>
