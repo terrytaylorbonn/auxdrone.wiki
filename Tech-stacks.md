@@ -2,7 +2,7 @@
 
 <br>
 
-[Tech stacks (REST/GQL)](Tech-stacks). The unfortunately vague name "tech stack" means in this sandbox primarly the MERN stack, where
+The unfortunately vague name "tech stack" means in this sandbox primarly the MERN stack, where
 - M = Mongo DB.
 - EN = Express server running on NodeJS.
 - R = React (the UI with the pretty formatting that runs in the browser).
