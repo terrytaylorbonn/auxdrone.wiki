@@ -16,11 +16,10 @@ An "AI stack" primarily means an
 
 <br>
 
-## Main diagram (P1-P4)
+## My version of the Karpathy "deep dive" (P1-P4)
 
 
-See 
-- [#498b_ai_deep_dive_KARPATHY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+See [#498b_ai_deep_dive_KARPATHY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 
 Following diagram summarizes the  
