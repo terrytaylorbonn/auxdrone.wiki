@@ -31,6 +31,8 @@ Reminds me of the blockhain industry.
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
 
  
+![image](https://github.com/user-attachments/assets/221972e6-da77-430f-9a9c-ff60467f9bb2)
+
 
 =3 The future: LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
 
