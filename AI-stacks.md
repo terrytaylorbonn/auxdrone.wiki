@@ -16,22 +16,13 @@ An "AI stack" primarily means an
 ## Main sections
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
-- A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
+- A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (see [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) 
 
 
 
 
 
-
-<br>
-
-## General plan
-1. Start out with A0 partial localhost demos (current focus) <br> (MERN API demos were complete; AI API demos are all partial stack). <br> For details about these demos, see [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-1. Deploy (start doing this in May 2025). 
-1. Eventually create A1 full stacks (after gaining enough expertise to figure out myself how to). 
-1. Deploy.
-1. Finally create A2 docs (need to determine what kind of docs to write for AI APIs).
 
 <br>
 
@@ -49,6 +40,15 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 
 <!-- 
 
+
+<br>
+
+## General plan
+1. Start out with A0 partial localhost demos (current focus) <br> (MERN API demos were complete; AI API demos are all partial stack). <br> For details about these demos, see [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+1. Deploy (start doing this in May 2025). 
+1. Eventually create A1 full stacks (after gaining enough expertise to figure out myself how to). 
+1. Deploy.
+1. Finally create A2 docs (need to determine what kind of docs to write for AI APIs).
 
 ### [AI stacks (+RAG/Tools/MCP)](AI-stacks)
 This is the newer section, still in flux, changing. 
