@@ -1,6 +1,8 @@
 25.0511 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# Main diagram (P1-P4)
+# Basic concepts 
+
+## Main diagram (P1-P4)
 
 See [#498b_ai_deep_dive_KARPATHY_.docx)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
@@ -13,7 +15,24 @@ Following diagram summarizes the
 ![image](https://github.com/user-attachments/assets/509fd059-3aac-470b-9ab0-17be839317ce)
 
 
+## “AI” myths 
 
+=1 I studied the answer sheet for my Chinese drivers license
+I internalized the answer sheet. 
+That’s what an LLM base model does. 
+Its “trained” (weights) on the answers, and can then answer the questions.
+That’s “AI”.
+
+=2 Mistakes from the LLM / exaggerations from the LLM devs
+Reminds me of the blockhain industry.
+
+=3 Not fully understood how it works
+
+https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
+
+ 
+
+=3 The future: LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
 
 
 
