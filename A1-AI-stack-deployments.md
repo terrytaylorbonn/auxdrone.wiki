@@ -1,6 +1,51 @@
-25.0508 (0415) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0511 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+
+- 1 Latest (AI stack) deployments (RENDER)
+- 2 Latest (AI stack) localhost test demos
+
+## 1 Latest (AI stack) deployments (RENDER)
+
+Both demos were created by following (roughly) GPT (ChatGPT) instructions. Note that these demos have been suspended (turned off).
+
+### [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+   ![image](https://github.com/user-attachments/assets/0e47732d-94df-49ff-a14d-c02e975b9cfc) <br>
+   ![image](https://github.com/user-attachments/assets/dc346c10-706a-470e-8256-6f442f2f9a0e)
+
+
+
+ 
+### [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+   ![image](https://github.com/user-attachments/assets/94a55685-dcc7-4e48-a689-2589605f589f) <br>
+   ![image](https://github.com/user-attachments/assets/6a969cb5-d27c-44fe-b28e-74fc8032d56c)
 
 <br>
+
+## 2 Latest (AI stack) localhost test demos
+
+- [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
+- [#377_()\_examples_PYDANTIC_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
+- [#373_(OK)\_a2a+mcp_GERMAN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
+- [#371_(OK)\_agents_pydanticai_EBBELAAR_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
+- [#369_()\_ai_cookbook_mcp_EBBELAAR_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Excellent demo of MCP. Contains the client side implementation that I having been wanting to implement, but this is the first demo I have found that has the detail I needed.
+- [#368_()\_groq_cookbook_GROQ_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Going through the Groq cookbook. My lab notes in this doc show that running AI without programming skills isn't going to happen anytime soon.
+ 
+<br>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+--------------------
+
+# OLD
 
 Latest (AI stack) deployments (on Render; these deployments have been suspended).
 
