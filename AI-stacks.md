@@ -26,7 +26,7 @@ An "AI stack" primarily means an
 
 
 
-
+<!--
 <br>
 
 ## Note: My personal take on "AI"
@@ -41,7 +41,6 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 
 
 
-<!-- 
 
 
 <br>
