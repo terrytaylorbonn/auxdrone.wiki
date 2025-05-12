@@ -1,4 +1,4 @@
-25.0418 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0511 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -20,6 +20,7 @@ AI stacks (+RAG/Tools/MCP)
 - A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments) (FUTURE)
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
+<!-- 
 <br>
 
 ### Diagram
@@ -27,7 +28,7 @@ AI stacks (+RAG/Tools/MCP)
 ![image](https://github.com/user-attachments/assets/3e078a87-1a12-45a0-9a59-636bc7725f77)
 
 
-<!-- 
+
 - A0 [Partial "stacks"](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) (WIP)
 - A1 "Stack" deployments (FUTURE)
 - A2 Docs (FUTURE)
