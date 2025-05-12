@@ -2,6 +2,8 @@
 
 # Basic concepts 
 
+<br>
+
 ## Main diagram (P1-P4)
 
 See [#498b_ai_deep_dive_KARPATHY_.docx)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
@@ -13,6 +15,8 @@ Following diagram summarizes the
 - P4 External: Various resources at disposal of agent.
  
 ![image](https://github.com/user-attachments/assets/509fd059-3aac-470b-9ab0-17be839317ce)
+
+<br>
 
 
 ## “AI” myths 
