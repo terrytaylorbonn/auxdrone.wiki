@@ -4,6 +4,14 @@
 
 # A0 AI stack concepts 
 
+
+<br>
+
+An "AI stack" primarily means an 
+- LLM (ChatGPT, Gemini, etc). The source of the AI. 
+- Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
+- External add-on functionality (such as RAG/Tools/MCP).
+
 See 
 - [#498b_ai_deep_dive_KARPATHY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 - [#498c_AI_concepts+examples_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
