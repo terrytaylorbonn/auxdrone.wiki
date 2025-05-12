@@ -50,8 +50,6 @@ This is the newer section, still in flux, changing.
 
 -->
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
 
 ------
 
