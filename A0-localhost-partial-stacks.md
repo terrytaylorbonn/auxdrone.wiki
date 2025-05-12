@@ -28,7 +28,7 @@ Following diagram summarizes the
 - P3 Agent: Binary program (python) that drives script/human interaction.
 - P4 External: Various resources at disposal of agent.
  
-![image](https://github.com/user-attachments/assets/509fd059-3aac-470b-9ab0-17be839317ce)
+![image](https://github.com/user-attachments/assets/661afd3a-f7c7-4b14-ac60-67d26e965674)
 
 <br>
 
