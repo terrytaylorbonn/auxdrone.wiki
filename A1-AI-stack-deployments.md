@@ -2,6 +2,7 @@
 
 <br> 
 
+This section lists
 - 1 Latest (AI stack) deployments (RENDER)
 - 2 Latest (AI stack) localhost test demos
 
