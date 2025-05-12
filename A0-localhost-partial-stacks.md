@@ -45,23 +45,20 @@ Following diagram summarizes the
 3 AI is a lot of hype
 
 
-3.1 I studied the answer sheet for my Chinese drivers license
-I internalized the answer sheet. 
-That’s what an LLM base model does. 
-Its “trained” (weights) on the answers, and can then answer the questions.
-That’s “AI”.
+3.1 I studied the answer sheet for my Chinese drivers license test. I internalized the answer sheet. That’s what an LLM base model does. Its “trained” (weights) on the answers, and can then answer the questions. That’s “AI”.
 
-3.2 Mistakes from the LLM / exaggerations from the LLM devs
-Reminds me of the blockhain industry.
+3.2 AI simple selecs the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
 
-3.3 Not fully understood how it works
+3.3 The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Reminds me of the blockchain industry.
+
+3.4 Its not fully understood how AI works.
 
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
 
  
 ![image](https://github.com/user-attachments/assets/d169ba25-ccce-4906-b20b-7b9b41ec63ac)
 
-3.4 The future: LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
+3.4 The future? LCM/SONAR [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
 
 
 
