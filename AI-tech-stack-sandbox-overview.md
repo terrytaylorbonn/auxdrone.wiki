@@ -3,7 +3,8 @@
 <br>
 
 - What is the AI/tech stack sandbox?
-- Content overview (right panel)
+- Overview (about the author, concepts, etc)
+- Note: My personal take on "AI"
 
 <br>
 
@@ -23,7 +24,7 @@ The sandbox contain tech demos and docs for
 <br>
 
 
-## Content overview (right panel)
+## Overview 
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
 - [(OUTDATED) Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts) (25.0324)
@@ -32,8 +33,10 @@ The sandbox contain tech demos and docs for
 
 
 
+<br>
 
-## My personal take on "AI"
+
+## Note: My personal take on "AI"
 
 
 The AI stack half of the sandbox is all about showing how to use basic AI tools to solve problems. More of a practical approach (no hype) rather than visionary (hype). 
