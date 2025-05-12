@@ -7,9 +7,9 @@
 <br>
 
 An "AI stack" primarily means an 
-    - LLM (ChatGPT, Gemini, etc). The source of the AI. 
-    - Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
-    - External add-on functionality (such as RAG/Tools/MCP).
+- LLM (ChatGPT, Gemini, etc). The source of the AI. 
+- Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
+- External add-on functionality (such as RAG/Tools/MCP).
 
 <br>
 
