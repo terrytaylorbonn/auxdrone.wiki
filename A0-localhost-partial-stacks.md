@@ -36,10 +36,10 @@ Following diagram summarizes the
 ## My personal take on "AI"
 
 
-1 AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
+AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
 - [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
 
-2 AI is a lot of hype
+AI is a lot of hype
 - I studied the answer sheet for my Chinese drivers license test. I internalized the answer sheet. That’s what an LLM base model does. Its “trained” (weights) on the answers, and can then answer the questions. That’s “AI”.
 - AI simple selecs the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
 - The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Reminds me of the blockchain industry.
