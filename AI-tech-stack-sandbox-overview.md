@@ -9,7 +9,7 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
   - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
   - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
   - [(OUTDATED) Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
-- [AI stacks (+RAG/Tools/MCP)](AI-stacks)
+- **[AI stacks (+RAG/Tools/MCP)](AI-stacks)**
 - [Tech stacks (REST/GQL)](Tech-stacks) (MERN)
 
 
