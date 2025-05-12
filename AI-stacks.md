@@ -6,11 +6,22 @@
 
 <br>
 
+An "AI stack" primarily means an 
+    - LLM (ChatGPT, Gemini, etc). The source of the AI. 
+    - Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
+    - External add-on functionality (such as RAG/Tools/MCP).
+
+<br>
+
 ### Main sections
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
 - A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) 
+
+
+
+
 
 
 <br>
