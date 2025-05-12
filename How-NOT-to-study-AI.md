@@ -13,7 +13,7 @@ and its worth watching the video (at 1.5x speed) then looking at the comments on
 
 <br>
 
-#### Comments on his video
+### Comments on his video
 
 A viewer added a comment with the outline. Outline is critical. 
 
