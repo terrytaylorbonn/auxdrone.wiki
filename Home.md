@@ -1,4 +1,4 @@
-25.0511 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0512 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -8,9 +8,14 @@ This wiki focuses on 2 topics.
 
 
 - **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)** (renamed from "AI API sandbox" 25.0419). I started the sandbox in Sep 2024. The current focus is on tech demos for 
-  - AI stacks (+RAG/Tools/MCP)
-  - Tech stacks (REST/GQL) (MERN)
-
+  - AI stacks. An "AI stack" primarily means an 
+    - LLM (ChatGPT, Gemini, etc). The source of the AI. 
+    - Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
+    - External add-on functionality (such as RAG/Tools/MCP).
+  - Tech stacks. The unfortunately vague name "tech stack" means in this sandbox primarly the MERN stack, where
+    - M = Mongo DB.
+    - EN = Express server running on NodeJS.
+    - R = React (the UI with the pretty formatting that runs in the browser).
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
