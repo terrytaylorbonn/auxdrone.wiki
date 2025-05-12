@@ -33,7 +33,7 @@ Following diagram summarizes the
 <br>
 
 
-## Note: My personal take on "AI"
+## My personal take on "AI"
 
 
 1 The AI stack half of the sandbox is all about showing how to use basic AI tools to solve problems. More of a practical approach (no hype) rather than visionary (hype). 
