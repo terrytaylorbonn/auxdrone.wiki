@@ -20,6 +20,7 @@
 **[AI stacks (+RAG/Tools/MCP)](AI-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0512
+  - [How NOT to study AI](How-NOT-to-study-AI)
 - A1 [AI stack deployments](A1-AI-stack-deployments) 25.0512
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
