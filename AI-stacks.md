@@ -13,7 +13,7 @@ An "AI stack" primarily means an
 
 <br>
 
-### Main sections
+## Main sections
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
 - A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
@@ -26,12 +26,23 @@ An "AI stack" primarily means an
 
 <br>
 
-### General plan
+## General plan
 1. Start out with A0 partial localhost demos (current focus) <br> (MERN API demos were complete; AI API demos are all partial stack). <br> For details about these demos, see [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 1. Deploy (start doing this in May 2025). 
 1. Eventually create A1 full stacks (after gaining enough expertise to figure out myself how to). 
 1. Deploy.
 1. Finally create A2 docs (need to determine what kind of docs to write for AI APIs).
+
+<br>
+
+## Note: My personal take on "AI"
+
+
+The AI stack half of the sandbox is all about showing how to use basic AI tools to solve problems. More of a practical approach (no hype) rather than visionary (hype). 
+- [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
+
+AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
+- [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
 
 
 
