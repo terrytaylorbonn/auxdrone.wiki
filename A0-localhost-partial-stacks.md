@@ -19,7 +19,7 @@ An "AI stack" primarily means an
 ## My version of the Karpathy "deep dive" (P1-P4)
 
 
-See [#498b_ai_deep_dive_KARPATHY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
+See [#498b_ai_deep_dive_KARPATHY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details (this is a WIP that may be hard to follow).
 
 
 Following diagram summarizes the  
