@@ -11,6 +11,7 @@ This wiki focuses on 2 topics.
   - AI stacks (primarily ChatGPT).
     - A1 [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
   - Tech stacks (primarily MERN). 
+    - D1 [Stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
