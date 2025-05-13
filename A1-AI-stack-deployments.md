@@ -14,12 +14,13 @@ This section lists
 
 # 1 Latest (AI stack) deployments (RENDER)
 
-Demos were created by modifing a Youtube demo as recommended by ChatGPT. 
-- Note: Deployments suspended (turned off).
+Demo deployments were created by modifing a Youtube demo as recommended by ChatGPT. 
+- Deployment 3 #385D openai_agents_sdk
+- Deployment 2 #382 pydantic
+- Deployment 1 #379 mcp 
 
-Deployment 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT
-Deployment 2 [#382_(BINGO)\_examples_pydantic_render_GPT_]
-Deployment 1 [#379_(OK)\_mc(p)\_render_GPT_
+Note: Deployments suspended (turned off).
+
 
 <br>
 
