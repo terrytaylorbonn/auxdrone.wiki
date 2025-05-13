@@ -20,6 +20,9 @@ Demos were created by following (roughly) GPT (ChatGPT) instructions to modify a
 
 ### 1.3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+![image](https://github.com/user-attachments/assets/1ed0a628-1928-4e6b-bceb-98d1843de8ad)
+
+
 
 <br>
 
