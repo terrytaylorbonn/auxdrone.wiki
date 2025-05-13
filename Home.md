@@ -43,7 +43,7 @@ This wiki focuses on 2 topics.
 
 <br>
 
-*The "Aux" in "Auxdrone" is part of the name of an NGO I was working for that was active in Ukraine.*
+*The "Aux" in "Auxdrone" is part of the name of an NGO I was working with that was active in Ukraine.*
 
 
 
