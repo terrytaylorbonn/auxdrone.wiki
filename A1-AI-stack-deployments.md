@@ -14,7 +14,7 @@ This section lists
 
 # 1 Latest (AI stack) deployments (RENDER)
 
-Demos were created by following (roughly) GPT (ChatGPT) instructions to modify a Youtube demo. 
+Demos were created by modifing a Youtube demo as recommended by ChatGPT. 
 - Note: Deployments suspended (turned off).
 
 <br>
