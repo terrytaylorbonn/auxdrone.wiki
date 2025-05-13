@@ -12,7 +12,7 @@ This section lists
 
 <br> 
 
-## 1 Latest (AI stack) deployments (RENDER)
+# 1 Latest (AI stack) deployments (RENDER)
 
 Demos were created by following (roughly) GPT (ChatGPT) instructions to modify a Youtube demo. 
 - Note: Deployments suspended (turned off).
@@ -38,7 +38,7 @@ Not finished yet, but the basics work. <br>
 
 <br>
 
-## 2 Latest (AI stack) localhost test demos
+# 2 Latest (AI stack) localhost test demos
 
 - [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
 - [#377_()\_examples_PYDANTIC_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
