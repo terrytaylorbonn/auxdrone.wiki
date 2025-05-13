@@ -19,7 +19,7 @@ Demos were created by modifing a Youtube demo as recommended by ChatGPT.
 
 <br>
 
-### 1.3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0513)
+### Deployment 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0513)
 Not finished yet, but the basics work. 
 
    ![image](https://github.com/user-attachments/assets/92647ea5-ae98-4df4-bcdc-5b33f14beeb4) <br>
@@ -27,13 +27,13 @@ Not finished yet, but the basics work.
 
 <br>
 
-### 1.2 [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
+### Deployment 2 [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
    ![image](https://github.com/user-attachments/assets/0e47732d-94df-49ff-a14d-c02e975b9cfc) <br>
    ![image](https://github.com/user-attachments/assets/dc346c10-706a-470e-8256-6f442f2f9a0e)
 
 <br>
  
-### 1.1 [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
+### Deployment 1 [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
    ![image](https://github.com/user-attachments/assets/94a55685-dcc7-4e48-a689-2589605f589f) <br>
    ![image](https://github.com/user-attachments/assets/6a969cb5-d27c-44fe-b28e-74fc8032d56c)
 
