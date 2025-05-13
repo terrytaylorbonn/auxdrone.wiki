@@ -17,6 +17,10 @@ This section lists
 Demos were created by modifing a Youtube demo as recommended by ChatGPT. 
 - Note: Deployments suspended (turned off).
 
+Deployment 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT
+Deployment 2 [#382_(BINGO)\_examples_pydantic_render_GPT_]
+Deployment 1 [#379_(OK)\_mc(p)\_render_GPT_
+
 <br>
 
 ### Deployment 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0513)
