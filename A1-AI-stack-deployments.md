@@ -1,4 +1,4 @@
-25.0513 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0514 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br> 
 
@@ -15,7 +15,7 @@ This section lists
 # 1 Latest (AI stack) deployments (RENDER)
 
 Demo deployments were created by modifing a Youtube demo as recommended by ChatGPT. 
-- Deployment 3 #385D openai_agents_sdk
+- Deployment 3 #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
 - Deployment 2 #382 pydantic
 - Deployment 1 #379 mcp 
 
@@ -24,7 +24,7 @@ Note: Deployments suspended (turned off).
 
 <br>
 
-### Deployment 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0513)
+### Deployment 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos)) (25.0513)
 Not finished yet, but the basics work. 
 
    ![image](https://github.com/user-attachments/assets/92647ea5-ae98-4df4-bcdc-5b33f14beeb4) <br>
