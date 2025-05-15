@@ -15,7 +15,7 @@ Reference:
 
 <br><br>
 
-### GPT: how to connect to model
+# GPT: how to connect to model
 
 <html>
 <body>
