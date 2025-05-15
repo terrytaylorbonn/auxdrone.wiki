@@ -13,6 +13,7 @@ Building LLMs
 Reference:
 - [#498b_ai_deep_dive_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br><br>
 
 ### GPT: how to connect to model
 
