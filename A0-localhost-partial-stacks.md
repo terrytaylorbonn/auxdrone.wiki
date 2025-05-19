@@ -20,15 +20,15 @@ An "AI stack" primarily means an
 
 
 MERN (left) and AI stack (right) (with Postman in the midddle).
-- level 1 A0.1 [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
+- level 1 
   - (left) React is the UI and workflow. Usually uses EN API, but can also implement the API itself and directly connect to DB.
-  - (right) Gradio, Streamlit. Can directly connect to the model wrapper. 
-- level 2 Workflows A0.2 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2-Agents)
+  - (right) A0.1 [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI). Can directly connect to the model wrapper. 
+- level 2 Workflows 
   - (left) EN usually has the API for access to the DB.
-  - (right) Agent usually runs the workflows.
-- level 3 DB/Model A0.3 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs)
+  - (right) A0.2 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2-Agents). Agent usually runs the workflows.
+- level 3 DB/Model 
   - (left) DB.
-  - (right) The base model (token generator) and the "wrapper" (all the logic that surrounds the base).
+  - (right) A0.3 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs). The base model (token generator) and the "wrapper" (all the logic that surrounds the base).
 
 This is just my initial attempt at organizing the concepts.
 
