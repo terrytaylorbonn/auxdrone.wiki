@@ -1,8 +1,10 @@
-25.0512 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0519 (0512,0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 
 # A0 AI stack concepts 
+
+
 
 
 <br>
@@ -11,6 +13,14 @@ An "AI stack" primarily means an
 - LLM (ChatGPT, Gemini, etc). The source of the AI. 
 - Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
 - External add-on functionality (such as RAG/Tools/MCP).
+
+<br>
+
+## The following diagram compares AI stack with tech stack (MERN).
+
+
+![image](https://github.com/user-attachments/assets/b965bf05-8f52-48cb-abe2-595c680afa45)
+
 
 
 
