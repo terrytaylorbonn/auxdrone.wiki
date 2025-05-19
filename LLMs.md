@@ -1,4 +1,4 @@
-25.0515
+25.0519 (0515)
 
 
 On this wiki [page](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI) I post comments about how you dont need to develop your own models. So, logically, in this section I talk about how to do just that :).
