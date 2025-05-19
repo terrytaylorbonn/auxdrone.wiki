@@ -22,7 +22,9 @@
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0512
   - [How NOT to study AI](How-NOT-to-study-AI)
 - A1 [AI stack deployments](A1-AI-stack-deployments) 25.0512
-  - A1b [LLMs](LLMs) 25.0515
+  - A1.1 [UI (Gradio, Streamlit)](A1.1-UI)
+  - A1.2 [Agents](A1.2-Agents) 
+  - A1.3 [LLMs](LLMs) 
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 **[Tech stacks (REST/GQL)](Tech-stacks) (MERN)**
