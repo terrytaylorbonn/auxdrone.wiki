@@ -22,8 +22,9 @@
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0512
   - A0.1 [UI (Gradio, Streamlit)](A0.1-UI)
   - A0.2 [Agents](A0.2-Agents) 
-  - A0.2b [Agent-LLM connect](A0.2b-Agent-LLM-connection) 
   - A0.3 [LLMs](LLMs) 
+  - A0.2b [Agent-LLM connect](A0.2b-Agent-LLM-connection) 
+  - A0.2c [Agent addons (RAG, MCP, etc)](A0.2c-Agent-addons) 
   - [How NOT to study AI](How-NOT-to-study-AI)
 - A1 [AI stack deployments](A1-AI-stack-deployments) 25.0512
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
