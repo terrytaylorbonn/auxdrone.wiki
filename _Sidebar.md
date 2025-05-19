@@ -6,6 +6,7 @@
   - [About the author](About-the-author) 
   - [(OUTDATED) Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w)
   - [(OUTDATED) Concepts](AI-concepts) (25.0324) 
+    - [How NOT to study AI](How-NOT-to-study-AI)
 
 <!--     
   - [Deployments](Deployments-overview) (25.0324)
@@ -25,7 +26,6 @@
   - A0.2b [Agent-LLM connect](A0.2b-Agent-LLM-connection) 
   - A0.1 [UI (Gradio, Streamlit)](A0.1-UI)
   - A0.2c [Agent addons (RAG, MCP, etc)](A0.2c-Agent-addons) 
-  - [How NOT to study AI](How-NOT-to-study-AI)
 - A1 [AI stack deployments](A1-AI-stack-deployments) 25.0512
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
