@@ -17,9 +17,6 @@ Overview of this section is to
 
 
 
-Building LLMs
-- [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
-- [#387_()\_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
 
 Reference:
 - [#498b_ai_deep_dive_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
@@ -30,11 +27,6 @@ Reference:
 
 <br>
 
-## ChatGPT: The name says it all
-
-![image](https://github.com/user-attachments/assets/a11af789-8a4b-44d5-988a-0ee9d130e7ba)
-
-<br>
 
 
 
@@ -161,6 +153,16 @@ LangChain Wrapper | Using agent frameworks like LangChain
 
 # 4 Building (very basic) LLMs from scratch (Karpathy)
 
+Building LLMs
+- [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
+- [#387_()\_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
+
+
+## ChatGPT: The name says it all
+
+![image](https://github.com/user-attachments/assets/a11af789-8a4b-44d5-988a-0ee9d130e7ba)
+
+<br>
 
 
 
