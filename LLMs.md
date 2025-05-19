@@ -57,7 +57,7 @@ Following diagram (some details may be wrong; still working on this) summarizes 
 
 
 
-# GPT: how to connect to model
+# 1 GPT: how to connect to model
 
 <html>
 <body>
@@ -166,4 +166,16 @@ LangChain Wrapper | Using agent frameworks like LangChain
 <p data-start="3297" data-end="3348" class="">…I can give a more tailored answer or code snippet.</p></div></div></div></div></div></div></div></div></article><!--EndFragment-->
 </body>
 </html>
+
+
+# 2 Local LLM (HugFace)
+
+
+# 3 Fined-tuned local
+
+
+# 4 Building (very basic) LLMs from scratch (Karpathy)
+
+
+
 
