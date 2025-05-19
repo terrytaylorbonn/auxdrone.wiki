@@ -9,6 +9,8 @@
 
 <br>
 
+D0 (tech) [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts) is pretty simple (I stuck to MERN). But the AI stack gets a lot more complex. 
+
 An "AI stack" primarily means
 - A0.1 [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
 - A0.2 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2-Agents). (such as a chat within a browser). Allows you to interact (easily) with the LLM. 
