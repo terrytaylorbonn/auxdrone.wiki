@@ -9,9 +9,11 @@ On this wiki [page](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-
 
 
 
-Goal of this section is to 
-- Build LLMs (very basic)
-- Connect to agents
+Overview of this section is to 
+- 1 Simply connecting to LLMs (remote LLM)
+- 2 Local LLM (HugFace)
+- 3 Fined-tuned local
+- 4 Building (very basic) LLMs from scratch (Karpathy)
 
 
 
