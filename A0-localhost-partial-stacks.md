@@ -32,7 +32,7 @@ MERN (left) and AI stack (right) (with Postman in the midddle).
 
 This is just my initial attempt at organizing the concepts.
 
-![image](https://github.com/user-attachments/assets/249505f3-5be8-435a-86ef-71a74ef083ae)
+![image](https://github.com/user-attachments/assets/818ecc68-eb93-4258-b418-115e477c2de0)
 
 <br>
 
