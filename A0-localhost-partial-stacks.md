@@ -9,10 +9,14 @@
 
 <br>
 
-An "AI stack" primarily means an 
-- LLM (ChatGPT, Gemini, etc). The source of the AI. 
-- Agent (such as a chat within a browser). Allows you to interact (easily) with the LLM.  
-- External add-on functionality (such as RAG/Tools/MCP).
+An "AI stack" primarily means
+- A0.1 [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
+- A0.2 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2-Agents). (such as a chat within a browser). Allows you to interact (easily) with the LLM. 
+- A0.3 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs). (ChatGPT, Gemini, etc). The source of the AI. 
+- A0.2b [Agent-LLM connect](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2b-Agent-LLM-connection)
+- A0.2c [Agent addons (RAG, MCP, etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2c-Agent-addons). External add-on functionality (such as RAG/Tools/MCP).
+
+
 
 <br>
 
