@@ -16,10 +16,22 @@ An "AI stack" primarily means an
 
 <br>
 
-## The following diagram compares AI stack with tech stack (MERN).
+## The following diagram compares AI stack with tech stack (MERN).\
 
+MERN (left) and AI stack (right) (with Postman in the midddle).
+- level 1
+  - (left) React is the UI and workflow. Usually uses EN API, but can also implement the API itself and directly connect to DB.
+  - (right) Gradio, Streamlit. Can directly connect to the model wrapper. 
+- level 2
+  - (left) EN usually has the API for access to the DB.
+  - (right) Agent usually runs the workflows.
+- level 3
+  - (left) DB.
+  - (right) The base model (token generator) and the "wrapper" (all the logic that surrounds the base).
 
-![image](https://github.com/user-attachments/assets/3ea2f5ef-6059-4c7e-b1b7-4b118faf3055)
+This is just my initial attempt at organizing the concepts.
+
+![image](https://github.com/user-attachments/assets/23b24e1c-a3e7-48d8-8761-e569e9e91e41)
 
 <br>
 
