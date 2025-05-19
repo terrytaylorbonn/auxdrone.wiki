@@ -19,9 +19,6 @@ An "AI stack" primarily means an
 ## The following diagram compares AI stack with tech stack (MERN)
 
 
-
-A0.3 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs)
-
 MERN (left) and AI stack (right) (with Postman in the midddle).
 - level 1 A0.1 [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
   - (left) React is the UI and workflow. Usually uses EN API, but can also implement the API itself and directly connect to DB.
@@ -39,28 +36,6 @@ This is just my initial attempt at organizing the concepts.
 
 <br>
 
-## My version of the Karpathy "deep dive" (P1-P4)
-
-
-See [#498b_ai_deep_dive_KARPATHY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details (the docx is a very draft WIP).
-
-
-Following diagram (some details may be wrong; still working on this) summarizes the  
-- P1 Base model: The main token generator (takes input tokenized text and outputs single tokens)
-- P2 LLM model: Patch or “wrapper” around P1 that enables easier communication.
-- P3 Agent: Binary program (python) that drives script/human interaction.
-- P4 External: Various resources at disposal of agent.
- 
-![image](https://github.com/user-attachments/assets/8ff5bf5a-c2df-400a-8165-bbd398957650)
-
-
-<br>
-
-## ChatGPT: The name says it all
-
-![image](https://github.com/user-attachments/assets/a11af789-8a4b-44d5-988a-0ee9d130e7ba)
-
-<br>
 
 
 ## My personal take on "AI"
