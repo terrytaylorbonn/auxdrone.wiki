@@ -20,11 +20,11 @@
 **[AI stacks (+RAG/Tools/MCP)](AI-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0512
+  - A0.1 [UI (Gradio, Streamlit)](A1.1-UI)
+  - A0.2 [Agents](A1.2-Agents) 
+  - A0.3 [LLMs](LLMs) 
   - [How NOT to study AI](How-NOT-to-study-AI)
 - A1 [AI stack deployments](A1-AI-stack-deployments) 25.0512
-  - A1.1 [UI (Gradio, Streamlit)](A1.1-UI)
-  - A1.2 [Agents](A1.2-Agents) 
-  - A1.3 [LLMs](LLMs) 
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 **[Tech stacks (REST/GQL)](Tech-stacks) (MERN)**
