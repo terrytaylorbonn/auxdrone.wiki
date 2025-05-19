@@ -19,9 +19,7 @@ An "AI stack" primarily means an
 ## The following diagram compares AI stack with tech stack (MERN).
 
 
-![image](https://github.com/user-attachments/assets/1e0c4f43-36dd-495a-b2d7-a80f4dce406b)
-
-
+![image](https://github.com/user-attachments/assets/3ea2f5ef-6059-4c7e-b1b7-4b118faf3055)
 
 <br>
 
