@@ -16,7 +16,7 @@ An "AI stack" primarily means an
 
 <br>
 
-## The following diagram compares AI stack with tech stack (MERN)
+## Conceptual comparison: Tech stack (MERN) <> AI stack
 
 
 MERN (left) and AI stack (right) (with Postman in the midddle).
