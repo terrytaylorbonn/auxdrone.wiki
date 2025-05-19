@@ -17,8 +17,6 @@ An "AI stack" primarily means
 - A0.2b [Agent-LLM connect](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2b-Agent-LLM-connection)
 - A0.1 [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
 - A0.2c [Agent addons (RAG, MCP, etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2c-Agent-addons). External add-on functionality (such as RAG/Tools/MCP).
-- A0.2c [Agent addons (RAG, MCP, etc)](A0.2c-Agent-addons) 
-
 
 
 <br>
