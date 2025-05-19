@@ -18,10 +18,6 @@ Overview of this section is to
 
 
 
-Reference:
-- [#498b_ai_deep_dive_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
-
-<br><br>
 
 
 
