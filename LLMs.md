@@ -140,12 +140,17 @@ LangChain Wrapper | Using agent frameworks like LangChain
 </body>
 </html>
 
+<br><br> 
 
 # 2 Local LLM (HugFace)
 
 
+<br><br> 
+
 # 3 Fined-tuned local
 
+
+<br><br> 
 
 # 4 Building (very basic) LLMs from scratch (Karpathy)
 
