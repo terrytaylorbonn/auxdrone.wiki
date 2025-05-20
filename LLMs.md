@@ -10,14 +10,14 @@
 
 Overview  
 - 2 Local LLM (HugFace)
-- 3 Fined-tuned local (Hugface)
+- 3 Fine-tuned local (Hugface)
 - 4 Building (very basic) LLMs from scratch (Karpathy)
 
-#498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
-
-
-
-
+xxxx
+- #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
+- #421_()_platform_docs_OPENAI_v01_25.0120.docx junk?? (assistants)
+- #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
+- #389_()_hugface_demos_GPT_v01_25.0515 9 pages , 7 steps, gradio, inference failed
 
 <br>
 
@@ -25,13 +25,15 @@ Overview
 # 2 Local LLM (HugFace)
 
 - #492_hface_course_HFACE_v02_25.0519
+- (WSL ok, WIN11 fail) #390_(BINGO)_gpt2_in_wsl2_local_GPT_WITTEVEEN_v03_25.0518.docx
 
 
 <br><br> 
 
-# 3 Fined-tuned local
+# 3 Fine-tuned local
 
 - #492_hface_course_HFACE_v02_25.0519
+- #425_()_hugging_face_v02_25.0121 ??
 
 <br><br> 
 
@@ -40,7 +42,7 @@ Overview
 Building LLMs
 - [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
 - [#387_()\_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
-
+- TODO #388_()_makemore_KARPATHY_v01_25.0515, 2ya, 5 parts, 8 hours !!
 
 ## ChatGPT: The name says it all
 
