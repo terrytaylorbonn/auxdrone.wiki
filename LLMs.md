@@ -40,7 +40,8 @@ xxxx
 # 4 Building (very basic) LLMs from scratch (Karpathy)
 
 Building LLMs
-- [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
+- [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories) <br>
+   ![image](https://github.com/user-attachments/assets/3f57c5ba-0952-492e-b927-b6358aa76370)
 - [#387_()\_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
 - TODO #388_()_makemore_KARPATHY_v01_25.0515, 2ya, 5 parts, 8 hours !!
 
