@@ -24,11 +24,14 @@ Overview
 
 # 2 Local LLM (HugFace)
 
+- #492_hface_course_HFACE_v02_25.0519
+
 
 <br><br> 
 
 # 3 Fined-tuned local
 
+- #492_hface_course_HFACE_v02_25.0519
 
 <br><br> 
 
