@@ -13,7 +13,7 @@ Overview
 - 3 Fined-tuned local (Hugface)
 - 4 Building (very basic) LLMs from scratch (Karpathy)
 
-
+#498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
 
 
 
