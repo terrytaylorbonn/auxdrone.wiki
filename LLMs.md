@@ -1,5 +1,4 @@
-25.0521 (0515)
-
+25.0521 (0515) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- On this wiki [page](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI) I post comments about how you dont need to develop your own models. So, logically, in this section I talk about how to do just that :). -->
 
@@ -36,7 +35,7 @@ xxxx
 
 # 3 Fine-tuned local
 
-- #492_hface_course_HFACE_v02_25.0519
+- [#492_hface_course_HFACE_v02_25.0519](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - #425_()_hugging_face_v02_25.0121 ??
 
 <br><br> 
