@@ -3,8 +3,7 @@
 
 <!-- On this wiki [page](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI) I post comments about how you dont need to develop your own models. So, logically, in this section I talk about how to do just that :). -->
 
-![image](https://github.com/user-attachments/assets/8c3e1818-1fca-4295-bde7-f90a7e6eced0)
-
+![image](https://github.com/user-attachments/assets/e19ba051-e029-40cf-b79f-fc1262fac7a2)
 
 
 <br>
