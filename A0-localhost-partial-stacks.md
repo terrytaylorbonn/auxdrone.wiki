@@ -11,6 +11,17 @@ watsonx
 
 D0 (tech) [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts) is pretty simple (I stuck to MERN). But the AI stack gets a lot more complex. 
 
+Basic ideas of this section:
+- Agents bring the deterministic workflow control
+- Agents are many types and complex
+  - usually only change API call to connect to model (model is just the "brains"?)
+- UI is not so important, but put it in here because it will usually connect to agent
+- RAG, tools, MCP, etc: Connection to the "real world" of digital tools
+  - agent is probably tightly designed for the RAG, tools, ets
+- A2A to other agents 
+
+
+
 An "AI stack" primarily means (these were separate wiki pages... just add them (just diagrams) to this page sometime)
 - SECURITY??
 - [LLMs (concepts)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-concepts)
