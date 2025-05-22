@@ -2,6 +2,8 @@
 
 A1-1 LLMs from scratch (Karpathy)
 
+**These output of this section would be more educational than for deployment.**
+
 
 ![image](https://github.com/user-attachments/assets/ad667ea3-8f34-4159-8be3-b5e173ee7fc3)
 
