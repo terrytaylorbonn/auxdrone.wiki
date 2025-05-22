@@ -1,4 +1,4 @@
-25.0519 (0512,0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0511 (0512,0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 watsonx
 
@@ -12,12 +12,12 @@ watsonx
 D0 (tech) [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts) is pretty simple (I stuck to MERN). But the AI stack gets a lot more complex. 
 
 An "AI stack" primarily means
-- A0.2 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2-Agents). (such as a chat within a browser). Allows you to interact (easily) with the LLM. 
-- A0.3 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs). (ChatGPT, Gemini, etc). The source of the AI. 
-- A0.2b [Agent-LLM connect](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2b-Agent-LLM-connection)
-- A0.1 [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
-- A0.2c [Agent addons (RAG, MCP, etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2c-Agent-addons). External add-on functionality (such as RAG/Tools/MCP).
-
+- SECURITY??
+- [LLMs (concepts)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-concepts)
+- [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2-Agents)
+- [Agent-LLM connect](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2b-Agent-LLM-connection)
+- [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
+- [Agent addons (RAG, MCP, etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2c-Agent-addons)
 
 <br>
 
