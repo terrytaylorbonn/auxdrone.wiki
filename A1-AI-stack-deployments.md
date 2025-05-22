@@ -24,13 +24,9 @@ See
  - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
 
 
-This section lists
-- 1 Latest (AI stack) deployments (RENDER)
-- 2 Latest (AI stack) localhost test demos
-
 <br> 
 
-# 1 Latest (AI stack) deployments (RENDER)
+# Latest (AI stack) deployments (RENDER)
 
 Demo deployments were created by modifing a Youtube demo as recommended by ChatGPT. 
 - Deployment 3 #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
@@ -60,17 +56,6 @@ Not finished yet, but the basics work.
    ![image](https://github.com/user-attachments/assets/94a55685-dcc7-4e48-a689-2589605f589f) <br>
    ![image](https://github.com/user-attachments/assets/6a969cb5-d27c-44fe-b28e-74fc8032d56c)
 
-<br>
-
-# 2 Latest (AI stack) localhost test demos
-
-- [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
-- [#377_()\_examples_PYDANTIC_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
-- [#373_(OK)\_a2a+mcp_GERMAN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
-- [#371_(OK)\_agents_pydanticai_EBBELAAR_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
-- [#369_()\_ai_cookbook_mcp_EBBELAAR_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Excellent demo of MCP. Contains the client side implementation that I having been wanting to implement, but this is the first demo I have found that has the detail I needed.
-- [#368_()\_groq_cookbook_GROQ_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Going through the Groq cookbook. My lab notes in this doc show that running AI without programming skills isn't going to happen anytime soon.
- 
 <br>
 
 
