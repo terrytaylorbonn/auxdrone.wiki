@@ -12,6 +12,7 @@ watsonx
 D0 (tech) [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts) is pretty simple (I stuck to MERN). But the AI stack gets a lot more complex. 
 
 Basic ideas of this section:
+- LLM = brains
 - Agents bring the deterministic workflow control
 - Agents are many types and complex
   - usually only change API call to connect to model (model is just the "brains"?)
