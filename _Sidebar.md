@@ -21,17 +21,21 @@
 **[AI stacks (+RAG/Tools/MCP)](AI-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0519
+- A1-1 [LLMs (from scratch)](LLMs-from-scratch) 
+- A1-2 [LLMs (train/fine-tune)](LLMs) 
+- A1-3 [Agents (+ MCP, A2A, etc)](Agents) 
+- A1-4 [AI stack deployments](A1-AI-stack-deployments)
+- A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
+
+<!--
   - SECURITY??
   - [LLMs (concepts)](LLM-concepts) 
   - [Agents](A0.2-Agents) 
   - [Agent-LLM connect](A0.2b-Agent-LLM-connection) 
   - [UI (Gradio, Streamlit)](A0.1-UI)
   - [Agent addons (RAG, MCP, etc)](A0.2c-Agent-addons) 
-- A1-1 [LLMs (from scratch)](LLMs-from-scratch) 
-- A1-2 [LLMs (train/fine-tune)](LLMs) 
-- A1-3 [Agents (+ MCP, A2A, etc)](Agents) 
-- A1-4 [AI stack deployments](A1-AI-stack-deployments)
-- A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
+-->
+
 
 **[Tech stacks (REST/GQL)](Tech-stacks) (MERN)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
