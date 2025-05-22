@@ -21,9 +21,11 @@
 - ORANGE: external (not part of deployment)
 - BLUE: MCP/A2A access to external systems
 
-![image](https://github.com/user-attachments/assets/a679e10d-e6aa-493e-82c9-bb41bc40e129)
+![image](https://github.com/user-attachments/assets/243adc69-4c1d-45bf-ab22-f922d457cf4c)
+
 
 <!-- 
+![image](https://github.com/user-attachments/assets/a679e10d-e6aa-493e-82c9-bb41bc40e129)
 ![image](https://github.com/user-attachments/assets/e91f10fa-d7bd-4536-9428-fbb2f3f04beb)
 -->
 
