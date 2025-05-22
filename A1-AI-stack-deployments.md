@@ -1,4 +1,10 @@
-25.0514 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0522 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+
+Not sure about this but
+- deploy model to hugging face, etc
+- does the agent have to be deployed to the same place (probably not)
+- items in blue are external (not part of deployment)
 
 ![image](https://github.com/user-attachments/assets/e91f10fa-d7bd-4536-9428-fbb2f3f04beb)
 
