@@ -2,11 +2,13 @@
 
 
 Summary 
-- Public external access to UI and API
-  - Security is major issue
+- Public external access to UI and (possibly) agent/model API
+  - Security?
+  - Billing?
 - deploy model to hugging face, etc
-- does the agent have to be deployed to the same place (probably not)
+  - Possibly local deploy?
   - without the agent would deploy gradio UI along with model to same place probably
+- does the agent have to be deployed to the same place as model? (probably not)
 - ORANGE: external (not part of deployment)
 - BLUE: MCP/A2A access to external systems
 
