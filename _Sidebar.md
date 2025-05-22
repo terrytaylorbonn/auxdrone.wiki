@@ -23,7 +23,7 @@
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0519
 - A1-1 [LLMs (from scratch)](LLMs-from-scratch) 
 - A1-2 [LLMs (train/fine-tune)](LLMs) 
-- A1-3 [Agents (+ MCP, A2A, etc)](Agents) 
+- A1-3 [Local deployments](Local-deployments) 
 - A1-4 [AI stack deployments](A1-AI-stack-deployments)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
