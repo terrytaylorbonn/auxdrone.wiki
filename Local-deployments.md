@@ -1,6 +1,15 @@
 25.0522
 
-# Local deployments 
+
+<br>
+
+# References 
+ - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
+
+
+<br>
+
+# Summary  
 
 - LOCAL/REMOTE LLM = brains
 - LOCAL Agents bring the deterministic workflow control
@@ -17,6 +26,8 @@
 
 ![image](https://github.com/user-attachments/assets/2ae903ae-ff24-4370-a0f2-9d813732c9d8)
 
+
+<br>
 
 # Latest (AI stack) localhost test demos
 
