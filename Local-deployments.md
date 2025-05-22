@@ -18,7 +18,7 @@
 ![image](https://github.com/user-attachments/assets/2ae903ae-ff24-4370-a0f2-9d813732c9d8)
 
 
-# 2 Latest (AI stack) localhost test demos
+# Latest (AI stack) localhost test demos
 
 - [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
 - [#377_()\_examples_PYDANTIC_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
