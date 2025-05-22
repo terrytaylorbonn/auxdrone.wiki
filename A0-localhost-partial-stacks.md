@@ -11,7 +11,7 @@ watsonx
 
 D0 (tech) [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts) is pretty simple (I stuck to MERN). But the AI stack gets a lot more complex. 
 
-An "AI stack" primarily means
+An "AI stack" primarily means (these were separate wiki pages... just add them (just diagrams) to this page sometime)
 - SECURITY??
 - [LLMs (concepts)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-concepts)
 - [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2-Agents)
