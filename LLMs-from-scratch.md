@@ -3,7 +3,7 @@
 A1-1 LLMs from scratch (Karpathy)
 
 
-![image](https://github.com/user-attachments/assets/90e24737-427c-465a-8682-6d5ced1f7b50)
+![image](https://github.com/user-attachments/assets/ad667ea3-8f34-4159-8be3-b5e173ee7fc3)
 
 - #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
 
