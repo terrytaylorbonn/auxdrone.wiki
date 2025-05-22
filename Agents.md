@@ -9,4 +9,4 @@ Basic ideas of this section:
 - RAG, tools, MCP, etc: Connection to the "real world" of digital tools
 - A2A to other agennts 
 
-![image](https://github.com/user-attachments/assets/78bb67ed-c6e5-4683-8cca-cdd96aaf5bbd)
+![image](https://github.com/user-attachments/assets/bdb75b05-a88b-4b4c-a44f-43c6970dbba7)
