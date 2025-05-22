@@ -4,6 +4,7 @@
 Not sure about this but
 - deploy model to hugging face, etc
 - does the agent have to be deployed to the same place (probably not)
+  - without the agent would deploy gradio UI along with model to same place probably
 - items in blue are external (not part of deployment)
 
 ![image](https://github.com/user-attachments/assets/e91f10fa-d7bd-4536-9428-fbb2f3f04beb)
