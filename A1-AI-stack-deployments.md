@@ -1,11 +1,17 @@
 25.0522 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
-Not sure about this but
+Summary 
+- Public external access to UI and API
+  - Security is major issue
 - deploy model to hugging face, etc
 - does the agent have to be deployed to the same place (probably not)
   - without the agent would deploy gradio UI along with model to same place probably
-- items in blue are external (not part of deployment)
+- ORANGE: external (not part of deployment)
+- BLUE: MCP/A2A access to external systems
+
+![image](https://github.com/user-attachments/assets/a679e10d-e6aa-493e-82c9-bb41bc40e129)
+
 
 ![image](https://github.com/user-attachments/assets/e91f10fa-d7bd-4536-9428-fbb2f3f04beb)
 
