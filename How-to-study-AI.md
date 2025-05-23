@@ -6,7 +6,7 @@
 
 Answer: Hands-on. Until you have hands-on, you will be misled and confused by the hype.
 
-But: Study from TOP down. That means using AI (Copilot, CHatGPT, etc) to minimize time and brain cell spent on low level tasks. This is the opposite of what most college courses do.. they start you at the bottom level (slowly, painfully) work your way up.
+But: Study from TOP down. That means using AI (Copilot, CHatGPT, etc) to minimize the time and brain cells spent on low level tasks. This is the opposite of what most college courses do (they start you at the bottom level (slowly, painfully) work your way up).
 
 <br>
 
