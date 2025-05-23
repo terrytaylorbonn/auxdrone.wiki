@@ -1,6 +1,8 @@
 25.0523 (0515)
 
-# Why learn what AI is NOT (AI hype and misconceptions)
+# Learn what AI is NOT 
+
+(AI hype and misconceptions)
 
 <br/>
 
