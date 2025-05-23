@@ -25,7 +25,7 @@
   - MCP to external tools
   - MCP/A2A to other agents 
 
-![image](https://github.com/user-attachments/assets/512d40ce-073a-4542-88cb-a645fa92e41b)
+![image](https://github.com/user-attachments/assets/81e5be28-bd12-4fbc-a572-2af8d6048073)
 
 <br>
 
