@@ -34,6 +34,15 @@ Note the following:
 
 ![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
+
+#### CAUTION: Avoid the hype and misconceptions
+
+AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
+- [AI hype and misconceptions](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
+
+
+
+
 <br>
 
 
@@ -57,12 +66,6 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
    ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 <br>
-
-## CAUTION: Avoid the hype and misconceptions
-
-AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
-- [AI hype and misconceptions](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
-
 
 
 <br>
