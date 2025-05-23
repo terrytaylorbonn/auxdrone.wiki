@@ -1,4 +1,4 @@
-25.0522 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0523 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # A1-3 PRIVATE (test) AI stack deploys
 
@@ -25,7 +25,7 @@
   - MCP to external tools
   - MCP/A2A to other agents 
 
-![image](https://github.com/user-attachments/assets/f33fa5de-a967-4169-aa96-16d424fbc49c)
+![image](https://github.com/user-attachments/assets/512d40ce-073a-4542-88cb-a645fa92e41b)
 
 <br>
 
