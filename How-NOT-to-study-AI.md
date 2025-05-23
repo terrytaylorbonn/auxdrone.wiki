@@ -68,14 +68,6 @@ Focus on agentic workflows.
 <br>
 
 
-# My personal take on "AI"
-
-
-AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
-- [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
-
-<br>
-
 
 
 
