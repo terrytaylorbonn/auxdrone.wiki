@@ -34,6 +34,7 @@ Note the following:
 
 ![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
+<br>
 
 ## Avoiding the hype and misconceptions
 
