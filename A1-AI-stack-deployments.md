@@ -34,15 +34,18 @@
 <br> 
 
 
-## Deploy list (Render, etc)
+## Deploy list (HF, Render, etc)
 
-Demo deployments were created by modifing a Youtube demo as recommended by ChatGPT. 
-- Deployment 3 #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
-- Deployment 2 #382 pydantic
-- Deployment 1 #379 mcp 
+List 
+- 4 (ON) #491 (2c.2c) HF Sentiment with Gradio UI
+- 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
+- 2 (XX) #382 pydantic
+- 1 (XX) #379 mcp 
 
-Note: Deployments suspended (turned off).
 
+<br>
+
+###  #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522
 
 <br>
 
