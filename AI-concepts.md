@@ -77,6 +77,7 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
 
 ------------
 
+# NOTES2
 
 See also (these pages were deleted from the right panel 25.0326)
  - Substack post https://substack.com/home/post/p-159905032
@@ -152,12 +153,9 @@ Thus this AI API sandbox
 
 
 
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
 ----
 
-# NOTES
+# NOTES1
 
 
 
