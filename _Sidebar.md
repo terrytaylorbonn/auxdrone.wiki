@@ -20,7 +20,7 @@
 
 **[AI stacks (+RAG/Tools/MCP)](AI-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- A0 [AI stack concepts](A0-localhost-partial-stacks) 25.0519
+- A0 [AI stack concepts](A0-localhost-partial-stacks)
 - A1-1 [LLMs (from scratch)](LLMs-from-scratch) 
 - A1-2 [LLMs (train/fine-tune)](LLMs) 
 - A1-3 [PRIVATE (test) AI stack deploys](Local-deployments) 
