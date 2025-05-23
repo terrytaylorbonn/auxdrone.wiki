@@ -34,7 +34,17 @@ Throughout this wiki and docs, I compare the following 2 concepts:
 
 <br>
 
-## AI is a lot of hype
+## AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABALISTIC MATCHING ANSWER TO YOUR QUESTIONS
+
+
+Note the following:
+- P1: The base model is simply an unintelligent token generator. It takes input and computes the most probable required output token (word). Then does this over and over until a complete answer is computed. 
+- P2: The base model "wrapper" makes it easier to interact with the base.
+
+![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
+
+
+
 - I studied the answer sheet for my Chinese drivers license test. I internalized the answer sheet. That’s what an LLM base model does. Its “trained” (weights) on the answers, and can then answer the questions. That’s “AI”.
 - AI simply selects the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
 - The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Reminds me of the blockchain industry.
@@ -47,13 +57,6 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 
 
 
-
-
-Note the following:
-- P1: The base model is simply an unintelligent token generator. It takes input and computes the most probable required output token (word). Then does this over and over until a complete answer is computed. 
-- P2: The base model "wrapper" makes it easier to interact with the base.
-
-![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
 
 
