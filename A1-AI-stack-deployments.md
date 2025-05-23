@@ -1,6 +1,6 @@
 25.0522 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# A1-4 PUBLIC ($/sec) AI stack deploys
+# A1-4 PUBLIC AI stack deploys
 
 <br> 
 
@@ -14,8 +14,8 @@
 
 ## Summary 
 - Public external access to UI and (possibly) agent/model API
-  - Security?
-  - Billing?
+  - **Security**
+  - **Billing**
 - deploy model to hugging face, etc
   - Possibly local deploy?
   - without the agent would deploy gradio UI along with model to same place probably
