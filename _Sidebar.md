@@ -40,7 +40,7 @@
 -->
 
 
-**[Tech stacks (REST/GQL)](Tech-stacks) (MERN)**
+**[Tech (MERN) stacks](Tech-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
