@@ -6,10 +6,9 @@
 
 <br>
 
-## Tim blog "How I'd study AI" (answer: spend endless time on details)
+## The productivity bar has been raised... and many experts themselves dont realize it
 
-
-Here is a recent video from a top blogger Tim. He churns out videos at a pretty high rate... he obviously has a team supporting him. I like his channel because he focuses on the big picture... (unfortunately he often does not pay attention to getting the details all correct)... he focuses on output. 
+Tim blog "How I'd study AI" (answer: spend endless time on details). He churns out videos at a pretty high rate... he obviously has a team supporting him. I like his channel because he focuses on the big picture... (unfortunately he often does not pay attention to getting the details all correct)... he focuses on output. 
 
 But in this video he's telling others to first focus on the nitty gritty Python details (typical approach of formal teaching). Its worth reading the comments in the video post:
 - How I'd Learn ML/AI FAST If I Had to Start Over [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=8xUher8-5_Q
