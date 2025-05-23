@@ -5,7 +5,7 @@
 **[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
   - [About the author](About-the-author) 
   - [Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w) (OUTDATED) 
-  - [Concepts](AI-concepts) (25.0324) (OUTDATED)  
+  - [Concepts](AI-concepts) (OUTDATED)  
     - [How NOT to study AI](How-NOT-to-study-AI)
 
 <!--     
