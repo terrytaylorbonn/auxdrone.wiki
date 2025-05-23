@@ -2,7 +2,7 @@
 
 <br>
 
-# How to study AI?
+# How to learn AI?
 
 Answer: Hands-on. Until you have hands-on, you will be misled and confused by the hype.
 
@@ -10,7 +10,7 @@ But: Study from TOP down. That means using AI (Copilot, CHatGPT, etc) to minimiz
 
 <br>
 
-# Using ZIPTIEAI to learn LLMs
+# Using ZIPTIEAI to learn AI (LLMs)
 
 VIDEO (OUTDATED) https://www.youtube.com/watch?v=GA8k5JPQj0w
 
@@ -20,7 +20,7 @@ VIDEO (OUTDATED) https://www.youtube.com/watch?v=GA8k5JPQj0w
 
 <br>
 
-# How NOT to study
+# How NOT to learn AI
 
 <br>
 
