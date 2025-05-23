@@ -6,10 +6,10 @@
   - [About the author](About-the-author) 
   - [Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w) (OUTDATED) 
   - [Concepts](AI-concepts) (OUTDATED)  
+    - [AI hype and misconceptions](How-NOT-to-study-AI)  
 
 
 <!--   
-    - [How NOT to study AI](How-NOT-to-study-AI)  
   - [Deployments](Deployments-overview) (25.0324)
 
 - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
@@ -28,17 +28,6 @@
 - A1-4 [PUBLIC AI stack deploys](A1-AI-stack-deployments)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
-<!--
-  - **[S1 #290 Express/Vite](Stack-1-290)**
-  - **[S2 #262 GraphQL Trav](Stack-2-262)**
-  - [S3 #290b Devtamin CRUD](Stack-3-290b)
-  - [S4 #267 TW Dave Rocketman](Stack-4-267)
-  - [S5 #261 Dave DDRepairs](Stack-5-261)
-  - [FE6 #285 Hoobank](Stack-6-285)
-  - [FE7 #273 Vue test](Stack-7-273) 25.0312
-  - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
-  - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
--->
 
 
 <!--
@@ -56,6 +45,19 @@
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
 - D2 [Stack docs](Main-doc-deployments)
+
+<!--
+  - **[S1 #290 Express/Vite](Stack-1-290)**
+  - **[S2 #262 GraphQL Trav](Stack-2-262)**
+  - [S3 #290b Devtamin CRUD](Stack-3-290b)
+  - [S4 #267 TW Dave Rocketman](Stack-4-267)
+  - [S5 #261 Dave DDRepairs](Stack-5-261)
+  - [FE6 #285 Hoobank](Stack-6-285)
+  - [FE7 #273 Vue test](Stack-7-273) 25.0312
+  - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
+  - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
+-->
+
 
 <!-- 
   - 4.1 [Websites](Website-deployments)
