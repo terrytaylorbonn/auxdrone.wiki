@@ -12,7 +12,7 @@ But: Study from TOP down. That means using AI (Copilot, CHatGPT, etc) to minimiz
 
 # Using ZIPTIEAI to learn AI (LLMs)
 
-THIS VIDEO IS OUTDATED.... I NEED TO REDO https://www.youtube.com/watch?v=GA8k5JPQj0w
+A few months ago I made a vidoe overview of AI on ZiptieAI. I need to create a totally new version (OUTDATED version https://www.youtube.com/watch?v=GA8k5JPQj0w).
 
 <br>
 
