@@ -13,6 +13,7 @@
 
 Building LLMs
 - #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
+- #497c_AI_concepts+examples_v05_25.0518
 - [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories) <br>
    ![image](https://github.com/user-attachments/assets/077a7149-f44a-426f-81ad-eb824b517d5c)
 - [#387_()\_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
