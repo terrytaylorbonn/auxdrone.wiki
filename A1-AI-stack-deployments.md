@@ -1,8 +1,10 @@
 25.0522 (0508) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-<br>
+# A1-4 PUBLIC ($/sec) AI stack deploys
 
-# References 
+<br> 
+
+## References 
  - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
 
 
@@ -10,7 +12,7 @@
 
 
 
-# Summary 
+## Summary 
 - Public external access to UI and (possibly) agent/model API
   - Security?
   - Billing?
@@ -32,7 +34,7 @@
 <br> 
 
 
-# Latest (AI stack) deployments (RENDER)
+## Deploy list (Render, etc)
 
 Demo deployments were created by modifing a Youtube demo as recommended by ChatGPT. 
 - Deployment 3 #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
