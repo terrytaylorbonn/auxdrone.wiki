@@ -4,7 +4,7 @@
 
 <br>
 
-**These output of this section would be more educational than for deployment.**
+**These output of this section is educational (to understand the math, not for deployment).**
 
 ![image](https://github.com/user-attachments/assets/f0df230a-e4ee-4f51-ad01-04fa5d1dc6b6)  ![image](https://github.com/user-attachments/assets/24df7b8e-431b-442e-bd9a-3e33335058b6)
 
