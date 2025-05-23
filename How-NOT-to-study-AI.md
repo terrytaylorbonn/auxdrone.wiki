@@ -1,5 +1,39 @@
 25.0523 (0515)
 
+
+## My personal take on "AI" (LLMs)
+
+
+Throughout this wiki and docs, I compare the following 2 concepts:
+- (below left) Library front desk where you ask librarian for assistance in extracting required info from books (unintelligent sources of info)
+- (below right) AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of info)
+
+
+
+![image](https://github.com/user-attachments/assets/d98f5e41-64e2-4e53-86fc-ad3d686950f4)
+
+
+<br>
+
+Note the following:
+- P1: The base model is simply an unintelligent token generator. It takes input and computes the most probable required output token (word). Then does this over and over until a complete answer is computed. 
+- P2: The base model "wrapper" makes it easier to interact with the base.
+
+![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
+
+<br>
+
+## Caution: Avoid the hype and misconceptions
+
+AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
+- [AI hype and misconceptions](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
+
+
+
+
+<br>
+
+
 # AI hype and misconceptions
 
 
