@@ -35,9 +35,9 @@ Note the following:
 ![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
 
-#### CAUTION: Avoid the hype and misconceptions
+## Avoiding the hype and misconceptions
 
-AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
+AI tools have no intelligence. They are simulated, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
 - [AI hype and misconceptions](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
 
 
