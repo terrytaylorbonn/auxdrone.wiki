@@ -4,6 +4,16 @@
 
 <br>
 
+LCM/SONAR: The future of AI?  
+
+[youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
+
+![image](https://github.com/user-attachments/assets/38e23578-d331-42d1-985b-d3fc79a0cf4b)
+
+
+
+<br> 
+
 For a conceptual overview, see 
 - Substack post https://substack.com/home/post/p-159905032 <br> ![image](https://github.com/user-attachments/assets/7d2d2e2f-9629-4ba1-8e34-ad0887a69ecd)
 - doc #333_ai_api_concepts_ZAI_v03_25.0324 (in [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) <br> ![image](https://github.com/user-attachments/assets/d76e5731-00b7-43cb-9cf5-9454f9ee6c3c)
