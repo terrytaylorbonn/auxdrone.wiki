@@ -15,7 +15,7 @@ AI allows you to focus on the big picture. To complete more from TOP down. That 
 
 <br>
 
-# Using ZIPTIEAI
+## Using ZIPTIEAI
 
 A few months ago I made a vidoe overview of AI on ZiptieAI. I need to create a totally new version (OUTDATED version https://www.youtube.com/watch?v=GA8k5JPQj0w).
 
@@ -30,7 +30,7 @@ A few months ago I made a vidoe overview of AI on ZiptieAI. I need to create a t
 <br>
 
 
-## Typical College courses
+## A recent College courses
 
 I recently took a community college class that discouraged AI usage. I was supposed to spend hours figuring out how to do low level assignments to earn "points". With outdated demos with limited info (that I was supposed to struggle to figure out). 
 
@@ -42,11 +42,6 @@ AI excels at tasks that humans dont, and will enable humans (unburdened by cumbe
 The meeting focusd on the second point.
 
 <br>
-
-
-
-
-
 
 ## Tim blog "How I'd study AI" (answer: spend endless time on details)
 
