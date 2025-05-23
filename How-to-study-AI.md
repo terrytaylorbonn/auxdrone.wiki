@@ -10,6 +10,12 @@ But: Study from TOP down. That means using AI (Copilot, CHatGPT, etc) to minimiz
 
 <br>
 
+# Using ZIPTIEAI to learn LLMs
+
+https://www.youtube.com/watch?v=GA8k5JPQj0w
+
+<br>
+
 ## Tim blog "How I'd study AI" (answer: spend endless time on details)
 
 I will publish in maybe a month my own plan on how to learn AI (what I would have done differently). 
