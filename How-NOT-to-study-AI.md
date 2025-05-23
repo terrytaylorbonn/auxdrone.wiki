@@ -18,6 +18,11 @@ ON PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
 ## My personal take on "AI" (LLMs)
 
 
+AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
+
+
+
+
 Throughout this wiki and docs, I compare the following 2 concepts:
 - (below left) Library front desk where you ask librarian for assistance in extracting required info from books (unintelligent sources of info)
 - (below right) AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of info)
@@ -35,12 +40,6 @@ Note the following:
 
 ![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
-<br>
-
-## Caution: Avoid the hype and misconceptions
-
-AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
-- [AI hype and misconceptions](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
 
 
 
