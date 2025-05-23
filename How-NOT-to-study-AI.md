@@ -7,6 +7,9 @@
 ON PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
 - 1 not using vendor-lockin AI tools (like Framer.com) to create sites, but 
 - 2 using assistants like ChatGPT and Copilot to generate what I want. I remain in control at all times.
+- 3 keeping control is important because 
+  - AI has no intelligence.. just dumb machines. 
+  - Avoiding vendor lockin to dumb machines.
 
 <br/>
 
