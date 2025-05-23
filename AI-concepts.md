@@ -4,7 +4,7 @@
 
 #### THIS PAGE IS WIP (work in progress)
 
-You need to use it, not understand the theory. Need practical experience.
+You need to use it, not understand the theory. Need practical experience. Because when used correctly it will raise your productivity..
 
 
 <br>
