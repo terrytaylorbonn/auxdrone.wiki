@@ -12,11 +12,18 @@ NEAR END OF PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
   - AI has no intelligence.. just dumb machines. 
   - Avoiding vendor lockin to dumb machines.. that will disappoint you.
 
+toc
+- 1 AI tools (LLMs) have no intelligence
+- 2 AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
+- 3 Many of the most famous experts are misleading you
+
+
+
 <br/>
 
 
 
-## AI tools (LLMs) have no intelligence
+## 1 AI tools (LLMs) have no intelligence
 
 
 AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
@@ -35,7 +42,7 @@ Throughout this wiki and docs, I compare the following 2 concepts:
 
 <br>
 
-## AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
+## 2 AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
 
 
 Note the following:
@@ -57,16 +64,10 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 ![image](https://github.com/user-attachments/assets/d169ba25-ccce-4906-b20b-7b9b41ec63ac)
 
 
-
-
-
-
-
-
 <br>
 
 
-## Many of the most famous experts are misleading you
+## 3 Many of the most famous experts are misleading you
 
 
 because hype is really profitable (when the general public does not understand the tech)
