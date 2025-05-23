@@ -6,6 +6,15 @@
 
 <br>
 
+## Future jobs require "going wide"
+
+AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
+- [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
+
+<br>
+
+
+
 ## The productivity bar has been raised... and many experts themselves dont realize it
 
 Tim blog "How I'd study AI" (answer: spend endless time on details). He churns out videos at a pretty high rate... he obviously has a team supporting him. I like his channel because he focuses on the big picture... (unfortunately he often does not pay attention to getting the details all correct)... he focuses on output. 
@@ -36,13 +45,6 @@ Focus on agentic workflows.
 ![image](https://github.com/user-attachments/assets/f7058554-561e-4a13-a5a5-9a7136262d26)
 
 
-
-<br>
-
-## Future jobs
-
-AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
-- [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
 
 <br>
 
