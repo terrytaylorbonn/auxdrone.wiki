@@ -29,7 +29,7 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 
 # Why I switched my focus to LLMs (2025 Jan)
 
-I myself started focusing on LLMs at the start of 2025 while working on this section of this wiki: [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN). I started to doubt the value of spending the time to learn all the tech stacks in detail, and instead thought maybe I should be focusing more on the AI ASSISTANTS that could help me automate this. Not using vendor-lockin AI tools (like Framer.com) to create sites, but using assistants like ChatGPT and Copilot to generate what I want. I started using these tools and was amazed at how useful and empowering they were. They could do 2 things
+I myself started focusing on LLMs at the start of 2025 while working on this section of this wiki: [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN). I started to doubt the value of spending the time to learn all the tech stacks (or even one of them) in detail, and instead thought maybe I should be focusing more on the AI ASSISTANTS that could help me automate this. Not using vendor-lockin AI tools (like Framer.com) to create sites, but using assistants like ChatGPT and Copilot to generate what I want. I started using these tools and was amazed at how useful and empowering they were. They could do 2 things
 - 1 Answer my questions on how to do something (rather than me rummaging thru crap product docs)
 - 2 Find answers to errors (rather than having to look thru StackOverflow etc)
 
