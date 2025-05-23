@@ -3,6 +3,11 @@
 # AI hype and misconceptions
 
 
+So if AI really is an unintelligent source of info that could be compared to a librarian that helps you, would you really trust an AI driven car with your life? (disclaimer: AI in this wiki is about LLM's for processing language, not the type of AI driving a car; still the non-intelligence of both AI cases is similar).
+
+![image](https://github.com/user-attachments/assets/8a93aea7-5671-4b14-85b3-d5e3fbe82a73)
+
+
 
 
 
