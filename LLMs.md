@@ -10,11 +10,11 @@
 
 <br>
 
+# TRAIN
+- xxx
 
 
-
-
-# 3 Fine-tuned local
+# FINE-TUNE
 
 - [#492_hface_course_HFACE_v02_25.0519](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - #425_()_hugging_face_v02_25.0121 ??
