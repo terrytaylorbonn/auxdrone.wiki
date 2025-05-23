@@ -1,4 +1,4 @@
-25.0318 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0522 (0318) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 #### The doc URL list is below the diagram.
 
@@ -7,12 +7,19 @@
 There following describes the main doc types: 
 <!-- this page lists the doc deployments (WIP). *The docs are the main focus (and what I have the most experience with), but will be the last part of the sandbox to be completed.* -->
 
+  - 4.1 [Websites](Website-deployments)
+    - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
+  - 4.2 [API docs](API-doc-deployments) 25.0312
+  - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
+     - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
+
+<!--
 - xxx(4.0) [Core intel (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-intel)
 - (4.1) [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-deployments)
 - (4.2) [API docs](https://github.com/terrytaylorbonn/auxdrone/wiki/API-doc-deployments)
 - xxx(4.4) [AI docs: CHAT (+RAG)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs) 
 - (4.3) [AI docs: REASON-GEN](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-docs-reasoning-generate)
-
+-->
 
 <br>
 
