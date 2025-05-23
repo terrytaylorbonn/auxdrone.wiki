@@ -48,10 +48,8 @@ List
 ### 4 #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522
 
  
-![image](https://github.com/user-attachments/assets/4a6a2d05-3dbe-435f-b970-23ec4e07c553)
+![image](https://github.com/user-attachments/assets/2141317e-f116-48db-a85a-d1276b6cef78)
 
- 
-![image](https://github.com/user-attachments/assets/bb29d066-323b-4bb6-969e-682443dbc544)
 
 
 
