@@ -11,13 +11,7 @@
 
 <br>
 
-# TRAIN
-- xxx
-
-<br>
-
-# FINE-TUNE
-
+# Training/fine-tuning LLMs
 - #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 chater 2 
 - [#492_hface_course_HFACE_v02_25.0519](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - #425_()_hugging_face_v02_25.0121 ??
