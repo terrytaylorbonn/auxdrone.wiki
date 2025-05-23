@@ -17,7 +17,7 @@ NEAR END OF PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
 toc
 - 1 AI tools (LLMs) have no intelligence
 - 2 AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
-- 3 Many of the most famous experts are misleading you
+- 3 Many of the most famous experts are intentionally misleading you
 
 
 
