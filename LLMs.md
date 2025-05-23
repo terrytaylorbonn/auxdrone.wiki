@@ -12,24 +12,7 @@
 
 
 
-Overview  
-- #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
-- #421_()_platform_docs_OPENAI_v01_25.0120.docx junk?? (assistants)
-- #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
-- #389_()_hugface_demos_GPT_v01_25.0515 9 pages , 7 steps, gradio, inference failed
-- (DEPLOY) #385D_(BINGO)_deploy_openai_agents_sdk_GPT_v01_25.0513 (1)
 
-
-<br>
-
-
-# 2 Local LLM (HugFace)
-
-- #492_hface_course_HFACE_v02_25.0519
-- (WSL ok, WIN11 fail) #390_(BINGO)_gpt2_in_wsl2_local_GPT_WITTEVEEN_v03_25.0518.docx
-
-
-<br><br> 
 
 # 3 Fine-tuned local
 
