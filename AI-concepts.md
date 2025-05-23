@@ -4,8 +4,8 @@
 
 
 Throughout this wiki and docs, I compare the following 2 concepts:
-- Library front desk where you ask librarian for assistance in extracting required info from books (unintelligent sources of info)
-- AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of info)
+- (below left) Library front desk where you ask librarian for assistance in extracting required info from books (unintelligent sources of info)
+- (below right) AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of info)
 
 
 
