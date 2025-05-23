@@ -2,9 +2,7 @@
 
 <!-- On this wiki [page](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI) I post comments about how you dont need to develop your own models. So, logically, in this section I talk about how to do just that :). -->
 
-# ONLY TRAIN/FINE-TUNE
-
-THIS PAGE IS ROUGH DRAFT.. WIP....
+# A1-2 LLMs (train/fine-tune)
 
 
 ![image](https://github.com/user-attachments/assets/e19ba051-e029-40cf-b79f-fc1262fac7a2)
