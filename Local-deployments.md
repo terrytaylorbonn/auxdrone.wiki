@@ -38,7 +38,7 @@
 - [#369_()\_ai_cookbook_mcp_EBBELAAR_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Excellent demo of MCP. Contains the client side implementation that I having been wanting to implement, but this is the first demo I have found that has the detail I needed.
 - [#368_()\_groq_cookbook_GROQ_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Going through the Groq cookbook. My lab notes in this doc show that running AI without programming skills isn't going to happen anytime soon.
  
-Overview  
+(Overview)
 - #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx junk?? (assistants)
 - #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
@@ -46,9 +46,7 @@ Overview
 - (DEPLOY) #385D_(BINGO)_deploy_openai_agents_sdk_GPT_v01_25.0513 (1)
 
 
-<br>
-
-Local LLM (HugFace)
+(Local LLM (HugFace))
 
 - #492_hface_course_HFACE_v02_25.0519
 - (WSL ok, WIN11 fail) #390_(BINGO)_gpt2_in_wsl2_local_GPT_WITTEVEEN_v03_25.0518.docx
