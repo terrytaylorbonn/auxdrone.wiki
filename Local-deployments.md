@@ -1,15 +1,15 @@
 25.0522
 
 
-<br>
+# A1-3 PRIVATE (test) AI stack deploys
 
-# References 
+## References 
  - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
 
 
 <br>
 
-# Summary  
+## Summary  
 
 - LOCAL/REMOTE LLM = brains
 - LOCAL Agents bring the deterministic workflow control
@@ -28,7 +28,7 @@
 
 <br>
 
-# Latest (AI stack) localhost test demos
+## Latest (AI stack) localhost test demos
 
 - [#380_(OK)\_research_agent_pydanticai_WITTEVEEN_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). PydanticAI COLAB.
 - [#377_()\_examples_PYDANTIC_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
