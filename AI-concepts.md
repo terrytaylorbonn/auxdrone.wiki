@@ -36,7 +36,7 @@ Note the following:
 
 <br>
 
-## Avoiding the hype and misconceptions
+## Caution: Avoid the hype and misconceptions
 
 AI tools have no intelligence. They are simulated, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
 - [AI hype and misconceptions](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
