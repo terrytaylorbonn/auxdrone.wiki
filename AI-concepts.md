@@ -9,6 +9,13 @@
 <br>
 
 
+See also (these pages were deleted from the right panel 25.0326)
+ - Substack post https://substack.com/home/post/p-159905032
+ - [AI concepts demo](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts-demo) 25.0312
+ - [Sandbox as a tutorial series](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-as-a-tutorial-series)
+
+
+<br>
 
 My personal take on "AI"
 
@@ -36,13 +43,6 @@ For a conceptual overview, see
 
 <br>
 
-See also (these pages were deleted from the right panel 25.0326)
- - Substack post https://substack.com/home/post/p-159905032
- - [AI concepts demo](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts-demo) 25.0312
- - [Sandbox as a tutorial series](https://github.com/terrytaylorbonn/auxdrone/wiki/Sandbox-as-a-tutorial-series)
-
-
-<br>
 
 This page sums up my personal take on AI.
 
@@ -91,7 +91,6 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
 
 <br>
 
-## EMBRACE THE FUTURE! 
 
 
 <!--  =====================================================================================
