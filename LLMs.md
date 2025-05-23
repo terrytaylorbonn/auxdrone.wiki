@@ -1,4 +1,4 @@
-25.0521 (0515) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0522 (0515) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- On this wiki [page](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI) I post comments about how you dont need to develop your own models. So, logically, in this section I talk about how to do just that :). -->
 
@@ -15,11 +15,6 @@ THIS PAGE IS ROUGH DRAFT.. WIP....
 
 
 Overview  
-- 2 Local LLM (HugFace)
-- 3 Fine-tuned local (Hugface)
-- 4 Building (very basic) LLMs from scratch (Karpathy)
-
-xxxx
 - #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx junk?? (assistants)
 - #420_()_gemini_api_qs_GOOGLE_v01_25.0120.docx
