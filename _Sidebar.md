@@ -5,7 +5,7 @@
 **[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
   - [About the author](About-the-author) 
   - [How to study LLMs](How-to-study-AI)
-  - [LLM concepts](AI-concepts) (OUTDATED)  
+  - [LLM concepts](AI-concepts)  
     - [AI hype and misconceptions](How-NOT-to-study-AI)  
 
 
@@ -21,7 +21,7 @@
 
 **[AI stacks (+RAG/Tools/MCP)](AI-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- A0 [AI stack concepts](A0-localhost-partial-stacks) (OUTDATED) 
+- A0 [AI stack concepts](A0-localhost-partial-stacks) 
 - A1-1 [LLMs (from scratch)](LLMs-from-scratch) 
 - A1-2 [LLMs (train/fine-tune)](LLMs) 
 - A1-3 [PRIVATE AI stack deploys](Local-deployments) 
