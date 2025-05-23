@@ -1,9 +1,9 @@
-25.0522 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0523 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br>
 
-The AI stack half of the sandbox is all about showing how to use basic AI tools to solve problems. More of a practical approach (no hype) rather than visionary (hype). 
+The AI (LLM) stack half of the sandbox is all about showing how to use basic AI tools (LLMs) to solve problems. More of a practical approach (no hype) rather than visionary (hype). 
 - [Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)
 
 
