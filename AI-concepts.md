@@ -36,11 +36,11 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
 <br>
 <br>
 <br>
-<br>
+<br><br><br><br><br><br><br><br><br><br>
+
 
 ------------
 
-<br><br><br><br><br><br><br><br><br>
 
 See also (these pages were deleted from the right panel 25.0326)
  - Substack post https://substack.com/home/post/p-159905032
