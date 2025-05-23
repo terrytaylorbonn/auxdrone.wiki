@@ -6,7 +6,7 @@
   - [About the author](About-the-author) 
   - [How to learn AI](How-to-study-AI)
   - [Why learn AI (LLMs)](AI-concepts)  
-    - [AI hype and misconceptions](How-NOT-to-study-AI)  
+  - [AI hype and misconceptions](How-NOT-to-study-AI)  
 
 
 <!--   
