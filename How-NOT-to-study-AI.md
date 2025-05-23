@@ -15,7 +15,7 @@ ON PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
 
 
 
-## AI tools (LLMs) have no intelligency
+## AI tools (LLMs) have no intelligence
 
 
 AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
@@ -47,22 +47,10 @@ Note the following:
 <br>
 
 
-## There's a lack of understanding xxxxxxAI hype and misconceptions
+## Hype is really profitable (when the general public does not understand the tech)
 
 
 So if AI really is an unintelligent source of info that could be compared to a librarian that helps you, would you really trust an AI driven car with your life? (disclaimer: AI in this wiki is about LLM's for processing language, not the type of AI driving a car; still the non-intelligence of both AI cases is similar).
-
-![image](https://github.com/user-attachments/assets/8a93aea7-5671-4b14-85b3-d5e3fbe82a73)
-
-
-
-
-
-<br>
-
-
-
-
 
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?). Without programming skills you are at their mercy ("vendor lockin").
 
