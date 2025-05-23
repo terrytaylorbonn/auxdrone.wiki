@@ -3,6 +3,7 @@
 #### This page is a mess... kind of a hodgepodge (how do you spell that? :) ) of various snippets... will clean up later.
 
 
+![image](https://github.com/user-attachments/assets/bf6a34cf-d837-4498-ad7e-51aa83883114)
 
 
 
