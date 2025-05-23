@@ -1,6 +1,6 @@
 25.0522 (0522) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-A1-1 LLMs from scratch (Karpathy)
+# A1-1 LLMs from scratch (Karpathy)
 
 **These output of this section would be more educational than for deployment.**
 
@@ -8,7 +8,6 @@ A1-1 LLMs from scratch (Karpathy)
 
 - #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
 
-# Building (very basic) LLMs from scratch (Karpathy)
 
 Building LLMs
 - [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories) <br>
