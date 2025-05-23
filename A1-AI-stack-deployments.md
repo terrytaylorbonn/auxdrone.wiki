@@ -12,7 +12,7 @@
 
 
 
-## Summary 
+## Concepts
 - Public external access to UI and (possibly) agent/model API
   - **Security**
   - **Billing**
