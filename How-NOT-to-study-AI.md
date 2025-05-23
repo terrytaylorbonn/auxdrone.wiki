@@ -6,6 +6,8 @@
 
 <br/>
 
+ON PREVIOUS PAGE at start i said "when used correctly it will raise your productivity". but when used incorrectly, it can cost you a lot (in extreme cases your life).
+
 NEAR END OF PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
 - 1 using assistants like ChatGPT and Copilot to generate what I want. I remain in control at all times.
 - 2 keeping control is important because 
