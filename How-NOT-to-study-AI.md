@@ -2,6 +2,8 @@
 
 # AI hype and misconceptions
 
+<br>
+
 25.0522 The AI hype trains are taking different tracks!
 [Maximilian Schwarzmüller](https://www.youtube.com/@maximilian-schwarzmueller)
 https://www.youtube.com/watch?v=0YZvqWqRvUw
@@ -9,6 +11,8 @@ https://www.youtube.com/watch?v=0YZvqWqRvUw
 25.0522  How LinkedIn Became The CRINGIEST Professional Platform
 [CodeHead](https://www.youtube.com/@codehead01)
 https://www.youtube.com/watch?v=zf5mJgDwLkM
+
+<br>
 
 
 ## AI is a lot of hype
