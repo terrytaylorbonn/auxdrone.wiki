@@ -41,6 +41,14 @@
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) (REST/GQL APIs)  <!-- = FE+(BE)+(DB) -->
+- D2 [Stack docs](Main-doc-deployments)
+  - 4.1 [Websites](Website-deployments)
+    - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
+  - 4.2 [API docs](API-doc-deployments) 25.0312
+  - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
+     - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
+
+<!--
   - **[S1 #290 Express/Vite](Stack-1-290)**
   - **[S2 #262 GraphQL Trav](Stack-2-262)**
   - [S3 #290b Devtamin CRUD](Stack-3-290b)
@@ -50,12 +58,8 @@
   - [FE7 #273 Vue test](Stack-7-273) 25.0312
   - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
   - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
-- D2 [Stack docs](Main-doc-deployments)
-  - 4.1 [Websites](Website-deployments)
-    - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
-  - 4.2 [API docs](API-doc-deployments) 25.0312
-  - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
-     - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
+-->
+
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
