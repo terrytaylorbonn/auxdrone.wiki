@@ -26,6 +26,9 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
  
 ![image](https://github.com/user-attachments/assets/d169ba25-ccce-4906-b20b-7b9b41ec63ac)
 
+<br>
+
+
 ## LCM/SONAR: The future of AI?  
 
 [youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
@@ -36,10 +39,10 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 
 <br> 
 
+## Tim blog "How I'd study AI" (answer: spend endless time on details)
+
 I will publish in maybe a month my own plan on how to learn AI (what I would have done differently). 
 What I needed most was a big picture website like this sandbox.
-
-
 
 Here is a recent video from a top blogger Tim. He churns out videos at a pretty high rate... he obviously has a team supporting him. I like his channel because he focuses on the big picture... (unfortunately he often does not pay attention to getting the details all correct)... he focuses on output. 
 
