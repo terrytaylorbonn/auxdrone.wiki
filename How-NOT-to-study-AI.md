@@ -29,15 +29,7 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 <br>
 
 
-## LCM/SONAR: The future of AI?  
 
-[youtu.be/Le86PMGK2Uk?t=384](https://youtu.be/Le86PMGK2Uk?t=384)
-
-![image](https://github.com/user-attachments/assets/38e23578-d331-42d1-985b-d3fc79a0cf4b)
-
-
-
-<br> 
 
 ## Tim blog "How I'd study AI" (answer: spend endless time on details)
 
