@@ -8,11 +8,11 @@
 
 ![image](https://github.com/user-attachments/assets/f0df230a-e4ee-4f51-ad01-04fa5d1dc6b6)  ![image](https://github.com/user-attachments/assets/ad667ea3-8f34-4159-8be3-b5e173ee7fc3)
 
-- #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
 
 <br>
 
 Building LLMs
+- #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
 - [#386_()\_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories) <br>
    ![image](https://github.com/user-attachments/assets/3f57c5ba-0952-492e-b927-b6358aa76370)
 - [#387_()\_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
