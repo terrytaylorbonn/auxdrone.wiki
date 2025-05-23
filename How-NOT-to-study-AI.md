@@ -1,5 +1,7 @@
 25.0523 (0515)
 
+# AI hype and misconceptions
+
 25.0522 The AI hype trains are taking different tracks!
 [Maximilian Schwarzmüller](https://www.youtube.com/@maximilian-schwarzmueller)
 https://www.youtube.com/watch?v=0YZvqWqRvUw
