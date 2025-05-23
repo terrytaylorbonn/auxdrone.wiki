@@ -5,7 +5,7 @@
 **[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
   - [About the author](About-the-author) 
   - [How to study LLMs](How-to-study-AI)
-  - [AI (LLM) concepts](AI-concepts)  
+  - [Why study (LLM) concepts](AI-concepts)  
     - [AI hype and misconceptions](How-NOT-to-study-AI)  
 
 
