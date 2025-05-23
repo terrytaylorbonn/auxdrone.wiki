@@ -71,15 +71,6 @@ A more accurate description for this can be found in the old space travel movies
 
 
 
-25.0522 The AI hype trains are taking different tracks!
-[Maximilian Schwarzmüller](https://www.youtube.com/@maximilian-schwarzmueller)
-https://www.youtube.com/watch?v=0YZvqWqRvUw
-
-25.0522  How LinkedIn Became The CRINGIEST Professional Platform
-[CodeHead](https://www.youtube.com/@codehead01)
-https://www.youtube.com/watch?v=zf5mJgDwLkM
-
-<br>
 
 
 ## AI is a lot of hype
@@ -93,11 +84,33 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
  
 ![image](https://github.com/user-attachments/assets/d169ba25-ccce-4906-b20b-7b9b41ec63ac)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+------
+
+25.0522 The AI hype trains are taking different tracks!
+[Maximilian Schwarzmüller](https://www.youtube.com/@maximilian-schwarzmueller)
+https://www.youtube.com/watch?v=0YZvqWqRvUw
+
+25.0522  How LinkedIn Became The CRINGIEST Professional Platform
+[CodeHead](https://www.youtube.com/@codehead01)
+https://www.youtube.com/watch?v=zf5mJgDwLkM
+
 <br>
-
-
-
-
 
 
 
