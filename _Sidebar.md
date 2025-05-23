@@ -6,9 +6,10 @@
   - [About the author](About-the-author) 
   - [Overview (Youtube)](https://www.youtube.com/watch?v=GA8k5JPQj0w) (OUTDATED) 
   - [Concepts](AI-concepts) (OUTDATED)  
-    - [How NOT to study AI](How-NOT-to-study-AI)
 
-<!--     
+
+<!--   
+    - [How NOT to study AI](How-NOT-to-study-AI)  
   - [Deployments](Deployments-overview) (25.0324)
 
 - [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
