@@ -18,6 +18,8 @@ AI allows you to focus on the big picture. To complete more from TOP down. That 
 
 A few months ago I made a vidoe overview of AI on ZiptieAI. I need to create a totally new version (OUTDATED version https://www.youtube.com/watch?v=GA8k5JPQj0w).
 
+<br>
+
 ## Tim blog "How I'd study AI" (answer: spend endless time on details)
 
 
