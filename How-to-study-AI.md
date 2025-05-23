@@ -27,7 +27,9 @@ THIS VIDEO IS OUTDATED.... I NEED TO REDO https://www.youtube.com/watch?v=GA8k5J
 
 ## Typical College courses
 
-I recently took a community college class that discouraged AI usage. It was the typical class where I was supposed to spend hours figuring out how to do low level assignments to earn "points". Outdated demos with limited info (that I was supposed to struggle for). No more. I not only use AI, but its a primary focus. 
+I recently took a community college class that discouraged AI usage. I was supposed to spend hours figuring out how to do low level assignments to earn "points". With outdated demos with limited info (that I was supposed to struggle to figure out). 
+
+Not again. I started to use AI to get things done. And then suddenly... AI (LLMs) was my primary focus. 
 
 AI excels at tasks that humans dont, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. A dev team I was working with a few years ago had a meeting where they discussed the new Git Copilot AI tool. They noted 2 main things
 - 1 Copilot made programming much quicker and easier. This was the future.
