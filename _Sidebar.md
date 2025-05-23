@@ -23,8 +23,8 @@
 - A0 [AI stack concepts](A0-localhost-partial-stacks)
 - A1-1 [LLMs (from scratch)](LLMs-from-scratch) 
 - A1-2 [LLMs (train/fine-tune)](LLMs) 
-- A1-3 [PRIVATE (test) AI stack deploys](Local-deployments) 
-- A1-4 [PUBLIC ($/sec) AI stack deploys](A1-AI-stack-deployments)
+- A1-3 [PRIVATE AI stack deploys](Local-deployments) 
+- A1-4 [PUBLIC AI stack deploys](A1-AI-stack-deployments)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 <!--
