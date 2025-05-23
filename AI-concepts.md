@@ -3,8 +3,13 @@
 #### This page is a mess... kind of a hodgepodge (how do you spell that? :) ) of various snippets... will clean up later.
 
 
-![image](https://github.com/user-attachments/assets/bf6a34cf-d837-4498-ad7e-51aa83883114)
+Throughout this wiki and docs, I compare the following 2 concepts:
+- Library front desk where you ask librarian for assistance in extracting required info from books (unintelligent sources of info)
+- AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of info)
 
+
+
+![image](https://github.com/user-attachments/assets/d98f5e41-64e2-4e53-86fc-ad3d686950f4)
 
 
 <br>
