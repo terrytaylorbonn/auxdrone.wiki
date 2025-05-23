@@ -15,7 +15,7 @@ ON PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
 
 
 
-## My personal take on "AI" (LLMs)
+## AI tools (LLMs) have no intelligency
 
 
 AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
@@ -47,7 +47,7 @@ Note the following:
 <br>
 
 
-# AI hype and misconceptions
+## There's a lack of understanding xxxxxxAI hype and misconceptions
 
 
 So if AI really is an unintelligent source of info that could be compared to a librarian that helps you, would you really trust an AI driven car with your life? (disclaimer: AI in this wiki is about LLM's for processing language, not the type of AI driving a car; still the non-intelligence of both AI cases is similar).
