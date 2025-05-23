@@ -2,6 +2,7 @@
 
 #### THIS PAGE IS WIP (work in progress)
 
+<br>
 
 Throughout this wiki and docs, I compare the following 2 concepts:
 - (below left) Library front desk where you ask librarian for assistance in extracting required info from books (unintelligent sources of info)
