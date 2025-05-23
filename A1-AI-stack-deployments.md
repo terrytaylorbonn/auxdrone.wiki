@@ -42,7 +42,7 @@ Overview
 - 2 (XX) #382 pydantic
 - 1 (XX) #379 mcp 
 
-XX = turned off for security/cost concerns (cost =  has a token that could incur $ for usage).
+XX = turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
 
 <br>
 
