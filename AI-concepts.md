@@ -58,9 +58,9 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
 
 <br>
 
-## Avoiding the hype and misconceptions
+## CAUTION: Avoid the hype and misconceptions
 
-AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being swindled. This wiki page sums up my opinions:
+AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
 - [AI hype and misconceptions](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
 
 
