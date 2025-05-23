@@ -18,5 +18,5 @@ Building LLMs
 - [#387_()\_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
 - TODO #388_()_makemore_KARPATHY_v01_25.0515, 2ya, 5 parts, 8 hours !!
 
-
+<br>
 
