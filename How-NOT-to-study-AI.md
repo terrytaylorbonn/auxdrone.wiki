@@ -6,7 +6,7 @@
 
 <br/>
 
-ON PREVIOUS PAGE at start i said "when used correctly it will raise your productivity". but when used incorrectly, it can cost you a lot (in extreme cases your life).
+
 
 NEAR END OF PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
 - 1 using assistants like ChatGPT and Copilot to generate what I want. I remain in control at all times.
@@ -80,7 +80,11 @@ So if AI really is an unintelligent source of info that could be compared to a l
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?). Without programming skills you are at their mercy ("vendor lockin").
 
 
-![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79) ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
+![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
+
+ON PREVIOUS PAGE at start i said "when used correctly it will raise your productivity". but when used incorrectly, it can cost you a lot (in extreme cases your life).
+
+![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
 <br>
 
