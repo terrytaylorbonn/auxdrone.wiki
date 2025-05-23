@@ -3,7 +3,7 @@
 
 # How to learn AI (LLMs)? 
 
-<br>
+<br/>
 
 
 ## Hands-on
