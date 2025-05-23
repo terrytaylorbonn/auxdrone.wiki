@@ -36,7 +36,7 @@
 
 ## Deployments (HF, Render, etc)
 
-Overview 
+Overview (XX = turned off for security/cost concerns)
 - 4 (ON) #491 (2c.2c) HF Sentiment with Gradio UI
 - 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
 - 2 (XX) #382 pydantic
