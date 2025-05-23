@@ -10,7 +10,7 @@
 
 <br>
 
-## Summary  
+## Concepts  
 
 - LOCAL/REMOTE LLM = brains
 - LOCAL Agents bring the deterministic workflow control
