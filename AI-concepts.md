@@ -21,7 +21,11 @@ Throughout this wiki and docs, I compare the following 2 concepts:
 
 <br>
 
+Note the following:
+- the model is simply an unintelligent token generator. It takes input and computes the most probable required output token (word). Then does this over and over until a complete answer is computed. 
+- xxx
 
+![image](https://github.com/user-attachments/assets/54a349b8-68a6-4291-8500-c52d15baa6c3)
 
 
 AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
