@@ -25,12 +25,6 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 - [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
 
 <br>
-<br>
-<br>
-<br>
-<br><br><br><br><br><br><br><br><br><br>
-
-------------
 
 This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software dev in an AI world. In the future devs will 
 
@@ -38,6 +32,15 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
 
 <br>
 
+
+<br>
+<br>
+<br>
+<br>
+
+------------
+
+<br><br><br><br><br><br><br><br><br>
 
 See also (these pages were deleted from the right panel 25.0326)
  - Substack post https://substack.com/home/post/p-159905032
