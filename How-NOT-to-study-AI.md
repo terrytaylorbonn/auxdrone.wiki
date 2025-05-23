@@ -9,22 +9,7 @@
 <br>
 
 
-Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?). Without programming skills you are at their mercy ("vendor lockin", one of Jensen's favorite concepts).
 
-
-![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79) ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
-
-<br>
-
-The following is the Google AI explanation of AI "hallucinations". The word "hallucination" is a carefully chosen marketing term. AI runs on binary machines, and does not have any consciousness. So if you input something that does not compute, the "simulation" of intelligence breaks down. Fails. The simulation fails.
-
-![image](https://github.com/user-attachments/assets/1abffcd9-207e-4872-be85-37b4cba8c8dd)
-
-A more accurate description for this can be found in the old space travel movies of the 1950's (when Robby the Robot babbled ["Does not compute, does not compute"](https://www.youtube.com/watch?v=sNhfT5Kg8Oc)). 
-
-![image](https://github.com/user-attachments/assets/45bc3a36-ac01-40ce-8a7f-9686879b5f29)
-
-<br>
 
 
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?). Without programming skills you are at their mercy ("vendor lockin", one of Jensen's favorite concepts).
