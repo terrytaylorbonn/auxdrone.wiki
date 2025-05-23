@@ -11,11 +11,11 @@ The AI stack half of the sandbox is all about showing how to use basic AI tools 
 
 ## Main sections
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 25.0519
+- A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 
 - A1-1 [LLMs (from scratch)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs-from-scratch)
 - A1-2 [LLMs (train/fine-tune)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs)
-- A1-3 [PRIVATE (test) AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
-- A1-4 [PUBLIC ($/sec) AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
+- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
+- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
 <!--
