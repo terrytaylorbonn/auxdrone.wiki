@@ -73,17 +73,17 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
 
-So if AI really is an unintelligent source of info that could be compared to a librarian that helps you, would you really trust an AI driven car with your life? On the previous page I stated that AI "when used correctly will raise your productivity". But when used incorrectly, it can cost you a lot (and in extreme cases, like when its driving your car, it can cost you your life).
+So if AI (LLMs) really is an unintelligent source of info that could be compared to a librarian and card catalog, would you really trust an AI driven car with your life? On the previous page I stated that AI "when used correctly will raise your productivity". But when used incorrectly, it will ruin your productivity (and in extreme cases, like when its driving your car, it could ruin or even end your life).
 
 ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
 <br>
 
-The following is the Google AI explanation of AI "hallucinations". The word "hallucination" is a carefully chosen marketing term. AI runs on binary machines, and does not have any consciousness. So if you input something that does not compute, the "simulation" of intelligence breaks down. Fails. The simulation fails.
+The following is a Google AI explanation of AI "hallucinations". The word "hallucination" is a carefully chosen marketing term. AI runs on binary machines, and does not have any consciousness. So if you input something that does not compute, the "simulation" of intelligence breaks down. Fails. The simulation fails.
 
 ![image](https://github.com/user-attachments/assets/1abffcd9-207e-4872-be85-37b4cba8c8dd)
 
-A more accurate description for this can be found in the old space travel movies of the 1950's (when Robby the Robot babbled ["Does not compute, does not compute"](https://www.youtube.com/watch?v=sNhfT5Kg8Oc)). 
+A more accurate description for this can be found in the old space travel movies of the 1950's. My favorite example is Robby the Robot's most beloved phrase ["Does not compute, does not compute"](https://www.youtube.com/watch?v=sNhfT5Kg8Oc)). 
 
 ![image](https://github.com/user-attachments/assets/45bc3a36-ac01-40ce-8a7f-9686879b5f29)
 
