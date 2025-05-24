@@ -10,7 +10,7 @@ Contents of this page
 
 
 
-<br>
+<br/>
 
 ## 1 Future jobs will require "going wider" (as always)
 
@@ -18,7 +18,7 @@ In the 1960s NASA engineers used slide rules. Then in the 1970s small calculator
 
 AI continues the tradition of new generaations of binary machines doing incredible things, freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less. [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this AI sandbox site is about.
 
-<br>
+<br/>
 
 
 
@@ -43,7 +43,7 @@ But in this video ["How I'd Learn ML/AI FAST If I Had to Start Over"](https://ww
 
 
 
-<br>
+<br/>
 
 ## 3 Why I switched my focus to LLMs (Jan 25)
 
