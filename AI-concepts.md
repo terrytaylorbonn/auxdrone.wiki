@@ -1,4 +1,4 @@
-25.0523 (0326,0226) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0524 (0326,0226) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # Why learn TO USE AI (LLMs) (WIP)
 
@@ -14,10 +14,10 @@ Contents of this page
 
 ## 1 Future jobs will require "going wider" (as always)
 
-Once nasa engineers used slide rules. Then calculators appeared.... and my classmates in middle school and I were amazed that we could make calculations that only engineers could make in the past.
+In the 1960s NASA engineers used slide rules. Then in the 1970s small calculators (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) appeared, and my classmates and I in middle school were amazed that we could make calculations with such speed that engineers could only dream of just a few years earlier.
 
-AI means binary machines doing incredible things (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) calculator when I was a kid), freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
-- [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this site is about.
+AI continues the tradition of new generaations of binary machines doing incredible things, freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less:
+- [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this AI sandbox site is about.
 
 <br>
 
