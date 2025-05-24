@@ -16,8 +16,7 @@
 
 
 #### Languages 
-- Russian, Ukrainian, Chinese, and German
-- [Basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
+- Russian, Ukrainian, Chinese, German, and [basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study).
 
 
 <!--
