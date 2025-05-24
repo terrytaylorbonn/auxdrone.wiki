@@ -64,11 +64,11 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 ## 3 The famous experts are misleading you
 
 
-Convincing people that they need the tech you create that they understand nothing about is quite profitable.
+Convincing people that they need the tech you create (and that they understand nothing about) is quite profitable.
 
 
 
-Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Instead, those like himself would make program skills no longer required. Yea, right. Sounds like those that said just a few years ago we'd all have self-driving cars in a few years. And anyone who has used Nvidia products (Jetsons devices or laptop GPUs) undoubtedly has experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?). Without programming skills you are at their mercy ("vendor lockin").
+Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. I guess they are just supposed to depened on what Jensen sells them (sounds like those that said just a decade ago that we'd all have self-driving cars in a few years). Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?), I for sure never want to experience "vendor lockin" with Nvidia.
 
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
