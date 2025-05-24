@@ -28,7 +28,6 @@ Another example of this is a recent expert blog "How I'd study AI". He churns ou
 But in this video he's telling others to first focus on the nitty gritty Python details (typical approach of formal teaching). Its worth reading the comments in the video post:
 - How I'd Learn ML/AI FAST If I Had to Start Over [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=8xUher8-5_Q
 
-<br>
 
 ### Comments on his video
 
@@ -57,12 +56,6 @@ I recently took a community college class in SW dev. The course was focusing on 
 
 
 <br>
-
-
-
-
-
-
 
 ## Why I switched my focus to LLMs (2025 Jan)
 
