@@ -14,7 +14,7 @@ I don't want AI coding my projects or driving my car. With AI I always want to b
 Contents of this page
 - 1 AI tools (LLMs) have no intelligence
 - 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
-- 3 Many of the most famous experts are intentionally misleading you
+- 3 The famous experts are intentionally misleading you
 
 
 
@@ -61,7 +61,7 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 <br>
 
 
-## 3 Many of the most famous experts are misleading you
+## 3 The famous experts are misleading you
 
 
 Convincing people that they need the tech you create that they understand nothing about is quite profitable.
