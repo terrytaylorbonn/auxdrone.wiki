@@ -13,9 +13,6 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 - **[AI stacks](AI-stacks) (+RAG/Tools/MCP)**
 - [Tech stacks (REST/GQL)](Tech-stacks) (MERN)
 
-[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
-[How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-study-AI)
-
 
 
 
