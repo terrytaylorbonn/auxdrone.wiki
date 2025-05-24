@@ -35,11 +35,6 @@ But in this video he's telling others to first focus on the nitty gritty Python 
 
 ### Comments on his video
 
-[How NOT to study AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
-
-A viewer added a comment with the outline. Outline is critical. That will be the primary focus of my instructional style.
-
-![image](https://github.com/user-attachments/assets/2d8875b7-806c-42fe-99cb-875c74fdd2a8)
 
 My comment.
 
@@ -242,6 +237,12 @@ The man-machine interface will evolve. The copilot will accurately interpret non
 - Document and write about it 
 - Use it to get job (my API doc projects were never public, so I need some kind of portfolio… hope to have some good examples by mid-2025) -->
  
+<!--
+[How NOT to study AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
 
+A viewer added a comment with the outline. Outline is critical. That will be the primary focus of my instructional style.
+
+![image](https://github.com/user-attachments/assets/2d8875b7-806c-42fe-99cb-875c74fdd2a8)
+-->
 
 
