@@ -22,7 +22,11 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 
 ## The productivity bar has been raised... and many experts themselves dont realize it
 
-Tim blog "How I'd study AI" (answer: spend endless time on details). He churns out videos at a pretty high rate... he obviously has a team supporting him. I like his channel because he focuses on the big picture... (unfortunately he often does not pay attention to getting the details all correct)... he focuses on output. 
+AI excels at tasks that humans dont, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. A dev team I was working with a few years ago had a meeting where they discussed the new Git Copilot AI tool. They noted 2 main things
+- 1 Copilot made programming much quicker and easier. This was the future.
+- 2 Copilot might mean the end of THEIR future. All that low-level tech expertise that took them years to acquire was now available to anyone. The meeting focused on this point.
+
+Another example of this is a recent expert blog "How I'd study AI". He churns out videos at a pretty high rate... he obviously has a team supporting him. I like his channel because he focuses on the big picture... (unfortunately he often does not pay attention to getting the details all correct)... he focuses on output. 
 
 But in this video he's telling others to first focus on the nitty gritty Python details (typical approach of formal teaching). Its worth reading the comments in the video post:
 - How I'd Learn ML/AI FAST If I Had to Start Over [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=8xUher8-5_Q
@@ -55,16 +59,10 @@ Focus on agentic workflows.
 
 
 
-## A recent College courses
+## A recent college course I took
 
-I recently took a community college class that discouraged AI usage. I was supposed to spend hours figuring out how to do low level assignments to earn "points". With outdated demos with limited info (that I was supposed to struggle to figure out). 
+I recently took a community college class in SW dev. The course was focusing on a lot of lower level tasks. I was able to use AI (Copilot) to speed up those tasks so that I could focus more on the big picture (deployments). Gradually AI (LLMs) became my primary focus.
 
-Not again. I started to use AI to get things done. And then suddenly... AI (LLMs) was my primary focus. 
-
-AI excels at tasks that humans dont, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. A dev team I was working with a few years ago had a meeting where they discussed the new Git Copilot AI tool. They noted 2 main things
-- 1 Copilot made programming much quicker and easier. This was the future.
-- 2 Copilot might mean the end of THEIR future. All that low-level tech expertise that took them years to acquire was now available to anyone.
-The meeting focusd on the second point.
 
 <br>
 
@@ -76,7 +74,7 @@ The meeting focusd on the second point.
 
 ## Why I switched my focus to LLMs (2025 Jan)
 
-I myself started focusing on LLMs at the start of 2025 while working on this section of this wiki: [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN). I started to doubt the value of spending the time to learn all the tech stacks (or even one of them) in detail, and instead thought maybe I should be focusing more on the AI ASSISTANTS that could help me automate this. 
+It was also during the college course (fall 25) that I was working on [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). I started to doubt the value of spending the time to learn all the tech stacks (or even one of them) in detail, and instead thought maybe I should be focusing more on the AI ASSISTANTS that could help me automate this. 
 
 
 I started using these tools and was amazed at how useful and empowering they were. They could do 2 things
