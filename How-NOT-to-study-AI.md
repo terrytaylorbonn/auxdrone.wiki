@@ -8,13 +8,11 @@
 
 
 
-NEAR END OF PREVIOUS PAGE I USED A KEY WORD FOR AI.. as an "assistant"
-- 1 using assistants like ChatGPT and Copilot to generate what I want. I remain in control at all times.
-- 2 keeping control is important because 
-  - AI has no intelligence.. just dumb machines. 
-  - Avoiding vendor lockin to dumb machines.. that will disappoint you.
+With AI you always want to be in control. On the previous page I referred to AI as an "assistant" because 
+  - AI has no intelligence (just binary algoritms). 
+  - The hype is designed to lock you into certain vendors.
 
-toc
+This page contents
 - 1 AI tools (LLMs) have no intelligence
 - 2 AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
 - 3 Many of the most famous experts are intentionally misleading you
