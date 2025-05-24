@@ -8,22 +8,17 @@
 
 
 ## Hands-on with ZiptieAI
-Until you have hands-on, you will be misled and confused by the hype. The AI (LLM) stack half of the sandbox is all about showing how to use basic AI tools (LLMs) to solve problems. More of a practical approach (no hype) rather than visionary (hype). Kind of the Torvaldis philosophy ([Linus Torvaldis prefers to fix potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)).
+The AI (LLM) stack half of the sandbox is all about showing how to use basic AI tools (LLMs) to solve problems. More of a practical approach (no hype) rather than visionary (some hands-on makes it much easier to recognize the hype). Kind of the Linus Torvaldis philosophy ([he prefers fixing potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)).
 
-AI allows you to focus on the big picture. To complete more from TOP down. That means using AI (Copilot, CHatGPT, etc) to minimize the time and brain cells spent on low level tasks. This is the opposite of what most college courses do (they start you at the bottom level (slowly, painfully) work your way up).
+AI frees you from those technical details and bugs that get you bogged down in low-level tasks. Just another iteration in the ever higher level of software dev. 
 
 <br>
 
 ## ZiptieAI quick overview video (OUTDATED)
 
-A few months ago I made a vidoe overview of AI on ZiptieAI. I need to create a totally new version (OUTDATED version https://www.youtube.com/watch?v=GA8k5JPQj0w).
+A few months ago I made a vidoe overview of AI on ZiptieAI. I need to create a totally new version (OUTDATED version at https://www.youtube.com/watch?v=GA8k5JPQj0w).
 
 <br>
 
-
-
-
-
-<br>
 
 
