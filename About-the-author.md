@@ -10,8 +10,14 @@
   - I focused on [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) for the first 3 months. I started using AI tools (mainly ChatGPT and Copilot). I was very impressed. 
   - Gradually the AI tools became the focus. Since Jan 25 I've been focusing on [AI (LLM) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks).
 
-#### Hobbies
-- [Hebrew study](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
+#### Languages 
+- Russian, Ukrainian, Chinese, and German
+- [Basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
+
+
+#### Professional focus
+
+![image](https://github.com/user-attachments/assets/dcc732fb-52cb-4f1d-9900-644c07c930be)
 
 
 <br/>
