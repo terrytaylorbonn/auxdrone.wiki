@@ -10,7 +10,7 @@
 ## Get hands-on experience 
 The [AI (LLM) stack ](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) half of the sandbox is all about showing how to use basic AI tools (LLMs) to solve problems. More of a practical hands-on approach (no hype) than visionary (the hands-on makes it much easier to recognize the hype). Kind of the Linus Torvaldis philosophy ([he prefers fixing potholes to being a visionary](https://www.youtube.com/shorts/I-YL0BeWZyU)).
 
-AI frees you from those technical details and bugs that get you bogged down in low-level tasks. Just another iteration in the ever higher level of software dev. 
+As you get more hands-on experience, you'll discover that AI frees you from dependence on lousy documentation and poor product design. Rather than searching for hours for the just the right command input, rather than rummaging through docs that tell you everything except what you need to get things working, AI will be answering your questions and you'll be creating working solutions. Fast. Not just another iteration in the constant evolution of software dev, but a revolution. 
 
 <br>
 
