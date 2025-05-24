@@ -51,9 +51,8 @@ Note the following:
 
 ![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
-
-
-- I studied the answer sheet for my Chinese drivers license test. I internalized the answer sheet. That’s what an LLM base model does. Its “trained” (weights) on the answers, and can then answer the questions. That’s “AI”.
+My take on AI:
+- AI models do basically what I did to pass my Chinese drivers license test: Memorize the answers. That’s what an LLM base model does. Its “trained” (weights) on the answers, and can then answer the questions. That’s “AI”.
 - AI simply selects the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
 - The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Reminds me of the blockchain industry.
 - Its not fully understood how AI works.
