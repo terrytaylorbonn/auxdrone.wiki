@@ -45,20 +45,17 @@ But in this video ["How I'd Learn ML/AI FAST If I Had to Start Over"](https://ww
 
 <br>
 
-## 3 Why I switched my focus to LLMs (2025 Jan)
+## 3 Why I switched my focus to LLMs (Jan 25)
 
-I recently took a community college class in SW dev. The course was focusing on a lot of lower level tasks. I was able to use AI (Copilot) to speed up those tasks so that I could focus more on the big picture (deployments). Gradually AI (LLMs) became my primary focus.
-
-
-It was also during the college course (fall 25) that I was working on [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). I started to doubt the value of spending the time to learn all the tech stacks (or even one of them) in detail, and instead thought maybe I should be focusing more on the AI ASSISTANTS that could help me automate this. 
+I recently took a community college class in SW dev. The course was focusing on a lot of lower level tasks. I was able to use AI (Copilot) to speed up those tasks so that I could avoid spending (a lot of) time debugging and more time focusing on the big picture (deployments). Gradually AI (LLMs) became my primary focus.
 
 
-I started using these tools and was amazed at how useful and empowering they were. They could do 2 things
-- 1 Answer my questions on how to do something (rather than me rummaging thru crap product docs)
-- 2 Find answers to errors (rather than having to look thru StackOverflow etc)
+It was also during the college course (Fall 24) that I was working on the [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) section of the sandbox. I started to doubt the value of spending time to learn all the details of the various tech stacks (or even one of them), and instead thought maybe I should be focusing more on the AI assistants (ChatGPT/Copilot). 
 
-Thats when I switched my focus from tech stacks to "AI stacks".
 
+I was amazed at how useful and empowering these AI tools were. In particular they could
+- 1 Answer my questions (rather than me rummaging through beautifully worded and formatted crap product documentation)
+- 2 Find answers to technical errors and bugs (rather than having to search through StackOverflow etc)
 
 This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software dev in an AI world. In the future devs will 
 
