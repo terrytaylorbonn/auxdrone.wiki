@@ -1,4 +1,4 @@
-25.0523 (0515)
+25.0524 (0515)
 
 # Why learn what AI is NOT 
 
@@ -40,17 +40,16 @@ Throughout this wiki and docs, I explain AI by comparing it to a librarian and a
 ## 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
 
 
-
-Note the following:
-- P1: The base model is simply an unintelligent token generator. It takes input and computes the most probable required output token (word). Then does this over and over until a complete answer is computed. 
-- P2: The base model "wrapper" makes it easier to interact with the base.
+The diagram below shows the heart of AI, the model. Note the following:
+- P1: The base model is simply an unintelligent token generator. It takes input and computes the most probable required output token (word). It then adds this word to the previous input, and this becomes the next input to generate the next token. This process is repeated until P2 stops it. 
+- P2: The base model "wrapper" is a bunch of glue logic that makes it easier to interact with the base model.
 
 ![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
-My take on AI:
-- AI models do basically what I did to pass my Chinese drivers license test: Memorize the answers. That’s what an LLM base model does. Its “trained” (weights) on the answers, and can then answer the questions. That’s “AI”.
-- AI simply selects the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
-- The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Reminds me of the blockchain industry.
+To summarize:
+- AI LLM models do basically what I did to pass my Chinese drivers license test: "Memorize" the answers. The model is “trained” (weights are computed) on the answers, and can then answer the questions. That’s the core of an LLM.
+- The LLM simply selects the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
+- The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Kind of like the blockchain industry.
 - Its not fully understood how AI works.
 
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
