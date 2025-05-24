@@ -35,7 +35,7 @@ Throughout this wiki and docs, I explain AI by comparing it to a librarian and a
 ![image](https://github.com/user-attachments/assets/d98f5e41-64e2-4e53-86fc-ad3d686950f4)
 
 
-<br>
+<br/>
 
 ## 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
 
@@ -58,7 +58,7 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 ![image](https://github.com/user-attachments/assets/d169ba25-ccce-4906-b20b-7b9b41ec63ac)
 
 
-<br>
+<br/>
 
 
 ## 3 The famous experts are misleading you
@@ -77,7 +77,7 @@ So if AI (LLMs) really is an unintelligent source of info that could be compared
 
 ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
-<br>
+<br/>
 
 The following is a Google AI explanation of AI "hallucinations". The word "hallucination" is a carefully chosen marketing term. AI runs on binary machines, and does not have any consciousness. So if you input something that does not compute, the "simulation" of intelligence breaks down. Fails. The simulation fails.
 
