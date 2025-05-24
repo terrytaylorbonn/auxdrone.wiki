@@ -1,17 +1,20 @@
 25.0420 (0225,0126) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-Contact:
+#### Contact
 - [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/terry-taylor-biz)
 
-Other recent projects:
-- [AI drones](AI-drones)
+#### Recent activities
+- [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones) (Sep 23 - Sep 24). 
+- [AI/tech stack sandbox](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tech-stack-sandbox-overview) (Oct 24 - present).
+  - I focused on [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) the first 3 months. I started using AI tools (mainly ChatGPT and Copilot) to get things done. I was impressed. 
+  - Gradually the AI tools became the focus. Since Jan 25 I've been focusing on [AI (LLM) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks).
 
-Current hobby:
-- [Hebrew study](Hebrew-study)
+#### Hobbies
+- [Hebrew study](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
 
 
-<br>
+<br/>
 
 
 
