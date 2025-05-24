@@ -68,14 +68,12 @@ Convincing people that they need the tech you create (and that they understand n
 
 
 
-Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. I guess they are just supposed to depened on what Jensen sells them (sounds like those that said just a decade ago that we'd all have self-driving cars in a few years). Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic install Nvidia drivers for Nvidia magic tools?), I for sure never want to experience "vendor lockin" with Nvidia.
+Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. I guess they are just supposed to depend on what Jensen sells them (sounds like those that said just a decade ago that we'd all have self-driving cars in a few years). Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic auto-install Nvidia drivers on Nvidia magic tools?), I for sure never want to experience "vendor lockin" with Nvidia.
 
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
 
-So if AI really is an unintelligent source of info that could be compared to a librarian that helps you, would you really trust an AI driven car with your life? (disclaimer: AI in this wiki is about LLM's for processing language, not the type of AI driving a car; still the non-intelligence of both AI cases is similar).
-
-ON PREVIOUS PAGE at start i said "when used correctly it will raise your productivity". but when used incorrectly, it can cost you a lot (in extreme cases your life).
+So if AI really is an unintelligent source of info that could be compared to a librarian that helps you, would you really trust an AI driven car with your life? On the previous page I stated that AI "when used correctly will raise your productivity". But when used incorrectly, it can cost you a lot (and in extreme cases, like when its driving your car, it can cost you your life).
 
 ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
