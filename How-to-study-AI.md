@@ -1,7 +1,7 @@
 25.0523
 
 
-# How to learn AI (LLMs)? 
+# How to learn AI (LLMs)
 
 <br/>
 
