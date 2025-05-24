@@ -7,14 +7,13 @@
 <br/>
 
 
-
-With AI you always want to be in control. On the previous page I referred to AI as an "assistant" because 
-  - AI has no intelligence (just binary algoritms). 
-  - The hype is designed to lock you into certain vendors.
+I don't want AI coding my projects or driving my car. With AI I always want to be in control. On the previous page I referred to AI as an "assistant" because 
+  - AI has no intelligence (it's just binary algorithms running on binary hardware, same as 50 years ago). 
+  - The hype is designed to convince you to accept vendor lockin.
 
 Contents of this page
 - 1 AI tools (LLMs) have no intelligence
-- 2 AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
+- 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
 - 3 Many of the most famous experts are intentionally misleading you
 
 
@@ -25,15 +24,11 @@ Contents of this page
 
 ## 1 AI tools (LLMs) have no intelligence
 
+AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for snake oil salesmen. 
 
-AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for being misled. This wiki page sums up my opinions:
-
-
-
-
-Throughout this wiki and docs, I compare the following 2 concepts:
-- (below left) Library front desk where you ask librarian for assistance in extracting required info from books (unintelligent sources of info)
-- (below right) AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of info)
+Throughout this wiki and docs, I explain AI by comparing it to a librarian and a card catalog:
+- (below left) Library front desk where you ask the librarian for assistance in extracting required info from books (unintelligent sources of answers to your questions)
+- (below right) AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of answers to your questions)
 
 
 
@@ -42,7 +37,8 @@ Throughout this wiki and docs, I compare the following 2 concepts:
 
 <br>
 
-## 2 AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
+## 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
+
 
 
 Note the following:
