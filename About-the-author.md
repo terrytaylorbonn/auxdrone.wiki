@@ -7,7 +7,7 @@
 #### Recent activities
 - [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones) (Sep 23 - Sep 24). 
 - [AI/tech stack sandbox](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tech-stack-sandbox-overview) (Oct 24 - present).
-  - I focused on [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) the first 3 months. I started using AI tools (mainly ChatGPT and Copilot) to get things done. I was impressed. 
+  - I focused on [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) for the first 3 months. I started using AI tools (mainly ChatGPT and Copilot). I was very impressed. 
   - Gradually the AI tools became the focus. Since Jan 25 I've been focusing on [AI (LLM) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks).
 
 #### Hobbies
