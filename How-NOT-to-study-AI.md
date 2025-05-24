@@ -12,7 +12,7 @@ With AI you always want to be in control. On the previous page I referred to AI 
   - AI has no intelligence (just binary algoritms). 
   - The hype is designed to lock you into certain vendors.
 
-This page contents
+Contents of this page
 - 1 AI tools (LLMs) have no intelligence
 - 2 AI "MEMORIZES" ANSWERS AND PICKS THE MOST PROBABILISTIC MATCHING ANSWER TO YOUR QUESTIONS
 - 3 Many of the most famous experts are intentionally misleading you
