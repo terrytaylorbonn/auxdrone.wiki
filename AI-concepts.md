@@ -2,11 +2,17 @@
 
 # Why learn TO USE AI (LLMs) (WIP)
 
+Contents of this page
+- 1 Future jobs will require "going wider" (as always)
+- 2 The productivity bar has been raised... and many experts themselves dont realize it
+- 3 Why I switched my focus to LLMs (2025 Jan)
+
+
 
 
 <br>
 
-## Future jobs require "going wider" (as always)
+## 1 Future jobs will require "going wider" (as always)
 
 Once nasa engineers used slide rules. Then calculators appeared.... and my classmates in middle school and I were amazed that we could make calculations that only engineers could make in the past.
 
@@ -17,7 +23,7 @@ AI means binary machines doing incredible things (like the [TI SR50](https://en.
 
 
 
-## The productivity bar has been raised... and many experts themselves dont realize it
+## 2 The productivity bar has been raised... and many experts themselves dont realize it
 
 AI excels at tasks that humans dont, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. A dev team I was working with a few years ago had a meeting where they discussed the new Git Copilot AI tool. They noted 2 main things
 - 1 Copilot made programming much quicker and easier. This was the future.
@@ -29,7 +35,7 @@ But in this video he's telling others to first focus on the nitty gritty Python 
 - How I'd Learn ML/AI FAST If I Had to Start Over [Tech With Tim](https://www.youtube.com/@TechWithTim) https://www.youtube.com/watch?v=8xUher8-5_Q
 
 
-### Comments on his video
+#### Comments on his video
 
 
 My comment.
@@ -48,16 +54,10 @@ Focus on agentic workflows.
 
 <br>
 
-
-
-## A recent college course I took
+## 3 Why I switched my focus to LLMs (2025 Jan)
 
 I recently took a community college class in SW dev. The course was focusing on a lot of lower level tasks. I was able to use AI (Copilot) to speed up those tasks so that I could focus more on the big picture (deployments). Gradually AI (LLMs) became my primary focus.
 
-
-<br>
-
-## Why I switched my focus to LLMs (2025 Jan)
 
 It was also during the college course (fall 25) that I was working on [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). I started to doubt the value of spending the time to learn all the tech stacks (or even one of them) in detail, and instead thought maybe I should be focusing more on the AI ASSISTANTS that could help me automate this. 
 
