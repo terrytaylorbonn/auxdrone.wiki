@@ -17,7 +17,7 @@
 - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
-eventually delete
+extract content and eventually delete
 
 - A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
 - A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
