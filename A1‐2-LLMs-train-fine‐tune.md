@@ -7,13 +7,37 @@
 
 ![image](https://github.com/user-attachments/assets/e19ba051-e029-40cf-b79f-fc1262fac7a2)
 
+![image](https://github.com/user-attachments/assets/ca0a47a8-9ac5-4057-abee-19c700a9aea0)
+
 
 <br>
 
-# Training/fine-tuning LLMs
-- #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 chapter 2 
-- [#492_hface_course_HFACE_v02_25.0519](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- #425_()_hugging_face_v02_25.0121 ??
+All docs on [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+#### #492_hface_course_HFACE_
+https://huggingface.co/learn/llm-course 
+ 
+![image](https://github.com/user-attachments/assets/53f9742f-94a1-4e25-b2a1-e0cc265249b8)
+
+ 
+#### #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 chapter 2
+see also A1-4 deploy public
+ 
+![image](https://github.com/user-attachments/assets/4462a96c-6f79-42c1-8896-8ebba76f5ef4)
+
+ 
+#### ?#425_()_hugging_face_v02_25.0121 (TRAINING)
+seems no real demo in this doc…. this was in jan 25, maybe I was just exploring.
+“do this on the samsung”
+ 
+![image](https://github.com/user-attachments/assets/6c1b05dd-1bf5-4a21-a172-ecfb260401bd)
+
+ 
+#### $#390_(BINGO)_gpt2_in_wsl2_local_GPT_WITTEVEEN_v03_25.0518.docx
+- win11 and wsl2 marathon
+
+![image](https://github.com/user-attachments/assets/8cc24684-4688-464b-93be-074b9296069c)
+
 
 <br>
 
