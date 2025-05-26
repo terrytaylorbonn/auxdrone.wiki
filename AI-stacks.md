@@ -5,17 +5,32 @@
 
 ## 25.0526
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- A0 [AI stack concepts](A0-localhost-partial-stacks) 
+- A1-0 [Demos full quick](A1‐0-Demos-full-quick). Start to finish.
+- A1-1 [LLMs build](A1‐1-LLMs-build). (was LLMs-from-scratch). Code from scratch.
+- A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune). (was LLMs). Modify real world LLMs.
+- A1-3 [Agent local](A1‐3-Agent-local). Local or remote model.
+- A1-4 [Tools local](A1‐4-Tools-local). MC no P.
+- A1-5 (4.1) [Agent deploy](A1‐5-Agent-deploy). Render: Use IP to control access.
+- A1-6 (4.2) [Model deploy](A1‐6-Model-deploy). How to control? Safe if HF is not CC account?
+- A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
+- A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
+- A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
+
+<!--
+- [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
-- A1-0 [Demos full quick x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Start to finish.
-- A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1‐1-LLMs-build). (was LLMs-from-scratch). Code from scratch.
-- A1-2 [LLMs train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/A1‐2-LLMs-train-fine‐tune). (was LLMs). Modify real world LLMs.
-- A1-3 [Agent local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Local or remote model.
-- A1-4 [Tools local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). MC no P.
-- A1-5 (4.1) [Agent deploy x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Render: Use IP to control access.
-- A1-6 (4.2) [Model deploy x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). How to control? Safe if HF is not CC account?
+- A1-0 [Demos full quick x](https://github.com/terrytaylorbonn/auxdrone/wiki/x)
+- A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1‐1-LLMs-build)
+- A1-2 [LLMs train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/A1‐2-LLMs-train-fine‐tune)
+- A1-3 [Agent local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x)
+- A1-4 [Tools local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x)
+- A1-5 (4.1) [Agent deploy x](https://github.com/terrytaylorbonn/auxdrone/wiki/x)
+- A1-6 (4.2) [Model deploy x](https://github.com/terrytaylorbonn/auxdrone/wiki/x)
 - A1-7 [MCP (protocol) x](https://github.com/terrytaylorbonn/auxdrone/wiki/x).
 - A1-8 [A2A (protocol) x](https://github.com/terrytaylorbonn/auxdrone/wiki/x).
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
+-->
 
 delete
 
