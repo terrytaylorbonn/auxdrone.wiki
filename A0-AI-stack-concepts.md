@@ -33,29 +33,23 @@ to learn the core stuff about weights, models, etc.. its missing the glue logic 
 
 #### A1-4 Tools local. No security risks since the token, etc stay local.
 
- 
+![image](https://github.com/user-attachments/assets/2b1e7ba2-fa73-404c-92b8-076bd4ef042d)
 
 #### A1-5 Deploy agent. RISKS: tokens deployed. Calls remote model.
 
- 
+![image](https://github.com/user-attachments/assets/0ada7380-7bd1-4d59-ac72-ede3be0c2fa7)
 
 #### A1-6 Deploy model. Model can now be hijacked? 
 
- 
+![image](https://github.com/user-attachments/assets/868bc46b-477c-446c-afdc-cad8dcbdb80d)
 
 #### A1-7 MCP.  Tokens at risk
 
- 
+![image](https://github.com/user-attachments/assets/9bc7e7dd-db07-41d2-a9cb-a9dda5b2852a)
 
 #### A1-8 A2A trusting other agents, vendor lockin (Google).
 
- 
-
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/bd472f1b-046d-453c-8a24-0a922f2ebaf8)
 
 
 <br/>
