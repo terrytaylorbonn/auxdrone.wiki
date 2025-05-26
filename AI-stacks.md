@@ -5,7 +5,7 @@
 
 ## 25.0526
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- A0 [AI stack concepts](A0-localhost-partial-stacks) 
+- A0 [AI stack concepts](A0-AI-stack-concepts) 
 - A1-0 [Demos full quick](A1‐0-Demos-full-quick). Start to finish.
 - A1-1 [LLMs build](A1‐1-LLMs-build). (was LLMs-from-scratch). Code from scratch.
 - A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune). (was LLMs). Modify real world LLMs.
