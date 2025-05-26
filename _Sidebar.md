@@ -32,6 +32,7 @@
 - A1-7 [MCP (protocol) x](x). 
 - A1-8 [A2A (protocol) x](x). 
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
+
 old 
 - A1-3 [PRIVATE AI stack deploys](Local-deployments) 
 - A1-4 [PUBLIC AI stack deploys](A1-AI-stack-deployments)
