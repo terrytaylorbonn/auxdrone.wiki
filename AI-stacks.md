@@ -17,6 +17,13 @@
 - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
+eventually delete
+
+- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
+- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
+
+
+
 <!--
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
@@ -30,12 +37,6 @@
 - A1-7 [MCP (protocol) x](https://github.com/terrytaylorbonn/auxdrone/wiki/x).
 - A1-8 [A2A (protocol) x](https://github.com/terrytaylorbonn/auxdrone/wiki/x).
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
--->
-
-delete
-
-- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
-- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
 
 
 ## OLD
@@ -46,6 +47,7 @@ delete
 - A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
 - A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
 - A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
+-->
 
 <!--
 
