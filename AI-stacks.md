@@ -1,10 +1,29 @@
-25.0523 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0526 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br>
 
+## OLD
+- [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
+- A1-0 [Demos full quick x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Start to finish.
+- A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs-from-scratch). Code from scratch.
+- A1-2 [LLMs train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs). Real world LLMs.
+- A1-3 [Agent local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Local or remote model.
+- A1-4 [Tools local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). MC no P.
+- A1-5 (4.1) [Agent deploy x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Render: Use IP to control access.
+- A1-6 (4.2) [Model deploy x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). How to control? Safe if HF is not CC account?
+- A1-7 [MCP (protocol) x](https://github.com/terrytaylorbonn/auxdrone/wiki/x).
+- A1-8 [A2A (protocol) x](https://github.com/terrytaylorbonn/auxdrone/wiki/x).
+- A2 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (FUTURE)
 
-## Contents
+delete
+
+- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
+- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
+
+
+## OLD
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks) 
 - A1-1 [LLMs (from scratch)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs-from-scratch)
