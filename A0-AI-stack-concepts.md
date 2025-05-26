@@ -2,10 +2,69 @@
 
 watsonx
 
+<br/>
+
+
+I started out building AI drones, then Tech stacks, and then the core focus settled on the topic of this section: AI stacks (LLM models, agents, tools, etc).
+
+I am building this section as a logical organized framework that in the future I can
+- understand and organize topics
+- approach more in depth topics efficiently … exploration in a more methodical way to make sure I hae covered all the bases
+- keep abreast of the latest changes… this is a living document
+
+The challenge is that I have been learning from demos. Demos I found thanks in great part to youtube search algorithms, great demos, Anything I could get to run, with just me, Copilot and ChatGPT. But youtube authors do not usually organize things much conceptually.. so I’m guessing about how to org.
+
+After a several months, its now time to inventory it all, make sense of it. rehash it. That’s a process I go thru often in projects I’ve worked on before, but in customer projects  I have system experts to help and guide, feedback. things go quicker than this.
+
+In any case, its an iterative process. in this iteration, the following is the structure that reflects my understanding. its prioritized by increasing (security) risks.
+
+#### A1-1 Very low level demos to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
+
+ 
+
+A1-2 Deploy and fine tune real world models (download them).
+
+ 
+
+A1-3 Agents (any code that calls LLM api) running locally.
+
+ 
+
+A1-4 Tools local. No security risks since the token, etc stay local.
+
+ 
+
+A1-5 Deploy agent. RISKS: tokens deployed. Calls remote model.
+
+ 
+
+A1-6 Deploy model. Model can now be hijacked? 
+
+ 
+
+A1-7 MCP.  Tokens at risk
+
+ 
+
+A1-8 A2A trusting other agents, vendor lockin (Google).
+
+ 
+
+
+
+
+
+
+
+
+<br/>
+
 
 ----------------------
+----------------------
+----------------------
 
-<br>
+<br/>
 
 # Stack concepts
 
@@ -31,7 +90,7 @@ An "AI stack" primarily means (these were separate wiki pages... just add them (
 - [UI (Gradio, Streamlit)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.1-UI)
 - [Agent addons (RAG, MCP, etc)](https://github.com/terrytaylorbonn/auxdrone/wiki/A0.2c-Agent-addons)
 
-<br>
+<br/>
 
 # Conceptual comparison: Tech stack (MERN) <> AI stack
 
@@ -52,7 +111,7 @@ This is just my initial attempt at organizing the concepts.
 
 ![image](https://github.com/user-attachments/assets/818ecc68-eb93-4258-b418-115e477c2de0)
 
-<br>
+<br/>
 
 
 ## My version of the Karpathy "deep dive" (P1-P4) CONCEPTS
@@ -93,25 +152,25 @@ Note:
 - MERN demos were complete; AI stack demos are not. all piecemeal. It will take a while to create a complete demo.
 - AI stack demos do not include deployment. I need to figure this out.
 
-<br>
+<br/>
 
 ## 1 AI stack diagram (add LangSmith, LangFuse)
 
 ![image](https://github.com/user-attachments/assets/55bd0807-c960-4280-a527-2e36e76beb98)
 
-<br>
+<br/>
 
 ### 2 MERN stack diagram (for comparison)
 
 ![image](https://github.com/user-attachments/assets/fb1a43e1-5316-49f0-8aaa-752904d512f6)
 
-<br>
+<br/>
 
 ## 3 docx #499 (mostly Youtube) demo tables
 
 [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) has a table that shows all the demo docx's and what parts they include.
 
-<br>
+<br/>
 
 ![image](https://github.com/user-attachments/assets/125d8513-59d6-43cc-8ed6-e3e74592aa90)
 
