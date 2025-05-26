@@ -2,8 +2,6 @@
 
 watsonx
 
-# A0 AI stack concepts 
-
 
 
 
