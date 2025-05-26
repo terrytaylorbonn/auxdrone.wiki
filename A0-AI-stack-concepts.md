@@ -22,6 +22,8 @@ In any case, its an iterative process. in this iteration, the following is the s
 to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
 
  
+![image](https://github.com/user-attachments/assets/138eb3cb-067b-416e-bba7-fba114b60a2e)
+
 ![image](https://github.com/user-attachments/assets/606e50e6-fc73-424a-9545-968041b106a6)
 
 
