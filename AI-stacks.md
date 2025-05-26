@@ -2,8 +2,7 @@
 
 <br/>
 
-![image](https://github.com/user-attachments/assets/8a6dad0b-dbce-483a-9a6a-339058c1cfa2)
-
+![image](https://github.com/user-attachments/assets/b42c28db-860b-445e-a38f-30ddfbbd4ca7)
 
 This wiki sections lists AI stack demos (WIP). I still have >50 demo docx's to list. Read "A0 concepts" first.
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
