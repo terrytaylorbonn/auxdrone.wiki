@@ -3,8 +3,7 @@
 <br>
 
 
-
-## This wiki sections lists AI stack demos. WIP
+This wiki sections lists AI stack demos (WIP). I still have >50 demo docx's to list. Read "A0 concepts" first.
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - **A0 [AI stack concepts](A0-AI-stack-concepts)** 
 - A1-0 [Demos full quick](A1‐0-Demos-full-quick). Start to finish.
