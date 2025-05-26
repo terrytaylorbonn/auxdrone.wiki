@@ -5,9 +5,7 @@
 
 <br>
 
-![image](https://github.com/user-attachments/assets/e19ba051-e029-40cf-b79f-fc1262fac7a2)
-
-![image](https://github.com/user-attachments/assets/ca0a47a8-9ac5-4057-abee-19c700a9aea0)
+![image](https://github.com/user-attachments/assets/e19ba051-e029-40cf-b79f-fc1262fac7a2) ![image](https://github.com/user-attachments/assets/ca0a47a8-9ac5-4057-abee-19c700a9aea0)
 
 
 <br>
