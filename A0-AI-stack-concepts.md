@@ -18,9 +18,12 @@ After a several months, its now time to inventory it all, make sense of it. reha
 
 In any case, its an iterative process. in this iteration, the following is the structure that reflects my understanding. its prioritized by increasing (security) risks.
 
-#### A1-1 Very low level demos to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
+#### A1-1 Very low level demos 
+to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
 
  
+![image](https://github.com/user-attachments/assets/606e50e6-fc73-424a-9545-968041b106a6)
+
 
 A1-2 Deploy and fine tune real world models (download them).
 
