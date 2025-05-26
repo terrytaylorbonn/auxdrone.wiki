@@ -3,7 +3,7 @@
 
 <br>
 
-## OLD
+## 25.0526
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
 - A1-0 [Demos full quick x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Start to finish.
