@@ -1,6 +1,6 @@
 25.0526 (0512,0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-watsonx
+
 
 <br/>
 
@@ -17,6 +17,9 @@ The challenge is that I have been learning from demos. Demos I found thanks in g
 After a several months, its now time to inventory it all, make sense of it. rehash it. That’s a process I go thru often in projects I’ve worked on before, but in customer projects  I have system experts to help and guide, feedback. things go quicker than this.
 
 In any case, its an iterative process. in this iteration, the following is the structure that reflects my understanding. its prioritized by increasing (security) risks.
+
+
+<br/>
 
 #### A1-1 Very low level demos 
 to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
