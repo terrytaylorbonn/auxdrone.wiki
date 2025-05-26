@@ -23,7 +23,7 @@
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 
 - A1-0 [Demos full quick x](x)
-- A1-1 [LLMs build](LLMs-from-scratch)
+- A1-1 [LLMs build](A1‐1-LLMs-build)
 - A1-2 [LLMs train/fine-tune](LLMs) 
 - A1-3 [Agent local x](x)
 - A1-4 [Tools local x](x)
