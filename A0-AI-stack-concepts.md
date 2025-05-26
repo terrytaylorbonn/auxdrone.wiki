@@ -3,9 +3,11 @@
 watsonx
 
 
-
+----------------------
 
 <br>
+
+# Stack concepts
 
 D0 (tech) [Stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-concepts) is pretty simple (I stuck to MERN). But the AI stack gets a lot more complex. 
 
