@@ -11,6 +11,8 @@ to learn the core stuff about weights, models, etc.. its missing the glue logic 
 
 ![image](https://github.com/user-attachments/assets/5f267568-7d48-43d1-b551-c032d9dec190)
 
+All docs are @ [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
 <br/>
 
 #### #498b_ai_deep_dive_KARPATHY_v09_25.0518.docx ????
@@ -26,13 +28,13 @@ ch0b “neural network”	66
 good source for low level concepts stuff like 3B1B, etc
 
  
-#### [#386_()_micrograd_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
+#### #386_()_micrograd_KARPATHY_
   
 ![image](https://github.com/user-attachments/assets/67599147-a91e-492b-9bd5-0ae1517f69a9)
 
 
  
-#### $[#387_()_build_gpt_scratch_KARPATHY_.docx](https://github.com/terrytaylorbonn?tab=repositories)
+#### $#387_()_build_gpt_scratch_KARPATHY_
 - got thru self attention
 - chaos at building transformer
  
