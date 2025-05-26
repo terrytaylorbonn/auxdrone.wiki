@@ -8,7 +8,7 @@
 - A0 [AI stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-localhost-partial-stacks)
 - A1-0 [Demos full quick x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Start to finish.
 - A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1‐1-LLMs-build). (was LLMs-from-scratch). Code from scratch.
-- A1-2 [LLMs train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/LLMs-train-fine‐tune). (was LLMs). Modify real world LLMs.
+- A1-2 [LLMs train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/A1‐2-LLMs-train-fine‐tune). (was LLMs). Modify real world LLMs.
 - A1-3 [Agent local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Local or remote model.
 - A1-4 [Tools local x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). MC no P.
 - A1-5 (4.1) [Agent deploy x](https://github.com/terrytaylorbonn/auxdrone/wiki/x). Render: Use IP to control access.
