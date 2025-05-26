@@ -33,13 +33,14 @@
 - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
+
+
+<!--
 old 
 - A1-3 [PRIVATE AI stack deploys](Local-deployments) 
 - A1-4 [PUBLIC AI stack deploys](A1-AI-stack-deployments)
 
 
-
-<!--
   - SECURITY??
   - [LLMs (concepts)](LLM-concepts) 
   - [Agents](A0.2-Agents) 
