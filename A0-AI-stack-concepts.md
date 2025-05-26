@@ -21,37 +21,33 @@ In any case, its an iterative process. in this iteration, the following is the s
 #### A1-1 Very low level demos 
 to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
 
- 
 ![image](https://github.com/user-attachments/assets/138eb3cb-067b-416e-bba7-fba114b60a2e)
 
-![image](https://github.com/user-attachments/assets/606e50e6-fc73-424a-9545-968041b106a6)
+#### A1-2 Deploy and fine tune real world models (download them).
 
+![image](https://github.com/user-attachments/assets/8f088f8e-42a8-4e4b-be99-957131e331fb)
 
-A1-2 Deploy and fine tune real world models (download them).
+#### A1-3 Agents (any code that calls LLM api) running locally.
 
- 
+![image](https://github.com/user-attachments/assets/a4e9597c-1cc4-4214-bd57-de06046a3434)
 
-A1-3 Agents (any code that calls LLM api) running locally.
-
- 
-
-A1-4 Tools local. No security risks since the token, etc stay local.
+#### A1-4 Tools local. No security risks since the token, etc stay local.
 
  
 
-A1-5 Deploy agent. RISKS: tokens deployed. Calls remote model.
+#### A1-5 Deploy agent. RISKS: tokens deployed. Calls remote model.
 
  
 
-A1-6 Deploy model. Model can now be hijacked? 
+#### A1-6 Deploy model. Model can now be hijacked? 
 
  
 
-A1-7 MCP.  Tokens at risk
+#### A1-7 MCP.  Tokens at risk
 
  
 
-A1-8 A2A trusting other agents, vendor lockin (Google).
+#### A1-8 A2A trusting other agents, vendor lockin (Google).
 
  
 
