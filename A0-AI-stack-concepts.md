@@ -23,6 +23,8 @@ In any case, its an iterative process. in this iteration, the following is the s
 
 #### A1-0 Demos full quick
 
+Full demos (usually going quickly through an API).
+
 #### A1-1 Very low level demos 
 to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
 
