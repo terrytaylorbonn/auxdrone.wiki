@@ -3,7 +3,7 @@
 
 #377_()_examples_PYDANTIC_v10_25.0507
 
-![image](https://github.com/user-attachments/assets/efe13a07-84a4-46f2-8631-89d9ea39bd2f)
+![image](https://github.com/user-attachments/assets/1b377f57-8777-4f7c-a6e1-00da91dadcb1)
 
 #368_()_groq_cookbook_GROQ
 
