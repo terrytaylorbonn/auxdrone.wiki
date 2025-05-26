@@ -22,15 +22,15 @@
 **[AI (LLM) stacks](AI-stacks) (+RAG/Tools/MCP)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-localhost-partial-stacks) 
-- A1-0 [Demos full quick x](x)
+- A1-0 [Demos full quick](A1‐0-Demos-full-quick)
 - A1-1 [LLMs build](A1‐1-LLMs-build)
 - A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
-- A1-3 [Agent local x](x)
-- A1-4 [Tools local x](x)
-- A1-5 (4.1) [Agent deploy x](x)
-- A1-6 (4.2) [Model deploy x](x)
-- A1-7 [MCP (protocol) x](x)
-- A1-8 [A2A (protocol) x](x)
+- A1-3 [Agent local](A1‐3-Agent-local)
+- A1-4 [Tools local](A1‐4-Tools-local)
+- A1-5 (4.1) [Agent deploy](A1‐5-Agent-deploy)
+- A1-6 (4.2) [Model deploy](A1‐6-Model-deploy)
+- A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
+- A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 old 
