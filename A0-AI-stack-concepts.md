@@ -6,7 +6,6 @@ https://www.youtube.com/watch?v=KrRD7r7y7NY
  
 ![image](https://github.com/user-attachments/assets/316a08dc-acb0-45ed-8123-a17465111384)
 
-## DEMO. ANALYZE. DOCUMENT. REPEAT
 
 ## 3 steps of progression 
 
