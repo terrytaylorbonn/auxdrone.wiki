@@ -41,6 +41,8 @@ But this is really complex. So not something even attempted in the AI sandbox.
 
 (Ollama, auto-download, Nvidia drivers setup) 
 
+<br/>
+
 ## A1-1c UI (to model local or remote)
 
 Instead usually use either 
