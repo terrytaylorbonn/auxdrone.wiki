@@ -115,8 +115,6 @@ Following diagram (some details may be wrong; still working on this) summarizes 
 
 
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
 
 ------------------
 
