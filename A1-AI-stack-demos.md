@@ -1,5 +1,7 @@
 25.0528
 
+For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
 Demos classified roughly into 4 groupings:
 - 1 Demos full quick
 - 2 LLMs, UIs
