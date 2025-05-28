@@ -28,6 +28,7 @@ https://www.youtube.com/watch?v=KrRD7r7y7NY
 
 ----------------------
 
+# 25.0528 OLD
 
 I started out building AI drones, then Tech stacks, and then the core focus settled on the topic of this section: AI stacks (LLM models, agents, tools, etc).
 
