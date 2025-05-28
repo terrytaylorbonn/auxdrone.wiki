@@ -7,7 +7,7 @@ The following are the AI stacks sections:
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - **A0 [AI stack concepts](A0-AI-stack-concepts)** 
 - A1 [AI stack demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (2xx-4xx) <br/>
-- A1b [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (5xx) <br/>
+- A1b [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (5xx) <br/><br/>
   ![image](https://github.com/user-attachments/assets/b42c28db-860b-445e-a38f-30ddfbbd4ca7) 
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
