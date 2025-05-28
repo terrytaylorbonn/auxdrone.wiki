@@ -23,7 +23,7 @@ This is not so important... the goal is **A1b Deployments** based on these demos
 Code from scratch. Very low level demos 
 to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
 
-![image](https://github.com/user-attachments/assets/489b9f3a-c5a5-4127-9dcd-83b5845d5f79)
+![image](https://github.com/user-attachments/assets/e2474d4c-a0af-4af0-bd27-39fbae2cd1a6)
 
 
 ### A1-1nv LOCAL MODEL
