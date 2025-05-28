@@ -27,7 +27,9 @@
   - === LLMs, UIs === 
   - A1-1 [LLMs build](A1‐1-LLMs-build)
   - A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
+  - === Agents, debug === 
   - A1-3 [Agent local](A1‐3-Agent-local)
+  - === Tools, RAG, MCP, A2A === 
   - A1-4 [Tools local](A1‐4-Tools-local)
   - A1-5 [Agent deploy](A1‐5-Agent-deploy)
   - A1-6 [Model deploy](A1‐6-Model-deploy)
