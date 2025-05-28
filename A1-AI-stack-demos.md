@@ -1,22 +1,22 @@
 25.0528
 
 Demos classified roughly into 4 groupings:
-- Demos full quick
-- LLMs, UIs
-- Agents, debug
-- Tools, RAG, MCP, A2A
+- 1 Demos full quick
+- 2 LLMs, UIs
+- 3 Agents, debug
+- 4 Tools, RAG, MCP, A2A
 
 This is not so important... the goal is **A1b Deployments** based on these demos. The classification is to get some kind of org.
 
 <br/>
 
-# Demos full quick
+# 1 Demos full quick
 ### A1-0 [Demos full quick](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick). Start to finish. Full demos (usually going quickly through an API).
 
 
 <br/>
 
-# LLMs, UIs
+# 2 LLMs, UIs
 
 ### A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%901-LLMs-build)
 
@@ -79,7 +79,7 @@ How to control? Safe if HF is not CC account? Deploy model. Model can now be hij
 
 
 
-# Agents, debug
+# 3 Agents, debug
 
 ### A1-3 [Agent local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%903-Agent-local) (any code that calls LLM api) running locally
 
@@ -115,7 +115,7 @@ Render: Use IP to control access. Deploy agent. RISKS: tokens deployed. Calls re
 
 
 
-# Tools, RAG, MCP, A2A
+# 4 Tools, RAG, MCP, A2A
 
 ### A1-4 [Tools local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%904-Tools-local)
 
