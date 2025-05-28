@@ -1,5 +1,21 @@
 25.0528
 
+Demos classified roughly into 4 groupings:
+- Demos full quick
+- LLMs, UIs
+- Agents, debug
+- Tools, RAG, MCP, A2A
+
+This is not so important... the goal is **A1b Deployments** based on these demos. The classification is to get some kind of org.
+
+### Demos full quick
+### LLMs, UIs
+### Agents, debug
+### Tools, RAG, MCP, A2A
+
+
+
+
 - A1-0 [Demos full quick](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick). Start to finish.
 - LLMs, UIs
   - A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%901-LLMs-build). Code from scratch.
@@ -16,6 +32,16 @@
   - A1-4b RAG
   - A1-7 [MCP (protocol)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%907-MCP-protocol)
   - A1-8 [A2A (protocol)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%908-A2A-protocol)
+
+
+
+
+
+
+
+
+
+
 
 
 
