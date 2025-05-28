@@ -24,6 +24,7 @@
 - A0 [AI stack concepts](A0-AI-stack-concepts) 
 - A1 [AI stack demos](A1-AI-stack-demos) (200-400)
   - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
+  - === LLMs, UIs === 
   - A1-1 [LLMs build](A1‐1-LLMs-build)
   - A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
   - A1-3 [Agent local](A1‐3-Agent-local)
