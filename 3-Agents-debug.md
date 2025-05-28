@@ -1,16 +1,16 @@
-# 3 Agents, debug
+## For details 
 
-For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 ![image](https://github.com/user-attachments/assets/227aa5b8-de89-48bf-96cb-2b2ba8e94a0d)
 
 
 
+<br/)
 
 
 
-
-### A1-3 [Agent local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%903-Agent-local) (any code that calls LLM api) running locally
+## A1-3 [Agent local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%903-Agent-local) (any code that calls LLM api) running locally
 
 The browser is good for chatting.
 but usually you need workflows, loops, etc.
@@ -21,7 +21,9 @@ UI connects to agent.
 
 ![image](https://github.com/user-attachments/assets/a917e9a2-c96f-4a83-894f-fd83d101247c)
 
-### A1-3b Model API debug (langfuse, etc)
+<br/)
+
+## A1-3b Model API debug (langfuse, etc)
 
 
 Need a way to record the messages being sent between the agent and the model,
@@ -31,7 +33,9 @@ in order to fix any errors in the agent code.
 
 
 
-### A1-5 [Agent deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%905-Agent-deploy) (calls remote model; RISKS: tokens deployed)
+<br/)
+
+## A1-5 [Agent deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%905-Agent-deploy) (calls remote model; RISKS: tokens deployed)
 
 Render: Use IP to control access. Deploy agent. RISKS: tokens deployed. Calls remote model.
 
