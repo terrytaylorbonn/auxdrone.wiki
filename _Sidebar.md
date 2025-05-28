@@ -25,6 +25,17 @@
 - A1 [AI stack demos](A1-AI-stack-demos) (2xx-4xx)
   - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
   - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
+  - 3 [Agents, debug](3-Agents-debug) 
+  - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
+- A1b [AI stack deployments](A1b-AI-stack-deployments) (5xx)
+- A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
+
+
+
+<!--
+
+
+  - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
     - A1-1 [LLMs build](A1‐1-LLMs-build)
     - A1-1b wrap the token generator
     - A1-1nv LOCAL MODEL 
@@ -45,7 +56,11 @@
 
 
 
-<!--
+
+
+
+
+
 old 
 - A1-3 [PRIVATE AI stack deploys](Local-deployments) 
 - A1-4 [PUBLIC AI stack deploys](A1-AI-stack-deployments)
