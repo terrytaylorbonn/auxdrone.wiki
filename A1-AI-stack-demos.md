@@ -75,26 +75,48 @@ How to control? Safe if HF is not CC account? Deploy model. Model can now be hij
 
 <br/>
 
+
+
+
+
 # Agents, debug
 
-### A1-3 [Agent local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%903-Agent-local)
+### A1-3 [Agent local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%903-Agent-local) (any code that calls LLM api) running locally
 
-Local or remote model.
-Agents (any code that calls LLM api) running locally.
+The browser is good for chatting.
+but usually you need workflows, loops, etc.
+So python script called the agent (runing locally at first, maybe deployed remotely later).
 
-![image](https://github.com/user-attachments/assets/a4e9597c-1cc4-4214-bd57-de06046a3434)
+UI connects to agent.
 
 
-### A1-3b Model API debug
-### A1-5 [Agent deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%905-Agent-deploy)
+![image](https://github.com/user-attachments/assets/a917e9a2-c96f-4a83-894f-fd83d101247c)
+
+### A1-3b Model API debug (langfuse, etc)
+
+
+Need a way to record the messages being sent between the agent and the model,
+in order to fix any errors in the agent code.
+
+![image](https://github.com/user-attachments/assets/a563d5dd-6a97-453f-8250-826a10890a5a)
+
+
+
+### A1-5 [Agent deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%905-Agent-deploy) (calls remote model; RISKS: tokens deployed)
 
 Render: Use IP to control access. Deploy agent. RISKS: tokens deployed. Calls remote model.
 
-![image](https://github.com/user-attachments/assets/0ada7380-7bd1-4d59-ac72-ede3be0c2fa7)
+![image](https://github.com/user-attachments/assets/23fde633-d0c8-4645-be0e-f562ec467762)
 
 <br/>
 
+
+
+
+
+
 # Tools, RAG, MCP, A2A
+
 ### A1-4 [Tools local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%904-Tools-local)
 
 MC no P. Tools local. No security risks since the token, etc stay local.
