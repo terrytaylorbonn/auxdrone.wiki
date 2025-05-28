@@ -31,7 +31,7 @@
     - A1-1c UI (to model local or remote)
     - A1-2 [LLM fork/train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
     - A1-6 [Model deploy](A1‐6-Model-deploy)
-  - Agents, debug 
+  - 3 [Agents, debug](3-Agents-debug) 
     - A1-3 [Agent local](A1‐3-Agent-local)
     - A1-3b Model API debug 
     - A1-5 [Agent deploy](A1‐5-Agent-deploy)
