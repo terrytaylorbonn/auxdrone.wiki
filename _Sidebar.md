@@ -35,7 +35,7 @@
     - A1-3 [Agent local](A1‐3-Agent-local)
     - A1-3b Model API debug 
     - A1-5 [Agent deploy](A1‐5-Agent-deploy)
-  - Tools, RAG, MCP, A2A 
+  - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
     - A1-4 [Tools local](A1‐4-Tools-local)
     - A1-4b RAG
     - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
