@@ -15,6 +15,8 @@ The following are the AI stacks sections:
 
 <br><br><br><br><br><br><br><br><br>
 
+---------
+
 extract content and eventually delete
 
 - A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
@@ -108,7 +110,7 @@ This is the newer section, still in flux, changing.
 
 <br><br><br>
 
-------
+
 
 
 [AI stack FE/BE compatibility](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stack-FE-BE-compatibility) 25.0416
