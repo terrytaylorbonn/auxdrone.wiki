@@ -38,3 +38,4 @@ A2A trusting other agents, vendor lockin (Google).
 
 ![image](https://github.com/user-attachments/assets/6d22cdb1-8448-4f0d-b982-ce85f2229cff)
 
+<br/>
