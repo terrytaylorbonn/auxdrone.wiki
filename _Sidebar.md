@@ -36,6 +36,7 @@
     - A1-5 [Agent deploy](A1‐5-Agent-deploy)
   - Tools, RAG, MCP, A2A 
     - A1-4 [Tools local](A1‐4-Tools-local)
+    - A1-4b RAG
     - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
     - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
 - A1b [AI stack deployments](A1b-AI-stack-deployments) (500)
