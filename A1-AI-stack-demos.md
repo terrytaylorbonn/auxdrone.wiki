@@ -11,12 +11,21 @@ This is not so important... the goal is **A1b Deployments** based on these demos
 <br/>
 
 # Demos full quick
-### A1-0 [Demos full quick](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick). Start to finish.
+### A1-0 [Demos full quick](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick). Start to finish. Full demos (usually going quickly through an API).
+
 
 <br/>
 
 # LLMs, UIs
-### A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%901-LLMs-build). Code from scratch.
+
+### A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%901-LLMs-build)
+
+Code from scratch. Very low level demos 
+to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
+
+![image](https://github.com/user-attachments/assets/138eb3cb-067b-416e-bba7-fba114b60a2e)
+
+
 ### A1-1nv LOCAL MODEL
 ### A1-1c UI (to model local or remote)
 ### A1-2 [LLM fork/train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%902-LLMs-train-fine%E2%80%90tune). (was LLMs). Modify real world LLMs.
@@ -37,33 +46,9 @@ This is not so important... the goal is **A1b Deployments** based on these demos
 ### A1-7 [MCP (protocol)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%907-MCP-protocol)
 ### A1-8 [A2A (protocol)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%908-A2A-protocol)
 
-<br/>
+<br/> ==============================================================
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br/>
-
-#### A1-0 Demos full quick
-
-Full demos (usually going quickly through an API).
-
-#### A1-1 Very low level demos 
-to learn the core stuff about weights, models, etc.. its missing the glue logic and size, both important for real world models.
-
-![image](https://github.com/user-attachments/assets/138eb3cb-067b-416e-bba7-fba114b60a2e)
 
 #### A1-2 Deploy and fine tune real world models (download them).
 
