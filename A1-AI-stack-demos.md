@@ -25,6 +25,22 @@ to learn the core stuff about weights, models, etc.. its missing the glue logic 
 
 ![image](https://github.com/user-attachments/assets/e2474d4c-a0af-4af0-bd27-39fbae2cd1a6)
 
+### A1-1b wrap the token generator
+
+(full LLM) (OUT OF SCOPE)
+
+external apps cant working with a bare token generator.
+so have to add lots of “glue logic”, that 
+- controls the token generator, inputs
+- reformats outputs
+- enables contact with outside world (API that openAI APIs can converse with, etc)
+- provides the simulated human conversational partner functionality
+
+But this is really complex. So not something even attempted in the AI sandbox.
+
+![image](https://github.com/user-attachments/assets/455bf7bd-651a-4395-a064-741ea1797f4a)
+
+
 
 ### A1-1nv LOCAL MODEL
 
