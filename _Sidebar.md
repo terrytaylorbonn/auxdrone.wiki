@@ -24,7 +24,7 @@
 - A0 [AI stack concepts](A0-AI-stack-concepts) 
 - A1 [AI stack demos](A1-AI-stack-demos) (2xx-4xx)
   - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
-  - LLMs, UIs 
+  - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
     - A1-1 [LLMs build](A1‐1-LLMs-build)
     - A1-1b wrap the token generator
     - A1-1nv LOCAL MODEL 
