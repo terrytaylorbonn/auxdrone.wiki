@@ -44,12 +44,24 @@ But this is really complex. So not something even attempted in the AI sandbox.
 
 ### A1-1nv LOCAL MODEL
 
+(Ollama, auto-download, Nvidia drivers setup) 
+
 ### A1-1c UI (to model local or remote)
+
+Instead usually use either 
+- remote model (chatGPT, etc) or 
+- imported local model (from HF, running in Ollama (??) ) 
+
+![image](https://github.com/user-attachments/assets/257962ed-b311-41a1-ae39-216284de7bfa)
+
 
 ### A1-2 [LLM fork/train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%902-LLMs-train-fine%E2%80%90tune) (was LLMs)
 
-Modify real world LLMs.
-Deploy and fine tune real world models (download them).
+IF the model requires customization, then train and/or fine tune own model.
+for example:
+1 fork a model on HF
+2 train / fine-tum
+
 
 ![image](https://github.com/user-attachments/assets/8f088f8e-42a8-4e4b-be99-957131e331fb)
 
