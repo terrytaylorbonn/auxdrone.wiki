@@ -26,6 +26,7 @@
   - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
   - LLMs, UIs 
     - A1-1 [LLMs build](A1‐1-LLMs-build)
+    - A1-1b wrapping the token generator
     - A1-1nv LOCAL MODEL 
     - A1-1c UI (to model local or remote)
     - A1-2 [LLM fork/train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
