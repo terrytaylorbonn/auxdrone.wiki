@@ -6,7 +6,7 @@ see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folde
 
 
 
-<br/)
+<br/>
 
 
 
@@ -21,7 +21,8 @@ UI connects to agent.
 
 ![image](https://github.com/user-attachments/assets/a917e9a2-c96f-4a83-894f-fd83d101247c)
 
-<br/)
+<br/>
+
 
 ## A1-3b Model API debug (langfuse, etc)
 
@@ -33,7 +34,8 @@ in order to fix any errors in the agent code.
 
 
 
-<br/)
+<br/>
+
 
 ## A1-5 [Agent deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%905-Agent-deploy) (calls remote model; RISKS: tokens deployed)
 
