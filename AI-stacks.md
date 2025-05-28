@@ -1,4 +1,4 @@
-25.0526 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0528 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -7,6 +7,21 @@
 This wiki sections lists AI stack demos (WIP). I still have >50 demo docx's to list. Read "A0 concepts" first.
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - **A0 [AI stack concepts](A0-AI-stack-concepts)** 
+- A1 [AI stack demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (2xx-4xx)
+- A1b [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (5xx)
+- A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
+
+
+
+<br><br><br><br><br><br><br><br><br>
+
+extract content and eventually delete
+
+- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
+- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
+
+xxx
+
 - A1-0 [Demos full quick](A1‐0-Demos-full-quick). Start to finish.
 - A1-1 [LLMs build](A1‐1-LLMs-build). (was LLMs-from-scratch). Code from scratch.
 - A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune). (was LLMs). Modify real world LLMs.
@@ -16,14 +31,6 @@ This wiki sections lists AI stack demos (WIP). I still have >50 demo docx's to l
 - A1-6 [Model deploy](A1‐6-Model-deploy). How to control? Safe if HF is not CC account?
 - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
 - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
-- A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
-
-extract content and eventually delete
-
-- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
-- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
-
-
 
 <!--
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
