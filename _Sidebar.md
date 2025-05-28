@@ -23,16 +23,18 @@
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-AI-stack-concepts) 
 - A1 [AI stack demos](A1-AI-stack-demos) (200-400)
-    - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
+  - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
   - LLMs, UIs 
     - A1-1 [LLMs build](A1‐1-LLMs-build)
-    - A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
+    - A1-1nv LOCAL MODEL 
+    - A1-1c UI (to model local or remote)
+    - A1-2 [LLM fork/train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
+    - A1-6 [Model deploy](A1‐6-Model-deploy)
   - Agents, debug 
     - A1-3 [Agent local](A1‐3-Agent-local)
   - Tools, RAG, MCP, A2A 
     - A1-4 [Tools local](A1‐4-Tools-local)
     - A1-5 [Agent deploy](A1‐5-Agent-deploy)
-    - A1-6 [Model deploy](A1‐6-Model-deploy)
     - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
     - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
 - A1b [AI stack deployments](A1b-AI-stack-deployments) (500)
