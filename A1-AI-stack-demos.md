@@ -121,20 +121,24 @@ Render: Use IP to control access. Deploy agent. RISKS: tokens deployed. Calls re
 
 MC no P. Tools local. No security risks since the token, etc stay local.
 
-![image](https://github.com/user-attachments/assets/2b1e7ba2-fa73-404c-92b8-076bd4ef042d)
+![image](https://github.com/user-attachments/assets/4ea0bd5c-6449-43cd-9f0e-977b0334c9db)
 
 
 ### A1-4b RAG
 
-### A1-7 [MCP (protocol)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%907-MCP-protocol)
-MCP.  Tokens at risk
+![image](https://github.com/user-attachments/assets/f1b8d95d-5c2c-4b2c-b086-c94735825914)
 
-![image](https://github.com/user-attachments/assets/9bc7e7dd-db07-41d2-a9cb-a9dda5b2852a)
+
+### A1-7 [MCP (protocol)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%907-MCP-protocol)
+
+Tokens at risk
+
+![image](https://github.com/user-attachments/assets/83745fd1-e4cc-4ef7-a79c-12484571b392)
 
 ### A1-8 [A2A (protocol)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%908-A2A-protocol)
 
 A2A trusting other agents, vendor lockin (Google).
 
-![image](https://github.com/user-attachments/assets/bd472f1b-046d-453c-8a24-0a922f2ebaf8)
+![image](https://github.com/user-attachments/assets/6d22cdb1-8448-4f0d-b982-ce85f2229cff)
 
 
