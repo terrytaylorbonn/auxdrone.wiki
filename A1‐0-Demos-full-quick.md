@@ -4,6 +4,9 @@ Start to finish. Full demos (usually going quickly through an API).
 
 For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
+![image](https://github.com/user-attachments/assets/97efad48-2455-4f1b-baa1-f9913caaaad3)
+
+
 Example: Pydantic quickstart
 
 ![image](https://github.com/user-attachments/assets/4bc4488d-8559-460a-abd3-60ef7282d564)
