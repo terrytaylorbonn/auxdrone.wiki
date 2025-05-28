@@ -33,7 +33,7 @@
   - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
   - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
 - A1b [AI stack deployments](A1b-AI-stack-deployments) (500)
-- A2 [AI stack docs](A2-AI-stack-docs) (700) (FUTURE)
+- A2 [AI stack docs](A2-AI-stack-docs) (700) (TODO)
 
 
 
