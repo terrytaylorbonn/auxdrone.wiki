@@ -8,7 +8,7 @@ Demos classified roughly into 4 groupings:
 - 3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Agents-debug)
 - 4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Tools-RAG-MCP-A2A)
 
-This is not so important... the goal is **A1b Deployments** based on these demos. The classification is to get some kind of org.
+These groupings are not so important, dont have to be exact. The real goal is to use these as the basis for **A1b Deployments** based on these demos.
 
 <!--
 
