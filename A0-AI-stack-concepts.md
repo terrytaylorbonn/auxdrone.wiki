@@ -2,7 +2,7 @@
 
 <br>
 
-## Focus on future opportunities:
+## The goal: Train ASAP to win the race for future opportunities:
 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
  
