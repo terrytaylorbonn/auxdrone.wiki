@@ -27,14 +27,32 @@ to learn the core stuff about weights, models, etc.. its missing the glue logic 
 
 
 ### A1-1nv LOCAL MODEL
+
 ### A1-1c UI (to model local or remote)
-### A1-2 [LLM fork/train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%902-LLMs-train-fine%E2%80%90tune). (was LLMs). Modify real world LLMs.
+
+### A1-2 [LLM fork/train/fine-tune](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%902-LLMs-train-fine%E2%80%90tune) (was LLMs)
+
+Modify real world LLMs.
+Deploy and fine tune real world models (download them).
+
+![image](https://github.com/user-attachments/assets/8f088f8e-42a8-4e4b-be99-957131e331fb)
+
+
 ### A1-6 [Model deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%906-Model-deploy). How to control? Safe if HF is not CC account?
+
 
 <br/>
 
 # Agents, debug
-### A1-3 [Agent local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%903-Agent-local). Local or remote model.
+
+### A1-3 [Agent local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%903-Agent-local)
+
+Local or remote model.
+Agents (any code that calls LLM api) running locally.
+
+![image](https://github.com/user-attachments/assets/a4e9597c-1cc4-4214-bd57-de06046a3434)
+
+
 ### A1-3b Model API debug
 ### A1-5 [Agent deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%905-Agent-deploy). Render: Use IP to control access.
 
@@ -50,13 +68,9 @@ to learn the core stuff about weights, models, etc.. its missing the glue logic 
 
 
 
-#### A1-2 Deploy and fine tune real world models (download them).
+#### A1-2 
 
-![image](https://github.com/user-attachments/assets/8f088f8e-42a8-4e4b-be99-957131e331fb)
-
-#### A1-3 Agents (any code that calls LLM api) running locally.
-
-![image](https://github.com/user-attachments/assets/a4e9597c-1cc4-4214-bd57-de06046a3434)
+#### A1-3 
 
 #### A1-4 Tools local. No security risks since the token, etc stay local.
 
