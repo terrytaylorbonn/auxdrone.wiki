@@ -1,6 +1,17 @@
 25.0528
 
+
+
+
 # 2 LLMs, UIs
+
+For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+![image](https://github.com/user-attachments/assets/78cfecb5-ec1f-4540-affc-b966078d6af8)
+
+
+
+
 
 ### A1-1 [LLMs build](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%901-LLMs-build)
 
