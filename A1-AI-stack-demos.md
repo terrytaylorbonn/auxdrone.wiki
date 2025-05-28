@@ -62,16 +62,16 @@ for example:
 1 fork a model on HF
 2 train / fine-tum
 
-
-![image](https://github.com/user-attachments/assets/8f088f8e-42a8-4e4b-be99-957131e331fb)
+![image](https://github.com/user-attachments/assets/a6b0cfef-5f63-475d-a3e7-7d3c9a4e8d02)
 
 
 ### A1-6 [Model deploy](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%906-Model-deploy)
 
 How to control? Safe if HF is not CC account? Deploy model. Model can now be hijacked? 
+3 push to HF
+4 use the model remotely
 
-![image](https://github.com/user-attachments/assets/868bc46b-477c-446c-afdc-cad8dcbdb80d)
-
+![image](https://github.com/user-attachments/assets/70efbc6e-417b-44f1-b631-fbd9bd31cc3b)
 
 <br/>
 
