@@ -1,5 +1,6 @@
 # 3 Agents, debug
 
+For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 ![image](https://github.com/user-attachments/assets/227aa5b8-de89-48bf-96cb-2b2ba8e94a0d)
 
