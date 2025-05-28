@@ -22,7 +22,7 @@
 **[AI (LLM) stacks](AI-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-AI-stack-concepts) 
-- A1 [Demos](A1-Demos)
+- A1 [AI stack demos](A1-AI-stack-demos)
   - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
   - A1-1 [LLMs build](A1‐1-LLMs-build)
   - A1-2 [LLMs train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
@@ -32,7 +32,7 @@
   - A1-6 [Model deploy](A1‐6-Model-deploy)
   - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
   - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
-- A1b [Deployments](A1b-Deployments)
+- A1b [AI stack deployments](A1b-AI-stack-deployments)
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 
