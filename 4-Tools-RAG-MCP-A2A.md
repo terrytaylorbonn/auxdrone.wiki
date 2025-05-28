@@ -4,9 +4,7 @@
 For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-![image](https://github.com/user-attachments/assets/9cf719dd-8b35-4aea-90e6-543ab616408a)
-
-
+![image](https://github.com/user-attachments/assets/dcd565a3-eaf7-4ca7-90ef-e20a65f1dca7)
 
 
 ### A1-4 [Tools local](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%904-Tools-local)
