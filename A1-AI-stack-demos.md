@@ -10,6 +10,8 @@ Demos classified roughly into 4 groupings:
 
 This is not so important... the goal is **A1b Deployments** based on these demos. The classification is to get some kind of org.
 
+<!--
+
 <br/>
 
 # 1 Demos full quick
@@ -142,5 +144,5 @@ Tokens at risk
 A2A trusting other agents, vendor lockin (Google).
 
 ![image](https://github.com/user-attachments/assets/6d22cdb1-8448-4f0d-b982-ce85f2229cff)
-
+-->
 
