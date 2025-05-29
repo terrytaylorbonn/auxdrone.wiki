@@ -16,7 +16,7 @@ Deployment list TOC:
 - 7 #493_(OK)\_agent_deployment_GPT_
 - 6 #492_hface_course_HFACE_
 - **5 #491_ai_stack_sentiment_GPT_COPILOT_ @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
-- 4 (ON) #425_()_hugging_face_
+- 4 (ON) #425_()\_hugging_face_
 - 3 #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
 - 2 #382 pydantic
 - 1 #379 mcp 
