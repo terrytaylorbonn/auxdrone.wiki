@@ -6,7 +6,7 @@ The big goal is to take the demos and turn them into real deployments. And impro
 
 <br/>
 
-Deployment list (best examples: 8 and 5):
+Deployment list (best examples: 8 and 5) (note: these are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these):
 
 - **8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528**
 - 7 #493_(OK)_agent_deployment_GPT_v01_25.0410
