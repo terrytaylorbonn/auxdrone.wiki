@@ -6,18 +6,20 @@ The big goal is to take the demos and turn them into real deployments. And impro
 
 <br/>
 
-Deployment list (best examples: 8 and 5) (note: these are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these):
+Deployment list notes:
+- Best examples: 8 and 5 
+- These are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these)
+- If not "(ON)", then turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
 
+Deployment list TOC:
 - **8 #392_(BINGO)_ai_agent_ecommerce_NNINE** (25.0529)
-- 7 #493_(OK)_agent_deployment_GPT_
+- 7 #493_(OK)\_agent_deployment_GPT_
 - 6 #492_hface_course_HFACE_
 - **5 #491_ai_stack_sentiment_GPT_COPILOT_ @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
-- 4 #425_()_hugging_face_
-- 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
-- 2 (XX) #382 pydantic
-- 1 (XX) #379 mcp 
-
-XX = turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
+- 4 (ON) #425_()_hugging_face_
+- 3 #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
+- 2 #382 pydantic
+- 1 #379 mcp 
 
 <br/>
 
