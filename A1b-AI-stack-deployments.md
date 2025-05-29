@@ -4,6 +4,10 @@
 
 I created this page on 25.0528. The only deployment is #491. In Jun 25 I will hopefully start modifying some demos to deploy on HuggingFace, Render, etc, wherever possible.
 
+## References 
+ - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
+
+
 <br/>
 
 
@@ -36,26 +40,6 @@ I created this page on 25.0528. The only deployment is #491. In Jun 25 I will ho
 
 
 
-## Concepts
-- Public external access to UI and (possibly) agent/model API
-  - **Security**
-  - **Billing**
-- deploy model to hugging face, etc
-  - Possibly local deploy?
-  - without the agent would deploy gradio UI along with model to same place probably
-- does the agent have to be deployed to the same place as model? (probably not)
-- ORANGE: external (not part of deployment)
-- BLUE: MCP/A2A access to external systems
-
-![image](https://github.com/user-attachments/assets/243adc69-4c1d-45bf-ab22-f922d457cf4c)
-
-
-<!-- 
-![image](https://github.com/user-attachments/assets/a679e10d-e6aa-493e-82c9-bb41bc40e129)
-![image](https://github.com/user-attachments/assets/e91f10fa-d7bd-4536-9428-fbb2f3f04beb)
--->
-
-<br> 
 
 
 ## Deployments (HF, Render, etc)
@@ -134,5 +118,27 @@ See [#499_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-
 ![image](https://github.com/user-attachments/assets/2f519593-65c3-4b98-8df5-1829305b82bf)
 
 <br><br><br><br>
+
+
+## Concepts
+- Public external access to UI and (possibly) agent/model API
+  - **Security**
+  - **Billing**
+- deploy model to hugging face, etc
+  - Possibly local deploy?
+  - without the agent would deploy gradio UI along with model to same place probably
+- does the agent have to be deployed to the same place as model? (probably not)
+- ORANGE: external (not part of deployment)
+- BLUE: MCP/A2A access to external systems
+
+![image](https://github.com/user-attachments/assets/243adc69-4c1d-45bf-ab22-f922d457cf4c)
+
+
+<!-- 
+![image](https://github.com/user-attachments/assets/a679e10d-e6aa-493e-82c9-bb41bc40e129)
+![image](https://github.com/user-attachments/assets/e91f10fa-d7bd-4536-9428-fbb2f3f04beb)
+-->
+
+<br> 
 
 
