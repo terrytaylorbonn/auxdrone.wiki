@@ -70,7 +70,7 @@ Not finished yet, but the basics work.
    ![image](https://github.com/user-attachments/assets/94a55685-dcc7-4e48-a689-2589605f589f) <br>
    ![image](https://github.com/user-attachments/assets/6a969cb5-d27c-44fe-b28e-74fc8032d56c)
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 
 
@@ -99,7 +99,7 @@ See [#499_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-
 
 ![image](https://github.com/user-attachments/assets/2f519593-65c3-4b98-8df5-1829305b82bf)
 
-<br><br><br><br>
+
 
 
 ## Concepts
