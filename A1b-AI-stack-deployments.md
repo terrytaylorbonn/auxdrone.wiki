@@ -27,21 +27,21 @@ XX = turned off for security/cost concerns (cost =  has a token (for the LLM) th
 
 <br/>
 
-## 8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528
+## 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 ![image](https://github.com/user-attachments/assets/54f4b621-0a95-4305-8574-93a4bb2cdd06)
 ![image](https://github.com/user-attachments/assets/3317464e-75ba-48b5-b1b9-cb8fe16edee4)
 
 <br/>
 
-## 7 #493_(OK)_agent_deployment_GPT_v01_25.0410
+## 7 [#493_(OK)\_agent_deployment_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br/>
 
-## 6 #492_hface_course_HFACE_v04_25.0521 (1)
+## 6 [#492_hface_course_HFACE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br/>
 
-## 5 #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 (1)
+## 5 [#491_ai_stack_sentiment_GPT_COPILOT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space 
  
@@ -51,7 +51,7 @@ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space
 
 <br/>
 
-## 4 #425_()_hugging_face_v02_25.0121
+## 4 [#425_()\_hugging_face_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 <br/>
