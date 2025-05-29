@@ -8,11 +8,11 @@ The big goal is to take the demos and turn them into real deployments. And impro
 
 Deployment list (best examples: 8 and 5) (note: these are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these):
 
-- **8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528** (25.0529)
-- 7 #493_(OK)_agent_deployment_GPT_v01_25.0410
-- 6 #492_hface_course_HFACE_v04_25.0521 (1)
-- **5 #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 (1) @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
-- 4 #425_()_hugging_face_v02_25.0121
+- **8 #392_(BINGO)_ai_agent_ecommerce_NNINE** (25.0529)
+- 7 #493_(OK)_agent_deployment_GPT_
+- 6 #492_hface_course_HFACE_
+- **5 #491_ai_stack_sentiment_GPT_COPILOT_ @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
+- 4 #425_()_hugging_face_
 - 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
 - 2 (XX) #382 pydantic
 - 1 (XX) #379 mcp 
