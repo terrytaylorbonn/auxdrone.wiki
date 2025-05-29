@@ -18,12 +18,16 @@ XX = turned off for security/cost concerns (cost =  has a token (for the LLM) th
 
 <br/>
 
+## 8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528
+![image](https://github.com/user-attachments/assets/54f4b621-0a95-4305-8574-93a4bb2cdd06)
+![image](https://github.com/user-attachments/assets/3317464e-75ba-48b5-b1b9-cb8fe16edee4)
 
-## #493_(OK)_agent_deployment_GPT_v01_25.0410
 
-## #492_hface_course_HFACE_v04_25.0521 (1)
+## 7 #493_(OK)_agent_deployment_GPT_v01_25.0410
 
-## #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 (1)
+## 6 #492_hface_course_HFACE_v04_25.0521 (1)
+
+## 5 #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 (1)
 
 https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space 
  
@@ -31,7 +35,7 @@ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space
 ![image](https://github.com/user-attachments/assets/25a8e0b5-51e3-4c9b-ba11-b6abe3556e05)
 
 
-## #425_()_hugging_face_v02_25.0121
+## 4 #425_()_hugging_face_v02_25.0121
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -40,20 +44,10 @@ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space
 
 
 
-<br>
-
-#### 4 #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522
-
-https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space 
- 
-![image](https://github.com/user-attachments/assets/2141317e-f116-48db-a85a-d1276b6cef78)
-
-
-
 
 <br>
 
-#### 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos)) (25.0513)
+## 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos)) (25.0513)
 Not finished yet, but the basics work. 
 
    ![image](https://github.com/user-attachments/assets/92647ea5-ae98-4df4-bcdc-5b33f14beeb4) <br>
@@ -61,13 +55,13 @@ Not finished yet, but the basics work.
 
 <br>
 
-#### 2 [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
+## 2 [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
    ![image](https://github.com/user-attachments/assets/0e47732d-94df-49ff-a14d-c02e975b9cfc) <br>
    ![image](https://github.com/user-attachments/assets/dc346c10-706a-470e-8256-6f442f2f9a0e)
 
 <br>
  
-#### 1 [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
+## 1 [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
    ![image](https://github.com/user-attachments/assets/94a55685-dcc7-4e48-a689-2589605f589f) <br>
    ![image](https://github.com/user-attachments/assets/6a969cb5-d27c-44fe-b28e-74fc8032d56c)
 
