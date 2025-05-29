@@ -7,6 +7,14 @@ I created this page on 25.0528. The only deployment is #491. In Jun 25 I will ho
 ## References 
  - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
 
+xxx
+- 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
+- 2 (XX) #382 pydantic
+- 1 (XX) #379 mcp 
+
+XX = turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
+
+
 
 <br/>
 
@@ -16,6 +24,9 @@ I created this page on 25.0528. The only deployment is #491. In Jun 25 I will ho
 ## #492_hface_course_HFACE_v04_25.0521 (1)
 
 ## #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 (1)
+
+https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space 
+ 
   
 ![image](https://github.com/user-attachments/assets/25a8e0b5-51e3-4c9b-ba11-b6abe3556e05)
 
@@ -28,16 +39,6 @@ I created this page on 25.0528. The only deployment is #491. In Jun 25 I will ho
 
 
 
-
-## Deployments (HF, Render, etc)
-
-Overview 
-- 4 (ON) #491 (2c.2c) HF Sentiment with Gradio UI
-- 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
-- 2 (XX) #382 pydantic
-- 1 (XX) #379 mcp 
-
-XX = turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
 
 <br>
 
