@@ -1,13 +1,10 @@
-25.0528
+25.0529 (v1 25.0528) 
 
 <br/>
 
-I created this page on 25.0528. The only deployment is #491. In Jun 25 I will hopefully start modifying some demos to deploy on HuggingFace, Render, etc, wherever possible.
+The big goal is to take the demos and turn them into real deployments. And improve/embelish these deployments. Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
-## References 
- - [#499_AI_API_deployments_devplan_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
-
-xxx
+Deployment list:
 - 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
 - 2 (XX) #382 pydantic
 - 1 (XX) #379 mcp 
