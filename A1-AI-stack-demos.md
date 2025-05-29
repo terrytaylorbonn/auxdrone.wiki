@@ -16,7 +16,7 @@ These groupings are not so important, dont have to be exact. The real goal is to
 
 <br/>
 
-![image](https://github.com/user-attachments/assets/f718e59d-e6a4-413a-bafe-d434dc82857b)
+![image](https://github.com/user-attachments/assets/cdec4c1a-1e73-40fe-b62d-fb62f48c0a0f)
 
 <!--
 
