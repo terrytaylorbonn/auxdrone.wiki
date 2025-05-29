@@ -8,7 +8,7 @@ The big goal is to take the demos and turn them into real deployments. And impro
 
 Deployment list (best examples: 8 and 5) (note: these are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these):
 
-- **8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528**
+- **8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528** (25.0529)
 - 7 #493_(OK)_agent_deployment_GPT_v01_25.0410
 - 6 #492_hface_course_HFACE_v04_25.0521 (1)
 - **5 #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 (1) @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
@@ -27,7 +27,7 @@ XX = turned off for security/cost concerns (cost =  has a token (for the LLM) th
 
 <br/>
 
-## 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+## 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0529)
 ![image](https://github.com/user-attachments/assets/54f4b621-0a95-4305-8574-93a4bb2cdd06)
 ![image](https://github.com/user-attachments/assets/3317464e-75ba-48b5-b1b9-cb8fe16edee4)
 
