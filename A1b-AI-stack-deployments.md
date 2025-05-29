@@ -5,6 +5,12 @@
 The big goal is to take the demos and turn them into real deployments. And improve/embelish these deployments. Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
 Deployment list:
+
+- **8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528**
+- 7 #493_(OK)_agent_deployment_GPT_v01_25.0410
+- 6 #492_hface_course_HFACE_v04_25.0521 (1)
+- **5 #491_ai_stack_sentiment_GPT_COPILOT_v05_25.0522 (1) @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
+- 4 #425_()_hugging_face_v02_25.0121
 - 3 (XX) #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
 - 2 (XX) #382 pydantic
 - 1 (XX) #379 mcp 
