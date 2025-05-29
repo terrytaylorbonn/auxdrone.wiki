@@ -27,7 +27,7 @@
   - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
   - 3 [Agents, debug](3-Agents-debug) 
   - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
-- A1b [AI stack deployments](A1b-AI-stack-deployments) (5xx)
+- **A1b [AI stack deployments](A1b-AI-stack-deployments) (5xx)**
 - A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
 
 
