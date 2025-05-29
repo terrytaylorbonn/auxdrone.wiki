@@ -4,7 +4,7 @@
 
 The big goal is to take the demos and turn them into real deployments. And improve/embelish these deployments. Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
-Deployment list:
+Deployment list (best examples: 8 and 5):
 
 - **8 #392_(BINGO)_ai_agent_ecommerce_NNINE_v01_25.0528**
 - 7 #493_(OK)_agent_deployment_GPT_v01_25.0410
