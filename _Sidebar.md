@@ -23,7 +23,7 @@
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [AI stack concepts](A0-AI-stack-concepts) 
 - A1 [AI stack demos](A1-AI-stack-demos) (2xx-4xx)
-  - A1-0 [Demos full quick](A1‐0-Demos-full-quick)
+  - 1 [Full demos](A1‐0-Demos-full-quick)
   - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
   - 3 [Agents, debug](3-Agents-debug) 
   - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
