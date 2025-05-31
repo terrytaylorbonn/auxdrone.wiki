@@ -7,6 +7,7 @@
   - [How to learn AI](How-to-study-AI)
   - [Why learn to use AI (LLMs)](AI-concepts)  
   - [Why learn what AI is NOT](How-NOT-to-study-AI)  
+  - [Why I embraced AI (Terminator)](Why-I-embraced-AI) 25.0531
 
 
 <!--   
