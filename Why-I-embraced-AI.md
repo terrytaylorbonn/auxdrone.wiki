@@ -23,10 +23,19 @@ Those days are now over. When I run into some cryptic error, I am no longer the 
 
 Kind of like the scene from Terminator 2: Judgment Day, where Sarah Connor reflects on the Terminator's role as a father figure to her son, John. That was a strange scene, comparing a robot to a father figure, but its a perfect analogy for an AI partner. 
 
-Embrace the future. PS: My apologies to those experts of action movies like Indiana Jones and The Terminator, who know all the related trivia, whose expertise has now been replaced by ChatGPT. :) 
-
 
 ![image](https://github.com/user-attachments/assets/dcc381c6-1d47-4523-82c8-b51520dff384)
 
 
 ![image](https://github.com/user-attachments/assets/64664c2d-7d78-4fd4-b964-f66f39d9d258)
+
+-----------------------
+
+PS: My apologies to those experts of action movies like Indiana Jones and The Terminator, who know all the related trivia, whose expertise has now been replaced by ChatGPT. :)  This is a great scene from "A few good men" long before Google search, where Demi Moore's character truly impresses Tom Cruz's character when she shows him that she researched all of his personal history.
+
+https://youtu.be/fzz3ykZnebU
+
+:) Embrace the future. 
+
+![image](https://github.com/user-attachments/assets/8d766d7a-308b-4d90-b0b8-58d343dd0fa0)
+
