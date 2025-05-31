@@ -1,4 +1,4 @@
-25.0528 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0531 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -9,6 +9,7 @@ The following are the AI stacks sections:
 - A1 [AI stack demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (2xx-4xx) <br/><br/>
 - A1b [AI stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (5xx) <br/><br/>
   ![image](https://github.com/user-attachments/assets/b42c28db-860b-445e-a38f-30ddfbbd4ca7) <br/><br/>
+- A1c [ChatGPT hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (5xx) <br/><br/>
 - A2 [AI stack docs](A2-AI-stack-docs) (FUTURE)
 
 
