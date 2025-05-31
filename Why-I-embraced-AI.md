@@ -12,7 +12,7 @@ I enjoyed my first job out of college: Assembly programming for Intel embedded. 
 
 ![image](https://github.com/user-attachments/assets/46a2b7f9-7c4e-416b-812e-030c4fce81d7)
 
-It was an advantage if you loved such movies and games like Dungeons and Dragons, because you also inevitably loved the new computing paradigm, searching through miserable documentation for hours or days to find the magic answer that would fix some cryptic error, bringing the fire-breating dragon that was your computer program to life, aweing all your friends.
+It was an advantage if you loved such movies and games like Dungeons and Dragons, because you also inevitably loved the new computing paradigm, searching through miserable documentation for hours or days to find the magic answer that would fix some cryptic error, bringing the fire-breathing dragon that was your computer program to life, aweing all your friends.
 
 
 -----------------
