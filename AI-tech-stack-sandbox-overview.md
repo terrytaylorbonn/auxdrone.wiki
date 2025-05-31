@@ -1,4 +1,4 @@
-25.0523 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0531 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br> 
@@ -10,6 +10,7 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
   - [How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-study-AI)
   - [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
   - [Why learn what AI is NOT](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
+  - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-I-embraced-AI) (just don't let him drive your car)
 - **[AI stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) (+RAG/Tools/MCP)**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
 
