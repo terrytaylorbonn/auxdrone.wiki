@@ -1,5 +1,21 @@
 25.0531
 
+I enjoyed my first job out of college: Assembly programming for Intel embedded. But when the time came to move to higher level languages, I never enjoyed it. I became dependent on low-quality documentation to figure out crytic error messages. Programming became the bastion of those who enjoyed such hunting for the magical command that would fix the error (like some Indiana Jones moview where he's flipping through a book looking for a magic phrase).
+
+![image](https://github.com/user-attachments/assets/46a2b7f9-7c4e-416b-812e-030c4fce81d7)
+
+It was an advantage if you loved such movies and games like Dungeons and Dragons, because you also inevitably loved the new computing paradigm, searching through miserable documentation for hours or days to find the magic answer that would fix some cryptic error, bringing the fire-breating dragon that was your computer program to life, aweing all your friends.
+
+----------------
+
+Those days are now over. When I run into some cryptic error, I am no longer the slave, but the master. I have AI that 
+- Answers my specific questions (rather than me have to decipher the ancient texts that only give vague hints as to what I need to do)
+- Never gets tired, always alert, ready to help (unlike human assistance)
+
+Kind of like the scene you're referring to is from Terminator 2: Judgment Day, where Sarah Connor reflects on the Terminator's role as a father figure to her son, John. That was a strange scene, comparing a robot as a father figure, but its a perfect analogy for an AI parnter. 
+
+Embrace the future.
+
 
 ![image](https://github.com/user-attachments/assets/dcc381c6-1d47-4523-82c8-b51520dff384)
 
