@@ -23,7 +23,7 @@ Those days are now over. When I run into some cryptic error, I am no longer the 
 
 Kind of like the scene from Terminator 2: Judgment Day, where Sarah Connor reflects on the Terminator's role as a father figure to her son, John. That was a strange scene, comparing a robot to a father figure, but its a perfect analogy for an AI partner. 
 
-Embrace the future.
+Embrace the future. PS: My apologies to those experts of the Indiana Jones movies, who know all the related trivia, whose expertise has now been replaced by ChatGPT. :) 
 
 
 ![image](https://github.com/user-attachments/assets/dcc381c6-1d47-4523-82c8-b51520dff384)
