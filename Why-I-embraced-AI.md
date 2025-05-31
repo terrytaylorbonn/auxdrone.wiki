@@ -18,7 +18,7 @@ It was an advantage if you loved such movies and games like Dungeons and Dragons
 -----------------
 
 Those days are now over. When I run into some cryptic error, I am no longer the slave, but the master. I have AI that 
-- Answers my specific questions (rather than me have to decipher the ancient texts that only give vague hints as to what I need to do)
+- Answers my specific questions (rather than me having to decipher ancient texts that only give vague hints as to what I need to do)
 - Never gets tired, always alert, ready to help (unlike human assistance)
 
 Kind of like the scene you're referring to is from Terminator 2: Judgment Day, where Sarah Connor reflects on the Terminator's role as a father figure to her son, John. That was a strange scene, comparing a robot as a father figure, but its a perfect analogy for an AI parnter. 
