@@ -1,12 +1,18 @@
 25.0531
 
+<br/>
+
 I have fully embraced the AI "Terminator" (that is really just a digital librarian). Not to drive my car, but to
 - search for info
 - in particular as a programming copilot
 
 This page explains why.
 
+<br/>
+
 ----------------
+
+<br/>
 
 I enjoyed my first job out of college: Assembly programming for Intel embedded. But when the time came to move to higher level languages, I never enjoyed it. I became dependent on low-quality documentation to figure out crytic error messages. Programming became the bastion of those who enjoyed such hunting for the magical command that would fix the error (like some Indiana Jones movie where he's flipping through a book looking for a magic phrase).
 
@@ -14,8 +20,12 @@ I enjoyed my first job out of college: Assembly programming for Intel embedded. 
 
 It was an advantage if you loved such movies and games like Dungeons and Dragons, because you also inevitably loved the new computing paradigm, searching through miserable documentation for hours or days to find the magic answer that would fix some cryptic error, bringing the fire-breathing dragon that was your computer program to life, aweing all your friends.
 
+<br/>
+
 
 -----------------
+
+<br/>
 
 Those days are now over. When I run into some cryptic error, I am no longer the slave, but the master. I have AI that 
 - Answers my specific questions (rather than me having to decipher ancient texts that only give vague hints as to what I need to do)
@@ -29,7 +39,11 @@ Kind of like the scene from Terminator 2: Judgment Day, where Sarah Connor refle
 
 ![image](https://github.com/user-attachments/assets/64664c2d-7d78-4fd4-b964-f66f39d9d258)
 
+<br/>
+
 -----------------------
+
+<br/>
 
 PS: My apologies to those experts of action movies like Indiana Jones and The Terminator, who know all the related trivia, whose expertise has now been replaced by ChatGPT. :)  You are not alone in having your expertise demonetized... This is a great scene from "A Few Good Men" long before Google search, where Demi Moore's character truly impresses Tom Cruz's character when she impresses him with her ability to discover all the details of his personal history.
 
