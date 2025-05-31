@@ -31,7 +31,7 @@ Kind of like the scene from Terminator 2: Judgment Day, where Sarah Connor refle
 
 -----------------------
 
-PS: My apologies to those experts of action movies like Indiana Jones and The Terminator, who know all the related trivia, whose expertise has now been replaced by ChatGPT. :)  You are not alone in having your expertise demonentized... This is a great scene from "A few good men" long before Google search, where Demi Moore's character truly impresses Tom Cruz's character when she shows him that she researched all of his personal history.
+PS: My apologies to those experts of action movies like Indiana Jones and The Terminator, who know all the related trivia, whose expertise has now been replaced by ChatGPT. :)  You are not alone in having your expertise demonetized... This is a great scene from "A Few Good Men" long before Google search, where Demi Moore's character truly impresses Tom Cruz's character when she impresses him with her ability to discover all the details of his personal history.
 
 https://youtu.be/fzz3ykZnebU
 
