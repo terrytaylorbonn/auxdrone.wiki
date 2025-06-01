@@ -29,8 +29,8 @@
   - 3 [Agents, debug](3-Agents-debug) 
   - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - **A1b [AI stack deployments](A1b-AI-stack-deployments) (5xx)**
-- [HF LLM course](HF-LLM-course)
 - **A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)** 
+- [HF LLM course](HF-LLM-course)
 - A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
 
 
