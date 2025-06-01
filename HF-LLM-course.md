@@ -11,4 +11,5 @@ github:
 - downloading manually
 - working offline 
 
+![image](https://github.com/user-attachments/assets/b99d7bb4-f24d-4393-b585-93de2eeac7d6)
 
