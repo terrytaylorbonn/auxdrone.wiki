@@ -1,5 +1,10 @@
 25.0601
 
+
+- #395_A1d-1_HF_1_llm_course_GPT_v02_25.0602.docx
+
+
+
 web:
 - https://huggingface.co/learn/llm-course/chapter12/1?fw=pt
 
