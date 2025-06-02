@@ -28,7 +28,7 @@
   - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
   - 3 [Agents, debug](3-Agents-debug) 
   - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
-- A1b [YT deployments](A1b-AI-stack-deployments) (5xx)
+- A1b [YT demo deploys](A1b-AI-stack-deployments) (5xx)
 - A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)
 - A1d [APIs] 
   - 1 [HF](HF-LLM-course) (LLM course)
