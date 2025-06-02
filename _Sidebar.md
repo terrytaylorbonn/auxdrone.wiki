@@ -22,18 +22,18 @@
 
 **[AI (LLM) stacks](AI-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- A0 [AI stack concepts](A0-AI-stack-concepts) 
-- A1-1 [AI stack demos](A1-AI-stack-demos) (2xx-4xx)
+- A0 [Concepts](A0-AI-stack-concepts) 
+- A1a [YT demos](A1-AI-stack-demos) (2xx-4xx)
   - 1 [Full demos](A1‐0-Demos-full-quick)
   - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
   - 3 [Agents, debug](3-Agents-debug) 
   - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
-- **A1b [AI stack deployments](A1b-AI-stack-deployments) (5xx)**
-- **A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)** 
-- A1d API specific 
+- A1b [YT deployments](A1b-AI-stack-deployments) (5xx)
+- A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)
+- A1d [APIs] 
   - 1 [HF LLM course](HF-LLM-course)
-  - 2 pydantic
-  - 3 openAI
+  - 2 [pydantic]
+  - 3 [openAI]
 - A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
 
 
