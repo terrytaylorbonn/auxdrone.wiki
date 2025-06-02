@@ -1,9 +1,17 @@
 25.0601
 
+<br/>
 
+LIST
 - #395_A1d-1_HF_1_llm_course_GPT_v02_25.0602.docx
 
 
+<br/>
+
+----------
+
+
+<br/>
 
 web:
 - https://huggingface.co/learn/llm-course/chapter12/1?fw=pt
@@ -16,5 +24,4 @@ github:
 - downloading manually
 - working offline 
 
-![image](https://github.com/user-attachments/assets/b99d7bb4-f24d-4393-b585-93de2eeac7d6)
-
+![image](https://github.com/user-attachments/assets/f8d596ed-f62a-4f78-9db3-7686660f60fe)
