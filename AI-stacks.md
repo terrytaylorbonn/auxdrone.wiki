@@ -21,12 +21,11 @@ The following are the AI stacks sections:
   - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - A1b [YT demo deploys](A1b-AI-stack-deployments) (5xx)
 - A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)
-- A1d [APIs] 
+- A1d [APIs](APIs) (API,SDK,GIT,cookbooks) 
   - 1 [HF](HF-LLM-course)
-  - 2 [Pydantic]
-  - 3 [OpenAI]
+  - 2 [PydanticAI](A1d-2-PydanticAI)
+  - 3 [OpenAI](A1d-3-OpenAI-API)
 - A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
-
 
 
 
