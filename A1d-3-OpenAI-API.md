@@ -2,7 +2,7 @@
 
 <br/>
 
-SITES:
+SITES (pics at page bottom):
 - https://platform.openai.com/docs/overview
 - https://cookbook.openai.com/
 - https://openai.github.io/openai-agents-python/
