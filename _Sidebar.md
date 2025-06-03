@@ -33,7 +33,7 @@
 - A1d [APIs] 
   - 1 [HF](HF-LLM-course) 25.0603
   - 2 [Pydantic]
-  - 3 [OpenAI]
+  - 3 [OpenAI](A1d-3-OpenAI-API)
 - A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
 
 
