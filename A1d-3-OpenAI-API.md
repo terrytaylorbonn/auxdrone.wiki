@@ -20,7 +20,7 @@ GITHUB: https://github.com/openai
 
 <br/>
 
-25.0603 Previous docs using OpenAI API:
+25.0603 OpenAI API YT demos:
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx. platform docs. links outdated, gets redirected.
 - #385D_(BINGO)_deploy_openai_agents_sdk_GPT_v01_25.0513 (1).docx. Deploy on render.
 - #385_(BINGO)_openai_agents_sdk_WITTEVEEN_v01_25.0512 (1).docx. 25.0317 Witteveen In-out-burger. build agent with OpenAI Agents SDK.
