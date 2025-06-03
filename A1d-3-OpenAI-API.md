@@ -35,7 +35,7 @@ GITHUB: https://github.com/openai
 
 <br/>
 
-![image](https://github.com/user-attachments/assets/9ae7c44f-3c1e-4f3f-80fe-177cf6bf40dc)
+![image](https://github.com/user-attachments/assets/25d5b273-3f48-49d2-9ca5-f057c7bc3794)
 
 <br/>
 
