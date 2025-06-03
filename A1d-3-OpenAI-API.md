@@ -10,6 +10,10 @@ https://platform.openai.com/docs/overview
 - #421_()_platform_docs_OPENAI_v01_25.0120.docx. platform docs. links outdated, gets redirected.
 - #385D_(BINGO)_deploy_openai_agents_sdk_GPT_v01_25.0513 (1).docx. Deploy on render.
 - #385_(BINGO)_openai_agents_sdk_WITTEVEEN_v01_25.0512 (1).docx. 25.0317 Witteveen In-out-burger. build agent with OpenAI Agents SDK.
+- #356_(OK)_cookbook_OPENAI_v01_25.0409.docx. Cookbook.
+- #351_()_openai-agents-python_OPENAI_v01_25.0403.docx. Agents SDK (#3 of 3).
+- #327_(OK)_openai_responses_api_EBBELAAR_v02_25.0409_0316.docx. Ebbelaar. 25.04. Responses API.
+- #319_(#902)_(OK)_openai_NINJA_v01_25.0118.docx. Net Ninja.
 
 <br/>
 <br/>
