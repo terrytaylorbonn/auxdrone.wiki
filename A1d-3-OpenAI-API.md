@@ -2,7 +2,18 @@
 
 <br/>
 
-https://platform.openai.com/docs/overview
+SITES:
+- https://platform.openai.com/docs/overview
+- https://cookbook.openai.com/
+- https://openai.github.io/openai-agents-python/
+
+GITHUB: https://github.com/openai
+- /openai-agents-python. OpenAI Agents SDK.
+- /openai-cookbook
+- /whisper
+- /openai-python
+- /openai-node
+- /tiktoken
 
 <br/>
 
