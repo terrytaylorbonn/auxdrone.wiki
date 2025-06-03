@@ -10,12 +10,12 @@ LIST
 - LLM 
   - web: https://huggingface.co/learn/llm-course/chapter12/1?fw=pt
   - github: https://github.com/huggingface/course/blob/main/chapters/en/chapter12/1.mdx
-  - #395_A1d-1_HF_1_llm_course_GPT_
+  - #395_A1d-1_HF_1_llm_course_GPT_v05
     - 12. reasoning models / Practical Exercise: GRPO with Unsloth (FAIL) 25.0601
 
 
 - RL 
-  - #396_A1d-1_HF_2_reinf_learn_course_GPT_
+  - #396_A1d-1_HF_2_reinf_learn_course_GPT_v05
     - Unit 1. Introduction to Deep Reinforcement Learning (BINGO)
 
 
