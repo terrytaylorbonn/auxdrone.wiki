@@ -31,7 +31,7 @@
 - A1b [YT demo deploys](A1b-AI-stack-deployments) (5xx)
 - A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)
 - A1d [APIs] 
-  - 1 [HF](HF-LLM-course)
+  - 1 [HF](HF-LLM-course) 25.0603
   - 2 [Pydantic]
   - 3 [OpenAI]
 - A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
