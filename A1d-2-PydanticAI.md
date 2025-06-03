@@ -10,6 +10,12 @@ SITES (pics at page bottom):
 <br/>
 
 GITHUB: https://github.com/
+- https://github.com/pydantic/pydantic-ai
+- https://github.com/pydantic/logfire
+- https://github.com/pydantic/logfire-mcp
+- https://github.com/pydantic/logfire-demo
+- https://github.com/pydantic/mcpdb
+
 <br/>
 
 25.0603 PydanticAI API YT demos:
@@ -31,4 +37,8 @@ GITHUB: https://github.com/
 
 ![image](https://github.com/user-attachments/assets/17cc0065-bf4a-44da-93fe-91d5437263b8)
 
+
+<br/>
+
+![image](https://github.com/user-attachments/assets/bf251f40-2382-43a8-a830-8111e7eee0f9)
 
