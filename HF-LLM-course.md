@@ -13,6 +13,7 @@ LIST
   - #395_A1d-1_HF_1_llm_course_GPT_
 - RL 
   - #396_A1d-1_HF_2_reinf_learn_course_GPT_
+    - Unit 1. Introduction to Deep Reinforcement Learning (BINGO)
 
 
 
