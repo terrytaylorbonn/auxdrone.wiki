@@ -3,8 +3,9 @@
 <br/>
 
 SITES (pics at page bottom):
-- 
-
+- https://ai.pydantic.dev/
+- https://github.com/pydantic/pydantic-ai
+- https://github.com/orgs/pydantic/repositories?q=sort%3Astars
 
 <br/>
 
@@ -27,3 +28,7 @@ GITHUB: https://github.com/
 ------------------
 
 <br/>
+
+![image](https://github.com/user-attachments/assets/17cc0065-bf4a-44da-93fe-91d5437263b8)
+
+
