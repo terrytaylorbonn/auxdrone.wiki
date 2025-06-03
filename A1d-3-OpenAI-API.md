@@ -40,6 +40,11 @@ GITHUB: https://github.com/openai
 
 <br/>
 
+![image](https://github.com/user-attachments/assets/106c0a7b-7adb-41b6-9155-429873496583)
+
+
+<br/>
+
 ![image](https://github.com/user-attachments/assets/7d8f7d93-09e8-48be-828f-aec3005ddf54)
 
 <br/>
