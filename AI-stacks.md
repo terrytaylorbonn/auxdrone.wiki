@@ -2,6 +2,11 @@
 
 <br/>
 
+General org of this section:
+- Start out with A1a YT demos. Hands-on, great authors (I list).
+- Then A1b YT demo deploys. Taking a few from A1a and (using GPT) modify / deploy (to Render, etc). 
+- THen A1c GPT hackathons. Creating apps using just GPT (using basic skills gained from YT demos).
+- THen A1d APIs. I plan to go thru the docs for HF, Pydantic, and OpenAI, using GPT to get the demos running.
 
 The following are the AI stacks sections:
 
