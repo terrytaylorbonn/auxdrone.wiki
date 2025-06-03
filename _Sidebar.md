@@ -30,7 +30,7 @@
   - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - A1b [YT demo deploys](A1b-AI-stack-deployments) (5xx)
 - A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)
-- A1d [APIs] 
+- A1d [APIs](APIs) (API,SDK,GIT) 
   - 1 [HF](HF-LLM-course) 25.0603
   - 2 [Pydantic]
   - 3 [OpenAI](A1d-3-OpenAI-API)
