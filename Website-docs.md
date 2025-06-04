@@ -3,18 +3,20 @@
 <br/>
 
 History:
-- 1 docs.ziptieai.com was originally planned as a site that repackaged the wiki content for drones (the original content is created in this wiki because its much easier and simpler to update than a website).  
-- 2 I switched focus to tech stacks (MERN).
-- 3 Switched focus again to AI stacks. 
+- 1 docs.ziptieai.com was originally planned as a site that published the wiki content for AI drones (the original content was created in this wiki because its much easier and simpler to update than a website).  
+- 2 Focus switched to tech stacks (MERN).
+- 3 Focus switched again to AI stacks. 
 - 4 (TODO) docs.ziptieai.com will be redone to included 
   - mainly AI stack wiki content
-  - tech stack content
+  - some tech stack content
   - minimal AI drone content
+
+<br/>
 
 Current best site:
 - [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). AI stacks sandbox Docusaurus site.
 
-Future docs.ziptie.ai site:
+Site that will probably become docs.ziptie.ai site:
 - [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). AI stacks sandbox Mkdocs site. Full featured, content has not been updated with ZiptieAI content yet.
 
 Other
