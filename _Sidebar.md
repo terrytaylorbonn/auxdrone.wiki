@@ -35,6 +35,7 @@
   - 1 [HF](HF-LLM-course)
   - 2 [PydanticAI](A1d-2-PydanticAI)
   - 3 [OpenAI](A1d-3-OpenAI-API)
+  - 4 [Mistral (?)](A1d-4-Mistral-API)
 - A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
 
 
