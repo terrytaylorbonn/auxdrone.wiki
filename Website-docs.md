@@ -7,7 +7,7 @@ Sites
 - [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). AI stacks sandbox Mkdocs site. Full featured, content has not been updated to ZiptieAI yet.
 - [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). AI stacks sandbox Docusaurus site.
 - [docs2.ziptieai.com](https://docs2.ziptieai.com) (redirect). Basic Docusaurus skeleton site.
-- [docs.ziptieai.com](https://docs.ziptieai.com). Old RTD deploy. Content is for drones (outdated).
+- [docs.ziptieai.com](https://docs.ziptieai.com). Old RTD deploy. Content is for drones (outdated). Need to replace this (probably with docs4.ziptieai.com Mkdocs version).
 
 <br/>
 
