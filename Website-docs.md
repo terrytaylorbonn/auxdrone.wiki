@@ -2,8 +2,7 @@
 
 <br/>
 
-Sites
-
+Various docs.ziptieai.com test sites:
 - [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). AI stacks sandbox Mkdocs site. Full featured, content has not been updated to ZiptieAI yet.
 - **[docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). AI stacks sandbox Docusaurus site.**
 - [docs2.ziptieai.com](https://docs2.ziptieai.com) (redirect). Basic Docusaurus skeleton site.
