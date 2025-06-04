@@ -14,7 +14,7 @@ This page explains why.
 
 <br/>
 
-I enjoyed my first job out of college writing assembly level programs for Intel embedded. But when the time came to move to higher level languages, I never enjoyed it. I became dependent on low-quality documentation to figure out crytic error messages. Programming became the bastion of those who enjoyed such hunting for the magical command that would fix the error (like some Indiana Jones movie where he's flipping through a book looking for a magic phrase).
+I enjoyed my first job out of college writing assembly level programs for Intel embedded. But when the time came to move to higher level languages, I never enjoyed it. With these new languages I was dependent on low-quality documentation to figure out crytic error messages. Programming became the bastion of those who enjoyed hunting for the magical command that would fix some crypic error (like some Indiana Jones movie where he's flipping through a book looking for a magic phrase).
 
 ![image](https://github.com/user-attachments/assets/46a2b7f9-7c4e-416b-812e-030c4fce81d7)
 
