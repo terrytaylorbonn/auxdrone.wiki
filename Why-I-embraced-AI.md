@@ -27,11 +27,11 @@ It was an advantage if you loved such movies and games like Dungeons and Dragons
 
 <br/>
 
-Those days are now over. When I run into some cryptic error, I am no longer the slave, but the master. I have AI that 
-- Answers my specific questions (rather than me having to decipher ancient texts that only give vague hints as to what I need to do)
-- Never gets tired, always alert, ready to help (unlike human assistance)
+Those days are now over. When I run into some cryptic error, I am no longer the slave, but the master. I have AI assistants/copilots that 
+- answer my specific questions (rather than me having to decipher ancient texts that only give vague hints as to what I need to do) and
+- never get tired, are always alert and ready to help.
 
-Kind of like the scene from Terminator 2: Judgment Day, where Sarah Connor reflects on the Terminator's role as a father figure to her son, John. That was a strange scene, comparing a robot to a father figure, but its a perfect analogy for an AI partner. 
+Kind of like the scene from "Terminator 2: Judgment Day", where Sarah Connor reflects on the Terminator's role as a father figure to her son. That was a strange scene, comparing a robot to a father figure, but its a perfect analogy for the kind of roles future AI assistants will fill. 
 
 
 ![image](https://github.com/user-attachments/assets/dcc381c6-1d47-4523-82c8-b51520dff384)
