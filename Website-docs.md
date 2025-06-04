@@ -6,7 +6,7 @@ Current best site:
 - **[docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). AI stacks sandbox Docusaurus site.**
 
 Future docs.ziptie.ai site:
-- [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). AI stacks sandbox Mkdocs site. Full featured, content has not been updated to ZiptieAI yet.
+- [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). AI stacks sandbox Mkdocs site. Full featured, content has not been updated with ZiptieAI content yet.
 
 Other
 - [docs2.ziptieai.com](https://docs2.ziptieai.com) (redirect). Basic Docusaurus skeleton site.
