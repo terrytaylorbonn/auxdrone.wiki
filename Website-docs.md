@@ -14,10 +14,10 @@ History:
 <br/>
 
 Current best site:
-- [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). AI stacks sandbox Docusaurus site.
+- [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). Docusaurus site.
 
 Site that will probably become docs.ziptie.ai site:
-- [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). AI stacks sandbox Mkdocs site. Full featured, content has not been updated with ZiptieAI content yet.
+- [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). Mkdocs site. Full featured, content has not been updated with ZiptieAI content yet.
 
 Other
 - [docs2.ziptieai.com](https://docs2.ziptieai.com) (redirect). Basic Docusaurus skeleton site.
