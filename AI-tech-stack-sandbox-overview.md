@@ -18,6 +18,9 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 
 ![image](https://github.com/user-attachments/assets/90b94ec6-acdc-4baf-b737-f5f684f337a3)
 
+*Diagram of a deployment (of the agent to Render)*
+
+![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 
 
 
