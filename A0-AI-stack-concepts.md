@@ -20,6 +20,8 @@ I spent the past 6 months building AI stacks (before that was 3 months building 
 
 ## End goal: Winning the race for future opportunities
 
+(actually I'd be satisfield with a good job :) )
+
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
  
 ![image](https://github.com/user-attachments/assets/316a08dc-acb0-45ed-8123-a17465111384)
