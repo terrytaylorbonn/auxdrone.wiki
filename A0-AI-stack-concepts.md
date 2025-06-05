@@ -18,7 +18,7 @@ I spent the past 6 months building AI stacks (before that was 3 months building 
 
 <br/>
 
-## The race for future opportunities:
+## End goal: Winning the race for future opportunities
 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
  
