@@ -12,6 +12,40 @@ General org of the demos in this section:
 
 The following are the AI stacks sections:
 
+- [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-AI-stack-concepts) (A0)
+- [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- 1 [YT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (A1a)
+  - 1.1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick)
+  - 1.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AI-stack--LLMs-UIs)
+  - 1.3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Agents-debug)
+  - 1.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Tools-RAG-MCP-A2A)
+- 2 [YT demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (A1b,5xx)
+- 3 [GPT hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (A1c,5xx)
+- 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs) (A1d)
+  - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course) 
+  - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
+ - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
+  - 4.4 [Mistral (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-4-Mistral-API)
+- 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (7xx)
+
+
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br>
+
+---------
+
+extract content and eventually delete
+
+- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
+- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
+
+
+<!--
+
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A0 [Concepts](A0-AI-stack-concepts) 
 - A1a [YT demos](A1-AI-stack-demos) (2xx-4xx)
@@ -29,19 +63,6 @@ The following are the AI stacks sections:
 
 
 
-
-
-<br><br><br><br><br><br><br><br><br>
-
----------
-
-extract content and eventually delete
-
-- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
-- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
-
-
-<!--
 
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) <br/><br/>
 - **A0 [AI stack concepts](A0-AI-stack-concepts)** <br/><br/>
