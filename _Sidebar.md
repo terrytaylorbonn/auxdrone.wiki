@@ -29,7 +29,7 @@
   - 1.3 [Agents, debug](3-Agents-debug) 
   - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - 2 [Demo deploys](A1b-AI-stack-deployments) (Youtube) (A1b,5xx)
-- 3 [ChatGPT hackathons](A1c-ChatGPT-hackathons) (A1c,5xx)
+- 3 [Hackathons](A1c-ChatGPT-hackathons) (ChatGPT) (A1c,5xx)
 - 4 [APIs](APIs) (A1d)
   - 4.1 [HF](HF-LLM-course)
   - 4.2 [PydanticAI](A1d-2-PydanticAI)
