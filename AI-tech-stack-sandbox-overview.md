@@ -10,7 +10,7 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
   - [How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-study-AI)
   - [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
   - [Why learn what AI is NOT](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
-  - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-I-embraced-AI) as a SW dev copilot, not as a chaffeur (at least not yet)
+  - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-I-embraced-AI) (as a SW dev copilot, not as a chaffeur (at least not yet))
 - **[AI stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) (LLMs+RAG/Tools/MCP)**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
 
