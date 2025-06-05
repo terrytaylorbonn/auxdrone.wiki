@@ -6,29 +6,19 @@ The following are the AI stacks sections:
 
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-AI-stack-concepts) 
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- 1 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (Youtube) 
+- 1 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (Youtube). Start out with Youtube demos to get (extensive) hands-on experience.
   - 1.1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick)
   - 1.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AI-stack--LLMs-UIs)
   - 1.3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Agents-debug)
   - 1.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Tools-RAG-MCP-A2A)
-- 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube) 
-- 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (ChatGPT) 
-- 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs) 
+- 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT).  
+- 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (ChatGPT). "Hackathons" where you create AI stacks using just GPT focusing on supporting topics.
+- 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
   - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
   - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
   - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
   - 4.4 [Mistral (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-4-Mistral-API)
-- 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) 
-
-<br/>
-
-Organization of the demos in this section:
-1. Start out with Youtube demos to get (extensive) hands-on experience. 
-1. Deploy selected Youtube demos (embellish using GPT).  
-1. "Hackathons" where you create AI stacks using just GPT focusing on supporting topics.
-1. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details).
-1. Explore basic tech for creating docuumentation for an AI stack.
-
+- 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs). Explore basic tech for creating docuumentation for an AI stack.
 
 
 <br/> 
