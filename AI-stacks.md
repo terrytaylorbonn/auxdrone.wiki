@@ -30,6 +30,16 @@ The following are the AI stacks sections:
 - 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (7xx)
 
 
+<br/> 
+
+
+*Diagram of an AI stack*
+
+![image](https://github.com/user-attachments/assets/90b94ec6-acdc-4baf-b737-f5f684f337a3)
+
+*Diagram of a deployment (of the agent to Render)*
+
+![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 
 
 
