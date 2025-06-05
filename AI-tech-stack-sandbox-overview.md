@@ -14,6 +14,9 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 - **[AI stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) (LLMs+RAG/Tools/MCP)**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
 
+*Diagram of an AI stack*
+
+![image](https://github.com/user-attachments/assets/90b94ec6-acdc-4baf-b737-f5f684f337a3)
 
 
 
