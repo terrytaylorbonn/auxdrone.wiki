@@ -3,11 +3,11 @@
 <br/>
 
 General organization of the demos in this section:
-- 1 Start out with Youtube demos to get (extensive) hands-on experience. 
-- 2 Deploy selected Youtube demos (embellish using GPT).  
-- 3 "Hackathons" where you create AI stacks using just GPT focusing on supporting topics.
-- 4 Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details).
-- 5 Explore basic tech for creating docuumentation for an AI stack.
+1. Start out with Youtube demos to get (extensive) hands-on experience. 
+1. Deploy selected Youtube demos (embellish using GPT).  
+1. "Hackathons" where you create AI stacks using just GPT focusing on supporting topics.
+1. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details).
+1. Explore basic tech for creating docuumentation for an AI stack.
 
 <br/>
 
