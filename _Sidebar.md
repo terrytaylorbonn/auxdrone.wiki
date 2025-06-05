@@ -22,7 +22,7 @@
 
 **[AI (LLM) stacks](AI-stacks)**
 - A0 [Concepts](A0-AI-stack-concepts) (goals?) 
-- **[docs#.ZiptieAI.com sites](Website-docs) 25.0604**
+- [Websites](Website-docs)
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - A1a [YT demos](A1-AI-stack-demos) (2xx-4xx)
   - 1 [Full demos](A1‐0-Demos-full-quick)
