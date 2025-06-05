@@ -4,6 +4,11 @@
 
 The big goal is to take the demos and turn them into real deployments. And improve/embelish these deployments. Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
+*Diagram of a deployment (of the agent to Render)*
+
+![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
+
+
 <br/>
 
 Deployment list notes:
