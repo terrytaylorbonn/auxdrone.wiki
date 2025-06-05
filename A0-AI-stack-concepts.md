@@ -20,7 +20,7 @@ I spent the past 6 months building AI stacks (before that I spent 3 months build
 
 ## End goal: Winning the race for future opportunities
 
-(actually I'd be quite satisfied with just landing a good job :) )
+Or (in my case) just landing a good AI job. :)
 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
  
