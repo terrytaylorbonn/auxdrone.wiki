@@ -21,21 +21,21 @@
  -->
 
 **[AI (LLM) stacks](AI-stacks)**
-- A0 [Goals](A0-AI-stack-concepts) 
+- [Goals](A0-AI-stack-concepts) A0 
 - [Websites](Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- A1a [YT demos](A1-AI-stack-demos) (2xx-4xx)
-  - 1 [Full demos](A1‐0-Demos-full-quick)
-  - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
-  - 3 [Agents, debug](3-Agents-debug) 
-  - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
-- A1b [YT demo deploys](A1b-AI-stack-deployments) (5xx)
-- A1c [GPT hackathons](A1c-ChatGPT-hackathons) (CN) (5xx)
-- A1d [APIs](APIs) (API,SDK,GIT,cookbooks) 
-  - 1 [HF](HF-LLM-course)
-  - 2 [PydanticAI](A1d-2-PydanticAI)
-  - 3 [OpenAI](A1d-3-OpenAI-API)
-  - 4 [Mistral (?)](A1d-4-Mistral-API)
-- A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
+- 1 [YT demos](A1-AI-stack-demos) (A1a)
+  - 1.1 [Full demos](A1‐0-Demos-full-quick)
+  - 1.2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
+  - 1.3 [Agents, debug](3-Agents-debug) 
+  - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
+- 2 [YT demo deploys](A1b-AI-stack-deployments) (A1b,5xx)
+- 3 [GPT hackathons](A1c-ChatGPT-hackathons) (A1c,5xx)
+- 4 [APIs](APIs) (API,SDK,GIT,cookbooks) (A1d)
+  - 4.1 [HF](HF-LLM-course)
+  - 4.2 [PydanticAI](A1d-2-PydanticAI)
+  - 4.3 [OpenAI](A1d-3-OpenAI-API)
+  - 4.4 [Mistral (?)](A1d-4-Mistral-API)
+- 5 [AI stack docs](A2-AI-stack-docs) (7xx)
 
 
 
