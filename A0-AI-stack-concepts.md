@@ -2,7 +2,7 @@
 
 <br>
 
-## 
+## Goals
 
 I spent the past 6 months building AI stacks (before that was 3 months building tech stacks (MERN), then 9 months building AI drones). The goals solidified gradually into the following:
 - 1 [Youtube demos](A1-AI-stack-demos) (A1a). I'm like hands-on. That's the first step.
