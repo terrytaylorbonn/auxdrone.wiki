@@ -1,4 +1,16 @@
-25.0526 (0512,0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0604 (0526,0512,0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+<br>
+
+## 
+
+I spent the past 6 months building AI stacks (before that was 3 months building tech stacks (MERN), then 9 months building AI drones). The goals solidified gradually into the following:
+- 1 Youtube demos (A1a). I'm like hands-on. That's the first step.
+- 2 Youtube demo deployments (A1b). Choosing a few good demos from the previous goal to embellish and deploy.
+- 3 Hackathons using ChatGPT and Copilot (A1c). Using GPT to build from scratch, deep diving into various side topics (like partitions, WSL2, etc).
+- 4 APIs (A1d). Deep diving into the APIs for my favorite "agent frameworks", such as HuggingFace, PydanticAI, OpenAI, Mistral.
+- 5 Documentation (A2). 
+
 
 <br>
 
