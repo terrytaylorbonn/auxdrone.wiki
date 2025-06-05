@@ -4,7 +4,7 @@
 
 ## Goals
 
-I spent the past 6 months building AI stacks (before that was 3 months building tech stacks (MERN), then 9 months building AI drones). The goals solidified gradually into the following:
+I spent the past 6 months building AI stacks (before that I spent 3 months building tech stacks (MERN), then 9 months building AI drones). The goals solidified gradually into the following:
 - 1 [Youtube demos](A1-AI-stack-demos) (A1a). Hands-on demos are the essential first step.
 - 2 [Youtube demo deployments](A1b-AI-stack-deployments) (A1b). Choosing a few good demos from the previous goal to embellish and deploy.
 - 3 [Hackathons](A1c-ChatGPT-hackathons) using ChatGPT and Copilot (A1c). Using GPT to build from scratch, deep diving into various side topics (like partitions, WSL2, etc).
