@@ -1,4 +1,4 @@
-25.0529
+25.0605
 
 <br/>
 
@@ -14,9 +14,13 @@ Demos classified roughly into 4 groupings:
 
 These groupings are not so important, dont have to be exact. The real goal is to use these as the basis for **A1b Deployments** based on these demos.
 
-<br/>
 
-![image](https://github.com/user-attachments/assets/cdec4c1a-1e73-40fe-b62d-fb62f48c0a0f)
+<br/> 
+
+
+*Diagram of an AI stack*
+
+![image](https://github.com/user-attachments/assets/90b94ec6-acdc-4baf-b737-f5f684f337a3)
 
 <!--
 
