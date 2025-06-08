@@ -7,7 +7,7 @@
 
 <br/>
 
-Example 1: Typical setup
+Example 1: A simple script that call an API to access the model
 - on left
   - UI/Script that uses OpenAI API.
   - LLM is remote or local (in this diagram local in LMS)
