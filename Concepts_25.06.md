@@ -36,8 +36,13 @@
 
 ### P3 AI: LLMs (token-generator + “binary wrapper”) (DIAGRAM BELOW IN GREEN)
 
-"AI" means the probablistic token generators based on trained models that provide the AI functionality.  
+"AI" means  
+- probablistic token generators based on trained models that provide the AI functionality.  
+- the "binary wrapper" (my term) for the binary logic that surrounds the token generator that
+  - controls the chaos of the token generator
+  - provides API interface (standard I/Fs like OpenAI) that can be called by agents
 
+See 
 - 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
 
 <br/><br/>
