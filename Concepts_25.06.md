@@ -14,7 +14,7 @@
 (IN DIAGRAM BELOW IN RED)
 
 
-- 1 [Youtube demos](A1-AI-stack-demos). Hands-on demos are the essential first step.
+- 1 [Youtube demos](A1-AI-stack-demos). Hands-on demos (that cover the whole gamut) are the essential first step.
 - 2 [Youtube demo deployments](A1b-AI-stack-deployments). Choosing a few good demos from the previous goal to embellish and deploy.
 - 3 [Hackathons](A1c-ChatGPT-hackathons). Using ChatGPT and Copilot to build from scratch. Deep diving into various side topics (like partitions, WSL2, etc).
 
