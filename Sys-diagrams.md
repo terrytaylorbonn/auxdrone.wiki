@@ -1,6 +1,11 @@
 25.0608
 
-3 diagrams on this page.
+<br/>
+
+3 example diagrams on this page.
+
+
+<br/>
 
 Example 1: Typical setup
 - UI/Script that uses OpenAI API.
@@ -9,12 +14,18 @@ Example 1: Typical setup
 
 ![image](https://github.com/user-attachments/assets/8357bad0-c709-4913-8fd7-51aea72e30bd)
 
+
+<br/>
+
 Example 2: Typical setup
 - Has an agent that
   - has rest API that scripts can call
   - connects to model with OpenAI api
 
 ![image](https://github.com/user-attachments/assets/2e13a0df-2a51-44de-8260-1cffad0a1c1a)
+
+
+<br/>
 
 Example 3 (see #402): The agent is code assistant OpenHands.
 
