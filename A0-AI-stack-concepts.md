@@ -13,7 +13,7 @@ Or (in my case) just landing a good AI job. :)
 This video from Andrew NG ("ing") sums up AI opportunities. 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
 
-This is his diagram from the video. In the next wiki page "Concepts" I go into detail about this diagram.
+This is his diagram from the video. In the next wiki page "[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts_25.06)" I go into detail about this diagram.
  
 ![image](https://github.com/user-attachments/assets/316a08dc-acb0-45ed-8123-a17465111384)
 
@@ -33,9 +33,9 @@ https://www.youtube.com/watch?v=x4F-jRK8Hoc
 
 ## 3 This site: My hacking history / your shortcut
 
-but how to connect the youtube hacking chaos with Andrew's big picture?
+but how to connect the youtube hacking chaos with Andrew's big picture? where is the structured approach?
 
-But he (like all Youtube gurus) does not really provide a STRUCTURED approach. So I had to hack things out, figure them out. And I created this Wiki to organize it all.
+I found none. so I had to hack things out, figure them out. And I created this Wiki to organize it all.
 
 This wiki is now Your QS to taking the shortcut to navigating the AI jungle. 
 
