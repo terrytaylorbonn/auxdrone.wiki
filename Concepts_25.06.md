@@ -21,6 +21,8 @@
 
 ### P2 BINARY: APIs/Agents (/tools) (DIAGRAM BELOW IN BLUE)
 
+"BINARY" means that deterministic AI apps need a main binary algorithm that controls execution. Could be a chat UI (with human input steering the activity) or a python script. 
+
 - 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Deep diving into the APIs of "agent frameworks" (HuggingFace, PydanticAI, OpenAI, and Mistral).
   - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
   - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
@@ -33,6 +35,8 @@
 
 
 ### P3 AI: LLMs (token-generator + “binary wrapper”) (DIAGRAM BELOW IN GREEN)
+
+"AI" means the probablistic token generators based on trained models that provide the AI functionality.  
 
 - 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
 
