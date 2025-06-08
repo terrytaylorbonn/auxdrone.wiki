@@ -8,9 +8,11 @@
 <br/>
 
 Example 1: Typical setup
-- UI/Script that uses OpenAI API.
-- LLM is remote or local (in this diagram local in LMS)
-- Can use MCP, tools, etc.
+- on left
+  - UI/Script that uses OpenAI API.
+  - LLM is remote or local (in this diagram local in LMS)
+  - Can use MCP, tools, etc.
+- on right: Andrew diagram
 
 ![image](https://github.com/user-attachments/assets/8357bad0-c709-4913-8fd7-51aea72e30bd)
 
