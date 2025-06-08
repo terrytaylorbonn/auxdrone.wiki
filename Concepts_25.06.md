@@ -34,7 +34,7 @@
 
 ### P3 AI: LLMs (token-generator + “binary wrapper”) (DIAGRAM BELOW IN GREEN)
 
-4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
+- 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
 
 <br/><br/>
 
