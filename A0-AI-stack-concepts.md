@@ -37,7 +37,7 @@ but how to connect the youtube hacking chaos with Andrew's big picture? where is
 
 I found none. so I had to hack things out, figure them out. And I created this Wiki to organize it all.
 
-This wiki is now Your QS to taking the shortcut to navigating the AI jungle. 
+This wiki is now Your QS to taking the shortcut to navigating the AI jungle. see the next wiki page "[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts_25.06)" for details.
 
 ![image](https://github.com/user-attachments/assets/d9ede118-88c9-4965-9865-5cfdcabcca5e)
 
