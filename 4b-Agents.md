@@ -2,4 +2,6 @@
 
 APIs (like OpenAI) are basically agents.
 
-But in this section its about python scripts, etc. 
+But in this section its about things like:
+- Langchain
+- OpenHands (code assistant) 
