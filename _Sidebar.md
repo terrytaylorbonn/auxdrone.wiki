@@ -22,6 +22,7 @@
 
 **[AI (LLM) stacks](AI-stacks)**
 - [Goals](A0-AI-stack-concepts) (A0) 
+- [Concepts](Concepts_25.06) 25.0608
 - [Websites](Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 1 [Demos](A1-AI-stack-demos) (Youtube) (A1a)
   - 1.1 [Full demos](A1‐0-Demos-full-quick)
