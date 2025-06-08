@@ -4,12 +4,16 @@
 
 3 main parts
 
+<br/>
+
 ### P1 QS/GS: Youtube demos, deployments, hacking (RED)
 
 
 - 1 [Youtube demos](A1-AI-stack-demos). Hands-on demos are the essential first step.
 - 2 [Youtube demo deployments](A1b-AI-stack-deployments). Choosing a few good demos from the previous goal to embellish and deploy.
 - 3 [Hackathons](A1c-ChatGPT-hackathons). Using ChatGPT and Copilot to build from scratch. Deep diving into various side topics (like partitions, WSL2, etc).
+
+<br/>
 
 
 ### P2 BINARY: APIs/Agents (/tools) (blue)
@@ -22,11 +26,14 @@
 - 4b [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-Agents) 25.0608
 
 
+<br/>
 
 
 ### P3 AI: LLMs (token-generator + “binary wrapper”) (green)
 
 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
+
+<br/>
 
 
 ![image](https://github.com/user-attachments/assets/6123784c-839c-450c-8355-a03171c539ef)
