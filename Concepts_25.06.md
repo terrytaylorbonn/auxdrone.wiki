@@ -43,7 +43,11 @@
   - provides API interface (standard I/Fs like OpenAI) that can be called by agents
 
 See 
-- 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
+- 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs). describes
+  - host LLM (lcoal, HF, etc)
+  - fine-tune/train LLM
+  - build LLM
+   
 
 <br/><br/>
 
