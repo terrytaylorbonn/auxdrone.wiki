@@ -6,7 +6,7 @@
 
 <br/>
 
-### P1 QS/GS: Youtube demos, deployments, hacking (RED)
+### P1 QS/GS: Youtube demos, deployments, hacking (DIAGRAM BELOW IN RED)
 
 
 - 1 [Youtube demos](A1-AI-stack-demos). Hands-on demos are the essential first step.
@@ -16,7 +16,7 @@
 <br/>
 
 
-### P2 BINARY: APIs/Agents (/tools) (blue)
+### P2 BINARY: APIs/Agents (/tools) (DIAGRAM BELOW IN BLUE)
 
 - 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Deep diving into the APIs of "agent frameworks" (HuggingFace, PydanticAI, OpenAI, and Mistral).
   - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
@@ -29,7 +29,7 @@
 <br/>
 
 
-### P3 AI: LLMs (token-generator + “binary wrapper”) (green)
+### P3 AI: LLMs (token-generator + “binary wrapper”) (DIAGRAM BELOW IN GREEN)
 
 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
 
