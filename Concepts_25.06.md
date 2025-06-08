@@ -9,7 +9,9 @@
 
 <br/>
 
-### P1 QS/GS: Youtube demos, deployments, hacking (IN DIAGRAM BELOW IN RED)
+### P1 QS/GS: Youtube demos, deployments, hacking
+
+(IN DIAGRAM BELOW IN RED)
 
 
 - 1 [Youtube demos](A1-AI-stack-demos). Hands-on demos are the essential first step.
@@ -19,7 +21,9 @@
 <br/>
 
 
-### P2 BINARY: APIs/Agents (/tools) (IN DIAGRAM BELOW IN BLUE)
+### P2 BINARY: APIs/Agents (/tools) 
+
+(IN DIAGRAM BELOW IN BLUE)
 
 "BINARY" means that deterministic AI apps need a main binary algorithm that controls execution. Could be a chat UI (with human input steering the activity) or a python script. 
 
@@ -34,7 +38,9 @@
 <br/>
 
 
-### P3 AI: LLMs (token-generator + “binary wrapper”) (IN DIAGRAM BELOW IN GREEN)
+### P3 AI: LLMs (token-generator + “binary wrapper”) 
+
+(IN DIAGRAM BELOW IN GREEN)
 
 "AI" means  
 - probablistic token generators based on trained models that provide the AI functionality.  
