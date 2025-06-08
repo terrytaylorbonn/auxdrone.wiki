@@ -8,8 +8,7 @@
 - 2 BINARY: APIs/Agents (/tools) (blue)
 - 3 AI: LLMs (token-generator + “binary wrapper”) (green)
 
-![image](https://github.com/user-attachments/assets/04500292-fde6-47f4-80d6-d3e0a3c9319a)
-
+![image](https://github.com/user-attachments/assets/0e44f337-362c-4308-90d2-85e1413b78ea)
 
 
 I spent the past 6 months building AI stacks (before that I spent 3 months building tech stacks (MERN), then 9 months building AI drones). The goals solidified gradually into the following:
