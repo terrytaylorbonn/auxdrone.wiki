@@ -14,9 +14,20 @@
 
 ### P2 BINARY: APIs/Agents (/tools) (blue)
 
-- 4 [APIs](APIs). Deep diving into the APIs of "agent frameworks" (HuggingFace, PydanticAI, OpenAI, and Mistral).
+- 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Deep diving into the APIs of "agent frameworks" (HuggingFace, PydanticAI, OpenAI, and Mistral).
+  - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
+  - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
+  - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
+  - 4.4 [Mistral (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-4-Mistral-API)
+- 4b [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-Agents) 25.0608
+
+
+
 
 ### P3 AI: LLMs (token-generator + “binary wrapper”) (green)
+
+4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) 25.0608
+
 
 ![image](https://github.com/user-attachments/assets/6123784c-839c-450c-8355-a03171c539ef)
 
