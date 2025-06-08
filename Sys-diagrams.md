@@ -1,9 +1,22 @@
 25.0608
 
+3 diagrams on this page.
+
+Example 1: Typical setup
+- UI/Script that uses OpenAI API.
+- LLM is remote or local (in this diagram local in LMS)
+- Can use MCP, tools, etc.
+
 ![image](https://github.com/user-attachments/assets/8357bad0-c709-4913-8fd7-51aea72e30bd)
+
+Example 2: Typical setup
+- Has an agent that
+  - has rest API that scripts can call
+  - connects to model with OpenAI api
 
 ![image](https://github.com/user-attachments/assets/2e13a0df-2a51-44de-8260-1cffad0a1c1a)
 
+Example 3 (see #402): The agent is code assistant OpenHands.
 
 ![image](https://github.com/user-attachments/assets/3ffa4fcc-dc8b-4273-9e08-dacc24b93cf0)
 
