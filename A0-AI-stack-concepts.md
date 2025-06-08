@@ -13,7 +13,7 @@ Or (in my case) just landing a good AI job. :)
 This video from Andrew NG ("ing") sums up AI opportunities. 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
 
-This is his diagram from the video. In the next wiki page "[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts_25.06)" I go into detail about this diagram.
+This is his diagram from the video. In the next wiki page "[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts_25.06)" I go into detail about how this diagram relates to wiki content.
  
 ![image](https://github.com/user-attachments/assets/316a08dc-acb0-45ed-8123-a17465111384)
 
