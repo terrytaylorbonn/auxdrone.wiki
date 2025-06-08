@@ -8,6 +8,8 @@
 - 2 BINARY: APIs/Agents (/tools) (blue)
 - 3 AI: LLMs (token-generator + “binary wrapper”) (green)
 
+
+
 ![image](https://github.com/user-attachments/assets/dd9d3934-bd32-4a6e-a7ff-80da01f4f34f)
 
 ![image](https://github.com/user-attachments/assets/192fcbac-791e-4b23-b32f-52c143b41500)
