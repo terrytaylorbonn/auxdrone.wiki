@@ -10,7 +10,10 @@
 
 Or (in my case) just landing a good AI job. :)
 
+This video from Andrew NG ("ing") sums it up. 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
+
+This is his diagram from the video. In the next wiki page "Concepts" I go into detail about this diagram.
  
 ![image](https://github.com/user-attachments/assets/316a08dc-acb0-45ed-8123-a17465111384)
 
