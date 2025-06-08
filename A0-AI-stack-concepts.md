@@ -2,15 +2,34 @@
 
 <br/>
 
+# GOALS
 
+<br/>
 
-## End goal: Winning the race for future opportunities
+## 1 Winning the race for future opportunities
 
 Or (in my case) just landing a good AI job. :)
 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
  
 ![image](https://github.com/user-attachments/assets/316a08dc-acb0-45ed-8123-a17465111384)
+
+<br/>
+
+## 2 Youtube video: Become An Autodidact is The Most Important Skill
+
+https://www.youtube.com/watch?v=x4F-jRK8Hoc
+
+![image](https://github.com/user-attachments/assets/a8bf46e4-edff-4279-a1d8-1a01e6a22a47)
+
+## 3 This site: My personal journey
+
+Your QS to navigating the AI jungle. 
+
+
+
+
+
 
 
 
