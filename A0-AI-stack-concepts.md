@@ -18,13 +18,21 @@ https://www.youtube.com/watch?v=KrRD7r7y7NY
 
 ## 2 Youtube video: Become An Autodidact is The Most Important Skill
 
+You need to learn yourself. And you can with AI copilots.
+
+This genius is doing incredible things without assistance (in his modest Berlin apartment).
+
 https://www.youtube.com/watch?v=x4F-jRK8Hoc
 
 ![image](https://github.com/user-attachments/assets/a8bf46e4-edff-4279-a1d8-1a01e6a22a47)
 
+<br/>
+
 ## 3 This site: My personal journey
 
-Your QS to navigating the AI jungle. 
+But he (like all Youtube gurus) does not really provide a STRUCTURED approach. So I had to hack things out, figure them out. And I created this Wiki to organize it all.
+
+This wiki is now Your QS to taking the shortcut to navigating the AI jungle. 
 
 
 
