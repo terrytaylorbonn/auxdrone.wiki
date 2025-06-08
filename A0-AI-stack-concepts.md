@@ -33,6 +33,8 @@ https://www.youtube.com/watch?v=x4F-jRK8Hoc
 
 ## 3 This site: My hacking history / your shortcut
 
+but how to connect the youtube hacking chaos with Andrew's big picture?
+
 But he (like all Youtube gurus) does not really provide a STRUCTURED approach. So I had to hack things out, figure them out. And I created this Wiki to organize it all.
 
 This wiki is now Your QS to taking the shortcut to navigating the AI jungle. 
