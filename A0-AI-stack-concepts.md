@@ -39,8 +39,7 @@ But he (like all Youtube gurus) does not really provide a STRUCTURED approach. S
 
 This wiki is now Your QS to taking the shortcut to navigating the AI jungle. 
 
-![image](https://github.com/user-attachments/assets/854189c8-5f58-48f8-bfd5-c0f8bc9cf5e6)
-
+![image](https://github.com/user-attachments/assets/d9ede118-88c9-4965-9865-5cfdcabcca5e)
 
 
 
