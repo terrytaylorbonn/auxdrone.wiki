@@ -10,7 +10,7 @@
 
 Or (in my case) just landing a good AI job. :)
 
-This video from Andrew NG ("ing") sums it up. 
+This video from Andrew NG ("ing") sums up AI opportunities. 
 https://www.youtube.com/watch?v=KrRD7r7y7NY 
 
 This is his diagram from the video. In the next wiki page "Concepts" I go into detail about this diagram.
@@ -21,9 +21,9 @@ This is his diagram from the video. In the next wiki page "Concepts" I go into d
 
 ## 2 Youtube video: Become An Autodidact is The Most Important Skill
 
-You need to learn yourself. And you can with AI copilots.
+But how to go from watching a video to actually doing the tech? You need to learn yourself. And you can with AI copilots.
 
-This genius is doing incredible things without assistance (in his modest Berlin apartment).
+This genius is doing incredible things without assistance (in his modest Berlin apartment). He sums up it up perfectly.
 
 https://www.youtube.com/watch?v=x4F-jRK8Hoc
 
@@ -31,7 +31,7 @@ https://www.youtube.com/watch?v=x4F-jRK8Hoc
 
 <br/>
 
-## 3 This site: My personal journey
+## 3 This site: My hacking history / your shortcut
 
 But he (like all Youtube gurus) does not really provide a STRUCTURED approach. So I had to hack things out, figure them out. And I created this Wiki to organize it all.
 
