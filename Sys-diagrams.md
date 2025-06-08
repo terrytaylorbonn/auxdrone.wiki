@@ -28,7 +28,7 @@ Example 2: Agents (which, as far as I can tell, become "agents" once the script 
 
 <br/>
 
-Example 3 (see #402): The agent is code assistant OpenHands.
+Example 3 (see [#402](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)): The agent is a pre-packaged app (in this example the code assistant OpenHands from [#402](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 
 ![image](https://github.com/user-attachments/assets/3ffa4fcc-dc8b-4273-9e08-dacc24b93cf0)
 
