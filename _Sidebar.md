@@ -21,25 +21,25 @@
  -->
 
 **[AI (LLM) stacks](AI-stacks)**
-- [Goals](A0-AI-stack-concepts) (A0) 
-- [Concepts](Concepts_25.06) 25.0608
-  - [Sys diagrams](Sys-diagrams) 25.0608
+- [Goals](A0-AI-stack-concepts) 
+- [Concepts](Concepts_25.06) 
+  - [Sys diagrams](Sys-diagrams)
 - [Websites](Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 1 [Demos](A1-AI-stack-demos) (Youtube) (A1a)
   - 1.1 [Full demos](A1‐0-Demos-full-quick)
   - 1.2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
   - 1.3 [Agents, debug](3-Agents-debug) 
   - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
-- 2 [Demo deployments](A1b-AI-stack-deployments) (Youtube) (A1b,5xx)
-- 3 [Hackathons](A1c-ChatGPT-hackathons) (ChatGPT) (A1c,5xx)
+- 2 [Demo deployments](A1b-AI-stack-deployments) (Youtube) (A1b)
+- 3 [Hackathons](A1c-ChatGPT-hackathons) (ChatGPT) (A1c)
 - 4 [APIs](APIs) (A1d)
   - 4.1 [HF](HF-LLM-course)
   - 4.2 [PydanticAI](A1d-2-PydanticAI)
   - 4.3 [OpenAI](A1d-3-OpenAI-API)
   - 4.4 [Mistral (?)](A1d-4-Mistral-API)
-- 4b [Agents](4b-Agents) 25.0608
-- 4c [LLMs](4c-LLMs) 25.0608
-- 5 [AI stack docs](A2-AI-stack-docs) (7xx)
+- 4b [Agents](4b-Agents)
+- 4c [LLMs](4c-LLMs)
+- 5 [AI stack docs](A2-AI-stack-docs) 
 
 
 
