@@ -50,7 +50,7 @@ OVERVIEW
 
 ![image](https://github.com/user-attachments/assets/5f72414f-c636-452c-890c-f1edd424b573)
 
-AGENT <> LLM API
+AGENT (4a) <> LLM API (4b)
 
 ![image](https://github.com/user-attachments/assets/d63ffb12-11b5-4c75-be14-87692c268b5c)
 
