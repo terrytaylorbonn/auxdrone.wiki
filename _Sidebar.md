@@ -20,7 +20,11 @@
 
  -->
 
-**[AI (LLM) stacks](AI-stacks)**
+**[AI LCM stacks](AI-LCM-stacks) THE FUTURE**
+
+----
+
+**[AI LLM stacks](AI-stacks)**
 - [Goals](A0-AI-stack-concepts) 
 - [Concepts](Concepts_25.06) 
   - [Sys diagrams](Sys-diagrams)
