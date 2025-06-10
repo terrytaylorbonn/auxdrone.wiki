@@ -9,7 +9,7 @@ OVERVIEW
 A BIT MORE DETAIL
 
 
-![image](https://github.com/user-attachments/assets/8b27bf62-ae64-4a82-9091-56adff1c8de6)
+![image](https://github.com/user-attachments/assets/f7ffe0fd-1dbb-46ca-abb2-02906b0c129a)
 
 
 
