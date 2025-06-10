@@ -36,6 +36,8 @@ Trying to use ChatGPT as much as possible to deep-dive into the main functional 
 
 <br/> 
 
+## DIAGRAMS
+
 OVERVIEW
 
 ![image](https://github.com/user-attachments/assets/5f72414f-c636-452c-890c-f1edd424b573)
