@@ -7,14 +7,14 @@ How will AI stacks be documented. Below for now just some thoughts.
 - Prompts
 - UI 
 - agent api REST
--   programmers guide?
+  - programmers guide?
 - LLM model 
--   train/fine-tune
--   api?
+  - train/fine-tune
+  - api?
 - LLM runtime (server, inference engine, etc)
--   add model
--   api?
--   runtime types
+  - add model
+  - api?
+  - runtime types
 - local LLM config 
 - Security
 - frontends
