@@ -9,4 +9,4 @@ To me these APIs are basically the same as agents.
   - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
   - 4.4 [Mistral (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-4-Mistral-API)
 
-![image](https://github.com/user-attachments/assets/3db90f25-669a-4b8f-a44d-78bfcdcb8880)
+![image](https://github.com/user-attachments/assets/27d41c1f-d2e1-495e-b4aa-56bb5a25c752)
