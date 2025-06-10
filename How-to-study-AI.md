@@ -17,7 +17,7 @@ As you get more hands-on experience, you'll discover that AI frees you from depe
 
 ## Constantly analyze within the framework of the big picture 25.0610
 
-These are the main diagrams I use throughtout this wiki (these are my own diagrams; they represent my understanding (could be wrong) after 6 months of hands-on). You can only really understand what going on when you have hands-on. 
+These are the main diagrams I use throughtout this wiki (these are my own diagrams; they represent my understanding (could be wrong) after 6 months of hands-on). While doing hands-on (the only way you can really understand such diagrams), always analyze what you're doing with such diagrams.
 
 OVERVIEW
 
