@@ -20,5 +20,3 @@ How will AI stacks be documented. Below for now just some thoughts.
 - frontends
 
 
-
-w
