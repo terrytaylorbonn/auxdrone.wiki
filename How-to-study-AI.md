@@ -1,4 +1,4 @@
-25.0524 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0610 (0524) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 # How to learn AI (LLMs)
@@ -14,11 +14,12 @@ As you get more hands-on experience, you'll discover that AI frees you from depe
 
 <br>
 
+<!--
 ## AI sandbox quick overview video (OUTDATED)
 
 A few months ago I made a video overview of the AI sandbox. I now need to create a totally new version (OUTDATED version at https://www.youtube.com/watch?v=GA8k5JPQj0w).
 
 <br>
-
+-->
 
 
