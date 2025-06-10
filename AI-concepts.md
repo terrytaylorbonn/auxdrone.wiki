@@ -1,6 +1,12 @@
-25.0524 (0326,0226) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0610 (0524,0326,0226) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # Why learn TO USE AI (LLMs) (WIP)
+
+This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software dev in an AI world. In the future devs will 
+
+   ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
+
+
 
 Contents of this page
 - 1 Future jobs will require "going wider" (as always)
@@ -57,9 +63,6 @@ I was amazed at how useful and empowering these AI tools were. In particular the
 - 1 Answer my questions (rather than me rummaging through beautifully worded and formatted crap product documentation)
 - 2 Find answers to technical errors and bugs (rather than having to search through StackOverflow etc)
 
-This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software dev in an AI world. In the future devs will 
-
-   ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
 
 <br>
 
