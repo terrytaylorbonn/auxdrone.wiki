@@ -32,7 +32,7 @@
   - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - 2 [Demo deployments](A1b-AI-stack-deployments) (Youtube) (A1b)
 - 3 [Hackathons](A1c-ChatGPT-hackathons) (ChatGPT) (A1c)
-- 4 [APIs](APIs) (A1d)
+- 4 [(LLM) APIs](APIs) (A1d)
   - 4.1 [HF](HF-LLM-course)
   - 4.2 [PydanticAI](A1d-2-PydanticAI)
   - 4.3 [OpenAI](A1d-3-OpenAI-API)
