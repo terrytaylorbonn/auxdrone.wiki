@@ -7,7 +7,7 @@ describes
   - Not internet required
   - Security
 - 2 fine-tune/train LLM
-- 3 create simple replacements with help of GPT:
+- 3 create simple replacements with help of GPT (SEE DIAGRAM BELOW):
   - 4c-1 model. build LLM from scratch (not something you'd normally want to do, but building a very primitive model would be quite helpful in really grasping how they work) 
   - 4c-2 runtime
   - 4c-3 frontend (?? probably not create)
