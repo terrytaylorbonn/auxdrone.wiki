@@ -20,9 +20,9 @@
 
  -->
 
+
 **[AI LCM stacks](AI-LCM-stacks) THE FUTURE**
 
-----
 
 **[AI LLM stacks](AI-stacks)**
 - [Goals](A0-AI-stack-concepts) 
