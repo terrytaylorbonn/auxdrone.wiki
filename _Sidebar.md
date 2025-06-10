@@ -32,15 +32,16 @@
   - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - 2 [Demo deployments](A1b-AI-stack-deployments) (Youtube) (A1b)
 - 3 [Hackathons](A1c-ChatGPT-hackathons) (ChatGPT) (A1c)
-- 4 [(LLM) APIs](APIs) (A1d)
-  - 4.1 [HF](HF-LLM-course)
-  - 4.2 [PydanticAI](A1d-2-PydanticAI)
-  - 4.3 [OpenAI](A1d-3-OpenAI-API)
-  - 4.4 [Mistral (?)](A1d-4-Mistral-API)
-- 4b [Agents](4b-Agents)
-- 4x [Human input](4b2-Human-input) ??
-- 4y [External data input](4b3-External-data-input) ??
-- 4c [LLMs](4c-LLMs) (1-model,2-runtime,3-frontend)
+- 4 DEEP DIVE
+  - 4a [(LLM) APIs](APIs) (A1d)
+    - 4.1 [HF](HF-LLM-course)
+    - 4.2 [PydanticAI](A1d-2-PydanticAI)
+    - 4.3 [OpenAI](A1d-3-OpenAI-API)
+    - 4.4 [Mistral (?)](A1d-4-Mistral-API)
+  - 4b [Agents](4b-Agents)
+  - 4x [Human input](4b2-Human-input) ??
+  - 4y [External data input](4b3-External-data-input) ??
+  - 4c [LLMs](4c-LLMs) (1-model,2-runtime,3-frontend)
 - 5 [AI stack docs](A2-AI-stack-docs) 
 
 
