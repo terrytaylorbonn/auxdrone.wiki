@@ -15,15 +15,17 @@ As you get more hands-on experience, you'll discover that AI frees you from depe
 <br/>
 
 
+## Main system diagrams 25.0610
 
-![image](https://github.com/user-attachments/assets/e8eff0e4-e0cd-486c-81a4-1f19d374fdf9)
+These are the main diagrams I use throughtout this wiki (these are my own diagrams; they represent my understanding (could be wrong) after 6 months of hands-on). You can only really understand what going on when you have hands-on. 
 
-## Main system diagrams 
-
-These are the main diagrams I use throughtout this wiki. 
+OVERVIEW
 
 ![image](https://github.com/user-attachments/assets/5f72414f-c636-452c-890c-f1edd424b573)
 
+DETAILED (WIP)
+
+![image](https://github.com/user-attachments/assets/5e5431f9-20ef-41a6-b3ca-8b48fedca863)
 
 
 
