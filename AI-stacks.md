@@ -32,8 +32,8 @@ Use ChatGPT as much as possible to deep-dive into the main functional areas.
   - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
   - 4.4 [Mistral (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-4-Mistral-API)
 - 4b [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-Agents). The main binary program loop.
-- [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b2-Human-input) (??). HUMAN IN THE LOOP. All the different methods to input real intelligence.
-- [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b3-External-data-input) (??). MCP, RAG, A2A. Getting external (up to date) input.
+- 4x [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b2-Human-input) (??). HUMAN IN THE LOOP. All the different methods to input real intelligence.
+- 4y [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b3-External-data-input) (??). MCP, RAG, A2A. Getting external (up to date) input.
 - 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
 
 <br/>
