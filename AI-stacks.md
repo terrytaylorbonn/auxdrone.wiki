@@ -1,4 +1,4 @@
-25.0605 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0610 (0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -20,15 +20,15 @@ Getting the initial hands-on experience by doing demos.
 
 ### DEEP DIVE (see diagrams below)
 Trying to use ChatGPT as much as possible to deep-dive into the main functional areas.
-- 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
+- 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
   - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
   - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
   - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
   - 4.4 [Mistral (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-4-Mistral-API)
-- 4b [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-Agents)
-- [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b2-Human-input) ??
-- [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b3-External-data-input) ??
-- 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) (1-model,2-runtime,3-frontend)
+- 4b [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-Agents). The main binary program loop.
+- [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b2-Human-input) (??). HUMAN IN THE LOOP. All the different methods to input real intelligence.
+- [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b3-External-data-input) (??). MCP, RAG, A2A. Getting external (up to date) input.
+- 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
 
 ### DOCUMENTING AI STACKS
 - 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs). Explore basic tech for creating docuumentation for an AI stack.
