@@ -4,6 +4,8 @@
 
 # Why learn TO USE AI (LLMs) (WIP)
 
+<br/>
+
 This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software dev in an AI world. In the future devs will 
 
    ![image](https://github.com/user-attachments/assets/1b445ca9-788b-47fb-9f2c-7c1827a4d84d)
