@@ -4,9 +4,13 @@
 
 Overview of this section:
 
+<br/>
+
 ### OVERVIEW
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-AI-stack-concepts) 
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+<br/>
 
 ### DEMOS (YOUTUBE)
 Getting the initial hands-on experience by doing demos.
@@ -17,6 +21,8 @@ Getting the initial hands-on experience by doing demos.
   - 1.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Tools-RAG-MCP-A2A)
 - 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT).  
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (ChatGPT). "Hackathons" where you create AI stacks using just GPT focusing on supporting topics.
+
+<br/>
 
 ### DEEP DIVE (see diagrams below)
 Trying to use ChatGPT as much as possible to deep-dive into the main functional areas.
@@ -29,6 +35,8 @@ Trying to use ChatGPT as much as possible to deep-dive into the main functional 
 - [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b2-Human-input) (??). HUMAN IN THE LOOP. All the different methods to input real intelligence.
 - [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b3-External-data-input) (??). MCP, RAG, A2A. Getting external (up to date) input.
 - 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
+
+<br/>
 
 ### DOCUMENTING AI STACKS
 - 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs). Explore basic tech for creating docuumentation for an AI stack.
