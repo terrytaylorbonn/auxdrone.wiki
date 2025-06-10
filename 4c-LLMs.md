@@ -8,4 +8,4 @@ describes
 - fine-tune/train LLM
 - build LLM from scratch (not something you'd normally want to do, but building a very primitive LLM would be quite helpful in really grasping how they work),
 
-![image](https://github.com/user-attachments/assets/8bf23566-746b-4b64-8310-8c9d7a1fe5f7)
+![image](https://github.com/user-attachments/assets/052efb39-ee6a-4910-8b70-ec96e8e93f7f)
