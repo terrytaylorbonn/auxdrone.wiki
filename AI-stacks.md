@@ -23,7 +23,18 @@ Overview of this section:
 
 <br/> 
 
+OVERVIEW
 
+![image](https://github.com/user-attachments/assets/5f72414f-c636-452c-890c-f1edd424b573)
+
+DETAILED (WIP)
+
+![image](https://github.com/user-attachments/assets/5e5431f9-20ef-41a6-b3ca-8b48fedca863)
+
+
+
+
+<!--
 *Diagram of an AI stack*
 
 ![image](https://github.com/user-attachments/assets/90b94ec6-acdc-4baf-b737-f5f684f337a3)
@@ -31,7 +42,7 @@ Overview of this section:
 *Diagram of a deployment (of the agent to Render)*
 
 ![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
-
+-->
 
 
 
