@@ -9,6 +9,7 @@ Overview of this section:
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 ### DEMOS (YOUTUBE)
+Getting the initial hands-on experience by doing demos.
 - 1 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (Youtube). Start out with Youtube demos to get (extensive) hands-on experience.
   - 1.1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick)
   - 1.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AI-stack--LLMs-UIs)
@@ -17,7 +18,8 @@ Overview of this section:
 - 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT).  
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (ChatGPT). "Hackathons" where you create AI stacks using just GPT focusing on supporting topics.
 
-### DEEP DIVE
+### DEEP DIVE (see diagrams below)
+Trying to use ChatGPT as much as possible to deep-dive into the main functional areas.
 - 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
   - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
   - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
