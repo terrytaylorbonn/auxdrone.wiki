@@ -50,10 +50,15 @@ OVERVIEW
 
 ![image](https://github.com/user-attachments/assets/5f72414f-c636-452c-890c-f1edd424b573)
 
+AGENT <> LLM API
+
+![image](https://github.com/user-attachments/assets/5ae01ab1-4c59-4c13-9aa8-f6050d811549)
+
+
+
 DETAILED (WIP)
 
 ![image](https://github.com/user-attachments/assets/5e5431f9-20ef-41a6-b3ca-8b48fedca863)
-
 
 
 
