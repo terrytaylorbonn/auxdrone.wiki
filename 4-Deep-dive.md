@@ -8,8 +8,7 @@ OVERVIEW
 
 A BIT MORE DETAIL
 
-
-![image](https://github.com/user-attachments/assets/f7ffe0fd-1dbb-46ca-abb2-02906b0c129a)
+![image](https://github.com/user-attachments/assets/73226416-186e-4629-9b75-68ee51c8c226)
 
 
 
