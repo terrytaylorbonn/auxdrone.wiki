@@ -52,7 +52,7 @@ OVERVIEW
 
 AGENT <> LLM API
 
-![image](https://github.com/user-attachments/assets/5ae01ab1-4c59-4c13-9aa8-f6050d811549)
+![image](https://github.com/user-attachments/assets/d63ffb12-11b5-4c75-be14-87692c268b5c)
 
 
 
