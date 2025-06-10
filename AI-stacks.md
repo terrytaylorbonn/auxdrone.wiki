@@ -2,7 +2,7 @@
 
 <br/>
 
-Overview of this section:
+Content of the AI stacks part of this wiki.
 
 <br/>
 
