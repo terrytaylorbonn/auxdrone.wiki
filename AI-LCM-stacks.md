@@ -1,6 +1,8 @@
 25.0610 
 
-what is large concept models
+what i am waiting for.. the next revolution.
+
+### what is large concept models
 
 Large Concept Models (LCMs) represent a new approach to language modeling that shifts away from word-by-word prediction towards understanding and reasoning with higher-level concepts. Instead of focusing on individual words, LCMs process language at the level of entire sentences or coherent ideas, allowing for more abstract and human-like reasoning. 
 Here's a more detailed explanation:
