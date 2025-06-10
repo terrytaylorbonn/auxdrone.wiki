@@ -24,9 +24,9 @@ Getting the initial hands-on experience by doing demos.
 
 <br/>
 
-### DEEP DIVE (see diagrams below)
-Trying to use ChatGPT as much as possible to deep-dive into the main functional areas.
-- 4 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
+### 4 [DEEP DIVE](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Deep-dive) 25.0610 (see diagrams below)
+Use ChatGPT as much as possible to deep-dive into the main functional areas.
+- 4a [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
   - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
   - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
   - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
