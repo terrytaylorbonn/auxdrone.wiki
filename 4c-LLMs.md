@@ -12,9 +12,6 @@ describes
   - 4c-2 runtime
   - 4c-3 frontend (?? probably not create)
 
-![image](https://github.com/user-attachments/assets/0e6870c8-e08a-421b-b69a-905edd2665b1)
+![image](https://github.com/user-attachments/assets/97e00b30-6b7b-482a-8574-071301f5290f)
 
-![image](https://github.com/user-attachments/assets/c2d7efc7-d132-45a5-9caf-cc2e7bb470c9)
-
-
-![image](https://github.com/user-attachments/assets/052efb39-ee6a-4910-8b70-ec96e8e93f7f)
+![image](https://github.com/user-attachments/assets/844ef6a5-b3b2-42b2-9eb1-8bb9c0dc9713)
