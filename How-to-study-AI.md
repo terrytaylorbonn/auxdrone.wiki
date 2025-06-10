@@ -15,7 +15,7 @@ As you get more hands-on experience, you'll discover that AI frees you from depe
 <br/>
 
 
-## Main system diagrams 25.0610
+## Constantly analyze within the framework of the big picture 25.0610
 
 These are the main diagrams I use throughtout this wiki (these are my own diagrams; they represent my understanding (could be wrong) after 6 months of hands-on). You can only really understand what going on when you have hands-on. 
 
