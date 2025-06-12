@@ -24,7 +24,7 @@ Getting the initial hands-on experience by doing demos.
 <br/>
 
 ### 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (ChatGPT "sprints")
-GPT sprints (see #405_(BINGO)_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example) are when I use only GPT (Copilot) for testing out various AI stack configurations.
+GPT sprints (see [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example) are when I use only GPT (Copilot) for testing out various AI stack configurations.
 
 <br/>
 
