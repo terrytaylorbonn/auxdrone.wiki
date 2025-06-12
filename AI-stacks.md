@@ -21,6 +21,8 @@ Getting the initial hands-on experience by doing demos.
   - 1.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Tools-RAG-MCP-A2A)
 - 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT).  
 
+<br/>
+
 ### Hackathons, ChatGPT "sprints"
 The plan is to have GPT sprints (see #405_(BINGO)_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example) for testing out various AI stack configurations.
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (ChatGPT). "Hackathons" where you create AI stacks using just GPT focusing on supporting topics.
