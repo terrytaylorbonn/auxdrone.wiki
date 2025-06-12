@@ -82,12 +82,9 @@ DETAILED (WIP)
 ![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 -->
 
-
-
-
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
-
 ---------
+
+(notes) 
 
 extract content and eventually delete
 
