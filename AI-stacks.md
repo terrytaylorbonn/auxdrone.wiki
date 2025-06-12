@@ -4,7 +4,9 @@
 
 Content of the AI stacks part of this wiki. The basic workflow is
 1. Do Youtube demos from my favorite bloggers (listed in chapter "Sources (authors)" in docx [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
-1. 
+1. Deploy a few demos (my focus is currently more on local models that run without an internet connection).
+1. "Hackathons" or "GPT sprints" where I use only GPT (Copilot) to build an AI stack.
+
 
 <br/>
 
