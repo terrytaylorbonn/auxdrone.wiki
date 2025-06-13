@@ -15,7 +15,7 @@ Temporary focus summer 2025:
 <br/>
 
 
-List of (lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+List of lab notes ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 - #410_()_mistral7b_ollama_pydanticAI_GPT_v01_25.0612
 - #406_(BINGO)_llama-cpp-python_GPT_
 - #405_(BINGO)_openwebui_llama.cpp_mistral-7b-local_GPT_v04_25.0612 (1)
