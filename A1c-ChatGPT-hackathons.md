@@ -25,7 +25,6 @@ Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/f
 
 ![image](https://github.com/user-attachments/assets/d8398761-74e4-4de8-b26d-3261ab8c06ea)
 
-![image](https://github.com/user-attachments/assets/d8398761-74e4-4de8-b26d-3261ab8c06ea)
 
 
 <br/>
