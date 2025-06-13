@@ -1,8 +1,12 @@
 25.0613 (0415) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 How will AI stacks be documented?
+- 1 AI tools as the primary documentation source
+- 2 Traditional documentation sources
+- 3 Documentation topics specific to LLM apps
 
-### AI tools as the primary documentation source
+
+### 1 AI tools as the primary documentation source
 - ChatGPT and Copilot are my primary documentation sources. They 
   - answer my specific questions
   - suggest further courses of action
@@ -19,13 +23,13 @@ How will AI stacks be documented?
     - RAG 
     - Tools/MCP
 
-### Traditional documentation sources
+### 2 Traditional documentation sources
 - Websites (such as docs3.ziptieai.com)
 - Agent 
   - API Reference
   - Programmers guide
 
-### Documentation topics specific to LLM apps
+### 3 Documentation topics specific to LLM apps
 - Workflows
 - Prompt docs 
 - Local LLM config 
