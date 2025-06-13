@@ -1,4 +1,4 @@
-25.0612 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0613 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -16,7 +16,7 @@ Temporary focus summer 2025:
 
 
 List of hackathon lab notes ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-- #410_()_mistral7b_ollama_pydanticAI_GPT_v01_25.0612
+- #410_(BINGO)_mistral7b_lmstudio(ollamaFAIL)_pydanticAI_GPT_v02_25.0613.docx
 - #406_(BINGO)\_llama-cpp-python_GPT_
 - #405_(BINGO)_openwebui_llama.cpp_mistral-7b-local_GPT_v04_25.0612 (1)
 - #404_(OK)_ollama_GPT_v02_25.0609
