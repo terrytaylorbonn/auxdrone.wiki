@@ -17,6 +17,9 @@ Temporary focus summer 2025:
 
 Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
+![image](https://github.com/user-attachments/assets/18f7e562-5364-4122-af46-9c3130760972)
+
+
 ![image](https://github.com/user-attachments/assets/87b0f4f3-f235-4499-a012-ddb1c5c2746c)
 
 
