@@ -29,6 +29,6 @@ List of hackathon lab notes ([Gdrive](https://drive.google.com/drive/folders/1-A
 
 Example content from #405
 
-![image](https://github.com/user-attachments/assets/f40394b5-4c48-4ddc-9e1f-30af0707a421)
+![image](https://github.com/user-attachments/assets/00fd4b6e-8f64-408b-8b2f-9f03befb9bf9)
 
 <br/>
