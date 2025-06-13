@@ -3,7 +3,7 @@
 <br/>
 
 Goals
-- 0 to HERO demos, from scratch, using GPT
+- 0 to HERO demos, from scratch, using GPT (could also describe as "GPT sprints")
 - Go off on tangents, like HD partitions, docker config, etc.
 
 Temporary focus summer 2025: 
