@@ -17,9 +17,10 @@ Temporary focus summer 2025:
 
 Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-### **SEE ALSO #410 chapter "o3 other options"**
 
 ![image](https://github.com/user-attachments/assets/7c832563-5345-4e6d-ae75-05b6c294e987)
+
+### **SEE #410 chapter "o3 other options"** for GPT recommendations 
 
 
 ![image](https://github.com/user-attachments/assets/87b0f4f3-f235-4499-a012-ddb1c5c2746c)
