@@ -36,7 +36,7 @@ The current focus is on creating local models that I can use in late summer whil
 
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
-![image](https://github.com/user-attachments/assets/f290838d-18f3-4dbb-8447-29fd660ba5aa)
+![image](https://github.com/user-attachments/assets/5f5c14bb-eb4d-46da-af8d-15205a8d8707)
 
 <br/>
  
