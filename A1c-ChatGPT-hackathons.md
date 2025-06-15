@@ -81,7 +81,11 @@ Section 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI
 
 ## 7 The AI doc paradigm will create many jobs for creators of useful tech content
 
-This will be a huge leap forward for making products easier to use and bring a lot of job opportunities for tech writers who focus on creating useful tech instructions (and not so many opportunities for those who write treatises on the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma)).
+This will be a huge leap forward for making products easier to use and create a lot of job opportunities for tech writers who focus on creating useful tech instructions (what AI can not do itself). AI will take care of 
+- Presenting the content
+- Cleaning up grammar, formatting (like Grammarly)
+
+This will mean far fewer opportunities for those who write treatises on the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma)).
 
  
 <br/>
