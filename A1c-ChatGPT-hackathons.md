@@ -17,7 +17,7 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
-1. The AI doc paradigm will create many jobs for creators of useful tech content
+**1. The AI doc paradigm will create many jobs for creators of useful tech content**
 
 
 <br/>
