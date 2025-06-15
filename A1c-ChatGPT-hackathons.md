@@ -44,9 +44,9 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 - GPT cleverly packages the response in the style "yes, of course, thats right, you need to do this..."
 - And the cycle repeats.
 
-I say "cleverly" above because takes a while to get an feeling of how the binary machine (GPT) is programmed.
+I say "cleverly" above because takes a while to get an feeling of how the binary machine (GPT) is programmed to take advantage of normal human interaction habits. Rather than saying "My sources of info were incomplete, and I did not verify that they are correct; thank you for testing this out, and here is my best guess for what to do next based on what info I could scrape human writers in the internet". In the example from #410, it turns out that the configuration I wanted to create is not possible. It took all of those iterations for GPT to inform me of that conclusion.
 
-In the example from #410, it turns out that the configuration I wanted to create is not possible. It took all of those iterations for GPT to inform me of that conclusion.
+This is not a criticism of GPT functionality. Its an awesome tool. Just be aware that these AI tools are designed in some ways to be intentionally deceptive (as they should be since they are, after all, products created to make money).
 
 <br/>
 
