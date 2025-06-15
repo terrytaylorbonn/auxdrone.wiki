@@ -4,7 +4,9 @@
 
 <br/>
 
-This section discusses the core concepts (from my perspective) of "hackathons" using GPT/Copilot. There are 2 sections that list the details of my test hackathons for
+This section discusses the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily GPT/Copilot. 
+
+There are 2 sections that list the details of my test hackathons for
 - 3.1 [LLM stack types](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types)
 - 3.2 [Application types](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types)
 
@@ -23,7 +25,7 @@ This section discusses the core concepts (from my perspective) of "hackathons" u
 <br/>
 
 ## 1 Goals
-- 0 to HERO demos, from scratch, using GPT (could also describe as "GPT sprints")
+- 0 to HERO demos, from scratch, using primarily GPT/Copilot
 - Explore tagent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
 
 <br/>
