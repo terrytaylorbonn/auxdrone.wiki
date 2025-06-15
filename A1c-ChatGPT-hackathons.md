@@ -18,25 +18,7 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 ![image](https://github.com/user-attachments/assets/c54d6e21-b74f-41b7-8af3-bf28ffc64d92)
  
-Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-
-![image](https://github.com/user-attachments/assets/7c832563-5345-4e6d-ae75-05b6c294e987)
-
-### **SEE #410 chapter "o3 other options"** for GPT recommendations 
-
-
-![image](https://github.com/user-attachments/assets/87b0f4f3-f235-4499-a012-ddb1c5c2746c)
-
-
-
-
-
-<br/>
-
-Example content from #405
-
-![image](https://github.com/user-attachments/assets/617da160-31c7-435a-a16e-b01f25452f60)
 
 <br/>
 
