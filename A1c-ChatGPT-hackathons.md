@@ -15,6 +15,7 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 1. Temporary focus for summer 2025
 1. Diagram of general workflow
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
 
 
@@ -58,7 +59,13 @@ This is not a criticism of GPT functionality. Its an awesome tool. Just be aware
 
 <br/>
 
-## 5 Converting the docx lab notes into user docs
+## 5 If AI tools were intelligent, they would verify what they are telling you beforehand
+
+The intelligent AI machine would (at computer speed) verify instructions themselves. But AI tools are totally incapable of doing this (and AI gurus like Sam Altman are well aware of this). So you must learn techniques to extract the maximum usefulness from these (dumb, binary) machines. 
+
+<br/>
+
+## 6 Converting the docx lab notes into user docs
 
 At some point you'd probably want to create user docs from the lab notes (created in step 5 in the flowchart above) for
 - Publishing to a website
