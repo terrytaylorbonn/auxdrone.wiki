@@ -1,4 +1,4 @@
-25.0614 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0615 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 ### THIS SECTION IS A WIP (work in progress)
 
@@ -29,6 +29,10 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
 ![image](https://github.com/user-attachments/assets/c54d6e21-b74f-41b7-8af3-bf28ffc64d92)
+
+
+![image](https://github.com/user-attachments/assets/19c3bbb0-8100-458c-9d33-f29ca66d25c0)
+
 
 <br/>
  
