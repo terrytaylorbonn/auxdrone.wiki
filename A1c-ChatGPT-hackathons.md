@@ -4,9 +4,9 @@
 
 <br/>
 
-This section talks about "hackathons" using GPT/Copilot. There are 2 sections of hackathons
-- 3.1 [For LLM stack types](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types)
-- 3.2 [For application types](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types)
+This section discusses the core concepts (from my perspective) of "hackathons" using GPT/Copilot. There are 2 sections that list the details of my test hackathons for
+- 3.1 [LLM stack types](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types)
+- 3.2 [Application types](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types)
 
 <br/>
 
