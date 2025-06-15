@@ -28,11 +28,7 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
-![image](https://github.com/user-attachments/assets/c54d6e21-b74f-41b7-8af3-bf28ffc64d92)
-
-
-![image](https://github.com/user-attachments/assets/19c3bbb0-8100-458c-9d33-f29ca66d25c0)
-
+![image](https://github.com/user-attachments/assets/f290838d-18f3-4dbb-8447-29fd660ba5aa)
 
 <br/>
  
