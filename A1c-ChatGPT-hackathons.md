@@ -1,5 +1,7 @@
 25.0614 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+### THIS SECTION IS A WIP (work in progress)
+
 <br/>
 
 This section talks about "hackathons" using GPT/Copilot. There are 2 sections of hackathons
