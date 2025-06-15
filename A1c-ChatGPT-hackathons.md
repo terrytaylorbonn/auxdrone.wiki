@@ -28,7 +28,7 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 
 ## 2 Temporary focus for summer 2025
 
-Local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). Therefore I need locals models that do not require internet.
+The current focus is on creating local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). I need AI stacks that do not require an internet connection.
 
 <br/>
 
