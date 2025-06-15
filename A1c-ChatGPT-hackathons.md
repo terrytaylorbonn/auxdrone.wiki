@@ -2,6 +2,11 @@
 
 <br/>
 
+This section talks about "hackathons" using GPT/Copilot.
+- 3.1 [For LLM stack types](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types)
+- 3.2 [For application types](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types)
+
+
 Goals
 - 0 to HERO demos, from scratch, using GPT (could also describe as "GPT sprints")
 - Go off on tangents, like HD partitions, docker config, etc.
