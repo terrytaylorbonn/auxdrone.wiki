@@ -6,7 +6,7 @@
 
 This section discusses the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily GPT/Copilot. 
 
-There are 2 sections that list the details of my test hackathons for
+The following wiki pages list the details of test hackathons for
 - 3.1 [LLM stack types](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types)
 - 3.2 [Application types](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types)
 
