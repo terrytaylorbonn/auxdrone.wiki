@@ -14,7 +14,10 @@ Temporary focus summer 2025:
 
 <br/>
 
+The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type.
 
+![image](https://github.com/user-attachments/assets/c54d6e21-b74f-41b7-8af3-bf28ffc64d92)
+ 
 Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
