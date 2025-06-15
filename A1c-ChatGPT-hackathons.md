@@ -23,11 +23,19 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 ![image](https://github.com/user-attachments/assets/c54d6e21-b74f-41b7-8af3-bf28ffc64d92)
  
-## Example
+## Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 ![image](https://github.com/user-attachments/assets/3dd8542f-b2d4-439c-bbbd-77c67b8b60e3)
 
+(I will write more detailed description later) If you look through the section shown above, you will notice a pattern (will explain in more detail later). 
+- GPT give specific directions
+- Errors occur
+- You tell GPT
+- GPT searches for answers to the errors
+- GPT cleverly packages the response in the style "yes, of course, thats right, you need to do this..."
+- And the cycle repeats.
 
+I say "cleverly" above because takes a while to get an feeling of how the binary machine (GPT) is programmed.
 
 
 <br/>
