@@ -63,7 +63,9 @@ This is not a criticism of GPT functionality. Its an awesome tool. Just be aware
 
 ## 5 Converting the docx lab notes (created in step 5 in the flowchart above) into user docs
 
+![image](https://github.com/user-attachments/assets/69161357-5e02-4927-8fd3-b181969daef5)
 
+Section 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (DRAFT) talks about the details. Section 5 focuses on AI docs for AI products, but in the future the doc focus will be AI-based tools for all types of products.
 
  
 <br/>
