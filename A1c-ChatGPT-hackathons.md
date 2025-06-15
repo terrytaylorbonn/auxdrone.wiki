@@ -87,7 +87,7 @@ This will be a huge leap forward for making products easier to use and create a 
 - Presenting the content
 - Cleaning up grammar, formatting (like Grammarly)
 
-This will inevitably mean fewer opportunities for those who write treatises on the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma) and never use the products they ostensibly document.
+Writers whose focus is on grammar (such as the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma)) will be replaced by AI's built-in grammar tools.
 
  
 <br/>
