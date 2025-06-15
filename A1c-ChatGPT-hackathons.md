@@ -25,7 +25,7 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
  
 ## Example
 
-![image](https://github.com/user-attachments/assets/bf2d13db-8186-4b85-bbcc-426c2af9af36)
+![image](https://github.com/user-attachments/assets/3dd8542f-b2d4-439c-bbbd-77c67b8b60e3)
 
 
 
