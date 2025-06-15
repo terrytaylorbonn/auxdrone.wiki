@@ -2,22 +2,24 @@
 
 <br/>
 
-This section talks about "hackathons" using GPT/Copilot.
+This section talks about "hackathons" using GPT/Copilot. There are 2 sections of hackathons
 - 3.1 [For LLM stack types](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types)
 - 3.2 [For application types](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types)
 
 
-Goals
+## Goals
 - 0 to HERO demos, from scratch, using GPT (could also describe as "GPT sprints")
 - Go off on tangents, like HD partitions, docker config, etc.
 
-Temporary focus summer 2025: 
+## Temporary focus summer 2025: 
 - Local models that I can use in late summer while I am in mainland China 
 - no (safe, reliable) internet access to LLM infrastructure 
 - keep my main working PCs offline as a safety precaution
 - therefore: need locals models I can work on while there
 
 <br/>
+
+## Diagram of  general workflow
 
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
