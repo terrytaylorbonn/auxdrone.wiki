@@ -4,4 +4,7 @@ from docx #411
 
 ![image](https://github.com/user-attachments/assets/5badf067-7229-4fb4-b842-6adb901e175f)
 
-![image](https://github.com/user-attachments/assets/f5c1ed7e-f0ab-4cd3-87df-1e70719de9f6)
+![image](https://github.com/user-attachments/assets/0eae2de0-b0b6-4169-984f-c6c1d9c77e0a)
+
+![image](https://github.com/user-attachments/assets/00614d78-06c5-44d6-9185-e35cc6e03555)
+
