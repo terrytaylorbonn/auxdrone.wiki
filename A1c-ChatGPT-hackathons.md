@@ -22,7 +22,7 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 
 ## 1 Goals
 - 0 to HERO demos, from scratch, using GPT (could also describe as "GPT sprints")
-- Go off on tangents, like HD partitions, docker config, etc.
+- Go off on tangents, like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
 
 <br/>
 
