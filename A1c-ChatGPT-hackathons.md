@@ -44,6 +44,7 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 I say "cleverly" above because takes a while to get an feeling of how the binary machine (GPT) is programmed.
 
+In the example from #410, it turns out that the configuration I wanted to create is not possible. It took all of those iterations for GPT to inform me of that conclusion.
 
 <br/>
 
