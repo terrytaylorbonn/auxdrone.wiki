@@ -36,7 +36,8 @@
   - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - 2 [Demo deployments](A1b-AI-stack-deployments) (Youtube) (A1b)
 - 3 [Hackathons](A1c-ChatGPT-hackathons) (ChatGPT) (A1c)
-  - 3.2 [10 most common model types](10-most-common-model-types)
+  - 3.1 [For LLM stack types](Hackathons-for-LLM-stack-types)
+  - 3.2 [For application types](10-most-common-model-types)
 - 4 [DEEP DIVE](4-Deep-dive) 25.0610
   - 4a [(LLM) APIs](APIs) (A1d)
     - 4.1 [HF](HF-LLM-course)
