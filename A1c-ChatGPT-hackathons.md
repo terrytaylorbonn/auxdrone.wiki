@@ -10,13 +10,24 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 
 <br/>
 
-## Goals
+## TOC
+- 1 Goals
+- 2 Temporary focus summer 2025: 
+- 3 Diagram of general workflow
+- 4 Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+- 5 Converting the docx lab notes (created in step 5 in the flowchart above) into user docs
+
+
+<br/>
+
+## 1 Goals
 - 0 to HERO demos, from scratch, using GPT (could also describe as "GPT sprints")
 - Go off on tangents, like HD partitions, docker config, etc.
 
 <br/>
 
-## Temporary focus summer 2025: 
+## 2 Temporary focus summer 2025: 
+
 - Local models that I can use in late summer while I am in mainland China 
 - no (safe, reliable) internet access to LLM infrastructure 
 - keep my main working PCs offline as a safety precaution
@@ -24,7 +35,7 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 
 <br/>
 
-## Diagram of  general workflow
+## 3 Diagram of general workflow
 
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
@@ -32,7 +43,7 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 <br/>
  
-## Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+## 4 Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 ![image](https://github.com/user-attachments/assets/3dd8542f-b2d4-439c-bbbd-77c67b8b60e3)
 
@@ -48,6 +59,13 @@ I say "cleverly" above because takes a while to get an feeling of how the binary
 
 This is not a criticism of GPT functionality. Its an awesome tool. Just be aware that these AI tools are designed in some ways to be intentionally deceptive (as they should be since they are, after all, products created to make money).
 
+<br/>
+
+## 5 Converting the docx lab notes (created in step 5 in the flowchart above) into user docs
+
+
+
+ 
 <br/>
 
 
