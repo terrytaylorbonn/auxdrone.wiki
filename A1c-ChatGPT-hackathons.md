@@ -85,7 +85,7 @@ This will be a huge leap forward for making products easier to use and create a 
 - Presenting the content
 - Cleaning up grammar, formatting (like Grammarly)
 
-This will inevitably mean fewer opportunities for those who write treatises on the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma)).
+This will inevitably mean fewer opportunities for those who write treatises on the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma).
 
  
 <br/>
