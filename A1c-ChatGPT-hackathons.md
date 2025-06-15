@@ -73,7 +73,14 @@ At some point you'd probably want to create user docs from the lab notes (create
 
 ![image](https://github.com/user-attachments/assets/69161357-5e02-4927-8fd3-b181969daef5)
 
-Section 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (DRAFT) talks about the details. Section 5 focuses on AI docs for AI stacks, but in the future the doc focus will be AI-based docs for all types of products. This will be a huge leap forward for making products easier to use and bring a lot of job opportunities for tech writers who focus on creating useful tech instructions (and not on the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma)).
+Section 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (DRAFT) talks about the details. Section 5 focuses on AI docs for AI stacks, but in the future the doc focus will be AI-based docs for all types of products. 
+
+
+<br/>
+
+## 7 The AI doc paradigm will create many jobs for creators of useful tech content
+
+This will be a huge leap forward for making products easier to use and bring a lot of job opportunities for tech writers who focus on creating useful tech instructions (and not so many opportunities for those who write treatises on the [Chicago comma](https://en.wikipedia.org/wiki/Serial_comma)).
 
  
 <br/>
