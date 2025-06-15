@@ -15,7 +15,7 @@ This section talks about "hackathons" using GPT/Copilot. There are 2 sections of
 1. Temporary focus summer 2025: 
 1. Diagram of general workflow
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-1. Converting the docx lab notes (created in step 5 in the flowchart above) into user docs
+1. Converting the docx lab notes (created in step 5 in the flowchart) into user docs
 
 
 <br/>
