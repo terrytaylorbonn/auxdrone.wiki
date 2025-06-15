@@ -19,7 +19,7 @@ Temporary focus summer 2025:
 
 <br/>
 
-The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type.
+The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
 ![image](https://github.com/user-attachments/assets/c54d6e21-b74f-41b7-8af3-bf28ffc64d92)
  
