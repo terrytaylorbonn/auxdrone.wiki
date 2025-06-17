@@ -26,7 +26,8 @@
 
 **[AI LLM stacks](AI-stacks) CURRENT FOCUS**
 - [Goals](A0-AI-stack-concepts) 
-  - [GPT feedback on 3,4](GPT-feedback-sections-3-and-4) 25.0615
+  - [GPT feedback on 3,4](GPT-feedback-sections-3-and-4) 
+  - [Avoiding GPT wild goose chases](GPT-feedback-sections-3-and-4) 
 - [Concepts](Concepts_25.06) 
   - [Sys diagrams](Sys-diagrams)
 - [Websites](Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
