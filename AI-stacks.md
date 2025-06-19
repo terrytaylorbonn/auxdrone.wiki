@@ -24,8 +24,14 @@ GPT sprints (see [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.
 Exploring in more detail the topics introduced in 1-3.
 
 
-### 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs)
-Explore basic tech for creating documentation for an AI stack.
+### 5 [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) LLM docs 
+Traditional "brick and mortar" docs (mostly website based).
+
+ 
+### 6 [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/Build-for-agents) LLM docs
+Document content created specifically to be 
+- Scraped by LLMs and 
+- Presented to the user in AI-based tools (chats) 
 
 
 <br/> 
