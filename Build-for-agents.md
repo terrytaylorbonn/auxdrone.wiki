@@ -7,7 +7,7 @@
 - Served via RAG
 
 
-### 1 AI tools as the primary documentation source
+## 6.1 AI tools as the primary documentation source
 - ChatGPT and Copilot are my primary documentation sources. They 
   - answer my specific questions
   - suggest further courses of action
@@ -28,7 +28,7 @@
 
 
 
-### 5.1 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
+## 6.2 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
 https://youtu.be/LCEmiRjPEtQ?t=2024
 
