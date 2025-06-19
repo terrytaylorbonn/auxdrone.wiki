@@ -10,14 +10,14 @@
 <br/>
 
 
-## 1 Hands on LLM demos
+## A. Hands on LLM demos
 
 ![image](https://github.com/user-attachments/assets/d9ede118-88c9-4965-9865-5cfdcabcca5e)
 
-## 2 Traditional (brick and mortar) LLM docs
+## B. Traditional (brick and mortar) LLM docs
 
 
-## 3 AI-based LLM docs (scraped) 
+## C. AI-based LLM docs (scraped) 
 
 
 
