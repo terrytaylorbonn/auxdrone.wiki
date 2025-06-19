@@ -9,7 +9,7 @@
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
-### DEMOS (YOUTUBE)
+### 1/2 DEMOS (YOUTUBE)
 Getting the initial hands-on experience by doing demos.
 - 1 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (Youtube). Start out with Youtube demos to get (extensive) hands-on experience.
 - 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT).  
