@@ -13,7 +13,7 @@ https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s
 
 <br/>
 
-(DRAFT) How will AI stacks be documented? 
+### (DRAFT) How will AI stacks be documented? 
 1. AI tools as the primary documentation source
 1. Traditional documentation sources
 1. Documentation topics specific to LLM apps
