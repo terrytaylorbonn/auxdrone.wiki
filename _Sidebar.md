@@ -47,8 +47,8 @@
     - 4.3 [OpenAI](A1d-3-OpenAI-API)
     - 4.4 [Mistral (?)](A1d-4-Mistral-API)
   - 4b [Agents](4b-Agents)
-  - 4x [Human input](4b2-Human-input) ??
-  - 4y [External data input](4b3-External-data-input) ??
+  - 4x [Human input](4b2-Human-input) 
+  - 4y [External data input](4b3-External-data-input) 
   - 4c [LLMs](4c-LLMs) (1-model,2-runtime,3-frontend)
 - 5 [AI stack docs](A2-AI-stack-docs) 
 
