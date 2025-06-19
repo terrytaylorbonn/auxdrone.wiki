@@ -2,6 +2,12 @@
 
 ### MAKE DOCS LEGIBLE TO LLMs
 
+https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s
+
+![image](https://github.com/user-attachments/assets/a512efa8-08df-4e4f-adaf-5e3212e59c48)
+
+
+
 @~34:00 karpathy talk about docs for people 
 (websites include info that LLMs can scan in order to indstruct for non-code tasks)
 https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s 
@@ -13,4 +19,3 @@ https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s
 @3700 deepwiki.com
 - https://deepwiki.com/huggingface/transformers/4-generation-system
 
-![image](https://github.com/user-attachments/assets/a512efa8-08df-4e4f-adaf-5e3212e59c48)
