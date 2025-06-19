@@ -10,7 +10,7 @@ This section is about the agents that control the main program flow. Agents coul
 
 <br/>
 
-![image](https://github.com/user-attachments/assets/16c0b37c-eb22-4d74-a996-443fcca975cc)
+![image](https://github.com/user-attachments/assets/4e2a7d17-83ba-4210-bed4-2c50e44f062b)
 
 
 ![image](https://github.com/user-attachments/assets/e1639c3b-e3ea-45b1-bd8d-c633f0784a04)
