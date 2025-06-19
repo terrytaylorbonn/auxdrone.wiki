@@ -11,6 +11,9 @@ https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s
 
 @3520 talks about https://www.manim.community/ (mathematical animmations 3B1B)
 
+@3630 https://gitingest.com/
+
+
 <br/>
 
 ### (DRAFT) How will AI stacks be documented? 
