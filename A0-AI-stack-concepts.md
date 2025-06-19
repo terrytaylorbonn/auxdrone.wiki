@@ -14,7 +14,7 @@
 
 ![image](https://github.com/user-attachments/assets/d9ede118-88c9-4965-9865-5cfdcabcca5e)
 
-## 5. Traditional (brick and mortar) LLM docs
+## 5. [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (traditional brick and mortar) LLM docs
 
 
 ## 6. AI-based LLM docs (scraped) 
