@@ -5,17 +5,7 @@
 
 ### MAKE DOCS LEGIBLE TO LLMs
 
-@~34:00 karpathy talk about docs for people 
-(websites include info that LLMs can scan in order to indstruct for non-code tasks)
-https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s 
-
-@3520 talks about https://www.manim.community/ (mathematical animmations 3B1B)
-
-@3630 https://gitingest.com/
-
-@3700 deepwiki.com
-- https://deepwiki.com/huggingface/transformers/4-generation-system
-
+- 5.1 [Build (docs) for agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Build-for-agents)
 <br/>
 
 ### (DRAFT) How will AI stacks be documented? 
