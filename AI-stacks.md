@@ -49,7 +49,7 @@ Use ChatGPT as much as possible to deep-dive into the main functional areas.
 <br/>
 
 ### 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs)
-Explore basic tech for creating docuumentation for an AI stack.
+Explore basic tech for creating documentation for an AI stack.
 
 
 <br/> 
