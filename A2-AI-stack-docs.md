@@ -7,17 +7,7 @@
 <br/>
 
 
-### (DRAFT) How will AI stacks be documented? 
-1. AI tools as the primary documentation source
-1. Traditional documentation sources
-1. Documentation topics specific to LLM apps
-
-
-<br/>
-
-
-
-### 2 Traditional documentation sources
+## 5.1 Traditional documentation sources
 - Websites (such as docs3.ziptieai.com)
 - Agent 
   - API Reference
@@ -25,7 +15,8 @@
 
 <br/>
 
-### 3 Documentation topics specific to LLM apps
+## 5.2 Documentation topics specific to LLM apps
+Probably topics that can not be easily scraped.. But you can maybe scrape it all in the near future.
 - Workflows
 - Prompt docs 
 - Local LLM config 
