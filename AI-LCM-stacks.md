@@ -1,4 +1,4 @@
-25.0610 
+25.0610 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 what i am waiting for.. the next revolution.
 
