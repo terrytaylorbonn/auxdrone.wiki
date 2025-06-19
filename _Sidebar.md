@@ -30,7 +30,7 @@
 
 **[AI LLM stacks](AI-stacks) CURRENT FOCUS**
 - [Goals](A0-AI-stack-concepts) 
-  - [GPT feedback on 3,4](GPT-feedback-sections-3-and-4) 
+  - [GPT feedback](GPT-feedback-sections-3-and-4) 
 - [Websites](Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 1 [Demos](A1-AI-stack-demos) (Youtube) (A1a)
   - 1.1 [Full demos](A1‐0-Demos-full-quick)
