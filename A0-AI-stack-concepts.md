@@ -12,7 +12,7 @@
 
 ## 1-4. Hands on LLM demos
 
-![image](https://github.com/user-attachments/assets/d9ede118-88c9-4965-9865-5cfdcabcca5e)
+![image](https://github.com/user-attachments/assets/e2bd1c29-4244-4a32-bc5f-239fbfa40738)
 
 ## 5. [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (traditional brick and mortar) LLM docs
 
