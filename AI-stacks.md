@@ -8,24 +8,20 @@
 - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/A0-AI-stack-concepts) 
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-<br/>
 
 ### DEMOS (YOUTUBE)
 Getting the initial hands-on experience by doing demos.
 - 1 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (Youtube). Start out with Youtube demos to get (extensive) hands-on experience.
 - 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT).  
 
-<br/>
 
 ### 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/A1c-ChatGPT-hackathons) (ChatGPT "sprints")
 GPT sprints (see [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example) are when I use only GPT (Copilot) for testing out various AI stack configurations (that I later explore in more details in the next section "4 DEEP DIVE").
 
-<br/>
 
 ### 4 [DEEP DIVE](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Deep-dive) 25.0610 (see diagrams below)
 
 
-<br/>
 
 ### 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs)
 Explore basic tech for creating documentation for an AI stack.
@@ -61,6 +57,9 @@ DETAILED (WIP)
 
 ![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 -->
+
+
+<br/> 
 
 ---------
 
