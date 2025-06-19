@@ -17,7 +17,7 @@
 ## 5. [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (traditional brick and mortar) LLM docs
 
 
-## 6. AI-based LLM docs (scraped) 
+## 6. [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/Build-for-agents) AI-based LLM docs
 
 
 
