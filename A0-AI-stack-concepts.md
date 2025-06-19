@@ -1,12 +1,6 @@
 25.0608 (0526,0512,0418) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-This part of the wiki has the following workflow:
-1. Youtube demos from my favorite bloggers (listed in chapter "Sources (authors)" in docx [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) to keep up with the latest.
-1. Demo deployments (my focus is currently more on local models that run without an internet connection).
-1. "Hackathons" or "GPT sprints" where I use only GPT (Copilot) to build AI stacks.
-1. DEEP DIVE. Right now its kind of empty, but the idea is to deep dive (continuing from where the hackathons left off) into the 5 main areas shown in the diagram below.<br/>
-![image](https://github.com/user-attachments/assets/57301728-4f93-4b30-a29d-d04ce2e8036b)
-1. AI stack documentation.
+
 
 <br/>
 
