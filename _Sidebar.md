@@ -51,6 +51,7 @@
   - 4y [External data input](4b3-External-data-input) 
   - 4c [LLMs](4c-LLMs) (1-model,2-runtime,3-frontend)
 - 5 [AI stack docs](A2-AI-stack-docs) 
+  - 5.1 [Buil for agents](Build-for-agents) 
 
 
 
