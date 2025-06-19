@@ -20,8 +20,8 @@ Getting the initial hands-on experience by doing demos.
 GPT sprints (see [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example) are when I use only GPT (Copilot) for testing out various AI stack configurations (that I later explore in more details in the next section "4 DEEP DIVE").
 
 
-### 4 [DEEP DIVE](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Deep-dive) (continuing from where the hackathons left off) into the 5 main areas.
-
+### 4 [DEEP DIVE](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Deep-dive) 
+Exploring in more detail the topics introduced in 1-3.
 
 
 ### 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs)
