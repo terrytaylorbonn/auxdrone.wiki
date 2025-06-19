@@ -3,6 +3,8 @@
 
 <br/>
 
+## MAKE DOCS LEGIBLE TO LLMs
+
 @~34:00 karpathy talk about docs for people 
 (websites include info that LLMs can scan in order to indstruct for non-code tasks)
 https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s 
