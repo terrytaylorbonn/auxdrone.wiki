@@ -13,10 +13,6 @@
 ### DEMOS (YOUTUBE)
 Getting the initial hands-on experience by doing demos.
 - 1 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-demos) (Youtube). Start out with Youtube demos to get (extensive) hands-on experience.
-  - 1.1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/A1%E2%80%900-Demos-full-quick)
-  - 1.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/2-AI-stack--LLMs-UIs)
-  - 1.3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/3-Agents-debug)
-  - 1.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Tools-RAG-MCP-A2A)
 - 2 [Demo deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1b-AI-stack-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT).  
 
 <br/>
