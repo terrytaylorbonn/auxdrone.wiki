@@ -1,0 +1,16 @@
+25.0618
+
+### MAKE DOCS LEGIBLE TO LLMs
+
+@~34:00 karpathy talk about docs for people 
+(websites include info that LLMs can scan in order to indstruct for non-code tasks)
+https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s 
+
+@3520 talks about https://www.manim.community/ (mathematical animmations 3B1B)
+
+@3630 https://gitingest.com/
+
+@3700 deepwiki.com
+- https://deepwiki.com/huggingface/transformers/4-generation-system
+
+![image](https://github.com/user-attachments/assets/a512efa8-08df-4e4f-adaf-5e3212e59c48)
