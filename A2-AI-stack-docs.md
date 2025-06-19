@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s
 @3630 https://gitingest.com/
 
 @3700 deepwiki.com
-https://deepwiki.com/huggingface/transformers/4-generation-system
+- https://deepwiki.com/huggingface/transformers/4-generation-system
 
 <br/>
 
