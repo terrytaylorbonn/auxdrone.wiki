@@ -1,6 +1,6 @@
 25.0618
 
-### MAKE DOCS LEGIBLE TO LLMs
+### 5.1 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
 https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s
 
