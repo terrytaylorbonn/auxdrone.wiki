@@ -2,7 +2,7 @@
 
 ### 5.1 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
-https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s
+https://youtu.be/LCEmiRjPEtQ?t=2024
 
 ![image](https://github.com/user-attachments/assets/a512efa8-08df-4e4f-adaf-5e3212e59c48)
 
