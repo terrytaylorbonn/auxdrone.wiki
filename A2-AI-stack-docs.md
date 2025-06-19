@@ -7,6 +7,8 @@
 (websites include info that LLMs can scan in order to indstruct for non-code tasks)
 https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s 
 
+@3520 talks about https://www.manim.community/ (mathematical animmations 3B1B)
+
 <br/>
 
 (DRAFT) How will AI stacks be documented? 
