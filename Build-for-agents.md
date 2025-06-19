@@ -10,7 +10,6 @@ https://youtu.be/LCEmiRjPEtQ?t=2024
 
 @~34:00 karpathy talk about docs for people 
 (websites include info that LLMs can scan in order to indstruct for non-code tasks)
-https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s 
 
 @3520 talks about https://www.manim.community/ (mathematical animmations 3B1B)
 
