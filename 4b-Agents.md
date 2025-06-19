@@ -10,7 +10,7 @@ This section is about the agents that control the main program flow. Agents coul
 
 <br/>
 
-25.0618 This demo would be based on examples from [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+25.0618 This demo is be based on example "10 multi-agent " from [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ![image](https://github.com/user-attachments/assets/e1639c3b-e3ea-45b1-bd8d-c633f0784a04)
 
