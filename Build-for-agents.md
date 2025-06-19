@@ -7,6 +7,26 @@
 - Served via RAG
 
 
+### 1 AI tools as the primary documentation source
+- ChatGPT and Copilot are my primary documentation sources. They 
+  - answer my specific questions
+  - suggest further courses of action
+- So logically the primary documentation source in the future should be an AI 
+  - chatbot
+  - text generator 
+  - code generator
+  - code debugger
+  - etc
+- Should the end user use 
+  - An existing AI app (such as ChatGPT) or
+  - A customized AI app for the specific product with some combination of the following
+    - Custom model (or fine-tuned)
+    - RAG 
+    - Tools/MCP
+
+<br/>
+
+
 
 ### 5.1 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
