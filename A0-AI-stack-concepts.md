@@ -12,6 +12,29 @@
 
 <br/>
 
+
+## 3 This site: My hacking history / your shortcut
+
+but how to connect the youtube hacking chaos with Andrew's big picture? where is the structured approach?
+
+I found none. so I had to hack things out, figure them out. And I created this Wiki to organize it all. I spent the past 6 months building AI stacks (before that I spent 3 months building tech stacks (MERN), then 9 months building AI drones). 
+
+This wiki is now Your QS to taking the shortcut to navigating the AI jungle. see the next wiki page "[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts_25.06)" for details.
+
+![image](https://github.com/user-attachments/assets/d9ede118-88c9-4965-9865-5cfdcabcca5e)
+
+
+
+
+
+
+<br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+
+----------------------
+
+
 ## 1 Winning the race for future opportunities
 
 Or (in my case) just landing a good AI job. :)
@@ -36,25 +59,6 @@ https://www.youtube.com/watch?v=x4F-jRK8Hoc
 ![image](https://github.com/user-attachments/assets/a8bf46e4-edff-4279-a1d8-1a01e6a22a47)
 
 <br/>
-
-## 3 This site: My hacking history / your shortcut
-
-but how to connect the youtube hacking chaos with Andrew's big picture? where is the structured approach?
-
-I found none. so I had to hack things out, figure them out. And I created this Wiki to organize it all. I spent the past 6 months building AI stacks (before that I spent 3 months building tech stacks (MERN), then 9 months building AI drones). 
-
-This wiki is now Your QS to taking the shortcut to navigating the AI jungle. see the next wiki page "[Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Concepts_25.06)" for details.
-
-![image](https://github.com/user-attachments/assets/d9ede118-88c9-4965-9865-5cfdcabcca5e)
-
-
-
-
-<br/><br/><br/><br/><br/><br/><br/><br/>
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
-
-
-----------------------
 
 
 <br>
