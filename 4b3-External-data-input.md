@@ -9,5 +9,11 @@ Screenshot of docx [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq
 - blue = todo
 - grey = maybe not do
 
+IBM RAG videos Keen
+- https://www.youtube.com/watch?v=iVUMuC7OzUI&t=23s (what is ai search)
+- https://www.youtube.com/watch?v=HdafI0t3sEY
+- https://www.youtube.com/watch?v=zYGDpG-pTho&t=217s
+
+
 ![image](https://github.com/user-attachments/assets/deaf7eb9-a8e7-461b-8229-ee0fb6b92ca1)
 
