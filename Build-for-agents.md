@@ -1,5 +1,13 @@
 25.0618
 
+# SCRAPED DOCS
+
+"Scraped" means docs served by an LLM. This could be
+- Scraped from external sources
+- Served via RAG
+
+
+
 ### 5.1 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
 https://youtu.be/LCEmiRjPEtQ?t=2024
