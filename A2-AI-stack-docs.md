@@ -1,6 +1,8 @@
 25.0618 (0415) [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
+<br/>
+
 @~34:00 karpathy talk about docs for people 
 (websites include info that LLMs can scan in order to indstruct for non-code tasks)
 https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=496s 
