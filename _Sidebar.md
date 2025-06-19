@@ -52,8 +52,8 @@
   - 4x [Human input](4b2-Human-input) 
   - 4y [External data input](4b3-External-data-input) 
   - 4c [LLMs](4c-LLMs) (1-model,2-runtime,3-frontend)
-- 5 [Published docs](A2-AI-stack-docs) 
-- 6 [Scraped docs](Build-for-agents) 
+- 5 [Published docs](A2-AI-stack-docs) (web-based)
+- 6 [Scraped docs](Build-for-agents) (LLM-based)
 
 
 
