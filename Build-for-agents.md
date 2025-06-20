@@ -26,9 +26,14 @@
 
 <br/>
 
+## 6.2 GitIngest demo (see #411 ch12 for details)
 
 
-## 6.2 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
+![image](https://github.com/user-attachments/assets/f7433dc3-e976-40a2-973c-c570118f8621)
+
+<br/>
+
+## 6.3 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
 https://youtu.be/LCEmiRjPEtQ?t=2024
 
