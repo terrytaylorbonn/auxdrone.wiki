@@ -78,3 +78,5 @@ https://vercel.com/docs/projects/managing-projects
 <p><a class="Link ⚙ rs-0 rs-1 rs-1 as-5 as-6 as-7 as-8 as-5q as-5r as-36 as-24 as-30 as-v as-4g as-4f as-4h as-5s as-5t as-5u ⚙1ne0edy" href="https://cursor.com/install-mcp?name=stripe&amp;config=eyJjb21tYW5kIjoibnB4IC15IEBzdHJpcGUvbWNwIC0tdG9vbHM9YWxsIiwiZW52Ijp7IlNUUklQRV9TRUNSRVRfS0VZIjoiIn19" tabindex="0"><span>Click here</span></a> to open Cursor and automatically add the Stripe MCP.</p>
 
 
+perplexity ai has paywall 
+
