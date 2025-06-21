@@ -2,8 +2,14 @@
 
 # 6 SCRAPED DOCS
 
+<br/>
+
+
 ### *Karpathy: "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
 
+### Karpathy: "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
+
+<br/>
 
 "Scraped" means docs served by an LLM. This could be
 - Scraped from external sources
