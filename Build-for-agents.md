@@ -9,17 +9,6 @@
 
 ### Karpathy: "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
 
-![image](https://github.com/user-attachments/assets/743df2d9-ee5f-4f17-98d9-8854a380eac9)
-
-https://vercel.com/docs/projects/managing-projects
-
-![image](https://github.com/user-attachments/assets/55cfa85b-f97f-4416-bba8-58da874754a6)
-
-![image](https://github.com/user-attachments/assets/01cbeabc-5ca2-4268-bb68-9880d559075e)
-
-
-<p><a class="Link ⚙ rs-0 rs-1 rs-1 as-5 as-6 as-7 as-8 as-5q as-5r as-36 as-24 as-30 as-v as-4g as-4f as-4h as-5s as-5t as-5u ⚙1ne0edy" href="https://cursor.com/install-mcp?name=stripe&amp;config=eyJjb21tYW5kIjoibnB4IC15IEBzdHJpcGUvbWNwIC0tdG9vbHM9YWxsIiwiZW52Ijp7IlNUUklQRV9TRUNSRVRfS0VZIjoiIn19" tabindex="0"><span>Click here</span></a> to open Cursor and automatically add the Stripe MCP.</p>
-
 
 <br/><br/>
 
@@ -71,4 +60,21 @@ https://youtu.be/LCEmiRjPEtQ?t=2024
 
 @3700 deepwiki.com
 - https://deepwiki.com/huggingface/transformers/4-generation-system
+
+
+### *Karpathy: "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
+
+### Karpathy: "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
+
+![image](https://github.com/user-attachments/assets/743df2d9-ee5f-4f17-98d9-8854a380eac9)
+
+https://vercel.com/docs/projects/managing-projects
+
+![image](https://github.com/user-attachments/assets/55cfa85b-f97f-4416-bba8-58da874754a6)
+
+![image](https://github.com/user-attachments/assets/01cbeabc-5ca2-4268-bb68-9880d559075e)
+
+
+<p><a class="Link ⚙ rs-0 rs-1 rs-1 as-5 as-6 as-7 as-8 as-5q as-5r as-36 as-24 as-30 as-v as-4g as-4f as-4h as-5s as-5t as-5u ⚙1ne0edy" href="https://cursor.com/install-mcp?name=stripe&amp;config=eyJjb21tYW5kIjoibnB4IC15IEBzdHJpcGUvbWNwIC0tdG9vbHM9YWxsIiwiZW52Ijp7IlNUUklQRV9TRUNSRVRfS0VZIjoiIn19" tabindex="0"><span>Click here</span></a> to open Cursor and automatically add the Stripe MCP.</p>
+
 
