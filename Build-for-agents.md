@@ -9,6 +9,9 @@
 
 ### Karpathy: "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
 
+![image](https://github.com/user-attachments/assets/743df2d9-ee5f-4f17-98d9-8854a380eac9)
+
+
 <br/><br/>
 
 "Scraped" means docs served by an LLM. This could be
