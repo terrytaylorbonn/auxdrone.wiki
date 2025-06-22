@@ -9,10 +9,14 @@ This wiki page highlights ChatGPT/Copilot hackathons. A hackathon is documented 
 App hackathon docx's:
 - [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
 
+<br/><br/>
 
+----------------
 
-The idea here is: 
-- Hackathons focused on app types, not the stack components
-- Below from #499
+Notes 
+
+from #499
 
 ![image](https://github.com/user-attachments/assets/d8398761-74e4-4de8-b26d-3261ab8c06ea)
+
+<br/>
