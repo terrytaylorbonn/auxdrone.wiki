@@ -43,6 +43,7 @@
   - 3.1 [LLM stacks](Hackathons-for-LLM-stack-types)
   - 3.2 [Applications](10-most-common-model-types)
 - 4 [DEEP DIVE](4-Deep-dive) 
+  - 4c [LLMs](4c-LLMs) (1-model,2-runtime,3-frontend)
   - 4a [(LLM) APIs](APIs)
     - 4.1 [HF](HF-LLM-course)
     - 4.2 [PydanticAI](A1d-2-PydanticAI)
@@ -51,7 +52,6 @@
   - 4b [Agents](4b-Agents)
   - 4x [Human input](4b2-Human-input) 
   - 4y [External data input](4b3-External-data-input) 
-  - 4c [LLMs](4c-LLMs) (1-model,2-runtime,3-frontend)
 - 5 [Published docs](A2-AI-stack-docs) (web-based)
 - 6 [Scraped docs](Build-for-agents) (LLM-based)
 
