@@ -64,7 +64,11 @@ This is not a criticism of GPT functionality. Its an awesome tool. Just be aware
 
 ## 5 If AI tools were intelligent, they would verify what they are telling you beforehand
 
+See 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/Avoiding-GPT-wild-goose-chases) for more details.
+
 The intelligent AI machine would (at computer speed) verify instructions themselves. But AI tools are totally incapable of doing this (and AI gurus like Sam Altman are well aware of this). So you must learn techniques to extract the maximum usefulness from these (dumb, binary) machines. 
+
+
 
 <br/>
 
