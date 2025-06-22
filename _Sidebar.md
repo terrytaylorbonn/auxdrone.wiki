@@ -39,7 +39,7 @@
   - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
 - 2 [Demo deployments](A1b-AI-stack-deployments) (Youtube) 
 - 3 [Hackathons](A1c-ChatGPT-hackathons) (ChatGPT) 
-  - 3.0 [Avoiding GPT wild goose chases](Avoiding-GPT-wild-goose-chases) 
+  - 3.0 [Avoiding wild goose chases](Avoiding-GPT-wild-goose-chases) 
   - 3.1 [LLM stacks](Hackathons-for-LLM-stack-types)
   - 3.2 [Applications](10-most-common-model-types)
 - 4 [DEEP DIVE](4-Deep-dive) 
