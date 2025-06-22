@@ -1,8 +1,8 @@
 25.0622 (0610) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-OVERVIEW
 
-### 4 [DEEP DIVE](https://github.com/terrytaylorbonn/auxdrone/wiki/4-Deep-dive) 25.0610 (see diagrams below)
+(see diagrams below)
+
 Use ChatGPT as much as possible to deep-dive into the main functional areas.
 - 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
 - 4a [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
