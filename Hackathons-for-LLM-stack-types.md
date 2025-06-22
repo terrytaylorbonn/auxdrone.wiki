@@ -1,4 +1,4 @@
-25.0622 (0614)
+25.0622 (0614) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # 3 Hackathons / 3.1 LLM stacks
 
