@@ -11,7 +11,8 @@
 LLM stack hackathons are not meant as realistic stacks, but stacks that demo basic AI stacks combos tech (see diagram for 3.1 below). 
 
 Section 4 DEEP DIVE / 4c LLMs would go into more detail for the best stacks.
-
+- 4c LLMs focusing on model / "nanny" (Ollama, etc) (BLUE in diagram above).
+- 4a LLM API / 4b LLM agent focusing on stack functionality (ORANGE in diagram above)
 
 <br/>
 
