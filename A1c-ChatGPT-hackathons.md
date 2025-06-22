@@ -33,7 +33,8 @@ The following wiki pages list the details of test hackathons for
 
 The current focus is on creating local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). I need AI stacks that do not require an internet connection.
 
-<br/> -->
+<br/> 
+-->
 
 ## 3 Diagram of general workflow
 
