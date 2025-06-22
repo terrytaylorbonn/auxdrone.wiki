@@ -6,7 +6,7 @@
 
 "Application hackathon" = quick demos (with perhaps exxtensive use/consulation of GPT/CPLT (ChatGPT/Copilot)) of various basic LLM tech (RAG, tools, multi-agent, etc) in a single [docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
-App hackathons are not meant as realistic production apps, but apps that demo AI stack tech (see diagram below). Such hack demos might be mainly GPT/CPLT-generated (which is great for quick tests, but not for section 4 deep-dives (in which I plan to use GPT/CPLT as assistants, not let them run the show)). The idea is then in section 4 to DEEP DIVE, creating better demos of tech first verified in hackathons.
+App hackathons are not meant as realistic production apps, but apps that demo AI stack tech (see diagram for 3.2 below). Such hack demos might be mainly GPT/CPLT-generated (which is great for quick tests, but not for section 4 deep-dives (in which I plan to use GPT/CPLT as assistants, not let them run the show)). The idea is then in section 4 to DEEP DIVE, creating better demos of tech first verified in hackathons.
 
 <br/>
 
