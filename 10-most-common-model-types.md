@@ -2,9 +2,9 @@
 
 # 3 Hackathons / 3.2 Applications
 
-Note: "applications" are meant as demos of various basic LLM tech (RAG, tools, multi-agent, etc). 
+"Application hackathon" = quick demos (with perhaps exxtensive use/consulation of GPT/CPLT (ChatGPT/Copilot)) of various basic LLM tech (RAG, tools, multi-agent, etc) in a single [docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
-This wiki page highlights ChatGPT/Copilot hackathons. A hackathon is documented in a single docx and attempts to get basic app demos working. These are not meant as realistic production apps, but apps that demo the AI stack tech. Such hack demos might be mainly GPT/CPLT-generated (which is great for quick tests, but not for section 4 deep-dives (in which I plan to use GPT/CPLT as assistants, not let them run the show)). The idea is then in section 4 to DEEP DIVE, creating better demos of tech first verified in hackathons.
+App hackathons are not meant as realistic production apps, but apps that demo AI stack tech. Such hack demos might be mainly GPT/CPLT-generated (which is great for quick tests, but not for section 4 deep-dives (in which I plan to use GPT/CPLT as assistants, not let them run the show)). The idea is then in section 4 to DEEP DIVE, creating better demos of tech first verified in hackathons.
 
 App hackathon docx's:
 - [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)  
