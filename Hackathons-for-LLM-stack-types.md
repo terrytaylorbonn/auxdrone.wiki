@@ -16,7 +16,7 @@ Section 4 DEEP DIVE / 4c LLMs would go into more detail for the best stacks.
 <br/>
 
 App hackathon docx's:
-- [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (#410_(BINGO)_ai_stack_tests_ (mistral7b_primarily)_GPT_v05_25.0615.docx)
+- [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (#410_(BINGO)\_ai_stack_tests_ (mistral7b_primarily)_GPT_v05_25.0615.docx)
 
 <br/>
 
