@@ -19,8 +19,14 @@ App hackathon docx's:
 
 Notes 
 
-from #499
+(from #499)
 
-![image](https://github.com/user-attachments/assets/79c9290d-a250-455a-8dbe-a913c1b976bd)
+For 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types) focus is on
+For 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types) focus is on
+
+![image](https://github.com/user-attachments/assets/b8cec20b-deb8-4376-a618-70d883aef45b)
+
+![image](https://github.com/user-attachments/assets/27973b64-f98c-42e2-b4b5-b581a30f1fe3)
+
 
 <br/>
