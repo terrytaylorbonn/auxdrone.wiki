@@ -1,5 +1,11 @@
 25.0622 (0614)
 
+# 3 Hackathons / 3.1 LLM stacks
+
+"LLM stack hackathon" = quick demos (with perhaps extensive use/consulation of GPT/CPLT (ChatGPT/Copilot)) of various basic LLM stack combos in a single [docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+
+
 
 
 Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
