@@ -14,7 +14,6 @@ The following wiki pages list the details of test hackathons for
 
 ## TOC
 1. Goals
-1. Temporary focus for summer 2025
 1. Diagram of general workflow
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 1. If AI tools were intelligent, they would verify what they are telling you beforehand
@@ -29,12 +28,12 @@ The following wiki pages list the details of test hackathons for
 - Explore tagent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
 
 <br/>
-
+<!--
 ## 2 Temporary focus for summer 2025
 
 The current focus is on creating local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). I need AI stacks that do not require an internet connection.
 
-<br/>
+<br/> -->
 
 ## 3 Diagram of general workflow
 
