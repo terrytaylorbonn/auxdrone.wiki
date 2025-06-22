@@ -5,5 +5,5 @@ GPT is great, no doubt, in
 
 But it's sometimes not that simple. The substack article will explain.
 
-Working draft of substack article ... see #411 first chapter.
+Working draft of substack article ... see [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) first chapter.
 
