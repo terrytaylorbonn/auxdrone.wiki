@@ -17,6 +17,6 @@ Notes
 
 from #499
 
-![image](https://github.com/user-attachments/assets/d8398761-74e4-4de8-b26d-3261ab8c06ea)
+![image](https://github.com/user-attachments/assets/79c9290d-a250-455a-8dbe-a913c1b976bd)
 
 <br/>
