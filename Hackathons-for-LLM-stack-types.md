@@ -20,4 +20,7 @@ Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/f
 
 Example content from #405
 
+![image](https://github.com/user-attachments/assets/9a606e09-6c5f-4f9c-9b19-87fdb187082c)
+
+
 ![image](https://github.com/user-attachments/assets/617da160-31c7-435a-a16e-b01f25452f60)
