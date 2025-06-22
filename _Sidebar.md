@@ -52,6 +52,7 @@
   - 4b [Agents](4b-Agents)
   - 4x [Human input](4b2-Human-input) 
   - 4y [External data input](4b3-External-data-input) 
+  - 4z [Security](4z-Security) 
 - 5 [Published docs](A2-AI-stack-docs) (web-based)
 - 6 [Scraped docs](Build-for-agents) (LLM-based)
 
