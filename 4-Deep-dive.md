@@ -13,6 +13,7 @@ Use ChatGPT as much as possible to deep-dive into the main functional areas.
 - 4b [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-Agents). The main binary program loop.
 - 4x [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b2-Human-input) (??). HUMAN IN THE LOOP. All the different methods to input real intelligence.
 - 4y [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b3-External-data-input) (??). MCP, RAG, A2A. Getting external (up to date) input.
+- 4z [Security](4z-Security) (TODO)
 
 
 ![image](https://github.com/user-attachments/assets/4c9914d9-4eba-42ff-aed6-02b75d54310a)
