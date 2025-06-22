@@ -8,7 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/d1e9d1cd-8420-4466-8a9d-cfdac7d224b0)
 
-LLM stack hackathons are not meant as realistic stacks, but stacks that demo basic AI stacks combos tech (see diagram for 3.1 below). 
+LLM stack hackathons demo basic AI stacks combos tech (see diagram for 3.1 below). 
 
 Section 4 DEEP DIVE / 4c,a would go into more detail for the best stacks.
 - 4c LLMs focusing on model / "nanny" (Ollama, etc) (BLUE in diagram above).
