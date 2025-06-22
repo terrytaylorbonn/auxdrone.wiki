@@ -15,20 +15,20 @@ Section 4 DEEP DIVE / 4c LLMs would go into more detail for the best stacks.
 
 <br/>
 
-App hackathon docx's:
+LLM stack hackathon docx's:
 - [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (#410_(BINGO)\_ai_stack_tests_ (mistral7b_primarily)_GPT_v05_25.0615.docx)
 
 <br/>
 
 (from #499)
 
-For 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types) focus is on
+For this 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types) focus is on
 
 
 ![image](https://github.com/user-attachments/assets/b8cec20b-deb8-4376-a618-70d883aef45b)
 
 
-For this 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types) focus is on
+For 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types) focus is on
 
 ![image](https://github.com/user-attachments/assets/27973b64-f98c-42e2-b4b5-b581a30f1fe3)
 
