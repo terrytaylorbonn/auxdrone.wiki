@@ -1,11 +1,11 @@
-25.0614 (v1 THIS PAGE IS WIP)
+25.0622 (0614)
 
 
 
 Table of hackathon lab notes (see ch3 in [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
-![image](https://github.com/user-attachments/assets/7c832563-5345-4e6d-ae75-05b6c294e987)
+![image](https://github.com/user-attachments/assets/d1e9d1cd-8420-4466-8a9d-cfdac7d224b0)
 
 ### **SEE #410 chapter "o3 other options"** for GPT recommendations 
 
