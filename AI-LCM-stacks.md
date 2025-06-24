@@ -1,8 +1,8 @@
 25.0610 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-what i am waiting for.. the next revolution.
+What I am waiting for.. the next revolution.
 
-### what is large concept models
+### What are large concept models
 
 Large Concept Models (LCMs) represent a new approach to language modeling that shifts away from word-by-word prediction towards understanding and reasoning with higher-level concepts. Instead of focusing on individual words, LCMs process language at the level of entire sentences or coherent ideas, allowing for more abstract and human-like reasoning. 
 Here's a more detailed explanation:
