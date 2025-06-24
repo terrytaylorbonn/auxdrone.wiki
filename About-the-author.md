@@ -31,7 +31,7 @@ Contact:
 <br/>
 
 #### Languages 
-- Proficient Russian, Ukrainian, Chinese, German, and [basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study).
+- Proficient (oral and written comprehension) in Russian, Ukrainian, Chinese, German, and [basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study).
 
 <br/>
 
