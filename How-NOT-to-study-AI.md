@@ -75,7 +75,7 @@ Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNh
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
 
-So if AI (LLMs) really is an unintelligent source of info that could be compared to a librarian and card catalog, would you really trust an AI driven car with your life? On the previous page I stated that AI "when used correctly will raise your productivity". Its all about using it where it excels. Thats what this wiki is about.
+So if AI (LLMs) really is an unintelligent source of info that could be compared to a librarian and card catalog, would you blindly trust AI with your life? On the previous page I stated that AI "when used correctly will raise your productivity". Its all about using it where it excels. Thats what this wiki is about.
 
 ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
