@@ -1,15 +1,14 @@
-25.0524 (0515) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0624 (0524,0515) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # Why learn what AI is NOT 
 
-(AI hype and misconceptions)
-
 <br/>
 
-
-I don't want AI coding my projects or driving my car. With AI I always want to be in control. On the previous page I referred to AI as an "assistant" because 
+<!--
+With AI I always want to be in control. On the previous page I referred to AI as an "assistant" because 
   - AI has no intelligence (it's just binary algorithms running on binary hardware, same as 50 years ago). 
   - The hype is designed to convince you to accept vendor lockin.
+-->
 
 Contents of this page
 - 1 AI tools (LLMs) have no intelligence
