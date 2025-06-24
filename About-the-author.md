@@ -3,16 +3,16 @@
 
 <br/>
 
-A year I started to appreciate the amazing capabilities of AI LLM tools (such as ChatGPT and Copilot). LLM dev/docs quickly became my core focus.
-Contact:
-- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
-- [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
+![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
 
 
 
 <br/>
 
-![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
+A year I started to appreciate the amazing capabilities of AI LLM tools (such as ChatGPT and Copilot). LLM dev/docs quickly became my core focus.
+Contact:
+- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
+- [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 
 
