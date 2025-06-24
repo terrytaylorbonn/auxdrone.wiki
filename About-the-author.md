@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
 
-### LLM app dev, drone dev, API docs, and tech docs
+### Current focus: LLM app dev, API docs, and tech docs
 
 | Recent projects |  Links |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
