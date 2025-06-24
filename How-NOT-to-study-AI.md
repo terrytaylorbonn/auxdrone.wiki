@@ -64,19 +64,19 @@ https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circ
 <br/>
 
 
-## 3 The famous experts are misleading you
+## 3 The marketing hype
 
 
-Convincing people that they need the tech you create (and that they understand nothing about) is quite profitable.
+Convincing people that they need the tech you create (and that they understand nothing about) is what any reasonable tech businessman would do.
 
 
 
-Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. I guess they are just supposed to depend on what Jensen sells them (sounds like those that said just a decade ago that we'd all have self-driving cars in a few years). Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the chaos of managing/installing Nvidia drivers (why cant Nvidia AI magic auto-install Nvidia drivers on Nvidia magic tools?), I for sure never want to experience "vendor lockin" with Nvidia.
+Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. I guess they are just supposed to depend on what Jensen sells them. Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the challenge of managing/installing Nvidia drivers), I consider good programming skills essential for using such AI tools. 
 
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
 
-So if AI (LLMs) really is an unintelligent source of info that could be compared to a librarian and card catalog, would you really trust an AI driven car with your life? On the previous page I stated that AI "when used correctly will raise your productivity". But when used incorrectly, it will ruin your productivity (and in extreme cases, like when its driving your car, it could ruin or even end your life).
+So if AI (LLMs) really is an unintelligent source of info that could be compared to a librarian and card catalog, would you really trust an AI driven car with your life? On the previous page I stated that AI "when used correctly will raise your productivity". Its all about using it where it excels. Thats what this wiki is about.
 
 ![image](https://github.com/user-attachments/assets/ffd6485e-da7e-4bb0-b986-95503f03abe8)
 
