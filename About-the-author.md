@@ -2,6 +2,11 @@
 
 ![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
 
+| Description         | Example Link                     |
+|---------------------|----------------------------------|
+| Official Website    | [Visit Site](https://example.com) |
+| GitHub Repository   | [View Repo](https://github.com/example/repo) |
+
 
 #### Contact
 - [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
