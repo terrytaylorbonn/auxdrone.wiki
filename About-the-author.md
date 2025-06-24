@@ -5,14 +5,6 @@
 
 ![image](https://github.com/user-attachments/assets/9a3d19fd-03e7-43e9-948b-0896b0805288)
 
-![image](https://github.com/user-attachments/assets/27a46f0c-5353-4a0b-a737-54ffa72b7de3)
-
-![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
-![image](https://github.com/user-attachments/assets/b3d7fdaa-30f0-4a82-b17c-be652a3000c9)
-
-![image](https://github.com/user-attachments/assets/e5a7b2d1-728a-4571-aed5-2359b602465c)
-![image](https://github.com/user-attachments/assets/65488ee7-7187-497d-864d-3ecd7c5ebe8d)
-
 
 <br/>
 
@@ -41,6 +33,16 @@ Contact:
 
 
 <!--
+
+
+![image](https://github.com/user-attachments/assets/27a46f0c-5353-4a0b-a737-54ffa72b7de3)
+
+![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
+![image](https://github.com/user-attachments/assets/b3d7fdaa-30f0-4a82-b17c-be652a3000c9)
+
+![image](https://github.com/user-attachments/assets/e5a7b2d1-728a-4571-aed5-2359b602465c)
+![image](https://github.com/user-attachments/assets/65488ee7-7187-497d-864d-3ecd7c5ebe8d)
+
 
 ### Recent activities
 - [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones) (Sep 23 - Sep 24). 
