@@ -99,12 +99,7 @@ A more accurate description for this can be found in the old space travel movies
 
 
 
-
-
-
-
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<!--
 
 - The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Kind of like the blockchain industry.
 
@@ -117,6 +112,8 @@ https://www.youtube.com/watch?v=0YZvqWqRvUw
 25.0522  How LinkedIn Became The CRINGIEST Professional Platform
 [CodeHead](https://www.youtube.com/@codehead01)
 https://www.youtube.com/watch?v=zf5mJgDwLkM
+
+-->
 
 <br>
 
