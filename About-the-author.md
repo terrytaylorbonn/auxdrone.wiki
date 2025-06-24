@@ -1,6 +1,10 @@
 25.0624 (0524)  [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+
 <br/>
+
+A year I started to appreciate the amazing capabilities of AI LLM tools (such as ChatGPT and Copilot). LLMs quickly became my core focus.
+
 
 ![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
 
@@ -8,7 +12,6 @@
 
 ### Current focus: LLM app dev, API docs, and tech docs
 
-A year I started to appreciate the amazing capabilities of AI LLM tools (such as ChatGPT and Copilot). LLMs quickly became my core focus.
 
 | Recent projects |  Links |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -19,11 +22,7 @@ A year I started to appreciate the amazing capabilities of AI LLM tools (such as
 - [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/terry-taylor-biz)
 
-### Recent activities
-- [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones) (Sep 23 - Sep 24). 
-- [AI/tech stack sandbox](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tech-stack-sandbox-overview) (Oct 24 - present).
-  - Focus was on [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) for the first 3 months. During that time I started using AI tools extensively (mainly ChatGPT and Copilot). I was very impressed. 
-  - Gradually the AI tools became the focus. Since Jan 25 I've been focusing on [AI (LLM) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks).
+
 
 ### Languages 
 - Proficient Russian, Ukrainian, Chinese, German, and [basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study).
@@ -31,7 +30,11 @@ A year I started to appreciate the amazing capabilities of AI LLM tools (such as
 
 <!--
 
-
+### Recent activities
+- [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones) (Sep 23 - Sep 24). 
+- [AI/tech stack sandbox](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tech-stack-sandbox-overview) (Oct 24 - present).
+  - Focus was on [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) for the first 3 months. During that time I started using AI tools extensively (mainly ChatGPT and Copilot). I was very impressed. 
+  - Gradually the AI tools became the focus. Since Jan 25 I've been focusing on [AI (LLM) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks).
 ### Professional focus
 
 ![image](https://github.com/user-attachments/assets/62b5ee35-c2b4-45c3-8831-0362054b6759)
