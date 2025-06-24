@@ -11,7 +11,7 @@ With AI I always want to be in control. On the previous page I referred to AI as
 -->
 
 Contents of this page
-- 1 AI tools (LLMs) have no intelligence
+- 1 AI tools (LLMs) simulate intelligence
 - 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
 - 3 The marketing hype
 
