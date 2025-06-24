@@ -44,8 +44,8 @@ AI tools provide **simulated intelligence**... that is incredibly valuable becau
 
 
 The diagram below shows the heart of AI, the model. Note the following:
-- P1: The base model is simply an unintelligent token generator. It takes input and computes the most probable required output token (word). It then adds this word to the previous input, and this becomes the next input to generate the next token. This process is repeated until P2 stops it. 
-- P2: The base model "wrapper" is a bunch of glue logic that makes it easier to interact with the base model.
+- P1: The base model is a binary token generator. It takes input and computes the most probable required output token (word). It then adds this word to the previous input, and this becomes the next input to generate the next token. This process is repeated until P2 stops it. 
+- P2: The base model "wrapper" (what I sometimes call the "nanny") is a bunch of glue logic that makes it easier to interact with the base model.
 
 ![image](https://github.com/user-attachments/assets/d3f0f96b-9666-4e17-a018-2a9182327979)
 
