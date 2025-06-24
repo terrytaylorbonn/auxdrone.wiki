@@ -2,10 +2,14 @@
 
 ![image](https://github.com/user-attachments/assets/2b000236-c2b7-4b7e-9f8b-e25ad9e090e0)
 
-| Description         | Example Link                     |
+
+Examples of work
 |---------------------|----------------------------------|
-| Official Website    | [Visit Site](https://example.com) |
-| GitHub Repository   | [View Repo](https://github.com/example/repo) |
+| Previous project     | [LLM stacks](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
+| GitHub Repository   | [AI drones](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai))) |
+|---------------------|----------------------------------|
+
+
 
 
 #### Contact
