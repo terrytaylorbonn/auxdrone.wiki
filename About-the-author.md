@@ -22,15 +22,18 @@ Contact:
 ### Current focus: LLM app dev, API docs, and tech docs
 
 
-| Recent projects |  Links |
+| Project |  Links |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | LLM/MERN stacks 23.09-24.09     | [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
 | AI drones 24.10-present  | [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) |
 
 
+<br/>
+
 ### Languages 
 - Proficient Russian, Ukrainian, Chinese, German, and [basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study).
 
+<br/>
 
 <!--
 
