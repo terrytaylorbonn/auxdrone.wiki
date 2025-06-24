@@ -52,7 +52,6 @@ The diagram below shows the heart of AI, the model. Note the following:
 To summarize:
 - AI LLM models do basically what I did to pass my Chinese drivers license test: "Memorize" the answers. The model is “trained” (weights are computed) on the answers, and can then answer the questions. That’s the core of an LLM.
 - The LLM simply selects the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
-- The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Kind of like the blockchain industry.
 - Its not fully understood how AI works.
 
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
@@ -71,7 +70,7 @@ Convincing people that they need the tech you create (and that they understand n
 
 
 
-Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. I guess they are just supposed to depend on what Jensen sells them. Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the challenge of managing/installing Nvidia drivers), I consider good programming skills essential for using such AI tools. 
+Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the challenge of managing/installing Nvidia drivers), I consider good programming skills essential for using such AI tools. 
 
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
@@ -107,6 +106,7 @@ A more accurate description for this can be found in the old space travel movies
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
+- The LLM dev community is constantly exaggerating AI. And most users don't understand the tech, so the devs are trusted. Kind of like the blockchain industry.
 
 ------
 
