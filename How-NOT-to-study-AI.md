@@ -21,11 +21,15 @@ Contents of this page
 
 
 
-## 1 AI tools (LLMs) have no intelligence
+## 1 AI tools (LLMs) simulate intelligence
 
-AI tools have no intelligence. They are **simulated intelligence**, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for snake oil salesmen. 
 
-Throughout this wiki and docs, I explain AI by comparing it to a librarian and a card catalog:
+
+<!--
+, and packed with a lot of hype and marketing. AI is like blockchain and cryto currencies, in that few people really understand how they work. That opens up endless possibilities for snake oil salesmen
+-->
+
+AI tools provide **simulated intelligence**... that is incredibly valuable because it provides capabilities that humans can not. Throughout this wiki and docs, I explain AI by comparing it to a (all-powerful) librarian and a card catalog:
 - (below left) Library front desk where you ask the librarian for assistance in extracting required info from books (unintelligent sources of answers to your questions)
 - (below right) AI frontend (on browser) where you interact with an AI agent to extract info from the AI model (unintelligent source of answers to your questions)
 
