@@ -19,7 +19,7 @@ Contact:
 
 <br/>
 
-### Current focus: LLM app dev, API docs, and tech docs
+#### Current focus: LLM app dev, API docs, and tech docs
 
 
 | Project |  Links |
@@ -30,7 +30,7 @@ Contact:
 
 <br/>
 
-### Languages 
+#### Languages 
 - Proficient Russian, Ukrainian, Chinese, German, and [basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study).
 
 <br/>
