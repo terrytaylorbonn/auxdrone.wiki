@@ -12,12 +12,6 @@ A couple of years ago I started building and flying AI (object recognition) dron
 
 So a year ago I changed my focus to updating my hands-on experience with tech stacks (MERN) and associated doc tools. I was quite amazed by the capabilities of the latest AI LLM code dev tools (such as ChatGPT and Copilot). LLM dev/docs quickly became my core focus.
 
-<br/>
-
-#### Contact:
-- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
-- [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
-
 
 
 
@@ -31,6 +25,13 @@ So a year ago I changed my focus to updating my hands-on experience with tech st
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | LLM/MERN stacks (24.10-present)     | [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
 | AI drones (23.09-24.09)  | [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) |
+
+<br/>
+
+#### Contact:
+- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
+- [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
+
 
 
 <br/>
