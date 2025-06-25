@@ -8,7 +8,7 @@
 
 <br/>
 
-A couple of years ago I started building and flying AI (object recognition) drones in my kitchen (my [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). I wanted to work as a volunteer in drone building in Ukraine. That did not work out (the experience brought back memories of 2 very short stints working in Russian companies under Russian management in the early 2000's).  
+A couple of years ago I started building and flying AI (object recognition) drones in my kitchen (my [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). I wanted to work as a volunteer building (AI autonomous object recognition) drones in Ukraine. That did not work out (the experience brought back memories of 2 very short stints working in Russian companies under Russian management in the early 2000's).  
 
 So a year ago I changed my focus to updating my hands-on experience with tech stacks (MERN) and associated doc tools. I was quite amazed by the capabilities of the latest AI LLM code dev tools (such as ChatGPT and Copilot). LLM dev/docs quickly became my core focus.
 
