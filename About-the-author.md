@@ -1,4 +1,4 @@
-25.0624 (0524)  [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0625 (0524)  [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/>
@@ -7,6 +7,8 @@
 
 
 <br/>
+
+A couple of years ago I started building and flying AI (object recognition) drones in my kitchen (my [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). I wanted to work as a volunteer in drone building in Ukraine. That did not work out (the experience brought back memories of 2 very short stints working in a Russian company in the early 2000's).  
 
 A year ago I started to appreciate the amazing capabilities of AI LLM tools (such as ChatGPT and Copilot). LLM dev/docs quickly became my core focus.
 
