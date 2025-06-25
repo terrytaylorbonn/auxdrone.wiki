@@ -37,7 +37,8 @@ So a year ago I changed my focus to updating my hands-on experience with tech st
 <br/>
 
 #### Languages 
-- Proficient (oral and written comprehension) in Russian, Ukrainian, Chinese, German, and [basic Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study).
+- Proficient (oral and written comprehension) in Russian, Ukrainian, Chinese, and German
+- Basic [Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
 
 <br/>
 
