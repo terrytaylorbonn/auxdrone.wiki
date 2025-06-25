@@ -12,7 +12,9 @@ A couple of years ago I started building and flying AI (object recognition) dron
 
 So a year ago I changed my focus to updating my hands-on experience with tech stacks (MERN) and associated doc tools. I was quite amazed by the capabilities of the latest AI LLM code dev tools (such as ChatGPT and Copilot). LLM dev/docs quickly became my core focus.
 
-Contact:
+<br/>
+
+#### Contact:
 - [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
 - [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
