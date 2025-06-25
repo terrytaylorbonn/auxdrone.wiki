@@ -22,7 +22,7 @@ Contact:
 
 <br/>
 
-#### Current focus: LLM app dev, API docs, and tech docs
+#### Project links
 
 
 | Project |  Links |
