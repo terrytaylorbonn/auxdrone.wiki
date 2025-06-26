@@ -8,8 +8,8 @@ Use ChatGPT as much as possible to deep-dive into the main functional areas.
 - 4.2 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.2-APIs-(deep-dive)). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
 - 4.3 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.3-Agents-(deep-dive)). The main binary program loop.
 - 4.4 [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x). HUMAN IN THE LOOP. All the different methods to input real intelligence.
-- 4.5 [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (4y). MCP, RAG, A2A. Getting external (up to date) input.
-- 4.6 [Security](LLM-stacks-%5C-5-Scraped-docs) 
+- 4.5 [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.5-External-data-(deep-dive)) (4y). MCP, RAG, A2A. Getting external (up to date) input.
+- 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) 
 
 
 ![image](https://github.com/user-attachments/assets/4c9914d9-4eba-42ff-aed6-02b75d54310a)
