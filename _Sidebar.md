@@ -12,14 +12,14 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)**
 
 **[AI LLM stacks](AI-stacks) CURRENT FOCUS**
-- [Goals](A0-AI-stack-concepts) 
+- [Goals](LLM-stacks:-Goals) 
   - [GPT feedback](GPT-feedback-sections-3-and-4) 
-- [Websites](Website-docs) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- 1 [Demos](A1-AI-stack-demos) (Youtube) 
-  - 1.1 [Full demos](A1‐0-Demos-full-quick)
-  - 1.2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
-  - 1.3 [Agents, debug](3-Agents-debug) 
-  - 1.4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
+- [Websites](LLM-stacks:-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- 1 [Demos](LLM-stacks:-1-Demos) (Youtube) 
+  - 1.1 [Full demos](LLM-stacks:-1.1-Full-demos)
+  - 1.2 [LLMs, UIs](LLM-stacks:-1.2-LLMs,-UIs)  
+  - 1.3 [Agents](LLM-stacks:-1.3-Agents) 
+  - 1.4 [Tools, RAG, MCP, A2A](LLM-stacks:-1.4-Tools,-RAG,-MCP,-A2A) 
 - 2 [Demo deployments](A1b-AI-stack-deployments) (Youtube) 
 - 3 [Hackathons](A1c-ChatGPT-hackathons) (GPT/CPLT) 
   - 3.0 [Avoiding wild goose chases](Avoiding-GPT-wild-goose-chases) 
@@ -44,7 +44,6 @@
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
 - D2 [Stack docs](Main-doc-deployments)
-
 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
