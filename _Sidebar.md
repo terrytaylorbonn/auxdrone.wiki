@@ -12,7 +12,7 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)**
 
 **[AI LLM stacks](AI-stacks) CURRENT FOCUS**
-- [Goals](LLM-stacks-\-Goals) 
+- [Goals](LLM-stacks-%5C-Goals) 
   - [GPT feedback](GPT-feedback-sections-3-and-4) 
 - [Websites](LLM-stacks\:-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 1 [Demos](LLM-stacks:-1-Demos) (Youtube) 
