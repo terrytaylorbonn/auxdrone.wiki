@@ -14,7 +14,7 @@
 **[AI LLM stacks](AI-stacks) CURRENT FOCUS**
 - [Goals](LLM-stacks:-Goals) 
   - [GPT feedback](GPT-feedback-sections-3-and-4) 
-- [Websites](LLM-stacks:-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- [Websites](LLM-stacks\:-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 1 [Demos](LLM-stacks:-1-Demos) (Youtube) 
   - 1.1 [Full demos](LLM-stacks:-1.1-Full-demos)
   - 1.2 [LLMs, UIs](LLM-stacks:-1.2-LLMs,-UIs)  
