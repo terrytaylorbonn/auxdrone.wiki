@@ -1,4 +1,4 @@
-25.0612 [Doc URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Main-doc-deployments) [Stack URLs](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/> 
@@ -7,10 +7,10 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 
 - Overview sections
   - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
-  - [How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-study-AI)
-  - [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-concepts)
-  - [Why learn what AI is NOT](https://github.com/terrytaylorbonn/auxdrone/wiki/How-NOT-to-study-AI)
-  - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-I-embraced-AI) (as a SW dev copilot, not as a chaffeur (at least not yet))
+  - [How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-learn-AI-(LLMs))
+  - [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-to-use-AI-(LLMs))
+  - [Why learn what AI is not](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-what-AI-is-not)
+  - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Embrace-the-AI-Terminator)
 - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future)
 - **[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) CURRENT FOCUS**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
@@ -379,3 +379,8 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
 
 <!-- That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b) -->
 
+[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+[How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-learn-AI-(LLMs))
+[Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-to-use-AI-(LLMs))
+[Why learn what AI is not](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-what-AI-is-not)
+[Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Embrace-the-AI-Terminator)
