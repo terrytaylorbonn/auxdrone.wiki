@@ -4,16 +4,12 @@
 (see diagrams below)
 
 Use ChatGPT as much as possible to deep-dive into the main functional areas.
-- 4c [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/4c-LLMs) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
-- 4a [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/APIs). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
-  - 4.1 [HF](https://github.com/terrytaylorbonn/auxdrone/wiki/HF-LLM-course)
-  - 4.2 [PydanticAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-2-PydanticAI)
-  - 4.3 [OpenAI](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-3-OpenAI-API)
-  - 4.4 [Mistral (?)](https://github.com/terrytaylorbonn/auxdrone/wiki/A1d-4-Mistral-API)
-- 4b [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/4b-Agents). The main binary program loop.
-- 4x [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b2-Human-input) (??). HUMAN IN THE LOOP. All the different methods to input real intelligence.
-- 4y [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/4b3-External-data-input) (??). MCP, RAG, A2A. Getting external (up to date) input.
-- 4z [Security](4z-Security) (TODO)
+- 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive) (4c)) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
+- 4.2 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.2-APIs-(deep-dive)). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
+- 4.3 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.3-Agents-(deep-dive)). The main binary program loop.
+- 4.4 [Human input](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x). HUMAN IN THE LOOP. All the different methods to input real intelligence.
+- 4.5 [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (4y). MCP, RAG, A2A. Getting external (up to date) input.
+- 4.6 [Security](LLM-stacks-%5C-5-Scraped-docs) 
 
 
 ![image](https://github.com/user-attachments/assets/4c9914d9-4eba-42ff-aed6-02b75d54310a)
