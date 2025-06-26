@@ -9,24 +9,7 @@
   - [Why learn what AI is not](Why-learn-what-AI-is-not)  
   - [Embrace the AI Terminator](Embrace-the-AI-Terminator) 
 
-
-<!--   
-  - [Deployments](Deployments-overview) (25.0324)
-
-- [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
-**[MERN stacks (REST/GQL APIs)](API-deployments)**
-**[AI stacks (AI APIs)](AI-API-deployments-v2) 25.0414**
-  - [AI stack FE/BE compatibility](AI-stack-FE-BE-compatibility) 25.0416
-
- -->
-
-
 **[AI LCM stacks](AI-LCM-stacks) (future)**
-
-<!-- 
-- [Concepts](Concepts_25.06) 
-  - [Sys diagrams](Sys-diagrams)
--->
 
 **[AI LLM stacks](AI-stacks) CURRENT FOCUS**
 - [Goals](A0-AI-stack-concepts) 
@@ -56,78 +39,13 @@
 - 5 [Published docs](A2-AI-stack-docs) (web-based)
 - 6 [Scraped docs](Build-for-agents) (LLM-based)
 
-
-
-<!--
-
-
-  - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
-    - A1-1 [LLMs build](A1‐1-LLMs-build)
-    - A1-1b wrap the token generator
-    - A1-1nv LOCAL MODEL 
-    - A1-1c UI (to model local or remote)
-    - A1-2 [LLM fork/train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
-    - A1-6 [Model deploy](A1‐6-Model-deploy)
-  - 3 [Agents, debug](3-Agents-debug) 
-    - A1-3 [Agent local](A1‐3-Agent-local)
-    - A1-3b Model API debug 
-    - A1-5 [Agent deploy](A1‐5-Agent-deploy)
-  - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
-    - A1-4 [Tools local](A1‐4-Tools-local)
-    - A1-4b RAG
-    - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
-    - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
-- A1b [AI stack deployments](A1b-AI-stack-deployments) (5xx)
-- A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
-
-
-
-
-
-
-
-
-old 
-- A1-3 [PRIVATE AI stack deploys](Local-deployments) 
-- A1-4 [PUBLIC AI stack deploys](A1-AI-stack-deployments)
-
-
-  - SECURITY??
-  - [LLMs (concepts)](LLM-concepts) 
-  - [Agents](A0.2-Agents) 
-  - [Agent-LLM connect](A0.2b-Agent-LLM-connection) 
-  - [UI (Gradio, Streamlit)](A0.1-UI)
-  - [Agent addons (RAG, MCP, etc)](A0.2c-Agent-addons) 
--->
-
-
 **[Tech (MERN) stacks](Tech-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
 - D2 [Stack docs](Main-doc-deployments)
 
-<!--
-  - **[S1 #290 Express/Vite](Stack-1-290)**
-  - **[S2 #262 GraphQL Trav](Stack-2-262)**
-  - [S3 #290b Devtamin CRUD](Stack-3-290b)
-  - [S4 #267 TW Dave Rocketman](Stack-4-267)
-  - [S5 #261 Dave DDRepairs](Stack-5-261)
-  - [FE6 #285 Hoobank](Stack-6-285)
-  - [FE7 #273 Vue test](Stack-7-273) 25.0312
-  - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
-  - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
--->
 
-
-<!-- 
-  - 4.1 [Websites](Website-deployments)
-    - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
-  - 4.2 [API docs](API-doc-deployments) 25.0312
-  - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
-     - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
-
--->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -638,3 +556,81 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 <!--  
   - [**Sandbox concepts**](Sandbox-concepts)
 - [**Sandbox concepts**](4.0-AI-concepts) -->
+
+
+<!-- 
+- [Concepts](Concepts_25.06) 
+  - [Sys diagrams](Sys-diagrams)
+-->
+<!--   
+  - [Deployments](Deployments-overview) (25.0324)
+
+- [AI drones](AI-drones) - [Deployments](Deployments) (old page)     - [AI concepts demo](AI-concepts-demo) 25.0312   - [Sandbox as a tutorial series](Sandbox-as-a-tutorial-series) **[API (REST/GQL) deployments](API-deployments)**
+**[MERN stacks (REST/GQL APIs)](API-deployments)**
+**[AI stacks (AI APIs)](AI-API-deployments-v2) 25.0414**
+  - [AI stack FE/BE compatibility](AI-stack-FE-BE-compatibility) 25.0416
+
+ -->
+
+<!--
+
+
+  - 2 [LLMs, UIs](2-AI-stack--LLMs-UIs)  
+    - A1-1 [LLMs build](A1‐1-LLMs-build)
+    - A1-1b wrap the token generator
+    - A1-1nv LOCAL MODEL 
+    - A1-1c UI (to model local or remote)
+    - A1-2 [LLM fork/train/fine-tune](A1‐2-LLMs-train-fine‐tune) 
+    - A1-6 [Model deploy](A1‐6-Model-deploy)
+  - 3 [Agents, debug](3-Agents-debug) 
+    - A1-3 [Agent local](A1‐3-Agent-local)
+    - A1-3b Model API debug 
+    - A1-5 [Agent deploy](A1‐5-Agent-deploy)
+  - 4 [Tools, RAG, MCP, A2A](4-Tools-RAG-MCP-A2A) 
+    - A1-4 [Tools local](A1‐4-Tools-local)
+    - A1-4b RAG
+    - A1-7 [MCP (protocol)](A1‐7-MCP-protocol)
+    - A1-8 [A2A (protocol)](A1‐8-A2A-protocol)
+- A1b [AI stack deployments](A1b-AI-stack-deployments) (5xx)
+- A2 [AI stack docs](A2-AI-stack-docs) (7xx) (TODO)
+
+
+
+
+
+
+
+
+old 
+- A1-3 [PRIVATE AI stack deploys](Local-deployments) 
+- A1-4 [PUBLIC AI stack deploys](A1-AI-stack-deployments)
+
+
+  - SECURITY??
+  - [LLMs (concepts)](LLM-concepts) 
+  - [Agents](A0.2-Agents) 
+  - [Agent-LLM connect](A0.2b-Agent-LLM-connection) 
+  - [UI (Gradio, Streamlit)](A0.1-UI)
+  - [Agent addons (RAG, MCP, etc)](A0.2c-Agent-addons) 
+-->
+<!--
+  - **[S1 #290 Express/Vite](Stack-1-290)**
+  - **[S2 #262 GraphQL Trav](Stack-2-262)**
+  - [S3 #290b Devtamin CRUD](Stack-3-290b)
+  - [S4 #267 TW Dave Rocketman](Stack-4-267)
+  - [S5 #261 Dave DDRepairs](Stack-5-261)
+  - [FE6 #285 Hoobank](Stack-6-285)
+  - [FE7 #273 Vue test](Stack-7-273) 25.0312
+  - [FE8 #266_react_TRAV](Stack-8-266) 25.0315
+  - Other ([Active](Active-deployments), [Todo](TODO-deployments), [Deleted](Deleted-deployments))
+-->
+
+
+<!-- 
+  - 4.1 [Websites](Website-deployments)
+    - **4.1.1 [GPT Website Builder](GPT-Website-Builder) 25.0321**
+  - 4.2 [API docs](API-doc-deployments) 25.0312
+  - 4.3 [AI docs: REASON-GEN](AI-docs-reasoning-generate)
+     - [#327 OpenAI Ebbelaar](327-OpenAI-Responses) 25.0318
+
+-->
