@@ -12,7 +12,7 @@ Content of this wiki section:
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Hackathons) (ChatGPT "sprints"). GPT sprints (see [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example) are when I use only GPT (Copilot) for testing out various AI stack configurations (that I later explore in more details in the next section "4 DEEP DIVE").
 - 4 [DEEP DIVE](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). Exploring in more detail the topics introduced in 1-3.
 - 5 [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) LLM docs. Traditional "brick and mortar" docs (mostly website based).
-- 6 [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Scraped-docs) LLM docs. Document content created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). 
+- 6 [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) LLM docs. Document content created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). 
 
 
 <br/> 
