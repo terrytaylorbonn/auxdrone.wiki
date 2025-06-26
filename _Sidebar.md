@@ -28,10 +28,6 @@
 - 4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) 
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) (1-model,2-runtime,3-frontend) (4c)
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) (4a)
-    - 4.1 [HF](HF-LLM-course)
-    - 4.2 [PydanticAI](A1d-2-PydanticAI)
-    - 4.3 [OpenAI](A1d-3-OpenAI-API)
-    - 4.4 [Mistral (?)](A1d-4-Mistral-API)
   - 4.3 [Agents](LLM-stacks-%5C-4.3-Agents-(deep-dive)) (4b)
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x)
   - 4.5 [External data input](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (4y)
@@ -45,6 +41,14 @@
 - D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
 - D2 [Stack docs](Main-doc-deployments)
 
+<!-- 
+
+    - 4.2.1 [HF](HF-LLM-course)
+    - 4.2.2 [PydanticAI](A1d-2-PydanticAI)
+    - 4.2.3 [OpenAI](A1d-3-OpenAI-API)
+    - 4.2.4 [Mistral (?)](A1d-4-Mistral-API)
+
+-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
