@@ -34,7 +34,7 @@
     - 4.4 [Mistral (?)](A1d-4-Mistral-API)
   - 4.3 [Agents](LLM-stacks-%5C-4.3-Agents-(deep-dive)) (4b)
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x)
-  - 4.5 [External data input](4b3-External-data-input) (4y)
+  - 4.5 [External data input](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (4y)
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) (4z) 
 - 5 [Published docs](LLM-stacks-%5C-5-Published-docs) (web-based)
 - 6 [Scraped docs](LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
