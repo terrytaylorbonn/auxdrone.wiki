@@ -8,10 +8,10 @@
 
 ![image](https://github.com/user-attachments/assets/e2bd1c29-4244-4a32-bc5f-239fbfa40738)
 
-## 5. [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (traditional brick and mortar) LLM docs
+## 5. [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (traditional brick and mortar) LLM docs
 
 
-## 6. [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/Build-for-agents) AI-based LLM docs
+## 6. [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) AI-based LLM docs
 
 
 
