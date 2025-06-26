@@ -1,14 +1,14 @@
 25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-### THIS SECTION IS A WIP (work in progress)
 
 <br/>
 
 This section discusses the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily GPT/Copilot. 
 
 The following wiki pages list the details of test hackathons for
-- 3.1 [LLM stack types](https://github.com/terrytaylorbonn/auxdrone/wiki/Hackathons-for-LLM-stack-types)
-- 3.2 [Application types](https://github.com/terrytaylorbonn/auxdrone/wiki/10-most-common-model-types)
+- 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases)
+- 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
+- 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.2-Hackathons-for-applications)
 
 <br/>
 
