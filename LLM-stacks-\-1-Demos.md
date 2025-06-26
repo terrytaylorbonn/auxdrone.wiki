@@ -1,4 +1,4 @@
-25.0625 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -7,10 +7,10 @@ For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com
 <br/>
 
 Demos classified roughly into 4 groupings:
-- 1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.1-Full-demos)
-- 2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.2-LLMs,-UIs)
-- 3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.3-Agents)
-- 4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A)
+- 1.1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.1-Full-demos)
+- 1.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.2-LLMs,-UIs)
+- 1.3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.3-Agents)
+- 1.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A)
 
 These groupings are not so important, dont have to be exact. The real goal is to use these as the basis for **A1b Deployments** based on these demos.
 
