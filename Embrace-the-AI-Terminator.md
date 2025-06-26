@@ -1,8 +1,8 @@
-25.0603 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
-I have fully embraced the AI "Terminator" (in reality just a digital librarian). Not to drive my car, but to
+I have fully embraced the AI "Terminator" (in reality just a digital librarian) to
 - search for info and
 - as my programming copilot
 
