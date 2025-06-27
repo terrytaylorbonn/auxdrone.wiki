@@ -14,28 +14,25 @@ This page explains why.
 
 <br/>
 
-I enjoyed my first job out of college writing assembly level programs for Intel embedded. But when the time came to move to higher level languages, I never enjoyed it. With these new languages I was dependent on low-quality documentation to figure out crytic error messages. Programming became the bastion of those who enjoyed hunting for the magical command that would fix some crypic error (like some Indiana Jones movie where he's flipping through a book looking for a magic phrase).
+I enjoyed my first job out of college writing assembly level programs for Intel embedded. But when the time came to move to higher level languages, I struggled. With these new languages I was dependent on low-quality documentation to figure out crytic error messages. Programming became the bastion of those who enjoyed hunting for the magical command that would fix some crypic error (like some Indiana Jones movie where he's flipping through a book looking for a magic phrase).
 
 ![image](https://github.com/user-attachments/assets/46a2b7f9-7c4e-416b-812e-030c4fce81d7)
 
-It was an advantage if you loved such movies and games like Dungeons and Dragons, because you also inevitably loved the new computing paradigm, searching through miserable documentation for hours or days to find the magic answer that would fix some cryptic error, bringing the fire-breathing dragon that was your computer program to life, impressing all your friends.
+It was an advantage if you loved such movies and games like Dungeons and Dragons, because you also inevitably loved the new computing paradigm, searching through documentation for hours or days to find the magic answer that would fix some cryptic error, bringing the fire-breathing dragon that was your computer program to life.
 
 <br/>
-
 
 -----------------
 
 <br/>
 
-Those days are now over. When I run into some cryptic error, I am no longer the slave, but the master. I have AI assistants/copilots that 
-- answer my specific questions (rather than me having to decipher ancient texts that only give vague hints as to what I need to do) and
-- never get tired, are always alert and ready to help.
+Those days are now over. When I now run into some cryptic error, I am no longer the slave, but the master. I have AI assistants/copilots that 
+- answer my specific questions and
+- never get tired (always alert and ready to help).
 
 Kind of like the scene from "Terminator 2: Judgment Day", where Sarah Connor reflects on the Terminator's role as a father figure to her son. That was a strange scene, comparing a robot to a father figure, but its a perfect analogy for the kind of roles future AI assistants will fill. 
 
-
 ![image](https://github.com/user-attachments/assets/dcc381c6-1d47-4523-82c8-b51520dff384)
-
 
 ![image](https://github.com/user-attachments/assets/64664c2d-7d78-4fd4-b964-f66f39d9d258)
 
