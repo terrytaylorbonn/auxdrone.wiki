@@ -2,7 +2,7 @@
 
 <br/>
 
-For details see: [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+For details see: [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br/>
 
