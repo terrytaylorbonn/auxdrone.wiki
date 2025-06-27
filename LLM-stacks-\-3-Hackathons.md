@@ -14,7 +14,7 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 
 1. Goals
 1. Workflow diagram
-1. Wild goose chases
+1. Avoiding AI wild goose chases
 1. Converting the docx lab notes into user docs
 
 <br/>
@@ -33,7 +33,7 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 <br/>
  
-### 3 Wild goose chases 
+### 3 Avoiding AI wild goose chases 
 
 If AI tools were truly intelligent, they would verify what they are telling you beforehand. But AI tools are totally incapable of doing this. For an example of typical GPT wild gooses chases, see [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
