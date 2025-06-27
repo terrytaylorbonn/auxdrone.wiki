@@ -6,11 +6,12 @@ The following wiki pages list the details of test hackathons for
 - 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
 - 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.2-Hackathons-for-applications)
 
-The rest of this wiki page describes the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
 
 <br/>
 
-## TOC
+## Concepts 
+The rest of this wiki page describes the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
+
 1. Goals
 1. Workflow diagram
 1. Wild goose chases
