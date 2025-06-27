@@ -15,7 +15,6 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 
 ## TOC
 1. Goals
-1. Avoiding wild goose chases
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
@@ -28,21 +27,18 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 - 0 to HERO demos, from scratch, using primarily GPT/Copilot
 - Explore tagent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
 
-<br/>
+
+
+<!--
+
 
 ## 2 Avoiding wild goose chases
 
-GPT is great, no doubt, in 
-- helping to [formulate and reach goals](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4). 
-
-But it's sometimes not that simple. The substack article will explain.
+GPT is great, no doubt, in helping to [formulate and reach goals](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4). But it's sometimes not that simple. The substack article will explain.
 
 Working draft of substack article ... see [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) first chapter.
 
 
-
-
-<!--
 ## 2 Temporary focus for summer 2025
 
 The current focus is on creating local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). I need AI stacks that do not require an internet connection.
@@ -50,7 +46,7 @@ The current focus is on creating local models that I can use in late summer whil
 <br/> 
 -->
 
-## 3 Diagram of general workflow
+## 2 Diagram of general workflow
 
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
@@ -58,7 +54,7 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 <br/>
  
-## 4 Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+## 3 Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 ![image](https://github.com/user-attachments/assets/3dd8542f-b2d4-439c-bbbd-77c67b8b60e3)
 
@@ -76,7 +72,7 @@ This is not a criticism of GPT functionality. Its an awesome tool. Just be aware
 
 <br/>
 
-## 5 If AI tools were intelligent, they would verify what they are telling you beforehand
+## 4 If AI tools were intelligent, they would verify what they are telling you beforehand
 
 See 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/Avoiding-GPT-wild-goose-chases) for more details.
 
@@ -86,7 +82,7 @@ The intelligent AI machine would (at computer speed) verify instructions themsel
 
 <br/>
 
-## 6 Converting the docx lab notes into user docs
+## 5 Converting the docx lab notes into user docs
 
 At some point you'd probably want to create user docs from the lab notes (created in step 5 in the flowchart above) for
 - Publishing to a website (see 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (web-based))
