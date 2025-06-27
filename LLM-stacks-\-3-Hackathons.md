@@ -9,7 +9,7 @@ The following wiki pages list the details of test hackathons for
 
 <br/>
 
-# Concepts 
+## Concepts 
 The rest of this wiki page describes the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
 
 1. Goals
@@ -19,13 +19,13 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 
 <br/>
 
-## 1 Goals
+### 1 Goals
 - 0 to HERO demos, from scratch, using primarily GPT/Copilot
 - Explore tagent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
 
 <br/> 
 
-## 2 Diagram of general workflow
+### 2 Diagram of general workflow
 
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
 
@@ -33,7 +33,7 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 <br/>
  
-## 3 Wild goose chases 
+### 3 Wild goose chases 
 
 If AI tools were truly intelligent, they would verify what they are telling you beforehand. But AI tools are totally incapable of doing this. For an example of typical GPT wild gooses chases, see [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
@@ -52,7 +52,7 @@ I say "cleverly" above because takes a while to get an feeling of how the binary
 <br/>
 
 
-## 4 Converting the docx lab notes into user docs
+### 4 Converting the docx lab notes into user docs
 
 At some point you'd probably want to create user docs from the lab notes (created in step 5 in the flowchart above) for
 - Publishing to a website (see 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (web-based))
