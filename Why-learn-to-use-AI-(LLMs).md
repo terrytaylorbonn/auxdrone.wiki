@@ -23,7 +23,7 @@ Contents of this page
 
 ## 1 Future jobs will require "going wider" (as always)
 
-In the 1960s NASA engineers used slide rules. Then in the 1970s small calculators (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50) appeared, and my classmates and I in middle school were amazed that we could make calculations with such speed that engineers could only dream of just a few years earlier.
+In the 1960s NASA engineers used slide rules. Then in the 1970s small calculators (like the [TI SR50](https://en.wikipedia.org/wiki/TI_SR-50)) appeared, and my classmates and I in middle school were amazed that we could make calculations with such speed that engineers could only dream of just a few years earlier.
 
 AI continues the tradition of new generaations of binary machines doing incredible things, freeing real (human) intelligence to do far more interesting and important things. That means more jobs, not less. [Strategies to Thrive as AIs get Better - Especially for programmers / Option 4](https://youtu.be/A_fOHpBqj50?t=658). @13:00 "I've talked on this channel a lot about how I don't think that AI  can replace programmers....  I think that in the long term we're going to end up with more software jobs, not less...". @15:55 he talks about "[going wide](https://youtu.be/A_fOHpBqj50?t=955)" ... thats what this AI sandbox site is about.
 
