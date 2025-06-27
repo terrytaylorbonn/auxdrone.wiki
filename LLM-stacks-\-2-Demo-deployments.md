@@ -2,19 +2,6 @@
 
 <br/>
 
-The big goal is to take the demos and turn them into real deployments. And improve/embelish these deployments. Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
-
-*Diagram of a deployment (of the agent to Render)*
-
-![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
-
-
-<br/>
-
-Deployment list notes:
-- Best examples: 8 and 5 
-- These are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these)
-- If not "(ON)", then turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
 
 Deployment list TOC:
 - **8 #392_(BINGO)_ai_agent_ecommerce_NNINE** (25.0529)
@@ -25,6 +12,22 @@ Deployment list TOC:
 - 3 #385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
 - 2 #382 pydantic
 - 1 #379 mcp 
+
+Deployment list notes:
+- Best examples: 8 and 5 
+- These are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these)
+- If not "(ON)", then turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
+
+
+<br/>
+
+The big goal is to take the demos and turn them into real deployments. And improve/embelish these deployments. Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
+
+*Diagram of a deployment (of the agent to Render)*
+
+![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
+
+
 
 <br/>
 
