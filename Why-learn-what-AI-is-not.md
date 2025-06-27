@@ -35,23 +35,16 @@ To summarize:
 - Its not fully understood how AI works.
 
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
-
  
 ![image](https://github.com/user-attachments/assets/d169ba25-ccce-4906-b20b-7b9b41ec63ac)
 
-
 <br/>
-
 
 ## 3 The marketing hype
 
-
-Convincing people that they need the tech you create (and that they understand nothing about) is what any reasonable tech businessman would do.
-
-
+Convincing people that they need the tech you create (and that they understand nothing about) is what any good tech businessman does.
 
 Jensen Huang (Nvidia founder) recently [said](https://www.youtube.com/shorts/YNhOziymVFY) that kids shouldn't be learning to program. Having used Nvidia products (Jetson mini-PCs and laptop GPUs) and experienced the challenge of managing/installing Nvidia drivers), I consider good programming skills essential for using such AI tools. 
-
 
 ![image](https://github.com/user-attachments/assets/c18f66f2-2e2d-4c5f-aad8-8875dc298e79)
 
