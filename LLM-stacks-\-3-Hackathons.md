@@ -1,25 +1,21 @@
 25.0627 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-
 <br/>
 
 The following wiki pages list the details of test hackathons for
 - 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
 - 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.2-Hackathons-for-applications)
 
-
 The rest of this wiki page describes the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
-
 
 <br/>
 
 ## TOC
 1. Goals
 1. Diagram of general workflow.
-1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+1. Wild goose chases
 1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
-
 
 <br/>
 
@@ -30,23 +26,7 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 
 
 
-<!--
 
-1. **The AI doc paradigm will create many jobs for creators of useful tech content**
-
-## 2 Avoiding wild goose chases
-
-GPT is great, no doubt, in helping to [formulate and reach goals](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4). But it's sometimes not that simple. The substack article will explain.
-
-Working draft of substack article ... see [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) first chapter.
-
-
-## 2 Temporary focus for summer 2025
-
-The current focus is on creating local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). I need AI stacks that do not require an internet connection.
-
-<br/> 
--->
 
 <br/> 
 
@@ -58,7 +38,9 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
 
 <br/>
  
-## 3 Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+## 3 Wild goose chases 
+
+For an example of typical GPT wild gooses chases, see [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ![image](https://github.com/user-attachments/assets/3dd8542f-b2d4-439c-bbbd-77c67b8b60e3)
 
@@ -124,4 +106,20 @@ This will be a huge leap forward for making products easier to use and create a 
 - #394_A1c_GPT_HACKS_1_reasoning_(docker)_v02_25.0602.docx
 - (JUNK) #494_HACKS_v01_25.0409 
 -->
+<!--
 
+1. **The AI doc paradigm will create many jobs for creators of useful tech content**
+
+## 2 Avoiding wild goose chases
+
+GPT is great, no doubt, in helping to [formulate and reach goals](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4). But it's sometimes not that simple. The substack article will explain.
+
+Working draft of substack article ... see [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) first chapter.
+
+
+## 2 Temporary focus for summer 2025
+
+The current focus is on creating local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). I need AI stacks that do not require an internet connection.
+
+<br/> 
+-->
