@@ -6,7 +6,6 @@
 This section discusses the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
 
 The following wiki pages list the details of test hackathons for
-- 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases)
 - 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
 - 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.2-Hackathons-for-applications)
 
@@ -14,7 +13,7 @@ The following wiki pages list the details of test hackathons for
 
 ## TOC
 1. Goals
-1. Diagram of general workflow
+1. Avoiding wild goose chases
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
@@ -110,6 +109,8 @@ This will be a huge leap forward for making products easier to use and create a 
 
 
 <!--
+
+- 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases)
 - #410_(BINGO)_mistral7b_lmstudio(ollamaFAIL)_pydanticAI_GPT_v02_25.0613.docx
 - #406_(BINGO)\_llama-cpp-python_GPT_
 - #405_(BINGO)_openwebui_llama.cpp_mistral-7b-local_GPT_v04_25.0612 (1)
