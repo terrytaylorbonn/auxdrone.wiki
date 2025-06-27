@@ -12,21 +12,15 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 
 ## TOC
 1. Goals
-1. Diagram of general workflow.
+1. Workflow diagram
 1. Wild goose chases
-1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
 
 <br/>
 
-
 ## 1 Goals
 - 0 to HERO demos, from scratch, using primarily GPT/Copilot
 - Explore tagent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
-
-
-
-
 
 <br/> 
 
@@ -40,11 +34,11 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
  
 ## 3 Wild goose chases 
 
-For an example of typical GPT wild gooses chases, see [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+If AI tools were truly intelligent, they would verify what they are telling you beforehand. But AI tools are totally incapable of doing this. For an example of typical GPT wild gooses chases, see [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ![image](https://github.com/user-attachments/assets/3dd8542f-b2d4-439c-bbbd-77c67b8b60e3)
 
-(I will write more detailed description later) If you look through the section shown above, you will notice a pattern (will explain in more detail later). 
+If you look through the section shown above, you will notice a pattern. 
 - GPT give specific directions
 - Errors occur
 - You tell GPT
