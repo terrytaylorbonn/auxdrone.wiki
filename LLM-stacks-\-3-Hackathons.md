@@ -28,6 +28,19 @@ The following wiki pages list the details of test hackathons for
 - Explore tagent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
 
 <br/>
+
+## 2 Avoiding wild goose chases
+
+GPT is great, no doubt, in 
+- helping to [formulate and reach goals](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4). 
+
+But it's sometimes not that simple. The substack article will explain.
+
+Working draft of substack article ... see [#411](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) first chapter.
+
+
+
+
 <!--
 ## 2 Temporary focus for summer 2025
 
