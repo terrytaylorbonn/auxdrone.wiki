@@ -54,8 +54,8 @@ I say "cleverly" above because takes a while to get an feeling of how the binary
 
 ### 4 Whats next? (deep dive / converting the docx lab notes into user docs)
 
-- After a hackathon, you might want to ["deep dive"](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) into a certain topic. 
-- At some point you'd probably want to create user docs from the lab notes (created in step 5 in the flowchart above) for
+- After a hackathon, ["deep dive"](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) into certain topics. 
+- Create user docs from the lab notes (created in step 5 in the flowchart above or in a deep dive) for
   - Publishing to a website (see 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (web-based))
   - AI LLMs to scrape (see 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based))
 
