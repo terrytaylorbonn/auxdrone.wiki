@@ -9,7 +9,7 @@ The following wiki pages list the details of test hackathons for
 
 <br/>
 
-## Concepts 
+# Concepts 
 The rest of this wiki page describes the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
 
 1. Goals
