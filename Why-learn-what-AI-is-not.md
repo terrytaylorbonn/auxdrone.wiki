@@ -1,17 +1,11 @@
-25.0625 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0627 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
-<!--
-With AI I always want to be in control. On the previous page I referred to AI as an "assistant" because 
-  - AI has no intelligence (it's just binary algorithms running on binary hardware, same as 50 years ago). 
-  - The hype is designed to convince you to accept vendor lockin.
--->
-
 Contents of this page
-- 1 AI tools (LLMs) simulate intelligence
-- 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
-- 3 The marketing hype
+1. AI tools (LLMs) simulate intelligence
+1. How AI "memorizes" (encodes) and computes probabilistic answers to your questions
+1. The marketing hype
 
 
 
@@ -112,6 +106,12 @@ https://www.youtube.com/watch?v=0YZvqWqRvUw
 https://www.youtube.com/watch?v=zf5mJgDwLkM
 
 -->
+<!--
+With AI I always want to be in control. On the previous page I referred to AI as an "assistant" because 
+  - AI has no intelligence (it's just binary algorithms running on binary hardware, same as 50 years ago). 
+  - The hype is designed to convince you to accept vendor lockin.
+-->
+
 
 <br>
 
