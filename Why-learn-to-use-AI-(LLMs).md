@@ -34,8 +34,8 @@ AI continues the tradition of new generations of binary machines doing incredibl
 ## 2 The productivity bar has been raised... and many experts themselves dont realize it
 
 AI excels at tasks that humans don't, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. A dev team I was working with a few years ago had a meeting where they discussed the new Git Copilot AI tool. They noted 2 main things
-- Copilot made programming much quicker and easier. This was the future.
-- Copilot might mean the end of THEIR future. All that low-level tech expertise that took them years to acquire was now available to anyone. The meeting focused on this point.
+1. Copilot made programming much quicker and easier. This was the future.
+1. Copilot might mean the end of THEIR future. All that low-level tech expertise that took them years to acquire was now available to anyone. The meeting focused on this point.
 
 Another example of this is a recent expert blog "How I'd study AI". The author Tim churns out videos at a pretty high rate (he obviously has a team supporting him). I like his channel because he focuses on the big picture (unfortunately he often does not pay attention to getting the details all correct). He focuses on output. 
 
@@ -59,12 +59,12 @@ But in this video ["How I'd Learn ML/AI FAST If I Had to Start Over"](https://ww
 I recently took a community college class in SW dev. The course was focusing on a lot of lower level tasks. I was able to use AI (Copilot) to speed up those tasks so that I could avoid spending (a lot of) time debugging and more time focusing on the big picture (deployments). Gradually AI (LLMs) became my primary focus.
 
 
-It was also during the college course (Fall 24) that I was working on the [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) section of the sandbox. I started to doubt the value of spending time to learn all the details of the various tech stacks (or even one of them), and instead thought maybe I should be focusing more on the AI assistants (ChatGPT/Copilot). 
+It was also during the college course (Fall 24) that I was working on the [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) section of the sandbox. I started to doubt the value of spending a lot of time to refresh/expand my knowledge of all the details of the various tech stacks, and instead thought maybe I should be focusing more on the AI assistants (ChatGPT/Copilot). 
 
 
 I was amazed at how useful and empowering these AI tools were. In particular they could
-- 1 Answer my questions (rather than me rummaging through beautifully worded and formatted crap product documentation)
-- 2 Find answers to technical errors and bugs (rather than having to search through StackOverflow etc)
+1. Answer my questions (rather than me rummaging through beautifully worded and formatted text)
+1. Find answers to technical errors and bugs (rather than having to search through StackOverflow)
 
 
 <br>
