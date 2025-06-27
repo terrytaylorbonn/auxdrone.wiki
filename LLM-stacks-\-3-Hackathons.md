@@ -35,19 +35,19 @@ The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to
  
 ### 3 Avoiding AI wild goose chases 
 
-If AI tools were truly intelligent, they would verify what they are telling you beforehand. But AI tools are totally incapable of doing this. For an example of typical GPT wild gooses chases, see [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+If AI tools were truly intelligent, they would verify what they are telling you beforehand. But they don't (at least not always). For an example of typical GPT wild gooses chases, see [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ![image](https://github.com/user-attachments/assets/3dd8542f-b2d4-439c-bbbd-77c67b8b60e3)
 
 If you look through the section shown above, you will notice a pattern. 
-- GPT give specific directions
+- GPT gives specific directions
 - Errors occur
-- You tell GPT
+- You tell GPT about the errors
 - GPT searches for answers to the errors
 - GPT cleverly packages the response in the style "yes, of course, thats right, you need to do this..."
 - And the cycle repeats.
 
-I say "cleverly" above because takes a while to get an feeling of how the binary machine (GPT) is programmed to take advantage of normal human interaction habits. Rather than saying "My sources of info were incomplete, and I did not verify that they are correct; thank you for testing this out, and here is my best guess for what to do next based on what info I could scrape human writers in the internet", GPT will reply "Yes, of course, you are right...". In the example from #410, it turns out that the configuration I wanted to create is not possible. It took all of those iterations for GPT to inform me of that conclusion.
+I say "cleverly" above because takes a while to get an feeling of how the binary machine (GPT) is programmed to take advantage of normal human interaction habits. Rather than saying "My sources of info were incomplete, and I did not verify that they are correct; thank you for testing this out, and here is my best guess for what to do next based on what info I could scrape human writers in the internet", GPT will reply "Yes, of course, you are right...". In the example from #410, it turns out that the configuration I wanted to create is not possible. GPT informed me of this conclusions only after half a day spent in a rabbit hole.
 
 <br/>
 
