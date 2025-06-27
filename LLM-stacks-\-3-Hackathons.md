@@ -15,7 +15,7 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 1. Goals
 1. Workflow diagram
 1. Avoiding AI wild goose chases
-1. Whats next? (deep dive / converting the docx lab notes into user docs)
+1. Whats next (deep dive / converting the docx lab notes into user docs)?
 
 <br/>
 
@@ -52,7 +52,7 @@ I say "cleverly" above because takes a while to get an feeling of how the binary
 <br/>
 
 
-### 4 Whats next? (deep dive / converting the docx lab notes into user docs)
+### 4 Whats next (deep dive / converting the docx lab notes into user docs)?
 
 - After a hackathon, ["deep dive"](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) into certain topics. 
 - Create user docs from the lab notes (created in step 5 in the flowchart above or in a deep dive) for
