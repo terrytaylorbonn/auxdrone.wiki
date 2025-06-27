@@ -12,9 +12,9 @@ This [video](https://youtu.be/aTXdXIEFx6c?t=506) sums up the future of software 
 
 
 Contents of this page
-- 1 Future jobs will require "going wider" (as always)
-- 2 The productivity bar has been raised... and many experts themselves dont realize it
-- 3 Why I switched my focus to LLMs (2025 Jan)
+1. Future jobs will require "going wider" (as always)
+1. The productivity bar has been raised... and many experts themselves dont realize it
+1. Why I switched my focus to LLMs (2025 Jan)
 
 
 
