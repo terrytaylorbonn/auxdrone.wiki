@@ -52,17 +52,8 @@ This is not a criticism of GPT functionality. Its an awesome tool. Just be aware
 
 <br/>
 
-## 4 If AI tools were intelligent, they would verify what they are telling you beforehand
 
-See 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/Avoiding-GPT-wild-goose-chases) for more details.
-
-The intelligent AI machine would (at computer speed) verify instructions themselves. But AI tools are totally incapable of doing this (and AI gurus like Sam Altman are well aware of this). So you must learn techniques to extract the maximum usefulness from these (dumb, binary) machines. 
-
-
-
-<br/>
-
-## 5 Converting the docx lab notes into user docs
+## 4 Converting the docx lab notes into user docs
 
 At some point you'd probably want to create user docs from the lab notes (created in step 5 in the flowchart above) for
 - Publishing to a website (see 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (web-based))
@@ -116,4 +107,16 @@ Working draft of substack article ... see [#411](https://drive.google.com/drive/
 The current focus is on creating local models that I can use in late summer while I am in mainland China (internet access to required tools may not work). I need AI stacks that do not require an internet connection.
 
 <br/> 
+
+
+## 4 If AI tools were intelligent, they would verify what they are telling you beforehand
+
+See 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/Avoiding-GPT-wild-goose-chases) for more details.
+
+The intelligent AI machine would (at computer speed) verify instructions themselves. But AI tools are totally incapable of doing this (and AI gurus like Sam Altman are well aware of this). So you must learn techniques to extract the maximum usefulness from these (dumb, binary) machines. 
+
+
+
+<br/>
+
 -->
