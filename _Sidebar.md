@@ -12,8 +12,6 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)**
 
 **[AI LLM stacks](AI-stacks) CURRENT FOCUS**
-- [Goals](LLM-stacks-%5C-Goals) 
-  - [GPT feedback](GPT-feedback-sections-3-and-4) 
 - [Websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 1 [Demos](LLM-stacks-%5C-1-Demos) (Youtube) 
   - 1.1 [Full demos](LLM-stacks-%5C-1.1-Full-demos)
@@ -42,6 +40,9 @@
 - D2 [Stack docs](Main-doc-deployments)
 
 <!-- 
+
+- [Goals](LLM-stacks-%5C-Goals) 
+  - [GPT feedback](GPT-feedback-sections-3-and-4) 
 
     - 4.2.1 [HF](HF-LLM-course)
     - 4.2.2 [PydanticAI](A1d-2-PydanticAI)
