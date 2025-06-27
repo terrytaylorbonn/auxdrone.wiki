@@ -46,6 +46,8 @@ The current focus is on creating local models that I can use in late summer whil
 <br/> 
 -->
 
+<br/> 
+
 ## 2 Diagram of general workflow
 
 The diagram below summarizes the workflows when you use ChatGPT, Copilot, etc to create an examples of an AI stack type. An example of each step follows the diagram.
