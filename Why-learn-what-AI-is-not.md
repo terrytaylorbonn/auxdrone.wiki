@@ -4,7 +4,7 @@
 
 Contents of this page
 1. AI tools (LLMs) simulate intelligence
-1. How AI "memorizes" (encodes) and computes probabilistic answers to your questions
+1. AI "memorizes" (encodes) and computes probabilistic answers to your questions
 1. The marketing hype
 
 <br/>
@@ -20,10 +20,10 @@ AI tools provide **simulated intelligence** that is incredibly valuable because 
 
 <br/>
 
-## 2 How AI "memorizes" (encodes) and computes probabilistic answers to your questions
+## 2 AI "memorizes" (encodes) and computes probabilistic answers to your questions
 
 
-The diagram below shows the heart of AI, the model. Note the following:
+The diagram below shows the model (the heart of AI). Note the following:
 - P1: The base model is a binary token generator. It takes input and computes the most probable required output token (word). It then adds this word to the previous input, and this becomes the next input to generate the next token. This process is repeated until P2 stops it. 
 - P2: The base model "wrapper" (what I sometimes call the "nanny") is a bunch of glue logic that makes it easier to interact with the base model.
 
@@ -31,7 +31,7 @@ The diagram below shows the heart of AI, the model. Note the following:
 
 To summarize:
 - AI LLM models do basically what I did to pass my Chinese drivers license test: "Memorize" the answers. The model is “trained” (weights are computed) on the answers, and can then answer the questions. That’s the core of an LLM.
-- The LLM simply selects the most probable answer. Even if its garbage. There's a marketing term for this: "Hallucinations".
+- The LLM simply selects the most probable answer. Even if its garbage (the marketing term for a garbage answer is "hallucinations").
 - Its not fully understood how AI works.
 
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits 
