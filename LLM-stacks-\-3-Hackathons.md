@@ -3,7 +3,7 @@
 
 <br/>
 
-This section discusses the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily GPT/Copilot. 
+This section discusses the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
 
 The following wiki pages list the details of test hackathons for
 - 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases)
