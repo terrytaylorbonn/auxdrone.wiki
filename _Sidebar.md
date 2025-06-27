@@ -20,7 +20,6 @@
   - 1.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
 - 2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) (Youtube) 
 - 3 [Hackathons](LLM-stacks-%5C-3-Hackathons) (GPT/CPLT) 
-  - 3.0 [Avoiding wild goose chases](LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases) 
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
 - 4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) 
@@ -40,6 +39,7 @@
 - D2 [Stack docs](Main-doc-deployments)
 
 <!-- 
+  - 3.0 [Avoiding wild goose chases](LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases) 
 
 - [Goals](LLM-stacks-%5C-Goals) 
   - [GPT feedback](GPT-feedback-sections-3-and-4) 
