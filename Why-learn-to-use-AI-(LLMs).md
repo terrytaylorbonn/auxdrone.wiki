@@ -34,8 +34,8 @@ AI continues the tradition of new generations of binary machines doing incredibl
 ## 2 The productivity bar has been raised... and many experts themselves dont realize it
 
 AI excels at tasks that humans don't, and will enable humans (unburdened by cumbersome details) to focus on a much broader range of SW dev. A dev team I was working with a few years ago had a meeting where they discussed the new Git Copilot AI tool. They noted 2 main things
-- 1 Copilot made programming much quicker and easier. This was the future.
-- 2 Copilot might mean the end of THEIR future. All that low-level tech expertise that took them years to acquire was now available to anyone. The meeting focused on this point.
+- Copilot made programming much quicker and easier. This was the future.
+- Copilot might mean the end of THEIR future. All that low-level tech expertise that took them years to acquire was now available to anyone. The meeting focused on this point.
 
 Another example of this is a recent expert blog "How I'd study AI". The author Tim churns out videos at a pretty high rate (he obviously has a team supporting him). I like his channel because he focuses on the big picture (unfortunately he often does not pay attention to getting the details all correct). He focuses on output. 
 
