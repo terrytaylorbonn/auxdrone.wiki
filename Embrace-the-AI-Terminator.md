@@ -32,6 +32,8 @@ Those days are now over. When I now run into some cryptic error, I am no longer 
 
 Kind of like the scene from "Terminator 2: Judgment Day", where Sarah Connor reflects on the Terminator's role as a father figure to her son. That was a strange scene, comparing a robot to a father figure, but its a perfect analogy for the kind of roles future AI assistants will fill. 
 
+My prompt to ChatGPT and the answer:
+
 ![image](https://github.com/user-attachments/assets/dcc381c6-1d47-4523-82c8-b51520dff384)
 
 ![image](https://github.com/user-attachments/assets/64664c2d-7d78-4fd4-b964-f66f39d9d258)
