@@ -15,6 +15,7 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 
 ## TOC
 1. Goals
+1. Diagram of general workflow.
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
