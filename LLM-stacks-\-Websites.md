@@ -1,17 +1,13 @@
-25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0627 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/>
 
-Current best site:
-- [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). Docusaurus site.
-
-Site that will probably become docs.ziptie.ai site:
-- [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). Mkdocs site. Full featured, content has not been updated with ZiptieAI content yet.
-
-Other
+Current sites:
+- [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). Docusaurus site. Pages of info are copied directly from this wiki to Docusaurus (works quite well).
+- [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). Mkdocs site. Full featured website. The problem with Mkdocs is that copied content from this wiki requires a lot of rework, so (for now) I am sticking with Docusaurus.
+- [docs.ziptieai.com](https://docs.ziptieai.com). Old RTD deploy. Content is for drones (outdated). 
 - [docs2.ziptieai.com](https://docs2.ziptieai.com) (redirect). Basic Docusaurus skeleton site.
-- [docs.ziptieai.com](https://docs.ziptieai.com). Old RTD deploy. Content is for drones (outdated). Need to replace this (probably with docs4.ziptieai.com Mkdocs version).
 
 <br/>
 
