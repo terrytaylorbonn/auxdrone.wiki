@@ -19,10 +19,10 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 1. Example docx [#410](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 1. If AI tools were intelligent, they would verify what they are telling you beforehand
 1. Converting the docx lab notes into user docs
-1. **The AI doc paradigm will create many jobs for creators of useful tech content**
 
 
 <br/>
+
 
 ## 1 Goals
 - 0 to HERO demos, from scratch, using primarily GPT/Copilot
@@ -32,6 +32,7 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 
 <!--
 
+1. **The AI doc paradigm will create many jobs for creators of useful tech content**
 
 ## 2 Avoiding wild goose chases
 
@@ -99,6 +100,8 @@ Section 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI
 
 <br/>
 
+<!--
+
 ## 7 The AI doc paradigm will create many jobs for creators of useful tech content
 
 This will be a huge leap forward for making products easier to use and create a lot of job opportunities for tech writers who focus on creating useful tech instructions (what AI can not do itself). AI will take care of 
@@ -109,7 +112,7 @@ This will be a huge leap forward for making products easier to use and create a 
 <br/>
 
 
-<!--
+
 
 - 3.0 [Avoiding wild goose chases](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases)
 - #410_(BINGO)_mistral7b_lmstudio(ollamaFAIL)_pydanticAI_GPT_v02_25.0613.docx
