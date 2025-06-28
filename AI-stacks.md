@@ -4,8 +4,8 @@
 
 ### Overview of AI stacks wiki content
 
-Websites, Gdrive (docx lab notes), and demo deployments (usually Render)
-- [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+Websites, Gdrive , and demo deployments
+- [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes)
 - 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (typically on Render, etc; may also list local model "deployments").
 
 Demos, hackathons, deep dives
