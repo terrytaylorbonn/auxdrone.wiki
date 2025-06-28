@@ -14,6 +14,9 @@
 **[AI LLM stacks](AI-stacks)**
 - [Websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
+
+<br/>
+
 - 1 [Demos](LLM-stacks-%5C-1-Demos) (Youtube) 
   - 1.1 [Full demos](LLM-stacks-%5C-1.1-Full-demos)
   - 1.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
@@ -25,13 +28,13 @@
 - 4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) 
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) (1-model,2-runtime,3-FE) (4c)
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) (4a) 
-
-<br/>
-
   - 4.3 [Agents](LLM-stacks-%5C-4.3-Agents-(deep-dive)) (4b)
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x)
   - 4.5 [External data input](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (4y)
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) (4z) 
+
+<br/>
+
 - 5 [Published docs](LLM-stacks-%5C-5-Published-docs) (web-based)
 - 6 [Scraped docs](LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
 
