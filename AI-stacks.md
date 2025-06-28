@@ -6,7 +6,7 @@
 
 Websites, Gdrive (docx lab notes), and demo deployments (usually Render)
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (Youtube). Deploy selected Youtube demos (embellish using GPT). My focus is currently more on local models that run without an internet connection.
+- 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (typically on Render, etc; may also list local model "deployments").
 
 Demos, hackathons, deep dives
 - 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos). Youtube demos from my favorite bloggers (listed in chapter "Sources (authors)" in docx [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Start out with Youtube demos to get (extensive) hands-on experience.
