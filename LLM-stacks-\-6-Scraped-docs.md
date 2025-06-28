@@ -40,7 +40,8 @@ Karpathy:
 
 ## 6.2 GitIngest demo (see #411 ch12 for details)
 
-![image](https://github.com/user-attachments/assets/58f94c40-1b57-4ee6-8afc-76bbf384f08a)
+![image](https://github.com/user-attachments/assets/5cb28d1f-4319-4d40-857a-1a661cb18bad)
+
 
 <!-- ![image](https://github.com/user-attachments/assets/f7433dc3-e976-40a2-973c-c570118f8621) -->
 
@@ -50,7 +51,7 @@ Karpathy:
 
 https://youtu.be/LCEmiRjPEtQ?t=2024
 
-![image](https://github.com/user-attachments/assets/a512efa8-08df-4e4f-adaf-5e3212e59c48)
+![image](https://github.com/user-attachments/assets/58f94c40-1b57-4ee6-8afc-76bbf384f08a)
 
 
 
