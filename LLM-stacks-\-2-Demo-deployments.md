@@ -30,7 +30,7 @@ Note:
 
 ## Deployment list
 
-## 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0529)
+### 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0529)
 ![image](https://github.com/user-attachments/assets/54f4b621-0a95-4305-8574-93a4bb2cdd06)
 ![image](https://github.com/user-attachments/assets/3317464e-75ba-48b5-b1b9-cb8fe16edee4)
 
