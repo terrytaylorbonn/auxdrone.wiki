@@ -1,7 +1,7 @@
 25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
-(see diagrams below)
+<br/>
 
 Use ChatGPT as much as possible to deep-dive into the main functional areas.
 - 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive) (4c)) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
