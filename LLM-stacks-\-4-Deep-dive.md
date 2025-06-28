@@ -11,6 +11,7 @@ Use ChatGPT as much as possible to deep-dive into the main functional areas.
 - 4.5 [External data input](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.5-External-data-(deep-dive)) (4y). MCP, RAG, A2A. Getting external (up to date) input.
 - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) 
 
+<br/>
 
 ![image](https://github.com/user-attachments/assets/4c9914d9-4eba-42ff-aed6-02b75d54310a)
 
