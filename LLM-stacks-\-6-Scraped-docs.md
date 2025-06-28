@@ -8,7 +8,7 @@
 - Scraped from external sources
 - Served via RAG
 
-<br/>
+
 
 
 Karpathy:
