@@ -1,9 +1,17 @@
-25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0629 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
+Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-Deployment list TOC:
+
+*Diagram of an example deployment*
+
+![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
+
+
+
+Deployment list:
 - **8 #392_(BINGO)_ai_agent_ecommerce_NNINE** (25.0529)
 - 7 #493_(OK)\_agent_deployment_GPT_
 - 6 #492_hface_course_HFACE_
@@ -20,12 +28,6 @@ Deployment list notes:
 
 
 <br/>
-
-The big goal is to take the demos and turn them into real deployments. And improve/embelish these deployments. Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_API_deployments_devplan_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
-
-*Diagram of a deployment (of the agent to Render)*
-
-![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 
 
 
