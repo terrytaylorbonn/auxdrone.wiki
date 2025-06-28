@@ -2,18 +2,20 @@
 
 <br/>
 
+Karpathy:
+- "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
+- "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
 
-### *Karpathy: "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
 
-### Karpathy: "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
-
-
-<br/><br/>
+<br/>
 
 "Scraped" means docs served by an LLM. This could be
 - Scraped from external sources
 - Served via RAG
 
+![image](https://github.com/user-attachments/assets/891b79c7-7067-4fe2-ae98-8d57112dce18)
+
+<br/>
 
 ## 6.1 AI tools as the primary documentation source
 - ChatGPT and Copilot are my primary documentation sources. They 
