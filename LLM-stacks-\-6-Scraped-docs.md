@@ -38,7 +38,14 @@ Karpathy:
 
 <br/>
 
-## 6.2 GitIngest demo (see #411 ch12 for details)
+## 6.2 DEMOS
+
+### #413 RAG but modified in GPT (original: #411 ch9).
+
+![image](https://github.com/user-attachments/assets/be51b851-6579-4d9d-af8e-d860cc3885ed)
+
+
+### GitIngest demo (see #411 ch12 for details)
 
 ![image](https://github.com/user-attachments/assets/5cb28d1f-4319-4d40-857a-1a661cb18bad)
 
