@@ -6,13 +6,12 @@ Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_A
 
 
 *Diagram of an example deployment*
-![image](https://github.com/user-attachments/assets/5356e514-7025-48a9-9377-64f450e85022)
 
 ![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 
+<br/>
 
-
-Deployment list:
+## Deployment list TOC
 - **8 #392_(BINGO)_ai_agent_ecommerce_NNINE** (25.0529)
 - 7 #493_(OK)\_agent_deployment_GPT_
 - 6 #492_hface_course_HFACE_
@@ -22,23 +21,14 @@ Deployment list:
 - 2 #382 pydantic
 - 1 #379 mcp 
 
-Deployment list notes:
+Note:
 - Best examples: 8 and 5 
 - These are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these)
 - If not "(ON)", then turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
 
-
 <br/>
 
-
-
-<br/>
-
-
-
----------------------
-
-<br/>
+## Deployment list
 
 ## 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0529)
 ![image](https://github.com/user-attachments/assets/54f4b621-0a95-4305-8574-93a4bb2cdd06)
@@ -46,15 +36,15 @@ Deployment list notes:
 
 <br/>
 
-## 7 [#493_(OK)\_agent_deployment_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### 7 [#493_(OK)\_agent_deployment_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br/>
 
-## 6 [#492_hface_course_HFACE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### 6 [#492_hface_course_HFACE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br/>
 
-## 5 [#491_ai_stack_sentiment_GPT_COPILOT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### 5 [#491_ai_stack_sentiment_GPT_COPILOT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space 
  
@@ -64,12 +54,12 @@ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space
 
 <br/>
 
-## 4 [#425_()\_hugging_face_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### 4 [#425_()\_hugging_face_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 <br/>
 
-## 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos)) (25.0513)
+### 3 [#385D_(BINGO)\_deploy_openai_agents_sdk_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos)) (25.0513)
 Not finished yet, but the basics work. 
 
    ![image](https://github.com/user-attachments/assets/92647ea5-ae98-4df4-bcdc-5b33f14beeb4) <br/>
@@ -77,13 +67,13 @@ Not finished yet, but the basics work.
 
 <br/>
 
-## 2 [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
+### 2 [#382_(BINGO)\_examples_pydantic_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
    ![image](https://github.com/user-attachments/assets/0e47732d-94df-49ff-a14d-c02e975b9cfc) <br/>
    ![image](https://github.com/user-attachments/assets/dc346c10-706a-470e-8256-6f442f2f9a0e)
 
 <br/>
  
-## 1 [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
+### 1 [#379_(OK)\_mc(p)\_render_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0508)
    ![image](https://github.com/user-attachments/assets/94a55685-dcc7-4e48-a689-2589605f589f) <br/>
    ![image](https://github.com/user-attachments/assets/6a969cb5-d27c-44fe-b28e-74fc8032d56c)
 
