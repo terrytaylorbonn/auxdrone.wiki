@@ -54,7 +54,9 @@ Karpathy:
 
 <br/>
 
-## 6.3 BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
+## 6.3 CONCEPTS
+
+### BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
 https://youtu.be/LCEmiRjPEtQ?t=2024
 
