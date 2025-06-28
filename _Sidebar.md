@@ -18,7 +18,6 @@
   - 1.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
   - 1.3 [Agents](LLM-stacks-%5C-1.3-Agents) 
   - 1.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
-- 2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Hackathons](LLM-stacks-%5C-3-Hackathons) 
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
@@ -29,6 +28,7 @@
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x)
   - 4.5 [External data input](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (4y)
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) (4z) 
+- 2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 5 [Published docs](LLM-stacks-%5C-5-Published-docs) (web-based)
 - 6 [Scraped docs](LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
 
