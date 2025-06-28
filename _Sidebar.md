@@ -15,7 +15,7 @@
 - [Websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 
-<br/>
+<br>
 
 - 1 [Demos](LLM-stacks-%5C-1-Demos) (Youtube) 
   - 1.1 [Full demos](LLM-stacks-%5C-1.1-Full-demos)
