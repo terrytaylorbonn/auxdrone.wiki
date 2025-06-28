@@ -66,9 +66,12 @@ https://youtu.be/LCEmiRjPEtQ?t=2024
 - https://deepwiki.com/huggingface/transformers/4-generation-system
 
 
-### *Karpathy: "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
+Karpathy: 
+- "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
+- Karpathy: "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
 
-### Karpathy: "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
+
+![image](https://github.com/user-attachments/assets/162ae519-bf5e-4214-8798-33e25295cba3)
 
 ![image](https://github.com/user-attachments/assets/743df2d9-ee5f-4f17-98d9-8854a380eac9)
 
