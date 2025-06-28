@@ -79,7 +79,7 @@ https://vercel.com/docs/projects/managing-projects
 
 ![image](https://github.com/user-attachments/assets/55cfa85b-f97f-4416-bba8-58da874754a6)
 
-![image](https://github.com/user-attachments/assets/01cbeabc-5ca2-4268-bb68-9880d559075e)
+<!-- ![image](https://github.com/user-attachments/assets/01cbeabc-5ca2-4268-bb68-9880d559075e) -->
 ![image](https://github.com/user-attachments/assets/43732c01-0918-463c-818a-0ed84ad0990f)
 
 
