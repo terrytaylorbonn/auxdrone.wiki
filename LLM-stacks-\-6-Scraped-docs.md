@@ -19,7 +19,28 @@ Karpathy:
 
 <br/>
 
-## 6.1 AI tools as the primary documentation source
+
+## 6.1 DEMOS
+
+### #413 RAG but modified in GPT (original: #411 ch9).
+
+![image](https://github.com/user-attachments/assets/be51b851-6579-4d9d-af8e-d860cc3885ed)
+
+
+### GitIngest demo (see #411 ch12 for details)
+
+![image](https://github.com/user-attachments/assets/5cb28d1f-4319-4d40-857a-1a661cb18bad)
+
+
+<!-- ![image](https://github.com/user-attachments/assets/f7433dc3-e976-40a2-973c-c570118f8621) -->
+
+<br/>
+
+## 6.2 CONCEPTS
+
+
+
+### AI tools as the primary documentation source
 - ChatGPT and Copilot are my primary documentation sources. They 
   - answer my specific questions
   - suggest further courses of action
@@ -38,23 +59,12 @@ Karpathy:
 
 <br/>
 
-## 6.2 DEMOS
-
-### #413 RAG but modified in GPT (original: #411 ch9).
-
-![image](https://github.com/user-attachments/assets/be51b851-6579-4d9d-af8e-d860cc3885ed)
 
 
-### GitIngest demo (see #411 ch12 for details)
-
-![image](https://github.com/user-attachments/assets/5cb28d1f-4319-4d40-857a-1a661cb18bad)
 
 
-<!-- ![image](https://github.com/user-attachments/assets/f7433dc3-e976-40a2-973c-c570118f8621) -->
 
-<br/>
 
-## 6.3 CONCEPTS
 
 ### BUILD (DOCS) SO THAT LLMs CAN INGEST EASILY
 
