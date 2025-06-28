@@ -9,7 +9,7 @@ Websites, Gdrive , and demo deployments
 - 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (typically on Render, etc; may also list local model "deployments").
 
 Demos, hackathons, deep dives
-- 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos). Youtube demos from my favorite bloggers (listed in chapter "Sources (authors)" in docx [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Start out with Youtube demos to get (extensive) hands-on experience.
+- 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos) from my favorite bloggers (listed in chapter "Sources (authors)" in docx [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Hackathons) (ChatGPT "sprints"). GPT sprints (see [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example) are when I use only GPT (Copilot) for testing out various AI stack configurations (that I later explore in more details in the next section "4 DEEP DIVE").
 - 4 [Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). Exploring in more detail the topics introduced in 1-3.
 
