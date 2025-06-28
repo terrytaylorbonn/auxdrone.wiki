@@ -36,8 +36,9 @@
 
 ## 6.2 GitIngest demo (see #411 ch12 for details)
 
+![image](https://github.com/user-attachments/assets/726d77c1-f734-4765-95c1-189fd42ffe22)
 
-![image](https://github.com/user-attachments/assets/f7433dc3-e976-40a2-973c-c570118f8621)
+<!-- ![image](https://github.com/user-attachments/assets/f7433dc3-e976-40a2-973c-c570118f8621) -->
 
 <br/>
 
