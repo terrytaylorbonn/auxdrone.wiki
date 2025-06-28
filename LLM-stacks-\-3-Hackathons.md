@@ -20,8 +20,8 @@ The rest of this wiki page describes the core concepts (from my perspective) of 
 <br/>
 
 ### 1 Goals
-- 0 to HERO demos, from scratch, using primarily GPT/Copilot
-- Explore tagent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
+- 0 to HERO demos, from scratch, using primarily GPT/Copilot.
+- Explore agent topics like HD partitions, docker config, WIN11/WSL2, GPU config, etc.
 
 <br/> 
 
