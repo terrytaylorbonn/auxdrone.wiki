@@ -59,12 +59,8 @@ DETAILED (WIP)
 
 ---------
 
-(notes) 
+(notes)  extract content and eventually delete A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments) and A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments).  [AI stack FE/BE compatibility](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stack-FE-BE-compatibility) 25.0416
 
-extract content and eventually delete
-
-- A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments)
-- A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments)
 
 
 <!--
@@ -183,7 +179,4 @@ This is the newer section, still in flux, changing.
 
 
 
-
-
-[AI stack FE/BE compatibility](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stack-FE-BE-compatibility) 25.0416
 
