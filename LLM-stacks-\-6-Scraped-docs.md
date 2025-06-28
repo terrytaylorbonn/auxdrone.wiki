@@ -1,10 +1,5 @@
 25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-<br/>
-
-Karpathy:
-- "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
-- "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
 
 
 <br/>
@@ -13,7 +8,14 @@ Karpathy:
 - Scraped from external sources
 - Served via RAG
 
-![image](https://github.com/user-attachments/assets/891b79c7-7067-4fe2-ae98-8d57112dce18)
+<br/>
+
+
+Karpathy:
+- "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
+- "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
+
+
 
 <br/>
 
