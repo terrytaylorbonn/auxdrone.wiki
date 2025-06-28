@@ -6,6 +6,7 @@ Deploy on HuggingFace, Render, etc, wherever possible.  Reference [#499_BBB_AI_A
 
 
 *Diagram of an example deployment*
+![image](https://github.com/user-attachments/assets/5356e514-7025-48a9-9377-64f450e85022)
 
 ![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 
