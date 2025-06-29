@@ -22,7 +22,7 @@
 - 3 [Hackathons](LLM-stacks-%5C-3-Hackathons) 
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
-  - 3.3 [Other](LLM-stacks-%5C-3.3-Hackathons-other)
+  - 3.3 [Other](LLM-stacks-%5C-3.3-Hackathons-other) (Git, etc)
 - 4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) 
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) (1-model,2-runtime,3-FE) (4c)
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) (4a) 
