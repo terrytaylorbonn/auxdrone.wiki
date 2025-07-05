@@ -7,7 +7,7 @@
   - 2 simple action / publish (BINGO)
   - 1 GPT basic test and deploy (BINGO)
 - #420_(JUNK)\_git_cicd_CPLT_. Tried with Copilot. Junk.
-- #418_(BINGO)_gemini_cli_. Seems to me this turn VSC into an AI IDE.
+- #418_(BINGO)\_gemini_cli_. Seems to me this turn VSC into an AI IDE.
   - 9 smolagents in chinese
   - 8 asking gemini to create gradio UI (FAIL)
   - 7 GIT
@@ -17,7 +17,7 @@
   - 3 (JUNK) Gemini CLI + ANY MCP Server — Step-by-Step Tutorial
   - 2 (TODO) GeminiCLI  - The Deep Dive with MCPs
   - 1 Introducing Gemini CLI (BINGO)
-- #417_(FAIL)_gemini_cli_GPT_. Tried with just GPT. Did not go well.. too many details for the WIP GCLI.
+- #417_(FAIL)\_gemini_cli_GPT_. Tried with just GPT. Did not go well.. too many details for the WIP GCLI.
 - #416_copilot_coding_agent_.
 
 
