@@ -18,7 +18,7 @@
   - 2 (TODO) GeminiCLI  - The Deep Dive with MCPs
   - 1 Introducing Gemini CLI (BINGO)
 - #417_(FAIL)\_gemini_cli_GPT_. Tried with just GPT. Did not go well.. too many details for the WIP GCLI.
-- #416_copilot_coding_agent_.
+- #416_(CHAOS)\_copilot_coding_agent_.  Webhook demo worked.. the rest was chaos. #421 with GPT was much better.
 
 
 
