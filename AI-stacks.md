@@ -2,7 +2,7 @@
 
 <br/>
 
-The following is on overview of the AI stacks wiki content. NOTE: Excuse the crazy section numbering (2, 2a, 1, 3...). I will update these in the future.
+The following is on overview of the AI stacks wiki content. NOTE: I will fix the section numbering (2, 2a, 1, 3...) in the near future.
 
 <br/>
 
