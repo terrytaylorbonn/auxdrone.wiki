@@ -2,11 +2,11 @@
 
 <br/>
 
-See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
+These (Youtube) demos provide the details that an LLM may not (especially for platforms and tools). See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
 
 <br/>
 
-Demos are classified roughly into 4 groupings:
+Demos are classified roughly into 4 groups:
 - 1.1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.1-Full-demos)
 - 1.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.2-LLMs,-UIs)
 - 1.3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.3-Agents)
