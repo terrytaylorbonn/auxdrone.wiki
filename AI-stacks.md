@@ -22,6 +22,8 @@ Demos, hackathons, deep dives
 - 5 [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) LLM docs. Traditional "brick and mortar" docs (mostly website based).
 - 6 [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) LLM docs. Document content created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). 
 
+<br/>
+
 [GPT feedback](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4) about the above structure. 
 
 
