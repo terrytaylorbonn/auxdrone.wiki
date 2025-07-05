@@ -1,4 +1,4 @@
-25.0704 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -12,6 +12,7 @@ This wiki focuses on 2 topics.
 
 
 - **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)** (renamed from "AI API sandbox" 25.0419). I started the sandbox in Sep 2024. The current focus is on tech demos for 
+  - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future)
   - **[AI LLM stacks](AI-stacks) (current focus)** 
   - [Tech (MERN) stacks](Tech-stacks) ([public deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))
 
