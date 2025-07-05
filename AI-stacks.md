@@ -6,7 +6,7 @@ The following is on overview of the AI stacks wiki content. NOTE: Excuse the cra
 
 <br/>
 
-**PROJECT DOCS.** Websites and Gdrive.
+**PROJECT DOCS.** 
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes) 
 
 **STACK DEV.** Following youtube instructions or AI LLMs (or a combo of both).  Demos, hackathons, deep dives.
