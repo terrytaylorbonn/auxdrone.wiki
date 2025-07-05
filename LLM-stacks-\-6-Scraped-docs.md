@@ -1,15 +1,11 @@
-25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
-
-
+25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
-"Scraped" means docs served by an LLM. This could be
-- Scraped from external sources
-- Served via RAG
-
-
-
+The new AI doc paradigm. Delivered to you in-context in your dev environment (just like Amazon delivers to your home).
+- Doc content is created specifically to be scraped, repackaged, and presented to the user by AI-based tools (chatbots like ChatGPT).
+- In the future, LLM dev tools might just auto-update scraped docs (product dev teams only have to publish the content; the LLMs will automatically take care of the rest). Perhaps websites will be designed for AI (see [llms.txt](https://llmstxt.org/)).
+- Will RAG stil be used in the future, or will this be an integral function in all LLMs.
 
 Karpathy:
 - "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
