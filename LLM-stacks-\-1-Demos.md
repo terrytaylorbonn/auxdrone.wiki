@@ -2,7 +2,7 @@
 
 <br/>
 
-These (Youtube) demos provide the details that an LLM may not (especially for platforms and tools). See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
+These (Youtube) demos provide the details that a (hackathon) dev LLM may not (especially for platforms and tools). See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
 
 <br/>
 
