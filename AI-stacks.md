@@ -11,7 +11,7 @@ The following is on overview of the "[AI LLM stacks](https://github.com/terrytay
 **PROJECT DOCS.** 
 - [ZiptieAI.com websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes).
 
-**STACK DEV.** Youtube videos or dev LLM chats (or a combo of both).  
+**STACK DEV.** Following Youtube video and/or dev LLM chat instructions.  
 - 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). 
 - 2b [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2b-Platforms-and-tools) (Git, Render, AWS/GCP, etc). Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle to cover (accurately) platform and tool details.
 - 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos). These Youtube demos provide the details that an LLM may not (especially for platforms and tools).
