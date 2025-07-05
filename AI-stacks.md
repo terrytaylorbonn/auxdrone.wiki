@@ -2,7 +2,7 @@
 
 <br/>
 
-## Overview of AI stacks wiki content.
+The following is on overview of the AI stacks wiki content.
 
 **ZAI project docs.** Websites, Gdrive , and demo deployments
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes)
