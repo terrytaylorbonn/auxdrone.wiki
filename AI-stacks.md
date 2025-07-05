@@ -4,6 +4,8 @@
 
 The following is on overview of the AI stacks wiki content. NOTE: I will fix the section numbering (2, 2a, 1, 3...) in the near future.
 
+*This is a very methodical, structured, and organized approach to researching, testing, and documenting AI LLM stacks. This is how I work. For this long term personal development project, the real focus is this wiki and the [Gdrive](https://github.com/terrytaylorbonn?tab=repositories) docx's. But for a customer project, I usually create a wiki just a intermediary step in creating the core deliverables (tech docs). I am looking for a job now.*  
+
 <br/>
 
 **PROJECT DOCS.** 
