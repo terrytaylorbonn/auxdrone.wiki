@@ -9,7 +9,7 @@ The following is on overview of the AI stacks wiki content. NOTE: Excuse the cra
 **PROJECT DOCS.** 
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes) 
 
-**STACK DEV.** Following youtube instructions or AI LLMs (or a combo of both).  Demos, hackathons, deep dives.
+**STACK DEV.** Youtube videos or dev LLM chats (or a combo of both).  
 - 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (typically on Render, etc; may also list local model "deployments"). The end goal. 
 - 2b Infrastructure (Git, Render, AWS/GCP, etc). Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos to Git, Render, GCP, etc. This can be difficult because the AI LLM may not be able to cover all details.
 - 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos) from my favorite bloggers (listed in chapter "Sources (authors)" in docx [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
