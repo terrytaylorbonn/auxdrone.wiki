@@ -2,7 +2,7 @@
 
 <br/>
 
-The following is on overview of the "AI LLM stacks" portion of the wiki. NOTE: I will fix the section numbering (2, 2a, 1, 3...) in the near future.
+The following is on overview of the "[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)" section of the wiki. NOTE: I will fix the section numbering (2, 2a, 1, 3...) in the near future.
 
 *This is a very methodical, structured, and organized approach (WIP) to learning, researching, testing, and documenting AI LLM stacks. This is how I work. For this long term personal development project, the focus is this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (docx #499 provides an out of date overview). But for a customer project, the wiki would just be an intermediary step in creating the core deliverables (tech docs). I am looking for a job.*  
 
