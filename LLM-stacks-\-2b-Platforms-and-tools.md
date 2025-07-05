@@ -4,6 +4,7 @@ Instead of starting at the tech bottom ("what is a tuple?"), start at the top, l
 
 Tools such as 
 - Git
+
 Platforms such as
 - Render
 - AWS/GCP
