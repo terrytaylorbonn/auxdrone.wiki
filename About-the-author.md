@@ -37,7 +37,7 @@ A year ago the focus shifted back to tech stacks (MERN) and associated doc tools
 <br/>
 
 #### Languages 
-- Proficient (oral and written comprehension) in Russian, Ukrainian, Chinese, and German
+- Proficient (oral and written comprehension) in Chinese, Russian, Ukrainian, and German
 - Basic [Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
 
 <br/>
