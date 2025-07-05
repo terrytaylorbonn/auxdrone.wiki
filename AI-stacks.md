@@ -18,7 +18,7 @@ The following is on overview of the AI stacks wiki content.
 
 **Demo docs.** Traditional web and the new LLM style docs (the future).
 - 5 [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) LLM docs. Traditional "brick and mortar" docs (mostly website based).
-- 6 [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) LLM docs. Document content created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). 
+- 6 [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) LLM docs. Document content created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). This is the future. Maybe you won scrape, but LLM dev tools will auto-update (product dev teams feed updates to major LLMs).
 
 <br/>
 
