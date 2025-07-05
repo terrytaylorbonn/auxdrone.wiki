@@ -19,8 +19,8 @@ The following is on overview of the AI stacks wiki content. NOTE: I will fix the
 - 4 [Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). Embellishing demos from 1 and 3. Become an expert in a few selected topics. 
 
 **END USER DOCS.** 
-- 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs). Traditional "brick and mortar" docs (mostly website based). You visit them for the info you need.
-- 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs). THe new AI doc paradigm. Delivered to you in-context in your dev environment. Document content is created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). In the future LLM dev tools might just auto-update scraped docs (product dev teams only have to publish the content; the LLMs will automatically take care of the rest).
+- 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
+- 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs). The new AI doc paradigm. Delivered to you in-context in your dev environment (just like Amazon delivers to your home). Document content is created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). In the future LLM dev tools might just auto-update scraped docs (product dev teams only have to publish the content; the LLMs will automatically take care of the rest).
 
 <br/>
 
