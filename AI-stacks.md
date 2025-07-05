@@ -7,7 +7,7 @@ The following is on overview of the AI stacks wiki content. NOTE: I will fix the
 <br/>
 
 **PROJECT DOCS.** 
-- [ZiptieAI.com websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes) 
+- [ZiptieAI.com websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes).
 
 **STACK DEV.** Youtube videos or dev LLM chats (or a combo of both).  
 - 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (typically on Render, etc; may also list local model "deployments"). The end goal. 
