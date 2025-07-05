@@ -13,7 +13,7 @@ The following is on overview of the "[AI LLM stacks](https://github.com/terrytay
 
 **STACK DEV.** Following Youtube video and/or dev LLM chat instructions.  
 - 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). 
-- 2b [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2b-Platforms-and-tools) (Git, Render, AWS/GCP, etc). Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle to cover (accurately) platform and tool details.
+- 2b [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2b-Platforms-and-tools) (Git, Render, AWS/GCP, etc). Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details.
 - 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos). These Youtube demos provide the details that an LLM may not (especially for platforms and tools).
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Hackathons) (ChatGPT "sprints"). My favorite dev method. Just ask the dev LLM chatbot to guide you.
 - 4 [Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). Embellishing demos from 1 and 3. Become an expert in a few selected topics. 
