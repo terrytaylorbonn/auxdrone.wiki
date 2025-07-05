@@ -15,7 +15,7 @@ List of [docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuP
   - 2 simple action / publish (BINGO)
   - 1 GPT basic test and deploy (BINGO)
 - #420_(JUNK)\_git_cicd_CPLT_. Tried with Copilot. Junk.
-- #418_(BINGO)\_gemini_cli_. Seems to me this turn VSC into an AI IDE.
+- #418_(BINGO)\_gemini_cli_. Turns VSC into an AI IDE.
   - 9 smolagents in chinese
   - 8 asking gemini to create gradio UI (FAIL)
   - 7 GIT
