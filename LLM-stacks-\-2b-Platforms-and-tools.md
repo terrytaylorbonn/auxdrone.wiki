@@ -10,7 +10,7 @@ Platforms such as
 - AWS/GCP
 
 
-[Docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+List of [docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - #421_(BINGO)\_git_cicd_GPT_. Exploring GIT CI/CD with ChatGPT.
   - 4 publish to marketplace (BINGO) (GPT errors)
   - 3 one-command script (BINGO)
