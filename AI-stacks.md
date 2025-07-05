@@ -31,7 +31,25 @@ The following is on overview of the "[AI LLM stacks](https://github.com/terrytay
 
 <br/> 
 
-<!--
+---------
+
+(notes) 
+- #1 SS/LIN: GPT is best (like driver assist... GCLI / CPLT get you killed).
+- #2 SS/LIN: 
+  - future docs 
+    - xxx
+- [GPT feedback](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4) about the above structure. 
+- extract content and eventually delete A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments) and A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments).  
+- [AI stack FE/BE compatibility](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stack-FE-BE-compatibility) 25.0416
+
+
+
+
+
+<br/> 
+
+<!-- ==================================================================================
+======================================================================================
 
   - [Goals](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Goals) 
 
@@ -62,13 +80,6 @@ DETAILED (WIP)
 
 ![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4)
 -->
-
-
-<br/> 
-
----------
-
-(notes) [GPT feedback](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-feedback-sections-3-and-4) about the above structure. extract content and eventually delete A1-3 [PRIVATE AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/Local-deployments) and A1-4 [PUBLIC AI stack deploys](https://github.com/terrytaylorbonn/auxdrone/wiki/A1-AI-stack-deployments).  [AI stack FE/BE compatibility](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stack-FE-BE-compatibility) 25.0416
 
 
 
