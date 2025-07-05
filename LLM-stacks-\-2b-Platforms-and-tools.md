@@ -2,10 +2,8 @@
 
 Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details.
 
-Tools such as 
+Tools and platforms such as
 - Git
-
-Platforms such as
 - Render
 - AWS/GCP
 
