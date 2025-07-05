@@ -1,6 +1,8 @@
-25.0627 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
+
+See [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example.
 
 The following wiki pages list the details of test hackathons for
 - 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
