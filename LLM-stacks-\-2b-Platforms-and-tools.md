@@ -1,5 +1,14 @@
 25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details.
+
+Tools such as 
+- Git
+Platforms such as
+- Render
+- AWS/GCP
+
+
 [Docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - #421_(BINGO)\_git_cicd_GPT_. Exploring GIT CI/CD with ChatGPT.
   - 4 publish to marketplace (BINGO) (GPT errors)
