@@ -1,12 +1,12 @@
-25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
-For details see: [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
 
 <br/>
 
-Demos classified roughly into 4 groupings:
+Demos are classified roughly into 4 groupings:
 - 1.1 [Full demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.1-Full-demos)
 - 1.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.2-LLMs,-UIs)
 - 1.3 [Agents, debug](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.3-Agents)
