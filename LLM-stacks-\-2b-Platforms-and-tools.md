@@ -6,10 +6,9 @@
   - 3 one-command script (BINGO)
   - 2 simple action / publish (BINGO)
   - 1 GPT basic test and deploy (BINGO)
+- #420_(JUNK)_git_cicd_CPLT_. Tried with Copilot. Junk.
 - #416_copilot_coding_agent_.
 
-JUNK
-- #420_(JUNK)_git_cicd_CPLT_. Tried with Copilot. Junk.
 
 
 <br/>
