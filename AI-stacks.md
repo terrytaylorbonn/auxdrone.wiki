@@ -1,19 +1,24 @@
-25.0628 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0704 (0628) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
-### Overview of AI stacks wiki content
+## Overview of AI stacks wiki content
+
+### ZAI project docs 
 
 Websites, Gdrive , and demo deployments
 - [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (docx lab notes)
-- 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (typically on Render, etc; may also list local model "deployments").
 
+### Demo deployments 
+
+- 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (typically on Render, etc; may also list local model "deployments").
+- 2b Infrastructure (Git, Render, AWS/GCP, etc)
 Demos, hackathons, deep dives
 - 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos) from my favorite bloggers (listed in chapter "Sources (authors)" in docx [#499_ai_stack_demo_master_list_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Hackathons) (ChatGPT "sprints"). See [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example.
 - 4 [Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). Embellishing demos from 1 and 3.
 
-Docs
+### Demo docs
 - 5 [Published](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) LLM docs. Traditional "brick and mortar" docs (mostly website based).
 - 6 [Scraped](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) LLM docs. Document content created specifically to be scraped by LLMs and presented to the user in AI-based tools (chats). 
 
