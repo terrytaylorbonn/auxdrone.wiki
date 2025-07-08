@@ -5,7 +5,7 @@
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
 
-The other type is "[scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)" (my made-up term), meaning that the docs (info) is delivered as specified in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service.
+The other type is "[scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)" (my made-up term), meaning that the docs (info) is delivered in response to requirements (a prompt) in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service.
 
 <br/>
 
