@@ -1,8 +1,12 @@
 25.0708 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-LIST
+<br/>
+
+Doc list
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
 - #414_(BINGO)_docusaurus_api_prompt_docs_GPT-CPLT_
+
+<br/>
 
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
