@@ -16,6 +16,7 @@ Doc list
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
 - [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - Tests
+  - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/)
   - [#422_(BINGO-FAIL)\_docx_to_markdown_CPLT-GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
   - [#421_EXTRACT_25.0707_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
