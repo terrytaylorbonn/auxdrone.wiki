@@ -10,7 +10,7 @@
 <br/>
 
 
-Doc list (these docs suggest a way to extract prompt docs from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) to publish as web-based end user docs; these docs describe the prompt workflows to enter into the co-pilot AI LLM to do certain workflow; this is new way of thinking about end user docs)
+Doc list (these docs suggest a way to extract prompt docs from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) to publish as web-based end user docs; these docs describe the prompt workflows to enter into the co-pilot AI LLM to do certain workflows; this is new way of thinking about end user docs)
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
 - [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - Tests
