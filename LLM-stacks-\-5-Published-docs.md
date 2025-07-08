@@ -10,7 +10,7 @@
 
 ## 5.0 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 
-Basic concetp: Seems to me that published docs might start focusing on the prompt chains needed to accomplish tasks (extract prompt docs from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the details (that are customized to the user content).
+Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
 
 Doc list 
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
