@@ -23,8 +23,9 @@ Doc list
 
 
 
-## 5.1 Traditional documentation sources
+## 5.1 Traditional documentation deliverables
 - Websites (such as docs3.ziptieai.com)
+- Quick starts / Getting started
 - Agent 
   - API Reference
   - Programmers guide
