@@ -4,13 +4,15 @@
 
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
-- Note: Seems to me that published docs might start focusing on the prompt chains needed to accomplish tasks. The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the details (that are customized to the user content).
 
 
 <br/>
 
+## 5.0 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 
-Doc list (these docs suggest a way to extract prompt docs from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) to publish as web-based end user docs; these docs describe the prompt workflows to enter into the co-pilot AI LLM to do certain workflows; this is new way of thinking about end user docs)
+Basic concetp: Seems to me that published docs might start focusing on the prompt chains needed to accomplish tasks (extract prompt docs from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the details (that are customized to the user content).
+
+Doc list 
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
 - [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - Tests
