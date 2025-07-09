@@ -4,7 +4,7 @@
 <br/>
 
 
-**Published** means the traditional docs published online (such as docs3.ziptieai.com). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM. The web docs will just be directions on workflows: What prompt sequences to ask the LLM.
+**Published docs** means traditional online publishing (such as docs3.ziptieai.com). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM. The web docs will just be directions on workflows: What prompt sequences to ask the LLM.
 
 See also: 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
 
