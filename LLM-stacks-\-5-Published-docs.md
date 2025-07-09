@@ -6,9 +6,9 @@
 
 **Published docs** are traditionally published online (such as docs3.ziptieai.com). 
 - Traditional "brick and mortar" docs = You visit them to get what you need. 
-- But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. 
-- Shop online = get the info from an LLM. 
-- The web docs will just be directions on workflows. For example: What prompt sequences to ask the LLM to test basic Github CI/CI workflows.
+- But an LLM delivers the docs you need. In context. You ask a question and get the answers you need (see [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for a demo of this for doing basic Github CI/CD workflows).
+- So basically users want "shop online" (get info from an LLM) for their info needs. No need for the bloated "brick and mortar" verbose doc behemoths. 
+- So the web docs will just be directions on workflows (see [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) for a demo).
 
 See also: 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
 
