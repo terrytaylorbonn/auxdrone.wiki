@@ -12,6 +12,17 @@ TOC
   - Type = QS (5.2)
   - Content = Prompt workflows (5.3)
 - 5.5 Summary
+  - 5.5.1 ChatGPT provides the best Getting Started for Github CI/CD
+  - 5.5.2 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
+  - 5.5.3 Analogy with the Amazon shopping list for drones
+
+
+
+
+
+
+
+
 
 
 <br/>
