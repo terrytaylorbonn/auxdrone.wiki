@@ -5,7 +5,9 @@
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
 
-The other type is "[scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)" (my made-up term), meaning that the docs (info) is delivered in response to requirements (a prompt) in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service.
+The other "partner" type of AI docs are "[scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)" (my made-up term), meaning that the docs (info, such as docx files) are scraped from source source (perhaps by bots) and integrated into the LLM knowledge space. That knowledge can then be delivered in response to prompts in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service.
+
+Kind of like how Amazon scrapes all product knowledge, you get an in-context list of your needs by simply entering into the AI tool (Amazon product search). 
 
 <br/>
 
