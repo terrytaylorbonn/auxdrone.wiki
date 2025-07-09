@@ -4,12 +4,38 @@
 
 
 TOC 
+- 5.0 Published vs "scraped" docs
 - 5.1 Traditional documentation deliverables
 - 5.2 Documentation topics specific to LLM apps
 - 5.3 "QS/GS prompt workflow doc" creation/web-deployment test 25.0708 
 
 
 <br/>
+
+# 5.0 Published vs "scraped" docs
+
+Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
+
+"Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. 
+
+But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM.
+
+-------------
+
+The LLM side gets its info traditionally by "[scraping docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)" (my made-up term), meaning that the docs (info, such as docx files) are scraped from source source (perhaps by bots) and integrated into the LLM knowledge space. That knowledge can then be delivered in response to prompts in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service.
+
+Kind of like how Amazon scrapes all product knowledge, you get an in-context list of your needs by simply entering into the AI tool (Amazon product search). 
+
+------
+
+SUMMARY: In the future
+- Detailed QS/GS product doc content is designed for "scraping" by the LLM. 
+- The web docs will just be directions on workflows: WHat prompt sequences to ask the LLM.
+In any case, this how I see it possibly developing.
+
+<br/>
+
+
 
 
 # 5.1 Traditional documentation deliverables
@@ -48,7 +74,7 @@ TOC
   - 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
   - 5.3.2 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
   - 5.3.3 Analogy with the Amazon shopping list for drones 
-  - 5.3.4 Published vs "scraped" docs 
+  - xxxxxxxxxxxxxxxxxx5.3.4 Published vs "scraped" docs 
   - 5.3.5 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 
 
@@ -90,32 +116,11 @@ Amazon may not give you step-by-step directions to put all the parts together, b
 
 <br/>
 
-## 5.3.4 Published vs "scraped" docs
-
-"Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. 
-
-But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM.
-
--------------
-
-The LLM side gets its info traditionally by "[scraping docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)" (my made-up term), meaning that the docs (info, such as docx files) are scraped from source source (perhaps by bots) and integrated into the LLM knowledge space. That knowledge can then be delivered in response to prompts in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service.
-
-Kind of like how Amazon scrapes all product knowledge, you get an in-context list of your needs by simply entering into the AI tool (Amazon product search). 
-
-------
-
-SUMMARY: In the future
-- Detailed QS/GS product doc content is designed for "scraping" by the LLM. 
-- The web docs will just be directions on workflows: WHat prompt sequences to ask the LLM.
-In any case, this how I see it possibly developing.
-
-<br/>
-
 
 
 ## 5.3.5 List of docs for Web-based prompt workflow auto-deployment test
 
-Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
+
 
 Doc list 
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
