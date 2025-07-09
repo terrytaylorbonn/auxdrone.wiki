@@ -4,8 +4,8 @@
 
 
 TOC 
-- 5.0a Doc #421 contains step-by-step ChatGPT directions for getting started with Github CI/CD
-- 5.0b The only docs required on the website are the prompt workflows (to ask GPT)
+- 5.0a ChatGPT provides the best Getting Started for Github CI/CD
+- 5.0b The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
 - 5.0c Published vs "scraped" docs 
 - 5.0d Analogy with the Amazon shopping list for drones 
 - 5.1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
@@ -17,11 +17,11 @@ TOC
 
 
 
-## 5.1 Doc [#421](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) contains step-by-step ChatGPT directions for getting started with Github CI/CD
+## 5.0a ChatGPT provides the best Getting Started for Github CI/CD
 
 If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me personally the Github docs have very little use for beginners (they will only confuse you). But with GPT, you can make progress. Fast. **If you know what questions (prompts) to ask!**  
 
-5.0b The only docs required on the website are the prompt workflows (to ask GPT)
+5.0b The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
 
 I dont know how GPT did it, but I quickly realized that this is how content needs to be delivered in the future. But you will still need a website that describes basic prompt workflows. So I decided to do a test: 
 1. Create the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
