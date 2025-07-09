@@ -16,8 +16,7 @@ TOC
 
 # 5.1 Published vs "scraped" docs
 
-"Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
-But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM. The web docs will just be directions on workflows: What prompt sequences to ask the LLM.
+"Published" means the traditional docs published online (such as docs3.ziptieai.com). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM. The web docs will just be directions on workflows: What prompt sequences to ask the LLM.
 
 The LLM side gets its info traditionally by "[scraping docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs)", meaning that the docs (info, such as docx files) are scraped from source source (perhaps by bots) and integrated into the LLM knowledge space. That knowledge can then be delivered in response to prompts in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service. Kind of like how Amazon scrapes all product knowledge, you get an in-context list of your needs by simply entering into the AI tool (Amazon product search). 
 
@@ -25,11 +24,9 @@ The LLM side gets its info traditionally by "[scraping docs](https://github.com/
 <br/>
 
 # 5.2 Traditional documentation deliverables
-- Websites (such as docs3.ziptieai.com)
 - **Quick starts / Getting started** **** see 5.3 ****
-- Agent 
-  - API Reference
-  - Programmers guide
+- Agent API Reference
+- Agent Programmers guide
 
 <br/>
 
