@@ -6,8 +6,8 @@
 TOC 
 - 5.0a ChatGPT provides the best Getting Started for Github CI/CD
 - 5.0b The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
-- 5.0c Published vs "scraped" docs 
 - 5.0d Analogy with the Amazon shopping list for drones 
+- 5.0c Published vs "scraped" docs 
 - 5.1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 - 5.2 Traditional documentation deliverables
 - 5.3 Documentation topics specific to LLM apps
