@@ -73,8 +73,9 @@ Website
 
 Supporting docs
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
-- [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- [#422_(BINGO)\_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The content extracted from #421 for upload to the website.
+- [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The lab notes for a QS for Github CI/CD using GPT.
+- [#422_(BINGO)\_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How the content (prompt workflows) were extracted from the lab notes docx into markdown.
+- [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters 6,7 (how the markdown was added to the website).
 
 <br/>
 
