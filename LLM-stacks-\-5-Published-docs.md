@@ -81,31 +81,16 @@ Supporting docs
 
 # 5.5 Summary
 
-<br/>
-
-
-
-## ChatGPT (+ prompt workflows QS webpages) provides the best Getting Started for Github CI/CD
+### ChatGPT (+ prompt workflows QS webpages) provides the best Getting Started for Github CI/CD
 
 If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me the Github docs have very little use for beginners (they will only confuse you). But with GPT, you can make progress. Fast. **If you know what questions (prompts) to ask!**  
 
-<br/>
 
+### The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
 
+I dont know how GPT did it, but I realized that this is how content needs to be delivered in the future. But you will still need a website that describes basic prompt workflows. 
 
-## The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
-
-I dont know how GPT did it, but I realized that this is how content needs to be delivered in the future. But you will still need a website that describes basic prompt workflows. So I decided to do a test: 
-1. Create the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
-1. Extract the content to a markdown file (GPT can not do this directly, but can create the Python script).
-1. Ask GPT to add the content to the local website source in VSCode **(GPT made some mistakes, which I had to fix, but I hope that in the near future I can test if GPT can do this correctly with prompts that include directions to avoid these mistakes).**
-1. Deploy the latest version to Render (I hope GPT can do such tasks in the future).
-
-Thats the basic idea. Remember though, that the text on the website is just a small portion of test text.
-
-<br/>
-
-## Analogy with the Amazon shopping list for drones 
+### Analogy with the Amazon shopping list for drones 
 
 Check out the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) I created for my drones a year ago. Before Amazon, you would have to  
 - build the list (much more complicted to find all the parts back then, the alternatives, etc)
