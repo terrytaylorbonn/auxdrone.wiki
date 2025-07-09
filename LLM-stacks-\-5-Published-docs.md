@@ -5,6 +5,7 @@
 
 TOC 
 - 5.0 CONCEPTS 
+- 5.0b Analogy with the Amazon shopping list for drones 
 - 5.1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 - 5.2 Traditional documentation deliverables
 - 5.3 Documentation topics specific to LLM apps
@@ -32,6 +33,13 @@ SUMMARY: In the future
 In any case, this how I see it possibly developing.
 
 <br/>
+
+## 5.0b Analogy with the Amazon shopping list for drones 
+
+Check out the shopping list I created for my drones a year ago. Before Amazon, you would have to have a complicated description about all the parts you needs, where to get them, etc. Now you just need Amazon part #s. Amazon may not give you step-by-step directions to put all the parts together, but they do provide lots of AI functionality (releated parts, recommended alternatives, etc). Just like it became important to for parts manufacturers to get listed on Amazon and provide all the required info, so it will for SW in the future with AI LLMs.
+
+![image](https://github.com/user-attachments/assets/3aa9529b-a048-400d-922a-ac97116aaa0d)
+
 
 ## 5.1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 
