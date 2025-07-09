@@ -23,7 +23,11 @@ Karpathy:
 but...
 - "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
 
+<br/>
 
+TOC
+- 6.1 DEMOS
+- 6.2 CONCEPTS
 
 <br/>
 
