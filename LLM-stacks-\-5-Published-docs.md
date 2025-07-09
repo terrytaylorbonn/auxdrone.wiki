@@ -62,10 +62,10 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 
 # 5.4 Published doc test (web / QS /  prompt workflows") 25.0708
 
-This was a proof of concept for the topics discussed in 5.1/5.2 above 
-- Doc delivery (5.1) = published (docs3.ziptieai.com) 
-- Published doc type (5.1) = Quick start
-- Published doc content (5.2) = Prompt workflows
+This was a proof of concept for the topics discussed in 5.1-3 above 
+- Doc delivery (5.1) = Published (docs3.ziptieai.com) 
+- Published doc type (5.2) = Quick start (for Github CI/CD)
+- Published doc content (5.3) = Prompt workflows
 
 Website
   - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
