@@ -4,11 +4,11 @@
 <br/>
 
 
-**Published docs** are traditionally published online (such as docs3.ziptieai.com). 
-- Traditional "brick and mortar" docs = You visit them to get what you need. 
-- But an LLM delivers the docs you need. In context. You ask a question and get the answers you need (see [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for a demo of this for doing basic Github CI/CD workflows).
-- So basically users want "shop online" (get info from an LLM) for their info needs. No need for the bloated "brick and mortar" verbose doc behemoths. 
-- So the web docs will just be directions on workflows (see [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) for a demo).
+**Published docs** are traditionally published online to a website. 
+- They are traditional "brick and mortar" docs (you visit them and have to rummage around to find the info you need). 
+- But an LLM delivers the in info you need in-situ, in-context. You ask a question and get the answer (see [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for a demo of this for doing basic Github CI/CD workflows).
+- Future users will "shop online" (get info from an LLM) for their doc needs (no need for the bloated "brick and mortar" verbose doc behemoths). 
+- Web docs will still exist, but they will describe the prompts for workflows (see [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) for a demo).
 
 See also: 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
 
