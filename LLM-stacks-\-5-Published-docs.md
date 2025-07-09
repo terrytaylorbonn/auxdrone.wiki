@@ -55,7 +55,7 @@ This was a proof of concept for the topics discussed in 5.1/5.2 above
 - Published doc content (5.2) = Prompt workflows
 
 TOC 
-  - 5.4.1 Doc list / web site
+  - 5.4.1 Deliverables (website / docs)
   - 5.4.2 ChatGPT provides the best Getting Started for Github CI/CD
   - 5.4.3 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
   - 5.4.4 Analogy with the Amazon shopping list for drones 
@@ -65,15 +65,16 @@ TOC
 
 <br/>
 
-## 5.4.1 Doc list / website
+## 5.4.1 Deliverables (website / docs)
 
-
-- Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
-- [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- Tests
-  - [#422_(BINGO)\_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The content extracted from #421 for upload to the website.
+Website
   - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
 ![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24)
+
+Docs
+- Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
+- [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- [#422_(BINGO)\_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The content extracted from #421 for upload to the website.
 
 <br/>
 
