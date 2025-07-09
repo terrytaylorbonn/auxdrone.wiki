@@ -75,7 +75,7 @@ TOC
   - 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
   - 5.3.2 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
   - 5.3.3 Analogy with the Amazon shopping list for drones 
-  - xxxxxxxxxxxxxxxxxx5.3.4 Published vs "scraped" docs 
+
 
 
 
