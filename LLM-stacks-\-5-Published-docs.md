@@ -77,7 +77,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 
 ### Website
   - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
-![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24)
+![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24) (docs3.ziptieai.com reroutes to this site)
 
 ### Supporting docs
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
