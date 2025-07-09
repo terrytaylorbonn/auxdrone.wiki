@@ -7,7 +7,7 @@ TOC
 - 5.1 Doc delivery (published (web) vs "scraped" (LLM-based in-context))
 - 5.2 Published doc types
 - 5.3 Published doc content types (specific to LLM apps)
-- 5.4 Doc test ("Published (web) / QS /  prompt workflows") 25.0708
+- 5.4 Published doc test (web / QS /  prompt workflows") 25.0708
   - Delivery = web (5.1)
   - Type = QS (5.2)
   - Content = Prompt workflows (5.3)
@@ -60,7 +60,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
  
 <br/>
 
-# 5.4 Doc test ("Published (web) / QS /  prompt workflows") 25.0708 
+# 5.4 Published doc test (web / QS /  prompt workflows") 25.0708
 
 This was a proof of concept for the topics discussed in 5.1/5.2 above 
 - Doc delivery (5.1) = published (docs3.ziptieai.com) 
