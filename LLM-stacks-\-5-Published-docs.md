@@ -10,7 +10,7 @@
 - Future users will "shop online" (get info from an LLM) for their doc needs (no need for the bloated "brick and mortar" verbose published doc behemoths). 
 - Published (web) docs will still exist, but they will describe the prompts for workflows (see [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) for a demo).
 
-See also: 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
+See also: 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based) will describe **(WIP)** the options for getting the detailed workflow info into the LLM space (I think the best option for public LLMs is for the info to be (1) scraped during model training or (2) made directly available to the LLM via RAG, MCP, etc.).
 
 
 
