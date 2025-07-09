@@ -4,17 +4,17 @@
 
 
 TOC 
-- 5.1 Published vs "scraped" docs (web)
+- 5.1 Doc delivery (published (web) vs "scraped" (LLM-based in-context))
 - 5.2 Doc types
 - 5.3 Doc content types (specific to LLM apps)
-- 5.4 Doc test 25.0708 ("Web published / QS /  prompt workflows")
+- 5.4 Doc test ("Published (web) / QS /  prompt workflows") 25.0708
   - Published to web (5.1)
   - QS topics (5.2)
   - Prompt workflows (5.3)
 
 <br/>
 
-# 5.1 Published vs "scraped" docs
+# 5.1 Doc delivery (published (web) vs "scraped" (LLM-based in-context))
 
 "Published" means the traditional docs published online (such as docs3.ziptieai.com). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM. The web docs will just be directions on workflows: What prompt sequences to ask the LLM.
 
@@ -47,7 +47,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
  
 <br/>
 
-# 5.4 Doc test 25.0708 ("Web published / QS /  prompt workflows") 
+# 5.4 Doc test ("Published (web) / QS /  prompt workflows") 25.0708 
 
 This was a proof of concept for the topics discussed in 5.1/5.2 above 
 - Published Website content (for docs3.ziptieai.com) (5.0) 
