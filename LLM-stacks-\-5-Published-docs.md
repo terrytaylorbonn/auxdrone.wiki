@@ -16,7 +16,10 @@ Kind of like how Amazon scrapes all product knowledge, you get an in-context lis
 
 ------
 
-In the future, traditional (useful) info needs to be designed for "scraping" by the LLM. In any case, this how I see it possibly developing.
+SUMMARY: In the future
+- Detailed QS/GS product doc content is designed for "scraping" by the LLM. 
+- The web docs will just be directions on workflows: WHat prompt sequences to ask the LLM.
+In any case, this how I see it possibly developing.
 
 <br/>
 
