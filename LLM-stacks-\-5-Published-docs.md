@@ -50,9 +50,9 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 # 5.4 Doc test ("Published (web) / QS /  prompt workflows") 25.0708 
 
 This was a proof of concept for the topics discussed in 5.1/5.2 above 
-- Published Website content (for docs3.ziptieai.com) (5.0) 
-- Quick start (5.1) that describes
-- Prompt workflows (5.2)
+- Doc delivery (5.1) = published (docs3.ziptieai.com) 
+- Published doc type (5.1) = Quick start
+- Published doc content (5.2) = Prompt workflows
 
 TOC 
   - 5.4.1 Doc test files / web site
