@@ -76,8 +76,8 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 - Published doc content (5.3) = Prompt workflows
 
 ### Website
-  - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
-![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24) (docs3.ziptieai.com reroutes to this site)
+  - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) (docs3.ziptieai.com reroutes to this site)<br/> 
+![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24) 
 
 ### Supporting docs
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
