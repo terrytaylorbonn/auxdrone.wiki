@@ -5,8 +5,8 @@
 
 TOC 
 - 5.1 Published vs "scraped" docs (web)
-- 5.2 Traditional documentation deliverables (QS)
-- 5.3 Doc topics specific to LLM apps (prompt workflows)
+- 5.2 Doc types
+- 5.3 Doc content types (specific to LLM apps)
 - 5.4 Doc test 25.0708 ("Web published / QS /  prompt workflows")
   - Published to web (5.1)
   - QS topics (5.2)
@@ -23,16 +23,17 @@ The LLM side gets its info traditionally by "[scraping docs](https://github.com/
 
 <br/>
 
-# 5.2 Traditional documentation deliverables
-- **Quick starts / Getting started** **** see 5.3 ****
+# 5.2 Doc types
+- **Quick starts (see 5.3 doc test example)**
+- Getting started 
 - Agent API Reference
 - Agent Programmers guide
 
 <br/>
 
-# 5.3 Doc topics specific to LLM apps
+# 5.3 Doc content types (specific to LLM apps)
 Probably topics that can not be easily scraped. But you can maybe scrape it all in the near future.
-- **Prompt workflow docs** **** see 5.3 ****. Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
+- **Prompt workflow docs (see 5.3 doc test example)**. Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
 - Local LLM config 
 - Security
 - Frontends
