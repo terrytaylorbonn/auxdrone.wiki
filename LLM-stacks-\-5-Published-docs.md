@@ -4,15 +4,17 @@
 
 
 TOC 
-- 5.0 Published vs "scraped" docs (web)
-- 5.1 Traditional documentation deliverables (QS)
-- 5.2 Doc topics specific to LLM apps (prompt workflows)
-- 5.3 "Web published / QS /  prompt workflows" doc test 25.0708 
-
+- 5.1 Published vs "scraped" docs (web)
+- 5.2 Traditional documentation deliverables (QS)
+- 5.3 Doc topics specific to LLM apps (prompt workflows)
+- 5.4 Doc test 25.0708 ("Web published / QS /  prompt workflows")
+  - Published to web (5.1)
+  - QS topics (5.2)
+  - Prompt workflows (5.3)
 
 <br/>
 
-# 5.0 Published vs "scraped" docs
+# 5.1 Published vs "scraped" docs
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
 But these docs dont need to be the bloated "brick and mortar" behemoths they once were, because users want to "shop online" for their info needs. Shop online = get the info from an LLM. The web docs will just be directions on workflows: What prompt sequences to ask the LLM.
@@ -22,7 +24,7 @@ The LLM side gets its info traditionally by "[scraping docs](https://github.com/
 
 <br/>
 
-# 5.1 Traditional documentation deliverables
+# 5.2 Traditional documentation deliverables
 - Websites (such as docs3.ziptieai.com)
 - **Quick starts / Getting started** **** see 5.3 ****
 - Agent 
@@ -31,7 +33,7 @@ The LLM side gets its info traditionally by "[scraping docs](https://github.com/
 
 <br/>
 
-# 5.2 Doc topics specific to LLM apps
+# 5.3 Doc topics specific to LLM apps
 Probably topics that can not be easily scraped. But you can maybe scrape it all in the near future.
 - **Prompt workflow docs** **** see 5.3 ****. Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
 - Local LLM config 
@@ -47,7 +49,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
  
 <br/>
 
-# 5.3 "Web published / QS /  prompt workflows" doc test 25.0708 
+# 5.4 Doc test 25.0708 ("Web published / QS /  prompt workflows") 
 
 This was a proof of concept for the topics discussed in 5.1/5.2 above 
 - Published Website content (for docs3.ziptieai.com) (5.0) 
@@ -55,17 +57,17 @@ This was a proof of concept for the topics discussed in 5.1/5.2 above
 - Prompt workflows (5.2)
 
 TOC 
-  - 5.3.1 Doc test files / web site
-  - 5.3.2 ChatGPT provides the best Getting Started for Github CI/CD
-  - 5.3.3 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
-  - 5.3.4 Analogy with the Amazon shopping list for drones 
+  - 5.4.1 Doc test files / web site
+  - 5.4.2 ChatGPT provides the best Getting Started for Github CI/CD
+  - 5.4.3 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
+  - 5.4.4 Analogy with the Amazon shopping list for drones 
 
 
 
 
 <br/>
 
-## 5.3.1 Doc test files / website
+## 5.4.1 Doc test files / website
 
 
 
@@ -81,7 +83,7 @@ Doc list
 
 
 
-## 5.3.2 ChatGPT provides the best Getting Started for Github CI/CD
+## 5.4.2 ChatGPT provides the best Getting Started for Github CI/CD
 
 If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me personally the Github docs have very little use for beginners (they will only confuse you). But with GPT, you can make progress. Fast. **If you know what questions (prompts) to ask!**  
 
@@ -89,7 +91,7 @@ If you are new to Github, and you try to follow the directions on the Github web
 
 
 
-## 5.3.3 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
+## 5.4.3 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
 
 I dont know how GPT did it, but I realized that this is how content needs to be delivered in the future. But you will still need a website that describes basic prompt workflows. So I decided to do a test: 
 1. Create the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
@@ -101,7 +103,7 @@ Thats the basic idea. Remember though, that the text on the website is just a sm
 
 <br/>
 
-## 5.3.4 Analogy with the Amazon shopping list for drones 
+## 5.4.4 Analogy with the Amazon shopping list for drones 
 
 Check out the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) I created for my drones a year ago. Before Amazon, you would have to  
 - build the list (much more complicted to find all the parts back then, the alternatives, etc)
