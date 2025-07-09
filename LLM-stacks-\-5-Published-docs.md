@@ -14,7 +14,6 @@ TOC
 
 # 5.0 Published vs "scraped" docs
 
-Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. 
 
@@ -49,7 +48,7 @@ In any case, this how I see it possibly developing.
 
 # 5.2 Doc topics specific to LLM apps
 Probably topics that can not be easily scraped. But you can maybe scrape it all in the near future.
-- **Prompt workflow docs** **** see 5.3 ****
+- **Prompt workflow docs** **** see 5.3 ****. Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
 - Local LLM config 
 - Security
 - Frontends
