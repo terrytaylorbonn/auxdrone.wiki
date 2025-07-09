@@ -2,6 +2,12 @@
 
 <br/>
 
+The LLM side gets its info traditionally by "[scraping docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs)", meaning that the docs (info, such as docx files) are scraped from source source (perhaps by bots) and integrated into the LLM knowledge space. That knowledge can then be delivered in response to prompts in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service. Kind of like how Amazon scrapes all product knowledge, you get an in-context list of your needs by simply entering into the AI tool (Amazon product search).
+
+See also: 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (web-based)
+
+<br/>
+
 The new AI doc paradigm. Delivered to you in-context in your dev environment (just like Amazon delivers to your home).
 - Doc content is created specifically to be scraped, repackaged, and presented to the user by AI-based tools (chatbots like ChatGPT).
 - In the future, LLM dev tools might just auto-update scraped docs (product dev teams only have to publish the content; the LLMs will automatically take care of the rest). Perhaps websites will be designed for AI (see [llms.txt](https://llmstxt.org/)).
