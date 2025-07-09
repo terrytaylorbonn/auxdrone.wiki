@@ -2,6 +2,16 @@
 
 <br/>
 
+
+TOC 
+- 5.0 CONCEPTS 
+- 5.1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
+- 5.2 Traditional documentation deliverables
+- 5.3 Documentation topics specific to LLM apps
+
+
+<br/>
+
 ## 5.0 CONCEPTS 
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. 
