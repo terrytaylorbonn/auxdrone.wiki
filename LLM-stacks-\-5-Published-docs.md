@@ -27,7 +27,7 @@ If you are new to Github, and you try to follow the directions on the Github web
 
 ## 5.0b The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
 
-I dont know how GPT did it, but I quickly realized that this is how content needs to be delivered in the future. But you will still need a website that describes basic prompt workflows. So I decided to do a test: 
+I dont know how GPT did it, but I realized that this is how content needs to be delivered in the future. But you will still need a website that describes basic prompt workflows. So I decided to do a test: 
 1. Create the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 1. Extract the content to a markdown file (GPT can not do this directly, but can create the Python script).
 1. Ask GPT to add the content to the local website source in VSCode **(GPT made some mistakes, which I had to fix, but I hope that in the near future I can test if GPT can do this correctly with prompts that include directions to avoid these mistakes).**
