@@ -13,7 +13,25 @@ TOC
 
 <br/>
 
-## 5.0 CONCEPTS 
+
+
+## 5.0a Doc [#421_(BINGO)\_git_cicd_GPT_v02_25.0704](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) contains step-by-step ChatGPT directions for getting started with Github CI/CD
+
+If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me personally the Github docs has very little user for beginners (it will only confuse you). But with GPT, you can make progress. Fast.  
+
+I dont know how GPT did it, but I quickly realized that this is how content needs to be delivered. Still though, you need a website where you tell the user the recommended basic prompt workflow. So I decided to do a test of 
+1. Creating the prompt workflow doc #422 (from the lab notes doc #421).
+1. Extracting the content to a markdown file (GPT can not do this).
+1. Asking GPT to add the content to the local website source in VSCode **(GPT made some major mistakes, which I had to fix, but I hope that in the near future I can test if GPT can do this correctly with prompts that include directions to avoid problems).**
+1. I deployed the latest version to Render (I hope GPT can do such tasks in the future).
+
+Thats the basic idea. Remember though, that the text on the website is just a small portion of test text.
+
+<br/>
+
+
+
+## 5.0b Concepts 
 
 "Published" means the traditional docs published online. Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need. 
 
@@ -34,7 +52,7 @@ In any case, this how I see it possibly developing.
 
 <br/>
 
-## 5.0b Analogy with the Amazon shopping list for drones 
+## 5.0c Analogy with the Amazon shopping list for drones 
 
 Check out the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) I created for my drones a year ago. Before Amazon, you would have to  
 - build the list (much more complicted to find all the parts back then, the alternatives, etc)
@@ -57,13 +75,11 @@ Doc list
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
 - [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - Tests
+  - [#422_(BINGO)_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The content extracted from #421 for upload to the website.
   - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
 ![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24)
-  - [#422_(BINGO-FAIL)\_docx_to_markdown_CPLT-GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-  - [#421_EXTRACT_25.0707_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <br/>
-
 
 
 ## 5.2 Traditional documentation deliverables
