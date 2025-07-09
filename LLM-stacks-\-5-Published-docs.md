@@ -125,7 +125,7 @@ Check out the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/S
 - review any updates, changes, etc and add to your list
 Now you just need Amazon part #s. 
 
-Amazon may not give you step-by-step directions to put all the parts together, but they do provide lots of AI functionality (releated parts, recommended alternatives, etc). Just like it became important to for parts manufacturers to get listed on Amazon and provide all the required info, so it will for SW in the future with AI LLMs.
+Amazon may not give you step-by-step directions to put all the parts together, but they do provide lots of AI functionality (releated parts, recommended alternatives, etc). Just like it became important to for parts manufacturers to get listed on Amazon and provide all the required info, so it will be for SW docs in the future with AI LLMs.
 
 ![image](https://github.com/user-attachments/assets/3aa9529b-a048-400d-922a-ac97116aaa0d)
 
