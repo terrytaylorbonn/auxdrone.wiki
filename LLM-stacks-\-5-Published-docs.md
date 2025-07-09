@@ -4,7 +4,7 @@
 
 
 TOC 
-- 5.0 Published vs "scraped" docs
+- 5.0 Published vs "scraped" docs (web)
 - 5.1 Traditional documentation deliverables (QS)
 - 5.2 Doc topics specific to LLM apps (prompt workflows)
 - 5.3 "Web published / QS /  prompt workflows" doc test 25.0708 
