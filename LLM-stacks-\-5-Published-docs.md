@@ -47,6 +47,8 @@ Amazon may not give you step-by-step directions to put all the parts together, b
 ![image](https://github.com/user-attachments/assets/3aa9529b-a048-400d-922a-ac97116aaa0d)
 
 
+<br/>
+
 ## 5.1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 
 Basic concept: Published docs focus on the prompt chains needed to accomplish tasks with a AI co-pilot (prompt docs could be extracted from the [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the (in-context and in response to user question) details.
