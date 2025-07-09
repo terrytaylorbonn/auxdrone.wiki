@@ -12,7 +12,7 @@ TOC
   - Type = QS (5.2)
   - Content = Prompt workflows (5.3)
 - 5.5 Summary
-  - ChatGPT provides the best Getting Started for Github CI/CD
+  - ChatGPT (+ prompt workflows QS webpages) provides the best Getting Started for Github CI/CD
   - The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
   - Analogy with the Amazon shopping list for drones
 
@@ -85,9 +85,9 @@ Supporting docs
 
 
 
-## ChatGPT provides the best Getting Started for Github CI/CD
+## ChatGPT (+ prompt workflows QS webpages) provides the best Getting Started for Github CI/CD
 
-If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me personally the Github docs have very little use for beginners (they will only confuse you). But with GPT, you can make progress. Fast. **If you know what questions (prompts) to ask!**  
+If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me the Github docs have very little use for beginners (they will only confuse you). But with GPT, you can make progress. Fast. **If you know what questions (prompts) to ask!**  
 
 <br/>
 
