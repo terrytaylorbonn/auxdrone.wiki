@@ -6,7 +6,7 @@
 TOC 
 - 5.1 Traditional documentation deliverables
 - 5.2 Documentation topics specific to LLM apps
-- 5.3 QS/GS prompt workflow doc test 25.0708
+- 5.3 "QS/GS prompt workflow doc" creation/web-deployment test 25.0708 
 
 
 <br/>
@@ -37,7 +37,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
  
 <br/>
 
-## 5.3 QS/GS prompt workflow doc test 25.0708 
+## 5.3 "QS/GS prompt workflow doc" creation/web-deployment test 25.0708 
 
 This was a proof of concept for the topics discussed in 5.1/5.2 above 
 - Website content (for docs3.ziptieai.com) (5.1) 
