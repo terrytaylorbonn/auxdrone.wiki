@@ -71,15 +71,31 @@ This was a proof of concept for the topics discussed in 5.1/5.2 above
 - Prompt workflows (5.2)
 
 TOC 
+  - 5.3.5 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
   - 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
   - 5.3.2 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
   - 5.3.3 Analogy with the Amazon shopping list for drones 
   - xxxxxxxxxxxxxxxxxx5.3.4 Published vs "scraped" docs 
-  - 5.3.5 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 
 
 
 <br/>
+
+## 5.3.5 List of docs for Web-based prompt workflow auto-deployment test
+
+
+
+Doc list 
+- Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
+- [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- Tests
+  - [#422_(BINGO)_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The content extracted from #421 for upload to the website.
+  - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
+![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24)
+
+<br/>
+
+
 
 ## 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
 
@@ -118,19 +134,6 @@ Amazon may not give you step-by-step directions to put all the parts together, b
 
 
 
-## 5.3.5 List of docs for Web-based prompt workflow auto-deployment test
-
-
-
-Doc list 
-- Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
-- [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- Tests
-  - [#422_(BINGO)_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The content extracted from #421 for upload to the website.
-  - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
-![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24)
-
-<br/>
 
 
 
