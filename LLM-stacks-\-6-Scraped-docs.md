@@ -9,6 +9,7 @@ The new AI doc paradigm. Delivered to you in-context in your dev environment (ju
 
 Karpathy:
 - "If we can [make docs legible to LLMS](https://youtu.be/LCEmiRjPEtQ?t=2144), it will unlock" a huge potential.* 
+
 but...
 - "have to change docs.. because LLM can not click" https://youtu.be/LCEmiRjPEtQ?t=2153
 
