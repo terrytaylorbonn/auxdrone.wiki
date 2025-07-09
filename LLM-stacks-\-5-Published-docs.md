@@ -70,8 +70,8 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 
 # 5.4 Published doc test (web / QS /  prompt workflows") 25.0708
 
-### Proof of concept for the topics discussed in 5.1-3 
-- Doc delivery (5.1) = Published (docs3.ziptieai.com) 
+### Proof of concept for  
+- Doc delivery Published (to docs3.ziptieai.com) 
 - Published doc type (5.2) = Quick start (for Github CI/CD)
 - Published doc content (5.3) = Prompt workflows
 
