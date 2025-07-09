@@ -8,9 +8,9 @@ TOC
 - 5.2 Doc types
 - 5.3 Doc content types (specific to LLM apps)
 - 5.4 Doc test ("Published (web) / QS /  prompt workflows") 25.0708
-  - Published to web (5.1)
-  - QS topics (5.2)
-  - Prompt workflows (5.3)
+  - Delivery = web (5.1)
+  - Type = QS (5.2)
+  - Content = Prompt workflows (5.3)
 
 <br/>
 
