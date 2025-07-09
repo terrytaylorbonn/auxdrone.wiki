@@ -71,7 +71,7 @@ This was a proof of concept for the topics discussed in 5.1/5.2 above
 - Prompt workflows (5.2)
 
 TOC 
-  - 5.3.5 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
+  - 5.3.5 Doc test files / web site
   - 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
   - 5.3.2 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
   - 5.3.3 Analogy with the Amazon shopping list for drones 
@@ -81,7 +81,7 @@ TOC
 
 <br/>
 
-## 5.3.5 List of docs for Web-based prompt workflow auto-deployment test
+## 5.3.5 Doc test files / website
 
 
 
