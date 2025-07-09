@@ -18,7 +18,7 @@ TOC
 
 ## 5.0a Doc [#421](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) contains step-by-step ChatGPT directions for getting started with Github CI/CD
 
-If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me personally the Github docs has very little user for beginners (it will only confuse you). But with GPT, you can make progress. Fast.  
+If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me personally the Github docs havevery little use for beginners (they will only confuse you). But with GPT, you can make progress. Fast. **If you know what questions (prompts) to ask!**  
 
 I dont know how GPT did it, but I quickly realized that this is how content needs to be delivered. Still though, you need a website where you tell the user the recommended basic prompt workflow. So I decided to do a test of 
 1. Creating the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
