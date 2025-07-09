@@ -76,7 +76,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 - [#422_(BINGO)\_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How the content (prompt workflows) were extracted from the lab notes docx into markdown.
 - [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters 6,7 (how the markdown was added to the website).
 
-### Basic test workflow: 
+### Basic test workflow
 1. Create the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 1. Extract **A LIMITED PORTION OF THE CONTENT** (enough for a test) to a markdown file (GPT can not do this directly, but can create the Python script).
 1. Ask GPT to add the content to the local website source in VSCode **(GPT made some mistakes, which I had to fix, but I hope that in the near future I can test if GPT can do this correctly with prompts that include directions to avoid these mistakes).**
