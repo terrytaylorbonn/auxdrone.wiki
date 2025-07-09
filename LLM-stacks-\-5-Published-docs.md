@@ -6,12 +6,12 @@
 TOC 
 - 5.1 Traditional documentation deliverables
 - 5.2 Documentation topics specific to LLM apps
-- 5.3 
-  - 5.3.1 0a ChatGPT provides the best Getting Started for Github CI/CD
-  - 5.3.2 0b The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
-  - 5.3.3 0d Analogy with the Amazon shopping list for drones 
-  - 5.3.4 0c Published vs "scraped" docs 
- - 5.3.5 1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
+- 5.3 QS/GS prompt workflow doc test 25.0708
+  - 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
+  - 5.3.2 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
+  - 5.3.3 Analogy with the Amazon shopping list for drones 
+  - 5.3.4 Published vs "scraped" docs 
+  - 5.3.5 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 
 
 <br/>
@@ -27,9 +27,8 @@ TOC
 <br/>
 
 # 5.2 Documentation topics specific to LLM apps
-Probably topics that can not be easily scraped.. But you can maybe scrape it all in the near future.
-- Workflows
-- Prompt docs 
+Probably topics that can not be easily scraped. But you can maybe scrape it all in the near future.
+- **Prompt workflow docs**
 - Local LLM config 
 - Security
 - Frontends
@@ -44,6 +43,8 @@ Probably topics that can not be easily scraped.. But you can maybe scrape it all
 <br/>
 
 ## 5.3 QS/GS prompt workflow docs 
+
+<br/>
 
 ## 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
 
