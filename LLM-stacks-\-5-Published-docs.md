@@ -6,7 +6,7 @@
 
 **Published docs** are published online to a website. 
 - They are traditionally "brick and mortar" docs (you visit them and have to rummage around to find the info you need). 
-- But an LLM delivers the in info you need in-situ, in-context. You ask a question and get the answer (see [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for a demo of this for doing basic Github CI/CD workflows).
+- But an LLM delivers the info you need in-situ, in-context. You ask a question and get the answer (see [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for a demo of this for doing basic Github CI/CD workflows).
 - Future users will "shop online" (get info from an LLM) for their doc needs (no need for the bloated "brick and mortar" verbose published doc behemoths). 
 - So published (web) docs will still exist, but they will describe the LLM prompts for workflows (see [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) for a demo).
 
