@@ -7,22 +7,21 @@ TOC
 - 5.1 Doc delivery (published (web) vs "scraped" (LLM-based in-context))
 - 5.2 Published doc types
 - 5.3 Published doc content types (specific to LLM apps)
-- 5.4 Published doc test (web / QS /  prompt workflows") 25.0708
-  - Delivery = web (5.1)
-  - Type = QS (5.2)
-  - Content = Prompt workflows (5.3)
+- 5.4 Published doc test (web / QS / prompt workflows") 25.0708
+  - Proof of concept for the topics discussed in 5.1-3 
+  - Website
+  - Supporting docs
+  - Basic text workflow
 - 5.5 Summary
   - ChatGPT (+ prompt workflows QS webpages) provides the best Getting Started for Github CI/CD
   - The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
   - Analogy with the Amazon shopping list for drones
 
-
-
-
-
-
-
-
+<!-- 
+  - Delivery = web (5.1)
+  - Type = QS (5.2)
+  - Content = Prompt workflows (5.3)
+-->
 
 
 <br/>
@@ -62,22 +61,22 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 
 # 5.4 Published doc test (web / QS /  prompt workflows") 25.0708
 
-This was a proof of concept for the topics discussed in 5.1-3 above 
+### Proof of concept for the topics discussed in 5.1-3 
 - Doc delivery (5.1) = Published (docs3.ziptieai.com) 
 - Published doc type (5.2) = Quick start (for Github CI/CD)
 - Published doc content (5.3) = Prompt workflows
 
-Website
+### Website
   - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
 ![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24)
 
-Supporting docs
+### Supporting docs
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
 - [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The lab notes for a QS for Github CI/CD using GPT.
 - [#422_(BINGO)\_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How the content (prompt workflows) were extracted from the lab notes docx into markdown.
 - [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters 6,7 (how the markdown was added to the website).
 
-Basic test workflow: 
+### Basic test workflow: 
 1. Create the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 1. Extract **A LIMITED PORTION OF THE CONTENT** (enough for a test) to a markdown file (GPT can not do this directly, but can create the Python script).
 1. Ask GPT to add the content to the local website source in VSCode **(GPT made some mistakes, which I had to fix, but I hope that in the near future I can test if GPT can do this correctly with prompts that include directions to avoid these mistakes).**
