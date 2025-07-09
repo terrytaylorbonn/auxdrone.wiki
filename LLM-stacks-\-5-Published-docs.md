@@ -19,7 +19,7 @@ TOC
 
 # 5.1 Traditional documentation deliverables
 - Websites (such as docs3.ziptieai.com)
-- Quick starts / Getting started
+- **Quick starts / Getting started**
 - Agent 
   - API Reference
   - Programmers guide
@@ -42,7 +42,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
  
 <br/>
 
-## 5.3 QS/GS prompt workflow docs 
+## 5.3 QS/GS prompt workflow doc test 25.0708 
 
 <br/>
 
