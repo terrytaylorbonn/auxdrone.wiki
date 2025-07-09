@@ -4,8 +4,9 @@
 
 
 TOC 
-- 5.0 CONCEPTS 
-- 5.0b Analogy with the Amazon shopping list for drones 
+- 5.0a Doc #421 contains step-by-step ChatGPT directions for getting started with Github CI/CD
+- 5.0b Concepts 
+- 5.0c Analogy with the Amazon shopping list for drones 
 - 5.1 Web-based docs that provide prompts for co-pilot LLMs to do basic target SW workflows
 - 5.2 Traditional documentation deliverables
 - 5.3 Documentation topics specific to LLM apps
