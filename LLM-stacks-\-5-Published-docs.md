@@ -11,6 +11,8 @@ TOC
   - Delivery = web (5.1)
   - Type = QS (5.2)
   - Content = Prompt workflows (5.3)
+- 5.5 Summary
+
 
 <br/>
 
@@ -54,33 +56,24 @@ This was a proof of concept for the topics discussed in 5.1/5.2 above
 - Published doc type (5.1) = Quick start
 - Published doc content (5.2) = Prompt workflows
 
-TOC 
-  - 5.4.1 Deliverables (website / docs)
-  - 5.4.2 ChatGPT provides the best Getting Started for Github CI/CD
-  - 5.4.3 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
-  - 5.4.4 Analogy with the Amazon shopping list for drones 
-
-
-
-
-<br/>
-
-## 5.4.1 Deliverables (website / docs)
-
 Website
   - [three91-lsfusion-docusaurus.onrender.com/test421ddd](https://three91-lsfusion-docusaurus.onrender.com/test421ddd/) <br/> 
 ![image](https://github.com/user-attachments/assets/32ec5b98-4a78-4474-aea4-333e66ecca24)
 
-Docs
+Supporting docs
 - Substack article https://ziptieai.substack.com/p/recent-lessons-learned-about-ai
 - [#414_(BINGO)\_docusaurus_api_prompt_docs_GPT-CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - [#422_(BINGO)\_extract_docx_to_markdown_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The content extracted from #421 for upload to the website.
 
 <br/>
 
+# 5.5 Summary
+
+<br/>
 
 
-## 5.4.2 ChatGPT provides the best Getting Started for Github CI/CD
+
+## 5.5.1 ChatGPT provides the best Getting Started for Github CI/CD
 
 If you are new to Github, and you try to follow the directions on the Github website, then I wish you luck. To me personally the Github docs have very little use for beginners (they will only confuse you). But with GPT, you can make progress. Fast. **If you know what questions (prompts) to ask!**  
 
@@ -88,7 +81,7 @@ If you are new to Github, and you try to follow the directions on the Github web
 
 
 
-## 5.4.3 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
+## 5.5.2 The only docs required on a Github CI/CD GS website are the prompt workflows (to ask GPT)
 
 I dont know how GPT did it, but I realized that this is how content needs to be delivered in the future. But you will still need a website that describes basic prompt workflows. So I decided to do a test: 
 1. Create the prompt workflow doc #422 (from the lab notes doc [#421_(BINGO)\_git_cicd_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
@@ -100,7 +93,7 @@ Thats the basic idea. Remember though, that the text on the website is just a sm
 
 <br/>
 
-## 5.4.4 Analogy with the Amazon shopping list for drones 
+## 5.5.3 Analogy with the Amazon shopping list for drones 
 
 Check out the [shopping list](https://github.com/terrytaylorbonn/auxdrone/wiki/Shopping-list) I created for my drones a year ago. Before Amazon, you would have to  
 - build the list (much more complicted to find all the parts back then, the alternatives, etc)
