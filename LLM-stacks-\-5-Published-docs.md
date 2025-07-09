@@ -42,7 +42,7 @@ Probably topics that can not be easily scraped. But you can maybe scrape it all 
 This was a proof of concept for the topics discussed in 5.1/5.2 above 
 - Website content (for docs3.ziptieai.com) (5.1) 
 - Quick start (5.1) that describes
-- Prompt workflow (5.2)
+- Prompt workflows (5.2)
 
 TOC 
   - 5.3.1 ChatGPT provides the best Getting Started for Github CI/CD
