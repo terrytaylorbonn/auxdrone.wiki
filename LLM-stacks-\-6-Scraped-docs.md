@@ -1,9 +1,10 @@
-25.0710 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0711 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 ### ******* Work in progress *******
 
 see [#426_algolia_v01_25.0710.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- [four26-algolia.onrender.com](https://four26-algolia.onrender.com/docs/authentication). 25.0711. Docusaurus basic site created with GPT. Got the Algolia indexes working, but the crawl failed (see #426). Then tried with Copilot .. total failure.
 <br/>
 
 **Scraped docs** means LLM content that is typically scraped from source (perhaps by bots) and integrated into the LLM knowledge space. That knowledge can then be delivered in response to prompts in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service. Kind of like how Amazon scrapes all product knowledge, you get an in-context list of your needs by simply entering into the AI tool (Amazon product search).
