@@ -4,7 +4,7 @@
 <br/>
 
 Current sites:
-- [four26-algolia.onrender.com](https://four26-algolia.onrender.com/docs/authentication). 25.0711. Docusaurus basic site created with GPT. Got the Algolia indexes working, but the crawl failed (see #426). Then tried with Copilot .. total failure. 
+- [four26-algolia.onrender.com](https://four26-algolia.onrender.com/docs/authentication). 25.0711. Docusaurus basic site created with GPT. Got the Algolia indexes working, but the crawl failed (see [#426](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). Then tried with Copilot .. total failure. 
 - [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). Docusaurus site. Pages of info are copied directly from this wiki to Docusaurus (works quite well).
 - [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). Mkdocs site. Full featured website. The problem with Mkdocs is that copied content from this wiki requires a lot of rework, so (for now) I am sticking with Docusaurus.
 - [docs.ziptieai.com](https://docs.ziptieai.com). Old RTD deploy. Content is for drones (outdated). 
