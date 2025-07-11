@@ -4,7 +4,7 @@
 ### ******* Work in progress *******
 
 see [#426_algolia_v01_25.0710.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- [four26-algolia.onrender.com](https://four26-algolia.onrender.com/docs/authentication). 25.0711. Docusaurus basic site created with GPT. Got the Algolia indexes working, but the crawl failed (see #426). Then tried with Copilot .. total failure.
+- Test site at [four26-algolia.onrender.com](https://four26-algolia.onrender.com/docs/authentication). 25.0711. Docusaurus basic site created with GPT. Got the Algolia indexes working, but the crawl failed (see #426). Then tried with Copilot .. total failure. I realize searching is not scraping.... but just curious if I could specify in a prompt where to find the info required.... but then that it probably blocked from bots. Just experimenting....
 <br/>
 
 **Scraped docs** means LLM content that is typically scraped from source (perhaps by bots) and integrated into the LLM knowledge space. That knowledge can then be delivered in response to prompts in context (for example, by Copilot in VSCode). Not brick and mortar, but personalized in-context on-site service. Kind of like how Amazon scrapes all product knowledge, you get an in-context list of your needs by simply entering into the AI tool (Amazon product search).
