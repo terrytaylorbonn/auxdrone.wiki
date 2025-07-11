@@ -3,7 +3,7 @@
 
 ### ******* Work in progress *******
 
-see [#426_algolia_v01_25.0710.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+see [#426_algolia_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - Test site at [four26-algolia.onrender.com](https://four26-algolia.onrender.com/docs/authentication). 25.0711. Docusaurus basic site created with GPT. Got the Algolia indexes working, but the crawl failed (see #426). Then tried with Copilot .. total failure. I realize searching is not scraping.... but just curious if I could specify in a prompt where to find the info required.... but then that it probably blocked from bots. Just experimenting....
 <br/>
 
