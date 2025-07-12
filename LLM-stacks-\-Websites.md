@@ -1,7 +1,9 @@
-25.0711 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0712 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/>
+
+These are test websites (not the main ziptieai.com website). On these I am exploring (as one does in a sandbox) various website tech, mainly for doc websites (docs.main-url.com). I still need to add DNS routes to the onrender.com URL sites.
 
 Current sites:
 - [four27-my-docs-site.onrender.com](https://four27-my-docs-site.onrender.com/) (see [#427](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 25.0711. This file is for SEO/Algolia tests. The source files were copied from #391 v2.ziptieai.com. 
