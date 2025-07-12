@@ -6,7 +6,7 @@
 These are test websites (not the main ziptieai.com website). On these I am exploring (as one does in a sandbox) various website tech, mainly for doc websites (docs.main-url.com). I still need to add DNS routes to the onrender.com URL sites.
 
 Current sites:
-- [four27-my-docs-site.onrender.com](https://four27-my-docs-site.onrender.com/) (see [#427](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 25.0711. This file is for SEO/Algolia tests. The source files were copied from #391 v2.ziptieai.com. 
+- [four27-my-docs-site.onrender.com](https://four27-my-docs-site.onrender.com/) (see [#427](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 25.0711. This file is for SEO/Algolia tests on a "clean" docusaurus deploy. The source files were copied from #391 v2.ziptieai.com. 
 - [four26-algolia.onrender.com](https://four26-algolia.onrender.com/docs/authentication) (see [#426](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). 25.0711. Docusaurus basic site created with GPT. Got the Algolia indexes working, but the crawl failed. Then tried with Copilot .. total failure. 
 - [docs3.ziptieai.com](https://docs3.ziptieai.com) (redirect). Docusaurus site. Pages of info are copied directly from this wiki to Docusaurus (works quite well).
 - [docs4.ziptieai.com](https://docs4.ziptieai.com) (redirect). Mkdocs site. Full featured website. The problem with Mkdocs is that copied content from this wiki requires a lot of rework, so (for now) I am sticking with Docusaurus.
