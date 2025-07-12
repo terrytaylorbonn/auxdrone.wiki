@@ -10,7 +10,7 @@ The following is on overview of the "[AI LLM stacks](https://github.com/terrytay
 
 **PROJECT DOCS.** 
 - [Test websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) for exploring (as one does in a sandbox) various website tech, mainly for doc websites (docs.main-url.com)
-- [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Lab notes (docx files). 
+- [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) lab notes (docx files). 
 
 **STACK DEV.** Following Youtube video and/or dev LLM chat instructions.  
 - 2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). 
