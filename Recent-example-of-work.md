@@ -11,7 +11,7 @@
 Recently I was the principal technical writer for the API of a blockchain startup. I wrote the original complete set of very technical documentation with minimal assistance.
 
 The documentation I created is not public. However, 
-- This document shows a redacted version of the internal summary of that documentation. 
+- This document shows a redacted version of the documentation plan. 
 - During a video interview I could share my screen and describe the documentation in detail (I worked on my own PC during this project, so I have all the files).
 
 The documentation is 150MB and includes
