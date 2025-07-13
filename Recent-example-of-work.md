@@ -8,8 +8,6 @@
 
 <br/>
 
-A recent example of my work 
-
 Recently I was the principal technical writer for the API of a blockchain startup. I wrote the original complete set of very technical documentation with minimal assistance.
 
 The documentation I created is not public. However, 
@@ -22,6 +20,12 @@ The documentation is 150MB and includes
 - A manually edited Swagger file (6000 lines).
 
 <img width="1035" height="368" alt="image" src="https://github.com/user-attachments/assets/81a4c814-69d3-4311-bd3c-348cdbbc1067" />
+
+*Before the blockchain project the majority of the docs I wrote for various projects were confidential. Examples of my work from more than 8 years ago are available at [github.com/terrytaylorbiz/portfolio](https://github.com/terrytaylorbiz/portfolio).*
+
+<img width="1024" height="910" alt="image" src="https://github.com/user-attachments/assets/aea42f13-75b4-4443-9a0a-a225aee53afc" />
+
+<img width="1045" height="1003" alt="image" src="https://github.com/user-attachments/assets/8861f2e4-da53-4865-93d0-33beb3c2443e" />
 
 
 
