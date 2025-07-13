@@ -2,7 +2,7 @@
 
 <br/>
 
-The following is on overview of the "[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)" section of the wiki (see in the panel on the right). This is a very methodical, structured, and organized approach (WIP) to learning, researching, testing, and documenting AI LLM stacks. This is how I work. 
+The following is on overview of the "[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)" section of this wiki (see in the panel on the right). This is a very methodical, structured, and organized approach (WIP) to learning, researching, testing, and documenting AI LLM stacks. This is how I work. 
 
 *For this long term personal development project, the focus is on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (internal planning docx #499 provides a rough overview). But for a customer project, the wiki would just be an intermediary step in creating the core deliverables (tech docs). [I am looking for a job](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).*
 
