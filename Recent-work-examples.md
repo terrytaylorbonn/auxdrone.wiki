@@ -1,4 +1,4 @@
-25.0713 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0714 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/>
@@ -10,8 +10,8 @@
 
 Recently I was the principal technical writer for the API of a blockchain startup. I wrote the original complete set of very technical documentation with minimal assistance.
 
-The documentation I created is not public. However, 
-- **This document shows redacted screenshots (below) of the documentation plan.** 
+The documentation I created is not public. However,  
+- **This wiki page shows (below) redacted screenshots of the documentation plan.** 
 - During a video interview I could share my screen and describe the documentation in detail (I worked on my private PC during this project).
 
 The documentation is 150MB and includes
