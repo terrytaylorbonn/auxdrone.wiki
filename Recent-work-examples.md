@@ -11,7 +11,7 @@
 Recently I was the principal technical writer for the API of a blockchain startup. I wrote the original complete set of very technical documentation with minimal assistance.
 
 The documentation I created is not public. However,  
-- **The wiki page shows (below) redacted screenshots of the documentation plan.** 
+- **The (redacted) documentation plan outline is shown below.** 
 - During a video interview I could share my screen and describe the documentation in detail (I worked on my private PC during this project).
 
 The documentation is 150MB and includes
