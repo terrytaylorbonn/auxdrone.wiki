@@ -12,7 +12,7 @@ Recently I was the principal technical writer for the API of a blockchain startu
 
 The documentation I created is not public. However,  
 - **The (redacted) documentation plan outline is shown below.** 
-- During a video interview I could share my screen and describe the documentation in detail (I worked on my private PC during this project).
+- During a video interview I could share my screen and describe the documentation in detail (I worked on my personal PC during this project).
 
 The documentation is 150MB and includes
 - 20 Microsoft Word documents. 
