@@ -18,7 +18,7 @@
 - 1 [Demos](LLM-stacks-%5C-1-Demos) (Youtube) 
   - 1.1 [Full demos](LLM-stacks-%5C-1.1-Full-demos)
   - 1.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
-  - 1.3 [Agents](LLM-stacks-%5C-1.3-Agents) 
+  - 1.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
   - 1.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
 - 3 [Hackathons](LLM-stacks-%5C-3-Hackathons) 
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
