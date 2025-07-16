@@ -25,7 +25,7 @@
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
 - 4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) 
-  - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) (1-model,2-runtime,3-FE) (4c)
+  - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) (1-model,2-runtime,3-FE) <!-- (4c) -->
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) (4a) 
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) (4b)
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x)
