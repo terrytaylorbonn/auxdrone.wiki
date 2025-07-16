@@ -31,8 +31,9 @@
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) <!-- (4x) -->
   - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (RAG,tools,MCP) <!-- (4y) -->
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
-- 5 [Published docs](LLM-stacks-%5C-5-Published-docs) (web-based)
-- 6 [Scraped docs](LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
+- 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
+- 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs) (web-based)
+
 
 **[Tech (MERN) stacks](Tech-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
