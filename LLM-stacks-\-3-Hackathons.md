@@ -9,6 +9,9 @@ The following wiki pages list the details of test hackathons for
 - 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
 - 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.2-Hackathons-for-applications)
 
+<img width="344" height="203" alt="image" src="https://github.com/user-attachments/assets/b3563c24-ba60-48ab-90f0-58ef4705f8b9" />
+
+
 <!-- - 3.3 [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.3-Hackathons-other) (Git, etc) -->
 
 <br/>
