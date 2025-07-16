@@ -1,6 +1,8 @@
 25.0711 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
+BRAVE, SEO, RAG, etc.........................
+
 ### ******* Work in progress *******
 
 see [#426_algolia_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
