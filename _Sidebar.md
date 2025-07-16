@@ -26,11 +26,11 @@
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
 - 4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) 
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) (1-model,2-runtime,3-FE) <!-- (4c) -->
-  - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) (4a) 
-  - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) (4b)
-  - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x)
-  - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (RAG,tools,MCP) (4y)
-  - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) (4z) 
+  - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
+  - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) <!-- (4b) -->
+  - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) <!-- (4x) -->
+  - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (RAG,tools,MCP) <!-- (4y) -->
+  - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z) 
 - 5 [Published docs](LLM-stacks-%5C-5-Published-docs) (web-based)
 - 6 [Scraped docs](LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
 
