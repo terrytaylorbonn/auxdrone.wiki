@@ -28,7 +28,7 @@
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) (4a) 
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) (4b)
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) (4x)
-  - 4.5 [External data input](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (4y)
+  - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (? data input) (4y)
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) (4z) 
 - 5 [Published docs](LLM-stacks-%5C-5-Published-docs) (web-based)
 - 6 [Scraped docs](LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
