@@ -12,11 +12,11 @@ The following is on overview of the "[AI LLM stacks](https://github.com/terrytay
 
 <br/>
 
-**PROJECT DOCS.** 
+#### **PROJECT DOCS** 
 - [Test websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) for exploring (as one does in a sandbox) various website tech, mainly for doc websites (docs.main-url.com)
 - [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) lab notes (docx files). 
 
-**AI LLM STACK DEV.** 
+#### **AI LLM STACK DEV** 
 
 The section follows a logical progression from beginner to advanced (how to approach learning AI stacks):
 - 0a inspiration
@@ -34,7 +34,7 @@ Details of each section:
 - 3 [Hackathons](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Hackathons) (ChatGPT "sprints"). My favorite dev method. Just ask the dev LLM chatbot to guide you.
 - 4 [Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). Embellishing demos from 1 and 3. Become an expert in a few selected topics. 
 
-**END USER DOCS.** 
+#### **END USER DOCS** 
 - 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
   - Note: Seems to me that published docs might start focusing on the prompt chains needed to accomplish tasks. The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the details (that are customized to the user content). 
 - 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs). The new AI doc paradigm. Delivered to you in-context in your dev environment (just like Amazon delivers to your home). 
