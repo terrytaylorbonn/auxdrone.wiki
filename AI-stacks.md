@@ -35,14 +35,14 @@ Details of each section:
 #### **END USER DOCS** 
 
 There are basically 2 types of docs, for the 
-- 6 LLM
+- 6 LLM/agent
 - 5 Human reader
 
 Details:
-- 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs). The new AI doc paradigm. Delivered to you in-context in your dev environment (just like Amazon delivers to your home). 
+- 6 [LLM/agent docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs). The new AI doc paradigm. Delivered to you in-context in your dev environment (just like Amazon delivers to your home). 
   - Doc content is created specifically to be scraped, repackaged, and presented to the user by AI-based tools (chatbots like ChatGPT). 
   - In the future, LLM dev tools might just auto-update scraped docs (product dev teams only have to publish the content; the LLMs will automatically take care of the rest). Perhaps websites will be designed for AI (see [llms.txt](https://llmstxt.org/))
-- 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
+- 5 [Human reader docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
   - Note: Seems to me that published docs might start focusing on the prompt chains needed to accomplish tasks. The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the details (that are customized to the user content). 
 
 
