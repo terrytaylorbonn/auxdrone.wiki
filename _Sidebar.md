@@ -30,7 +30,7 @@
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) <!-- (4b) -->
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) <!-- (4x) -->
   - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (RAG,tools,MCP) <!-- (4y) -->
-  - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z) 
+  - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 5 [Published docs](LLM-stacks-%5C-5-Published-docs) (web-based)
 - 6 [Scraped docs](LLM-stacks-%5C-6-Scraped-docs) (LLM-based)
 
