@@ -12,7 +12,7 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)**
 
 **[AI LLM stacks](AI-stacks)**
-- [Websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- [Test websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 0a [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 0b [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
 - 1 [Demos](LLM-stacks-%5C-1-Demos) (Youtube) 
