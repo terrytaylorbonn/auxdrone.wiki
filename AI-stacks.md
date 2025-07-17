@@ -13,7 +13,7 @@ Section [4 Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack
 
 <br/>
 
-For this personal sandbox project, the focus is on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (internal planning docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) provides a rough (and probably outdated) overview). But for a customer project, the wiki would just be an intermediate step in creating the core deliverables (tech docs).
+For this personal sandbox project, the focus is on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (internal planning docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) provides a rough (and probably outdated) overview). But for a customer project, the wiki would just be an intermediate step in creating the core tech doc deliverables.
 
 
 <br/>
