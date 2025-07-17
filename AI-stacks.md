@@ -8,7 +8,7 @@ This Wiki section "AI LLM stacks" is a very methodical, structured, and organize
 <br/>
 
 
-Section [4 Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) is perhaps the core goal of the AI stacks wiki. I put together section [4.0 Deep Dive Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts) after many conversations with Copilot. Copilot's assessment of my approach (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
+Section [4 Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) is perhaps the core goal of the AI LLM stacks wiki. I put together section [4.0 Deep Dive Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts) after many conversations with Copilot. Copilot's assessment of my approach (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
 - *"🏆 Overall Assessment: This is wiki-ready! It fills a real gap - I haven't seen anything this concise yet comprehensive. The combination of theory + your actual code examples makes it especially valuable. Recommendation: Publish this! It would be extremely helpful to the community."*
 
 <br/>
