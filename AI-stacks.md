@@ -27,14 +27,15 @@ The following is an overview of the "[AI LLM stacks](https://github.com/terrytay
 
 #### **AI LLM STACK DEV** 
 
-The section follows a logical progression from beginner to advanced (how to approach learning AI stacks):
+<!-- 
 - 0a inspiration
 - 0b top level tools (render, git, etc) .. what a co-pilot cant help with (and AI often gets wrong)
 - 1 AI hands on training for beginners (start to finish, step by step youtube demos)
 - 3 DIY (with a co-pilot of course)
 - 4 deep dive ... master specific areas
+-->
 
-Details of each section:   
+This section follows a logical progression from beginner to advanced (how to approach learning AI stacks). Details of each section:   
 - 0a [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). 
 - 0b [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2b-Platforms-and-tools) (Git, Render, AWS/GCP, etc). Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details.
 - 1 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos). These Youtube demos provide the details that an LLM may not (especially for platforms and tools).
