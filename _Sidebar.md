@@ -30,7 +30,10 @@
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) <!-- (4b) -->
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) <!-- (4x) -->
-  - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive)) (RAG,tools,MCP) <!-- (4y) -->
+  - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive))  <!-- (4y) -->
+    - 4.5-1 [RAG](LLM-stacks-%5C-4.5.1-External-data-RAG)
+    - 4.5-2 [Tools](LLM-stacks-%5C-4.5.1-External-data-Tools) 
+    - 4.5-3 [MCP](LLM-stacks-%5C-4.5.1-External-data-MCP)
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs) (web-based)
