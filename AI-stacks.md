@@ -3,7 +3,7 @@
 
 <br/>
 
-The following is an overview of the "[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)" section of this wiki (see in the panel on the right). This is a very methodical, structured, and organized approach (WIP) to learning, researching, testing, and documenting AI LLM stacks. This is how I work ([I am looking for a job](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)). 
+The "AI LLM stacks" wiki section is a very methodical, structured, and organized approach (WIP) to learning, researching, testing, and documenting AI LLM stacks. This is how I work ([I am looking for a job](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)). 
 
 <br/>
 
