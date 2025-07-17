@@ -19,7 +19,7 @@ For this personal sandbox project, the focus is on this wiki and the [Gdrive](ht
 <br/>
 
 #### **PROJECT DOCS** 
-- [Test websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) for exploring (as one does in a sandbox) various website tech, mainly for doc websites (docs.main-url.com)
+- [Test websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) for exploring (as one does in a sandbox) various website tech, mainly for doc websites (docsX.ziptieai.com).
 - [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) lab notes (docx files). 
 
 #### **AI LLM STACK DEV** 
