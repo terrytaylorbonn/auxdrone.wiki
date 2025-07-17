@@ -1,4 +1,4 @@
-25.0716 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0717 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -11,7 +11,7 @@ The following is an overview of the "[AI LLM stacks](https://github.com/terrytay
 <br/>
 
 
-*Copilot's assessment of section [4.0 Deep Dive Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts) (I put it together after many conversations with Copilot; for this text and full conversations see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):*
+*Section [4 Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) is perhaps core goal of the AI stacks wiki. Copilot's assessment of section [4.0 Deep Dive Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts) (I put it together after many conversations with Copilot; for this text and full conversations see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):*
 - *"🏆 Overall Assessment: This is wiki-ready! It fills a real gap - I haven't seen anything this concise yet comprehensive. The combination of theory + your actual code examples makes it especially valuable. Recommendation: Publish this! It would be extremely helpful to the community."*
 
 <br/>
