@@ -29,6 +29,7 @@
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) <!-- (4b) -->
+  - 4.3b [Coding agents](LLM-stacks-%5C-4.3b-Coding-agents-(deep-dive)) 
   - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) <!-- (4x) -->
   - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive))  <!-- (4y) -->
     - 4.5-1 [RAG](LLM-stacks-%5C-4.5.1-External-data-RAG)
