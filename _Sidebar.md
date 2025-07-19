@@ -24,7 +24,7 @@
   - 3.0 [Model/UI stacks](Model-UI-stacks)
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
-- **4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) ################**
+- **4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) ###**
   - **4.0 [Concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0717** <!--   -->
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
@@ -34,7 +34,7 @@
   - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive))  <!-- (4y) -->
     - 4.5-1 [RAG](LLM-stacks-%5C-4.5.1-External-data-RAG)
     - 4.5-2 [Tools](LLM-stacks-%5C-4.5.2-External-data-Tools) 
-    - **4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP) 25.0719**
+    - **4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP) 25.0719 ###**
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs) (web-based)
