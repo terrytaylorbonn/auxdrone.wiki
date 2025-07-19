@@ -34,7 +34,7 @@
   - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive))  <!-- (4y) -->
     - 4.5-1 [RAG](LLM-stacks-%5C-4.5.1-External-data-RAG)
     - 4.5-2 [Tools](LLM-stacks-%5C-4.5.2-External-data-Tools) 
-    - 4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP)
+    - **4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP) 25.0719**
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs) (web-based)
