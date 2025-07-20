@@ -1,8 +1,8 @@
-25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0720 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
-These (Youtube) demos provide the details that a (hackathon) dev LLM may not (especially for platforms and tools). See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
+This section presents a lot of step by step Youtube demos that you can setup and deploy. See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
 
 <br/>
 
