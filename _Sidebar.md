@@ -22,7 +22,7 @@
   - 3.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
   - 3.5 [Other](LLM-stacks-%5C-1.1-Full-demos) (was "full demos")
 - **4 [GPT/CPLT demos](LLM-stacks-%5C-4-Deep-dive) (deep dive)**
-  - 4.0 [Concepts](GPT-CPLT-dev-concepts)
+  - 4.0 [GPT/CPLT dev concepts](GPT-CPLT-dev-concepts)
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) <!-- (4b) -->
