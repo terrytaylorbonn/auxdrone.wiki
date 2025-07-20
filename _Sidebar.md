@@ -13,7 +13,7 @@
 
 **[AI LLM stacks](AI-stacks)**
 - **4.0b [Concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0717** <!--   -->
-- [Doc websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [Doc websites](LLM-stacks-%5C-Websites)
 - 1 [Select examples](LLM-stacks-%5C-2-Demo-deployments) (Demo deploys) 
 - 2 [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
 - 3 [Youtube demos](LLM-stacks-%5C-1-Demos) 
