@@ -3,7 +3,7 @@
 
 <br/>
 
-This Wiki section "AI LLM stacks" is a very methodical, structured, and organized approach (WIP) for learning (hands on) AI LLM stacks. 
+This wiki section "AI LLM stacks" is a very methodical, structured, and organized approach (WIP) for learning (hands on) AI LLM stacks. 
 
 
 For this personal sandbox project, the focus is on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's. But for a customer project, the wiki would just be an intermediate step in creating the core tech doc deliverables. 
