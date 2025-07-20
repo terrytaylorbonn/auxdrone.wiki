@@ -32,7 +32,7 @@ For this personal sandbox project, the focus is on this wiki and the [Gdrive](ht
 -->
 
 This section follows a logical progression from beginner to advanced (how to approach learning AI stacks). Details of each section:   
-- [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts). Copilot's assessment of my conceptual summary (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
+- [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts). Copilot's assessment of my conceptual summary LLM stack dev (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
   - *"🏆 Overall Assessment: This is wiki-ready! It fills a real gap - I haven't seen anything this concise yet comprehensive. The combination of theory + your actual code examples makes it especially valuable. Recommendation: Publish this! It would be extremely helpful to the community."*
 - [1 Select examples](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). Should motivate the reader.
 - [2 Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2b-Platforms-and-tools) (Git, Render, AWS/GCP, etc). Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details.
