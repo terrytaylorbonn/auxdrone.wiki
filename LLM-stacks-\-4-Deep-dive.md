@@ -6,7 +6,7 @@
 <br/>
 
 Use ChatGPT as much as possible to deep-dive into the main functional areas.
-- 4.0 [Concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 
+- 4.0 [GPT/CPLT dev concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/GPT-CPLT-dev-concepts)
 - 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive) (4c)) (1-model,2-runtime,3-frontend). The core of what makes AI "intelligent": The dumb tokenizer and the nanny (also nanny-state) wrapper logic.
 - 4.2 [APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.2-APIs-(deep-dive)). Use to connect the agent to the LLM. Explore select framework APIs (go through the official docs for HuggingFace, Pydantic, OpenAI, Mistral, etc, using GPT to get the missing details). 
 - 4.3 [Agents](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.3-Agents-(deep-dive)). The main binary program loop.
