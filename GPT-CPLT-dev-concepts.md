@@ -10,7 +10,6 @@ This wiki page describes the core concepts (from my perspective) of AI stack "ha
 1. Goals
 1. Workflow diagram
 1. Avoiding AI wild goose chases
-1. Whats next (deep dive / converting the docx lab notes into user docs)?
 
 <br/>
 
@@ -47,16 +46,6 @@ I say "cleverly" above because takes a while to get an feeling of how the binary
 <br/>
 
 
-### 4 Whats next (deep dive / converting the docx lab notes into user docs)?
-
-- After a hackathon, ["deep dive"](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) into certain topics. 
-- Create user docs from the lab notes (created in step 5 in the flowchart above or in a deep dive) for
-  - Publishing to a website (see 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (web-based))
-  - AI LLMs to scrape (see 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based))
-
-![image](https://github.com/user-attachments/assets/69161357-5e02-4927-8fd3-b181969daef5)
-
-
 
 
 
@@ -73,6 +62,19 @@ I say "cleverly" above because takes a while to get an feeling of how the binary
 
 <!--  ==========================================================================================
 =====================================================================================
+
+
+1. Whats next (deep dive / converting the docx lab notes into user docs)?
+
+### 4 Whats next (deep dive / converting the docx lab notes into user docs)?
+
+- After a hackathon, ["deep dive"](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) into certain topics. 
+- Create user docs from the lab notes (created in step 5 in the flowchart above or in a deep dive) for
+  - Publishing to a website (see 5 [Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs) (web-based))
+  - AI LLMs to scrape (see 6 [Scraped docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs) (LLM-based))
+
+![image](https://github.com/user-attachments/assets/69161357-5e02-4927-8fd3-b181969daef5)
+
 
 The following wiki pages list the details of test hackathons for
 - 3.0 [Model/UI stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Model-UI-stacks) (green/blue)
