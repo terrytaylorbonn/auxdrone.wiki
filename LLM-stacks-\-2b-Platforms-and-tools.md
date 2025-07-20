@@ -1,11 +1,19 @@
 25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details.
+The previous wiki page "1 [Selected examples](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)" described some examples to give an idea of what can be done with LLM apps.
 
+This section "2 [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2b-Platforms-and-tools)
+ shows what you need to know to deploy apps. Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details. 
 Tools and platforms such as
 - Git
 - Render
 - AWS/GCP
+
+The next section "3 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos)
+" then presents a lot of step by step Youtube demos that you could setup and deploy.
+
+
+
 
 
 List of [docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
