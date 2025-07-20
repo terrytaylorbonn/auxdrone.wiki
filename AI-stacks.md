@@ -12,11 +12,13 @@ I put together section [LLM stack concepts](https://github.com/terrytaylorbonn/a
 
 <br/>
 
-#### **PROJECT DOCS** 
+### **PROJECT DOCS** 
 - [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) lab notes (docx files). 
 - [Test websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) for exploring (as one does in a sandbox) various website tech, mainly for doc websites (docsX.ziptieai.com).
 
-#### **AI LLM STACK DEV** 
+<br/>
+
+### **AI LLM STACK DEV** 
 
 <!-- 
 - 0a inspiration
@@ -36,7 +38,9 @@ This section follows a logical progression from beginner to advanced (how to app
 
 For this personal sandbox project, the focus is on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (internal planning docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) provides a rough (and possibly outdated) overview). But for a customer project, the wiki would just be an intermediate step in creating the core tech doc deliverables. 
 
-#### **END USER DOCS** 
+<br/>
+
+### **END USER DOCS** 
 
 There are basically 2 types of docs, for the 
 - 6 LLM/agent
