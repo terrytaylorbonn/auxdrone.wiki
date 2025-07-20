@@ -1,6 +1,8 @@
 25.0718 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
+# 4 GPT/CPLT demos
+
 <br/>
 
 Use ChatGPT as much as possible to deep-dive into the main functional areas.
