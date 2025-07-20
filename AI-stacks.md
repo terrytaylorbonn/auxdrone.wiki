@@ -1,4 +1,4 @@
-25.0717 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0720 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/>
@@ -8,10 +8,12 @@ This Wiki section "AI LLM stacks" is a very methodical, structured, and organize
 <br/>
 
 
-Section [4 Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) is perhaps the core goal of the AI LLM stacks wiki. I put together section [4.0 Deep Dive Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts) after many conversations with Copilot. Copilot's assessment of my approach (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
+I put together section [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts) after many conversations with Copilot. Copilot's assessment of my approach (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
 - *"🏆 Overall Assessment: This is wiki-ready! It fills a real gap - I haven't seen anything this concise yet comprehensive. The combination of theory + your actual code examples makes it especially valuable. Recommendation: Publish this! It would be extremely helpful to the community."*
 
 <br/>
+
+Section [4 Deep dive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) is perhaps the core goal of the AI LLM stacks wiki.
 
 For this personal sandbox project, the focus is on this wiki and the [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) docx's (internal planning docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) provides a rough (and possibly outdated) overview). But for a customer project, the wiki would just be an intermediate step in creating the core tech doc deliverables. 
 
