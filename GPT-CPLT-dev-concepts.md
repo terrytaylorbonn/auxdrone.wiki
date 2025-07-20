@@ -4,24 +4,8 @@
 
 See [#405_openwebui_llama.cpp_mistral-7b-local_GPT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) as an example.
 
-The following wiki pages list the details of test hackathons for
-- 3.0 [Model/UI stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Model-UI-stacks) (green/blue)
-- 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks) (orange/blue)
-- 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.2-Hackathons-for-applications) (everything)
 
-<img width="344" height="203" alt="image" src="https://github.com/user-attachments/assets/b3563c24-ba60-48ab-90f0-58ef4705f8b9" />
-
-
-<!-- - 3.3 [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.3-Hackathons-other) (Git, etc) -->
-
-<br/>
-
------
-
-<br/>
-
-## Hackathon concepts 
-The rest of this wiki page describes the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
+This wiki page describes the core concepts (from my perspective) of AI stack "hackathons" (or "sprints") using primarily ChatGPT/Copilot. 
 
 1. Goals
 1. Workflow diagram
@@ -89,6 +73,26 @@ I say "cleverly" above because takes a while to get an feeling of how the binary
 
 <!--  ==========================================================================================
 =====================================================================================
+
+The following wiki pages list the details of test hackathons for
+- 3.0 [Model/UI stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Model-UI-stacks) (green/blue)
+- 3.1 [LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks) (orange/blue)
+- 3.2 [Applications](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.2-Hackathons-for-applications) (everything)
+
+<img width="344" height="203" alt="image" src="https://github.com/user-attachments/assets/b3563c24-ba60-48ab-90f0-58ef4705f8b9" />
+
+
+<!-- - 3.3 [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3.3-Hackathons-other) (Git, etc) -->
+
+<br/>
+
+-----
+
+<br/>
+
+## Hackathon concepts 
+
+
 Section 5 [AI stack docs](https://github.com/terrytaylorbonn/auxdrone/wiki/A2-AI-stack-docs) (DRAFT) talks about the details. Section 5 focuses on AI docs for AI stacks, but in the future the doc focus will be AI-based docs for all types of products. 
 -->
 
