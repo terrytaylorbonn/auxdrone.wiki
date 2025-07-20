@@ -35,7 +35,8 @@
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
-- [move this stuff](LLM-stacks-%5C-3-Hackathons) 
+
+[move this stuff](LLM-stacks-%5C-3-Hackathons) 
 
 <!--
   - 3.0 [Model/UI stacks](Model-UI-stacks)
