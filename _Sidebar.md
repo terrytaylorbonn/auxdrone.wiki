@@ -13,13 +13,13 @@
 
 **[AI LLM stacks](AI-stacks)**
 - [Test websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- 0a [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
-- 0b [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
-- 1 [Demos](LLM-stacks-%5C-1-Demos) (Youtube) 
-  - 1.1 [Full demos](LLM-stacks-%5C-1.1-Full-demos)
-  - 1.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
-  - 1.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
-  - 1.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
+- 1 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
+- 2 [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
+- 3 [Demos](LLM-stacks-%5C-1-Demos) (Youtube) 
+  - 3.1 [Full demos](LLM-stacks-%5C-1.1-Full-demos)
+  - 3.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
+  - 3.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
+  - 3.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
 - **4 [Deep dive](LLM-stacks-%5C-4-Deep-dive) ###**
   - **4.0 [Concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0717** <!--   -->
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
