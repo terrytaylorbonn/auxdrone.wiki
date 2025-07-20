@@ -12,7 +12,7 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)**
 
 **[AI LLM stacks](AI-stacks)**
-- [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (#499 for overview)
+- **[Gdrive](LLM-stacks-%5C-Gdrive)**
 - **[LLM stack concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0720** 4.0b  <!-- 4.0b   -->
 - 1 [Select examples](LLM-stacks-%5C-2-Demo-deployments) (Demo deploys) 
 - 2 [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
