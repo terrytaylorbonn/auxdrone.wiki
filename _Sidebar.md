@@ -12,7 +12,8 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)**
 
 **[AI LLM stacks](AI-stacks)**
-- [Test websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+- **4.0b [Concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0717** <!--   -->
+- [Doc websites](LLM-stacks-%5C-Websites) and [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - 1 [Select examples](LLM-stacks-%5C-2-Demo-deployments) (Demo deploys) 
 - 2 [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
 - 3 [Youtube demos](LLM-stacks-%5C-1-Demos) 
@@ -22,7 +23,6 @@
   - 3.5 [Other](LLM-stacks-%5C-1.1-Full-demos) (was "full demos")
 - **4 [GPT/CPLT demos](LLM-stacks-%5C-4-Deep-dive) (deep dive)**
   - 4.0a [GPT/CPLT hackathon concepts](GPT-CPLT-dev-concepts)
-  - **4.0b [Concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0717** <!--   -->
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) <!-- (4b) -->
