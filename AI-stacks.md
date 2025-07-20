@@ -3,8 +3,7 @@
 
 <br/>
 
-This Wiki section "AI LLM stacks" is a very methodical, structured, and organized approach (WIP) for DEMO'ING, ANALYZING, and DOCUMENTING AI LLM stacks. This is how I work ([I am looking for a job](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)). 
-
+This Wiki section "AI LLM stacks" is a very methodical, structured, and organized approach (WIP) for DEMO'ING, ANALYZING, and DOCUMENTING AI LLM stacks. 
 I put together section [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts) after many conversations with Copilot. Copilot's assessment of my approach (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
 - *"🏆 Overall Assessment: This is wiki-ready! It fills a real gap - I haven't seen anything this concise yet comprehensive. The combination of theory + your actual code examples makes it especially valuable. Recommendation: Publish this! It would be extremely helpful to the community."*
 
