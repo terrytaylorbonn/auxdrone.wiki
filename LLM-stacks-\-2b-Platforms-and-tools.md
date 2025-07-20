@@ -1,5 +1,7 @@
 25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br/>
+
 The previous wiki page "1 [Selected examples](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)" described some examples to give an idea of what can be done with LLM apps.
 
 This section "2 [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2b-Platforms-and-tools)
@@ -13,10 +15,11 @@ The next section "3 [Youtube demos](https://github.com/terrytaylorbonn/auxdrone/
 " then presents a lot of step by step Youtube demos that you could setup and deploy.
 
 
+<br/>
 
 
 
-List of [docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+List (WIP) of [docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 - #421_(BINGO)\_git_cicd_GPT_. Exploring GIT CI/CD with ChatGPT.
   - 4 publish to marketplace (BINGO) (GPT errors)
   - 3 one-command script (BINGO)
