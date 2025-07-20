@@ -2,4 +2,4 @@
 
 TODO
 
-(write here about the formating of the gdrive)
+(write here about the format of the gdrive)
