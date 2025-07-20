@@ -35,13 +35,13 @@
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
+- (move this stuff)(LLM-stacks-%5C-3-Hackathons) 
 
-
-3 [Hackathons](LLM-stacks-%5C-3-Hackathons) 
+<!--
   - 3.0 [Model/UI stacks](Model-UI-stacks)
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
-
+-->
 
 
 **[Tech (MERN) stacks](Tech-stacks)**
