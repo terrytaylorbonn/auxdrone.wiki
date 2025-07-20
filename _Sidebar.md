@@ -12,7 +12,7 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)**
 
 **[AI LLM stacks](AI-stacks)**
-- [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [Doc websites](LLM-stacks-%5C-Websites)
+- [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 - **[LLM stack concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0720** 4.0b  <!-- 4.0b   -->
 - 1 [Select examples](LLM-stacks-%5C-2-Demo-deployments) (Demo deploys) 
 - 2 [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
@@ -35,6 +35,7 @@
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
+  - [Doc websites](LLM-stacks-%5C-Websites)
 
 [move this stuff](LLM-stacks-%5C-3-Hackathons) 
 
