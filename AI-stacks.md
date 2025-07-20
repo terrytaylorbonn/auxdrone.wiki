@@ -14,8 +14,8 @@ For this personal sandbox project, the focus is on this wiki and the [Gdrive](ht
 <br/>
 
 ### **PROJECT DOCS** 
+- This wiki.
 - [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) lab notes (docx files). 
-- [Test websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) for exploring (as one does in a sandbox) various website tech, mainly for doc websites (docsX.ziptieai.com).
 
 <br/>
 
@@ -54,6 +54,7 @@ There are basically 2 types of docs:
   - In the future, LLM dev tools might just auto-update scraped docs (product dev teams only have to publish the content; the LLMs will automatically take care of the rest). Perhaps websites will be designed for AI (see [llms.txt](https://llmstxt.org/))
 - 5 [Human reader docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs). Traditional "brick and mortar" docs (mostly website based). You visit them to get what you need.
   - Note: Seems to me that published docs might start focusing on the prompt chains needed to accomplish tasks. The idea is not to put all the details into a doc, but let the LLM (GPT/CPLT) produce the details (that are customized to the user content). 
+  - [Test websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) for exploring (as one does in a sandbox) various website tech, mainly for doc websites (docsX.ziptieai.com).
 
 
 
