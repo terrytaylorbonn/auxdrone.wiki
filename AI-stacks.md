@@ -42,11 +42,7 @@ For this personal sandbox project, the focus is on this wiki and the [Gdrive](ht
 
 ### **END USER DOCS** 
 
-There are basically 2 types of docs, for the 
-- 6 LLM/agent
-- 5 Human reader
-
-Details:
+There are basically 2 types of docs:
 - 6 [LLM/agent docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-6-Scraped-docs). The new AI doc paradigm. Delivered to you in-context in your dev environment (just like Amazon delivers to your home). 
   - Doc content is created specifically to be scraped, repackaged, and presented to the user by AI-based tools (chatbots like ChatGPT). 
   - In the future, LLM dev tools might just auto-update scraped docs (product dev teams only have to publish the content; the LLMs will automatically take care of the rest). Perhaps websites will be designed for AI (see [llms.txt](https://llmstxt.org/))
