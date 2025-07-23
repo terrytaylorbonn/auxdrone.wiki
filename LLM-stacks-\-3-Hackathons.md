@@ -1,3 +1,24 @@
+Senior Software Engineer – AI-Powered Chat Agent (Contract)
+
+
+We’re seeking a Senior Software Engineer to lead the design and development of an AI-driven chat agent that supports customer service and production troubleshooting workflows. The system will leverage agentic AI, LLMs (Azure/OpenAI), and vector databases (Neo4j) with retrieval-augmented generation (RAG).
+
+Key Responsibilities:
+Design secure, scalable system architecture for agent workflows and contextual memory
+Develop backend services using Python; integrate LLMs and vector databases
+Implement RAG pipelines and enable real-time log parsing and observability
+Write unit/integration tests and support CI/CD deployment
+Deliver technical documentation and lead knowledge transfer
+Required Qualifications:
+Strong experience in backend development and agentic AI systems
+Proficiency in Python, LangChain, and Neo4j (or similar vector/graph DBs)
+Experience integrating LLMs (Azure/OpenAI) and building RAG architectures
+Familiarity with DevOps, monitoring, and production-grade AI systems
+Excellent communication and documentation skills
+
+
+
+
 25.0716 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
