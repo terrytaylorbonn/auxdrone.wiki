@@ -5,14 +5,17 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 -->
 
 <br/>
+<img width="186" height="98" alt="image" src="https://github.com/user-attachments/assets/79cf2ff9-35aa-481a-9bf2-9eb28a553a76" />
 
-<img width="122" height="64" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
 
 <br/>
 
-<img width="186" height="98" alt="image" src="https://github.com/user-attachments/assets/79cf2ff9-35aa-481a-9bf2-9eb28a553a76" />
+<img width="122" height="64" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
 
 <img width="122" height="64" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
+
+<img width="122" height="64" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
+
 
 
 A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine.   
