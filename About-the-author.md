@@ -14,6 +14,8 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 ## What I offer
 
+[MCP concepts/demo](https://ziptieai.substack.com/publish/posts/detail/168885894)
+
 <br/>
 
 ### 1 Original, insightful, accurate technical documentation
