@@ -38,7 +38,7 @@
 
 <br/>
 
-### 3 Original, insightful, accurate technical documentation focusing on AI dev
+### 3 AI engineering tech docs
 
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
 
