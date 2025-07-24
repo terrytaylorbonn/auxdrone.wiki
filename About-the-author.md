@@ -12,13 +12,13 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 <img width="89" height="64" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
 
-<img width="100" height="64" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
+<img width="89" height="64" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
 
-<img width="100" height="64" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
+<img width="89" height="64" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
 
-<img width="100" height="64" alt="image" src="https://github.com/user-attachments/assets/020f1c88-268c-4036-b18f-755bf23a03b7" />
+<img width="89" height="64" alt="image" src="https://github.com/user-attachments/assets/020f1c88-268c-4036-b18f-755bf23a03b7" />
 
-<img width="100" height="64" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
+<img width="89" height="64" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
 
 A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine.   
 
