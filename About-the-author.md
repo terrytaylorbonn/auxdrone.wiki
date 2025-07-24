@@ -27,7 +27,7 @@
 ### 2 Original, insightful, accurate technical documentation focusing on AI dev
 
 Recent examples:
-- [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo)
+- Substack artidle: [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo) ([all Substack articles](https://substack.com/@ziptieai)).
 
 <br/>
 
