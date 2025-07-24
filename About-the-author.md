@@ -45,7 +45,7 @@
 
 ### 4 Maximum exploitation of AI
 
-<img width="150" height="70" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f" /> With minimal exploitation of human assistance.
+<img width="135" height="63" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f" /> With minimal exploitation of human assistance.
 
 <br/>
 
