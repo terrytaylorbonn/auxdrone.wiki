@@ -1,23 +1,20 @@
 25.0724 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-<!-- 
-https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
--->
+<!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
 <br/>
 
 <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
 
-
-
-<!-- 133 98 , 100 72 , 89 64 , 70 50 -->
+#### Contact:
+- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
+- [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 ## What I offer
 
 <br/>
 
-### AI project dev
-
+### 1 AI project dev
 
 <!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) -->
 
@@ -27,81 +24,51 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 <img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" />  A year ago the focus shifted to LLM dev/docs, tech stacks (MERN), and associated doc tools. I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) as much as possible. Links: [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)).
 
-
-
-
-
 <br/>
 
-<br/>
-
-
-
-<br/>
-
-### 1 Original, insightful, accurate technical documentation focusing on AI dev
+### 2 Original, insightful, accurate technical documentation focusing on AI dev
 
 [MCP concepts/demo](https://ziptieai.substack.com/publish/posts/detail/168885894)
 
 <br/>
 
-### 2 Strategic analysis, planning, documentation
+### 3 Strategic analysis, planning, documentation
 
 <br/>
 
-### 3 Maximum exploitation of AI
+### 4 Maximum exploitation of AI
 
 Minimal to no human assistance.
 
 
 <br/>
 
-### 4 Web publishing
+### 5 Web publishing
 
 <br/>
 
 
-### 5 Languages (in order of fluency)
+### 6 Languages (in order of fluency)
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
-
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
-
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
-
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
-
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/020f1c88-268c-4036-b18f-755bf23a03b7" />
-
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
-
-
-#### Contact:
-- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
-- [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
-
-
-
-<br/>
-
-#### Languages 
-- Proficient (oral and written comprehension) in Chinese, Russian, Ukrainian, and German
-- Basic [Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
 
 <br/>
 
 <!-- ===============================================================================
 
-
+#### Languages 
+- Proficient (oral and written comprehension) in Chinese, Russian, Ukrainian, and German
+- Basic [Hebrew](https://github.com/terrytaylorbonn/auxdrone/wiki/Hebrew-study)
 #### Project links
-
-
 | Project |  Links |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | LLM/MERN stacks (24.10-present)     | [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
 | AI drones (23.09-24.09)  | [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) |
-
-
 
 ![image](https://github.com/user-attachments/assets/9a3d19fd-03e7-43e9-948b-0896b0805288)
 ![image](https://github.com/user-attachments/assets/f2b5908f-d262-409e-8b24-c8da290ce815)
@@ -113,8 +80,6 @@ Minimal to no human assistance.
 
 ![image](https://github.com/user-attachments/assets/e5a7b2d1-728a-4571-aed5-2359b602465c)
 ![image](https://github.com/user-attachments/assets/65488ee7-7187-497d-864d-3ecd7c5ebe8d)
-
-
 ### Recent activities
 - [AI drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drones) (Sep 23 - Sep 24). 
 - [AI/tech stack sandbox](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-tech-stack-sandbox-overview) (Oct 24 - present).
@@ -123,11 +88,11 @@ Minimal to no human assistance.
 ### Professional focus
 
 ![image](https://github.com/user-attachments/assets/62b5ee35-c2b4-45c3-8831-0362054b6759)
-
-
-
 ![image](https://github.com/user-attachments/assets/0a6342db-b045-4c93-88df-c369f116b3d4)
 
 Current project 	[LLM stacks](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U))
 
-Previous project 	[AI drones](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) -->
+Previous project 	[AI drones](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) 
+ 
+https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
+-->
