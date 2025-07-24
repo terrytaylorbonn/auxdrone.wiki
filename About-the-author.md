@@ -27,6 +27,7 @@
 
 ### 2 Strategic project/product dev
 
+<img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" />
 
 
 <img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> xxxx
