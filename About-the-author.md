@@ -39,15 +39,15 @@
 
 ### 4 Maximum exploitation of AI
 
-Minimal to no human assistance.
-
+With minimal exploitation of human assistance.
 
 <br/>
 
 ### 5 Web publishing
 
-<br/>
+[Sandbox test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites).
 
+<br/>
 
 ### 6 Languages 
 
