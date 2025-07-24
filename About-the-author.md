@@ -6,7 +6,6 @@
 
 <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
 
-#### Contact:
 
 ## What I offer
 
