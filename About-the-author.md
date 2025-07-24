@@ -29,9 +29,9 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 ### 5 Languages (in order of fluency)
 
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
-
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
+
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
 
