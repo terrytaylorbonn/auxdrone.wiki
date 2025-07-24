@@ -15,7 +15,7 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 <br/>
 
-Secondary languages (ordered by fluency)
+Secondary languages (in order of fluency)
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
 
