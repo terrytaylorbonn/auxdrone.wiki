@@ -33,7 +33,7 @@
 - 4 years ago I was forced out of a DoD AI project management job for not getting vaccinated.
 - I spent a couple of years writing detailed API docs (for blockchain, gaming, and remote medicine projects).
 - I spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very "educational" experience).  
-- I went back to API docs and tech stacks (MERN). It quickly became obvious that the capabilities of the latest AI dev tools (LLMs) I used would fundamentally alter the job market. Exploiting LLMs to raise AI project dev productivity to new levels became my professional focus.  
+- It was becoming obvious that the latest AI dev tools (LLMs) would fundamentally alter the job market. LLMs became my professional focus.  
 
 
 <br/>
