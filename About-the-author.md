@@ -10,7 +10,7 @@
 
 ## What I offer
 
-
+<br/>
 
 ### 1 AI project dev
 
