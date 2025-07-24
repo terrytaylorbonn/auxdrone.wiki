@@ -51,7 +51,7 @@
 
 ### 5 Web publishing
 
-[Sandbox test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites).
+<img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> [Sandbox test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites).
 
 <br/>
 
