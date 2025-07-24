@@ -27,7 +27,7 @@
 
 ### 2 Strategic project/product dev
 
-<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> 
+<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> xxxx
 - 4 years I was forced out of a DoD AI project management job for not getting vaccinated.
 - I spent a couple of years writing detailed API docs (for blockchain, gaming, and remote medicine projects).
 - Spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very "educational" experience). The ZiptieAI concept was inspired by the the zipties the Ukrainians used to fix payload on their drones. 
