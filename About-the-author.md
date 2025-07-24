@@ -26,8 +26,8 @@
 
 ### 2 Original, insightful, accurate technical documentation focusing on AI dev
 
-<img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> Recent substack posts:
-- [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo) (all [Substack articles](https://substack.com/@ziptieai)).
+<img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> Recent [substack](https://substack.com/@ziptieai) posts:
+- [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo.
 
 Test docs
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
