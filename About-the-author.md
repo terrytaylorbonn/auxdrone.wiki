@@ -8,6 +8,8 @@
 
 <br/><br/>
 
+I am looking for a job.
+
 ## What I offer
 
 <br/>
