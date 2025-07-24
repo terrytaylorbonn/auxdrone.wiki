@@ -25,21 +25,13 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 <!--    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)  -->
 
-<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" />  A year ago the focus shifted to LLM dev/docs, tech stacks (MERN), and associated doc tools. I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) as much as possible. 
+<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" />  A year ago the focus shifted to LLM dev/docs, tech stacks (MERN), and associated doc tools. I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) as much as possible. Links: [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)).
 
 
 
 
 
 <br/>
-
-#### Project links
-
-
-| Project |  Links |
-|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| LLM/MERN stacks (24.10-present)     | [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
-| AI drones (23.09-24.09)  | [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) |
 
 <br/>
 
@@ -98,7 +90,18 @@ Minimal to no human assistance.
 
 <br/>
 
-<!--
+<!-- ===============================================================================
+
+
+#### Project links
+
+
+| Project |  Links |
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| LLM/MERN stacks (24.10-present)     | [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
+| AI drones (23.09-24.09)  | [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) |
+
+
 
 ![image](https://github.com/user-attachments/assets/9a3d19fd-03e7-43e9-948b-0896b0805288)
 ![image](https://github.com/user-attachments/assets/f2b5908f-d262-409e-8b24-c8da290ce815)
