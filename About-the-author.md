@@ -9,13 +9,15 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
 
 
-<img width="100" height="72" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
 <br/>
 
-Secondary languages (in order of fluency)
+Languages (in order of fluency)
+
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
+
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
 
