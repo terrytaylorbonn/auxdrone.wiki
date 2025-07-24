@@ -1,4 +1,4 @@
-25.0724 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0724 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -7,8 +7,6 @@
 <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
 
 #### Contact:
-- [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
-- [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 ## What I offer
 
