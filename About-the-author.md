@@ -33,7 +33,7 @@
 - 4 years I was forced out of a DoD AI project management job for not getting vaccinated.
 - I spent a couple of years writing detailed API docs (for blockchain, gaming, and remote medicine projects).
 - Spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very "educational" experience). The ZiptieAI concept was inspired by the the zipties the Ukrainians used to fix payload on their drones. 
-- I went back to API docs and tech stacks (MERN). The capabilites of the latest AI dev tools (LLMs) I used were impressive. And I realized they would shift the job market. Exploiting LLMs to raise AI project dev productivity to new levels beame the my professional focus.  
+- I went back to API docs and tech stacks (MERN). The capabilities of the latest AI dev tools (LLMs) I used were impressive. And I realized they would shift the job market. Exploiting LLMs to raise AI project dev productivity to new levels beame the my professional focus.  
 
 
 <br/>
