@@ -49,7 +49,9 @@ Minimal to no human assistance.
 <br/>
 
 
-### 6 Languages (in order of fluency)
+### 6 Languages 
+
+(in order of fluency)
 
 <!-- https://hampusborgos.github.io/country-flags/ -->
 
