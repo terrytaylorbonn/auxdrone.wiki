@@ -5,6 +5,10 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 -->
 
 <br/>
+
+<img width="953" height="953" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
+
+
 <img width="186" height="98" alt="image" src="https://github.com/user-attachments/assets/79cf2ff9-35aa-481a-9bf2-9eb28a553a76" />
 
 
