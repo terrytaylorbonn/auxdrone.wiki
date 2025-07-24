@@ -31,7 +31,7 @@
 
 ### 3 Strategic analysis, planning, documentation
 
-<img width="55" height="50" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> The ZiptieAI "brand"
+<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> The ZiptieAI "brand"
 
 
 <br/>
