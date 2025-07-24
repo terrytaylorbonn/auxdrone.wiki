@@ -21,7 +21,7 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 <!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) -->
 
-<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />  A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine.   
+<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />  A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine. Links: [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
 
 <!--    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)  -->
 
