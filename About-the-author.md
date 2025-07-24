@@ -25,7 +25,18 @@
 
 <br/>
 
-### 2 Original, insightful, accurate technical documentation focusing on AI dev
+### 2 Strategic project/product dev
+
+<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> 
+- 4 years I was forced out of a DoD AI project management job for not getting vaccinated.
+- I spent a couple of years writing detailed API docs (for blockchain, gaming, and remote medicine projects).
+- Spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very "educational" experience). The ZiptieAI concept was inspired by the the zipties the Ukrainians used to fix payload on their drones. 
+- The capabilites of the latest AI dev tools (LLMs) used on the drone project were quite impressive. My focus is now exploiting LLMs to raise AI project dev productivity to new levels.  
+
+
+<br/>
+
+### 3 Original, insightful, accurate technical documentation focusing on AI dev
 
 <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> Recent [substack](https://substack.com/@ziptieai) posts:
 - [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo.
@@ -33,13 +44,6 @@
 <img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Test docs/repos:
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 - [Git](https://github.com/terrytaylorbonn?tab=repositories)
-
-<br/>
-
-### 3 Strategic project/product dev
-
-<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> The ZiptieAI "brand" started out as a sandbox for developing autonomous [AI drones](https://ziptieai.com/aidrones/). 
-
 
 <br/>
 
