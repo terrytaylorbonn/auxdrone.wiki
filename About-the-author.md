@@ -18,7 +18,7 @@
 <!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) -->
 
 
-<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> The current focus is LLM dev/docs and tech stacks (MERN). I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) whenever possible. Links: [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)).
+<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> The current focus is LLM dev/docs. I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) whenever possible. Links: [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)).
 
 
 <img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine. Links: [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
@@ -27,11 +27,13 @@
 
 ### 2 Strategic project/product dev
 
+
+
 <img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> xxxx
 - 4 years I was forced out of a DoD AI project management job for not getting vaccinated.
 - I spent a couple of years writing detailed API docs (for blockchain, gaming, and remote medicine projects).
 - Spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very "educational" experience). The ZiptieAI concept was inspired by the the zipties the Ukrainians used to fix payload on their drones. 
-- The capabilites of the latest AI dev tools (LLMs) used on the drone project were quite impressive. My focus is now exploiting LLMs to raise AI project dev productivity to new levels.  
+- I went back to API docs and tech stacks (MERN). The capabilites of the latest AI dev tools (LLMs) I used were impressive. And I realized they would shift the job market. Exploiting LLMs to raise AI project dev productivity to new levels beame the my professional focus.  
 
 
 <br/>
