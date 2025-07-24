@@ -29,7 +29,7 @@
 <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> Recent [substack](https://substack.com/@ziptieai) posts:
 - [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo.
 
-<img width="50" height="60" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Test docs/repos:
+<img width="60" height="66" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Test docs/repos:
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 - [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
