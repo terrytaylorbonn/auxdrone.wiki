@@ -26,7 +26,8 @@
 
 ### 2 Original, insightful, accurate technical documentation focusing on AI dev
 
-[MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo)
+Recent examples:
+- [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo)
 
 <br/>
 
