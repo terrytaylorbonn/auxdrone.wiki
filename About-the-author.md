@@ -18,7 +18,11 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 ### AI project dev
 
+
+   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
 A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine.   
+
+   ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
 A year ago the focus shifted back to tech stacks (MERN) and associated doc tools. I was quite amazed by the capabilities of the latest AI LLM code dev tools (such as ChatGPT and Copilot). For the past 6 months I've been working with the latest LLM dev/docs tech. 
 
