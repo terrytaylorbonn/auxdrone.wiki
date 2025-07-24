@@ -14,20 +14,30 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 ## What I offer
 
-[MCP concepts/demo](https://ziptieai.substack.com/publish/posts/detail/168885894)
 
 <br/>
 
-### 1 Original, insightful, accurate technical documentation
+### 1 Original, insightful, accurate technical documentation focusing on AI dev
 
-(SS links)
+[MCP concepts/demo](https://ziptieai.substack.com/publish/posts/detail/168885894)
 
 <br/>
 
 ### 2 Strategic analysis, planning, documentation
 
+<br/>
+
+### 3 Maximum exploitation of AI
+
+Minimal to no human assistance.
+
 
 <br/>
+
+### 4 Web publishing
+
+<br/>
+
 
 ### 5 Languages (in order of fluency)
 
