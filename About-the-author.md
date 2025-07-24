@@ -26,8 +26,7 @@
 
 ### 2 Original, insightful, accurate technical documentation focusing on AI dev
 
-<img width="75" height="100" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" />
- Examples
+<img width="50" height="75" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" />  Examples
 - [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo) (all [Substack articles](https://substack.com/@ziptieai)).
 
 Test docs
