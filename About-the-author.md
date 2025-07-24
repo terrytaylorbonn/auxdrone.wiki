@@ -10,7 +10,7 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 <br/>
 
-<img width="100" height="64" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
+<img width="89" height="64" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
 
 <img width="100" height="64" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
 
