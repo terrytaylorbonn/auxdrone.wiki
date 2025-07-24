@@ -14,6 +14,31 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 
 ## What I offer
 
+<br/>
+
+### AI project dev
+
+A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine.   
+
+A year ago the focus shifted back to tech stacks (MERN) and associated doc tools. I was quite amazed by the capabilities of the latest AI LLM code dev tools (such as ChatGPT and Copilot). For the past 6 months I've been working with the latest LLM dev/docs tech. 
+
+
+
+
+
+<br/>
+
+#### Project links
+
+
+| Project |  Links |
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| LLM/MERN stacks (24.10-present)     | [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
+| AI drones (23.09-24.09)  | [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) |
+
+<br/>
+
+
 
 <br/>
 
@@ -53,25 +78,6 @@ Minimal to no human assistance.
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
 
-A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine.   
-
-A year ago the focus shifted back to tech stacks (MERN) and associated doc tools. I was quite amazed by the capabilities of the latest AI LLM code dev tools (such as ChatGPT and Copilot). For the past 6 months I've been working with the latest LLM dev/docs tech. 
-
-
-
-
-
-<br/>
-
-#### Project links
-
-
-| Project |  Links |
-|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| LLM/MERN stacks (24.10-present)     | [Website](https://ziptieai.com/sandbox/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Docs](https://docs3.ziptieai.com/), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Substack](https://ziptieai.substack.com/), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)) |
-| AI drones (23.09-24.09)  | [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) |
-
-<br/>
 
 #### Contact:
 - [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com)
