@@ -31,6 +31,9 @@
 
 ### 3 Strategic analysis, planning, documentation
 
+The ZiptieAI "brand"
+
+
 <br/>
 
 ### 4 Maximum exploitation of AI
