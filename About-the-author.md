@@ -31,7 +31,7 @@
 
 ### 3 Strategic analysis, planning, documentation
 
-<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> The ZiptieAI "brand"
+<img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> The ZiptieAI "brand" started out as a sandbox for developing autonomous AI drones (with initial [flight tests in my kitchen](https://ziptieai.com/aidrones/)). 
 
 
 <br/>
