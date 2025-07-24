@@ -19,7 +19,7 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
 ### AI project dev
 
 
-xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
+<!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) -->
 
 yyy <img width="180" height="90" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />
 
@@ -28,7 +28,7 @@ A couple of years ago I was building and flying AI (object recognition) drones (
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
-<img width="100" height="105" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" />
+<!-- <img width="100" height="105" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> -->
 
 A year ago the focus shifted back to tech stacks (MERN) and associated doc tools. I was quite amazed by the capabilities of the latest AI LLM code dev tools (such as ChatGPT and Copilot). For the past 6 months I've been working with the latest LLM dev/docs tech. 
 
