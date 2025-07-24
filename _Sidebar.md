@@ -3,7 +3,7 @@
 ------------
 
 **[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
-  - [About the author](About-the-author) 
+  - **[About the author](About-the-author)** 
   - [How to learn AI](How-to-learn-AI-(LLMs))
   - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
   - [Why learn what AI is not](Why-learn-what-AI-is-not)  
