@@ -10,9 +10,12 @@ This wiki focuses on 2 topics.
 
 <br>
 
+<!-- 
+  - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future)
+-->
+
 
 - **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)** (renamed from "AI API sandbox" 25.0419). I started the sandbox in Sep 2024. The current focus is on tech demos for 
-  - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future)
   - **[AI LLM stacks](AI-stacks) (current focus)** 
   - [Tech (MERN) stacks](Tech-stacks) ([public deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))
 
