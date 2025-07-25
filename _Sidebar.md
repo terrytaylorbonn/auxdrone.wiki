@@ -9,7 +9,8 @@
   - [Why learn what AI is not](Why-learn-what-AI-is-not)  
   - [Embrace the AI Terminator](Embrace-the-AI-Terminator) 
 
-**[AI LCM stacks](AI-LCM-stacks) (future)**
+<!--
+**[AI LCM stacks](AI-LCM-stacks) (future)** -->
 
 **[AI LLM stacks](AI-stacks)**
 - **[Gdrive](LLM-stacks-%5C-Gdrive)**
