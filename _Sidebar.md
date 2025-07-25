@@ -13,8 +13,9 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
 
 **[AI LLM stacks](AI-stacks)**
-- **[Gdrive](LLM-stacks-%5C-Gdrive)**
-- **[LLM stack concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0720** 4.0b  <!-- 4.0b   -->
+- **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)**
+- [Gdrive](LLM-stacks-%5C-Gdrive)
+- [LLM stack concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) <!-- 4.0b   -->
 - 1 [Selected examples](LLM-stacks-%5C-2-Demo-deployments) (Demo deploys) 
 - 2 [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
 - 3 [Youtube demos](LLM-stacks-%5C-1-Demos) 
