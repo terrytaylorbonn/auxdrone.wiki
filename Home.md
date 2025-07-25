@@ -4,6 +4,8 @@
 
 ### DEMO. ANALYZE. DOCUMENT. REPEAT.
 
+<img alt="ML Project Repo Diagram" src="https://i.imgur.com/4Qn6QwA.png">
+
 <br>
 
 This wiki focuses on 2 topics.
