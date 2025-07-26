@@ -44,7 +44,7 @@
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
 
 <img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [substack](https://substack.com/@ziptieai) posts:
--  Substack #18 (25.0726) [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) (4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive))). smolLMv3 on HuggingFace step-by-step. [docx #431](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+-  Substack #18 (25.0726) [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) ([docx #431](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive))). smolLMv3 on HuggingFace step-by-step.
 - Substack #17 (25.0721) [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo) ([docx #430](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.5-3 [MCP](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.5.3-External-data-MCP)). The best MPC intro and step by step demo.
 
 *Note: The above posts focus on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). These are demos for creating various apps from scratch using only a co-pilot (like Copilot or ChatGPT). This is the main focus starting in July 2025.*
