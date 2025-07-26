@@ -1,4 +1,4 @@
-25.0626 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0726 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/> 
@@ -11,9 +11,10 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
   - [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-to-use-AI-(LLMs))
   - [Why learn what AI is not](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-what-AI-is-not)
   - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Embrace-the-AI-Terminator)
-- [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future)
 - **[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) CURRENT FOCUS**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
+
+<!-- - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future) -->
 
 <br/> 
 
