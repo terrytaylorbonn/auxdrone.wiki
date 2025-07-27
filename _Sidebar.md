@@ -40,7 +40,7 @@
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
   - [Test websites](LLM-stacks-%5C-Websites)
 
-[move this stuff](LLM-stacks-%5C-3-Hackathons) 
+[xxxxxxxxxxxxx](LLM-stacks-%5C-3-Hackathons) 
 
 <!--
   - 3.0 [Model/UI stacks](Model-UI-stacks)
