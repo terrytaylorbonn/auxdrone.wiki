@@ -1,3 +1,5 @@
+https://www.zerohedge.com/personal-finance/these-are-worlds-fastest-growing-jobs
+
 Senior Software Engineer – AI-Powered Chat Agent (Contract)
 
 
