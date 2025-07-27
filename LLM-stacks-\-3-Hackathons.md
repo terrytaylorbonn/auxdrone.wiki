@@ -1,6 +1,7 @@
 https://www.zerohedge.com/personal-finance/these-are-worlds-fastest-growing-jobs
 
 Senior Software Engineer – AI-Powered Chat Agent (Contract)
+<img width="750" height="834" alt="image" src="https://github.com/user-attachments/assets/16cb7fa2-009a-4d25-a9e5-92af3eb6eed2" />
 
 
 We’re seeking a Senior Software Engineer to lead the design and development of an AI-driven chat agent that supports customer service and production troubleshooting workflows. The system will leverage agentic AI, LLMs (Azure/OpenAI), and vector databases (Neo4j) with retrieval-augmented generation (RAG).
