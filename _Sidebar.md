@@ -23,7 +23,7 @@
   - 3.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
   - 3.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
   - 3.5 [Other](LLM-stacks-%5C-1.1-Full-demos) (was "full demos")
-- **4 [GPT/CPLT demos](LLM-stacks-%5C-4-Deep-dive) (deep dive)**
+- **4 [GPT/CPLT demos](LLM-stacks-%5C-4-Deep-dive)**
   - 4.0 [GPT/CPLT dev concepts](GPT-CPLT-dev-concepts)
   - 4.0b [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-4-CPLT-%E2%80%90%E2%80%90-4.0b-Platforms-and-tools)  <!--   - 4.0c [Cloudflare AI](LLM-stacks-%5C-4.0c-CloudFlare-AI) 25.0727 -->
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
@@ -34,7 +34,7 @@
   - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive))  <!-- (4y) -->
     - 4.5-1 [RAG](LLM-stacks-%5C-4.5.1-External-data-RAG)
     - 4.5-2 [Tools](LLM-stacks-%5C-4.5.2-External-data-Tools) 
-    - **4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP) 25.0719 ###**
+    - **4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP)**
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
 - 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
