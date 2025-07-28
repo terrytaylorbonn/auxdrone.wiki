@@ -16,7 +16,7 @@
 - **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)**
 - [Gdrive](LLM-stacks-%5C-Gdrive)
 - [LLM stack sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
-- 1 [Selected examples](LLM-stacks-%5C-2-Demo-deployments) (Demo deploys) 
+- 1 [Select deployed demos](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Youtube demos](LLM-stacks-%5C-1-Demos) 
   - 3.1 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
   - 3.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
