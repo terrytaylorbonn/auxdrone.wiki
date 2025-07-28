@@ -4,10 +4,10 @@ This section describes the CPLT demos for the platforms and tools needed for LLM
 
 Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details. Tools and platforms such as
 
-- Git
-- Render
-- AWS/GCP
 - Github
+- Render
+- Cloudflare
+- AWS/GCP (I tend to avoid working with these because of their scam pricing policies and tricks; they also want to lock you into their proprietary ecosystem)
 
 
 List of [docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
