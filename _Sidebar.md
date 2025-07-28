@@ -18,7 +18,7 @@
 - [LLM stack concepts](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) <!-- 4.0b   -->
 - 1 [Selected examples](LLM-stacks-%5C-2-Demo-deployments) (Demo deploys) 
 - 3 [Youtube demos](LLM-stacks-%5C-1-Demos) 
-  - 3.1 [Platforms and tools](LLM-stacks-%5C-2b-Platforms-and-tools) 
+  - 3.1 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
   - 3.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
   - 3.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
   - 3.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
