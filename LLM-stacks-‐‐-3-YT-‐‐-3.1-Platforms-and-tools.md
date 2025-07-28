@@ -16,6 +16,7 @@ To start deploying your own demos, instead of starting at the tech bottom ("what
 Examples of tools and platforms
 - Github
 - Render
+- CloudFlare
 - AWS/GCP (I tend to avoid working with these because of their scam pricing policies and tricks; they also want to lock you into their proprietary ecosystem)
 
 <br/>
