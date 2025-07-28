@@ -8,11 +8,11 @@ This section presents a lot of step by step Youtube demos that you can setup and
 
 Demos are classified roughly into 5 groups:
 
-3.1 [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools)
-3.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.2-LLMs,-UIs)
-3.3 [Agents + APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.3-Agents)
-3.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A)
-3.5 [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.1-Full-demos) (was "full demos")
+- 3.1 [Platforms and tools](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools)
+- 3.2 [LLMs, UIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.2-LLMs,-UIs)
+- 3.3 [Agents + APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.3-Agents)
+- 3.4 [Tools, RAG, MCP, A2A](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A)
+- 3.5 [Other](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1.1-Full-demos) (was "full demos")
 
 
 
