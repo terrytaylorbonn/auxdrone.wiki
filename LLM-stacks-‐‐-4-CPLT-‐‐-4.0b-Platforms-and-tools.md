@@ -11,7 +11,9 @@ Instead of starting at the tech bottom ("what is a tuple?"), start at the top, l
 
 
 List of [docx's](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
-- [#432_(BINGO)_cloudflare_ai_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+- #432_(BINGO)\_cloudflare_ai_CPLT_.
+  - Create CloudFlare AI model deployment
+  - Add a link on docs3.ziptieai.com to prompt the model
 - #421_(BINGO)\_git_cicd_GPT_. Exploring GIT CI/CD with ChatGPT.
   - 4 publish to marketplace (BINGO) (GPT errors)
   - 3 one-command script (BINGO)
