@@ -13,33 +13,7 @@
 
 <br/>
 
-### 1 AI project dev
-
-<!--    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)  -->
-<!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) -->
-
-
-<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> The current focus is LLM dev/docs. I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) whenever possible. Links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
-
-
-<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine. Links: [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)).
-
-<br/>
-
-### 2 Focus
-
-<!-- <img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> -->
-
-<img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" /> Staying focused on a moving target: 
-- 4 years ago I was forced out of a DoD AI project management job for not getting vaccinated.
-- I spent a couple of years writing (non-public) developer API docs.
-- I spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very educational experience).  
-- It was becoming obvious that the latest AI dev tools (LLMs) would fundamentally alter the job market. [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) became my professional focus.  
-
-
-<br/>
-
-### 3 AI engineering tech docs
+### 1 AI engineering tech docs
 
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
 
@@ -52,6 +26,32 @@
 <img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Test docs/repos:
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 - [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+<br/>
+
+### 2 AI project dev
+
+<!--    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)  -->
+<!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) -->
+
+
+<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> The current focus is LLM dev/docs. I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) whenever possible. Links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
+
+
+<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> A couple of years ago I was building and flying AI (object recognition) drones (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine. Links: [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)).
+
+<br/>
+
+### 3 Focus
+
+<!-- <img width="75" height="70" alt="image" src="https://github.com/user-attachments/assets/0cf97b6c-e9f2-4d4c-bede-cbde27b27b1a" /> -->
+
+<img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" /> Staying focused on a moving target: 
+- 4 years ago I was forced out of a DoD AI project management job for not getting vaccinated.
+- I spent a couple of years writing (non-public) developer API docs.
+- I spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very educational experience).  
+- It was becoming obvious that the latest AI dev tools (LLMs) would fundamentally alter the job market. [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) became my professional focus.  
+
 
 <br/>
 
