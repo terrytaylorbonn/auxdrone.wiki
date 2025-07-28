@@ -6,15 +6,17 @@ This section describes the Youtube demos for the platforms and tools needed for 
 
 
 
-The previous wiki page "1 [Selected examples](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)" described some examples to give an idea of what can be done with LLM apps.
+The previous wiki page "1 [Selected examples](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)" described some example deployments to give an idea of what can be done with LLM apps.
 
-Instead of starting at the tech bottom ("what is a tuple?"), start at the top, learning how to deploy basic demos. This can be difficult because AI LLMs struggle (for now) to cover (accurately) platform and tool details. 
-Tools and platforms such as
-- Git
-- Render
-- AWS/GCP
+To start deploying your own demos, instead of starting at the tech bottom ("what is a tuple?"), you need to start at the top, learning how to deploy basic demos. This is the way to do things because
+- AI LLMs struggle (for now) to cover (accurately) platform and tool details. So you need to learn it yourself.
+- LLMs are great at guiding you through the low level code tasks. 
+
+
+Examples of tools and platforms
 - Github
-
+- Render
+- AWS/GCP (I tend to avoid working with these because of their scam pricing policies and tricks; they also want to lock you into their proprietary ecosystem)
 
 <br/>
 
