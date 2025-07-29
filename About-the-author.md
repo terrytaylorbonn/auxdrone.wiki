@@ -13,7 +13,7 @@
 
 <br/>
 
-### 1 AI LLM dev
+## 1 AI LLM dev
 
 #### ZiptieAI.com is my personal project where I document AI LLM **sandbox** demos and docs. The goal is to understand the rapidly evolving AI LLM ecosystem from a "hands-on" perspective.  
 
@@ -37,7 +37,7 @@
 
 <br/>
 
-### 2 Project/product dev
+## 2 Project/product dev
 
 <!--    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)  -->
 <!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) 
