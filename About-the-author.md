@@ -15,7 +15,9 @@
 
 ### 1 AI engineering doc demos
 
-ZiptieAI.com is primarily about AI demos. This wiki is designed as a view of those demos. 
+<img width="103" height="97" alt="image" src="https://github.com/user-attachments/assets/4d69e2a8-be39-4491-8da9-5559cfbb5b07" /> 
+ZiptieAI.com is primarily about AI demos. In particular [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments).
+
 
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
 
@@ -25,7 +27,6 @@ ZiptieAI.com is primarily about AI demos. This wiki is designed as a view of tho
 
 *Note: The above posts focus on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). These are demos for creating various apps from scratch using only a co-pilot (like Copilot or ChatGPT). This is the main focus starting in July 2025.*
 
-1 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)
 
 <img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
