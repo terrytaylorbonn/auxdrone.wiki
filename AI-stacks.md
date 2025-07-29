@@ -1,4 +1,4 @@
-25.0728 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0729 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/>
@@ -35,8 +35,14 @@ For this personal sandbox project, the focus is on this wiki and the [Gdrive](ht
 This section follows a logical progression from beginner to advanced (how to approach learning AI stacks). Details of each section:   
 
 - [1 Select examples](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). Should motivate the reader.
+- [3 Youtube demos (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Youtube-demos). These Youtube demos provide the details that an LLM may not (especially for platforms and tools).
+- [4 GPT/CPLT demos (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-CPLT-demos). The core goal of the AI LLM stacks wiki. Create demos from scratch using a co-pilot.
+
+
+<!--  old 25.0729
 - [3 Youtube demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-1-Demos). These Youtube demos provide the details that an LLM may not (especially for platforms and tools).
 - [4 GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (was deep dive). is perhaps the core goal of the AI LLM stacks wiki. Embellishing demos from 1 and 3. Become an expert in a few selected topics. 
+-->
 
 
 
