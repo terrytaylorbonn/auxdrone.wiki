@@ -15,7 +15,7 @@
 
 ### 1 AI engineering doc demos
 
-ZiptieAI.com is primarily abouto AI demos. This wiki is designed as a view of those demos. 
+ZiptieAI.com is primarily about AI demos. This wiki is designed as a view of those demos. 
 
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
 
