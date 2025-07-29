@@ -1,6 +1,6 @@
 25.0728 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-(CPLT also includes GPT, etc)
+(this section includes not only CPLT bit also includes GPT, etc)
 
 <br/>
 
