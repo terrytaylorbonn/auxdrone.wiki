@@ -13,7 +13,7 @@
 
 <br/>
 
-### 1 AI engineering tech docs
+### 1 AI engineering tech doc demos
 
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
 
