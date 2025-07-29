@@ -18,8 +18,9 @@
 - [Gdrive](LLM-stacks-%5C-Gdrive)
 - 1 [Deployed demos](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Youtube demos](LLM-stacks-%5C-1-Demos) 
-  - 3.1 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
-  - 3.2 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
+  - 3.0 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
+  - 3.1 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
+  - 3.2 [LLM APIs](LLM-stacks-%5C-3.2-LLM-APIs) xxx  
   - 3.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
   - 3.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
   - 3.5 [Other](LLM-stacks-%5C-1.1-Full-demos) (full)
