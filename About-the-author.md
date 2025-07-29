@@ -15,7 +15,7 @@
 
 ### 1 AI LLM sandbox demos and docs
 
-ZiptieAI.com is my personal project where I document AI LLM **sandbox** demos and docs. The goal is to understand the rapidly evolving AI LLM ecosystem from a "hands-on" perspective.  
+#### ZiptieAI.com is my personal project where I document AI LLM **sandbox** demos and docs. The goal is to understand the rapidly evolving AI LLM ecosystem from a "hands-on" perspective.  
 
 <img width="70" height="68" alt="image" src="https://github.com/user-attachments/assets/4d69e2a8-be39-4491-8da9-5559cfbb5b07" /> Online test deployments in section 1 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments).
 
@@ -55,19 +55,19 @@ ZiptieAI.com is my personal project where I document AI LLM **sandbox** demos an
 
 <br/>
 
-### 4 Maximum exploitation of AI
+### 3 Maximum exploitation of AI
 
 <img width="120" height="56" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f" /> Minimal human assistance.
 
 <br/>
 
-### 5 Web publishing
+### 4 Web publishing
 
 <img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> [Sandbox test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites).
 
 <br/>
 
-### 6 Languages 
+### 5 Languages 
 
 (in order of fluency)
 
