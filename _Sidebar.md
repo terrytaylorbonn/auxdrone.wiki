@@ -26,7 +26,7 @@
   - 3.4 [Human input](LLM-stacks-%5C-3-YT-%5C-3.4-Human-input) xxx
   - 3.5 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-3-YT-%5C-3.5-External-data) 
   - 3.6 [Security](LLM-stacks-%5C-3-YT-%5C-3.6-Security) xxx
-- **4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)
+- **4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)**
   - 4.0a [GPT/CPLT dev concepts](LLM-stacks-%5C-4-CPLT-%5C-4.0a-Concepts)
   - 4.0b [Platforms and tools](LLM-stacks-%5C-4-CPLT-%5C-4.0b-Platforms-and-tools)
   - 4.1 [LLMs](LLM-stacks-%5C-4-CPLT-%5C-4.1-LLMs)
