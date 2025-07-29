@@ -16,8 +16,8 @@
 ### 1 AI engineering doc demos
 
 <img width="80" height="78" alt="image" src="https://github.com/user-attachments/assets/4d69e2a8-be39-4491-8da9-5559cfbb5b07" /> 
- ZiptieAI.com is primarily about AI demos. In particular 
-- 1 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments).
+ ZiptieAI.com is primarily about AI demos. In particular:
+- 1 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)
 
 
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
