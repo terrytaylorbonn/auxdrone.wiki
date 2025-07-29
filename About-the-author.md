@@ -13,9 +13,9 @@
 
 <br/>
 
-### 1 AI LLM demos and docs
+### 1 AI LLM sandbox demos and docs
 
-ZiptieAI.com is my personal project where I document AI LLM **(sandbox test)** demos and docs.  
+ZiptieAI.com is my personal project where I document AI LLM **sandbox** demos and docs. The goal is to understand the rapidly evolving AI LLM ecosystem from a "hands-on" perspective.  
 
 <img width="70" height="68" alt="image" src="https://github.com/user-attachments/assets/4d69e2a8-be39-4491-8da9-5559cfbb5b07" /> Online test deployments in section 1 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments).
 
