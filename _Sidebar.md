@@ -25,7 +25,7 @@
   - 3.4 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
   - 3.5 [Other](LLM-stacks-%5C-1.1-Full-demos) (full)
 - **4 [GPT/CPLT demos](LLM-stacks-%5C-4-Deep-dive)**
-  - 4.0 [GPT/CPLT dev concepts](GPT-CPLT-dev-concepts)
+  - 4.0a [GPT/CPLT dev concepts](GPT-CPLT-dev-concepts)
   - 4.0b [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-4-CPLT-%E2%80%90%E2%80%90-4.0b-Platforms-and-tools)  <!--   - 4.0c [Cloudflare AI](LLM-stacks-%5C-4.0c-CloudFlare-AI) 25.0727 -->
   - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
