@@ -81,7 +81,7 @@ A primary goal is to stay focused on a set of (evolving) core concepts while exp
 
 ## 4 Languages 
 
-Listed in order of fluency (I have had residency and worked as a regular private sector employee of local companies in all of these countries except Ukraine).
+Listed in order of fluency. I was born in the USA. In all of the other countries (except Ukraine) I had residency and worked as a regular private sector employee of local companies.
 
 <!-- https://hampusborgos.github.io/country-flags/ -->
 
