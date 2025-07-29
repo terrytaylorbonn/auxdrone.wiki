@@ -75,7 +75,7 @@ A primary goal is to stay focused on a set of (evolving) core strategic concepts
 
 ## 3 Documentation and web publishing
 
-<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> [Sandbox test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites) (none of the customer doc projects I have worked on the past 10 years were published for the general public).
+<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> [Sandbox test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites). *None of the customer doc projects I have worked on the past 10 years were published for the general public*.
 
 <br/>
 
