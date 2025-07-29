@@ -55,17 +55,17 @@
   - 3.6 [Other (full, security)](LLM-stacks-%5C-1.1-Full-demos)
 - **4 [GPT/CPLT demos (OLD)](LLM-stacks-%5C-4-Deep-dive)**
   - 4.0a [GPT/CPLT dev concepts](GPT-CPLT-dev-concepts)
-  - 4.0b [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-4-CPLT-%E2%80%90%E2%80%90-4.0b-Platforms-and-tools)  <!--   - 4.0c [Cloudflare AI](LLM-stacks-%5C-4.0c-CloudFlare-AI) 25.0727 -->
-  - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) <!--  (1-model,2-runtime,3-FE) (4c) -->
-  - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)) <!-- (4a)  -->
-  - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) <!-- (4b) -->
+  - 4.0b [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-4-CPLT-%E2%80%90%E2%80%90-4.0b-Platforms-and-tools) 
+  - 4.1 [LLMs](LLM-stacks-%5C-4.1-LLMs-(deep-dive)) 
+  - 4.2 [(LLM) APIs](LLM-stacks-%5C-4.2-APIs-(deep-dive)<
+  - 4.3 [Agents + APIs](LLM-stacks-%5C-4.3-Agents-(deep-dive)) 
     - 4.3b [Coding agents](LLM-stacks-%5C-4.3b-Coding-agents-(deep-dive)) 
-  - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) <!-- (4x) -->
-  - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive))  <!-- (4y) -->
+  - 4.4 [Human input](LLM-stacks-%5C-4.4-Human-input-(deep-dive)) 
+  - 4.5 [External APIs](LLM-stacks-%5C-4.5-External-data-(deep-dive))  
     - 4.5-1 [RAG](LLM-stacks-%5C-4.5.1-External-data-RAG)
     - 4.5-2 [Tools](LLM-stacks-%5C-4.5.2-External-data-Tools) 
     - **4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP)**
-  - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
+  - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) 
 -->
 
 
