@@ -65,7 +65,7 @@ A primary goal is to stay focused on a set of (evolving) core concepts while exp
 <img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" /> Staying focused on a moving target: 
 - 4 years ago I was forced out of a DoD AI project management job for not getting vaccinated.
 - I spent a couple of years writing (non-public) developer API docs.
-- I spent time in Ukraine trying to get involved in building [AI drones](https://ziptieai.com/aidrones/) (object recognition and tracking) in Ukraine (a very educational experience).  
+- Then I tried to get involved in building AI drones while in Ukraine (a very educational experience).  
 - It was becoming obvious that the latest AI dev tools (LLMs) would fundamentally alter the job market. [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) became my professional focus.  
 
 
