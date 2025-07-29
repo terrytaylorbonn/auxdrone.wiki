@@ -1,4 +1,4 @@
-25.0705 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0729 (0705) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -34,6 +34,14 @@ Note:
 <br/>
 
 ## Deployment list
+
+#### 9 [#431_(BINGO)_smolLMv3_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0726)
+
+- Deployed on HuggingFace.
+- https://huggingface.co/spaces/terrytaylorbonn/431_smollmv3
+<img width="739" height="349" alt="image" src="https://github.com/user-attachments/assets/c58b6441-28fb-4d16-b922-66f1f76fb25a" />
+
+
 
 ### 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0529)
 ![image](https://github.com/user-attachments/assets/54f4b621-0a95-4305-8574-93a4bb2cdd06)
