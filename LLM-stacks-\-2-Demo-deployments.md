@@ -37,7 +37,7 @@ Note:
 
 <br/>
 
-### 10 [#432_(BINGO)_cloudflare_ai_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0729)
+### 10 [#432_(BINGO)\_cloudflare_ai_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0729)
 
 - Deployed on Cloudflare with prompt entry textbox on docs3.ziptieai.com website.
 - https://three91-lsfusion-docusaurus.onrender.com/cloudflare-ai-demo/ (redirect from docs3.ziptieai.com) 
@@ -45,7 +45,7 @@ Note:
 
 <br/>
 
-### 9 [#431_(BINGO)_smolLMv3_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0726)
+### 9 [#431_(BINGO)\_smolLMv3_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0726)
 
 - Deployed on HuggingFace.
 - https://huggingface.co/spaces/terrytaylorbonn/431_smollmv3
