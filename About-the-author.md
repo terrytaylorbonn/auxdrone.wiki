@@ -15,7 +15,7 @@
 
 ## 1 AI LLM dev
 
-#### ZiptieAI.com is my personal project where I document AI LLM **sandbox** demos and docs. The goal is to understand the rapidly evolving AI LLM ecosystem from a "hands-on" perspective.  
+#### ZiptieAI.com is my personal project where I document AI LLM **sandbox** demos. The goal is to understand (and document) the rapidly evolving AI LLM ecosystem from a "hands-on" perspective.  
 
 <br/>
 
