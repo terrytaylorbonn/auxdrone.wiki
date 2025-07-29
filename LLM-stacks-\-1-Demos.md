@@ -17,13 +17,13 @@ Demos are classified roughly into 5 groups:
 
 
 <br/> 
-
+<!--
 
 *Diagram of an AI stack*
 
 ![image](https://github.com/user-attachments/assets/90b94ec6-acdc-4baf-b737-f5f684f337a3)
 
-<!--
+
 
 <br/>
 
