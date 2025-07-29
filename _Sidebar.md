@@ -44,6 +44,7 @@
   - [Test websites](LLM-stacks-%5C-Websites)
 
 [xxxxxxxxxxxxx](LLM-stacks-%5C-3-Hackathons) 
+<!--
 - 3 [Youtube demos (OLD)](LLM-stacks-%5C-1-Demos) 
   - 3.0 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
   - 3.1 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
@@ -65,7 +66,7 @@
     - 4.5-2 [Tools](LLM-stacks-%5C-4.5.2-External-data-Tools) 
     - **4.5-3 [MCP](LLM-stacks-%5C-4.5.3-External-data-MCP)**
   - 4.6 [Security](LLM-stacks-%5C-4.6-Security-(deep-dive)) <!-- (4z)  -->
-
+-->
 
 
 <!--
