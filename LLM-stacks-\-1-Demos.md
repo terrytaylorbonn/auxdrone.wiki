@@ -1,5 +1,9 @@
 25.0728 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+THIS PAGE IS OUT OF DATE.
+See the new page at 3 [Youtube demos (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Youtube-demos).
+
+
 <br/>
 
 This section presents a lot of step by step Youtube demos that you can setup and deploy. See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
