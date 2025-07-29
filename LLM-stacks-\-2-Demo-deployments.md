@@ -17,6 +17,8 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 <br/>
 
 ## Deployment list TOC
+- 10 #432_(BINGO)_cloudflare_ai_CPLT_ (25.0729)
+- 9 #431_(BINGO)_smolLMv3_CPLT_ 25.0726)
 - **8 #392_(BINGO)_ai_agent_ecommerce_NNINE** (25.0529)
 - 7 #493_(OK)\_agent_deployment_GPT_
 - 6 #492_hface_course_HFACE_
@@ -35,7 +37,7 @@ Note:
 
 <br/>
 
-### 10 [#432_(BINGO)_cloudflare_ai_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0726)
+### 10 [#432_(BINGO)_cloudflare_ai_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0729)
 
 - Deployed on Cloudflare with prompt entry textbox on docs3.ziptieai.com website.
 - https://three91-lsfusion-docusaurus.onrender.com/cloudflare-ai-demo/ (redirect from docs3.ziptieai.com) 
