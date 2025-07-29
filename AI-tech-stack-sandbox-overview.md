@@ -14,7 +14,7 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 - **[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) CURRENT FOCUS**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
 
-<!-- - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future) -->
+<!-- - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future) 
 
 <br/> 
 
