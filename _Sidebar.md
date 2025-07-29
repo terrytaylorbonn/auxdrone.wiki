@@ -17,7 +17,16 @@
 - [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
 - [Gdrive](LLM-stacks-%5C-Gdrive)
 - 1 [Deployed demos](LLM-stacks-%5C-2-Demo-deployments) 
-- 3 [Youtube demos](LLM-stacks-%5C-1-Demos) 
+- 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
+  - 3.0a [Full demos](LLM-stacks-%5C-3-YT-%5C-3.0a-Full-demos) xxx
+  - 3.0b [Platforms and tools](LLM-stacks-%5C-3-YT-%5C-3.0b-Platforms-and-tools) 
+  - 3.1 [LLMs](LLM-stacks-%5C-3-YT-%5C-3.1-LLMs)  
+  - 3.2 [LLM APIs](LLM-stacks-%5C-3-YT-%5C-3.2-APIs)  xxx
+  - 3.3 [Agents + APIs](LLM-stacks-%5C-3-YT-%5C-3.3-Agents) 
+  - 3.4 [Human input](LLM-stacks-%5C-3-YT-%5C-3.4-Human-input) xxx
+  - 3.5 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-3-YT-%5C-3.5-External-data) 
+  - 3.6 [Security](LLM-stacks-%5C-3-YT-%5C-3.6-Security) xxx
+- 3 [Youtube demos (OLD)](LLM-stacks-%5C-1-Demos) 
   - 3.0 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
   - 3.1 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
   - 3.2 [LLM APIs](LLM-stacks-%5C-3.2-LLM-APIs) xxx  
@@ -44,15 +53,7 @@
 
 [xxxxxxxxxxxxx](LLM-stacks-%5C-3-Hackathons) 
 
-- xxxx
-  - 3.0a [Full demos](LLM-stacks-%5C-3-YT-%5C-3.0a-Full-demos) xxx
-  - 3.0b [Platforms and tools](LLM-stacks-%5C-3-YT-%5C-3.0b-Platforms-and-tools) 
-  - 3.1 [LLMs](LLM-stacks-%5C-3-YT-%5C-3.1-LLMs)  
-  - 3.2 [LLM APIs](LLM-stacks-%5C-3-YT-%5C-3.2-APIs)  xxx
-  - 3.3 [Agents + APIs](LLM-stacks-%5C-3-YT-%5C-3.3-Agents) 
-  - 3.4 [Human input](LLM-stacks-%5C-3-YT-%5C-3.4-Human-input) xxx
-  - 3.5 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-3-YT-%5C-3.5-External-data) 
-  - 3.6 [Security](LLM-stacks-%5C-3-YT-%5C-3.6-Security) xxx
+
 
 
 <!--
