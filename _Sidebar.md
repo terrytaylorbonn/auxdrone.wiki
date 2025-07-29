@@ -58,12 +58,12 @@
   - 4.1 [LLMs](LLM-stacks-%5C-4-CPLT-%5C-4.1-LLMs)
   - 4.2 [(LLM) APIs](LLM-stacks-%5C-4-CPLT-%5C-4.2-APIs)
   - 4.3 [Agents + APIs](LLM-stacks-%5C-4-CPLT-%5C-4.3-Agents)
-- 4.3b [Coding agents](LLM-stacks-%5C-4-CPLT-%5C-4.3b-Coding-agents)
+    - 4.3b [Coding agents](LLM-stacks-%5C-4-CPLT-%5C-4.3b-Coding-agents)
   - 4.4 [Human input](LLM-stacks-%5C-4-CPLT-%5C-4.4-Human-input)
   - 4.5 [External APIs](LLM-stacks-%5C-4-CPLT-%5C-4.5-External-data)
-- 4.5-1 [RAG](LLM-stacks-%5C-4-CPLT-%5C-4.5.1-ExtData-RAG)
-- 4.5-2 [Tools](LLM-stacks-%5C-4-CPLT-%5C-4.5.2-ExtData-Tools)
-- **4.5-3 [MCP](LLM-stacks-%5C-4-CPLT-%5C-4.5.3-ExtData-MCP)
+    - 4.5-1 [RAG](LLM-stacks-%5C-4-CPLT-%5C-4.5.1-ExtData-RAG)
+    - 4.5-2 [Tools](LLM-stacks-%5C-4-CPLT-%5C-4.5.2-ExtData-Tools)
+    - **4.5-3 [MCP](LLM-stacks-%5C-4-CPLT-%5C-4.5.3-ExtData-MCP)
   - 4.6 [Security](LLM-stacks-%5C-4-CPLT-%5C-4.6-Security)
 
 
