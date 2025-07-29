@@ -26,14 +26,6 @@
   - 3.4 [Human input](LLM-stacks-%5C-3-YT-%5C-3.4-Human-input) xxx
   - 3.5 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-3-YT-%5C-3.5-External-data) 
   - 3.6 [Security](LLM-stacks-%5C-3-YT-%5C-3.6-Security) xxx
-- 3 [Youtube demos (OLD)](LLM-stacks-%5C-1-Demos) 
-  - 3.0 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
-  - 3.1 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
-  - 3.2 [LLM APIs](LLM-stacks-%5C-3.2-LLM-APIs) xxx  
-  - 3.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
-  - 3.4 [Human input](LLM-stacks-%5C-3-YT->>-3.4-test)
-  - 3.5 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
-  - 3.6 [Other (full, security)](LLM-stacks-%5C-1.1-Full-demos)
 - **4 [GPT/CPLT demos](LLM-stacks-%5C-4-Deep-dive)**
   - 4.0a [GPT/CPLT dev concepts](GPT-CPLT-dev-concepts)
   - 4.0b [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-4-CPLT-%E2%80%90%E2%80%90-4.0b-Platforms-and-tools)  <!--   - 4.0c [Cloudflare AI](LLM-stacks-%5C-4.0c-CloudFlare-AI) 25.0727 -->
@@ -52,6 +44,14 @@
   - [Test websites](LLM-stacks-%5C-Websites)
 
 [xxxxxxxxxxxxx](LLM-stacks-%5C-3-Hackathons) 
+- 3 [Youtube demos (OLD)](LLM-stacks-%5C-1-Demos) 
+  - 3.0 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
+  - 3.1 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
+  - 3.2 [LLM APIs](LLM-stacks-%5C-3.2-LLM-APIs) xxx  
+  - 3.3 [Agents + APIs](LLM-stacks-%5C-1.3-Agents) 
+  - 3.4 [Human input](LLM-stacks-%5C-3-YT->>-3.4-test)
+  - 3.5 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-1.4-Tools,-RAG,-MCP,-A2A) 
+  - 3.6 [Other (full, security)](LLM-stacks-%5C-1.1-Full-demos)
 
 
 
