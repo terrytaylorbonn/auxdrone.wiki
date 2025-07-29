@@ -43,7 +43,7 @@
 
 ## 2 Strategic thinking
 
-A primary goal is to stay focused on a core concept while exploring the rapidly evolving AI LLM ecosystem. 
+A primary goal is to stay focused on a set of (evolving) core concepts while exploring the rapidly evolving AI LLM ecosystem. 
 
 <!--    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)  -->
 <!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) 
