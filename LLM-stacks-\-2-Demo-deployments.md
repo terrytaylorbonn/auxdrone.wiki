@@ -35,13 +35,23 @@ Note:
 
 ## Deployment list
 
-#### 9 [#431_(BINGO)_smolLMv3_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0726)
+<br/>
+
+### 10 [#432_(BINGO)_cloudflare_ai_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0726)
+
+- Deployed on Cloudflare with prompt entry textbox on docs3.ziptieai.com website.
+- https://three91-lsfusion-docusaurus.onrender.com/cloudflare-ai-demo/ (redirect from docs3.ziptieai.com) 
+<img width="947" height="545" alt="image" src="https://github.com/user-attachments/assets/d11c31d7-e265-445a-8efd-9c2fba332422" />
+
+<br/>
+
+### 9 [#431_(BINGO)_smolLMv3_CPLT_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0726)
 
 - Deployed on HuggingFace.
 - https://huggingface.co/spaces/terrytaylorbonn/431_smollmv3
 <img width="739" height="349" alt="image" src="https://github.com/user-attachments/assets/c58b6441-28fb-4d16-b922-66f1f76fb25a" />
 
-
+<br/>
 
 ### 8 [#392_(BINGO)\_ai_agent_ecommerce_NNINE_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (25.0529)
 ![image](https://github.com/user-attachments/assets/54f4b621-0a95-4305-8574-93a4bb2cdd06)
