@@ -27,8 +27,6 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 - 1 #379 mcp 
 
 Note:
-- Best examples: 8 and 5 
-- These are all demos... soon I will team up with ChatGPT and Copilot to start "filling out" some of these)
 - If not "(ON)", then turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
 
 <br/>
