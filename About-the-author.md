@@ -1,4 +1,4 @@
-25.0726 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
+25.0729 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -22,6 +22,8 @@
 - Substack #17 (25.0721) [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo) ([docx #430](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.5-3 [MCP](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.5.3-External-data-MCP)). The best MPC intro and step by step demo.
 
 *Note: The above posts focus on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive). These are demos for creating various apps from scratch using only a co-pilot (like Copilot or ChatGPT). This is the main focus starting in July 2025.*
+
+1 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)
 
 <img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
