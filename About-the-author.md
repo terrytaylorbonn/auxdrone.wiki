@@ -81,7 +81,7 @@ A primary goal is to stay focused on a set of (evolving) core concepts while exp
 
 ## 4 Languages 
 
-(in order of fluency)
+Listed in order of fluency (I have lived and worked as a regular private sector employee of local companies in all of these countries).
 
 <!-- https://hampusborgos.github.io/country-flags/ -->
 
