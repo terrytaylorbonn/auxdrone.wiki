@@ -8,10 +8,10 @@
 
 Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for planning.
 
-
+<!-- 
 *Diagram of an example deployment*
 
-<!-- 
+
 ![image](https://github.com/user-attachments/assets/8776e5aa-d331-447e-a605-c2e8c406a1e4) -->
 
 <br/>
