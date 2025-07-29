@@ -44,6 +44,17 @@
 
 [xxxxxxxxxxxxx](LLM-stacks-%5C-3-Hackathons) 
 
+- xxxx
+  - 3.0a [Full demos](LLM-stacks-%5C-3-YT-%5C-3.0a-Full-demos) 
+  - 3.0b [Platforms and tools](LLM-stacks-%5C-3-YT-%5C-3.0b-Platforms-and-tools) 
+  - 3.1 [LLMs](LLM-stacks-%5C-3-YT-%5C-3.1-LLMs)  
+  - 3.2 [LLM APIs](LLM-stacks-%5C-3-YT-%5C-3.2-APIs)  
+  - 3.3 [Agents + APIs](LLM-stacks-%5C-3-YT-%5C-3.3-Agents) 
+  - 3.4 [Human input](LLM-stacks-%5C-3-YT-%5C-3.4-Human-input)
+  - 3.5 [Tools, RAG, MCP, A2A](LLM-stacks-%5C-3-YT-%5C-3.5-External-data) 
+  - 3.6 [Security](LLM-stacks-%5C-3-YT-%5C-3.6-Security)
+
+
 <!--
   - 3.0 [Model/UI stacks](Model-UI-stacks)
   - 3.1 [LLM stacks](LLM-stacks-%5C-3.1-Hackathons-for-LLM-stacks)
