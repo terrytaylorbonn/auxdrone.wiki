@@ -2,9 +2,11 @@
 
 (WIP / first version 25.0730)
 
+<br/>
+
 This page sums up the core LLM stack concepts from a historical perspective
 - 1 PAST (industrial, electro revolutions)
-- 2 PRESENT (simulated intelligence (LLMs))
+- 2 PRESENT (simulated intelligence (LLM stacks))
 - 3 FUTURE (genuine intelligence)
 
 <br/>
