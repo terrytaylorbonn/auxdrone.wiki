@@ -29,6 +29,7 @@ This page sums up the core LLM stack concepts from a historical perspective
 <img width="300" height="315" alt="image" src="https://github.com/user-attachments/assets/3673093b-baea-4238-aec0-c6d8627c3841" />
 
 <br/>
+<br/>
 
 
 ## 2 PRESENT (simulated intelligence (LLMs))
