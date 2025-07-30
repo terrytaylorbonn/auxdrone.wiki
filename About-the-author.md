@@ -84,7 +84,7 @@ A primary goal is to stay focused on a set of (evolving) core strategic concepts
 Listed in order of fluency. 
 - I was born in the USA. 
 - In the other listed countries (except Ukraine) 
-  - I had residency and (except Japan) my own car  
+  - I had residency and (except Japan) my own car.  
   - I worked as a regular employee in local private sector companies (never in government, academia, or NGOs) and in (except Japan) high tech. 
 
 <!-- https://hampusborgos.github.io/country-flags/ -->
