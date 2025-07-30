@@ -2,6 +2,5 @@
 
 Its a grey binary world.
 
-<img width="400" height="415" alt="image" src="https://github.com/user-attachments/assets/21f707c5-0d6c-4e68-a8d7-dcc5b39fbfab" />
-
+<img width="483" height="505" alt="image" src="https://github.com/user-attachments/assets/8e13603f-c49f-4faa-9db6-065c8b8532f6" />
 
