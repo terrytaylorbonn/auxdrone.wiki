@@ -38,7 +38,7 @@ No more slide rules.
 
 ## 2 PRESENT (simulated intelligence (LLMs))
 
-### LLM stacks (the focus of this section of the wiki)
+#### LLM stacks (the focus of this section of the wiki)
 - BINARY, NOT INTELLIGENT. just probability calculators / token sequence generators.
 - BRUTE FORCE. Uses massive power, speed, infrastructure for brute force solutions. 
 - ELECTRO (not chemical) SIGNALS. Works at 300,000,000 m/s. Biological signals at 10 m/s.
