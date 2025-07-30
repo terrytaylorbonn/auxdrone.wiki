@@ -97,7 +97,7 @@ Listed in order of fluency.
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/6f837fac-1e36-4147-9268-acaee6d71c48" />
 
-
+I have always been interested in countries that were important in tech, science, and defense (what's missing in the list above is South Korea). 
 
 <br/><br/>
 
