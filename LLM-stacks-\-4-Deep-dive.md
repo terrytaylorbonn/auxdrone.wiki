@@ -1,6 +1,19 @@
 25.0728 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
+# THIS PAGE HAS BEEN MOVED 25.0729
+to https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-CPLT-demos
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+\
+-------------------------
+
 # 4 GPT/CPLT demos
 
 <br/>
