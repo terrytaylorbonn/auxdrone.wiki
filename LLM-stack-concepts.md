@@ -29,9 +29,11 @@ Its not intelligence. Its a grey binary world. That frees us from grey binary ta
 
 ## 3 FUTURE
 
-Machines that host/incarnate real intelligence
+Machines that host/incarnate genuine intelligence (GI)
 - just like the human brain does
 - but Works at 300,000,000 m/s. Biological signals at 10 m/s.. and unlimited power, etc.
 - will be far more dangerous than nukes.
 
-But its in the distant future. and not a topic for this wiki.
+But its in the distant future. and not a topic for this wiki. 
+
+Its important though to be aware of. Gives proper perspective to what AI is about. Just more advanced primitive stone tools to make life better. If you keep that in mind, you can better filter out the hype and focus on whats important. 
