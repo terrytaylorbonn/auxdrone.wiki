@@ -7,6 +7,8 @@ This page sums up the core LLM stack concepts from a historical perspective
 - 2 PRESENT (simulated intelligence (LLMs))
 - 3 FUTURE (genuine intelligence)
 
+<br/>
+
 ## 1 PAST 
 
 ### Industrial revolution
@@ -26,6 +28,8 @@ This page sums up the core LLM stack concepts from a historical perspective
 
 <img width="300" height="315" alt="image" src="https://github.com/user-attachments/assets/3673093b-baea-4238-aec0-c6d8627c3841" />
 
+<br/>
+
 
 ## 2 PRESENT (simulated intelligence (LLMs))
 
@@ -41,6 +45,8 @@ Its not intelligence. Its a grey binary world. That frees us from grey binary ta
 #### LLM stack diagram
 
 <img width="483" height="505" alt="image" src="https://github.com/user-attachments/assets/8e13603f-c49f-4faa-9db6-065c8b8532f6" />
+
+<br/>
 
 ## 3 FUTURE (genuine intelligence)
 
