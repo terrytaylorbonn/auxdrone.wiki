@@ -1,21 +1,33 @@
 25.0730 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+(WIP / first version 25.0730)
+
+## 1 PAST 
+
 ### Industrial revolution
 - Burn coal, oil. Much greater energy than muscles, food power.
-- Freed us up for more interesting things.
+- **Freed us up for more interesting things.**
 
 ### Electro mechanical revolution
 - I visited an AT&T central state phone switching station 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic. Theoretically these relays could run binary AI algorithms. But practically impossible because (1) too big, (2) too slow, and (3) burn too much energy.
-- But freed up people from having to run switchboards.
+- **But freed up people from having to run switchboards.**
 
-### AI revolution
-- No more library visits and card catalogs. Does all the binary tests. Coding assistants.
-- Works at 300,000,000 m/s. Biological signals at 10 m/s.
-- Unlimited power, memory, distances (Earth distances).
-- Frees up people for more interesting things.
+## 2 NOW
+
+### AI revolution (the focus of this wiki)
+- BINARY, NOT INTELLIGENT. just a probability calculators / token sequence generators.
+- BRUTE FORCE. Uses massive power, speed, infrastructure for brute force solutions. 
+- ELECTRO (not chemical) SIGNALS. Works at 300,000,000 m/s. Biological signals at 10 m/s.
+- ELECTRO (not biological) POWER SOURCES. Unlimited power, memory, distances (Earth distances).
+- **Frees up people for more interesting things.**
 
 
-Its not intelligence. Its a grey binary world. That frees us from grey binary tasks. Awesome.
+Its not intelligence. Its a grey binary world. That frees us from grey binary tasks (No more library visits and card catalogs. Does all the binary tests. Coding assistants.). Awesome.
 
 <img width="483" height="505" alt="image" src="https://github.com/user-attachments/assets/8e13603f-c49f-4faa-9db6-065c8b8532f6" />
 
+## 3 FUTURE
+
+Machines that host/incarnate (not create) real intelligence.
+
+This will be far more dangerous than nukes.  But its in the distant future. 
