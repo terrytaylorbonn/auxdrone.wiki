@@ -63,4 +63,4 @@ Machines that host/incarnate genuine intelligence (GI)
 
 But its in the distant future. and not a topic for this wiki. 
 
-Its important though to be aware of though. Gives proper perspective to what current AI is about: Just more advanced primitive stone tools to make life better. If you keep that in mind, you can better filter out the hype (especially from the modern-day [Luddites](https://en.wikipedia.org/wiki/Luddite) that cry "there will be no more jobs!") and focus on whats important (current AI).
+Its important though to be aware of though. Gives proper perspective to what current AI is about: Just more advanced primitive stone tools to make life better. If you keep that in mind, you can better filter out the hype and the hysteria (especially from the modern-day [Luddites](https://en.wikipedia.org/wiki/Luddite) that cry "there will be no more jobs!").
