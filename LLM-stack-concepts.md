@@ -2,6 +2,11 @@
 
 (WIP / first version 25.0730)
 
+This page sums up the core LLM stack concepts from a historical perspective
+- 1 PAST (industrial, electro revolutions)
+- 2 PRESENT (simulated intelligence (LLMs))
+- 3 FUTURE (genuine intelligence)
+
 ## 1 PAST 
 
 ### Industrial revolution
@@ -12,7 +17,7 @@
 - I visited an AT&T central state phone switching station (where my father worked) 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic. Theoretically such relays could host binary AI algorithms. But practically impossible because (1) too big, (2) too slow, and (3) burn too much energy.
 - **Freed up people from having to run switchboards, vastly improved communication.**
 
-## 2 NOW
+## 2 PRESENT (simulated intelligence (LLMs))
 
 ### LLM stacks (the focus of this section of the wiki)
 - BINARY, NOT INTELLIGENT. just probability calculators / token sequence generators.
@@ -27,13 +32,13 @@ Its not intelligence. Its a grey binary world. That frees us from grey binary ta
 
 <img width="483" height="505" alt="image" src="https://github.com/user-attachments/assets/8e13603f-c49f-4faa-9db6-065c8b8532f6" />
 
-## 3 FUTURE
+## 3 FUTURE (genuine intelligence)
 
 Machines that host/incarnate genuine intelligence (GI)
 - just like the human brain does
 - but Works at 300,000,000 m/s. Biological signals at 10 m/s.. and unlimited power, etc.
-- will be far more dangerous than nukes.
+- frees up .... ?? (will be far more dangerous than nukes)
 
 But its in the distant future. and not a topic for this wiki. 
 
-Its important though to be aware of. Gives proper perspective to what AI is about. Just more advanced primitive stone tools to make life better. If you keep that in mind, you can better filter out the hype and focus on whats important.  Thats the practical focus of this AI LLM stacks wiki.
+Its important though to be aware of though. Gives proper perspective to what current AI is about: Just more advanced primitive stone tools to make life better. If you keep that in mind, you can better filter out the hype (especially from the modern-day [Luddites](https://en.wikipedia.org/wiki/Luddite) that cry "there will be no more jobs!") and focus on whats important.  Thats the practical focus of this AI LLM stacks wiki.
