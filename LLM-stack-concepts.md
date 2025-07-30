@@ -14,15 +14,16 @@
 
 ## 2 NOW
 
-### AI revolution (the focus of this wiki)
+### LLMs (the focus of this wiki)
 - BINARY, NOT INTELLIGENT. just a probability calculators / token sequence generators.
 - BRUTE FORCE. Uses massive power, speed, infrastructure for brute force solutions. 
 - ELECTRO (not chemical) SIGNALS. Works at 300,000,000 m/s. Biological signals at 10 m/s.
 - ELECTRO (not biological) POWER SOURCES. Unlimited power, memory, distances (Earth distances).
 - **Frees up people for more interesting things.**
 
-
 Its not intelligence. Its a grey binary world. That frees us from grey binary tasks (No more library visits and card catalogs. Does all the binary tests. Coding assistants.). Awesome.
+
+#### LLM stack diagram
 
 <img width="483" height="505" alt="image" src="https://github.com/user-attachments/assets/8e13603f-c49f-4faa-9db6-065c8b8532f6" />
 
