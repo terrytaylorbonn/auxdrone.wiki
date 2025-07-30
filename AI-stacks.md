@@ -35,7 +35,7 @@ For this personal sandbox project, the focus is on this wiki and the [Gdrive](ht
 
 This section follows a logical progression from beginner to advanced (how to approach learning AI stacks). Details of each section:   
 
-- [1 Select examples](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). Should motivate the reader.
+- [2 Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). The end goal  (typically on Render, etc; may also list local model "deployments"). 
 - [3 Youtube demos (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Youtube-demos). These Youtube demos provide the details that an LLM may not (especially for platforms and tools).
 - [4 GPT/CPLT demos (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-CPLT-demos). The core goal of the AI LLM stacks wiki. Create demos from scratch using a co-pilot.
 
