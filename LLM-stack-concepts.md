@@ -31,3 +31,5 @@ Its not intelligence. Its a grey binary world. That frees us from grey binary ta
 Machines that host/incarnate (not create) real intelligence.
 
 This will be far more dangerous than nukes.  But its in the distant future. 
+
+My core interest... but not a topic for this wiki.
