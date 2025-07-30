@@ -17,6 +17,9 @@ This page sums up the core LLM stack concepts from a historical perspective
 - I visited an AT&T central state phone switching station (where my father worked) 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic. Theoretically such relays could host binary AI algorithms. But practically impossible because (1) too big, (2) too slow, and (3) burn too much energy.
 - **Freed up people from having to run switchboards, vastly improved communication.**
 
+<img width="418" height="344" alt="image" src="https://github.com/user-attachments/assets/661c3611-3d80-4904-94a5-f0783e1c0591" />
+
+
 ## 2 PRESENT (simulated intelligence (LLMs))
 
 ### LLM stacks (the focus of this section of the wiki)
