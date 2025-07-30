@@ -13,6 +13,9 @@ This page sums up the core LLM stack concepts from a historical perspective
 - Burn coal, oil. Much greater energy than muscles, food power.
 - **Freed us up for more interesting things.**
 
+<img width="443" height="273" alt="image" src="https://github.com/user-attachments/assets/6e4efee7-0407-40ef-8b5c-1258be796c3f" />
+
+
 ### Electro mechanical revolution
 - I visited an AT&T central state phone switching station (where my father worked) 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic. Theoretically such relays could host binary AI algorithms. But practically impossible because (1) too big, (2) too slow, and (3) burn too much energy.
 - **Freed up people from having to run switchboards, vastly improved communication.**
