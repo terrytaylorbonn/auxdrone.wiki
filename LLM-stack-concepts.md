@@ -29,8 +29,9 @@ Its not intelligence. Its a grey binary world. That frees us from grey binary ta
 
 ## 3 FUTURE
 
-Machines that host/incarnate (not create) real intelligence.
+Machines that host/incarnate real intelligence
+- just like the human brain does
+- but Works at 300,000,000 m/s. Biological signals at 10 m/s.. and unlimited power, etc.
+- will be far more dangerous than nukes.
 
-This will be far more dangerous than nukes.  But its in the distant future. 
-
-My core interest... but not a topic for this wiki.
+But its in the distant future. and not a topic for this wiki.
