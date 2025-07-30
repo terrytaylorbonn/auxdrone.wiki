@@ -36,8 +36,8 @@ Its not intelligence. Its a grey binary world. That frees us from grey binary ta
 
 Machines that host/incarnate genuine intelligence (GI)
 - just like the human brain does
-- but Works at 300,000,000 m/s. Biological signals at 10 m/s.. and unlimited power, etc.
-- frees up .... ?? (will be far more dangerous than nukes)
+- but Works at 300,000,000 m/s (Biological signals at 10 m/s). and unlimited power, etc.
+- frees up .... ?? (this will be far more dangerous than nukes)
 
 But its in the distant future. and not a topic for this wiki. 
 
