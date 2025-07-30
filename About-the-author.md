@@ -81,7 +81,10 @@ A primary goal is to stay focused on a set of (evolving) core strategic concepts
 
 ## 4 Languages 
 
-Listed in order of fluency. I was born in the USA. In all of the other countries (except Ukraine) I had residency (and my own car) and worked as a regular employee in local private sector tech companies (never in government, academia, or NGOs). PS: Not shown on the list is Japan (I lived there for a short time and studied the language).
+Listed in order of fluency. 
+- I was born in the USA. 
+- In all of the other listed countries (except Ukraine) I had residency (and my own car) and worked as a regular employee in local private sector tech companies (never in government, academia, or NGOs). 
+- Not shown on the list is Japan (I lived there for a short time and studied the written and spoken language).
 
 <!-- https://hampusborgos.github.io/country-flags/ -->
 
