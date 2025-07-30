@@ -36,4 +36,4 @@ Machines that host/incarnate genuine intelligence (GI)
 
 But its in the distant future. and not a topic for this wiki. 
 
-Its important though to be aware of. Gives proper perspective to what AI is about. Just more advanced primitive stone tools to make life better. If you keep that in mind, you can better filter out the hype and focus on whats important. 
+Its important though to be aware of. Gives proper perspective to what AI is about. Just more advanced primitive stone tools to make life better. If you keep that in mind, you can better filter out the hype and focus on whats important.  Thats the practical focus of this AI LLM stacks wiki.
