@@ -47,7 +47,8 @@ Its not intelligence. Its a grey binary world. That frees us from grey binary ta
 
 <img width="483" height="505" alt="image" src="https://github.com/user-attachments/assets/8e13603f-c49f-4faa-9db6-065c8b8532f6" />
 
-<br/>
+<br/><br/>
+
 
 ## 3 FUTURE (genuine intelligence)
 
