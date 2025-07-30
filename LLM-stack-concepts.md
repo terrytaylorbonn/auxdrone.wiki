@@ -9,13 +9,13 @@
 - **Freed us up for more interesting things.**
 
 ### Electro mechanical revolution
-- I visited an AT&T central state phone switching station 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic. Theoretically these relays could run binary AI algorithms. But practically impossible because (1) too big, (2) too slow, and (3) burn too much energy.
-- **But freed up people from having to run switchboards.**
+- I visited an AT&T central state phone switching station (where my father worked) 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic. Theoretically such relays could host binary AI algorithms. But practically impossible because (1) too big, (2) too slow, and (3) burn too much energy.
+- **Freed up people from having to run switchboards, vastly improved communication.**
 
 ## 2 NOW
 
 ### LLM stacks (the focus of this section of the wiki)
-- BINARY, NOT INTELLIGENT. just a probability calculators / token sequence generators.
+- BINARY, NOT INTELLIGENT. just probability calculators / token sequence generators.
 - BRUTE FORCE. Uses massive power, speed, infrastructure for brute force solutions. 
 - ELECTRO (not chemical) SIGNALS. Works at 300,000,000 m/s. Biological signals at 10 m/s.
 - ELECTRO (not biological) POWER SOURCES. Unlimited power, memory, distances (Earth distances).
