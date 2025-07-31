@@ -40,14 +40,12 @@ No more slide rules.
 
 Earlier I mentioned the electomechanical relays 40 years ago for phone central switching stations.  Theoretically such relays could host binary AI algorithms. Practically it would not work because it would be (1) too big, (2) too slow, and (3) burn too much energy. But comparing such a monstrosity to the human mind would be no less outrageous than claiming that modern AI represents any kind of intelligence.
 
-#### LLM stacks (the focus of this section of the wiki)
-- BINARY, NOT INTELLIGENT. just probability calculators / token sequence generators.
-- BRUTE FORCE. Uses massive power, speed, infrastructure for brute force solutions. 
-- ELECTRO (not chemical) SIGNALS. Works at 300,000,000 m/s. Biological signals at 10 m/s.
-- ELECTRO (not biological) POWER SOURCES. Unlimited power, memory, distances (Earth distances).
-- **Frees up people for more interesting things.**
+#### LLM stacks are
+- Binary. Not intelligent. Just probability calculators / token sequence generators.
+- Brute force. Use massive amounts of energy and infrastructure for brute force solutions. 
+- Electrical (not chemical) signals that transmit at 300,000,000 m/s (biological signals at 10 m/s). An electrical signal travels in 1 sec the same distance that a signal in a biological nerve would require a year to travel. 
 
-Its not intelligence. Its a grey binary world. That frees us from grey binary tasks (No more library visits and card catalogs. Does all the binary tests. Coding assistants.). Awesome.
+In short, a wonderful invention that **frees up people for more interesting things.** 
 
 #### LLM stack diagram
 
