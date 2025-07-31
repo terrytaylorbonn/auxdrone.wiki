@@ -14,8 +14,8 @@ This page sums up the core LLM stack concepts from a historical perspective
 ## 1 PAST 
 
 ### Industrial revolution
-- Burn coal, oil. Much greater energy than muscles, food power.
-- **Freed us up for more interesting things.**
+- Burning coal and oil allowed much greater energy use than muscle.
+- **Freed up humanity to do more more interesting things.**
 
 <img width="443" height="273" alt="image" src="https://github.com/user-attachments/assets/6e4efee7-0407-40ef-8b5c-1258be796c3f" />
 
