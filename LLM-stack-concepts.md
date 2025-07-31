@@ -45,7 +45,9 @@ Earlier I mentioned the electomechanical relays 40 years ago for phone central s
 - Brute force. Use massive amounts of energy and infrastructure for brute force solutions. 
 - Electrical (not chemical) signals that transmit at 300,000,000 m/s (biological signals at 10 m/s). An electrical signal travels in 1 sec the same distance that a signal in a biological nerve would require a year to travel. 
 
-In short, a wonderful invention that **frees up people for more interesting things.** 
+In short, a wonderful invention that **frees up people for more interesting things.** Just another set of advanced tools to make life better. If you keep that in mind, you can better filter out the hype and the hysteria (especially from the modern-day [Luddites](https://en.wikipedia.org/wiki/Luddite) that cry "there will be no more jobs!").
+
+
 
 #### LLM stack diagram
 
@@ -56,11 +58,9 @@ In short, a wonderful invention that **frees up people for more interesting thin
 
 ## 3 FUTURE (genuine intelligence)
 
-Machines that host/incarnate genuine intelligence (GI)
-- just like the human brain does
-- but Works at 300,000,000 m/s (Biological signals at 10 m/s). and unlimited power, etc.
-- frees up people from .... ?? (this will be far more dangerous than nukes)
+Machines that host/incarnate genuine intelligence (GI) would 
+- Work like the human brain does (and thus host true intelligence).
+- Work at electrical (not biological) signal speeds. 
+- Free up people from .... ?? 
+- Represent the greatest threat that humanity has even seen.
 
-But its in the distant future. and not a topic for this wiki. 
-
-It does, however, give proper perspective to what current AI is: Just more advanced tools to make life better. If you keep that in mind, you can better filter out the hype and the hysteria (especially from the modern-day [Luddites](https://en.wikipedia.org/wiki/Luddite) that cry "there will be no more jobs!").
