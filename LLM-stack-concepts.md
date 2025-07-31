@@ -62,5 +62,5 @@ Machines that host/incarnate genuine intelligence (GI) will
 - Work like the human brain does (and thus host true intelligence).
 - Work at electrical (not biological) signal speeds. 
 - Free up people from .... ?? 
-- Be the greatest threat ever to humanity.
+- Represent the greatest threat ever to mankind.
 
