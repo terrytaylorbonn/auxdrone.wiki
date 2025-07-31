@@ -1,4 +1,4 @@
-25.0730 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0731 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 (WIP / first version 25.0730)
 
@@ -21,7 +21,7 @@ This page sums up the core LLM stack concepts from a historical perspective
 
 
 ### Electro mechanical revolution
-- I visited an AT&T central state phone switching station (where my father worked) 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic. Theoretically such relays could host binary AI algorithms. But practically impossible because (1) too big, (2) too slow, and (3) burn too much energy.
+- I visited an AT&T central state phone switching station (where my father worked) 40 years ago.  Walls of electromechanical relays. Clatter. All binary logic.
 - **Freed up people from having to run switchboards, vastly improved communication.**
 
 <img width="418" height="344" alt="image" src="https://github.com/user-attachments/assets/661c3611-3d80-4904-94a5-f0783e1c0591" />
@@ -37,6 +37,8 @@ No more slide rules.
 
 
 ## 2 PRESENT (simulated intelligence (LLMs))
+
+Earlier I mentioned the electomechanical relays 40 years ago for phone central switching stations.  Theoretically such relays could host binary AI algorithms. Practically it would not work because it would be (1) too big, (2) too slow, and (3) burn too much energy. But comparing such a monstrosity to the human mind would be no less outrageous than claiming that modern AI represents any kind of intelligence.
 
 #### LLM stacks (the focus of this section of the wiki)
 - BINARY, NOT INTELLIGENT. just probability calculators / token sequence generators.
