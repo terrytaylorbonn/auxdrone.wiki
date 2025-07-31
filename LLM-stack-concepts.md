@@ -51,7 +51,7 @@ In short, a wonderful invention that **frees up people for more interesting thin
 
 #### LLM stack diagram
 
-<img width="483" height="505" alt="image" src="https://github.com/user-attachments/assets/8e13603f-c49f-4faa-9db6-065c8b8532f6" />
+<img width="478" height="260" alt="image" src="https://github.com/user-attachments/assets/e033af45-c668-4ca0-a0dd-337250b56655" />
 
 <br/><br/>
 
