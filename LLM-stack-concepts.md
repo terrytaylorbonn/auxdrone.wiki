@@ -58,7 +58,7 @@ In short, a wonderful invention that **frees up people for more interesting thin
 
 ## 3 FUTURE (genuine intelligence)
 
-Machines that host/incarnate genuine intelligence (GI) would 
+Machines that host/incarnate genuine intelligence (GI) will 
 - Work like the human brain does (and thus host true intelligence).
 - Work at electrical (not biological) signal speeds. 
 - Free up people from .... ?? 
