@@ -1,4 +1,4 @@
-25.0729 (0705) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0807 (0705) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -17,6 +17,8 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 <br/>
 
 ## Deployment list TOC
+- 11 dita-OT
+
 - 10 #432_(BINGO)\_cloudflare_ai_CPLT_ (25.0729)
 - 9 #431_(BINGO)\_smolLMv3_CPLT_ (25.0726)
 - **8 #392_(BINGO)\_ai_agent_ecommerce_NNINE** (25.0529)
@@ -34,6 +36,9 @@ Note:
 <br/>
 
 ## Deployment list
+
+### 11 dita-OT
+(docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html (a partial mirror of the DITA-OT docs site https://www.dita-ot.org/dev/)
 
 <br/>
 
