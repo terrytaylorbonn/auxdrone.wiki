@@ -25,24 +25,12 @@
 
 <!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
 
-#22
-DITA-OT + Copilot demo
-How I replaced the Oxygen XML editor with Copilot
-https://ziptieai.substack.com/p/dita-ot-copilot-demo
-This (short) post describes how I used CPLT (without Oxygen XML) to
-setup my mirror (without the bells and whistles) at https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html
-of the DITA-OT docs site https://www.dita-ot.org/dev/ .
-
-
-#19  #436
-Cloudflare LLM deployment demo
-https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo
-(ch1) Deploy llama-3.1-8b-instruct to Cloudflare.
-(ch3) Add a POST (for prompts) endpoint.
-(ch4) Add prompt entry textbox on docs3.ziptieai.com.
 
 
 <img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
+
+- Substack #22 (25.0807) [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (docx #436, with section xxxxxxxx). USing CPLT (without Oxygen XML) to setup https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html (a partial mirror of the DITA-OT docs site https://www.dita-ot.org/dev/).
+- Substack #19 [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on docs3.ziptieai.com.
 -  Substack #18 (25.0726) [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) ([docx #431](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive))). smolLMv3 on HuggingFace step-by-step.
 - Substack #17 (25.0721) [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo) ([docx #430](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.5-3 [MCP](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.5.3-External-data-MCP)). The best MPC intro and step by step demo.
 
