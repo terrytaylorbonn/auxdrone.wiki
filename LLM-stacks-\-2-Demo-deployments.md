@@ -17,7 +17,7 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 <br/>
 
 ## Deployment list TOC
-- 11 dita-OT 
+- 11 #436 dita-OT 
 - 10 #432_(BINGO)\_cloudflare_ai_CPLT_ (25.0729)
 - 9 #431_(BINGO)\_smolLMv3_CPLT_ (25.0726)
 - **8 #392_(BINGO)\_ai_agent_ecommerce_NNINE** (25.0529)
