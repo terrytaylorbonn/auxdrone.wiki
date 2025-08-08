@@ -104,7 +104,7 @@ Listed in order of fluency.
 
 <br/>
 
-I have always been interested in countries that were important in tech, science, and defense (what's missing in the list above is South Korea). 
+I have always been interested in countries that were important in tech, science, and defense. 
 
 <br/><br/>
 
