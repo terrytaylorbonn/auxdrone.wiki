@@ -1,4 +1,4 @@
-25.0807 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
+25.0809 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -29,6 +29,7 @@
 
 <img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
 
+- Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 - Substack #22 (25.0807) [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup a [partial mirror](https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html) of the [DITA-OT docs site](https://www.dita-ot.org/dev/).
 - Substack #19 (#432) [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs3.ziptieai.com](https://docs3.ziptieai.com/) (upper right corner).
 -  Substack #18 (25.0726) [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) ([docx #431](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive))). smolLMv3 on HuggingFace step-by-step.
