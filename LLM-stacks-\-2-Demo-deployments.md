@@ -37,13 +37,13 @@ Note:
 
 ## Deployment list
 
-### 12 #436 ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810). https://four36b-dita-ot-docs-ws.onrender.com/ . 
+### 12 docx [#436](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810). https://four36b-dita-ot-docs-ws.onrender.com/ . 
 
 <img width="539" height="255" alt="image" src="https://github.com/user-attachments/assets/d0f69afd-5b56-4d99-adb1-dd052ed6723f" />
 
 
 ### 11 dita-OT
-(docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html (a partial mirror of the DITA-OT docs site https://www.dita-ot.org/dev/)
+(docx [#436](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html (a partial mirror of the DITA-OT docs site https://www.dita-ot.org/dev/)
 
 <br/>
 
