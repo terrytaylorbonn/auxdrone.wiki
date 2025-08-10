@@ -11,7 +11,7 @@
 
 # <img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" />  1 JOB FOCUS
 
-Staying focused on a moving target:  the latest AI dev tools (LLMs) would fundamentally alter the job market. [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) became my professional focus.  
+Staying focused on a moving target:  the latest AI dev tools (LLMs) would fundamentally alter the job market. 
 
 
 <br/>
