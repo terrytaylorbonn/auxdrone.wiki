@@ -9,9 +9,10 @@
 <br/><br/>
 
 
-# <img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" />  1 JOB FOCUS
+# 1 JOB FOCUS
 
-Staying focused on a moving target:  the latest AI dev tools (LLMs) would fundamentally alter the job market. 
+<img width="235" height="231" alt="image" src="https://github.com/user-attachments/assets/1772625a-4204-4bcb-b18f-0dcaaed51b18" />
+ Using the The latest AI dev tools (LLMs) to expedite SW dev. for example: Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 
 
 <br/>
@@ -23,11 +24,6 @@ Staying focused on a moving target:  the latest AI dev tools (LLMs) would fundam
 
 
 
-<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
-- [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-- [Git](https://github.com/terrytaylorbonn?tab=repositories)
-
-<br/>
 
 <img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> 2.1 Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
 
@@ -49,17 +45,6 @@ Staying focused on a moving target:  the latest AI dev tools (LLMs) would fundam
 
 
 
-
-
-
-## 2 Project/product management
-
-A primary goal is to stay focused on a set of (evolving) core strategic concepts while exploring the rapidly evolving AI LLM ecosystem. 
-
-<!--    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)  -->
-<!-- xxx   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) 
-120 / 56 -->
-
 <br/>
 
 
@@ -73,6 +58,11 @@ A primary goal is to stay focused on a set of (evolving) core strategic concepts
 
 <br/>
 
+<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
+- [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+- [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+<br/>
 
 
 
