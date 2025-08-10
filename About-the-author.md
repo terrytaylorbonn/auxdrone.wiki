@@ -10,11 +10,12 @@
 
 
 ## 1 JOB FOCUS
+
 <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f" /> 
  Using the The latest AI dev tools (LLMs) to expedite SW dev. for example: Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 
 
-<br/>
+<br/><br/>
 
 ## 2 LINKS
 
@@ -56,7 +57,7 @@
 
 <img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> A couple of years ago I was building and flying [AI (object recognition) drones](https://ziptieai.com/aidrones/) (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). The goal was to build (AI autonomous object recognition) drones in Ukraine. Links: [Website](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)).
 
-<br/>
+<br/><br/>
 
 ## 3 Languages 
 
