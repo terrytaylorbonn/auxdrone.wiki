@@ -12,9 +12,7 @@
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Expediting product (SW/doc) development with the latest AI (LLM) dev tools
 
-For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) describes how to create and deploy (Render) DITA-OT documentation built using only Copilot/GPT4.1 prompts (AI LLM stack [deployed demo](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) #12). This suggests that now (or in the near future) it would be possible to develop a AI tool to create DITA-OT docs using (preferably using only audio input/output).
-
-
+For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) describes how to create and deploy (Render) DITA-OT documentation built using only Copilot/GPT4.1 prompts (AI LLM stack [deployed demo](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) #12). This proof-of-concept suggests that now (or in the near future) it might be possible to develop an AI tool to create DITA-OT docs (possibly using only audio input/output).
  
 <br/><br/>
 
