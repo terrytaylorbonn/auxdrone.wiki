@@ -17,18 +17,18 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 <br/>
 
 ## Deployment list TOC
-- **#12 ([#436](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810)**
-- #11 ([#436 dita-OT on githubpages
-- #10 ([#432_(BINGO)\_cloudflare_ai_CPLT_ (25.0729)
-- #9 ([#431_(BINGO)\_smolLMv3_CPLT_ (25.0726)
-- **#8 ([#392_(BINGO)\_ai_agent_ecommerce_NNINE** (25.0529)
-- #7 ([#493_(OK)\_agent_deployment_GPT_
-- #6 ([#492_hface_course_HFACE_
-- **#5 ([#491_ai_stack_sentiment_GPT_COPILOT_ @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
-- #4 (ON) ([#425_()\_hugging_face_
-- #3 ([#385D openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
-- #2 ([#382 pydantic
-- #1 ([#379 mcp 
+- **#12 (#436) ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810)**
+- #11 (#436) dita-OT on githubpages
+- #10 (#432_(BINGO)\_cloudflare_ai_CPLT_) (25.0729)
+- #9 (#431_(BINGO)\_smolLMv3_CPLT_) (25.0726)
+- **#8 (#392_(BINGO)\_ai_agent_ecommerce_NNINE)** (25.0529)
+- #7 (#493_(OK)\_agent_deployment_GPT_)
+- #6 (#492_hface_course_HFACE_)
+- **#5 (#491_ai_stack_sentiment_GPT_COPILOT_) @ https://huggingface.co/spaces/terrytaylorbonn/492_opt-sentiment-space**
+- #4 (ON) (#425_()\_hugging_face_)
+- #3 (#385D) openai_agents_sdk ([Substack article](https://ziptieai.substack.com/p/ai-agent-deployment-demos))
+- #2 (#382) pydantic
+- #1 (#379) mcp 
 
 Note:
 - If not "(ON)", then turned off for security/cost concerns (cost =  has a token (for the LLM) that could incur $ for usage).
