@@ -1,4 +1,4 @@
-25.0809 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
+25.0810 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -10,7 +10,7 @@
 
 ## 1 Professional focus
 
-<img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/> Using the the latest AI dev tools (LLMs) to expedite SW/doc dev (for example Substack #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)).
+<img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/> Using the the latest AI dev tools (LLMs) to expedite SW/doc dev (for example Substack #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh).
  
 <br/><br/>
 
