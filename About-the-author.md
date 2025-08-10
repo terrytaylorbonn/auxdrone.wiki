@@ -10,7 +10,7 @@
 
 ## 1 Professional focus
 
-<img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Expediting product (SW/doc) development with the latest AI (LLM) dev tools.
+#### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Expediting product (SW/doc) development with the latest AI (LLM) dev tools.
 
 For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)).... WIP...
  
