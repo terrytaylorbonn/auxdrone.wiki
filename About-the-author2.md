@@ -9,25 +9,23 @@
 <br/><br/>
 
 
-# Skills
+## 1 JOB FOCUS
+
+<img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" /> Staying focused on a moving target:  the latest AI dev tools (LLMs) would fundamentally alter the job market. [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) became my professional focus.  
+
 
 <br/>
 
-## 1 AI LLM dev
-
-#### ZiptieAI.com is my personal project where I document AI LLM **sandbox** hands-on demos.  
+<img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f" />  I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) whenever and wherever possible. 
 
 <br/>
 
-<img width="70" height="68" alt="image" src="https://github.com/user-attachments/assets/4d69e2a8-be39-4491-8da9-5559cfbb5b07" /> Online test deployments in section 2 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (a WIP that needs to be updated!).
+## 2 LINKS
+
 
 <br/>
 
-<!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
-
-
-
-<img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
+<img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> 2.1 Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
 
 - Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 - Substack #22 (25.0807) [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup a [partial mirror](https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html) of the [DITA-OT docs site](https://www.dita-ot.org/dev/).
@@ -37,9 +35,18 @@
 
 <br/>
 
-<img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f" />  I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) whenever and wherever possible. 
+
+<img width="70" height="68" alt="image" src="https://github.com/user-attachments/assets/4d69e2a8-be39-4491-8da9-5559cfbb5b07" /> Online test deployments in section 2 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (a WIP that needs to be updated!).
 
 <br/>
+
+<!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
+
+
+
+
+
+
 
 <img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
@@ -68,14 +75,6 @@ A primary goal is to stay focused on a set of (evolving) core strategic concepts
 
 <br/>
 
-<img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" /> Staying focused on a moving target: 
-- 4 years ago I was forced out of a DoD AI project management job for not getting vaccinated.
-- I spent a couple of years writing (non-public) developer API docs.
-- Then I tried to get involved in building AI drones while in Ukraine (a very educational experience).  
-- It was becoming obvious that the latest AI dev tools (LLMs) would fundamentally alter the job market. [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) became my professional focus.  
-
-
-<br/>
 
 
 
