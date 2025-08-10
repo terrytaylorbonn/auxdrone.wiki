@@ -17,7 +17,8 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 <br/>
 
 ## Deployment list TOC
-- 11 #436 dita-OT 
+- 12 #436 ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810)
+- 11 #436 dita-OT on githubpages
 - 10 #432_(BINGO)\_cloudflare_ai_CPLT_ (25.0729)
 - 9 #431_(BINGO)\_smolLMv3_CPLT_ (25.0726)
 - **8 #392_(BINGO)\_ai_agent_ecommerce_NNINE** (25.0529)
@@ -35,6 +36,16 @@ Note:
 <br/>
 
 ## Deployment list
+
+### 12 #436 ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810). https://four36b-dita-ot-docs-ws.onrender.com/ . 
+
+<img width="539" height="255" alt="image" src="https://github.com/user-attachments/assets/d0f69afd-5b56-4d99-adb1-dd052ed6723f" />
+
+
+<img width="539" height="255" alt="image" src="https://github.com/user-attachments/assets/f58a05dc-38a2-4325-b589-e7ef8ec28ce1" />
+
+ 
+
 
 ### 11 dita-OT
 (docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html (a partial mirror of the DITA-OT docs site https://www.dita-ot.org/dev/)
