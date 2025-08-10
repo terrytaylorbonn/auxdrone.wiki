@@ -62,12 +62,7 @@
 ## 3 Languages 
 
 Listed in order of fluency. 
-- I was born in the USA. 
-- In the other listed countries (except Ukraine) 
-  - I had residency and (except Japan) my own car.  
-  - I worked as a regular employee in local private sector companies (never in government, academia, or NGOs) and in (except Japan) high tech. 
 
-<!-- https://hampusborgos.github.io/country-flags/ -->
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
