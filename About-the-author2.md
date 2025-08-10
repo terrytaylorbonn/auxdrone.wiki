@@ -25,6 +25,14 @@
 
 <br/>
 
+
+
+<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
+- [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+- [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+<br/>
+
 <img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> 2.1 Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
 
 - Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
@@ -47,12 +55,6 @@
 
 
 
-
-<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
-- [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-- [Git](https://github.com/terrytaylorbonn?tab=repositories)
-
-<br/>
 
 ## 2 Project/product management
 
