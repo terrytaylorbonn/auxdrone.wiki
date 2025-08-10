@@ -16,10 +16,6 @@ Staying focused on a moving target:  the latest AI dev tools (LLMs) would fundam
 
 <br/>
 
-<img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f" />  I use AI dev tools (mainly Copilot/Sonnet4 and ChatGPT) whenever and wherever possible. 
-
-<br/>
-
 ## 2 LINKS
 
 
