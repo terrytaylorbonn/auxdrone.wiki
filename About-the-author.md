@@ -18,7 +18,7 @@
 
 <br/>
 
-<img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
+<img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
 - Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 - Substack #22 (25.0807) [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup a [partial mirror](https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html) of the [DITA-OT docs site](https://www.dita-ot.org/dev/).
