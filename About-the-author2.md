@@ -33,22 +33,13 @@
 -  Substack #18 (25.0726) [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) ([docx #431](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive))). smolLMv3 on HuggingFace step-by-step.
 - Substack #17 (25.0721) [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo) ([docx #430](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.5-3 [MCP](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.5.3-External-data-MCP)). The best MPC intro and step by step demo.
 
-<br/>
-
-
-<img width="70" height="68" alt="image" src="https://github.com/user-attachments/assets/4d69e2a8-be39-4491-8da9-5559cfbb5b07" /> Online test deployments in section 2 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (a WIP that needs to be updated!).
-
-<br/>
-
-<!--  <img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/8faa47cc-e06d-47ee-9c70-f7f3f5115c22" /> -->
-
 
 
 
 <br/>
 
 
-<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> The current focus is LLM dev/docs. Links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
+<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> Online test deployments in section 2 [Deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (a WIP that needs to be updated!). The current focus is LLM dev/docs. Links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
 
 <br/>
 
