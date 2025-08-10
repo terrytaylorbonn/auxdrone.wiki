@@ -8,23 +8,17 @@
 
 <br/><br/>
 
-
 ## 1 JOB FOCUS
 
 <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/> Using the the latest AI dev tools (LLMs) to expedite SW/doc dev (for example Substack #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)).
  
-
 <br/><br/>
 
 ## 2 LINKS
 
-
 <br/>
 
-
-
-
-<img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> 2.1 Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
+<img width="68" height="70" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent demo [substack](https://substack.com/@ziptieai) posts focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive) (created from scratch using only a co-pilot (like Copilot or ChatGPT)):
 
 - Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 - Substack #22 (25.0807) [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup a [partial mirror](https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html) of the [DITA-OT docs site](https://www.dita-ot.org/dev/).
@@ -38,7 +32,7 @@
 <br/>
 
 
-<img width="50" height="52" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> AI stack [2 deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (WIP). All LLM dev/doc links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
+<img width="55" height="57" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> AI stack [2 deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (WIP). All LLM dev/doc links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
 
 <br/>
 
