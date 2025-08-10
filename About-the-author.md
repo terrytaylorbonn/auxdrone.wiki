@@ -33,9 +33,12 @@
 Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs3.ziptieai.com](https://docs3.ziptieai.com/) (upper right corner).
 
 ([docx #431](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.1 [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.1-LLMs-(deep-dive)))
--->
 
 ([docx #430](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), wiki section 4.5-3 [MCP](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.5.3-External-data-MCP))
+
+
+-->
+
 
 <br/>
 
