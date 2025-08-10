@@ -11,7 +11,7 @@
 
 # 1 JOB FOCUS
 
-<img width="235" height="231" alt="image" src="https://github.com/user-attachments/assets/1772625a-4204-4bcb-b18f-0dcaaed51b18" />
+<img width="75" height="75" alt="image" src="https://github.com/user-attachments/assets/35542952-a216-4d25-b0ac-da0756ca0f6c" />
  Using the The latest AI dev tools (LLMs) to expedite SW dev. for example: Substack #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 
 
