@@ -20,11 +20,11 @@
 
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
-- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
-- #22 (25.0807) [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo).
+- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809).
+- #22 [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (25.0807).
 - #19 [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). 
-- #18 (25.0726) [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) . smolLMv3 on HuggingFace step-by-step.
-- #17 (25.0721) [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo.
+- #18 [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) . smolLMv3 on HuggingFace step-by-step (25.0726).
+- #17 [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo (25.0721).
 
 <!-- 
 
