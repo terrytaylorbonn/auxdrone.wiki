@@ -47,9 +47,7 @@ Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs
 
 <br/>
 
-<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> Lab notes / repos:
-- [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-- [Git](https://github.com/terrytaylorbonn?tab=repositories)
+<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories).
 
 <br/>
 
