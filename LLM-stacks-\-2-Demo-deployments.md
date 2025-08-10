@@ -1,4 +1,4 @@
-25.0807 (0705) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0810 (0705) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br/>
 
@@ -40,11 +40,6 @@ Note:
 ### 12 #436 ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810). https://four36b-dita-ot-docs-ws.onrender.com/ . 
 
 <img width="539" height="255" alt="image" src="https://github.com/user-attachments/assets/d0f69afd-5b56-4d99-adb1-dd052ed6723f" />
-
-
-<img width="539" height="255" alt="image" src="https://github.com/user-attachments/assets/f58a05dc-38a2-4325-b589-e7ef8ec28ce1" />
-
- 
 
 
 ### 11 dita-OT
