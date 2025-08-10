@@ -51,7 +51,7 @@ Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs
 
 <br/>
 
-<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Published docs: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
+<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
 <br/>
 
