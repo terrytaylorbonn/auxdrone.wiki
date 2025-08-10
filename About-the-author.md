@@ -22,7 +22,7 @@
 
 - #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh)
 - #22 (25.0807) [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo).
-- #19 (#432) [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). 
+- #19 [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). 
 - #18 (25.0726) [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) . smolLMv3 on HuggingFace step-by-step.
 - #17 (25.0721) [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo.
 
