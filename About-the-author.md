@@ -43,7 +43,7 @@ Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs
 <br/>
 
 
-<img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> AI stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (WIP). All LLM dev/doc links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
+<img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) (WIP). All LLM dev/doc links: [Main website](https://ziptieai.com/sandbox/) ([Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Websites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U)). 
 
 <br/>
 
