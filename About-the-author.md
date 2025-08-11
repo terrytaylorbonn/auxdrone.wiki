@@ -12,7 +12,13 @@
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  AI Product Developer — building and deploying software & documentation products at startup speed using LLM-driven workflows.
 
-For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) describes how to build (from scratch) DITA-OT documentation (using only Copilot/GPT4.1) and [deploy on Render](https://four36b-dita-ot-docs-ws.onrender.com). This proof-of-concept suggests that now (or in the near future) it might be possible to develop an AI tool to create DITA-OT docs using only (typed or perhaps even voice) prompts.
+<!-- For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) describes how to build (from scratch) DITA-OT documentation (using only Copilot/GPT4.1) and [deploy on Render](https://four36b-dita-ot-docs-ws.onrender.com). This proof-of-concept suggests that now (or in the near future) it might be possible to develop an AI tool to create DITA-OT docs using only (typed or perhaps even voice) prompts. -->
+
+I design and deliver end-to-end AI-powered solutions — from concept to deployment — by integrating modern LLM tools directly into the product development process. This approach drastically shortens build cycles, whether the deliverable is software, technical documentation, or a complete AI-driven workflow.
+
+Example: In [Substack #23 Creating DITA-OT Docs Using Only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh), I built DITA-OT documentation from scratch with Copilot/GPT-4.1, then [deployed it on Render](https://four36b-dita-ot-docs-ws.onrender.com/). This proof-of-concept shows it’s now possible — and soon practical — to produce complete DITA-OT doc sets from typed or voice prompts without traditional XML authoring tools.
+
+
 
 <!--  prompts (see AI LLM stack [deployed demo](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) #12) -->
  
