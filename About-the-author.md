@@ -16,7 +16,7 @@
 
 I design and deliver end-to-end AI-powered solutions — from concept to deployment — by integrating modern LLM tools directly into the product development process. This approach drastically shortens build cycles, whether the deliverable is software, technical documentation, or a complete AI-driven workflow.
 
-Example: In [Substack #23 Creating DITA-OT Docs Using Only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh), I built DITA-OT documentation from scratch with Copilot/GPT-4.1, then [deployed it on Render](https://four36b-dita-ot-docs-ws.onrender.com/). This proof-of-concept shows it’s now possible — and soon practical — to produce complete DITA-OT doc sets from typed or voice prompts without traditional XML authoring tools.
+Example: xxxx
 
 
 
@@ -32,7 +32,7 @@ Example: In [Substack #23 Creating DITA-OT Docs Using Only Copilot](https://zipt
 
 - **#25 [GPT-3 decoded // First draft of a book that shows how LLMs use GPUs](https://ziptieai.substack.com/p/25-gpt-3-decoded) (25.0822). Writing such a book has been one of my main goals for 2025.**
 - #24 [ChatGPT as a copilot for Jira // An example of the future of SW tool development](https://ziptieai.substack.com/p/23-chatgpt-as-a-copilot-for-jira) (25.0813).
-- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809).
+- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809). I built DITA-OT documentation from scratch with Copilot/GPT-4.1, then [deployed it on Render](https://four36b-dita-ot-docs-ws.onrender.com/). This proof-of-concept shows it’s now possible — and soon practical — to produce complete DITA-OT doc sets from typed or voice prompts without traditional XML authoring tools.
 - #22 [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (25.0807).
 - #19 [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). 
 - #18 [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) . smolLMv3 on HuggingFace step-by-step (25.0726).
