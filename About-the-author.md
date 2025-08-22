@@ -30,6 +30,7 @@ Example: In [Substack #23 Creating DITA-OT Docs Using Only Copilot](https://zipt
 
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
+- #25 [GPT-3 decoded // First draft of a book that shows how LLMs use GPUs](https://ziptieai.substack.com/p/25-gpt-3-decoded) (25.0822). Writing such a book has been one of my main goals for 2025.
 - #24 [ChatGPT as a copilot for Jira // An example of the future of SW tool development](https://ziptieai.substack.com/p/23-chatgpt-as-a-copilot-for-jira) (25.0813).
 - #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809).
 - #22 [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (25.0807).
