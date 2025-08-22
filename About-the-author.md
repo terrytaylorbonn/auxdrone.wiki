@@ -16,9 +16,6 @@
 
 I design and deliver end-to-end AI-powered solutions — from concept to deployment — by integrating modern LLM tools directly into the product development process. This approach drastically shortens build cycles, whether the deliverable is software, technical documentation, or a complete AI-driven workflow.
 
-Example: xxxx
-
-
 
 <!--  prompts (see AI LLM stack [deployed demo](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) #12) -->
  
