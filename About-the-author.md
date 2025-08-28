@@ -19,6 +19,8 @@ For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https:
 I design and deliver end-to-end AI-powered solutions — from concept to deployment — by integrating modern LLM tools directly into the product development process. This approach drastically shortens build cycles, whether the deliverable is software, technical documentation, or a complete AI-driven workflow.
 -->
 
+<br/>
+
 My lastest project is my (very WIP) "book" [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)          that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. Related [Substack post](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip). 
  
 
