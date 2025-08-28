@@ -30,9 +30,20 @@ My lastest project is the "book" [GPT-3 decoded](https://ziptieai.substack.com/p
 
 <img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
 
+
+
 <br/>
 
 
+
+
+<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories).
+
+<br/>
+
+<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
+
+<br/>
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
 
@@ -58,15 +69,6 @@ Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs
 
 -->
 
-
-<br/>
-
-
-<img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories).
-
-<br/>
-
-<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
 <br/>
 
