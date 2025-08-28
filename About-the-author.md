@@ -10,11 +10,14 @@
 
 ## 1 Professional focus
 
-### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  AI Product Developer — building and deploying software & documentation products at startup speed using LLM-driven workflows.
+### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  AI Product Developer — building and deploying software & documentation.
 
-<!-- For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) describes how to build (from scratch) DITA-OT documentation (using only Copilot/GPT4.1) and [deploy on Render](https://four36b-dita-ot-docs-ws.onrender.com). This proof-of-concept suggests that now (or in the near future) it might be possible to develop an AI tool to create DITA-OT docs using only (typed or perhaps even voice) prompts. -->
+<!-- 
+products at startup speed using LLM-driven workflows
+For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) describes how to build (from scratch) DITA-OT documentation (using only Copilot/GPT4.1) and [deploy on Render](https://four36b-dita-ot-docs-ws.onrender.com). This proof-of-concept suggests that now (or in the near future) it might be possible to develop an AI tool to create DITA-OT docs using only (typed or perhaps even voice) prompts. 
 
 I design and deliver end-to-end AI-powered solutions — from concept to deployment — by integrating modern LLM tools directly into the product development process. This approach drastically shortens build cycles, whether the deliverable is software, technical documentation, or a complete AI-driven workflow.
+-->
 
 My lastest project is the "book" [GPT-3 decoded](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
  
