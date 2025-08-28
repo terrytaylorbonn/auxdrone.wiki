@@ -47,6 +47,7 @@ My lastest project is my "book" [GPT-3 decoded](https://ziptieai.substack.com/p/
 <img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
 <br/>
+
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
 
