@@ -10,7 +10,7 @@
 
 ## 1 Professional focus
 
-### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  AI Product Developer — building and deploying software & documentation.
+### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  AI Product Developer — building and deploying software & documentation
 
 <!-- 
 products at startup speed using LLM-driven workflows
@@ -19,7 +19,7 @@ For example, Substack post #23 [Creating DITA-OT docs using only Copilot](https:
 I design and deliver end-to-end AI-powered solutions — from concept to deployment — by integrating modern LLM tools directly into the product development process. This approach drastically shortens build cycles, whether the deliverable is software, technical documentation, or a complete AI-driven workflow.
 -->
 
-My lastest project is the "book" [GPT-3 decoded](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
+My lastest project is my "book" [GPT-3 decoded](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
  
 
 <!--  prompts (see AI LLM stack [deployed demo](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) #12) -->
