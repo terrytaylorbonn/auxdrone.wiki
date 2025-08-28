@@ -16,7 +16,7 @@
 
 I design and deliver end-to-end AI-powered solutions — from concept to deployment — by integrating modern LLM tools directly into the product development process. This approach drastically shortens build cycles, whether the deliverable is software, technical documentation, or a complete AI-driven workflow.
 
-My lastest project is the "book" [GPT-3 decoded](https://ziptieai.substack.com/p/25-gpt-3-decoded) that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
+My lastest project is the "book" [GPT-3 decoded](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
  
 
 <!--  prompts (see AI LLM stack [deployed demo](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments) #12) -->
