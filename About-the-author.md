@@ -89,7 +89,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 ## 3 Languages 
 
-Listed in order of proficiency. I have worked for local private sector employers in all of these countries (except Ukraine).
+Listed in order of proficiency. I have worked for local private sector employers (no NGOs) in all of these countries (except Ukraine).
 
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
