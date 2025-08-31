@@ -16,9 +16,9 @@
 
 <br/>
 
-I design and deliver end-to-end AI-powered solutions — from concept to deployment — at startup speed by integrating modern LLM tools directly into the product development process. The AI landscape is changing rapidly. I created this Wiki sandbox as a way to explore a wide gamut of AI tech.
+I design and deliver end-to-end AI-powered solutions — from concept to deployment — at startup speed by integrating modern LLM tools directly into the product development process. 
 
-My lastest project is my (very WIP) "book" [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)          that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. Related [Substack post](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip). 
+The AI landscape is changing rapidly. I created this Wiki sandbox to document my activities with a wide gamut of AI tech. My lastest project is my (very WIP) "book" [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that shows how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. Related [Substack post](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip). 
  
 
 <br/><br/>
