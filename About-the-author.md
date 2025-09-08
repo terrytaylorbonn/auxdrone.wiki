@@ -1,4 +1,4 @@
-25.0905 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
+25.0908 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -16,9 +16,9 @@
 
 <br/>
 
-I design and deliver end-to-end AI-powered solutions — from concept to deployment — at startup speed by integrating modern LLM tools directly into the product development process. 
+I design and deliver end-to-end AI-powered solutions — from concept to deployment — at startup speed using AI tools. I created this Wiki sandbox to document my experience with a wide range of AI tech. My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
 
-The AI landscape is changing rapidly. I created this Wiki sandbox to document my experience with a wide range of AI tech. My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
+I do not believe that AI will change the world. I agree strongly with the views expressed in this [video with Daron Acemoglu](https://youtu.be/-zF1mkBpyf4?t=234).
 
 <!--  (related [Substack post](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip)) -->
  
