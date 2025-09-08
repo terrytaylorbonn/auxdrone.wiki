@@ -16,12 +16,11 @@
 
 <br/>
 
-I design and deliver end-to-end AI-powered solutions — from concept to deployment — at startup speed using AI tools. 
+I design and deliver end-to-end solutions — from concept to deployment — at startup speed using AI tools. I created this Wiki sandbox to document my experience with a wide range of AI tech. 
 
+My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
 
-I created this Wiki sandbox to document my experience with a wide range of AI tech. My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
-
-I do not believe that AI will change the world. I agree strongly with the views expressed in this [video with Daron Acemoglu](https://youtu.be/-zF1mkBpyf4?t=234).
+I do not believe that AI will change the world. I agree strongly with the views expressed in this [video with Daron Acemoglu](https://youtu.be/-zF1mkBpyf4?t=211).
 
 
 
