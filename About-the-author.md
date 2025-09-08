@@ -10,13 +10,13 @@
 
 ## 1 Professional focus
 
-### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  AI Product Developer — building and deploying software & documentation
+### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Product Developer / Tech writer / analyst — building and deploying software & documentation with the latest AI tools
 
 
 
 <br/>
 
-I design and deliver end-to-end solutions — from concept to deployment — at startup speed using AI tools. I created this Wiki sandbox to document my experience with a wide range of AI tech. 
+I design and deliver end-to-end solutions — from concept to deployment — at using AI tools. I created this Wiki sandbox to document my experience with a wide range of AI tech. 
 
 My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
 
