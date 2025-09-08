@@ -19,9 +19,7 @@
 
 I design and deliver end-to-end solutions — from concept to deployment — using AI tools. I created this Wiki sandbox to document my AI tool experience. 
 
-My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. 
-
-I agree strongly with [Daron Acemoglu's](https://youtu.be/-zF1mkBpyf4?t=211) views on AI.
+My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how LLMs (GPT-3) use GPUs to perform binary computations that simulate intelligence. I agree strongly with [Daron Acemoglu's](https://youtu.be/-zF1mkBpyf4?t=211) views on AI.
 
 
 
