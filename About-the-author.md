@@ -54,7 +54,6 @@ I design and deliver solutions using AI tools. This wiki documents my AI tool ex
 
 
 - **#30 [A TL;DR intro to my book (WIP) about decoding GPT-3 computational workflows](https://ziptieai.substack.com/p/30-ffn-feed-forward-network-concepts) (25.0913).**
-
 - **#30 [FFN (feed forward network) concepts // From the book "GPT3 decoded" (WIP)](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) (25.0828).** 
 - #25 [GPT-3 decoded // First draft of a book that shows how LLMs use GPUs](https://ziptieai.substack.com/p/25-gpt-3-decoded) (25.0822). Writing such a book has been one of my main goals for 2025.
 - #24 [ChatGPT as a copilot for Jira // An example of the future of SW tool development](https://ziptieai.substack.com/p/23-chatgpt-as-a-copilot-for-jira) (25.0813).
