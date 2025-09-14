@@ -17,7 +17,10 @@
 
 <br/>
 
-I design and deliver solutions using AI tools. This wiki documents my AI tool experience.  My lastest project is the book [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) that describes how GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A) of the book). 
+I design and deliver solutions using AI tools. This wiki documents my AI tool experience.  My lastest projects are 2 documents:
+- [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes how GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
+- [#438c-2_gpt3_decoded_ALEXNET_ONLY_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes computational algorithms for AlexNet. WIP (v1 25.0914).
+ 
 
 <!-- I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). -->
 
