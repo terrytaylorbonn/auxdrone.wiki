@@ -10,7 +10,9 @@
 
 #### From 25.0930 - 25.1029 I will have limited access to my mobile number and to (safe) internet. 
 
-*The more I understand AI and its incredible usesfulness, the more I am impressed by the algorithms, physics and brilliant engineering that make it possible to implement AI on binary platforms that have absolutely no intelligence and produce no intelligence. [Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
+
+
+*I am deeply impressed by the brilliant engineering that make it possible to implement incredibly useful AI tools on binary platforms that have no intelligence. [Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
 
 <br/>
 
@@ -35,6 +37,8 @@ These 3 docs cover the focus of my efforts for the past 2 years:
 
 
 <!-- 
+*The more I understand AI and its incredible usesfulness, the more I am impressed by the algorithms, physics and brilliant engineering that make it possible to implement AI on binary platforms that have absolutely no intelligence and produce no intelligence. [Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
+
 cover the basic computational theory (from my perspective) of the 
 - Understanding the core binary GPU computations (that simulate "intelligence")
 - Core apps and deployments
