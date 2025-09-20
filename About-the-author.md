@@ -61,13 +61,14 @@ I design and deliver solutions using AI tools. This wiki documents my AI tool ex
 - **#30 [A TL;DR intro to my book (WIP) about decoding GPT-3 computational workflows](https://ziptieai.substack.com/p/30-ffn-feed-forward-network-concepts) (25.0913).**
 - **#30 [FFN (feed forward network) concepts // From the book "GPT3 decoded" (WIP)](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) (25.0828).** 
 - #24 [ChatGPT as a copilot for Jira // An example of the future of SW tool development](https://ziptieai.substack.com/p/23-chatgpt-as-a-copilot-for-jira) (25.0813).
-- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809). I built DITA-OT documentation from scratch with Copilot/GPT-4.1, then [deployed it on Render](https://four36b-dita-ot-docs-ws.onrender.com/). 
+- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809). [Deployed it on Render](https://four36b-dita-ot-docs-ws.onrender.com/). 
 - #22 [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (25.0807).
 - #19 [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). 
 - #18 [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) . smolLMv3 on HuggingFace step-by-step (25.0726).
 - #17 [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo (25.0721).
 
 <!-- 
+I built DITA-OT documentation from scratch with Copilot/GPT-4.1, then 
 This proof-of-concept shows it’s now possible — and soon practical — to produce complete DITA-OT doc sets from typed or voice prompts without traditional XML authoring tools.
  (docx #436, wiki section [LLM stacks \ 5 Published docs](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-5-Published-docs)). USing CPLT (without Oxygen XML) to setup a [partial mirror](https://ziptieai.com/436b_dita-ot-docs/out-userguide-professional/index.html) of the [DITA-OT docs site](https://www.dita-ot.org/dev/)
 
