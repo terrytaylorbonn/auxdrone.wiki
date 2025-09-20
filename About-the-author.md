@@ -61,7 +61,7 @@ I design and deliver solutions using AI tools. This wiki documents my AI tool ex
 - **#30 [A TL;DR intro to my book (WIP) about decoding GPT-3 computational workflows](https://ziptieai.substack.com/p/30-ffn-feed-forward-network-concepts) (25.0913).**
 - **#30 [FFN (feed forward network) concepts // From the book "GPT3 decoded" (WIP)](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) (25.0828).** 
 - #24 [ChatGPT as a copilot for Jira // An example of the future of SW tool development](https://ziptieai.substack.com/p/23-chatgpt-as-a-copilot-for-jira) (25.0813).
-- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809). [Deployed it on Render](https://four36b-dita-ot-docs-ws.onrender.com/). 
+- #23 [Creating DITA-OT docs // From scratch using only Copilot (no Oxygen)](https://ziptieai.substack.com/p/23-creating-dita-ot-docs?r=5fdkxh) (25.0809). [Deployed on Render](https://four36b-dita-ot-docs-ws.onrender.com/). 
 - #22 [DITA-OT + Copilot demo / How I replaced the Oxygen XML editor with Copilot](https://ziptieai.substack.com/p/dita-ot-copilot-demo) (25.0807).
 - #19 [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). 
 - #18 [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) . smolLMv3 on HuggingFace step-by-step (25.0726).
