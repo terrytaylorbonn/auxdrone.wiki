@@ -1,4 +1,4 @@
-25.0914 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0920 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -56,6 +56,8 @@ I design and deliver solutions using AI tools. This wiki documents my AI tool ex
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
 
+- **#32 [AlexNet <> GPT3 / A comparison of the computational pipelines](https://ziptieai.substack.com/p/32-alexnet-gpt3) (25.0919).**
+- **#31 [AlexNet deep dive / Pipeline computation details](https://ziptieai.substack.com/p/31-alexnet-deep-dive) (25.0918).**
 - **#30 [A TL;DR intro to my book (WIP) about decoding GPT-3 computational workflows](https://ziptieai.substack.com/p/30-ffn-feed-forward-network-concepts) (25.0913).**
 - **#30 [FFN (feed forward network) concepts // From the book "GPT3 decoded" (WIP)](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip) (25.0828).** 
 - #25 [GPT-3 decoded // First draft of a book that shows how LLMs use GPUs](https://ziptieai.substack.com/p/25-gpt-3-decoded) (25.0822). Writing such a book has been one of my main goals for 2025.
