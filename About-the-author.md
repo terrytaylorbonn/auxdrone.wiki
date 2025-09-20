@@ -27,7 +27,7 @@ This wiki documents my AI tool experience.  My latest projects include 3 documen
 - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes similarities in the pipeline computational algorithms of GPT3 and ALEXNET (v1 25.0920).
 
 These 3 docs cover the basic computational theory (from my perspective) of the focus of my efforts for the past 2 years:
-- LLMs (based upon the same principles as GPT-3) running locally on my Win11/WSL2 / remotely on hosted platforms (OpenAI, HF, etc). 
+- LLMs (based upon the same principles as GPT-3) running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
 - AI (object recognition using CNNs based on the same principles as AlexNet) deployed on my drones.
 
 Focusing on
