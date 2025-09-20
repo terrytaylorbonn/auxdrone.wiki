@@ -8,7 +8,7 @@
 
 <br/>
 
-#### I will be travelling from 25.0930 - 25.1029. I will have limited access my mobile phone number andd to (safe) internet during this time. 
+#### I will be travelling from 25.0930 - 25.1029. I will have limited access to my mobile number and to (safe) internet during this time. 
 
 <br/>
 
