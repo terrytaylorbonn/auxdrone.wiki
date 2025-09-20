@@ -25,12 +25,12 @@
 
 This wiki documents my AI tool experience.  My latest projects include 3 documents:
 - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
-- [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (v1 25.0914).
-- [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of computational algorithms of GPT3 and ALEXNET (v1 25.0920).
+- [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
+- [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of computational algorithms of GPT-3 and ALEXNET (v1 25.0920).
 
 These 3 docs cover the focus of my efforts for the past 2 years:
-- LLMs (based on GPT-3 tech) running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
-- AI (object recognition CNNs based on AlexNet tech) deployed on my drones (Jetson Nano / Pi).
+- LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
+- AI (object recognition) deployed on autonomous drones (Jetson Nano / Pi).
 
 
 
