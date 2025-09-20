@@ -10,6 +10,8 @@
 
 #### I will be travelling from 25.0930 - 25.1029. I will have limited access to my mobile number and to (safe) internet during this time. 
 
+[Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8 )
+
 <br/>
 
 ## 1 Professional focus
