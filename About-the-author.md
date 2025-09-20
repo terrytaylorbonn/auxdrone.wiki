@@ -21,7 +21,7 @@
 
 <br/>
 
-I design and deliver solutions using AI tools. This wiki documents my AI tool experience.  My latest projects include 3 documents:
+This wiki documents my AI tool experience.  My latest projects include 3 documents:
 - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes how GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
 - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes computational algorithms for AlexNet. WIP (v1 25.0914).
 - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes the similarities in teh pipeline computations of GPT3 and ALEXNET. (v1 25.0920).
@@ -35,7 +35,9 @@ Focusing on
 - Core apps and deployments
  
 
-<!-- I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). -->
+<!-- 
+I design and deliver solutions using AI tools. 
+I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). -->
 
 
 
