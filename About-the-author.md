@@ -10,7 +10,7 @@
 
 #### I will be travelling from 25.0930 - 25.1029. I will have limited access to my mobile number and to (safe) internet during this time. 
 
-*The more I understand AI, the more I am impressed by the algorithms, physics and brilliant engineering that make it possible to implement AI on binary platforms that have no inteligence whatsoever. [Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
+*The more I understand AI, the more I am impressed by the algorithms, physics and brilliant engineering that make it possible to implement AI on binary platforms that have absolutely no intelligence. [Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
 
 <br/>
 
