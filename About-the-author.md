@@ -8,6 +8,8 @@
 
 <br/><br/>
 
+### I will be travelling from 25.0930 - 25.1029. I will have limited access my mobile phone number andd to (safe) internet during this time. 
+
 ## 1 Professional focus
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Building and deploying software & documentation using the latest AI tools
@@ -17,9 +19,10 @@
 
 <br/>
 
-I design and deliver solutions using AI tools. This wiki documents my AI tool experience.  My latest projects include 2 documents:
+I design and deliver solutions using AI tools. This wiki documents my AI tool experience.  My latest projects include 3 documents:
 - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes how GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
 - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes computational algorithms for AlexNet. WIP (v1 25.0914).
+- [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes the similarities in teh pipeline computations of GPT3 and ALEXNET. (v1 25.0920).
 
 These 2 docs kind of sum up my efforts for the past 2 years.
 - LLMs on Win11, WSL2, HF, and hosted. 
