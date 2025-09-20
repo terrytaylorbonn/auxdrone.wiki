@@ -12,7 +12,7 @@
 
 
 
-I am deeply impressed by the brilliant engineering that make it possible to implement incredibly useful AI tools on binary platforms that have no intelligence. *[Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
+I am simply in awe of the brilliant engineering that makes it possible to implement incredibly useful AI tools on binary platforms that have no intelligence. *[Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
 
 <br/>
 
