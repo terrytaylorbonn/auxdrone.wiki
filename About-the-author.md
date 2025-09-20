@@ -26,16 +26,17 @@ This wiki documents my AI tool experience.  My latest projects include 3 documen
 - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (v1 25.0914).
 - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of computational algorithms of GPT3 and ALEXNET (v1 25.0920).
 
-These 3 docs cover the basic computational theory (from my perspective) of the focus of my efforts for the past 2 years:
+These 3 docs cover the focus of my efforts for the past 2 years:
 - LLMs (based on GPT-3 tech) running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
 - AI (object recognition CNNs based on AlexNet tech) deployed on my drones (Jetson Nano / Pi).
 
-Focusing on
+
+
+<!-- 
+cover the basic computational theory (from my perspective) of the 
 - Understanding the core binary GPU computations (that simulate "intelligence")
 - Core apps and deployments
  
-
-<!-- 
 I design and deliver solutions using AI tools. 
 I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). -->
 
