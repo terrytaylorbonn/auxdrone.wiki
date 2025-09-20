@@ -23,12 +23,12 @@
 
 This wiki documents my AI tool experience.  My latest projects include 3 documents:
 - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes how GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
-- [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes computational algorithms for AlexNet. WIP (v1 25.0914).
-- [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes the similarities in teh pipeline computations of GPT3 and ALEXNET. (v1 25.0920).
+- [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes computational algorithms for AlexNet (v1 25.0914).
+- [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Describes similarities in the pipeline computational algorithms of GPT3 and ALEXNET (v1 25.0920).
 
-These 2 docs kind of sum up my efforts for the past 2 years.
-- LLMs on Win11, WSL2, HF, and hosted. 
-- AI (object recognition, CNNs) on drones and robots.
+These 3 docs kind of sum up my efforts for the past 2 years on
+- LLMs (such as GPT-3) running locally on my Win11/WSL2 / remotely on hosted platforms (OpenAI, HF, etc). 
+- AI (object recognition using CNNs based on the same principles as AlexNet) deployed on my drones.
 
 Focusing on
 - Understanding the core binary GPU computations (that simulate "intelligence")
