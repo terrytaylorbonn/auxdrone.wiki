@@ -24,14 +24,14 @@
 
 <br/>
 
-This wiki documents my AI tool experience. I've recently written 3 docs that summarize my conceptual understanding of LLMs and CNNs, the AI tools that interest me most:
+This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
+- LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
+- AI (CNN object recognition) deployed on autonomous drones (Jetson Nano / Pi).
+
+I've recently written 3 docs that summarize my conceptual understanding of LLMs and CNNs:
 - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
 - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
 - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of computational algorithms of GPT-3 and ALEXNET (v1 25.0920).
-
-These 3 docs cover the focus of my efforts for the past 2 years:
-- LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
-- AI (object recognition) deployed on autonomous drones (Jetson Nano / Pi).
 
 I am amazed by the brilliant engineering that makes it possible to implement incredible AI tools on binary platforms without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).*
 
