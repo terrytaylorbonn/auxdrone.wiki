@@ -12,7 +12,6 @@
 
 
 
-I am simply in awe of the brilliant engineering that makes it possible to implement incredibly useful AI tools on binary platforms without a single (biological) neuron. *[II will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
 
 <br/>
 
@@ -34,6 +33,7 @@ These 3 docs cover the focus of my efforts for the past 2 years:
 - LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
 - AI (object recognition) deployed on autonomous drones (Jetson Nano / Pi).
 
+I am amazed by the brilliant engineering that makes it possible to implement incredible AI tools on binary platforms without a single (biological) neuron. *[AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
 
 
 <!-- 
