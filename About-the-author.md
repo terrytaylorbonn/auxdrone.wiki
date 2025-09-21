@@ -33,7 +33,7 @@ I've recently written 3 docs that summarize my conceptual understanding of LLMs 
 - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
 - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920).
 
-I am amazed by the brilliant engineering that makes it possible to implement incredible AI tools on binary platforms without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).*
+I'm always amazed by the brilliant engineering that made possible such incredible AI tools on binary platforms without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).*
 
 
 <!-- 
