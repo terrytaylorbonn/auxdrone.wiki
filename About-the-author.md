@@ -33,7 +33,7 @@ I've recently written 3 docs (WIP) that summarize my conceptual understanding of
 - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
 - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920).
 
-I'm always amazed by the brilliant engineering behind such incredible AI tools that run on binary platforms (GPUs) without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).*
+I'm always amazed by the brilliant engineering behind incredible AI tools that run on binary platforms (GPUs) without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).*
 
 
 <!-- 
