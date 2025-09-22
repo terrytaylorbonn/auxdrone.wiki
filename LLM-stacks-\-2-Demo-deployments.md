@@ -40,7 +40,7 @@ Note:
 
 ### 13 docx [#493b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) demo on wsl2 / deploy to Render (25.0922). https://four93b-agent-deploy-gpt.onrender.com/.  THIS IS WIP..... 
 
-<img width="280" height="183" alt="image" src="https://github.com/user-attachments/assets/142ff2a3-c5ff-4fdc-af32-6fe3f7cb0f48" />
+<img width="561" height="367" alt="image" src="https://github.com/user-attachments/assets/142ff2a3-c5ff-4fdc-af32-6fe3f7cb0f48" />
 
 
 ### 12 docx [#436](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810). https://four36b-dita-ot-docs-ws.onrender.com/ . 
