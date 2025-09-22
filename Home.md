@@ -17,8 +17,8 @@ This wiki focuses on 2 topics.
 
 
 - **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)**. Demos for 
-  - **[AI LLM stacks](AI-stacks) ([Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)) (current focus)** 
-  - [Tech (MERN) stacks](Tech-stacks) ([public deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))
+  - **[AI LLM stacks](AI-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)) (current focus)** 
+  - [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
