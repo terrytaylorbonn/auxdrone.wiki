@@ -17,7 +17,7 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 <br/>
 
 ## Deployment list TOC
-- **#13 #493b demo on wsl2 / deploy to Render (25.0922).**
+- **#13 #493b demo on wsl2 / deploy to Render (25.0922).** WIP ................
 - **#12 (#436) ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810)**
 - #11 (#436) dita-OT on githubpages
 - #10 (#432_(BINGO)\_cloudflare_ai_CPLT_) (25.0729)
