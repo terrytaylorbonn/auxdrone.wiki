@@ -25,7 +25,10 @@
 <br/>
 
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
-- LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). 
+- LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc). [AI LLM stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)) (current focus)
+ and
+[Tech (MERN) stack deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments) (previous focus)
+
 - CNN object recognition deployed on autonomous drones (Jetson Nano / Pi).
 
 I've recently written 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
