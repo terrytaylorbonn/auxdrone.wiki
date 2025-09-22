@@ -8,7 +8,7 @@
 
 <br/>
 
-#### From 25.0930 - 25.1029 I will have limited access to my mobile number and to (safe) internet. 
+#### From 25.0930 - 25.1029 I will have limited access to my mobile number and internet. 
 
 
 
