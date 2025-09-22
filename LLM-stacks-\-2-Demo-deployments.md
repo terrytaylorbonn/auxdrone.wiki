@@ -17,7 +17,7 @@ Deploy on HuggingFace, Render, etc, wherever possible. See docx [#499](https://d
 <br/>
 
 ## Deployment list TOC
-- **#13 #493b demo on wsl2 / deploy to Render (25.0922).
+- **#13 #493b demo on wsl2 / deploy to Render (25.0922).**
 - **#12 (#436) ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810)**
 - #11 (#436) dita-OT on githubpages
 - #10 (#432_(BINGO)\_cloudflare_ai_CPLT_) (25.0729)
@@ -40,8 +40,7 @@ Note:
 
 ### 13 docx [#493b](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) demo on wsl2 / deploy to Render (25.0922). https://four93b-agent-deploy-gpt.onrender.com/.  THIS IS WIP..... 
 
-<img width="1122" height="734" alt="image" src="https://github.com/user-attachments/assets/8b0a378a-034f-4a2b-848c-2ffc69e6ec96" />
-
+<img width="280" height="183" alt="image" src="https://github.com/user-attachments/assets/142ff2a3-c5ff-4fdc-af32-6fe3f7cb0f48" />
 
 
 ### 12 docx [#436](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch12 simple dita-OT demo created from scratch using only CPLT / deploy to Render (25.0810). https://four36b-dita-ot-docs-ws.onrender.com/ . 
