@@ -8,6 +8,7 @@
 
 <br/>
 
+
 #### From 25.0930 - 25.1029 I may have limited access to my mobile number and internet. 
 
 
@@ -20,6 +21,12 @@
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Building and deploying software & documentation using the latest AI tools
 
 <!-- Product Developer / Tech writer / analyst — building and deploying software & documentation using the latest AI tools -->
+
+<br/>
+
+
+My latest project is a "Pilot_Project Pilot" that demos (WIP) a complete start-to-finish [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
 
 
 <br/>
