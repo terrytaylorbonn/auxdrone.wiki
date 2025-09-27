@@ -9,9 +9,7 @@
 <br/>
 
 
-#### From 25.0930 - 25.1029 I may have limited access to my mobile number and internet. 
-
-
+#### From 25.0929 - 25.1029 I will be visiting Taipei and Hangzhou. I may have limited access to my mobile number and internet. 
 
 
 <br/>
