@@ -25,7 +25,7 @@
 <br/>
 
 
-My latest project is a "Pilot_Project Pilot" that demos (WIP) a complete start-to-finish [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+#### My latest project is a "Pilot Project Pilot" that demos (WIP) a complete start-to-finish AI agent test setup. For details see the docx [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 
 
