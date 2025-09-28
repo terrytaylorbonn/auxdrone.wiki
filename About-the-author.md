@@ -7,7 +7,7 @@
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
 
 
-<br/>
+<br/><br/>
 
 [Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, and the Ukraine war. 
 
