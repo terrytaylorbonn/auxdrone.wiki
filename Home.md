@@ -6,7 +6,7 @@
 
 <br>
 
-[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs, brilliant Chinese AI tech, Drone AI, adn the Ukraine war.
+[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs, brilliant Chinese AI tech, Drone AI, and the Ukraine war.
 
 <br>
 
