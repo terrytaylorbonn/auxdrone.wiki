@@ -30,7 +30,7 @@
 
 <br/>
 
-[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, adn the Ukraine war. 
+[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, and the Ukraine war. 
 
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
 - LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
