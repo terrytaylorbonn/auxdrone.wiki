@@ -10,6 +10,7 @@
 
 
 #### From 25.0929 - 25.1029 I will be visiting Taipei, Hangzhou, and Shenzhen. I may have limited access to my mobile number and internet. 
+[Eric Schmidt "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, adn the Ukraine war.
 
 
 <br/>
