@@ -4,7 +4,9 @@
 
 ### DEMO. ANALYZE. DOCUMENT. REPEAT.
 
-[Eric Schmidt "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877).
+<br>
+
+[Eric Schmidt "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, adn the Ukraine war.
 
 <br>
 
