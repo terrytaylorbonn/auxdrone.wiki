@@ -1,8 +1,10 @@
-25.0927 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.09228 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
 ### DEMO. ANALYZE. DOCUMENT. REPEAT.
+
+[Eric Schmidt "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877).
 
 <br>
 
