@@ -1,4 +1,4 @@
-25.0925 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.0928 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -94,6 +94,9 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
+https://ziptieai.substack.com/p/35-tiny-llm-local-rag-mcp
+
+- **#35 [Tiny LLM (local) + RAG + MCP / Pilot project latest](https://ziptieai.substack.com/p/34-pilot_project-pilot) (25.0928).**
 - **#34 [Pilot project pilot / My dream job](https://ziptieai.substack.com/p/34-pilot_project-pilot) (25.0925).**
 - **#32 [AlexNet <> GPT3 / A comparison of the computational pipelines](https://ziptieai.substack.com/p/32-alexnet-gpt3) (25.0919).**
 - **#31 [AlexNet deep dive / Pipeline computation details](https://ziptieai.substack.com/p/31-alexnet-deep-dive) (25.0918).**
