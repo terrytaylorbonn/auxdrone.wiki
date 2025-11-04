@@ -12,12 +12,6 @@
 [Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, and the Ukraine war. 
 
 
-
-
-#### From 25.0929 - 25.1029 I will be visiting Taipei, Hangzhou, and Shenzhen. I may have limited access to my mobile number and internet. 
-
-
-
 <br/>
 
 ## 1 Professional focus
@@ -94,8 +88,7 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
 
-
-
+- **#36 [The Kentuckian Guide to AI / A (WIP) book about AI](https://ziptieai.substack.com/p/36-the-kentuckian-guide-to-ai) (25.1104).**
 - **#35 [Tiny LLM (local) + RAG + MCP / Pilot project latest](https://ziptieai.substack.com/p/35-tiny-llm-local-rag-mcp) (25.0928).**
 - **#34 [Pilot project pilot / My dream job](https://ziptieai.substack.com/p/34-pilot_project-pilot) (25.0925).**
 - **#32 [AlexNet <> GPT3 / A comparison of the computational pipelines](https://ziptieai.substack.com/p/32-alexnet-gpt3) (25.0919).**
