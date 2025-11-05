@@ -10,7 +10,7 @@
 <br/><br/>
 
 
-## 1 Book about LLMs (WIP)
+## 1 Download my book (WIP) about LLMs
 
 I'm always amazed by the brilliant engineering behind incredible AI tools that run on binary platforms (GPUs) without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).* I am also amazed by the hype around AI, especially LLMs like ChatGPT. So much so that I am writing a book about it. "The Kentuckian's Guide to AI". You can download the current version (file name __the_kentuckian_guide_to_ai_.docx) for free from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
