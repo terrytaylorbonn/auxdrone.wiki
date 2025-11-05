@@ -33,11 +33,6 @@ Other work leading up to the book: 3 docs (WIP) that summarize my conceptual und
 <br/>
 
 
-**My current project is the "Pilot Project Pilot" demo.** A (WIP) complete start-to-finish AI agent test setup. For details see the docx [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). This will continue to be my focus (after my return from my trip) for at least the rest of 2025. 
-
-
-
-<br/>
 
 
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
@@ -49,6 +44,11 @@ This wiki documents my AI tool experience. For the past 2 years my efforts have 
   - EPIC 3 - [Add AI to Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-3-Add-AI-to-Pixhawk-drone)
 
 
+**My current project is the "Pilot Project Pilot" demo.** A (WIP) complete start-to-finish AI agent test setup. For details see the docx [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). This will continue to be my focus (after my return from my trip) for at least the rest of 2025. 
+
+
+
+<br/>
 
 
 <!-- 
