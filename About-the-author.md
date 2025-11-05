@@ -12,13 +12,15 @@
 
 ## 1 Book about LLMs (WIP)
 
+I'm always amazed by the brilliant engineering behind incredible AI tools that run on binary platforms (GPUs) without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).*
 
-I've recently written 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
+I've even decided to write a book about it. "The Kentuckian's Guide to AI". A free book (WIP, work in progress). You can download the current version (file name __the_kentuckian_guide_to_ai_.docx) from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+
+Other work leading up to the book: 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
 - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
 - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
 - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920).
-
-I'm always amazed by the brilliant engineering behind incredible AI tools that run on binary platforms (GPUs) without a single (biological) neuron *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).*
 
 
 <br/><br/>
