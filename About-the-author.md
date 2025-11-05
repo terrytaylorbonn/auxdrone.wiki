@@ -1,4 +1,4 @@
-25.1104 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+25.1105 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -9,12 +9,14 @@
 
 <br/><br/>
 
-[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, and the Ukraine war. 
+
+## 1 Book about LLMs (WIP)
 
 
-<br/>
+<br/><br/>
 
-## 1 Professional focus
+
+## 2 Professional focus
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Building and deploying software & documentation using the latest AI tools
 
@@ -64,7 +66,7 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <br/><br/>
 
-## 2 Links
+## 3 Links
 
 <br/>
 
@@ -128,7 +130,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 <br/><br/>
 
-## 3 Languages 
+## 4 Languages 
 
 Listed in order of proficiency. I have worked for local private sector tech employers (no NGOs) in all of these countries (except Ukraine).
 
@@ -146,6 +148,11 @@ Listed in order of proficiency. I have worked for local private sector tech empl
 <br/><br/>
 
 <!-- ===============================================================================
+
+[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, and the Ukraine war. 
+
+
+<br/>
 
 
 products at startup speed using LLM-driven workflows
