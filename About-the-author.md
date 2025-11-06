@@ -12,7 +12,7 @@
 
 ## 1 Download my book (WIP) about LLMs
 
-I'm always been amazed by the brilliant engineering behind incredible AI tools that run on binary platforms (GPUs) without a single (biological) neuron and no intelligence *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).* Especially LLMs like ChatGPT. So much so that I am writing the book "The Kentuckian's Guide to AI". You can download the current version for free from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (file name __the_kentuckian_guide_to_ai_.docx) or view a [book overview](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book).
+I'm always been amazed by the brilliant engineering behind incredible AI tools that run on binary platforms (GPUs) without a single (biological) neuron and no intelligence *([AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8)).* Especially LLMs like ChatGPT. So much so that I am writing the book "The Kentuckian's Guide to AI". You can download the current version for free from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (file name __the_kentuckian_guide_to_ai_.docx) or view the [book overview](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book).
 
 
 Previous work leading up to the book: 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
