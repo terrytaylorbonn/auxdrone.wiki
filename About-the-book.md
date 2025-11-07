@@ -3,5 +3,5 @@
 I'll write more later, but for now just a screenshot of the TOC (25.1105) of "The Kentuckian's Guide to AI". You can download the current version (file name _the_kentuckian_guide_to_ai.docx) for free from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 
-<img width="395" height="808" alt="image" src="https://github.com/user-attachments/assets/f1d35f1b-f09f-478f-ad9b-47e31c821982" />
+<img width="419" height="792" alt="image" src="https://github.com/user-attachments/assets/cfece78e-4025-4054-a123-84667ed0466f" />
 
