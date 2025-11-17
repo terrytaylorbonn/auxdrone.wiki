@@ -6,4 +6,5 @@ I'll write more later, but for now just a screenshot of the TOC of "The Kentucki
 <img width="917" height="717" alt="image" src="https://github.com/user-attachments/assets/d3e5a09d-447d-45cb-9ca2-28f64cdea5f8" />
 
 
-<img width="299" height="433" alt="image" src="https://github.com/user-attachments/assets/5cb30599-5e8e-43d4-8e58-f6cfb0b5444e" />
+<img width="632" height="1519" alt="image" src="https://github.com/user-attachments/assets/0cd94e21-944c-49fb-b520-7356460687bb" />
+
