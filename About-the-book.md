@@ -3,7 +3,7 @@
 Below are a few screenshots of the book (WIP) "The Kentuckian's Guide to AI" ([about the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)). Available for download (file name "\_\_the_kentuckian_guide_to_ai.docx") from the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (the gdrive also contains detailed lab notes for LLM demos; see 499_ai_stack_demo_master_list_.docx for a demo list).
 
 
-<img width="625" height="500" alt="image" src="https://github.com/user-attachments/assets/98b8b006-2673-4c58-946d-9498d4d26e86" />
+<img width="705" height="616" alt="image" src="https://github.com/user-attachments/assets/beb24b80-7ea3-4d6d-8b56-0b4ee0dbeb35" />
 
 
 <img width="500" height="1219" alt="image" src="https://github.com/user-attachments/assets/0cd94e21-944c-49fb-b520-7356460687bb" />
