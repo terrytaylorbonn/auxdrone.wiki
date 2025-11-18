@@ -14,6 +14,7 @@
 
 I am writing the book "The Kentuckian's Guide to AI (LLMs)". Latest WIP version availabe on my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (__the_kentuckian_guide_to_ai_.docx). [Book overview](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book).
 
+For a good example of what is possible with copilot assist, see #493b_pilot-project-pilot_GPT-CPLT_v08_25.0928.docx on the gdrive @ [drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 Previous work leading up to the book: 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
 - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
