@@ -1,6 +1,6 @@
 25.1205 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-<br> 
+<br> <br> 
 
 Below are a few screenshots of the book (WIP) "The Kentuckian Guide to AI" ([about the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)). Available for download ("\_\_the_kentuckian_guide_to_ai.docx") on my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The gdrive also contains detailed lab notes for LLM demos (see 499_ai_stack_demo_master_list_.docx for a master demo list).
 
