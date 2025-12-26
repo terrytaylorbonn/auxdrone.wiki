@@ -13,7 +13,7 @@
 ## 1 Book about LLMs (WIP)
 
 I am writing the book "The Kentuckian Guide to AI (LLMs)" 
-- [_the_kentuckian_guide_to_ai_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+- [\_\_the_kentuckian_guide_to_ai_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 - [Book video overview](https://studio.youtube.com/video/miWOu0z2-14)
 - [Book overview](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book)
 
