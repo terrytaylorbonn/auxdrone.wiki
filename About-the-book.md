@@ -11,8 +11,7 @@ Below are a few screenshots of the book (WIP) "The Kentuckian Guide to AI" ([abo
 
 Note the new PART D "TECH DETAILS". This is a WIP. Goal is to describe in detail the core of what makes GPT tick (my original analysis with assistance from GPT).
 
-<img width="558" height="309" alt="image" src="https://github.com/user-attachments/assets/3e0a4c71-69b2-4f6e-a411-b3c4052f5110" />
-
+<img width="478" height="176" alt="image" src="https://github.com/user-attachments/assets/0706a330-b877-4fd9-b451-e6d7ed58a432" />
 
 
 
