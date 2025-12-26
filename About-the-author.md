@@ -14,7 +14,7 @@
 
 I am writing the book "The Kentuckian Guide to AI (LLMs)" 
 - [\_\_the_kentuckian_guide_to_ai_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-- [Youtube overview](https://studio.youtube.com/video/miWOu0z2-14)
+- [Youtube overview](https://www.youtube.com/watch?v=miWOu0z2-14)
 - [Wiki overview](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book)
 
 
