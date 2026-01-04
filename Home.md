@@ -17,20 +17,20 @@ This main page talks about the history of ZAI focus (my own AI focus development
 
 <br>
 
+- **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)**. Demos for 
 
 
 <br>
 
 
 
-- **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)**. Demos for 
-  - **[AI LLM stacks](AI-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)) (current focus)**
-    - Overview of the book ["The Kentuckian's Guide to AI"](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book) (WIP 25.1106) 
-  - [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))
+- **ZAI v2: LLM/MERN:** 
+
+  - **ZAI v2c (2025) [AI LLM stacks](AI-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments))**
+  - **ZAI v2b (2024) [LLM APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-notes)**
+  - **ZAI v2a (2024) [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))**
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
-
-
 
 
 <br>
