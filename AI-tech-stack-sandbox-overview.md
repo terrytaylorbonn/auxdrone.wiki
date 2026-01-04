@@ -7,6 +7,16 @@
 
 <br/> 
 
+- [readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme). Overview of ZAI project, Core AI concepts, and 4 book I am writing (WIP).
+- [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books)
+- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+
+
+
+<br/>
+<br/>
+
+<!-- 
 This section is all about AI "stacks" and the traditional "tech" stacks (mainly MERN).
 
 
@@ -25,9 +35,6 @@ Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-
 
 
 
-
-<br/>
-<br/>
 
 <!-- - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future) 
 
