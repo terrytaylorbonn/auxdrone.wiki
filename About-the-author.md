@@ -43,7 +43,6 @@ Covers
 
 <!-- Product Developer / Tech writer / analyst — building and deploying software & documentation using the latest AI tools -->
 
-<br/>
 
 
 
