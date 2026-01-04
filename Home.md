@@ -2,15 +2,14 @@
 
 <br>
 
-The AI world is changing fast. ZAI is changing with it. 
-<img width="264" height="278" alt="image" src="https://github.com/user-attachments/assets/1341d262-ebf1-4a9a-a569-03216de61294" />
+The AI world is changing fast. ZAI is changing with it.
 
 
 <br>
 
 - **ZAI v3 2026 [AI, robots, GI (books)](AI,-robots,-GI-(books))**. Current focus.
 
-   <img width="264" height="278" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
+   <img width="53" height="54" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
 
 <br>
