@@ -7,22 +7,12 @@
 The AI world is changing fast. ZAI is changing with it. 
 
 This main page talks about the history of ZAI focus (my own AI focus development)
-- ZAI v3 AI/GI (books) 2026
-- ZAI v2c LLMs/stacks 2025
-- ZAI v2b LLM APIs 2024
-- ZAI v2a MERN stacks 2024
-- ZAI v1 AI drones 2023
-
-
 
 <br>
 
-- **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)**. Demos for 
-
+- **ZAI v3 2026 [AI/GI (books)](AI-tech-stack-sandbox-overview)**
 
 <br>
-
-
 
 - **ZAI v2: LLM/MERN:** 
 
