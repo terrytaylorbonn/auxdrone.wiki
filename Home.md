@@ -6,15 +6,14 @@
 
 The AI world is changing fast. ZAI is changing with it. 
 
-This main page talks about the history of ZAI focus (my own AI focus development)
 
 <br>
 
-- **ZAI v3 2026 [AI/GI (books)](AI-tech-stack-sandbox-overview)**
+- **ZAI v3 2026 [AI/GI (books)](AI-tech-stack-sandbox-overview)**. Current focus.
 
 <br>
 
-- **ZAI v2: LLM/MERN sandbox:** 
+- **ZAI v2 (2024-2025): LLM/MERN sandbox:** 
 
   - **ZAI v2c (2025) [AI LLM stacks](AI-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments))**
   - **ZAI v2b (2024) [LLM APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-notes)**
