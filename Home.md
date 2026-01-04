@@ -2,7 +2,7 @@
 
 <br>
 
-The AI world is changing fast. ZAI is changing with it.
+The AI world is changing fast. ZAI (ZiptieAI) is changing with it.
 
 
 <br>
