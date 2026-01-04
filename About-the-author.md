@@ -17,12 +17,14 @@ Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-
 - Core AI concepts
 - 4 books I am writing (WIP)
 
+<!--
 Most recent work leading up to the book: 
 - A detailed example of a pilot project (created from scratch with only Copilot assist): [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 - 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
   - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
   - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
-  - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920).
+  - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920). 
+-->
 
 
 <br/><br/>
@@ -46,9 +48,6 @@ This wiki documents my AI tool experience. For the past 2 years my efforts have 
   - EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone)
   - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)
   - EPIC 3 - [Add AI to Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-3-Add-AI-to-Pixhawk-drone)
-
-
-**My current project is the "Pilot Project Pilot" demo.** A (WIP) complete start-to-finish AI agent test setup. For details see the docx [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). This will continue to be my focus (after my return from my trip) for at least the rest of 2025. 
 
 
 
