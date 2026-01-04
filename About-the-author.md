@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-
+<!--
 ## 1 ZiptieAI project and the 4 ZiptieAI books (WIP)
 
 Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) describes
@@ -17,7 +17,7 @@ Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-
 - Core AI concepts
 - 4 books I am writing (WIP)
 
-<!--
+
 Most recent work leading up to the book: 
 - A detailed example of a pilot project (created from scratch with only Copilot assist): [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 - 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
@@ -31,6 +31,12 @@ Most recent work leading up to the book:
 
 
 ## 2 Professional focus
+
+### <img width="149" height="140" alt="image" src="https://github.com/user-attachments/assets/4a87bbc9-db54-4ed8-a961-fb15fd78f607" />
+
+<br/>
+
+Writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) about AI/GI.
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Building and deploying software & documentation using the latest AI tools
 
