@@ -2,10 +2,6 @@
 
 <br>
 
-### DEMO. ANALYZE. DOCUMENT. REPEAT.
-
-<br>
-
 The AI world is changing fast. ZAI is changing with it. 
 
 
