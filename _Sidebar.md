@@ -11,7 +11,7 @@
 
 ------------
 
-**ZAI v2b [AI LLM stacks](AI-stacks)**
+**ZAI v2c [AI LLM stacks](AI-stacks)**
 - **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author) ([readme + 4 books](4-books))**
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
   - [How to learn AI](How-to-learn-AI-(LLMs))
@@ -102,7 +102,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**ZAI v2c (API) SANDBOX DEMOS (NOTES)**
+**ZAI v2b (API) SANDBOX DEMOS (NOTES)**
 
 
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
