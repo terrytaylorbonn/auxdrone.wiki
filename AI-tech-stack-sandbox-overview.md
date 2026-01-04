@@ -373,10 +373,12 @@ RAG? Integrating API-docs with LLMs for answers to prompts on how to use the API
 
 <!-- - Phase [#1 API/API-doc ecosystem](1-Dev-concepts) (stack, API, API-doc, and website dev) - Phase [#2 doc org/content](2-Doc-org-content) - Phase [#3 customized AI chatbots and search](3-ChatMAQ) --> 
 
-<!-- That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b) -->
+<!-- That opinion is my own, as is the conceptual framework (WIP) of the AI API Sandbox. <br><br> ![image](https://github.com/user-attachments/assets/d5e08fd1-16c8-40b2-be79-0515c115248b) 
 
 [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 [How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-learn-AI-(LLMs))
 [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-to-use-AI-(LLMs))
 [Why learn what AI is not](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-what-AI-is-not)
 [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Embrace-the-AI-Terminator)
+
+-->
