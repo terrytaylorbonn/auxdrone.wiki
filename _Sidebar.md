@@ -14,7 +14,7 @@
 ------------
 
 **ZAI v2c [AI LLM stacks](AI-stacks)**
-- **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author) ([readme + 4 books](4-books))**
+- **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)**
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
   - [How to learn AI](How-to-learn-AI-(LLMs))
   - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
