@@ -7,7 +7,7 @@ The AI world is changing fast. ZAI is changing with it.
 
 <br>
 
-- **ZAI v3 2026 [AI/GI (books)](AI-tech-stack-sandbox-overview)**. Current focus.
+- **ZAI v3 2026 [AI, robots, GI (books)](AI,-robots,-GI-(books))**. Current focus.
 
 <br>
 
