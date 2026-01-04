@@ -1,5 +1,7 @@
 26.0104 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br>
+
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ## \_\_ziptieai_BOOK1_CNN_
@@ -55,6 +57,8 @@ surely someone else has written about this).
 -	how these could be replicated with 3d electronic structures
 -	resulting in genuine intelligence (GI) (real consciousness, life that operates at light speed)
 
+<br>
+<br>
 
 
 <!--
