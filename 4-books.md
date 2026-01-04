@@ -1,5 +1,6 @@
 25.1226 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+Available for download ("\_\_the_kentuckian_guide_to_ai.docx") on my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ## \_\_ziptieai_BOOK1_CNN_
 I was doing demos and deploying on drones a few years ago. 
@@ -21,9 +22,6 @@ the theory, maybe some demos.
 -	LLMs and transformers (TFs). 
 -	Need to add ViT (video transformers)?
 
-<br> <br> 
-
-Below are a few screenshots of the book (WIP) "The Kentuckian Guide to AI" ([about the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)). Available for download ("\_\_the_kentuckian_guide_to_ai.docx") on my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The gdrive also contains detailed lab notes for LLM demos (see 499_ai_stack_demo_master_list_.docx for a master demo list).
 
 <img width="924" height="530" alt="image" src="https://github.com/user-attachments/assets/c31697ae-7679-49de-9aba-6f568a5598ee" />
 
@@ -54,11 +52,11 @@ surely someone else has written about this).
 -	resulting in genuine intelligence (GI) (real consciousness, life that operates at light speed)
 
 
-==========================================
-
-
 
 <!--
+
+
+==========================================
 
 
 Note the new PART D "TECH DETAILS". This is a WIP. Goal is to describe in detail the core of what makes GPT tick (my original analysis with assistance from GPT).
