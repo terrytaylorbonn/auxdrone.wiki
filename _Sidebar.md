@@ -9,6 +9,8 @@
 <!--
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
 
+------------
+
 **ZAI v2b [AI LLM stacks](AI-stacks)**
 - **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author) ([readme + 4 books](4-books))**
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
