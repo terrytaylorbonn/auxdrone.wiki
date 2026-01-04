@@ -25,14 +25,9 @@ the theory, maybe some demos.
 
 Below are a few screenshots of the book (WIP) "The Kentuckian Guide to AI" ([about the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)). Available for download ("\_\_the_kentuckian_guide_to_ai.docx") on my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The gdrive also contains detailed lab notes for LLM demos (see 499_ai_stack_demo_master_list_.docx for a master demo list).
 
-<img width="746" height="432" alt="image" src="https://github.com/user-attachments/assets/054ddc74-aa94-4465-8051-d5ec24054573" />
-
+<img width="924" height="530" alt="image" src="https://github.com/user-attachments/assets/c31697ae-7679-49de-9aba-6f568a5598ee" />
 
 <br> <br> 
-
-Note the new PART D "TECH DETAILS". This is a WIP. Goal is to describe in detail the core of what makes GPT tick (my original analysis with assistance from GPT).
-
-<img width="478" height="176" alt="image" src="https://github.com/user-attachments/assets/0706a330-b877-4fd9-b451-e6d7ed58a432" />
 
 
 
@@ -64,6 +59,11 @@ surely someone else has written about this).
 
 
 <!--
+
+
+Note the new PART D "TECH DETAILS". This is a WIP. Goal is to describe in detail the core of what makes GPT tick (my original analysis with assistance from GPT).
+
+<img width="478" height="176" alt="image" src="https://github.com/user-attachments/assets/0706a330-b877-4fd9-b451-e6d7ed58a432" />
 
 <img width="913" height="727" alt="image" src="https://github.com/user-attachments/assets/c1aeed03-abcd-4c36-a69b-5bc9473d7563" />
 
