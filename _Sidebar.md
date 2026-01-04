@@ -13,7 +13,7 @@
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
 
 **[AI LLM stacks](AI-stacks)**
-- **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author) ([4 books](4-books))**
+- **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author) ([readme + 4 books](4-books))**
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
 - [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
 - [Gdrive](LLM-stacks-%5C-Gdrive)
