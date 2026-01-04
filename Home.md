@@ -23,9 +23,9 @@ The AI world is changing fast. ZAI is changing with it.
 <br>
 
 - **ZAI v1 (2023) [AI drones](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
-  - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
+  - General AI (EPIC 3 added AI to the drone)
   - Drone AI / autonomous flight (Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
 
    ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
