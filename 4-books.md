@@ -2,13 +2,6 @@
 
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-## \_\_\_ziptieai_README_.docx
-Describes  
-- ZiptieAI project
-- Core AI concepts
-- The following 4 books I am writing (WIP).
-
-
 ## \_\_ziptieai_BOOK1_CNN_
 I was doing demos and deploying on drones a few years ago. 
 These are mostly pic recognition, etc. 
