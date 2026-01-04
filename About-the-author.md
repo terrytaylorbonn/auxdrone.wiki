@@ -38,7 +38,6 @@ Covers
 - CNNs, LLMs, and JEPA (and how they are related)
 - GI
 
-<br/>
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Building and deploying software & documentation using the latest AI tools
 
