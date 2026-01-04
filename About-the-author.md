@@ -32,7 +32,7 @@ Most recent work leading up to the book:
 
 ## 2 Professional focus
 
-### <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" />  Writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) about AI/GI.
+### <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" />  Writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) about AI/GI
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Building and deploying software & documentation using the latest AI tools
 
