@@ -2,19 +2,20 @@
 
 ------------
 
-**[AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
-  - **[About the author](About-the-author) ([readme + 4 books](4-books))** 
-  - [How to learn AI](How-to-learn-AI-(LLMs))
-  - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
-  - [Why learn what AI is not](Why-learn-what-AI-is-not)  
-  - [Embrace the AI Terminator](Embrace-the-AI-Terminator) 
+**ZAI v3 AI/GI (books)
+- [AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview)** 
+- **[About the author](About-the-author) ([readme + 4 books](4-books))** 
 
 <!--
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
 
-**[AI LLM stacks](AI-stacks)**
+**ZAI v2b [AI LLM stacks](AI-stacks)**
 - **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author) ([readme + 4 books](4-books))**
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
+  - [How to learn AI](How-to-learn-AI-(LLMs))
+  - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
+  - [Why learn what AI is not](Why-learn-what-AI-is-not)  
+  - [Embrace the AI Terminator](Embrace-the-AI-Terminator) 
 - [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
 - [Gdrive](LLM-stacks-%5C-Gdrive)
 - 2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
@@ -77,7 +78,7 @@
 -->
 
 
-**[Tech (MERN) stacks](Tech-stacks)**
+**ZAI v2a [Tech (MERN) stacks](Tech-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
@@ -99,7 +100,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**SANDBOX DEMOS (NOTES)**
+**ZAI v2c SANDBOX DEMOS (NOTES)**
 
 
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
