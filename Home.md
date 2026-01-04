@@ -4,6 +4,17 @@
 
 ### DEMO. ANALYZE. DOCUMENT. REPEAT.
 
+The AI world is changing fast. Adapt with it, or die. So ZAI is changing fast. 
+
+This main page talks about 
+- ZAI v3 AI/GI (books) 26.01
+- ZAI v2c LLMs/stacks 24.
+- ZAI v2b LLM APIs 24.??
+- ZAI v2a MERN stacks
+- ZAI v1 AI drones 23.09
+
+
+
 <br>
 
 <!--
