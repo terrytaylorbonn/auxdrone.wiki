@@ -27,7 +27,7 @@ the theory, maybe some demos.
 -	My original plan was just to create this book. 
 -	LLMs and transformers (TFs). 
 -	Need to add ViT (video transformers)?
-
+- [Youtube overview](https://www.youtube.com/watch?v=miWOu0z2-14)
 
 <img width="924" height="530" alt="image" src="https://github.com/user-attachments/assets/c31697ae-7679-49de-9aba-6f568a5598ee" />
 
