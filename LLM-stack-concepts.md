@@ -1,6 +1,12 @@
-25.0731 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0104 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
+- Overview sections
+  - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+  - [How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-learn-AI-(LLMs))
+  - [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-to-use-AI-(LLMs))
+  - [Why learn what AI is not](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-what-AI-is-not)
+  - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Embrace-the-AI-Terminator)
 
 <br/>
 
