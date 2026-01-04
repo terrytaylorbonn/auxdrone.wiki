@@ -2,9 +2,9 @@
 
 ------------
 
-**ZAI v3 AI/GI (books)**
-- [AI/tech stack sandbox overview](AI-tech-stack-sandbox-overview) 
-- **[About the author](About-the-author) ([readme + 4 books](4-books))** 
+**ZAI v3 [AI/GI (books)](AI-tech-stack-sandbox-overview)**
+- [About the author](About-the-author) 
+- [readme + 4 books](4-books) 
 
 <!--
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
