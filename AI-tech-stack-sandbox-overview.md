@@ -1,23 +1,22 @@
-25.0726 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0104 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+# ZAI v3 AI/GI (books)
 
 <br/>
-
-[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs, brilliant Chinese AI tech, Drone AI, and the Ukraine war.
 
 <br/> 
 
 This section is all about AI "stacks" and the traditional "tech" stacks (mainly MERN).
 
-- Overview sections
-  - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
-  - [How to learn AI](https://github.com/terrytaylorbonn/auxdrone/wiki/How-to-learn-AI-(LLMs))
-  - [Why learn to use AI (LLMs)](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-to-use-AI-(LLMs))
-  - [Why learn what AI is not](https://github.com/terrytaylorbonn/auxdrone/wiki/Why-learn-what-AI-is-not)
-  - [Embrace the AI Terminator](https://github.com/terrytaylorbonn/auxdrone/wiki/Embrace-the-AI-Terminator)
+
 - **[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) CURRENT FOCUS**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
 
 <!-- - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future) 
+
+[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs, brilliant Chinese AI tech, Drone AI, and the Ukraine war.
+
+
 
 <br/> 
 
@@ -40,14 +39,6 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
   - product dev/design/owner.
 - Delivering docs in AI formats (as chat bots, RAG, etc).
 -->
-
-
-<br><br><br><br><br><br><br><br><br><br><br><br>
-
-<br>
-
-
-
 
 
 
@@ -77,11 +68,11 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 - D5 AI API docs
 
 #### [Other/notes/todo](https://github.com/terrytaylorbonn/auxdrone/wiki/Notes-250316)
--->
 
 <br><br><br><br><br><br><br><br><br><br><br>
 
----------
+
+
 
 <br>
 
@@ -140,6 +131,7 @@ OLD
 
 <br>
 
+-->
 
 <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ### Overview
