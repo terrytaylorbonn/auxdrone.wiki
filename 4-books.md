@@ -2,6 +2,12 @@
 
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
+## \_\_\_ziptieai_BOOKS_README_.docx
+An overview of 
+- ZiptieAI
+- the following 4 books.
+
+
 ## \_\_ziptieai_BOOK1_CNN_
 I was doing demos and deploying on drones a few years ago. 
 These are mostly pic recognition, etc. 
