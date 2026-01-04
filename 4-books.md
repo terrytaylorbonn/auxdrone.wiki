@@ -1,7 +1,7 @@
 25.1226 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
-__ziptieai_BOOK1_CNN_
+## \_\_ziptieai_BOOK1_CNN_
 I was doing demos and deploying on drones a few years ago. 
 These are mostly pic recognition, etc. 
 CNNs could be considered to be forerunner of LLM/TF and JEPA.
