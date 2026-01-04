@@ -13,6 +13,24 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 - **[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) CURRENT FOCUS**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
 
+
+
+## 1 ZiptieAI project and the 4 ZiptieAI books (WIP)
+
+Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) describes
+- ZAI project
+- Core AI concepts
+- 4 books I am writing (WIP)
+
+Most recent work leading up to the book: 
+- A detailed example of a pilot project (created from scratch with only Copilot assist): [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+- 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
+  - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
+  - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
+  - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920).
+
+
+
 <br/>
 <br/>
 
