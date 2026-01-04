@@ -12,6 +12,9 @@ This section is all about AI "stacks" and the traditional "tech" stacks (mainly 
 - **[AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) CURRENT FOCUS**
 - [Tech stacks (REST/GQL)](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (MERN)
 
+<br/>
+<br/>
+
 <!-- - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future) 
 
 [Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs, brilliant Chinese AI tech, Drone AI, and the Ukraine war.
