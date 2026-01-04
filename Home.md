@@ -17,20 +17,10 @@ This main page talks about the history of ZAI focus (my own AI focus development
 
 <br>
 
-<!--
-[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs, brilliant Chinese AI tech, Drone AI, and the Ukraine war.
--->
+
 
 <br>
 
-This wiki focuses on 2 topics.
-
-<br>
-
-<!-- 
-  - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future)
- (renamed from "AI API sandbox" 25.0419)
--->
 
 
 - **[AI/tech stack sandbox](AI-tech-stack-sandbox-overview)**. Demos for 
@@ -40,27 +30,12 @@ This wiki focuses on 2 topics.
 
    ![image](https://github.com/user-attachments/assets/6c4a9ef0-981b-4dcc-8dc3-12470d356284)
 
-<!-- Main sections:
-  - APIs
-  - API-docs
-  - Stacks (MERN)
-  - AI (LLMs) 
-  - [Sandbox concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts)
-  - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-disclaimers)
-  - [About the author](About-the-author)
-  - Stack deployments (especially the **[MAIN STACK](Main-deployment)**)
-  - Doc deployments (**[MAIN DOC](Main-doc-deployments)**)
-  - Lab notes 
-    - #2 Stacks/frameworks 
-    - #1 APIs/API-docs 
-    - #3 Deployment (of the APIs/API-docs, stacks/frameworks)  
-    - #4 Doc/chat sites 
-    - #5 API management -->
+
 
 
 <br>
 
-- **[AI drones](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
+- **ZAI v1 (2023) [AI drones](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
   - General AI
   - Drone simulation 
   - FPV and Pixhawk drone builds
@@ -85,14 +60,35 @@ This wiki focuses on 2 topics.
     - [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs)
     - [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) -->
 
+<!-- 
+  - [AI LCM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-LCM-stacks) (future)
+ (renamed from "AI API sandbox" 25.0419)
+-->
 
 
 <!-- 
 ![image](https://github.com/user-attachments/assets/ea5b95f8-a3b8-4285-86cb-31985759b446) <br>
 ... and [attitude is everything!](https://www.youtube.com/watch?v=2vPVdZWhuM8)
 -->
-
-
+<!-- Main sections:
+  - APIs
+  - API-docs
+  - Stacks (MERN)
+  - AI (LLMs) 
+  - [Sandbox concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-concepts)
+  - [AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-disclaimers)
+  - [About the author](About-the-author)
+  - Stack deployments (especially the **[MAIN STACK](Main-deployment)**)
+  - Doc deployments (**[MAIN DOC](Main-doc-deployments)**)
+  - Lab notes 
+    - #2 Stacks/frameworks 
+    - #1 APIs/API-docs 
+    - #3 Deployment (of the APIs/API-docs, stacks/frameworks)  
+    - #4 Doc/chat sites 
+    - #5 API management -->
+<!--
+[Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs, brilliant Chinese AI tech, Drone AI, and the Ukraine war.
+-->
 
 <!-- - **[API sandbox](API-sandbox)**. I started the API sandbox [(why the switch back to APIs)](Why-the-switch-from-drones-to-APIs) in Sep 2024 focusing on tech demos for:
   - [1 Localhost](1-Dev-local). APIs (REST, GraphQL) + API-docs on localhost.  
