@@ -1,4 +1,4 @@
-25.1226 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0104 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -10,12 +10,21 @@
 <br/><br/>
 
 
-## 1 Book about LLMs (WIP)
+## 1 readme about the ZiptieAI project and the 4 ZiptieAI books (WIP)
 
-I am writing the book "The Kentuckian Guide to AI (LLMs)" 
-- [\_\_the_kentuckian_guide_to_ai_BOOK_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-- [Youtube overview](https://www.youtube.com/watch?v=miWOu0z2-14)
-- [Wiki overview](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book)
+I am writing the following
+\_\_\_ziptieai_BOOKS_README_.docx (overview of ziptieAI 
+- the following 4 books.
+(https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book)
+
+
+===========================
+- [\_\_\_ziptieai_BOOKS_README_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). An overview of
+  - ZiptaiAI
+  - 4 books about AI/GI I am writing 
+    - [](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+
+- [Wiki overview]
 
 
 
