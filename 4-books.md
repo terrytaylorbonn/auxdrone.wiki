@@ -2,7 +2,7 @@
 
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-## \_\_\_ziptieai_BOOKS_README_.docx
+## \_\_\_ziptieai_README_.docx
 An overview of 
 - ZiptieAI
 - the following 4 books.
