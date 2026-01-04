@@ -24,19 +24,15 @@ Most recent work leading up to the book:
   - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
   - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
   - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920). 
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 -->
 
 
-<br/><br/>
 
 
 ## 2 Professional focus
 
-### <img width="149" height="140" alt="image" src="https://github.com/user-attachments/assets/4a87bbc9-db54-4ed8-a961-fb15fd78f607" />
-
-<br/>
-
-Writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) about AI/GI.
+### <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/4a87bbc9-db54-4ed8-a961-fb15fd78f607" />   Writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) about AI/GI.
 
 ### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  Building and deploying software & documentation using the latest AI tools
 
