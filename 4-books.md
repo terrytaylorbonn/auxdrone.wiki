@@ -25,9 +25,6 @@ the theory, maybe some demos.
 
 <img width="924" height="530" alt="image" src="https://github.com/user-attachments/assets/c31697ae-7679-49de-9aba-6f568a5598ee" />
 
-<br> <br> 
-
-
 
 
 ## \_\_ziptieai_BOOK3_JEPA_ 
