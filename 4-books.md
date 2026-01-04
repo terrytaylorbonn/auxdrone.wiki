@@ -3,9 +3,10 @@
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ## \_\_\_ziptieai_README_.docx
-An overview of 
-- ZiptieAI
-- the following 4 books.
+Describes  
+- ZiptieAI project
+- Core AI concepts
+- The following 4 books I am writing (WIP).
 
 
 ## \_\_ziptieai_BOOK1_CNN_
