@@ -97,8 +97,9 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <br/>
 
-<img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)):
+<img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)).
 
+<!--
 - **#36 [The Kentuckian Guide to AI / A (WIP) book about AI](https://ziptieai.substack.com/p/36-the-kentuckian-guide-to-ai) (25.1104).**
 - **#35 [Tiny LLM (local) + RAG + MCP / Pilot project latest](https://ziptieai.substack.com/p/35-tiny-llm-local-rag-mcp) (25.0928).**
 - **#34 [Pilot project pilot / My dream job](https://ziptieai.substack.com/p/34-pilot_project-pilot) (25.0925).**
@@ -112,7 +113,7 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 - #19 [Cloudflare LLM deployment demo / Is CF a better choice than AWS/GCP?](https://ziptieai.substack.com/p/cloudflare-llm-deployment-demo). 
 - #18 [LLM fine-tune/deploy demo](https://ziptieai.substack.com/p/llm-fine-tunedeploy-demo) . smolLMv3 on HuggingFace step-by-step (25.0726).
 - #17 [MCP concepts/demo](https://ziptieai.substack.com/p/mcp-conceptsdemo). The best MPC intro and step by step demo (25.0721).
-
+-->
 <!-- 
 I built DITA-OT documentation from scratch with Copilot/GPT-4.1, then 
 This proof-of-concept shows it’s now possible — and soon practical — to produce complete DITA-OT doc sets from typed or voice prompts without traditional XML authoring tools.
