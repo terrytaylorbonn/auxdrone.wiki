@@ -30,7 +30,7 @@ Most recent work leading up to the book:
 
 
 
-## 2 Professional focus
+## 1 Professional focus
 
 ### <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" />  Writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (WIP) about AI/GI
 
@@ -75,7 +75,7 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <br/><br/>
 
-## 3 Links
+## 2 Links
 
 
 <br/>
@@ -142,7 +142,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 <br/><br/>
 
-## 4 Languages 
+## 3 Languages 
 
 Listed in order of proficiency. I have worked for local private sector tech employers (no NGOs) in all of these countries (except Ukraine).
 
