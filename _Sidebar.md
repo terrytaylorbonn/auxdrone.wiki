@@ -2,7 +2,7 @@
 
 ------------
 
-**ZAI v3 [AI/GI (books)](AI-tech-stack-sandbox-overview)**
+**ZAI v3 [AI/GI (books)](AI-tech-stack-sandbox-overview) CURRENT FOCUS**
 - [readme](Readme) 
 - [4 books](4-books) 
 - [About the author](About-the-author) 
