@@ -80,7 +80,7 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <br/>
 
-<img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> Recent [Substack](https://substack.com/@ziptieai) posts (focusing on example demos for wiki section 4 [GPT/CPLT demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4-Deep-dive)).
+<img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> [Substack](https://substack.com/@ziptieai) posts.
 
 
 <br/>
