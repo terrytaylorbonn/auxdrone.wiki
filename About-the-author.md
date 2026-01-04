@@ -12,7 +12,7 @@
 
 ## 1 ZiptieAI project and the 4 ZiptieAI books (WIP)
 
-[\_\_\_ziptieai_README_.docx](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) describes
+Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) describes
 - ZAI project
 - Core AI concepts
 - 4 books I am writing (WIP)
