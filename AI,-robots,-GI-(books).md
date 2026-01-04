@@ -6,10 +6,10 @@
 
 <br/> 
 
-This is the latest evolution (v3 2026) of the ZAI (ziptieAI) project. The focus has shifted mainly to JEPA/robots for now.
+This is the latest evolution (v3 2026) of the ZAI (ziptieAI) project. The focus has shifted mainly to JEPA/robots for now. 
 
-- See the wiki page [readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme) for an up-to-date overview of the ZAI v3 project.
-- A wiki overview page about the [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (about CNNs, LLMs, JEPA, and GI).
+- [readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme) for an overview of the ZAI v3 project.
+- Overview of [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (about CNNs, LLMs, JEPA, and GI).
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 
