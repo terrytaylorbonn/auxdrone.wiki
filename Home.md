@@ -19,7 +19,7 @@ The AI world is changing fast. ZAI is changing with it.
   - **ZAI v2b (2024) [LLM APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-notes)**
   - **ZAI v2a (2024) [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))**
 
-    <img width="125" height="156" alt="image" src="https://github.com/user-attachments/assets/52729d55-e925-4202-95fa-d41cb18eff49" />
+  <img width="125" height="156" alt="image" src="https://github.com/user-attachments/assets/52729d55-e925-4202-95fa-d41cb18eff49" />
 
 
 
