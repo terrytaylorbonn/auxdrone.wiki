@@ -17,18 +17,6 @@
 - Core AI concepts
 - 4 books I am writing (WIP)
 
-
-
-===========================
-- [\_\_\_ziptieai_BOOKS_README_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). An overview of
-  - ZiptaiAI
-  - 4 books about AI/GI I am writing 
-    - [](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
-
-- [Wiki overview]
-
-
-
 Most recent work leading up to the book: 
 - A detailed example of a pilot project (created from scratch with only Copilot assist): [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 - 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
