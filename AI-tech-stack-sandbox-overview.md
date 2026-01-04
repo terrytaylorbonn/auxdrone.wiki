@@ -10,7 +10,7 @@
 This is the latest evolution (v3 2026) of the ZAI (ziptieAI) project. 
 
 - See the [readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme) for an up-to-date overview of ZAI v3 project, Core AI concepts, and 4 books I am writing (WIP).
-- I am writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) about CNNs, LLMs, JEPA, and GI.
+- A wiki overview page about the [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (about CNNs, LLMs, JEPA, and GI).
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 
