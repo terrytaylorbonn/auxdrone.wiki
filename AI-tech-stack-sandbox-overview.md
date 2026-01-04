@@ -1,7 +1,7 @@
 26.0104 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# ZAI v3 AI/GI (books)
-(mirrored at ZAI-v3-AI-GI-(books) , AI-tech-stack-sandbox-overview)
+# AI, robots, GI (books)
+(mirrored at AI,-robots,-GI-(books) , AI-tech-stack-sandbox-overview)
 
 <br/>
 
