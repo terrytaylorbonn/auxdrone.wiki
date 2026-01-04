@@ -17,8 +17,8 @@ The AI world is changing fast. ZAI is changing with it.
 - **ZAI v2 (2024-2025): LLM/MERN sandboxes:** 
   - **ZAI v2c (2025) [AI LLM stacks](AI-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments))**
   - **ZAI v2b (2024) [LLM APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-notes)**
-  - **ZAI v2a (2024) [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)).**
-  
+  - **ZAI v2a (2024) [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))**
+  <br>
    <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
 
