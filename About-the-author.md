@@ -10,12 +10,13 @@
 <br/><br/>
 
 
-## 1 readme about the ZiptieAI project and the 4 ZiptieAI books (WIP)
+## 1 ZiptieAI project and the 4 ZiptieAI books (WIP)
 
-I am writing the following
-\_\_\_ziptieai_BOOKS_README_.docx (overview of ziptieAI 
-- the following 4 books.
-(https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-book)
+[\_\_\_ziptieai_README_.docx](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) describes
+- ZAI project
+- Core AI concepts
+- 4 books I am writing (WIP)
+
 
 
 ===========================
