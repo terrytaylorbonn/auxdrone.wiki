@@ -16,20 +16,20 @@ o	segmentation, depth
 the theory, maybe some demos. 
 
 
-__ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
+## \_\_ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
 -	My original plan was just to create this book. 
 -	LLMs and transformers (TFs). 
 -	Need to add ViT (video transformers)?
 
 
-__ziptieai_BOOK3_JEPA_ 
+## \_\_ziptieai_BOOK3_JEPA_ 
 -	Yan LeCun really sparked my interest in JEPA. 
 It will be basically a world model for robots.
 JEPA basically builds on CNN and TFs.
 -	I-JEPA (images)
 -	V-JEPA (video)
  
-__ziptieai_BOOK4_GI_ 
+## \_\_ziptieai_BOOK4_GI_ 
 
 For demos (first on 26.0103) see
 https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO 
