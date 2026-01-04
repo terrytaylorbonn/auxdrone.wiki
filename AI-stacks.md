@@ -1,4 +1,4 @@
-25.0729 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0104 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
 <br/>
@@ -16,6 +16,7 @@ For this personal sandbox project, the focus is on this wiki and the [Gdrive](ht
 ### **PROJECT DOCS** 
 - This wiki. Provides the top level overview, organization.
 - **[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)**
+- [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) about AI (all WIP)
 - [Gdrive](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Gdrive). All the docx lab notes files with the nitty gritty details for hands on demos. 
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts).
 - [LLM stack sandbox overview](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-4.0-Deep-Dive-Concepts). Copilot's assessment of my conceptual summary of LLM stack dev (see docx [#499](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)):
