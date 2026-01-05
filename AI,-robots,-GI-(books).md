@@ -8,7 +8,7 @@
 
 The focus of ZAI (ZiptieAI) has shifted to JEPA/robots (for now). 
 
-- The [ZAI readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme) describes the ZAI focus and major concepts (WIP).
+- [ZAI readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme) (describes the ZAI focus and major concepts).
 - Overview of the [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (about CNNs, LLMs, JEPA, and GI).
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
