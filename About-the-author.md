@@ -6,29 +6,7 @@
 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
 
-
 <br/><br/>
-
-<!--
-## 1 ZiptieAI project and the 4 ZiptieAI books (WIP)
-
-Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) describes
-- ZAI project
-- Core AI concepts
-- 4 books I am writing (WIP)
-
-
-Most recent work leading up to the book: 
-- A detailed example of a pilot project (created from scratch with only Copilot assist): [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-- 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
-  - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
-  - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
-  - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920). 
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
--->
-
-
-
 
 ## 1 Professional focus
 
@@ -43,10 +21,8 @@ Most recent work leading up to the book:
 <!-- Product Developer / Tech writer / analyst — building and deploying software & documentation using the latest AI tools -->
 
 
-
-
-
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
+- (CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).
 - LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
 - MERN stacks ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)). 
 - CNN object recognition deployed on autonomous drones (Jetson Nano / Pi).
@@ -210,4 +186,22 @@ Current project 	[LLM stacks](https://ziptieai.com/sandbox/) ([Wiki](https://git
 Previous project 	[AI drones](https://ziptieai.com/aidrones/) ([Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai)) 
  
 https://github.com/terrytaylorbonn/auxdrone/wiki/Recent-work-examples
+-->
+
+<!--
+## 1 ZiptieAI project and the 4 ZiptieAI books (WIP)
+
+Wike page [readme + 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) describes
+- ZAI project
+- Core AI concepts
+- 4 books I am writing (WIP)
+
+
+Most recent work leading up to the book: 
+- A detailed example of a pilot project (created from scratch with only Copilot assist): [#493b_pilot-project-pilot_GPT-CPLT_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+- 3 docs (WIP) that summarize my conceptual understanding of LLMs and CNNs:
+  - [#438c_gpt3_decoded_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). How GPT-3 (LLM) simulates intelligence using GPU matrix math ([video overview](https://www.youtube.com/watch?v=G6iFLNZWU5A)).
+  - [#438c-2_ALEXNET_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Computational algorithms for AlexNet (CNN) (v1 25.0914).
+  - [#438c-3_GPT3_ALEXNET_comparison_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Similarities of the computational algorithms of GPT-3 and ALEXNET (v1 25.0920). 
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 -->
