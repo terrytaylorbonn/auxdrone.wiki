@@ -8,13 +8,13 @@
 
 The focus of ZAI (ZiptieAI) has shifted to the following: 
 
-- [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos). This is the new topic, focusing on demos.
+- [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos). The new 2026 topic.
 - [ZAI readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme). This readme will summarize the technical and conceptual similarities / relationships between the 4 main AI topics
-  - CNNs 
-  - LLMs 
-  - JEPA 
-  - GI
-- The [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (one eacch about CNNs, LLMs, JEPA, and GI).
+  - CNNs (2024)
+  - LLMs (2025)
+  - JEPA (now)
+  - GI (future)
+- [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (one each about CNNs, LLMs, JEPA, and GI).
 
 <br/> 
 
