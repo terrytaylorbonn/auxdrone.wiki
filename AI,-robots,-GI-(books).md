@@ -14,7 +14,7 @@ The focus of ZAI (ZiptieAI) has shifted to the following:
   - LLMs (2025)
   - JEPA (now)
   - GI (future)
-- [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (one each about CNNs, LLMs, JEPA, and GI).
+- [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (CNNs, LLMs, JEPA, GI).
 
 <br/> 
 
