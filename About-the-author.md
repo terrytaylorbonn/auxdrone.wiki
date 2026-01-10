@@ -22,7 +22,7 @@
 
 
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
-- (CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).
+- **(CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).**
 - LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
 - MERN stacks ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)). 
 - CNN object recognition deployed on autonomous drones (Jetson Nano / Pi).
