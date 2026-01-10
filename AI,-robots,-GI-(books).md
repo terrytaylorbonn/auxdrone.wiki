@@ -6,11 +6,17 @@
 
 <br/> 
 
-The focus of ZAI (ZiptieAI) has shifted to JEPA/robots (for now). 
+The focus of ZAI (ZiptieAI) has shifted to the following: 
 
-- [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos). docx files.
-- [ZAI readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme) (describes the ZAI focus and major concepts).
-- Overview of the [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (about CNNs, LLMs, JEPA, and GI).
+- [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos). This is the new topic, focusing on demos.
+- [ZAI readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme). This readme will summarize the 4 relationships between the 4 main AI topics
+  - CNNs, 
+  - LLMs, 
+  - JEPA, and 
+  - GI
+- The [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (about CNNs, LLMs, JEPA, and GI).
+
+See also
 - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 
