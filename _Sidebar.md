@@ -2,7 +2,7 @@
 
 ------------
 
-**ZAI v3 [Robot AI / readme / 4 books](AI,-robots,-GI-(books)) CURRENT FOCUS**
+**ZAI v3 [Robot AI / readme / 4 books](AI,-robots,-GI-(books)) CURRENT**
 <!-- mirror AI-tech-stack-sandbox-overview -->
 - [JEPA robot AI demos](JEPA-robot-AI-demos) 
 - [readme](Readme) 
