@@ -7,7 +7,9 @@ The AI world is changing fast. ZAI (ZiptieAI) is changing with it.
 
 <br>
 
-- **ZAI v3 2026 [AI, robots, GI (books)](AI,-robots,-GI-(books))**. Current focus.
+
+
+- **ZAI v3 2026 [Robot AI / readme / 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))**. Current focus.
  
      <img width="146" height="149" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
