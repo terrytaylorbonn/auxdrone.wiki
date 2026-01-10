@@ -12,7 +12,7 @@ The focus of ZAI (ZiptieAI) has shifted to the following:
 - [ZAI readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme). This readme will summarize the technical and conceptual similarities / relationships between the 4 main AI topics
   - CNNs (2024)
   - LLMs (2025)
-  - JEPA (now)
+  - JEPA (2026)
   - GI (future)
 - [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (CNNs, LLMs, JEPA, GI).
 
