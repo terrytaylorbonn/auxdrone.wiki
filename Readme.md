@@ -9,6 +9,6 @@ The readme has an up-to-date description of
 - The 4 books I am writing (WIP).
 - Core AI concepts
 
-<img width="479" height="142" alt="image" src="https://github.com/user-attachments/assets/a5030b1e-f225-444f-8986-0c6341ed8fd3" />
+<img width="472" height="134" alt="image" src="https://github.com/user-attachments/assets/57ab7e99-5cc6-41a8-8c34-21ed736db9d1" />
 
 <br><br>
