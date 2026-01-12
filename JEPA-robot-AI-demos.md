@@ -4,7 +4,7 @@
 
 - [#500_jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). First JEPA demo doc... still learning basics....
 
-<img width="320" height="286" alt="image" src="https://github.com/user-attachments/assets/be18c9af-307a-46eb-911d-26293ad43669" />
+<img width="160" height="143" alt="image" src="https://github.com/user-attachments/assets/be18c9af-307a-46eb-911d-26293ad43669" />
 
 
 <br> 
