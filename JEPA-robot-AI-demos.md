@@ -2,7 +2,9 @@
 
 <br> 
 
-## [#500_jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). First JEPA demo doc. 
+## [#500_jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+First JEPA demo doc. 
 
 ### Ch 10 Demo 10a describes a demo for Planning in Latent Space with JEPA
 
