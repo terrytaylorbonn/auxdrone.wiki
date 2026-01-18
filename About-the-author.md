@@ -25,7 +25,10 @@ Building and deploying software & documentation using the latest AI tools
 
 
 <img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)** — early test flights were [in my kitchen](https://ziptieai.com/aidrones/).  
-Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [YouTube](https://www.youtube.com/@ziptieai)
+
+<!-- 
+**Previous project:** [Autonomous AI (object recognition) drones](https://ziptieai.com/aidrones/) 
+Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [YouTube](https://www.youtube.com/@ziptieai) -->
    
 
 <br> 
