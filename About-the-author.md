@@ -28,6 +28,7 @@
 
 - **ZAI 2 (2024-2026) — Transformer (TF) AI**
 <img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
+- **(CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).**
 
 
  
@@ -57,7 +58,6 @@
 
 
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
-- **(CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).**
 - LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
 - MERN stacks ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)). 
 
