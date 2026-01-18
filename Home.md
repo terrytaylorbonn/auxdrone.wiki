@@ -35,7 +35,7 @@ This wiki documents my personal AI demos, experiments, and understanding
   - Drone simulation 
   - FPV and Pixhawk drone builds
   - General AI (EPIC 3 added AI to the drone)
-  - Drone AI / autonomous flight (Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs) 
+  - Drone AI / autonomous flight (Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs)
 
    ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
 
