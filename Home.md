@@ -24,6 +24,8 @@ This wiki documents my personal AI demos, experiments, and understanding
   - **2.2 [LLMs](AI-API-note)** (storyline recognition for "language models"; [stacks](AI-stacks), [deployments](LLM-stacks-%5C-2-Demo-deployments), [LLM APIs](AI-API-notes)). GPT-3 was an excellent LLM for detailed study of TFs).   
   - **2.1 CNNs** (object recognition). Analyzing CNNs (AlexNet) was a good primer for working with more complex TF AI (such as LLMs).
 
+<br>
+
    <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
 
