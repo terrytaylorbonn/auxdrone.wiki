@@ -2,7 +2,11 @@
 
 ------------
 
-**ZAI v3 [Robot AI demos / readme / 4 books](AI,-robots,-GI-(books))**
+**ZAI 4 [AI books](AI-books)** (TODO)
+
+------------
+
+**ZAI 3 [Robot AI demos](AI,-robots,-GI-(books))**
 <!-- mirror AI-tech-stack-sandbox-overview -->
 - [JEPA robot AI demos](JEPA-robot-AI-demos) 
 - [ZAI readme](Readme) 
