@@ -11,22 +11,15 @@ This wiki documents my personal AI demos, experiments, and understanding
  
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> 
 
-
-
 - **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action). Current focus.
  
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
-
-<br>
 
 - **ZAI 2 (2024-2026) — Transformer (TF) AI**
   - **2.3 [TF vision (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA)** (object recognition using "world models") (2026). TFs and vision. 
   - **2.2 LLMs** (storyline recognition for "language models") (2025). TFs and language. See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). TF analysis was based on GPT-3.   
  
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
-
-
-<br>
 
 - **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
   - 1.3 Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
