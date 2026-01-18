@@ -26,9 +26,8 @@ This wiki documents my personal AI demos, experiments, and understanding
   - 1.2 FPV and Pixhawk builds.  EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone).
   - 1.1 Drone simulation.
 
-   <img width="100" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />
+   <img width="160" height="100" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />
 
-   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
 
 <br>
 
@@ -42,7 +41,11 @@ This wiki documents my personal AI demos, experiments, and understanding
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
 
-<!--   - Web media
+<!-- 
+
+   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
+
+  - Web media
     - [ziptieai.com](https://ziptieai.com/) (AI drones main site)
     - [docs.ziptieai.com](https://docs.ziptieai.com/) (AI drones docs)
     - [Youtube](https://www.youtube.com/playlist?list=PLmnFkPProsgNIudvrzATlQk4UHZL5kDlg) (first draft) -->
