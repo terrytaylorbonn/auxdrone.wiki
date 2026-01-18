@@ -20,8 +20,8 @@ This wiki documents my personal AI demos, experiments, and understanding
 <br>
 
 - **ZAI 2 (2024-2026) — Transformer (TF) AI**
-  - **2.3 ViT/JEPA** (object recognition using "world models") (2026). TFs and vision. 
-  - **2.2 [LLMs](AI-API-note)** (storyline recognition for "language models" (2025); [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). GPT-3 was an excellent LLM for detailed study of TFs).   
+  - **2.2 ViT/JEPA** (object recognition using "world models") (2026). TFs and vision. 
+  - **2.1 [LLMs](AI-API-note)** (storyline recognition for "language models" (2025)). For details see [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). GPT-3 was an excellent LLM for detailed study of TFs).   
  
    <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
@@ -30,7 +30,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 - **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
   - **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). The creation of ZAI websites was vastly simplified by AI coding tools (which later became my main focus).
-  - 1.3 Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). See EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
+  - 1.3 Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
   - 1.2 FPV and Pixhawk builds.
   - 1.1 Drone simulation.
 
