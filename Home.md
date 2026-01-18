@@ -11,7 +11,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 
 
-- **ZAI 4 (2026) — AI Books (TODO). Books/blogs/videos summarizing my current understanding of AI.**
+- **ZAI 4 (2026) — AI Books (TODO)**. Books/blogs/videos summarizing my current understanding of AI.
  
 
 <br>
