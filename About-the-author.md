@@ -43,7 +43,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). 
 
-<img width="64" height="52" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+<img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 <img width="42" height="50" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> [Git](https://github.com/terrytaylorbonn?tab=repositories).
 
