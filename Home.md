@@ -17,13 +17,7 @@ This wiki documents my personal AI demos, experiments, and understanding
  
    <img width="146" height="149" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
-
 <br>
-
-- **ZAI v2 (2024-2025): LLM/MERN sandboxes:** 
-  - **ZAI v2c (2025) [AI LLM stacks](AI-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments))**
-  - **ZAI v2b (2024) [LLM APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-notes)**
-  <br>
 
 - **ZAI 2 (2024-2025) — Transformer (TF) AI**
   - **2.3 ViT/JEPA** (object recognition using "world models"). TFs and vision. 
