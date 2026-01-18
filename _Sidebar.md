@@ -19,6 +19,10 @@
 
 ------------
 
+**ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA)** (TODO)
+
+------------
+
 **ZAI 2.2c [AI LLM stacks](AI-stacks)**
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
   - [How to learn AI](How-to-learn-AI-(LLMs))
