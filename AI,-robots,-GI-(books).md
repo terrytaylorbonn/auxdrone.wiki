@@ -2,23 +2,17 @@
 
 <br> 
 
-## [#501, #502 \_jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+## [#501_jepa_part2_3_robotics_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-First JEPA demo docs. 
 
-### Ch 10 Demo 10a describes a demo for Planning in Latent Space with JEPA
-
-The goal of this demo is to show that a JEPA world model can support planning directly in latent space.
-Images are encoded by I-JEPA, a latent dynamics model predicts how the latent state evolves under actions, and a planner searches over action sequences to reach a goal.
+### Ch 10 Demo 10a describes a demo for Planning in Latent Space (first NOT JEPA demo)
 
 - Train: 10a1_train_toy1d_predictor_TRICK.py learns <img width="132" height="32" alt="image" src="https://github.com/user-attachments/assets/349b4574-2523-4d1f-a293-ac880877cb8e" />
 - Plan: 10a2_goal_conditioned_random_shooting_TRICK.py uses Random Shooting MPC to choose the best 10-step sequence
 
-The resulting GIF shows the system moving from start → goal using only its latent world model, demonstrating the architecture behind JEPA-style model-based control.
+The resulting GIF shows the system moving from start → goal using only its latent world model.
 
 <img width="160" height="143" alt="image" src="https://github.com/user-attachments/assets/be18c9af-307a-46eb-911d-26293ad43669" />
-
-
 
 
 <br> 
