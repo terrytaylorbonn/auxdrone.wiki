@@ -29,7 +29,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 <br>
 
-- **ZAI 1 (2023-2024) — AI Drones**
+- **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
   - **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). The creation of ZAI websites was vastly simplified by AI coding tools (which later became my main focus).
   - 1.3 Autonomous flight (Pixhawk + Jetson Nano + object recognition).
   - 1.2 FPV and Pixhawk builds.
