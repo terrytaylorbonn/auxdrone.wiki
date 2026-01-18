@@ -104,7 +104,13 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <br/>
 
-<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [Substack](https://ziptieai.substack.com/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
+<img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). The creation of ZAI websites was vastly simplified by AI coding tools (which later became my main focus).
+
+[Substack](https://ziptieai.substack.com/), 
+
+[Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks), 
+
+[Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
 <!--
 - **#36 [The Kentuckian Guide to AI / A (WIP) book about AI](https://ziptieai.substack.com/p/36-the-kentuckian-guide-to-ai) (25.1104).**
