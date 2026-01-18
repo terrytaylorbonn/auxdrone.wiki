@@ -1,15 +1,20 @@
-26.0112 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0118 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
-The AI world is changing fast. ZAI (ZiptieAI) is changing with it.
+This wiki documents my personal AI demos, experiments, and understanding
+(the newest topics are first). I intentionally avoid complex AI terminology.
+
 
 
 <br>
 
 
 
-- **ZAI v3 2026 [Robot AI demos / ZAI readme / 4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))**. Current focus.
+- **ZAI 4 (2026) — AI Books (TODO). Books/blogs/videos summarizing my current understanding of AI.**
+ 
+
+<br>- **ZAI 3 (2026) — Robotic AI (recognition, planning, action)**. Current focus.
  
      <img width="146" height="149" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
