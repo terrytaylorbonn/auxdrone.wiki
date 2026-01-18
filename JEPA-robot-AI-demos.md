@@ -4,7 +4,7 @@
 
 <br> 
 
-## [#500_jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+## [#500_jepa_part1_2.3_tf_vision_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 First JEPA demo doc. 
 
