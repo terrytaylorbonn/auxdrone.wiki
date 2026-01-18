@@ -36,7 +36,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 <br/><br/>
 
-## 2 Links
+## 2 Websites, code, video, blogs
 
 [this Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)
 
