@@ -39,21 +39,17 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 [this Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)
 
-<br/>
 
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> [Substack](https://substack.com/@ziptieai) posts.
 
-<br/>
 
 
 [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
-<br/>
 
 
 <img width="63" height="63" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). The creation of ZAI websites was vastly simplified by AI coding tools (which later became my main focus).
 
-<br/>
 
 <img width="70" height="84" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories).
 
