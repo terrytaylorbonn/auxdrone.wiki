@@ -8,11 +8,11 @@
 ------------
 
 **ZAI 3 [Robot AI demos](AI,-robots,-GI-(books))**
-<!-- mirror AI-tech-stack-sandbox-overview -->
+<!-- mirror AI-tech-stack-sandbox-overview 
 - [JEPA robot AI demos](JEPA-robot-AI-demos) 
 - [ZAI readme](Readme) 
 - [4 books](4-books) 
-
+-->
 
 <!--
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
