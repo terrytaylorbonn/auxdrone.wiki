@@ -30,13 +30,11 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 <br>
 
-- **ZAI v1 (2023-2024) [AI drones](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
-  - **ZAI v2a (2024) [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))**
-
-  - Drone simulation 
-  - FPV and Pixhawk drone builds
-  - General AI (EPIC 3 added AI to the drone)
-  - Drone AI / autonomous flight (Pixhawk drone with Jetson Nano using object recogition with Pymavlink for flight control inputs)
+- **ZAI 1 (2023-2024) — AI Drones**
+  - **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). The creation of ZAI websites was vastly simplified by AI coding tools (which later became my main focus).
+  - 1.3 Autonomous flight (Pixhawk + Jetson Nano + object recognition).
+  - 1.2 FPV and Pixhawk builds.
+  - 1.1 Drone simulation.
 
    ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
 
