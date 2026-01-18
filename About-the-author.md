@@ -8,7 +8,40 @@
 
 <br/><br/>
 
+
 ## 1 Professional focus
+
+
+<br>
+
+- **ZAI 4 (2026) — [AI Books](AI-books) (TODO)**. Books/blogs/videos summarizing (my take on) AI/GI.
+ 
+   <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> 
+
+<br>
+
+- **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action). Current focus.
+ 
+   <img width="146" height="149" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
+
+<br>
+
+- **ZAI 2 (2024-2026) — Transformer (TF) AI**
+
+ 
+   <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
+
+
+<br>
+
+- **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
+
+
+   ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
+
+<br> 
+
+##############################
 
 ### <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" />  Writing [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (WIP) about AI/GI
 
