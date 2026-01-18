@@ -17,9 +17,9 @@ Building and deploying software & documentation using the latest AI tools
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> **ZAI 4 (2026) — [AI Books](AI-books) (TODO)**. Books (maybe 4) that summarize (my take on) AI/GI.
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action). Current focus.
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action).
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/69227693-1af6-48d7-ae01-f614bc931b78" /> **ZAI 2 (2024-2026) — Transformer (TF) AI**. **(CURRENT) [JEPA demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos),** AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/69227693-1af6-48d7-ae01-f614bc931b78" /> **ZAI 2 (2024-2026) — Transformer (TF) AI**. **[JEPA demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos),** AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
 
 
 <img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)** — early test flights were [in my kitchen](https://ziptieai.com/aidrones/).  
