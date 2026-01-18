@@ -127,14 +127,13 @@ cover the basic computational theory (from my perspective) of the
 - Core apps and deployments
  
 I design and deliver solutions using AI tools. 
-I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). -->
+I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). 
+-->
 
 
 
 <!--  (related [Substack post](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip)) -->
  
-
-<br/>
 
 
 <!--
