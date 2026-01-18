@@ -31,7 +31,6 @@ Building and deploying software & documentation using the latest AI tools
 Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [YouTube](https://www.youtube.com/@ziptieai) -->
    
 
-<br> 
 
 
 <br/><br/>
