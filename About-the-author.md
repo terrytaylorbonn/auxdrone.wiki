@@ -23,18 +23,15 @@ Building and deploying software & documentation using the latest AI tools
 - **(CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).**
 - AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
 
-<img width="80" height="50" alt="image" src="https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d" /> 
-
-![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
-
+<img width="80" height="50" alt="image" src="https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d" /> **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
 
    
 
 <br> 
 
-##############################
 
-<!-- brain ai pic <img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> -->
+<!-- full size copter ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
+brain ai pic <img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> -->
 
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
 - LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
