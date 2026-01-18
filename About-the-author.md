@@ -25,6 +25,8 @@ Building and deploying software & documentation using the latest AI tools
 
 <img width="80" height="50" alt="image" src="https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d" /> **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
 
+<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> **Previous project:** [Autonomous AI (object recognition) drones](https://ziptieai.com/aidrones/) — early test flights were [in my kitchen](https://ziptieai.com/aidrones/).  
+Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [YouTube](https://www.youtube.com/@ziptieai)
    
 
 <br> 
@@ -64,12 +66,7 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 <img width="57" height="59" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> [Substack](https://substack.com/@ziptieai) posts.
 
-
 <br/>
-
-
-
-
 <br/>
 
 
@@ -119,8 +116,6 @@ Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs
 
 <br/>
 
-<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> **Previous project:** [Autonomous AI (object recognition) drones](https://ziptieai.com/aidrones/) — early test flights were [in my kitchen](https://ziptieai.com/aidrones/).  
-Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [YouTube](https://www.youtube.com/@ziptieai)
 
 <!--
 <img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> A couple of years ago I was building and flying [autonomous AI (object recognition) drones](https://ziptieai.com/aidrones/) (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). [Website](https://ziptieai.com/aidrones/),  [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai).
