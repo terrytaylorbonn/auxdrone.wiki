@@ -23,7 +23,7 @@ This wiki documents my personal AI demos, experiments, and understanding
   - **2.3 ViT/JEPA** (object recognition using "world models"). TFs and vision. 
   - **2.2 [LLMs](AI-API-note)** (storyline recognition for "language models"; [stacks](AI-stacks), [deployments](LLM-stacks-%5C-2-Demo-deployments), [LLM APIs](AI-API-notes)). GPT-3 was an excellent LLM for detailed study of TFs).   
   - **2.1 CNNs** (object recognition). Analyzing CNNs (AlexNet) in preparation for more complex TF AI (LLMs).
-  
+<br>  
    <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
 
