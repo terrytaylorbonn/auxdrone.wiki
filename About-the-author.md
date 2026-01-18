@@ -32,31 +32,6 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 <br> 
 
 
-<!-- full size copter ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
-brain ai pic <img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> 
-This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
-- LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
-- MERN stacks ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)). 
--->
-
-
-
-
-<!-- 
-*The more I understand AI and its incredible usesfulness, the more I am impressed by the algorithms, physics and brilliant engineering that make it possible to implement AI on binary platforms that have absolutely no intelligence and produce no intelligence. [Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
-
-cover the basic computational theory (from my perspective) of the 
-- Understanding the core binary GPU computations (that simulate "intelligence")
-- Core apps and deployments
- 
-I design and deliver solutions using AI tools. 
-I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). -->
-
-
-
-<!--  (related [Substack post](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip)) -->
- 
-
 <br/><br/>
 
 ## 2 Links
@@ -84,7 +59,30 @@ I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t
 
 [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
-<!--
+
+<br/><br/>
+
+## 3 Languages 
+
+Listed in order of proficiency. I have worked for local private sector tech employers (no NGOs) in all of these countries (except Ukraine).
+
+
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
+<img width="70" height="50" alt="belarus" src="https://github.com/user-attachments/assets/e3830495-8bf8-4440-95d6-83934da483ab" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/020f1c88-268c-4036-b18f-755bf23a03b7" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/6f837fac-1e36-4147-9268-acaee6d71c48" />
+
+
+<br/><br/>
+
+
+
+
+<!-- =========+++++++++++++++++++++++++++++++++++++++========================================================
 - **#36 [The Kentuckian Guide to AI / A (WIP) book about AI](https://ziptieai.substack.com/p/36-the-kentuckian-guide-to-ai) (25.1104).**
 - **#35 [Tiny LLM (local) + RAG + MCP / Pilot project latest](https://ziptieai.substack.com/p/35-tiny-llm-local-rag-mcp) (25.0928).**
 - **#34 [Pilot project pilot / My dream job](https://ziptieai.substack.com/p/34-pilot_project-pilot) (25.0925).**
@@ -114,6 +112,31 @@ Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs
 -->
 
 
+<!-- full size copter ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
+brain ai pic <img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> 
+This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
+- LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
+- MERN stacks ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments)). 
+-->
+
+
+
+
+<!-- 
+*The more I understand AI and its incredible usesfulness, the more I am impressed by the algorithms, physics and brilliant engineering that make it possible to implement AI on binary platforms that have absolutely no intelligence and produce no intelligence. [Gödel's theorem debunks the most important AI myth. AI will not be conscious | Roger Penrose](https://www.youtube.com/watch?v=biUfMZ2dts8).*
+
+cover the basic computational theory (from my perspective) of the 
+- Understanding the core binary GPU computations (that simulate "intelligence")
+- Core apps and deployments
+ 
+I design and deliver solutions using AI tools. 
+I agree with the views on AI from [Daron Acemoglu](https://youtu.be/zF1mkBpyf4?t=211).- and [Benedict Evans](https://youtu.be/2NgdQf2GzJg?t=63). -->
+
+
+
+<!--  (related [Substack post](https://ziptieai.substack.com/p/27-a-tldr-intro-to-my-book-wip)) -->
+ 
+
 <br/>
 
 
@@ -121,26 +144,8 @@ Deploy llama-3.1-8b-instruct to Cloudflare and add prompt entry textbox on [docs
 <img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> A couple of years ago I was building and flying [autonomous AI (object recognition) drones](https://ziptieai.com/aidrones/) (the [first test flights were in my kitchen](https://ziptieai.com/aidrones/)). [Website](https://ziptieai.com/aidrones/),  [wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [Youtube](https://www.youtube.com/@ziptieai).
 -->
 
-<br/><br/>
 
-## 3 Languages 
-
-Listed in order of proficiency. I have worked for local private sector tech employers (no NGOs) in all of these countries (except Ukraine).
-
-
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
-<img width="70" height="50" alt="belarus" src="https://github.com/user-attachments/assets/e3830495-8bf8-4440-95d6-83934da483ab" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/020f1c88-268c-4036-b18f-755bf23a03b7" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/6f837fac-1e36-4147-9268-acaee6d71c48" />
-
-
-<br/><br/>
-
-<!-- ===============================================================================
+<!-- ====================================================================================================================
 
 [Eric Schmidt: "I want America to win"](https://youtu.be/ziqFyysY_eU?t=877) (me: "Why not both?"). An interesting discussion about Ziptie topics: AI, LLMs,  brilliant Chinese AI tech, Drone AI, and the Ukraine war. 
 
