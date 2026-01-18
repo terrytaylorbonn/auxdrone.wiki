@@ -9,13 +9,13 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 - **ZAI 4 (2026) — [AI Books](AI-books) (TODO)**. Books/blogs/videos summarizing (my take on) AI/GI.
  
-   <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> 
+   <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> 
 
 <br>
 
 - **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action). Current focus.
  
-   <img width="146" height="149" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
+   <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
 <br>
 
@@ -23,7 +23,7 @@ This wiki documents my personal AI demos, experiments, and understanding
   - **2.3 [TF vision (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA)** (object recognition using "world models") (2026). TFs and vision. 
   - **2.2 LLMs** (storyline recognition for "language models") (2025). TFs and language. See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). TF analysis was based on GPT-3.   
  
-   <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
+   <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
 
 <br>
