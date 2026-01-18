@@ -14,7 +14,9 @@ This wiki documents my personal AI demos, experiments, and understanding
 - **ZAI 4 (2026) — AI Books (TODO). Books/blogs/videos summarizing my current understanding of AI.**
  
 
-<br>- **ZAI 3 (2026) — Robotic AI (recognition, planning, action)**. Current focus.
+<br>
+
+- **ZAI 3 (2026) — Robotic AI (recognition, planning, action)**. Current focus.
  
    <img width="146" height="149" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
