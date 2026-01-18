@@ -27,7 +27,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 - **ZAI 2 (2024-2025) — Transformer (TF) AI**
   - **2.3 ViT/JEPA** (object recognition using "world models"). TFs and vision. 
-  - **2.2 [LLMs](AI-API-note)** (storyline recognition for "language models"; stacks, deployments, APIs). GPT-3 was an excellent LLM for detailed study of TFs).   
+  - **2.2 [LLMs](AI-API-note)** (storyline recognition for "language models"; [stacks](AI-stacks), [deployments](LLM-stacks-%5C-2-Demo-deployments), [LLM APIs](AI-API-notes)). GPT-3 was an excellent LLM for detailed study of TFs).   
   - **2.1 CNNs** (object recognition). Analyzing CNNs (AlexNet) was a good primer for working with more complex TF AI (such as LLMs).
 
    <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
