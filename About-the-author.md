@@ -35,9 +35,6 @@
 <br>
 
 - **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
-  - EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone)
-  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)
-  - EPIC 3 - [Add AI to Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-3-Add-AI-to-Pixhawk-drone)
 
 
    ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
