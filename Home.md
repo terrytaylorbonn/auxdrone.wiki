@@ -31,7 +31,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 - **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
   - **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). The creation of ZAI websites was vastly simplified by AI coding tools (which later became my main focus).
   - 1.3 Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
-  - 1.2 FPV and Pixhawk builds.
+  - 1.2 FPV and Pixhawk builds.  EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone).
   - 1.1 Drone simulation.
 
    ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d)
