@@ -19,7 +19,7 @@
 
 ------------
 
-**ZAI v2c [AI LLM stacks](AI-stacks)**
+**ZAI 2.2c [AI LLM stacks](AI-stacks)**
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
   - [How to learn AI](How-to-learn-AI-(LLMs))
   - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
@@ -87,7 +87,7 @@
 -->
 
 
-**ZAI v2a [Tech (MERN) stacks](Tech-stacks)**
+**ZAI 1.4 [Tech (MERN) stacks](Tech-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
@@ -109,7 +109,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**ZAI v2b (API) SANDBOX DEMOS (NOTES)**
+**ZAI 2.2b (API) SANDBOX DEMOS (NOTES)**
 
 
 **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
@@ -216,7 +216,7 @@
 
 -------------------------------------------------------------------------------------------------
 
-**ZAI v1 [AI DRONE EPICS](AI-drone-overview)** 
+**ZAI 1 [AI DRONE EPICS](AI-drone-overview)** 
 <!-- [Dont waste your time](Dont-waste-your-time) 24.0818 -->
 - [The race](The-race)
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
