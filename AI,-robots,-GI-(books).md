@@ -2,7 +2,7 @@
 
 <br> 
 
-## [#501, #502 _jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+## [#501, #502 \_jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 First JEPA demo docs. 
 
