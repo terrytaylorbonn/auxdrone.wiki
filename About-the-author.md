@@ -37,8 +37,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 <img width="48" height="50" alt="image" src="https://github.com/user-attachments/assets/9bfe4929-c37c-4f6d-8f32-8effa7de532f" /> [Substack](https://substack.com/@ziptieai) posts.
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4ea35347-f2b9-4dae-8f68-e361c9e758a3" />
-[Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4ea35347-f2b9-4dae-8f68-e361c9e758a3" /> [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). 
 
