@@ -1,27 +1,24 @@
-26.0112 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0118 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-<!-- (mirrored at AI,-robots,-GI-(books) , AI-tech-stack-sandbox-overview) -->
+<br> 
 
-<br/>
+## [#501, #502 _jepa_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-<br/> 
+First JEPA demo docs. 
 
-Current (2026) focus of ZAI (ZiptieAI): 
+### Ch 10 Demo 10a describes a demo for Planning in Latent Space with JEPA
 
-- [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos). JEPA is (so far) the main (new) 2026 topic.
-- [ZAI readme](https://github.com/terrytaylorbonn/auxdrone/wiki/Readme) summarizes the technical and conceptual similarities / relationships between the 4 main AI topics
-  - CNNs (2024)
-  - LLMs (2025)
-  - JEPA (2026)
-  - GI (future)
-- [4 books](https://github.com/terrytaylorbonn/auxdrone/wiki/4-books) (WIP) about CNNs, LLMs, JEPA, and GI.
+The goal of this demo is to show that a JEPA world model can support planning directly in latent space.
+Images are encoded by I-JEPA, a latent dynamics model predicts how the latent state evolves under actions, and a planner searches over action sequences to reach a goal.
 
-<br/> 
+- Train: 10a1_train_toy1d_predictor_TRICK.py learns <img width="132" height="32" alt="image" src="https://github.com/user-attachments/assets/349b4574-2523-4d1f-a293-ac880877cb8e" />
+- Plan: 10a2_goal_conditioned_random_shooting_TRICK.py uses Random Shooting MPC to choose the best 10-step sequence
 
-See also
-- [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+The resulting GIF shows the system moving from start → goal using only its latent world model, demonstrating the architecture behind JEPA-style model-based control.
+
+<img width="160" height="143" alt="image" src="https://github.com/user-attachments/assets/be18c9af-307a-46eb-911d-26293ad43669" />
 
 
 
-<br/>
-<br/>
+
+<br> 
