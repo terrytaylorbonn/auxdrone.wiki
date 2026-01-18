@@ -23,7 +23,7 @@ Building and deploying software & documentation using the latest AI tools
 - **(CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).**
 - AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
 
-<img width="150" height="50" alt="image" src="https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d" /> 
+<img width="80" height="50" alt="image" src="https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d" /> 
 
 ![image](https://github.com/user-attachments/assets/b249c820-34f7-4169-90b1-26b39705df9d) **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)**
 
