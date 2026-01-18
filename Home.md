@@ -11,12 +11,13 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 
 
-- **ZAI 4 (2026) — AI Books (TODO)**. Books/blogs/videos summarizing my current understanding of AI.
+- **ZAI 4 (2026) — AI Books (TODO)**. Books/blogs/videos summarizing my current understanding of AI/GI.
  
+   <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> 
 
 <br>
 
-- **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books)) (recognition, planning, action)**. Current focus.
+- **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action). Current focus.
  
    <img width="146" height="149" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
