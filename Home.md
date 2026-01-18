@@ -5,11 +5,7 @@
 This wiki documents my personal AI demos, experiments, and understanding
 (the newest topics are first). I intentionally avoid complex AI terminology.
 
-
-
 <br>
-
-
 
 - **ZAI 4 (2026) — [AI Books](AI-books) (TODO)**. Books/blogs/videos summarizing my current understanding of AI/GI.
  
@@ -27,14 +23,21 @@ This wiki documents my personal AI demos, experiments, and understanding
 - **ZAI v2 (2024-2025): LLM/MERN sandboxes:** 
   - **ZAI v2c (2025) [AI LLM stacks](AI-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments))**
   - **ZAI v2b (2024) [LLM APIs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-API-notes)**
-  - **ZAI v2a (2024) [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))**
   <br>
+
+- **ZAI 2 (2024-2025) — Transformer (TF) AI**
+  - **2.3 ViT/JEPA** (object recognition using "world models"). TFs and vision. 
+  - **2.2 [LLMs](AI-API-note)** (storyline recognition for "language models"; stacks, deployments, APIs). GPT-3 was an excellent LLM for detailed study of TFs).   
+  - **2.1 CNNs** (object recognition). Analyzing CNNs (AlexNet) was a good primer for working with more complex TF AI (such as LLMs).
+
    <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
 
 <br>
 
 - **ZAI v1 (2023-2024) [AI drones](AI-drone-overview)**. I worked on epics 1-8 from Sep 2023 to Sep 2024 focusing on:
+  - **ZAI v2a (2024) [Tech (MERN) stacks](Tech-stacks) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/Stack-deployments))**
+
   - Drone simulation 
   - FPV and Pixhawk drone builds
   - General AI (EPIC 3 added AI to the drone)
