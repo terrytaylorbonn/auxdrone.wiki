@@ -27,17 +27,10 @@ Building and deploying software & documentation using the latest AI tools
 
 <br>
 
-- **ZAI 2 (2024-2026) — Transformer (TF) AI**
-<img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
-- **(CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).**
-### <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" />  
-### <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  
-
-<!-- Product Developer / Tech writer / analyst — building and deploying software & documentation using the latest AI tools -->
-
-
- 
-   <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
+- **ZAI 2 (2024-2026) — Transformer (TF) AI** 
+  - **(CURRENT) [JEPA robot AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos).**
+  - AI LLM stack [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
+### <img width="53" height="52" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> <img width="110" height="52" alt="image" src="https://github.com/user-attachments/assets/2216e7d8-99d4-47a2-8704-70bd7ca7113f"/>  <img width="145" height="145" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
 
 <br>
@@ -51,7 +44,7 @@ Building and deploying software & documentation using the latest AI tools
 
 ##############################
 
-
+<!-- brain ai pic <img width="60" height="63" alt="image" src="https://github.com/user-attachments/assets/966ae798-897f-4cff-a2da-3125bb0158c4" /> -->
 
 This wiki documents my AI tool experience. For the past 2 years my efforts have focused mainly on:
 - LLMs running on local Win11/WSL2 or hosted platforms (OpenAI, HF, etc) ([deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)).
