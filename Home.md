@@ -7,7 +7,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 <br>
 
-- **ZAI 4 (2026) — [AI Books](AI-books) (TODO)**. Books/blogs/videos summarizing my current understanding of AI/GI.
+- **ZAI 4 (2026) — [AI Books](AI-books) (TODO)**. Books/blogs/videos summarizing (my take on) AI/GI.
  
    <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> 
 
