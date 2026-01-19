@@ -12,7 +12,7 @@
 ## 1 Professional focus
 
 Teaming up with AI tools to 
-- build and deploy AI apps and 
+- build and deploy AI apps in order to
 - lift the veil of AI hype to reveal the gist. 
 
 <br>
