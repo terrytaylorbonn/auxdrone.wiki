@@ -13,7 +13,7 @@
 
 Teaming up with AI tools to 
 - build and deploy AI apps and 
-- lift the veil of hype to reveal what AI really is. 
+- lift the veil of AI hype to reveal the gist. 
 
 <br>
 
