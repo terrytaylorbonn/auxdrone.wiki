@@ -11,7 +11,7 @@
 
 ## 1 Professional focus
 
-Building and deploying software & documentation using the latest AI tools
+Building and deploying AI apps & documenting it all using the latest AI tools. 
 
 <br>
 
