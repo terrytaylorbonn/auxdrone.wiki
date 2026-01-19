@@ -38,7 +38,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 In order of activity / importance. My main focus is on the docx lab notes (which I hope one day soon to convert to "books" that reference the GIT code). 
 
-<img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+<img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). As GPT recently responded to my prompt about word salad terminology it was using, "You just discovered the key trick for understanding advanced AI/robotics research: always map philosophical claims → to the exact line of code that implements the behavior. Once you do that, hype collapses into mechanics." These docx's that describe code aim to do just that.
 
 <img width="42" height="50" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> [Git](https://github.com/terrytaylorbonn?tab=repositories).
 
