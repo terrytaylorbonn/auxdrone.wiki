@@ -18,7 +18,7 @@ Teaming up with AI tools to
 
 <br>
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> **ZAI 4 (2026) — [AI Books](AI-books) (TODO)**. Books (maybe 4) that summarize (my take on) AI/GI.
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> **ZAI 4 (TODO) — [AI Books](AI-books)**. Books (maybe 4) that summarize (my take on) AI/GI.
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action).
 
