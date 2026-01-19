@@ -11,7 +11,9 @@
 
 ## 1 Professional focus
 
-Building and deploying AI apps. Lifting the veil of hype to reveal what AI really is. 
+Teaming up with AI tools to 
+- build and deploy AI apps and 
+- lift the veil of hype to reveal what AI really is. 
 
 <br>
 
