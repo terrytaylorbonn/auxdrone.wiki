@@ -1,8 +1,8 @@
-26.0118 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0119 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br> 
 
-## [#501_jepa_part2_3_robotics_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+## [#501_3_robotics_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 
 ### Ch 10 Demo 10a describes a demo for Planning in Latent Space (first NOT JEPA demo)
