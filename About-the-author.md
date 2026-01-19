@@ -35,7 +35,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 ## 2 Websites, code, video, blogs
 
-In order of activity / importance. My main focus is on the docx lab notes (which I hope to one day soon convert to "books" that reference the GIT code). 
+In order of activity / importance. My main focus is on the docx lab notes (which I hope one day soon to convert to "books" that reference the GIT code). 
 
 <img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
