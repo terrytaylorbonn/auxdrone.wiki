@@ -2,24 +2,24 @@
 
 <br>
 
-# ZAI 4 AI books (reorg'd 26.0120)
+# (TODO) ZAI 4 AI books (reorg 26.0120)
 
-Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+See docx #501 chat #157 for timeline details.
 
-### \_ZAI_book1_AI_tokens_audio_LLMs_
+### \_ZAI_book1_AI_tokens_audio_LLMs_ (2018–2024)  
 
-### \_ZAI_book2_AI_image_video_world_models_ViT_JEPA_
+### \_ZAI_book2_AI_image_video_world_models_ViT_JEPA_ (2023–2027)  
 
-### \_ZAI_book3_AI_robots_
+### \_ZAI_book3_AI_robots_ (2025–2032)  
 
-### \_ZAI_book4_GI_
+### \_ZAI_book4_GI_ (2030–2045+) 
 
 <br><br><br>
+
 
 # OLD 
 
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-
 
 #### \_\_ziptieai_BOOK1_CNN_
 #### \_\_ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
