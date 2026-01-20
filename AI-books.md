@@ -1,5 +1,7 @@
 26.0120 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br>
+
 # ZAI 4 AI books (reorg'd 26.0120)
 
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
@@ -16,11 +18,13 @@ Available for download from my [gdrive](https://drive.google.com/drive/folders/1
 
 # OLD 
 
+
 #### \_\_ziptieai_BOOK1_CNN_
 #### \_\_ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
 #### \_\_ziptieai_BOOK3_JEPA_ 
 #### \_\_ziptieai_BOOK4_GI_ 
 
+<br>
 
 <!-- ==============================================================================================
 ==============================================================================================
