@@ -6,9 +6,9 @@
 
 See docx #501 chat #157 for timeline details.
 
-### \_ZAI_book1_AI_tokens_audio_LLM_ (2018–2024)  
+### \_ZAI_book1_AI_image_video_world_models_CNN_ViT_JEPA_ (2023–2027)  
 
-### \_ZAI_book2_AI_image_video_world_models_CNN_ViT_JEPA_ (2023–2027)  
+### \_ZAI_book2_AI_tokens_audio_LLM_ (2018–2024)  
 
 ### \_ZAI_book3_AI_robotic_ (2025–2032)  
 
