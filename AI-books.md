@@ -6,9 +6,9 @@
 
 See docx #501 chat #157 for timeline details. Still need to verify latest list with GPT.
 
-### \_ZAI_book1_AI_CNN_object_recognition_ (???)  
+### \_ZAI_book1_AI_CNN_object_recognition_ (2012 ALexNet)  
 
-### \_ZAI_book2_AI_TF_LLM_tokens_audio_ (2018–2024)  
+### \_ZAI_book2_AI_TF_LLM_tokens_audio_ (2018–2024; 2020 GPT-3)  
 
 ### \_ZAI_book3_AI_TF_ViT_JEPA_image_video_world-models_ (2023–2027)  
 
