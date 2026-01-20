@@ -4,7 +4,7 @@
 
 # (TODO) ZAI 4 AI books (reorg 26.0120)
 
-See docx #501 chat #157 for timeline details.
+See docx #501 chat #157 for timeline details. Still need to verify latest list with GPT.
 
 ### \_ZAI_book1_AI_CNN_object_recognition_ (???)  
 
