@@ -3,7 +3,7 @@
 
 ------------
 
-**ZAI 4 [AI books](AI-books)** (TODO)
+**ZAI 4 [AI books](AI-books)** 26.0120
 
 ------------
 
