@@ -1,8 +1,29 @@
-26.0118 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0120 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# ZAI 4 AI books
+# ZAI 4 AI books (reorg'd 26.0120)
 
------
+Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+### _ZAI_book1_AI_tokens_audio_LLMs_
+
+### _ZAI_book2_AI_image_video_world_models_ViT_JEPA_
+
+### _ZAI_book3_AI_robots_
+
+### _ZAI_book4_GI_
+
+<br><br><br>
+
+# OLD 
+
+#### \_\_ziptieai_BOOK1_CNN_
+#### \_\_ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
+#### \_\_ziptieai_BOOK3_JEPA_ 
+#### \_\_ziptieai_BOOK4_GI_ 
+
+
+<!-- ==============================================================================================
+==============================================================================================
 
 # Readme
 
@@ -15,12 +36,6 @@ The readme has an up-to-date description of
 
 <img width="472" height="134" alt="image" src="https://github.com/user-attachments/assets/57ab7e99-5cc6-41a8-8c34-21ed736db9d1" />
 
-
-<br>
-
-# BOOKS
-
-Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 ## \_\_ziptieai_BOOK1_CNN_
 I was doing demos and deploying on drones a few years ago. 
@@ -79,10 +94,6 @@ surely someone else has written about this).
 <br>
 
 
-<!--
-
-
-==========================================
 
 
 Note the new PART D "TECH DETAILS". This is a WIP. Goal is to describe in detail the core of what makes GPT tick (my original analysis with assistance from GPT).
