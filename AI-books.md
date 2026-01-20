@@ -10,7 +10,7 @@ See docx #501 chat #157 for timeline details.
 
 ### \_ZAI_book2_AI_TF_LLM_tokens_audio_ (2018–2024)  
 
-### \_ZAI_book3_AI_TF_ViT_JEPA_image_video_world_models_ (2023–2027)  
+### \_ZAI_book3_AI_TF_ViT_JEPA_image_video_world-models_ (2023–2027)  
 
 ### \_ZAI_book4_AI_robotic_ (2025–2032)  
 
