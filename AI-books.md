@@ -23,6 +23,7 @@ See docx #501 chat #157 for timeline details. Still need to verify latest list w
 
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
+#### \_\_ziptieai_README_
 #### \_\_ziptieai_BOOK1_CNN_
 #### \_\_ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
 #### \_\_ziptieai_BOOK3_JEPA_ 
