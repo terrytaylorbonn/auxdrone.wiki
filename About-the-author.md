@@ -1,4 +1,4 @@
-26.0119 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0120 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -22,7 +22,7 @@ Teaming up with AI tools to
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action).
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/69227693-1af6-48d7-ae01-f614bc931b78" /> **ZAI 2 (2024-2026) — Transformer (TF) AI**. [JEPA demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos), [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) / [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/69227693-1af6-48d7-ae01-f614bc931b78" /> **ZAI 2 — Transformer (TF) AI**. (2026) [JEPA demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos), (2024-2025) [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) / [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
 
 
 <img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)** — early test flights were [in my kitchen](https://ziptieai.com/aidrones/).  
