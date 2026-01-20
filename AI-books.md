@@ -4,7 +4,7 @@
 
 Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-### _ZAI_book1_AI_tokens_audio_LLMs_
+### \_ZAI_book1_AI_tokens_audio_LLMs_
 
 ### _ZAI_book2_AI_image_video_world_models_ViT_JEPA_
 
