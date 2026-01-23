@@ -40,7 +40,7 @@ GI platforms will
 - have built-in instinctive drives and emotions. 
 - be realitely easy to build. 
 
-GI will result not in mere disruption, but in some kind of end game.
+AI will disrupt. GI will result not in mere disruption, but in some kind of end game.
 
 <br>
 <br>
