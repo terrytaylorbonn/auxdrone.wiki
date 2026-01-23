@@ -28,9 +28,12 @@ An APfI (artificial platform for intelligence).
 
 <br>
 
-### 3 The end game
+### 3 What is the end game?
 
-Is what? 
+GI platforms will 
+- think millions of times faster than biological equivalents.
+- have built-in instinctive drives and emotions. 
+- be rather easy to build. 
 
 <br>
 <br>
