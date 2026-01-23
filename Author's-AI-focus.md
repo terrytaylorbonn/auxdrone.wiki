@@ -17,8 +17,8 @@ But the simulation of human intelligence will get better and better.
 My focus is 
 - 1.1 LLMs (understanding core algorithms; coding tools).
 - 1.2 Robots (autonomous; my original focus was on autonomous AI drones).
-- 1.3 JEPA. World models that filter out the details not in the area of interest (just like the human brain does).
-An abstract world model that will support customized models (that can easily be trained).
+- 1.3 JEPA. World models that internalize the world somewhat like a human brain does. Filters out useless details.
+These simplified world models can be much more easily trained (perhaps by hobbyists).
 
 <br>
 
