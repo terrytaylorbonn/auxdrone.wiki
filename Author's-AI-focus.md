@@ -18,7 +18,7 @@ An abstract world that allows customized models (not brute force fixed behemoths
 
 <br>
 
-# 2 Genuine intelligence (GI), bio NN understanding
+# 2 Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures.
 
 GI will be the first true "artificial" (man made) "intelligence" (consciousness, not binary logic).
 Real intelligence is never artificial.. in reality the artificial part will be the platform 
