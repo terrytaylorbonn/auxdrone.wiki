@@ -6,10 +6,9 @@ v1 26.0123
 
 # 1 Binary "AI" 
 
-Binary GPU-based AI will focus on being a sidekick for humans.
-Designed to support human modalities of understanding and perception.
-Currrent AI could be compared to insect brains that operate on instinct.
-They will never be more.... although the simulations will get better and better.
+THe current binary GPU-based AI will continue to focus on being a companion/helper or tool for humans.
+Currrent AI could be compared to basic instinctive (subconscious) behavior.
+AI will never be more ... although the simulations will get better and better at being useful and imitating human intelligence.
 
 ### 1.1 Understanding existing algorithms/tools (and how to research/code with them)
 
