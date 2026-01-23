@@ -3,7 +3,7 @@
 
 <br/>
 
-My future studies of AI will focus on 3 main topics.
+My current/future studies of AI will focus on 3 main topics.
 
 <br/>
 
