@@ -7,7 +7,7 @@ My current/future studies of AI will focus on 3 main topics.
 
 <br/>
 
-### 1 (current) Binary "AI" 
+## 1 (current) Binary "AI" 
 
 Current binary GPU-based AI will continue to focus on being a companion/helper/tool for humans.
 AI is (and will remain) comparable to biological low-level instinctive (subconscious) behavior.
@@ -22,14 +22,14 @@ An abstract world model that will support customized models (that can easily be 
 
 <br>
 
-### 2 (future) Genuine intelligence (GI) 
+## 2 (future) Genuine intelligence (GI) 
 
 GI will support true "artificial" (man made) "intelligence" (consciousness, not binary logic) running on electronic substrates that mimic 3d biological NN structures. An APfI (Artificial Platform for Intelligence).
 
 
 <br>
 
-### 3 (future) The end game
+## 3 (future) The end game
 
 Binary GPU-based AI will
 - continue rapid development.
