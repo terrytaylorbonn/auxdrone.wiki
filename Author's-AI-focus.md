@@ -37,6 +37,7 @@ Binary GPU-based AI will
 
 GI platforms will 
 - think millions of times faster than biological equivalents.
+- have a native interface to the digital world (no man-machine interface required).
 - have built-in instinctive drives and emotions. 
 - be realitely easy to build. 
 
