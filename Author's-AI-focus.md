@@ -10,16 +10,11 @@ THe current binary GPU-based AI will continue to focus on being a companion/help
 Currrent AI could be compared to basic instinctive (subconscious) behavior.
 AI will never be more ... although the simulations will get better and better at being useful and imitating human intelligence.
 
-### 1.1 Understanding existing algorithms/tools (and how to research/code with them)
-
-Its mostly brute force. I was shocked (an impressed) when I first understood this. 
-
-### 1.2 Robots (autonomous)
-
-### 1.3 JEPA (world models)
-
-World models that filter out the details just like the human brain does.
-Abstract world, allowing customized model (not brute force fixed behemoths like "Macrohard").
+My focus is 
+- 1.1 LLMs (understanding core algorithms; coding tools).
+- 1.2 Robots (autonomous).
+- 1.3 JEPA. World models that filter out the details not in the area of interest (just like the human brain does).
+An abstract world that allows customized models (not brute force fixed behemoths like "Macrohard").
 
 <br>
 
