@@ -1,6 +1,6 @@
 **[Wiki home](Home)** 
   - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
-  - [Author's future AI study focus](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
+  - [Author's AI study focus](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
 
 ------------
 
