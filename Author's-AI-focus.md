@@ -31,11 +31,16 @@ Real intelligence is never artificial.. in reality the artificial part will be t
 (that hosts the intelligence; currently only bio, but in the future electronic substrates).
 An APfI (artificial platform for intelligence).
 
+
+<br>
+
 # 3 The end game (is what?)
 
 Version 2 of the Tower of Babel?
 
 
+<br>
+<br>
 
 
 
