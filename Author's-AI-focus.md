@@ -6,9 +6,9 @@ v1 26.0123
 
 ### 1 Binary "AI" 
 
-Current binary GPU-based AI will continue to focus on being a companion/helper or tool for humans.
-Currrent AI could be compared to basic instinctive (subconscious) behavior.
-AI will never be more ... although the simulations will get better and better at being useful and imitating human intelligence.
+Current binary GPU-based AI will continue to focus on being a companion/helper/tool for humans.
+AI is (and will remain) comparable to basic biological  low-level instinctive (subconscious) behavior.
+Although the simulations will get better and better at being useful and imitating human intelligence.
 
 My focus is 
 - 1.1 LLMs (understanding core algorithms; coding tools).
