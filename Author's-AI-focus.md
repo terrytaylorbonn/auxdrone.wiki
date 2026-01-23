@@ -9,13 +9,13 @@ v1 26.0123
 Binary GPU-based AI will focus on being a sidekick for humans.
 Designed to support human modalities of understanding and perception.
 
-## 1.1 Understanding existing algorithms/tools (and how to research/code with them)
+### 1.1 Understanding existing algorithms/tools (and how to research/code with them)
 
 Its mostly brute force. I was shocked (an impressed) when I first understood this. 
 
-## 1.2 Robots (autonomous)
+### 1.2 Robots (autonomous)
 
-## 1.3 JEPA (world models)
+### 1.3 JEPA (world models)
 
 World models that filter out the details just like the human brain does.
 Abstract world, allowing customized model (not brute force fixed behemoths like "Macrohard").
