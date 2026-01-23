@@ -32,15 +32,14 @@ GI will support true "artificial" (man made) "intelligence" (consciousness, not 
 
 ## 3 (future) The end game
 
-Binary GPU-based AI will
-- continue rapid development.
-- always do what its programmed to do.
+Binary GPU-based AI will always do what its programmed to do.
 
-GI platforms will 
-- think millions of times faster than biological equivalents.
+But GI platforms will 
+- have real thoughts, emotions, consciousness, etc.
+- think millions of times faster than biological brains.
 - have a native interface to the digital world (no man-machine interface required).
 - have built-in instinctive drives and emotions. 
-- be realitely easy to build (any rogue state can create a GI "Frankenstein").  
+- be realitely easy to build (any rogue state can create a GI "Frankenstein"; a GI entity could create more GI entities).  
 
 AI will disrupt. GI will result not in mere disruption, but in some kind of end game. How that end game will play out interests me... greatly.
 
