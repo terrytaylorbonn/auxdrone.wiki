@@ -12,7 +12,8 @@ My current/future studies of AI will focus on 3 main topics.
 Current binary GPU-based AI will continue to focus on being a companion/helper/tool for humans.
 AI is (and will remain) comparable to biological low-level instinctive (subconscious) behavior.
 **No consciousness, no thoughts, no emotions. Not now or in the future.** 
-But the usefulness of AI tools and their simulation of human intelligence will continue to improve. 
+But the usefulness of AI tools and their simulation of human intelligence will continue to improve 
+(but those improvements will be at much greater cost for each 9 after the decimal point). 
 
 My focus is 
 - 1.1 LLMs (understanding core algorithms; coding tools).
