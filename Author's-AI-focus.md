@@ -28,7 +28,7 @@ An APfI (artificial platform for intelligence).
 
 <br>
 
-### 3 What is the end game?
+### 3 The end game
 
 Binary GPU-based AI will
 - continue rapid development.
