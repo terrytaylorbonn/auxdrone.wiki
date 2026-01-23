@@ -4,7 +4,7 @@ v1 26.0123
 
 <br/>
 
-### 1 Binary "AI" 
+### 1 (current) Binary "AI" 
 
 Current binary GPU-based AI will continue to focus on being a companion/helper/tool for humans.
 AI is (and will remain) comparable to biological low-level instinctive (subconscious) behavior.
