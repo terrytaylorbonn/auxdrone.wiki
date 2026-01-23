@@ -18,7 +18,7 @@ An abstract world model that will support customized models (that can easily be 
 
 <br>
 
-### 2 Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures.
+### 2 Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures
 
 GI will be the first true "artificial" (man made) "intelligence" (consciousness, not binary logic).
 Real intelligence is never artificial.. in reality the artificial part will be the platform 
