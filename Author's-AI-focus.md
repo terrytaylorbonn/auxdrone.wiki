@@ -4,7 +4,7 @@ v1 26.0123
 
 <br/>
 
-# 1 Binary "AI" 
+### 1 Binary "AI" 
 
 THe current binary GPU-based AI will continue to focus on being a companion/helper or tool for humans.
 Currrent AI could be compared to basic instinctive (subconscious) behavior.
@@ -18,7 +18,7 @@ An abstract world that allows customized models (not brute force fixed behemoths
 
 <br>
 
-# 2 Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures.
+### 2 Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures.
 
 GI will be the first true "artificial" (man made) "intelligence" (consciousness, not binary logic).
 Real intelligence is never artificial.. in reality the artificial part will be the platform 
@@ -28,7 +28,7 @@ An APfI (artificial platform for intelligence).
 
 <br>
 
-# 3 The end game (is what?)
+### 3 The end game (is what?)
 
 Version 2 of the Tower of Babel?
 
