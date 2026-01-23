@@ -24,8 +24,7 @@ An abstract world model that will support customized models (that can easily be 
 
 ### 2 (future) Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures
 
-GI will be the first platform that supports true "artificial" (man made) "intelligence" (consciousness, not binary logic).
-GI will host real intelligence on electronic substrates.
+GI will support true "artificial" (man made) "intelligence" (consciousness, not binary logic) on electronic substrates.
 An APfI (Artificial Platform for Intelligence).
 
 
