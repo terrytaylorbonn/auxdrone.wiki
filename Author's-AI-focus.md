@@ -4,6 +4,10 @@ v1 26.0123
 
 <br/>
 
+My future studies of AI will focus on 3 main topics.
+
+<br/>
+
 ### 1 (current) Binary "AI" 
 
 Current binary GPU-based AI will continue to focus on being a companion/helper/tool for humans.
