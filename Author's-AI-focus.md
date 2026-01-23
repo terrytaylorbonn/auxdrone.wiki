@@ -19,7 +19,7 @@ An abstract world model that will support customized models (that can easily be 
 
 <br>
 
-### 2 Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures
+### 2 (future) Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures
 
 GI will be the first platform that supports true "artificial" (man made) "intelligence" (consciousness, not binary logic).
 In reality, GI will host real intelligence and electronic substrates).
@@ -28,7 +28,7 @@ An APfI (Artificial Platform for Intelligence).
 
 <br>
 
-### 3 The end game
+### 3 (future) The end game
 
 Binary GPU-based AI will
 - continue rapid development.
