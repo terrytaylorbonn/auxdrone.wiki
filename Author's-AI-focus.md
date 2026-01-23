@@ -8,6 +8,8 @@ v1 26.0123
 
 Binary GPU-based AI will focus on being a sidekick for humans.
 Designed to support human modalities of understanding and perception.
+Currrent AI could be compared to insect brains that operate on instinct.
+They will never be more.... although the simulations will get better and better.
 
 ### 1.1 Understanding existing algorithms/tools (and how to research/code with them)
 
@@ -20,8 +22,18 @@ Its mostly brute force. I was shocked (an impressed) when I first understood thi
 World models that filter out the details just like the human brain does.
 Abstract world, allowing customized model (not brute force fixed behemoths like "Macrohard").
 
+<br>
 
+# 2 Genuine intelligence (GI), bio NN understanding
 
+GI will be the first true "artificial" (man made) "intelligence" (consciousness, not binary logic).
+Real intelligence is never artificial.. in reality the artificial part will be the platform 
+(that hosts the intelligence; currently only bio, but in the future electronic substrates).
+An APfI (artificial platform for intelligence).
+
+# 3 The end game (is what?)
+
+Version 2 of the Tower of Babel?
 
 
 
