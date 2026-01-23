@@ -20,10 +20,9 @@ An abstract world model that will support customized models (that can easily be 
 
 ### 2 Genuine intelligence (GI) running on electronic substrates that 3d-mimics biological NN structures
 
-GI will be the first true "artificial" (man made) "intelligence" (consciousness, not binary logic).
-Real intelligence is never artificial.. in reality the artificial part will be the platform 
-(that hosts the intelligence; currently only bio, but in the future electronic substrates).
-An APfI (artificial platform for intelligence).
+GI will be the first platform that supports true "artificial" (man made) "intelligence" (consciousness, not binary logic).
+In reality, GI will host real intelligence and electronic substrates).
+An APfI (Artificial Platform for Intelligence).
 
 
 <br>
