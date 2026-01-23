@@ -28,10 +28,9 @@ An APfI (artificial platform for intelligence).
 
 <br>
 
-### 3 The end game (is what?)
+### 3 The end game
 
-Version 2 of the Tower of Babel?
-
+Is what? 
 
 <br>
 <br>
