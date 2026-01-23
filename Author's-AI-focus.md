@@ -30,6 +30,10 @@ An APfI (artificial platform for intelligence).
 
 ### 3 What is the end game?
 
+Binary GPU-based AI will
+- continue rapid development.
+- always do what its programmed to do.
+
 GI platforms will 
 - think millions of times faster than biological equivalents.
 - have built-in instinctive drives and emotions. 
