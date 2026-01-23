@@ -39,7 +39,7 @@ But GI platforms will
 - think millions of times faster than biological brains.
 - have a native interface to the digital world (no man-machine interface required).
 - have built-in instinctive drives and emotions. 
-- be realitely easy to build (any rogue state can create a GI "Frankenstein"; a GI entity could create more GI entities).  
+- be relatively easy to build (any rogue state can create a GI "Frankenstein"; a GI entity could create more GI entities).  
 
 AI will disrupt. GI will result not in mere disruption, but in some kind of end game. How that end game will play out interests me greatly.
 
