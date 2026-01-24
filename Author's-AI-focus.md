@@ -3,7 +3,7 @@
 
 <br/>
 
-My current/future studies of AI will focus on 3 main phases.
+My current/future studies of AI focus on 3 main concepts.
 
 <br/>
 
