@@ -41,7 +41,7 @@ But GI platforms will
 - have pre-programmed instincts, drives and emotions. 
 - be relatively easy to build (the perfect project for a rogue state or even a lone wolf).  
 
-AI means disruption. But GI will be the end game. How that end game will play out interests me greatly.
+AI means disruption. But GI will be the end game. How that end game plays out interests me greatly.
 
 <br>
 <br>
