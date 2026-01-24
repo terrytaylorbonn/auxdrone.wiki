@@ -30,7 +30,7 @@ No consciousness, no thoughts, no emotions. Not now or in the future.*
 
 But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will mimic 3d biological NN structures. 
 
-*My opinion: There are no artificial variants of intelligence, consciousness, love, senses, etc. For example, there is no artificial sweet taste sense. But there are artificial (man made) sweetners, that create the same sweet taste sense of natural sweetners. Surprisingly (to me at least), I have never heard of such an opinion from anyone else.* 
+*My opinion: There are no artificial variants of intelligence, consciousness, love, senses, etc. For example, there is no artificial sweet taste sensation. But there are artificial (man made) sweetners, that when consumed by animals create the sensation of sweet taste. Surprisingly (to me at least), I have never this take on AI from anyone else.* 
 
 <br>
 
