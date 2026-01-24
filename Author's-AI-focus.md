@@ -41,7 +41,7 @@ But GI platforms will
 - have built-in instinctive drives and emotions. 
 - be relatively easy to build (any rogue state can create a GI "Frankenstein"; a GI entity could create more GI entities).  
 
-AI will disrupt. GI will result not in mere disruption, but in some kind of end game. How that end game will play out interests me greatly.
+AI means disruption. But GI will be the end game. How that end game will play out interests me greatly.
 
 <br>
 <br>
