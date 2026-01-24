@@ -38,7 +38,7 @@ But GI platforms will
 - have real thoughts, emotions, consciousness, etc.
 - think millions of times faster than biological brains.
 - have a native interface to the digital world (no man-machine interface required).
-- have pre-installed instincts, drives and emotions. 
+- have pre-programmed instincts, drives and emotions (similar to Jessica Rabbit's "I'm not bad, I'm just drawn that way"). 
 - be relatively easy to build (any rogue state can create a GI "Frankenstein"; a GI entity could create more GI entities).  
 
 AI means disruption. But GI will be the end game. How that end game will play out interests me greatly.
