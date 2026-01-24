@@ -28,6 +28,8 @@ AI is (and will remain) binary computation with functionality comparable to biol
 
 But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will mimic 3d biological NN structures. 
 
+PS: There are also no artificial equivalents of consciousness, love, senses, etc. There is no artificial sweet taste sense. But there are artificial (man made) sweetners, that create the same sweet taste sense of natural sweetners. Surprsingly, such a perspective I read nowhere else. 
+
 <br>
 
 ## 3 (future) The end game
