@@ -25,7 +25,7 @@ These simplified world models should be much more easy to train (allowing perhap
 
 ## 2 (future) Genuine intelligence (GI) 
 
-GI will support true "artificial" (man made) "intelligence" (consciousness, not binary logic) running on electronic substrates that mimic 3d biological NN structures. An APfI (Artificial Platform for Intelligence; the very term "artificial intelligence" is nonsense; intelligence can not be artifical).
+GI will support true "artificial" (man made) "intelligence" (consciousness, not binary logic) running on electronic substrates that mimic 3d biological NN structures. An APfI (Artificial Platform for Intelligence; the very term "artificial intelligence" is nonsense; intelligence can not be artifical; mankind can only create an artificial platform).
 
 
 <br>
