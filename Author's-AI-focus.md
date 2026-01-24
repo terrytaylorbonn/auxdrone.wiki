@@ -23,7 +23,7 @@ These simplified world models should be much more easy to train (allowing perhap
 
 ## 2 (future) Genuine intelligence (GI) 
 
-AI is (and will remain) comparable to biological low-level instinctive (subconscious) behavior.
+AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior.
 **No consciousness, no thoughts, no emotions. Not now or in the future.** 
 
 But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will mimic 3d biological NN structures. 
