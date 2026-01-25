@@ -19,7 +19,7 @@ My focus is
 - 1.3 JEPA. World models that internalize the world somewhat like the human brain does. Filters out useless details.
 These simplified world models should be much more easy to train (allowing perhaps even hobbyists to create customized models).
 
-*My opinion: AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior.
+*AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior.
 No consciousness, no thoughts, no emotions. Not now or in the future.* 
 
 <br>
@@ -30,7 +30,7 @@ No consciousness, no thoughts, no emotions. Not now or in the future.*
 
 But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will mimic 3d biological NN structures. 
 
-*My opinion: There are no artificial variants of intelligence, consciousness, love, senses, etc. For example, there is no artificial sweet taste sensation. But there are artificial (man made) sweetners, that when consumed by animals create the sensation of sweet taste. Surprisingly (to me at least), I have never this take on AI from anyone else.* 
+*There are no artificial variants of intelligence, consciousness, love, senses, etc. For example, there is no artificial sweet taste sensation. But there are artificial (man made) sweetners, that when consumed by animals create the sensation of sweet taste. Surprisingly (to me at least), I have never this take on AI from anyone else.* 
 
 <br>
 
