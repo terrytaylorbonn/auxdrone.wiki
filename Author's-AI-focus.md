@@ -28,9 +28,9 @@ No consciousness, no thoughts, no emotions, no senses (of touch, vision, taste, 
 
 
 
-But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will mimic 3d biological NN structures. 
+But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will closely mimic 3d biological NN structures (the comparison of GPU math to biological neural networks is a gross oversimplification). 
 
-*There are no artificial variants of intelligence (or consciousness, emotions, senses, etc). No binary machine will ever have the capacity to host any of these.* 
+*There are no artificial variants of intelligence (or consciousness, emotions, senses, etc). No binary machine will ever have the capacity to host any of these. GI will.* 
 
 <br>
 
