@@ -11,7 +11,7 @@ My current/future studies of AI focus on 3 main concepts.
 
 Current binary GPU-based AI will continue to focus on being a companion/helper/tool for humans.
 The usefulness of AI tools and their simulation of human intelligence will continue to improve 
-(but those improvements will be at much greater cost for each 9 after the decimal point (99.999% accuracy for example)). 
+(but those improvements will be at much greater cost for each 9 after the decimal point (99.999...%)). 
 
 My focus is 
 - 1.1 LLMs (understanding core algorithms; coding tools).
