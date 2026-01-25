@@ -20,7 +20,11 @@ https://www.youtube.com/watch?v=HbZD0XoN5fc
 <br>
 <img width="400" height="80" alt="image" src="https://github.com/user-attachments/assets/f7313c40-6c72-4e02-9d1e-8bbd0d03d972" />
 
+<br><br>
 
+ML Foundations for AI Engineers (in 34 Minutes)
+[Shaw Talebi](https://www.youtube.com/@ShawhinTalebi)
+https://www.youtube.com/watch?v=BUTjcAjfMgY
 
 <br><br>
 
