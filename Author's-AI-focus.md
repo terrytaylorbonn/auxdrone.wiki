@@ -45,7 +45,7 @@ But GI platforms will
 - have pre-programmed instincts, drives and emotions. 
 - be relatively easy to build (the perfect project for a rogue state or even a lone wolf).  
 
-*AI is disruption. But GI will be the end game.*
+*AI is disruption. GI will be the end game.*
 
 <br>
 <br>
