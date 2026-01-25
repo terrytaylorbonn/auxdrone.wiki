@@ -26,11 +26,20 @@ No consciousness, no thoughts, no emotions, no senses (of touch, vision, taste, 
 
 ## 2 (future) Genuine intelligence (GI) 
 
-
-
 But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will closely mimic 3d biological NN structures (the comparison of GPU math to biological neural networks is a gross oversimplification). 
 
 *There are no artificial variants of intelligence (or consciousness, emotions, senses, etc). No binary machine will ever have the capacity to host any of these. GI will.* 
+
+### THIS IS THE VIDEO I HAVE BEEN LOOKING FOR
+A Universal Theory of Brain Function
+[Artem Kirsanov](https://www.youtube.com/@ArtemKirsanov)
+https://www.youtube.com/watch?v=iPj9D9LgK2A
+<br>
+<img width="360" height="200" alt="image" src="https://github.com/user-attachments/assets/04ad6085-8daa-4b85-bcd2-c911e045e30f" />
+
+
+
+
 
 <br>
 
