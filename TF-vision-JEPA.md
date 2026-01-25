@@ -7,6 +7,18 @@ A Universal Theory of Brain Function
 https://www.youtube.com/watch?v=iPj9D9LgK2A
 <img width="360" height="200" alt="image" src="https://github.com/user-attachments/assets/04ad6085-8daa-4b85-bcd2-c911e045e30f" />
 
+
+<br><br>
+
+What are State Space Models? Redefining AI & Machine Learning with Data
+
+[IBM Technology](https://www.youtube.com/@IBMTechnology)
+https://www.youtube.com/watch?v=HbZD0XoN5fc
+<img width="200" height="110" alt="image" src="https://github.com/user-attachments/assets/a0ff2b3e-610a-45cc-9469-c9b25c6ca6fb" />
+<img width="400" height="80" alt="image" src="https://github.com/user-attachments/assets/f7313c40-6c72-4e02-9d1e-8bbd0d03d972" />
+
+
+
 <br><br>
 
 # ZAI 2.3 TF vision (JEPA)
