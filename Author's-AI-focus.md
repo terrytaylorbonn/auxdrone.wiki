@@ -19,7 +19,9 @@ My focus is
 - 1.3 JEPA. World models that internalize the world somewhat like the human brain does. Filters out useless details.
 These simplified world models should be much more easy to train (allowing perhaps even hobbyists to create customized models).
 
-*There are no artificial variants of intelligence (or consciousness, emotions, senses, etc). No binary machine will ever have the capacity to host any of these. AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior. No consciousness, no thoughts, no emotions, no senses (of touch, vision, taste, etc). Not now or in the future. As for AGI (artificial general intelligence, AI that exceeds human capabilities across almost all cognitive tasks), my classmates and I 50 years ago were convinced that super fast electronic calculators were already super human.* 
+*There are no artificial variants of intelligence (or consciousness, emotions, senses, etc). No binary machine will ever have the capacity to host any of these. AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior. No consciousness, no thoughts, no emotions, no senses (of touch, vision, taste, etc). Not now or in the future.* 
+
+*AGI (artificial general intelligence, AI that exceeds human capabilities across almost all cognitive tasks) is based on the idea that intelligence simply depends on computing power. My high school classmates and I had the same theory; 50 years ago were convinced that super fast electronic calculators were already super human.* 
 
 *1.3 JEPA may greatly improve binary AI (by integrating concepts from how humans think). But Yan LeCun's claim that binary-based JEPA is the real path toward intelligence is the same as the hype about LLMs.*
 
