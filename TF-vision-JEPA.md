@@ -5,7 +5,7 @@ A Universal Theory of Brain Function
 
 [Artem Kirsanov](https://www.youtube.com/@ArtemKirsanov)
 https://www.youtube.com/watch?v=iPj9D9LgK2A
-<img width="1371" height="790" alt="image" src="https://github.com/user-attachments/assets/04ad6085-8daa-4b85-bcd2-c911e045e30f" />
+<img width="360" height="200" alt="image" src="https://github.com/user-attachments/assets/04ad6085-8daa-4b85-bcd2-c911e045e30f" />
 
 
 
