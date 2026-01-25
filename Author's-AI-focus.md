@@ -20,7 +20,7 @@ My focus is
 These simplified world models should be much more easy to train (allowing perhaps even hobbyists to create customized models).
 
 *AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior.
-No consciousness, no thoughts, no emotions. Not now or in the future.* 
+No consciousness, no thoughts, no emotions. Not now or in the future. Claiming that brute force will magically result in AGI (artificial general intelligence, AI that that would match or surpass human capabilities across virtually all cognitive tasks) is like me and my classmates 50 years ago being convinced that super fast calculators were superior to human thinking.* 
 
 <br>
 
