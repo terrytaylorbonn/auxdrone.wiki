@@ -22,10 +22,10 @@ Teaming up with AI tools to
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/69227693-1af6-48d7-ae01-f614bc931b78" /> **ZAI 2 — Transformer (TF) AI**. (2026) [JEPA demos](https://github.com/terrytaylorbonn/auxdrone/wiki/JEPA-robot-AI-demos), (2024-2025) [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) / [deployed demos](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments). 
 
+<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)** — early test flights were [in my kitchen](https://ziptieai.com/aidrones/).  
+
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/1300b0d0-370e-48a7-a199-36c909389da9" /> **ZAI 4 (TODO) — [AI Books](AI-books)**. Books (maybe 4) that summarize (my take on) AI/GI.
 
-
-<img width="75" height="45" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> **ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview)** — early test flights were [in my kitchen](https://ziptieai.com/aidrones/).  
 
 <!-- 
 **Previous project:** [Autonomous AI (object recognition) drones](https://ziptieai.com/aidrones/) 
