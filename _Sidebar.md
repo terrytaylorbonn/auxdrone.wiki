@@ -4,11 +4,11 @@
 
 ------------
 
-**ZAI 4 [ZAI books](AI-books)** 26.0120
+**ZAI 4 [ZAI books](AI-books)** 26.0120 (WIP DRAFT)
 
 ------------
 
-**ZAI 3 [Robot AI demos](AI,-robots,-GI-(books))**
+**ZAI 3 [Robot AI demos](AI,-robots,-GI-(books))** (CURRENT FOCUS)
 <!-- mirror AI-tech-stack-sandbox-overview 
 - [JEPA robot AI demos](JEPA-robot-AI-demos) 
 - [ZAI readme](Readme) 
@@ -20,7 +20,7 @@
 
 ------------
 
-**ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA)**
+**ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA)** (WIP DRAFT)
 
 ------------
 
