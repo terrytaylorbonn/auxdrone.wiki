@@ -1,6 +1,7 @@
 26.0119 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # ZAI 3 Robotic AI demos
+(this should be the title for this page; changing the title in github wiki changes the URL; will do this later, but dont want to lose links)
 
 ----
 
@@ -20,3 +21,10 @@ The resulting GIF shows the system moving from start → goal using only its lat
 
 
 <br> 
+
+## [#501bbb_3bbb_robotics_AI_no_Dxx_v22_26.0122.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+My first 501b demos... I think these will be forgotten. 
+
+<img width="700" height="327" alt="image" src="https://github.com/user-attachments/assets/9b557070-ed9e-4bf9-b99d-b6a2f6a05dd9" />
+
