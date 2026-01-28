@@ -10,7 +10,7 @@
 <br> 
 
 
-## [#500_jepa_part1_2.3_tf_vision_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### [#500_jepa_part1_2.3_tf_vision_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 First JEPA demo doc. 
 
@@ -32,7 +32,7 @@ The resulting GIF shows the system moving from start → goal using only its lat
 
 <br><br>
 
-## NOTES
+### NOTES
 
 
 
