@@ -5,7 +5,7 @@
 ------------
 
 
-**ZAI 3 [Robot AI demos](AI,-robots,-GI-(books))** (CURRENT FOCUS)
+**ZAI 3 [Robotic AI demos](AI,-robots,-GI-(books))** (CURRENT FOCUS)
 <!-- mirror AI-tech-stack-sandbox-overview 
 - [JEPA robot AI demos](JEPA-robot-AI-demos) 
 - [ZAI readme](Readme) 
