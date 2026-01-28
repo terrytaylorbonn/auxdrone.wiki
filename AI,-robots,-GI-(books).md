@@ -17,7 +17,7 @@
 
 The resulting GIF shows the system moving from start → goal using only its latent world model.
 
-<img width="160" height="143" alt="image" src="https://github.com/user-attachments/assets/be18c9af-307a-46eb-911d-26293ad43669" />
+<img width="737" height="866" alt="image" src="https://github.com/user-attachments/assets/36a6670f-a625-4160-9a4e-73882b62d55d" />
 
 <img width="579" height="372" alt="image" src="https://github.com/user-attachments/assets/5c0e2fee-09d9-426b-9e34-eca485bad2fa" />
 
