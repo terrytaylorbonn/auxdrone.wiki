@@ -3,7 +3,7 @@
 *[Old page](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))*
 
 
-<br> 
+
 
 ## [#501_3_robotics_AI_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
