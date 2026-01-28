@@ -1,9 +1,7 @@
 26.0128 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# ZAI 3 Robotic AI demos
-(this should be the title for this page; changing the title in github wiki changes the URL; will do this later, but for now dont want to lose links)
+*[Old page](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))*
 
-----
 
 <br> 
 
