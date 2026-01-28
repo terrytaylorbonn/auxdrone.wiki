@@ -21,7 +21,7 @@
 
 ------------
 
-**ZAI 4 [ZAI books](AI-books)** 26.0120 (WIP DRAFT)
+**ZAI 4 [ZAI books](AI-books)** 26.0120 (TODO DRAFT)
 
 ------------
 
