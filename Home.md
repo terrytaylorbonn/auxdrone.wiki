@@ -7,7 +7,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 <br>
 
-- **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))** (recognition, planning, action). Current focus.
+- **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (recognition, planning, action). Current focus.
  
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
