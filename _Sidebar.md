@@ -17,7 +17,7 @@
 
 ------------
 
-**ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA)** (WIP DRAFT)
+**ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA)** 
 
 ------------
 
