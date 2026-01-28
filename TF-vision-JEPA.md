@@ -36,17 +36,16 @@ The resulting GIF shows the system moving from start → goal using only its lat
 
 
 
-A Universal Theory of Brain Function
+A Universal Theory of Brain Function 
 [Artem Kirsanov](https://www.youtube.com/@ArtemKirsanov)
 https://www.youtube.com/watch?v=iPj9D9LgK2A
 <br>
 <img width="360" height="200" alt="image" src="https://github.com/user-attachments/assets/04ad6085-8daa-4b85-bcd2-c911e045e30f" />
 
 
-<br><br>
+<br>
 
 What are State Space Models? Redefining AI & Machine Learning with Data
-
 [IBM Technology](https://www.youtube.com/@IBMTechnology)
 https://www.youtube.com/watch?v=HbZD0XoN5fc
 <br>
@@ -54,7 +53,7 @@ https://www.youtube.com/watch?v=HbZD0XoN5fc
 <br>
 <img width="400" height="80" alt="image" src="https://github.com/user-attachments/assets/f7313c40-6c72-4e02-9d1e-8bbd0d03d972" />
 
-<br><br>
+<br>
 
 ML Foundations for AI Engineers (in 34 Minutes)
 [Shaw Talebi](https://www.youtube.com/@ShawhinTalebi)
