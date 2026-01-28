@@ -5,7 +5,7 @@
 
 
 
-## [#501_3_robotics_AI_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### [#501_3_robotics_AI_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 This docx is my main focus for now (26.0128). Doing a series of robotic AI hands-on demos with GPT leading the way. 
 
@@ -17,7 +17,7 @@ This docx is my main focus for now (26.0128). Doing a series of robotic AI hands
 
 <br> 
 
-## [#501bbb_3bbb_robotics_AI_no_Dxx_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### [#501bbb_3bbb_robotics_AI_no_Dxx_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 My first 501b demos... I think these will be forgotten. 
 
