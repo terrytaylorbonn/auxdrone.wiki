@@ -1,7 +1,7 @@
-26.0119 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0128 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # ZAI 3 Robotic AI demos
-(this should be the title for this page; changing the title in github wiki changes the URL; will do this later, but dont want to lose links)
+(this should be the title for this page; changing the title in github wiki changes the URL; will do this later, but for now dont want to lose links)
 
 ----
 
@@ -18,6 +18,9 @@
 The resulting GIF shows the system moving from start → goal using only its latent world model.
 
 <img width="160" height="143" alt="image" src="https://github.com/user-attachments/assets/be18c9af-307a-46eb-911d-26293ad43669" />
+
+<img width="579" height="372" alt="image" src="https://github.com/user-attachments/assets/5c0e2fee-09d9-426b-9e34-eca485bad2fa" />
+
 
 
 <br> 
