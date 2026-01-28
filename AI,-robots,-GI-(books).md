@@ -29,4 +29,4 @@ The resulting GIF shows the system moving from start → goal using only its lat
 
 My first 501b demos... I think these will be forgotten. 
 
-<img width="608" height="221" alt="image" src="https://github.com/user-attachments/assets/4b227ee7-6464-4df2-bcd1-41f5ad92345a" />
+<img width="402" height="148" alt="image" src="https://github.com/user-attachments/assets/4b227ee7-6464-4df2-bcd1-41f5ad92345a" />
