@@ -32,6 +32,10 @@ The resulting GIF shows the system moving from start → goal using only its lat
 
 <br><br>
 
+## NOTES
+
+
+
 A Universal Theory of Brain Function
 [Artem Kirsanov](https://www.youtube.com/@ArtemKirsanov)
 https://www.youtube.com/watch?v=iPj9D9LgK2A
