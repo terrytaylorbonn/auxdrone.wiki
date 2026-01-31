@@ -12,6 +12,8 @@ These docxs ((Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hD
 
 <img width="290" height="186" alt="image" src="https://github.com/user-attachments/assets/5c0e2fee-09d9-426b-9e34-eca485bad2fa" />
 
+<br> 
+
 *[Old page](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))*
 
 
