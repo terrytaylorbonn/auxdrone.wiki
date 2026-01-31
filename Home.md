@@ -6,16 +6,15 @@ This wiki documents my personal AI demos, experiments, and understanding (in pla
 
 <br>
 
-- ZAI 5 (future) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI).
+- ZAI 5 (future) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI). AI will never have intelligence, senses, thoughts, emotions, etc. GI will.
 
    <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" />
 
-
-- ZAI 4 (future) — [ZAI Books](AI-books). Books/blogs/videos summarizing (my take on) AI/GI.
+- ZAI 4 (future) — [ZAI Books](AI-books). Books/blogs/videos summarizing (my take on) AI/GI. 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
-- **ZAI 3 (ACTIVE) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (recognition, planning, action). Current focus.
+- **ZAI 3 (ACTIVE) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (recognition, planning, action). Current focus. My main interest is using "high level" AI like JEPA with simple robots.
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
