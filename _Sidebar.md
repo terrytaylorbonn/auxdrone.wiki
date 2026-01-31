@@ -138,16 +138,16 @@
 -------------------------------------------------------------------------------------------------
 
 **ZAI 1 [AI DRONE EPICS](AI-drone-overview)** 
-- **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
-- **(0) [Reference](Reference)**
-- **EPICS**
-  - EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)
-  - EPIC 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)
-  - EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone)
-  - EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy)
-  - EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)
-  - EPIC 7 – [Mission platforms / special projects](Epic-7-Mission-platforms-and-special-projects)
-  - EPIC 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)
+- [Getting into the air ASAP](Getting-into-the-air-ASAP)
+- [Reference](Reference)
+- Epics
+  - 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)
+  - 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)
+  - 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone)
+  - 4 – [Basic Autonomy](Epic-4-Basic-autonomy)
+  - 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)
+  - 7 – [Mission platforms / spec projects](Epic-7-Mission-platforms-and-special-projects)
+  - 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)
 
 <!-- - [0.1 Drone/AI Concepts](Concepts)
 - [0.2 Shopping list](Shopping-list) 
