@@ -29,6 +29,20 @@
 
 - [NOTES 26.0131](https://github.com/terrytaylorbonn/auxdrone/wiki/MERN-STACK-NOTES)
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
+- [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
+- [Gdrive](LLM-stacks-%5C-Gdrive)
+- 2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
+- 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
+- **4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)**
+- 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
+- 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
+  - [Test websites](LLM-stacks-%5C-Websites)
+
+
+<!--
+
+- [NOTES 26.0131](https://github.com/terrytaylorbonn/auxdrone/wiki/MERN-STACK-NOTES)
+- [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
   - [How to learn AI](How-to-learn-AI-(LLMs))
   - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
   - [Why learn what AI is not](Why-learn-what-AI-is-not)  
@@ -63,7 +77,7 @@
   - [Test websites](LLM-stacks-%5C-Websites)
 
 
-<!--
+
 - 3 [Youtube demos (OLD)](LLM-stacks-%5C-1-Demos) 
   - 3.0 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
   - 3.1 [LLMs, UIs](LLM-stacks-%5C-1.2-LLMs,-UIs)  
