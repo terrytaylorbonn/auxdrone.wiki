@@ -3,12 +3,14 @@
 *[Old page](https://github.com/terrytaylorbonn/auxdrone/wiki/AI,-robots,-GI-(books))*
 
 
+These docxs ((Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) are my main focus for now (26.0128). Doing a series of robotic AI hands-on demos with GPT leading the way. These demos focus on the python / NN aspects and avoid using any real physical robot parts (for now; no camera, no arms, no wheels, etc).
+
 <img width="543" height="131" alt="image" src="https://github.com/user-attachments/assets/8e9f2b60-153e-41ff-88e9-ef393e63d309" />
 
 
 ### [#501_3_robotics_AI_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-This docx is my main focus for now (26.0128). Doing a series of robotic AI hands-on demos with GPT leading the way. These demos focus on the python / NN aspects and avoid using any real physical robot parts (for now; no camera, no arms, no wheels, etc).
+
 
 <img width="368" height="433" alt="image" src="https://github.com/user-attachments/assets/36a6670f-a625-4160-9a4e-73882b62d55d" />
 
