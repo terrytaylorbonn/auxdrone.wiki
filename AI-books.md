@@ -2,17 +2,14 @@
 
 <br>
 
-# (TODO) ZAI 4 AI books (reorg 26.0120)
+My idea is to create a set of "books" that are actually summaries of my wiki/docx content. 
 
-See docx #501 chat #157 for timeline details. Still need to verify latest list with GPT.
-
-### \_ZAI_book1_AI_CNN_object_recognition_ (2012 ALexNet)  
-
-### \_ZAI_book2_AI_TF_LLM_tokens_audio_ (2018–2024; 2020 GPT-3)  
-
-### \_ZAI_book3_AI_TF_ViT_JEPA_image_video_world-models_ (2023–2027)  
-
-### \_ZAI_book4_AI_robotic_ (2025–2032)  
+Something like the following (the dates below are the timeline that GPT gave for the dev of each topic; see docx #501 (not sure about docx #) chat #157 for timeline details).
+- book 1 CNN_object_recognition_ (2012 ALexNet)  
+- book 2 TF_LLM_tokens_audio_ (2018–2024; 2020 GPT-3)  
+- book 3 TF_ViT_JEPA_image_video_world-models_ (2023–2027)  
+- book 4 robotic_AI (2025–2032)  
+- book 5 GI (genuine intelligence). Rather than attempting to simulate with primitive GPU logic what the human brain does, focus on creating an electronic duplicate of the brain structure. 
 
 ### \_ZAI_book5_GI_ (2030–2045+) 
 
