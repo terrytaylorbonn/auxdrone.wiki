@@ -4,6 +4,10 @@
 
 <!-- ------------------------------------------- -->
 
+**ZAI 5 [GI](GI)** (FUTURE) 
+
+**ZAI 4 [ZAI books](AI-books)** (FUTURE) 
+
 
 **ZAI 3 [Robotic AI demos](Robotic-AI-demos)** (CURRENT FOCUS)
 <!-- mirror AI-tech-stack-sandbox-overview 
@@ -21,7 +25,6 @@
 
 <!-- ------------------------------------------- -->
 
-**ZAI 4 [ZAI books](AI-books)** 26.0120 (TODO DRAFT)
 
 <!-- ------------------------------------------- -->
 
