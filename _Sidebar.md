@@ -666,7 +666,7 @@ old
 
 **SANDBOX JUNK**
 
-
+<!-- 
 [LLM-stacks-%5C-3-Hackathons](LLM-stacks-%5C-3-Hackathons) 
 
 [AI API deployments (OLD)](AI-API-deployments)
@@ -690,4 +690,4 @@ old
   - [*(6.3 Notes)*](6.3-Notes)
     - [*(LIN ONLY)*](LIN-only)
   - [Reverse engineering (APIs/sites)](Reverse-engineering)
-  - [*(Notes)*](Notes)
+  - [*(Notes)*](Notes) -->
