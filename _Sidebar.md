@@ -92,27 +92,6 @@
   - 3.2 [Applications](LLM-stacks-%5C-3.2-Hackathons-for-applications)
 -->
 
-
-**ZAI 1.4 [Tech (MERN) stacks](Tech-stacks)**
-- [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
-- D0 [Stack concepts](Stack-concepts)
-- D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
-- D2 [Stack docs](Main-doc-deployments)
-
-<!-- 
-  - 3.3 [Other](LLM-stacks-%5C-3.3-Hackathons-other) (Git, etc)
-  - 3.0 [Avoiding wild goose chases](LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases) 
-
-- [Goals](LLM-stacks-%5C-Goals) 
-  - [GPT feedback](GPT-feedback-sections-3-and-4) 
-
-    - 4.2.1 [HF](HF-LLM-course)
-    - 4.2.2 [PydanticAI](A1d-2-PydanticAI)
-    - 4.2.3 [OpenAI](A1d-3-OpenAI-API)
-    - 4.2.4 [Mistral (?)](A1d-4-Mistral-API)
-
--->
-
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **ZAI 2.2b (API) SANDBOX DEMOS (NOTES)**
@@ -662,6 +641,27 @@ old
 
 -->
 
+------------------------------------------
+
+**ZAI 1.4 [Tech (MERN) stacks](Tech-stacks)**
+- [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
+- D0 [Stack concepts](Stack-concepts)
+- D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
+- D2 [Stack docs](Main-doc-deployments)
+
+<!-- 
+  - 3.3 [Other](LLM-stacks-%5C-3.3-Hackathons-other) (Git, etc)
+  - 3.0 [Avoiding wild goose chases](LLM-stacks-%5C-3.0-Avoiding-wild-goose-chases) 
+
+- [Goals](LLM-stacks-%5C-Goals) 
+  - [GPT feedback](GPT-feedback-sections-3-and-4) 
+
+    - 4.2.1 [HF](HF-LLM-course)
+    - 4.2.2 [PydanticAI](A1d-2-PydanticAI)
+    - 4.2.3 [OpenAI](A1d-3-OpenAI-API)
+    - 4.2.4 [Mistral (?)](A1d-4-Mistral-API)
+
+-->
 
 --------------------------------------------------------------
 ------------------------------------------------------------------------------------------------------------------------------------
