@@ -2,7 +2,7 @@
   - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
   - [Author's AI study focus](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
 
-------------
+<!-- ------------------------------------------- -->
 
 
 **ZAI 3 [Robotic AI demos](Robotic-AI-demos)** (CURRENT FOCUS)
@@ -15,15 +15,15 @@
 <!--
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
 
-------------
+<!-- ------------------------------------------- -->
 
 **ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA)** 
 
-------------
+<!-- ------------------------------------------- -->
 
 **ZAI 4 [ZAI books](AI-books)** 26.0120 (TODO DRAFT)
 
-------------
+<!-- ------------------------------------------- -->
 
 **ZAI 2.2c [AI LLM stacks](AI-stacks)**
 
@@ -111,7 +111,7 @@
 
 
 
-------------------------------------------
+<!-- ------------------------------------------- -->
 
 **ZAI 1.4 [Tech (MERN) stacks](Tech-stacks)**
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
@@ -135,7 +135,7 @@
 
 
 
--------------------------------------------------------------------------------------------------
+<!-- ------------------------------------------- -->
 
 **ZAI 1 [AI DRONE EPICS](AI-drone-overview)** 
 - [Getting into the air ASAP](Getting-into-the-air-ASAP)
@@ -483,7 +483,7 @@ old
 -->
 
 
------------------------------------------------------------------------
+<!-- ------------------------------------------- -->
 
 **[SANDBOX JUNK](https://github.com/terrytaylorbonn/auxdrone/wiki/SANDBOX-JUNK)**
 
