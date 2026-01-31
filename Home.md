@@ -2,8 +2,7 @@
 
 <br>
 
-This wiki documents my personal AI demos, experiments, and understanding
-(the newest topics are first). **I intentionally avoid complex AI terminology**. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+This wiki documents my personal AI demos, experiments, and understanding (in plain English). Newest topics first. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 <br>
 
