@@ -60,7 +60,7 @@
 - 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
   - [Test websites](LLM-stacks-%5C-Websites)
 
-[xxxxxxxxxxxxx](LLM-stacks-%5C-3-Hackathons) 
+
 <!--
 - 3 [Youtube demos (OLD)](LLM-stacks-%5C-1-Demos) 
   - 3.0 [Platforms and tools](LLM-stacks-%E2%80%90%E2%80%90-3-YT-%E2%80%90%E2%80%90-3.1-Platforms-and-tools) 
@@ -183,6 +183,7 @@
 **SANDBOX JUNK**
 
 
+[LLM-stacks-%5C-3-Hackathons](LLM-stacks-%5C-3-Hackathons) 
 
 [AI API deployments (OLD)](AI-API-deployments)
 - D3 4.4 [AI CHAT](AI-docs) (host,agent,model)
