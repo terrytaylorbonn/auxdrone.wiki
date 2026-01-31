@@ -201,7 +201,7 @@
 - [0.3 Tech overviews](Tech-overviews)
 - [0.4 Config files](Config-files)
 
-----------------------
+
 
 **EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)**
 
@@ -221,7 +221,7 @@
 
 **(4) [SBeeF405/AP (1c)](Part-4-SBeeF405-AP)**
 
-----------------------
+
 
 **EPIC 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)**
 
@@ -233,7 +233,7 @@
 
 **(6) [Pix6c/AP (2b)](Part-6-Pix6c-AP)** 
 
-----------------------
+
 
 **EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone)**
 
@@ -275,7 +275,7 @@
 
 -->
 
----------------------
+
 
 **EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy)** <!-- (AI + FC_API + CC_algo)** -->
 
@@ -289,7 +289,7 @@
 **(13c) [CC autonomy algorithms](Part-13c-CC-autonomy-algorithms)** 
 
 
----------------------
+
 
 **EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)**
 
@@ -303,7 +303,6 @@
 - [13.5 AI STM](13.5-AI-CC-STM) 
 - [13.6 AI study](13.6-AI-Study) 
 
--------------------------
 
 **EPIC 7 – [Mission platforms / special projects](Epic-7-Mission-platforms-and-special-projects)**
 
@@ -315,7 +314,7 @@
 
 **(16) [Special projects (5.6,5.5)](Part-16-Special-projects)**
 
--------------------------
+
 
 **EPIC 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)**
 
@@ -343,7 +342,6 @@
 
 <!--
 
-------------------------
 
 **(21) [Further education](Further-education)**
 - [21.0 CV/AWS/FastApi](CV-AWS-FastApi)
