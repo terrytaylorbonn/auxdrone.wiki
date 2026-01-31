@@ -11,7 +11,7 @@ Something like the following (the dates below are the timeline that GPT gave for
 - book 4 robotic_AI (2025–2032)  
 - book 5 GI (genuine intelligence). Rather than attempting to simulate with primitive GPU logic what the human brain does, focus on creating an electronic duplicate of the brain structure. (2030–2045+) 
 
-<br><br><br>
+<br><br>
 
 
 
