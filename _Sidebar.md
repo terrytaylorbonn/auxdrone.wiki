@@ -28,7 +28,7 @@
 
 <!-- ------------------------------------------- -->
 
-**ZAI 2.2c [AI LLM stacks](AI-stacks)** (PAST)
+**ZAI 2.2 [AI LLM stacks](AI-stacks)** (PAST)
 
 - 2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
