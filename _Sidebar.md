@@ -138,6 +138,21 @@
 -------------------------------------------------------------------------------------------------
 
 **ZAI 1 [AI DRONE EPICS](AI-drone-overview)** 
+- **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
+- **(0) [Reference](Reference)**
+- **EPICS**
+  - EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)
+  - EPIC 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)
+  - EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone)
+  - EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy)
+  - EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)
+  - EPIC 7 – [Mission platforms / special projects](Epic-7-Mission-platforms-and-special-projects)
+  - EPIC 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)
+
+<!-- - [0.1 Drone/AI Concepts](Concepts)
+- [0.2 Shopping list](Shopping-list) 
+- [0.3 Tech overviews](Tech-overviews)
+- [0.4 Config files](Config-files) -->
 <!-- [Dont waste your time](Dont-waste-your-time) 24.0818 
 - [The race](The-race)
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
@@ -146,23 +161,6 @@
 - [Blog (latest)](Blog)
   - [Blog (old)](Blog-(old))
 - [Conferences](Conferences) -->
-
-**[Getting into the air ASAP](Getting-into-the-air-ASAP)**
-
-**(0) [Reference](Reference)**
-<!-- - [0.1 Drone/AI Concepts](Concepts)
-- [0.2 Shopping list](Shopping-list) 
-- [0.3 Tech overviews](Tech-overviews)
-- [0.4 Config files](Config-files) -->
-
-**EPICS**
-- EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)
-- EPIC 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)
-- EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone)
-- EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy)
-- EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)
-- EPIC 7 – [Mission platforms / special projects](Epic-7-Mission-platforms-and-special-projects)
-- EPIC 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)
 
 <!--
 
