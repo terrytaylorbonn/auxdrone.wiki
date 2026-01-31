@@ -19,13 +19,13 @@ This wiki documents my personal AI demos, experiments, and understanding (in pla
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
-- ZAI 2 (2024-2026) — AI transformers (LLMs, ViT).
+- ZAI 2 (2024-2026) — AI transformers (for LLMs, ViT, JEPA, etc).
   - 2.3 [TF vision (JEPA, ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (object recognition using "world models") (2026). TFs and vision. 
   - 2.2 LLMs (storyline recognition for "language models") (2025). TFs and language. See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). TF analysis was based on GPT-3.   
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
-- ZAI 1.4 (2024) [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). With the help of AI tools, I demo'd many ways to create sites for ZAI. The final result: The AI tools (LLMs) became the focus. 
+- ZAI 1.4 (2024) [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). With the help of AI (LLM) tools, I demo'd many ways to create sites for ZAI. The final result: The AI tools (LLMs) became the focus. 
 
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/ba571c7d-1794-4ad8-a8e1-5928df420aa5" />
 
