@@ -26,6 +26,8 @@
 ------------
 
 **ZAI 2.2c [AI LLM stacks](AI-stacks)**
+
+- [NOTES 26.0131](https://github.com/terrytaylorbonn/auxdrone/wiki/MERN-STACK-NOTES)
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
   - [How to learn AI](How-to-learn-AI-(LLMs))
   - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
