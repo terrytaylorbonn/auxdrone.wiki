@@ -1,4 +1,4 @@
-26.0128 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0131 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -12,7 +12,7 @@ This wiki documents my personal AI demos, experiments, and understanding
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
 - **ZAI 2 (2024-2026) — Transformer (TF) AI**
-  - **2.3 [TF vision (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA)** (object recognition using "world models") (2026). TFs and vision. 
+  - **2.3 [TF vision (JEPA, ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA)** (object recognition using "world models") (2026). TFs and vision. 
   - **2.2 LLMs** (storyline recognition for "language models") (2025). TFs and language. See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). TF analysis was based on GPT-3.   
  
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
