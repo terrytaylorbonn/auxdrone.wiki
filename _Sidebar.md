@@ -47,7 +47,7 @@
   - [Why learn to use AI (LLMs)](Why-learn-to-use-AI-(LLMs))  
   - [Why learn what AI is not](Why-learn-what-AI-is-not)  
   - [Embrace the AI Terminator](Embrace-the-AI-Terminator) 
-- [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
+- [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728
 - [Gdrive](LLM-stacks-%5C-Gdrive)
 - 2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
