@@ -118,10 +118,10 @@
 **ZAI 2.2b (API) SANDBOX DEMOS (NOTES)**
 
 
-**[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
+<!--  **[AI API demos (notes)](AI-API-notes)** 25.0326 (v01)
   - [AI API deployments devplan](AI-API-deployments-devplan)
   - [AI API concepts docs](AP-API-concepts-docs)
-<!--     - AUTHORS
+    - AUTHORS
     - [OpenAi](Open-AI)
     - [Langchain](Langchain) 
     - [Anthropic](Anthropic)
