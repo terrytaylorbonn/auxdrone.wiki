@@ -141,12 +141,10 @@
 - [0.3 Tech overviews](Tech-overviews)
 - [0.4 Config files](Config-files)
 
+ssdfadsfdsasdf
 
-
-**EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)**
-
-**(1) [FPV simulators](FPV-simulators)** (inav notes 0608)
-
+- **EPIC 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)**
+<!-- **(1) [FPV simulators](FPV-simulators)** (inav notes 0608)
 **(2) [SBeeF405/INAV (1a)](Part-2-SBeeF405-INAV)**
 - [2.0 Technical overviews](2.0-Tech-overviews)
 - [2.1 MVP](2.1-MVP) (min viable platform)
@@ -155,15 +153,12 @@
 - [2.4 Carbon frame](2.4-Carbon-frame)
 - [2.5 Missions](2.5-Missions)
 - [2.6 Tuning (new)](2.6-Tuning) 
-- **[2.7 Post-crash rebuild](2.7-Post-crash-rebuild)**
-
+- **[2.7 Post-crash rebuild](2.7-Post-crash-rebuild)** 
 **(3) [SBeeF405/BF (1b)](Part-3-SBeeF405-BF)**
+**(4) [SBeeF405/AP (1c)](Part-4-SBeeF405-AP)** -->
+- **EPIC 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)**
 
-**(4) [SBeeF405/AP (1c)](Part-4-SBeeF405-AP)**
-
-
-
-**EPIC 2 - [Build/fly Pixhawk drone](Epic-2-Build-and-fly-Pixhawk-drone)**
+xxxxxxx
 
 **(5) [Pix6c/PX4 (2a)](Part-5-Pix6c-PX4)**
 - [5.0 Tech overviews (config files?)](5.0-Tech-overviews)
