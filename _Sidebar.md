@@ -30,10 +30,6 @@
 
 **ZAI 2.2c [AI LLM stacks](AI-stacks)**
 
-- [NOTES 26.0131](https://github.com/terrytaylorbonn/auxdrone/wiki/MERN-STACK-NOTES)
-- [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
-- [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
-- [Gdrive](LLM-stacks-%5C-Gdrive)
 - 2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
 - **4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)**
@@ -43,6 +39,12 @@
 
 
 <!--
+
+- [NOTES 26.0131](https://github.com/terrytaylorbonn/auxdrone/wiki/MERN-STACK-NOTES)
+- [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
+- [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
+- [Gdrive](LLM-stacks-%5C-Gdrive)
+
 
 - [NOTES 26.0131](https://github.com/terrytaylorbonn/auxdrone/wiki/MERN-STACK-NOTES)
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
