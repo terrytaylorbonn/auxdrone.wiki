@@ -42,7 +42,7 @@
 
 - [NOTES 26.0131](https://github.com/terrytaylorbonn/auxdrone/wiki/MERN-STACK-NOTES)
 - [LLM stack concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stack-concepts)
-- [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728 <!-- 4.0b   -->
+- [LLM stacks sandbox overview](LLM-stacks-%5C-4.0-Deep-Dive-Concepts) 25.0728
 - [Gdrive](LLM-stacks-%5C-Gdrive)
 
 
