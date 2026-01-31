@@ -7,6 +7,12 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 <br>
 
+- **ZAI 5 [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (FUTURE)**.
+
+- **ZAI 4 (2026) — [ZAI Books](AI-books) (TODO)**. Books/blogs/videos summarizing (my take on) AI/GI.
+ 
+   <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
+
 - **ZAI 3 (2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (recognition, planning, action). Current focus.
  
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
@@ -16,10 +22,6 @@ This wiki documents my personal AI demos, experiments, and understanding
   - **2.2 LLMs** (storyline recognition for "language models") (2025). TFs and language. See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). TF analysis was based on GPT-3.   
  
    <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
-
-- **ZAI 4 (2026) — [ZAI Books](AI-books) (TODO)**. Books/blogs/videos summarizing (my take on) AI/GI.
- 
-   <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
 
 - **ZAI 1.4 [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks) (PAST)**
