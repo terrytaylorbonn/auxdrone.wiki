@@ -124,14 +124,14 @@
 -------------------------------------------------------------------------------------------------
 
 **ZAI 1 [AI DRONE EPICS](AI-drone-overview)** 
-<!-- [Dont waste your time](Dont-waste-your-time) 24.0818 -->
+<!-- [Dont waste your time](Dont-waste-your-time) 24.0818 
 - [The race](The-race)
 - [Why (you need) ZiptieAI](Why-(you-need)-ZiptieAI)
 - [Why (I created) ZiptieAI](Why-(I-created)-ZiptieAI)
 - [Wiki organization (6 epics)](Wiki-organization) (outdated)
 - [Blog (latest)](Blog)
   - [Blog (old)](Blog-(old))
-- [Conferences](Conferences) 
+- [Conferences](Conferences) -->
 
 **[Getting into the air ASAP](Getting-into-the-air-ASAP)**
 
