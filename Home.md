@@ -9,7 +9,7 @@ This wiki documents my personal AI demos, experiments, and understanding
 
 - **ZAI 5 [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (FUTURE)**.
 
-   <img width="100" height="95" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" />
+   <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" />
 
 
 - **ZAI 4 (2026) — [ZAI Books](AI-books) (TODO)**. Books/blogs/videos summarizing (my take on) AI/GI.
