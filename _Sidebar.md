@@ -9,7 +9,7 @@ ZAI 5 [GI](GI) (FUTURE)
 ZAI 4 [ZAI books](AI-books) (FUTURE) 
 
 
-**ZAI 3 [Robotic AI demos](Robotic-AI-demos) (ACTIVE)**
+**ZAI 3 [Robotic AI demos](Robotic-AI-demos) (CURRENT)**
 <!-- mirror AI-tech-stack-sandbox-overview 
 - [JEPA robot AI demos](JEPA-robot-AI-demos) 
 - [ZAI readme](Readme) 
