@@ -3,7 +3,7 @@
 <br>
 
 I plan to "distill" a set of books from my wiki/docx content. Something like the following (the dates below are the timeline that GPT gave for the dev of tech covered in each book; see docx #501 (not sure about docx #) chat #157 for timeline details).
-- book 1 (CNN_object_recognition_ (2012 ALexNet)  
+- book 1 CNN_object_recognition_ (2012 ALexNet)  
 - book 2 TF_LLM_tokens_audio_ (2018–2024; 2020 GPT-3)  
 - book 3 TF_ViT_JEPA_image_video_world-models_ (2023–2027)  
 - book 4 robotic_AI (2025–2032)  
