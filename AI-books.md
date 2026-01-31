@@ -9,22 +9,18 @@ Something like the following (the dates below are the timeline that GPT gave for
 - book 2 TF_LLM_tokens_audio_ (2018–2024; 2020 GPT-3)  
 - book 3 TF_ViT_JEPA_image_video_world-models_ (2023–2027)  
 - book 4 robotic_AI (2025–2032)  
-- book 5 GI (genuine intelligence). Rather than attempting to simulate with primitive GPU logic what the human brain does, focus on creating an electronic duplicate of the brain structure. 
-
-### \_ZAI_book5_GI_ (2030–2045+) 
+- book 5 GI (genuine intelligence). Rather than attempting to simulate with primitive GPU logic what the human brain does, focus on creating an electronic duplicate of the brain structure. (2030–2045+) 
 
 <br><br><br>
 
 
-# OLD 
 
-Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-
-#### \_\_ziptieai_README_
-#### \_\_ziptieai_BOOK1_CNN_
-#### \_\_ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
-#### \_\_ziptieai_BOOK3_JEPA_ 
-#### \_\_ziptieai_BOOK4_GI_ 
+OLD DOCS. Available for download from my [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+- \_\_ziptieai_README_
+- \_\_ziptieai_BOOK1_CNN_
+- \_\_ziptieai_BOOK2_LLM_  (previously __the_kentuckian_guide_to_ai_BOOK1_LLM_) 
+- \_\_ziptieai_BOOK3_JEPA_ 
+- \_\_ziptieai_BOOK4_GI_ 
 
 <br>
 
