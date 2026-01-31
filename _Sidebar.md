@@ -4,12 +4,12 @@
 
 <!-- ------------------------------------------- -->
 
-**ZAI 5 [GI](GI)** (FUTURE) 
+ZAI 5 [GI](GI) (FUTURE) 
 
-**ZAI 4 [ZAI books](AI-books)** (FUTURE) 
+ZAI 4 [ZAI books](AI-books) (FUTURE) 
 
 
-**ZAI 3 [Robotic AI demos](Robotic-AI-demos)** (CURRENT)
+**ZAI 3 [Robotic AI demos](Robotic-AI-demos) (CURRENT)**
 <!-- mirror AI-tech-stack-sandbox-overview 
 - [JEPA robot AI demos](JEPA-robot-AI-demos) 
 - [ZAI readme](Readme) 
@@ -21,14 +21,14 @@
 
 <!-- ------------------------------------------- -->
 
-**ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA)** (PAST)
+ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA) (PAST)
 
 <!-- ------------------------------------------- -->
 
 
 <!-- ------------------------------------------- -->
 
-**ZAI 2.2 [AI LLM stacks](AI-stacks)** (PAST)
+ZAI 2.2 [AI LLM stacks](AI-stacks) (PAST)
 
 - 2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
@@ -118,7 +118,7 @@
 
 <!-- ------------------------------------------- -->
 
-**ZAI 1.4 [Tech (MERN) stacks](Tech-stacks)** (PAST)
+ZAI 1.4 [Tech (MERN) stacks](Tech-stacks) (PAST)
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
 - D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
@@ -142,7 +142,7 @@
 
 <!-- ------------------------------------------- -->
 
-**ZAI 1 [AI DRONE EPICS](AI-drone-overview)**  (PAST)
+ZAI 1 [AI DRONE EPICS](AI-drone-overview) (PAST)
 - [Getting into the air ASAP](Getting-into-the-air-ASAP)
 - [Reference](Reference)
 - Epics
