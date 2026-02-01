@@ -14,7 +14,7 @@ This wiki documents my work with AI. Newest topics first. [About the author](htt
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
-- **ZAI 3 (CURRENT FOCUS) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (recognition, planning, action). My main interest is using "high level" AI like JEPA with simple ("virtual" for now) robots. 
+- **ZAI 3 (CURRENT 2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (recognition, planning, action). My main interest is using "high level" AI like JEPA with simple ("virtual" for now) robots. 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
