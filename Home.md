@@ -10,7 +10,7 @@ This wiki documents my work with AI. Newest topics first. [About the author](htt
 
    <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" />
 
-- ZAI 4 (future) — [ZAI Books](AI-books). Books/blogs/videos summarizing (my take on) AI/GI. 
+- ZAI 4 (future) — [ZAI Books](AI-books). Books/blogs/videos summarizing (my take on) AI/GI. To be distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
