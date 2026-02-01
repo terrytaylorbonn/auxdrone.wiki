@@ -14,7 +14,7 @@
 Teaming up with AI tools to 
 - build and deploy demo AI apps and
 - write detailed documentation (in various formats) that
-- lifts the veil of AI hype to reveal the gist. 
+- reveal the gist of AI. 
 
 <br>
 
