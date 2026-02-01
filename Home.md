@@ -6,7 +6,7 @@ This wiki documents my work with AI. Newest topics first. [About the author](htt
 
 <br>
 
-- ZAI 5 (future) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI). AI will never have intelligence, senses, thoughts, emotions, etc. GI will. That's when humans will really learn what is means to play with fire.
+- ZAI 5 (future) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI). AI will never have intelligence, senses, thoughts, emotions, etc. GI will. That's when humans will really learn what it means to play with fire.
 
    <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" />
 
