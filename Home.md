@@ -18,7 +18,7 @@ This wiki documents my work with AI. Newest topics first. [About the author](htt
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
-- ZAI 2 (2024-2026) — AI transformers (for LLMs, ViT, JEPA, etc).
+- ZAI 2 (2024-2025) — AI transformers (for LLMs, ViT, JEPA, etc).
   - 2.3 [TF vision (JEPA, ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (object recognition using "world models") (2026). TFs and vision. 
   - 2.2 LLMs (storyline recognition for "language models") (2025). TFs and language. See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)). TF analysis was based on GPT-3.   
  
