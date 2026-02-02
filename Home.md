@@ -2,7 +2,7 @@
 
 <br>
 
-This wiki documents my work with AI. CURRENT TOPIC IS ZAI 3. Newest topics first. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+This wiki documents my work with AI. CURRENT TOPIC IS ZAI 3. Newest (or future) topics first. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 <br>
 
