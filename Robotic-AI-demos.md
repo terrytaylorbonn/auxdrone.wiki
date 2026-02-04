@@ -1,5 +1,8 @@
-26.0131 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0204 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+The first chapter "The goal of these demos" in docx [#503_3_robotics_AI_JEPA_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes the main concept that robotic AI is basically 2 things
+- "traditional" AI such as LLMs, CNNs, ViTs. GPU-based.
+- Algorithms (CPU-based) such as Kalman that make it possible for binary-based robotic systems to interact with the real world gracefully. Early robotic systems relied on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated, making uncertainty-aware belief maintenance a core requirement rather than an optimization.
 
 These docxs ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) are my main focus for now (26.0128). Doing a series of robotic AI hands-on demos with GPT leading the way. These demos focus on the python / NN aspects and avoid using any real physical robot parts (for now; no camera, no arms, no wheels, etc).
 
