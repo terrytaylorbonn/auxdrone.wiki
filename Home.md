@@ -14,7 +14,9 @@ This wiki documents my work with AI. CURRENT TOPIC IS ZAI 3. Newest (or future) 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
-- **ZAI 3 (CURRENT 2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (recognition, planning, action). My main interest is using "high level" AI like JEPA with simple ("virtual" for now) robots. 
+- **ZAI 3 (CURRENT 2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos (recognition, planning, action, belief). Early robotic systems relied on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated, making uncertainty-aware belief maintenance a core requirement rather than an optimization. These demos will focus on using NNs (including JEPA) and various robotics algorithms (like Kalman, etc).  
+
+NNMy main interest is using "high level" AI like JEPA with simple ("virtual" for now) robots.  
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
