@@ -11,7 +11,7 @@ This wiki documents my work with AI. CURRENT TOPIC IS ZAI 3. Newest (or future) 
    <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" /> <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/c5c5e2c4-598f-49ef-ae98-2326ff8d3b23" />
 
 
-- ZAI 4 (2027) — [ZAI Books](AI-books). Bringing it all together in one cohesive conceptual whole. Books/blogs/videos summarizing my take on ZAI 1-3 AI (and ZAI 5 GI). To be distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+- ZAI 4 (2027) — [ZAI Books](AI-books). Bringing it all together in one cohesive conceptual whole (see this [Substack summary](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai)). Books/blogs/videos summarizing my take on ZAI 1-3 AI (and ZAI 5 GI). To be distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
