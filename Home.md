@@ -18,8 +18,8 @@ This wiki documents my work with AI. CURRENT TOPIC IS ZAI 3. Newest (or future) 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
-- ZAI 2 (2024-2025) — AI algorithms (CNN's and transformers (TFs)). The latest AI tools made MERN stack dev (ZAI 1..4) vastly more efficient. These tools were obviously the future. My interests focused on:
-  - 2.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs).
+- ZAI 2 (2024-2025) — AI algorithms (CNN's and transformers (TFs)). The latest AI tools made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. My interests focused on:
+  - 2.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs.
   - 2.2 Language TFs (GPT-3) and LLMs (storyline recognition for "language models") (2025). [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
   - 2.3 [Image/video TFs (ViT, JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
  
