@@ -1,4 +1,4 @@
-26.0204 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0205 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -24,15 +24,15 @@ This wiki documents my work with AI. CURRENT TOPIC IS ZAI 3. Newest (or future) 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" />
 
-- ZAI 1.4 (2024) [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). With the help of AI (LLM) tools, I demo'd many ways to create sites for ZAI. The final result: The AI tools (LLMs) became the focus. 
+- ZAI 1.4 (2024) [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). The drone market was saturated, working in Ukraine was not the best idea, and I was spending all my time on debugging open source SW and Chinese components. I shifted focus to refreshing my website dev skills.  I focused mainly on MERN stacks. The latest AI tools were shockingly good and obviously the path forward.  
 
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/ba571c7d-1794-4ad8-a8e1-5928df420aa5" />
 
 
 - ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine. 
-  - 1.3 Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
-  - 1.2 FPV and Pixhawk builds.  EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone).
   - 1.1 Drone simulation.
+  - 1.2 FPV and Pixhawk builds.  EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone).
+  - 1.3 Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
 
    <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />
 
