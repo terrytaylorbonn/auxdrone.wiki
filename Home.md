@@ -24,7 +24,9 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
   - 2.2 Language TFs (GPT-3) and LLMs (storyline recognition for "language models") (2025). [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
   - 2.3 [Image/video TFs (ViT, JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
  
-   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width=440" height="40" alt="image" src="https://github.com/user-attachments/assets/97f7a073-38c6-4a38-a85c-42a95360f088" />
+   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> 
+<img width="713" height="101" alt="image" src="https://github.com/user-attachments/assets/08a8268b-2a24-4b3a-98b7-4c1db894e1e9" />
+
 
 
 - ZAI 1.4 (2024) [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). The drone (ZAI 1) market was saturated, working in Ukraine was not the best idea, and I was spending all my time on debugging open source SW and Chinese components. I shifted focus to refreshing my website dev skills.  I focused mainly on MERN stacks.   
