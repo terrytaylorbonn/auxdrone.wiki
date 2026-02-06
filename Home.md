@@ -25,7 +25,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
   - 2.3 [Image/video TFs (ViT, JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> 
-<img width="713" height="101" alt="image" src="https://github.com/user-attachments/assets/08a8268b-2a24-4b3a-98b7-4c1db894e1e9" />
+<img width="420" height="60" alt="image" src="https://github.com/user-attachments/assets/a5e59d4f-80fd-473c-9630-5c16364f9954" />
 
 
 
