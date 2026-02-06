@@ -24,7 +24,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
   - 2.2 Language TFs (GPT-3) and LLMs (storyline recognition for "language models") (2025). [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
   - 2.3 [Image/video TFs (ViT, JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
  
-   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="420" height="60" alt="image" src="https://github.com/user-attachments/assets/a5e59d4f-80fd-473c-9630-5c16364f9954" />
+   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="420" height="60" alt="image" src="https://github.com/user-attachments/assets/0aebdc2e-ec46-4c1a-8b3e-2223c71328e4" />
 
 
 
