@@ -1,4 +1,4 @@
-26.0206 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0208 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -6,18 +6,30 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <br>
 
+<!-- 55555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555 -->
+
 - ZAI 5 (2028) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (genuine intelligence). **In the GPU-/CPU-based AI (simulated intelligence) world, terms like "neural network", "intelligence", "belief", "observation", etc have vastly different meanings than in the biological world (true intelligence)** (see my related [Substack post #64](https://ziptieai.substack.com/p/64-the-sophistry-of-agi)).  In the future world of GI (hosted on 3d electronic substrates), the meanings of such terms will match or align closely with those in the biological world. <!-- This will inevitably result in humanity learning costly lessons about what it means to "play with (the GI) fire". -->
 
    <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" /> <img width="490" height="62" alt="image" src="https://github.com/user-attachments/assets/9bd17a0c-961c-4e70-be45-0aa7e14bc9d3" />
 
 
+<!-- 44444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
+
 - ZAI 4 (2027) — [ZAI Books](AI-books). Bringing it all together in one conceptual whole **(see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai) for the basic idea)**. Books/blogs/videos summarizing my take on ZAI 1-3 AI (and ZAI 5 GI). To be distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
+
+<!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+<!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
 - **ZAI 3 (CURRENT 2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models" and robotics. ZAI 3 demos focus on NNs (JEPA, small custom NNs, etc) and robotics algorithms.  Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
+
+
+<!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+<!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
 - ZAI 2 (2024-2025) — AI algorithms (CNN's and transformers (TFs)). The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to:
   - 2.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024).
@@ -27,11 +39,14 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="540" height="68" alt="image" src="https://github.com/user-attachments/assets/1dbc9bd5-af90-4988-b90d-5d458ec5716a" />
 
 
+<!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
 
 - ZAI 1.4 (2024) [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). The drone (ZAI 1) market was saturated, working in Ukraine was not the best idea, and I was spending all my time on debugging open source SW and Chinese components. I shifted focus to refreshing my website dev skills.  I focused mainly on MERN stacks.   
 
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/ba571c7d-1794-4ad8-a8e1-5928df420aa5" />
 
+
+<!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
 - ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine. 
   - 1.1 Drone simulation.
@@ -41,12 +56,10 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
    <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />
 
 
+
 <br>
 
 *The "Aux" in "Auxdrone" is part of the name of an NGO I was working with that was active in Ukraine.*
-
-
-
 
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
