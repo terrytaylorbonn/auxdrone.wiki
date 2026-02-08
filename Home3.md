@@ -29,14 +29,21 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+
+- ZAI 2b (2024-2025) — LLMs are composed of (1) Transformers (TFs) with an (2) internal agent (iAgent). LLMs (like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to:
+  - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
+  - 2b.3 [Video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
+ 
+   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> 
+
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- ZAI 2 (2024-2025) — AI algorithms (CNN's and transformers (TFs)). The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to:
-  - 2.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024).
-  - 2.2 Language TFs (GPT-3) and LLMs (storyline recognition for "language models") (2025). [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
-  - 2.3 [Image/video TFs (ViT, JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
+- ZAI 2a (2024-2025) — AI CNN's / transformers (TFs)). The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to:
+  - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024).
+  - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models") (2025).  
+  - 2a.3 [Video TFs (ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
  
-   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="540" height="68" alt="image" src="https://github.com/user-attachments/assets/1dbc9bd5-af90-4988-b90d-5d458ec5716a" />
+   <img width="540" height="68" alt="image" src="https://github.com/user-attachments/assets/1dbc9bd5-af90-4988-b90d-5d458ec5716a" />
 
 
 <!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
