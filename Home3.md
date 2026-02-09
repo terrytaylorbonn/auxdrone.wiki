@@ -54,7 +54,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
   - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models") (2025).  
   - 2a.3 [Video TFs (ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
  
-   <img width="540" height="68" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" />
+   <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" />
 
 **2023-2024: DRONES**
 
