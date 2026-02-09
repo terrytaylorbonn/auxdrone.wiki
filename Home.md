@@ -29,6 +29,8 @@
 - **SUMMARY:** RI is 
   - similar to AI: input -> computation -> output (There is no real intelligence).
   - the big difference is that 3a robotic sensors usually use functions (but sometimes also small NNs; in future JEPA NNs).
+   <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" />
+
 
 - **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
  
@@ -44,12 +46,13 @@
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    <img width="145" height="162" alt="image" src="https://github.com/user-attachments/assets/dc3c9678-88f4-49e3-a455-15d05810be47" />
+**PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    
 
 - **SUMMARY:** AI is: 
   - input -> computation -> output. There is no real intelligence.
   - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
   - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
+   <img width="145" height="162" alt="image" src="https://github.com/user-attachments/assets/dc3c9678-88f4-49e3-a455-15d05810be47" />
 
 - ZAI 2b — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
