@@ -24,7 +24,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**ROBOTS**. My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models" and robotics. ZAI 3 demos focus on NNs (JEPA, small custom NNs, etc) and robotics algorithms.  Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement).
+**CURRENT: ROBOTS**. My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models" and robotics. ZAI 3 demos focus on NNs (JEPA, small custom NNs, etc) and robotics algorithms.  Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement).
 
 - **ZAI 3b (CURRENT 2026) — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
  
@@ -39,7 +39,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
+**PREVIOUS: LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
 
 - ZAI 2b (2024-2025) — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
@@ -56,7 +56,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
  
    <img width="540" height="68" alt="image" src="https://github.com/user-attachments/assets/1dbc9bd5-af90-4988-b90d-5d458ec5716a" />
 
-**DRONES**
+**BEGINNING: DRONES**
 
 <!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
 
