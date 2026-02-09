@@ -26,8 +26,8 @@
 
 **PHASE 3 (NOW 2026): ROBOTS**. The focus is robotic intelligence (RI). 
 
-- **NOTE:** RI is 
-  - similar to AI: input -> computation -> output. There is no real intelligence.
+- **SUMMARY:** RI is 
+  - similar to AI: input -> computation -> output (There is no real intelligence).
   - the big difference is that 3a robotic sensors usually use functions (but sometimes also small NNs).
 
 - **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
@@ -46,9 +46,10 @@
 
 **PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
 
-- **NOTE:** AI is: 
+- **SUMMARY:** AI is: 
   - input -> computation -> output. There is no real intelligence.
-  - AI "sensors" (transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
+  - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
+  - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
 
 - ZAI 2b — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
