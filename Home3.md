@@ -10,14 +10,14 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 **FUTURE**
 
-- ZAI 5 (2028) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (genuine intelligence). **In the GPU-/CPU-based AI (simulated intelligence) world, terms like "neural network", "intelligence", "belief", "observation", etc have vastly different meanings than in the biological world (true intelligence)** (see my related [Substack post #64](https://ziptieai.substack.com/p/64-the-sophistry-of-agi)).  In the future world of GI (hosted on 3d electronic substrates), the meanings of such terms will match or align closely with those in the biological world. <!-- This will inevitably result in humanity learning costly lessons about what it means to "play with (the GI) fire". -->
+- ZAI 5 — [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (genuine intelligence). **In the GPU-/CPU-based AI (simulated intelligence) world, terms like "neural network", "intelligence", "belief", "observation", etc have vastly different meanings than in the biological world (true intelligence)** (see my related [Substack post #64](https://ziptieai.substack.com/p/64-the-sophistry-of-agi)).  In the future world of GI (hosted on 3d electronic substrates), the meanings of such terms will match or align closely with those in the biological world. <!-- This will inevitably result in humanity learning costly lessons about what it means to "play with (the GI) fire". -->
 
    <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" /> <img width="490" height="62" alt="image" src="https://github.com/user-attachments/assets/9bd17a0c-961c-4e70-be45-0aa7e14bc9d3" />
 
 
 <!-- 44444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
 
-- ZAI 4 (2027) — [ZAI Books](AI-books). Bringing it all together in one conceptual whole **(see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai) for the basic idea)**. Books/blogs/videos summarizing my take on ZAI 1-3 AI (and ZAI 5 GI). To be distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+- ZAI 4 — [ZAI Books](AI-books). Bringing it all together in one conceptual whole **(see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai) for the basic idea)**. Books/blogs/videos summarizing my take on ZAI 1-3 AI (and ZAI 5 GI). To be distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
@@ -26,13 +26,13 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 **NOW (2026): ROBOTS**. The future focus will be robotics (with AI).
 
-- **ZAI 3b (CURRENT 2026) — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
+- **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
 
 <!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- **ZAI 3a (CURRENT 2026) — [Robotic sensor function](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions, but sometimes also small NNs**.
+- **ZAI 3a — [Robotic sensor function](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions, but sometimes also small NNs**.
  
    <img width="209" height="101" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" />
 
@@ -41,7 +41,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 **2024-2025: LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
 
-- ZAI 2b (2024-2025) — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
+- ZAI 2b — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
   - 2b.3 [Image/video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models".
  
@@ -49,7 +49,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- ZAI 2a (2024-2025) — UFA sensors: CNN's / transformers (TFs):
+- ZAI 2a — UFA sensors: CNN's / transformers (TFs):
   - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024).
   - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models") (2025).  
   - 2a.3 [Video TFs (ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
@@ -60,14 +60,14 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
 
-- ZAI 1.4 (2024) [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). The drone (ZAI 1) market was saturated, working in Ukraine was not the best idea, and I was spending all my time on debugging open source SW and Chinese components. I shifted focus to refreshing my website dev skills.  I focused mainly on MERN stacks.   
+- ZAI 1.4 — [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). The drone (ZAI 1) market was saturated, working in Ukraine was not the best idea, and I was spending all my time on debugging open source SW and Chinese components. I shifted focus to refreshing my website dev skills.  I focused mainly on MERN stacks.   
 
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/ba571c7d-1794-4ad8-a8e1-5928df420aa5" />
 
 
 <!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
-- ZAI 1 (2023-2024) — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine. 
+- ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine. 
   - 1.1 Drone simulation.
   - 1.2 FPV and Pixhawk builds.  EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone).
   - 1.3 Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
