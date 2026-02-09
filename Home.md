@@ -2,7 +2,7 @@
 
 <br>
 
-(PAGE REORG 26.0208) This wiki documents my work with AI (for a conceptual summary see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai)). CURRENT TOPIC IS ZAI 3. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+(PAGE REORG 26.0208) This wiki documents my work with AI (for a conceptual summary see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai)). [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 <br>
 
