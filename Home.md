@@ -29,7 +29,7 @@
 - **SUMMARY:** RI is 
   - similar to AI: input -> computation -> output (There is no real intelligence).
   - the big difference is that 3a robotic sensors usually use functions (but sometimes also small NNs; in future JEPA NNs).
-   <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" />
+   <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
 
 
 - **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
