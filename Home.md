@@ -8,7 +8,7 @@
 
 <!-- 55555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555 -->
 
-**FUTURE (2027++)**
+**PHASE 4 (FUTURE 2027++)**
 
 - ZAI 5 — [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (genuine intelligence). **In the GPU-/CPU-based AI (simulated intelligence) world, terms like "neural network", "intelligence", "belief", "observation", etc have vastly different meanings than in the biological world (true intelligence)** (see my related [Substack post #64](https://ziptieai.substack.com/p/64-the-sophistry-of-agi)).  In the future world of GI (hosted on 3d electronic substrates), the meanings of such terms will match or align closely with those in the biological world. <!-- This will inevitably result in humanity learning costly lessons about what it means to "play with (the GI) fire". -->
 
@@ -24,7 +24,7 @@
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**NOW (2026): ROBOTS**. The is robotic intelligence (RI). 
+**PHASE 3 (NOW 2026): ROBOTS**. The is robotic intelligence (RI). 
 
 - **NOTE:** RI is 
   - similar to AI: input -> computation -> output. There is no real intelligence.
@@ -43,7 +43,7 @@
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**2024-2025: LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
+**PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
 
 - **NOTE:** AI is: 
   - input -> computation -> output. There is no real intelligence.
@@ -65,7 +65,7 @@
  
    <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" />
 
-**2023-2024: DRONES**
+**PHASE 1 (2023-2024): DRONES**
 
 <!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
 
