@@ -1,8 +1,8 @@
-26.0131 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0208 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
-I plan to "distill" a set of books from my wiki/docx content. Something like the following (the dates below are the timeline that GPT gave for the dev of tech covered in each book; see docx #501 (not sure about docx #) chat #157 for timeline details).
+I plan to "distill" a set of books from my wiki/docx content. Something like the following.
 - xx book 1 (phase 1) DRONES?? (probably not)
 - book 2 (phase 2) Model intelligence (AI) (iAgent + TF)
 - book 3 (phase 3) Robotic intelligence (RI).
