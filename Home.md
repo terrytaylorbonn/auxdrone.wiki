@@ -1,4 +1,4 @@
-26.0208 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0209 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -35,9 +35,13 @@
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />
 
 
+<!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+
+- **ZAI 3a-2 — [Image/video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models". NNs based on TFs (Rather than functions that model only point objects in space, these would model real world objects). (JEPA IS WIP)
+
 <!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- **ZAI 3a — [Robotic sensor function](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions (like Kalman shown in pic below), but sometimes also small NNs**.
+- **ZAI 3a-1 — [Robotic sensor function](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions (like Kalman shown in pic below), but sometimes also small NNs**.
  
    <img width="209" height="101" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="58" height="55" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> 
 
@@ -52,7 +56,7 @@
 
 - ZAI 2b — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
-  - 2b.3 [Image/video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models".
+
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />
  
