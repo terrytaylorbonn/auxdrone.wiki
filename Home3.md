@@ -26,7 +26,9 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 **NOW (2026): ROBOTS**. The is robotic intelligence (RI). 
 
-- **NOTE: RI is similar to AI: input -> computation -> output. There is no real intelligence.** 
+- **NOTE:** RI is 
+  - similar to AI: input -> computation -> output. There is no real intelligence.
+  - the big difference is that 3a robotic sensors usually use functions (but sometimes also small NNs).
 
 - **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
  
