@@ -46,8 +46,7 @@
 
 **PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus.
 
-<img width="76" height="197" alt="image" src="https://github.com/user-attachments/assets/1f21ae6a-fa05-480d-aba5-39d34193b13f" />
-
+<img width="76" height="98" alt="image" src="https://github.com/user-attachments/assets/eb4bfc87-6052-4b88-955f-555b1f941aae" />
 
 - **SUMMARY:** AI is: 
   - input -> computation -> output. There is no real intelligence.
