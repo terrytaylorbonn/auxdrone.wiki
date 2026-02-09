@@ -36,7 +36,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- **ZAI 3a — [Robotic sensor function](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions, but sometimes also small NNs**.
+- **ZAI 3a — [Robotic sensor function](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions (like Kalman shown in pic below), but sometimes also small NNs**.
  
    <img width="209" height="101" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" />
 
