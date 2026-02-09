@@ -3,10 +3,10 @@
 <br>
 
 I plan to "distill" a set of books from my wiki/docx content. Something like the following (the dates below are the timeline that GPT gave for the dev of tech covered in each book; see docx #501 (not sure about docx #) chat #157 for timeline details).
-- book 1 (phase 1) DRONES?? (probably not)
+- xx book 1 (phase 1) DRONES?? (probably not)
 - book 2 (phase 2) Model intelligence (AI) (iAgent + TF)
 - book 3 (phase 3) Robotic intelligence (RI).
-- book 4 (phase 4) GI (genuine intelligence). This book will only be my learning material... I'm not sure how I could possibly do any demos for such a topic.
+- ?? book 4 (phase 4) GI (genuine intelligence). This book will only be my learning material... I'm not sure how I could possibly do any demos for such a topic.
 
 <br><br>
 
