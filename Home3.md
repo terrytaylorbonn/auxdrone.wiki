@@ -8,6 +8,8 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 55555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555 -->
 
+**FUTURE**
+
 - ZAI 5 (2028) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (genuine intelligence). **In the GPU-/CPU-based AI (simulated intelligence) world, terms like "neural network", "intelligence", "belief", "observation", etc have vastly different meanings than in the biological world (true intelligence)** (see my related [Substack post #64](https://ziptieai.substack.com/p/64-the-sophistry-of-agi)).  In the future world of GI (hosted on 3d electronic substrates), the meanings of such terms will match or align closely with those in the biological world. <!-- This will inevitably result in humanity learning costly lessons about what it means to "play with (the GI) fire". -->
 
    <img width="80" height="75" alt="image" src="https://github.com/user-attachments/assets/7a093d8d-5da8-4eb2-b298-e59d9dc27ee9" /> <img width="490" height="62" alt="image" src="https://github.com/user-attachments/assets/9bd17a0c-961c-4e70-be45-0aa7e14bc9d3" />
