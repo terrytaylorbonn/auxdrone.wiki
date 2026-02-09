@@ -37,8 +37,8 @@
 <!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
 - **ZAI 3a — sensors. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions (like Kalman shown in pic below), but sometimes also small NNs**.
-  - (NNs) [Image/video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models". NNs based on TFs (Rather than functions that model only point objects in space, these would model real world objects). (JEPA IS WIP)
-  - (NNs) [Video TFs (ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
+  - (UFA NNs) [Image/video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models". NNs based on TFs (Rather than functions that model only point objects in space, these would model real world objects). (JEPA IS WIP)
+  - (UFA NNs) [Video TFs (ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
   - (FUNCTIONS) [Point sensor functions](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. These are usually functions (like Kalman shown in pic below).
  
    <img width="209" height="101" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="58" height="55" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> 
