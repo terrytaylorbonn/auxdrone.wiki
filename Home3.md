@@ -21,16 +21,25 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
-<!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- **ZAI 3 (CURRENT 2026) — [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models" and robotics. ZAI 3 demos focus on NNs (JEPA, small custom NNs, etc) and robotics algorithms.  Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). 
+My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models" and robotics. ZAI 3 demos focus on NNs (JEPA, small custom NNs, etc) and robotics algorithms.  Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement).
+
+- **ZAI 3b (CURRENT 2026) — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
+
+<!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
+- **ZAI 3a (CURRENT 2026) — [Robotic sensor function](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). 
+ 
+   KALMAN PIC
 
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-- ZAI 2b (2024-2025) — LLMs are composed of (1) Transformers (TFs) with an (2) internal agent (iAgent). LLMs (like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to:
+The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
+
+- ZAI 2b (2024-2025) — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
   - 2b.3 [Video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
  
@@ -38,7 +47,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- ZAI 2a (2024-2025) — AI CNN's / transformers (TFs)). The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to:
+- ZAI 2a (2024-2025) — UFA sensors: CNN's / transformers (TFs):
   - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024).
   - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models") (2025).  
   - 2a.3 [Video TFs (ViT)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA) (2026). 
