@@ -2,7 +2,7 @@
 
 <br>
 
-I plan to "distill" a set of books from my wiki/docx content. Something like the following.
+I plan to "distill" a set of books from my wiki/[docx content](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Something like the following.
 - xx book 1 (phase 1) DRONES?? (probably not)
 - book 2 (phase 2) Model intelligence (AI) (iAgent + TF)
 - book 3 (phase 3) Robotic intelligence (RI).
