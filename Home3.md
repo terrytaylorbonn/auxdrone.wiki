@@ -24,7 +24,7 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**NOW (2026): ROBOTS**. My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models" and robotics. ZAI 3 demos focus on NNs (JEPA, small custom NNs, etc) and robotics algorithms.  Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement).
+**NOW (2026): ROBOTS**. My LLM studies (ZAI 2.2) made me a believer in LeCun's prediction that LLMs will soon "max out". The future focus will be "world models" and robotics. ZAI 3 demos focus on NNs (JEPA, small custom NNs, etc) and robotics algorithms.
 
 - **ZAI 3b (CURRENT 2026) — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
  
