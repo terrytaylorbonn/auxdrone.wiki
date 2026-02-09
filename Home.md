@@ -24,7 +24,7 @@
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**PHASE 3 (NOW 2026): ROBOTS**. The is robotic intelligence (RI). 
+**PHASE 3 (NOW 2026): ROBOTS**. The focus is robotic intelligence (RI). 
 
 - **NOTE:** RI is 
   - similar to AI: input -> computation -> output. There is no real intelligence.
