@@ -45,7 +45,9 @@ This wiki documents my work with AI (for a conceptual summary see [Substack #66]
 
 **2024-2025: LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus to
 
-- **NOTE: AI is: input -> computation -> output. There is no real intelligence.** 
+- **NOTE:** AI is: 
+  - input -> computation -> output. There is no real intelligence.
+  - AI "sensors" (transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
 
 - ZAI 2b — LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  
