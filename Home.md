@@ -58,8 +58,6 @@
 
 - ZAI 2.2 [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) (2025). LLM agents (that control UFA sensors (TFs) and create the simulation of intelligence): 
 
-<!--   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  -->
-
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
  
 
@@ -183,3 +181,6 @@ This ecosystem (Youtube demos, docx's, Wiki, along with Youtube/Google AI search
 Note: Lab notes are not user docs. And transforming them into user docs takes time. After hacking away at some strange problem and documenting everything I did in docx lab notes (maybe for several days), separating the wheat (what fixed the problem) from the chaff (without losing a single grain of invaluable wheat) is not simple. This invariably involves replicating the original tests. I have replicated the [core SITL doc (10.1)](10.1-SITL-core) instructions on a clean Linux partition at least 5 times. The effort to replicate the build process for an autonomous AI drone is (at least for now) is currently not planned.
 
 -->
+
+
+<!--   - 2b.2 LLMs (GPT-3) (2025). See [2.2c stacks](AI-stacks), [2.2a deployments](LLM-stacks-%5C-2-Demo-deployments), [2.2b LLM APIs](AI-API-notes)).  -->
