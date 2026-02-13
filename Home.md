@@ -2,7 +2,7 @@
 
 <br>
 
-(PAGE REORG 26.0208-9) This wiki documents my work with AI (for a conceptual summary see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+(PAGE REORG 26.0208-13) This wiki documents my work with AI (for a conceptual summary see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 *Note: In the PHASES 1-4 below (latest phases at top), UFA = universal function approximator. This the best description of what an LLM transformer (TF) really is (LLM = TF = internal agent). The logic of many functions can be described as equations. But some (such as language) are far too complex. So a NN (neural network) is used as a UFA whose "coefficients" are "trained" into the NN using real world data.*
 
@@ -29,9 +29,12 @@
 **PHASE 3 (2026): ROBOTIC Intelligence**. This the current focus. 
 
 - **SUMMARY:** RI is 
-  - similar to AI: input -> computation -> output (There is no real intelligence).
+  - similar to AI: input -> computation -> output (there is no real intelligence).
   - the big difference is that 3a robotic sensors usually use functions (but sometimes also small NNs; in future JEPA NNs).
    <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
+
+- (3a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
+- (3b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
 
 
 - **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
