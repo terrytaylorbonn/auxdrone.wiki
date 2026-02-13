@@ -33,8 +33,8 @@
   - (3b) "iAgents" simulate intelligent comprehension of the external world. They interface between the external world and 
     - internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) and/or 
     - internal deterministic functions (f(x)) that define world physics. 
-   <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
   - (3a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
+   <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
 
  
 
