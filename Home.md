@@ -30,9 +30,11 @@
 
 - **SUMMARY:** RI is 
   - Input -> computation -> output (there is no real intelligence).
-  - (3a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
-  - (3b) "iAgents" (internal model agents) that interface between input/TF and TF/output. They simulate intelligent comprehension of the external world.
+  - (3b) "iAgents" simulate intelligent comprehension of the external world. They interface between the external world and 
+    - internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) and/or 
+    - internal deterministic functions (f(x)) that define world physics. 
    <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
+  - (3a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
 
  
 
@@ -69,8 +71,8 @@
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
 - ZAI 2a — UFA sensors: CNN's / transformers (TFs):
-  - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something).
   - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models") (2025). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor".
+  - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something).
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
