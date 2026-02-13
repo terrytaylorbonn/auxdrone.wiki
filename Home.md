@@ -26,7 +26,7 @@
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**PHASE 3 (2026): Robotic intelligence (RI)**. This the current focus. 
+### **PHASE 3 (2026): Robotic intelligence (RI)**. This the current focus. 
 
 - **SUMMARY:** RI is 
   - Input -> computation -> output. Simulation of intelligent comprehension of the external world (there is no real intelligence).
@@ -53,7 +53,7 @@
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    
+### **PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    
 
 - **SUMMARY:** AI is: 
   - Input -> computation -> output. There is no real intelligence.
@@ -76,7 +76,7 @@
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
-**PHASE 1 (2023-2024): DRONES and WEBSITE DEV** (my first usage of LLMs/CNNs)
+### **PHASE 1 (2023-2024): DRONES and WEBSITE DEV** (my first usage of LLMs/CNNs)
 
 <!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
 
