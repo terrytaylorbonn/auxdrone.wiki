@@ -63,15 +63,15 @@
 
 
 
-- ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) (2025). An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
+- **ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)**. An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
 
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
  
 
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- ZAI 2a — UFA sensors: CNN's / transformers (TFs):
-  - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models") (2025). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor".
+- **ZAI 2a — UFA sensors: CNN's / transformers (TFs):**
+  - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models"). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor".
   - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something).
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
