@@ -42,11 +42,11 @@
 
 <!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- **ZAI 3a — sensors. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). **NOTE: These are usually functions (like Kalman shown in pic below), but sometimes also small NNs**.
+- **ZAI 3a — [Robotic sensor](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). 
   - (5 NNs) [Image/video "LLMs" (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA). Latent world model (JEPA, predictive representation). <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" />
   - (4 NNs) NNs that improve state estimation (correction, uncertainty, measurement). NN helps belief (residuals, uncertainty, learned measurement). <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" />
   - (2b NNs) Perception from raw pixels (but don’t model dynamics; CNN/ViT features, no world model, no belief). <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" />
-  - (2 FUNCTIONS) [Point sensor functions](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Explicit math world (state, geometry, Kalman-like, functions). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" />   
+  - (2 FUNCTIONS) Explicit math world (state, geometry, Kalman-like, functions). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" />   
 
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
