@@ -26,17 +26,17 @@
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-**PHASE 3 (2026): ROBOTIC Intelligence**. This the current focus. 
+**PHASE 3 (2026): Robotic intelligence (RI)**. This the current focus. 
 
 - **SUMMARY:** RI is 
-  - similar to AI: input -> computation -> output (there is no real intelligence).
+  - Input -> computation -> output (there is no real intelligence).
   - (3a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
-  - (3b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
+  - (3b) "iAgents" (internal model agents) that interface between input/TF and TF/output. They simulate intelligent comprehension of the external world.
    <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
 
  
 
-- **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
+- **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. 
  
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> 
 
@@ -54,7 +54,7 @@
 **PHASE 2 (2024-2025): LLMs**. The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    
 
 - **SUMMARY:** AI is: 
-  - input -> computation -> output. There is no real intelligence.
+  - Input -> computation -> output. There is no real intelligence.
   - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
   - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
    <img width="145" height="162" alt="image" src="https://github.com/user-attachments/assets/dc3c9678-88f4-49e3-a455-15d05810be47" />
