@@ -33,11 +33,11 @@ ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA) (PAST)
 
 ZAI 2 [AI LLM stacks](AI-stacks) (PAST)
 
-- 2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
-- 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
-- **4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)**
-- 6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
-- 5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
+- 2.2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
+- 2.3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
+- **2.4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)**
+- 2.6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
+- 2.5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
   - [Test websites](LLM-stacks-%5C-Websites)
 
 
