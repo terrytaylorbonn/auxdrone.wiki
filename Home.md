@@ -57,8 +57,8 @@
 
 - **SUMMARY:** AI is: 
   - Input -> computation -> output. There is no real intelligence.
-  - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
   - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
+  - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
    <img width="145" height="162" alt="image" src="https://github.com/user-attachments/assets/dc3c9678-88f4-49e3-a455-15d05810be47" />
 
 
