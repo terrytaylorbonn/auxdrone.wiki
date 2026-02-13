@@ -30,7 +30,7 @@
 
 - **SUMMARY:** RI is 
   - Input -> computation -> output. Simulation of intelligent comprehension of the external world (there is no real intelligence).
-  - (3b) "iAgents" . They interface between the external world and the AI "sensors". 
+  - (3b) "Agents" . They interface between the external world and the AI "sensors". 
   - (3a) AI "sensors" 
     - internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
     - internal deterministic functions (f(x)) that define world physics. 
@@ -38,7 +38,7 @@
 
  
 
-- **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. 
+- **ZAI 3b — Robotic control agents (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. 
  
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> 
 
