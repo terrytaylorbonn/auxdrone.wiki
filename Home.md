@@ -29,8 +29,8 @@
 **PHASE 3 (2026): Robotic intelligence (RI)**. This the current focus. 
 
 - **SUMMARY:** RI is 
-  - Input -> computation -> output (there is no real intelligence).
-  - (3b) "iAgents" simulate intelligent comprehension of the external world. They interface between the external world and the AI "sensors". 
+  - Input -> computation -> output. Simulation of intelligent comprehension of the external world (there is no real intelligence).
+  - (3b) "iAgents" . They interface between the external world and the AI "sensors". 
   - (3a) AI "sensors" 
     - internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
     - internal deterministic functions (f(x)) that define world physics. 
