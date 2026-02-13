@@ -19,16 +19,19 @@ ZAI 4 [ZAI books](AI-books) (FUTURE)
 <!--
 **[AI LCM stacks](AI-LCM-stacks) (future)** -->
 
-<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- 
 
 ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA) (PAST)
 
-<!-- ------------------------------------------- -->
+-->
 
 
 <!-- ------------------------------------------- -->
 
-ZAI 2.2 [AI LLM stacks](AI-stacks) (PAST)
+
+<!-- ------------------------------------------- -->
+
+ZAI 2 [AI LLM stacks](AI-stacks) (PAST)
 
 - 2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
