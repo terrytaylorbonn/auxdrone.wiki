@@ -4,11 +4,12 @@
 
 ## 26.0213
 
-ZAI 2.3 [TF vision (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA)
-
 
 <img width="408" height="204" alt="image" src="https://github.com/user-attachments/assets/aea37539-968f-4e6e-9c9c-98d7fefb4ade" />
 
+
+
+See also ZAI 2.3 [TF vision (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA)
 
 
 ------------------------------
