@@ -30,12 +30,11 @@
 
 - **SUMMARY:** RI is 
   - similar to AI: input -> computation -> output (there is no real intelligence).
-  - the big difference is that 3a robotic sensors usually use functions (but sometimes also small NNs; in future JEPA NNs).
+  - (3a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
+  - (3b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
    <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
 
-- (3a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
-- (3b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
-
+ 
 
 - **ZAI 3b — [Robotic control agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** demos. Acting on the intel from the sensors, the control agent interacts with the external world via actuators. 
  
