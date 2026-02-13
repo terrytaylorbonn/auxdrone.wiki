@@ -69,7 +69,7 @@
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
-**PHASE 1 (2023-2024): DRONES and WEBSITE DEV**
+**PHASE 1 (2023-2024): DRONES and WEBSITE DEV** (my first usage of AI)
 
 <!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
 
