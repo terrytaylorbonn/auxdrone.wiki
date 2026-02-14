@@ -71,7 +71,7 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
-### **PHASE 1b (2024): WEBSITE DEV** (side trip that got me interested in LLMs programming)
+### **PHASE 1x (2024): WEBSITE DEV** (side trip that got me interested in LLMs programming)
 
 - I never really used AI tools for drone AI dev. I was working (mainly Chinese) HW and open source (chaos) SW, and doing test flights. Not the kind of thing you could use ChatGPT very effectively for (just used search engines). I dont think ChatGPT (at least then) had be programmed (learned) AI tech. 
 - But then I discovered LLM AI when programming [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). The drone (ZAI 1) market was saturated, working in Ukraine was not the best idea, and I was spending all my time on debugging open source SW and Chinese components. I shifted focus to refreshing my website dev skills.  I focused mainly on MERN stacks (but rather unexpectedly, my interest quickly shifted to the AI tools (LLMs, ChatGPT) I was using to quickly create MERN stacks). <br>   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/ba571c7d-1794-4ad8-a8e1-5928df420aa5" />
