@@ -66,7 +66,7 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
   - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
   - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
 
-<img width="430" height="98" alt="image" src="https://github.com/user-attachments/assets/85ba37b8-073a-471e-9929-02c0587f3f0a" />
+<img width="443" height="100" alt="image" src="https://github.com/user-attachments/assets/fc5c7c53-ec7c-436c-9c8c-d7b374bc3bf6" />
 
 - **ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** (shows demos of MERN stack access to self-deployed LLMs). An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
 
