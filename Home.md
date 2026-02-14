@@ -72,9 +72,7 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- **ZAI 2a — UFA sensors: CNN's / transformers (TFs):**
-  - 2a.2 Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models"). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor".
-  - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something).
+- **ZAI 2a — UFA sensors: transformers (TFs):** Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models"). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor".
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
@@ -93,6 +91,11 @@ Note: I never really used AI tools for drone AI dev. I was working (mainly Chine
 (AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN)
 
 <!-- 11111111111111111111111aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
+  - 2a.1 Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something).
+
+   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
+
 
 - ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine. 
   - 1.1 Drone simulation.
