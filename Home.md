@@ -78,7 +78,7 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
-### **PHASE 1b (2024): WEBSITE DEV** (my first programming with LLMs)
+### **PHASE 1b (2024): WEBSITE DEV** (side trip that got me interested in LLMs programming)
 
 <!-- 111111111111111111bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
@@ -86,7 +86,7 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/ba571c7d-1794-4ad8-a8e1-5928df420aa5" />
 
-### **PHASE 1a (2023-2024): DRONES** (my first programming with AI (CNNs))
+### **PHASE 1 (2023-2024): DRONES** (my first programming with AI (CNNs))
 
 (AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN)
 
