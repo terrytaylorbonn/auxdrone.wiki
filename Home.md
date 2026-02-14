@@ -66,7 +66,7 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
   - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
    <img width="145" height="162" alt="image" src="https://github.com/user-attachments/assets/dc3c9678-88f4-49e3-a455-15d05810be47" />
 
-- **ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)**. An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
+- **ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** (shows demos of MERN stack access to self-deployed LLMs). An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
 
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
 
