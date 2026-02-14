@@ -88,9 +88,10 @@ Note: I never really used AI tools for drone AI dev. I was working (mainly Chine
 
 ### **PHASE 1 (2023-2024): DRONES** (my first programming with AI (CNNs))
 
-(AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN)
+ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine 
+(AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN).
 
-- ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine. 
+
   - 1b Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
 
    <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />
