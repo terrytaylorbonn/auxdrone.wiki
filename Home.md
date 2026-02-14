@@ -2,7 +2,7 @@
 
 <br>
 
-(PAGE REORG 26.0208-14) This wiki documents my work with AI (for a conceptual summary see [Substack #66](https://ziptieai.substack.com/p/66-conceptual-comparison-human-ai)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+(PAGE REORG 26.0208-14) This wiki documents my work with AI (for a video summary see Youtube video (TODO). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 *Note: In the PHASES 4-1 below (latest phases at top), UFA = universal function approximator. This the best description of what an LLM transformer (TF) really is (LLM = TF + internal agent). The logic of many functions can be described as equations. But some (such as language) are far too complex. So a NN (neural network) is used as a UFA whose "coefficients" are "trained" into the NN using real world data.*
 
