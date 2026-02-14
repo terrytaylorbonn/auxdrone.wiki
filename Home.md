@@ -60,7 +60,7 @@
 
 The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    
 
-- **SUMMARY:** AI is: 
+**SUMMARY:** LLM AI is: 
   - Input -> computation -> output. There is no real intelligence.
   - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
   - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
