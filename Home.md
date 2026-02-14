@@ -89,7 +89,7 @@ Note: For drone building part, FPV and Pixhawk builds, see EPIC 1 - [Build/fly F
 
   - 1b Autonomous flight (AGENT (+Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI)). For details see  EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy).  <br>   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />    
   - 1a Deterministic (functions) and UFA (NN) sensors
-    - [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
+    - [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). <br> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" />
     - Image CNNs (vision AI used on drones). [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something).  <br>   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" /> 
 
 <br>
