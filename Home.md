@@ -12,9 +12,7 @@
 
 ### **PHASE 4 (FUTURE 2027++)**
 
-Working with ChatGPT has been quite rewarding. However, I hope to get a (masters) degree in robotic engineering or AI. 
-
-A second would be writing a few [books about AI](AI-books) (distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).). Or making Youtube videos. 
+Working with ChatGPT has been quite rewarding. However, at some point I in the near future I hope what I have accomplished so far could serve as the basis for studying robotics engineering or AI at a university. A second option would be writing a few [books about AI](AI-books) (distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).) or making Youtube videos.
  
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
