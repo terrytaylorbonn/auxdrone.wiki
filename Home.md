@@ -42,7 +42,7 @@
 
 <!-- 333333333333333333aaaaaa11111111111111111111111111111111111111111111111111111111111 -->
 
-- **ZAI 3a1 — Simulation ("imagination") (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**.  
+- **ZAI 3a1 — Sensor ++ Simulation ("imagination") (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**.  
   - (5 NNs) [JEPA world model (latent predictive representation)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA). State becomes learned + predictive; enables simulation, imagination, planning. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 
