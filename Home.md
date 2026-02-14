@@ -35,7 +35,7 @@
     - internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
     - internal deterministic functions (f(x)) that define world physics. 
 
-<img width="419" height="109" alt="image" src="https://github.com/user-attachments/assets/56444fae-de3b-4f4a-9ec8-897d1065db6d" /> 
+<img width="416" height="105" alt="image" src="https://github.com/user-attachments/assets/5f51a172-a422-4f50-aa14-a224272b24c8" />
 
 - **ZAI 3b — Robotic control agents (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. 
  
