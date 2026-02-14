@@ -87,7 +87,7 @@ ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object r
 (AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN).
 Note: For drone building part, FPV and Pixhawk builds, see EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone). 
 
-<img width="332" height="74" alt="image" src="https://github.com/user-attachments/assets/329ef960-1ded-49b0-bff3-2a936533ca0a" />
+<img width="500" height="111" alt="image" src="https://github.com/user-attachments/assets/329ef960-1ded-49b0-bff3-2a936533ca0a" />
 
 
   - 1b Autonomous flight (AGENT (+Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI)). For details see  EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy).  <br>   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />    
