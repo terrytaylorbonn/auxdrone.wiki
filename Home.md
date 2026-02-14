@@ -4,7 +4,7 @@
 
 This wiki documents my work with AI (for a video summary see Youtube video (TODO)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
-*Note: One of the core concepts for AI is the UFA (universal function approximator). This the best description of what an LLM transformer (TF) really is). The logic of many functions can be described as normal equations. But some (such as the meaning of language) are far too complex. So a NN (neural network) is used as a UFA to "compute" the response to a prompt. 
+*Note: One of the core concepts for AI is the UFA (universal function approximator). This the best description of what an LLM transformer (TF) really is). The logic of many functions can be described as normal equations. But some (such as the meaning of language) are far too complex. So a NN (neural network) is used as a UFA to "compute" the response to a prompt.*
 
 <br>
 
