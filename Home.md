@@ -1,4 +1,4 @@
-26.0213 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0214 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -78,16 +78,19 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
-### **PHASE 1 (2023-2024): DRONES and WEBSITE DEV** (my first usage of LLMs/CNNs)
+### **PHASE 1b (2024): WEBSITE DEV** (my first programming with LLMs)
 
-<!-- 1111111111111111114444444444444444444444444444444444444444444444444444444444 -->
+<!-- 111111111111111111bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
 - ZAI 1.4 — [Tech (MERN) stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/Tech-stacks). The drone (ZAI 1) market was saturated, working in Ukraine was not the best idea, and I was spending all my time on debugging open source SW and Chinese components. I shifted focus to refreshing my website dev skills.  I focused mainly on MERN stacks (but rather unexpectedly, my interest quickly shifted to the AI tools (LLMs, ChatGPT) I was using to quickly create MERN stacks).
 
    <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/ba571c7d-1794-4ad8-a8e1-5928df420aa5" />
 
+### **PHASE 1a (2023-2024): DRONES** (my first programming with AI (CNNs))
 
-<!-- 1111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
+(AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN)
+
+<!-- 11111111111111111111111aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
 - ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine. 
   - 1.1 Drone simulation.
