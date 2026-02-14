@@ -1,4 +1,4 @@
-26.0208 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0214 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -6,7 +6,7 @@ I plan to "distill" a set of books from my wiki/[docx content](https://drive.goo
 - xx book 1 (phase 1) DRONES?? (probably not)
 - book 2 (phase 2) LLM intelligence (AI) (iAgent + TF)
 - book 3 (phase 3) Robotic intelligence (RI + AI).
-- ?? book 4 (phase 4) GI (genuine intelligence). This book will only be my learning material... I'm not sure how I could possibly do any demos for such a topic.
+- ?? book 4 (phase 4) [GI](https://github.com/terrytaylorbonn/auxdrone/wiki/GI) (genuine intelligence). This book will only be my learning material... I'm not sure how I could possibly do any demos for such a topic.
 
 <br><br>
 
