@@ -36,8 +36,6 @@
     - internal deterministic functions (f(x)) that define world physics. 
    <img width="194" height="153" alt="image" src="https://github.com/user-attachments/assets/15d4514b-57e7-4608-b9ed-fb13099c6667" /> 
 
- 
-
 - **ZAI 3b — Robotic control agents (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. 
  
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> 
@@ -63,12 +61,9 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
   - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
    <img width="145" height="162" alt="image" src="https://github.com/user-attachments/assets/dc3c9678-88f4-49e3-a455-15d05810be47" />
 
-
-
 - **ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)**. An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
 
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
- 
 
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
@@ -86,15 +81,10 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine 
 (AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN).
 
-
-  - 1b Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID).  <br>   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />
+  - 1b Autonomous flight (Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI). For details see  EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy),  <br>   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />
   - 1a1 Drone simulation / FPV and Pixhawk builds.  EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone).  <br>  <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" /> 
+  - EPIC 3 - [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog), [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). 
   - 1a Image CNNs (vision AI used on drones). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something).  <br>   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" /> 
-
-
-
-
-
 
 <br>
 
