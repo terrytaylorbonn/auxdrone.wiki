@@ -84,7 +84,8 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 
 ### **PHASE 1 (2023-2024): DRONES** (my first programming with AI (CNNs))
 
-ZAI 1 — [AI Drones](AI-drone-overview). The goal was to build AI (CNN object recognition) drones in Ukraine 
+**SUMMARY [AI Drones](AI-drone-overview):** 
+The goal was to build AI (CNN object recognition) drones in Ukraine 
 (AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN).
 Note: For drone building part, FPV and Pixhawk builds, see EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone). 
 
