@@ -2,17 +2,38 @@
 
 ------------------------------
 
-# 26.0215 inventory of RAI demo docx's
+The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). THIS IS A WIP.
 
-The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content. Things were pretty chaotic at the beginning. I slowly started to reorg things. There are a total of about 70 demos.  The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). THIS IS A WIP.
+# 26.0215 Demo summary
 
-<br>
+The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content. Things were pretty chaotic at the beginning. I slowly started to reorg things. There are a total of about 70 demos.  
 
 ### #510 docx (overview and planning)
 
 <img width="499" height="45" alt="image" src="https://github.com/user-attachments/assets/f6f6b1ca-0ee1-4e74-8d63-06d0b0ae5d91" />
 
+
+
 <br>
+
+### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
+
+<img width="387" height="131" alt="image" src="https://github.com/user-attachments/assets/560e3714-bd37-463d-9ea8-c9090e938e77" />
+
+<img width="550" height="458" alt="image" src="https://github.com/user-attachments/assets/86228aff-47ca-4cbc-84e9-f7bbd75f5fc9" />
+Interpretation Rule (Simple)
+- Explicit state → Bucket 2
+- NN helps explicit state → Bucket 4
+- Latent state replaces explicit → Bucket 5
+
+
+------------------------------
+
+PRE
+
+<br>
+
+
 
 ### #500 - #503 set-1 of initial docs (chaotic)
 
@@ -27,14 +48,6 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 <img width="579" height="212" alt="image" src="https://github.com/user-attachments/assets/f937af32-07ba-4484-b2ae-50996a70bc99" />
 
 <img width="550" height="448" alt="image" src="https://github.com/user-attachments/assets/e3cb9911-4a71-4ee6-8699-444de632a293" />
-
-<br>
-
-### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
-
-<img width="387" height="131" alt="image" src="https://github.com/user-attachments/assets/560e3714-bd37-463d-9ea8-c9090e938e77" />
-
-<img width="550" height="458" alt="image" src="https://github.com/user-attachments/assets/86228aff-47ca-4cbc-84e9-f7bbd75f5fc9" />
 
 
 <br>
