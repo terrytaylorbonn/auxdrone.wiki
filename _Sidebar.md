@@ -9,7 +9,7 @@ Phase 5 [GI](GI)
 Phase 4 Study, [books](AI-books), and blogs (FUTURE) 
 
 
-**Phase 3 [Robotic AI demos](Robotic-AI-demos) (CURRENT)**
+**Phase 3 [Robotic AI](Robotic-AI-demos) (CURRENT)**
 
 <!-- mirror AI-tech-stack-sandbox-overview 
 - [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)
@@ -149,7 +149,7 @@ ZAI 1.4 [Tech (MERN) stacks](Tech-stacks) (PAST)
 
 <!-- ------------------------------------------- -->
 
-Phase 1 [AI DRONE EPICS](AI-drone-overview) (PAST)
+Phase 1 [AI drone epics](AI-drone-overview) (PAST)
 - [Getting into the air ASAP](Getting-into-the-air-ASAP)
 - [Reference](Reference)
 - Epics
