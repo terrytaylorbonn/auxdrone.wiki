@@ -17,7 +17,7 @@ Phase 1 [AI drones](AI-drone-overview) (2023-2024)
   - 7 – [Mission platforms / spec projects](Epic-7-Mission-platforms-and-special-projects)
   - 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky) -->
 
-Phase 2 [AI LLM stacks](AI-stacks) (2024-2025)
+Phase 2 [LLM stacks](AI-stacks) (2024-2025)
 
 <!-- 
 - 2.2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
@@ -29,7 +29,7 @@ Phase 2 [AI LLM stacks](AI-stacks) (2024-2025)
   - [Tech (MERN) stacks](Tech-stacks)
 -->
 
-**Phase 3 [Robotic AI](Robotic-AI-demos) (CURRENT)**
+**Phase 3 [Robotic intelligence](Robotic-AI-demos) (CURRENT)**
 
 Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), and [blogs](https://www.youtube.com/@ziptieai) (FUTURE) 
 
