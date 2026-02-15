@@ -43,6 +43,8 @@ The following diagram shows the core LLM components (input -> computation -> out
 The following diagram shows the core RI components (input -> computation -> output). For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos).
 
 <img width="416" height="105" alt="image" src="https://github.com/user-attachments/assets/5f51a172-a422-4f50-aa14-a224272b24c8" />
+<img width="490" height="120" alt="image" src="https://github.com/user-attachments/assets/da9033cd-bb79-4b14-80a9-ac71bf8e1a94" />
+
 
 - 3.1 Robotic control agent. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. See [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> 
 - 3.2 CNN / ViT features, detection, segmentation (no model dynamics, world model, state, dynamics, or belief). <br> <img width="84" height="67" alt="image" src="https://github.com/user-attachments/assets/335acc94-68a6-4490-b32e-e4ba29612f23" />  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
