@@ -8,11 +8,11 @@
 
 The following describes in detail the current robotics AI docxs on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content. Things were pretty chaotic at the beginning. I slowly started to reorg things. There are a total of about 70 demos.  
 
+<br>
+
 ### #510 docx (overview and planning)
 
 <img width="499" height="45" alt="image" src="https://github.com/user-attachments/assets/f6f6b1ca-0ee1-4e74-8d63-06d0b0ae5d91" />
-
-
 
 <br>
 
