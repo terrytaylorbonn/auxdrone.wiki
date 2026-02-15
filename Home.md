@@ -38,9 +38,9 @@ The following diagram shows the core LLM components (input -> computation -> out
 
 ### **PHASE 3 (2026): Robotic intelligence (RI)** (current focus) 
 
-The following diagram shows the core RI components (input -> computation -> output). See [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos).
+*(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.*
 
-Note: (1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.
+The following diagram shows the core RI components (input -> computation -> output). See [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos).
 
 <img width="416" height="105" alt="image" src="https://github.com/user-attachments/assets/5f51a172-a422-4f50-aa14-a224272b24c8" />
 
