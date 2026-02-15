@@ -12,10 +12,9 @@ This wiki documents my work with AI (for a video summary see Youtube video (TODO
 
 I built AI (CNN object recognition) drones while in the USA and Ukraine. The initial flight tests were in my kitchen workshop (see [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)). 
 
+The following diagram shows the core AI components.
+
 <img width="407" height="92" alt="image" src="https://github.com/user-attachments/assets/01df3109-5f88-428b-b593-575afbc95e41" />
-
-The core AI components were the following:
-
 
   - 1b Autonomous flight (AGENT (+Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI)). For details see  EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy).  <br>   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />    
   - 1a Deterministic (functions) and UFA (NN) sensors
