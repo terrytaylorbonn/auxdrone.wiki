@@ -26,6 +26,11 @@ These are my core convictions on AI:
 
 <br>
 
+
+
+
+<!-- 
+
 ## 2 (future) Genuine intelligence (GI) 
 
 But GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness; the very term "artificial intelligence" is a misnomer; intelligence can not be artificial). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will closely mimic 3d biological NN structures (the comparison of GPU math to biological neural networks is a gross oversimplification). 
@@ -50,6 +55,7 @@ But GI platforms will
 
 *AI is disruption. GI will be the end game.*
 
+--> 
 <br>
 <br>
 
