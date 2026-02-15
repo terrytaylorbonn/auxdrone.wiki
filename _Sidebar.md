@@ -36,13 +36,13 @@ ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA) (PAST)
 
 ZAI 2 [AI LLM stacks](AI-stacks) (PAST)
 
-- 2.2 (2.2a) [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
+- 2.2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 2.3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
 - **2.4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)**
 - 2.6 [Agent/LLM input docs](LLM-stacks-%5C-6-Scraped-docs) 
-- 2.5 [Human reader docs](LLM-stacks-%5C-5-Published-docs)
+- 2.5 [Published docs](LLM-stacks-%5C-5-Published-docs)
   - [Test websites](LLM-stacks-%5C-Websites)
-
+  - [Tech (MERN) stacks](Tech-stacks)
 
 <!--
 
@@ -122,13 +122,14 @@ ZAI 2 [AI LLM stacks](AI-stacks) (PAST)
 
 
 
-<!-- ------------------------------------------- -->
+<!-- ------------------------------------------- 
 
 ZAI 1.4 [Tech (MERN) stacks](Tech-stacks) (PAST)
 - [Gdrive lab notes](https://drive.google.com/drive/folders/1hiC8sKqxB067ZZt3UxdvuwGliNOVj45I)
 - D0 [Stack concepts](Stack-concepts)
-- D1 [Stack deployments](Stack-deployments) <!-- = FE+(BE)+(DB) -->
+- D1 [Stack deployments](Stack-deployments) - = FE+(BE)+(DB) -
 - D2 [Stack docs](Main-doc-deployments)
+-->
 
 <!-- 
   - 3.3 [Other](LLM-stacks-%5C-3.3-Hackathons-other) (Git, etc)
