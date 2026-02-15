@@ -6,8 +6,7 @@
 
 Phase 5 [GI](GI) 
 
-Phase 4 Study, [books](AI-books), and blogs (FUTURE) 
-
+Phase 4 Study, [books](AI-books), and [blogs](https://www.youtube.com/@ziptieai) (FUTURE) 
 
 **Phase 3 [Robotic AI](Robotic-AI-demos) (CURRENT)**
 
