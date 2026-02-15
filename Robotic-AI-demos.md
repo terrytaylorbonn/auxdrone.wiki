@@ -18,13 +18,17 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 
 ### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
 
+ 
+- #522 Explicit state → Bucket 2
+- #523 NN helps explicit state → Bucket 4
+- #524 Latent state replaces explicit → Bucket 5
+
+
 <img width="387" height="131" alt="image" src="https://github.com/user-attachments/assets/560e3714-bd37-463d-9ea8-c9090e938e77" />
 
 <img width="550" height="458" alt="image" src="https://github.com/user-attachments/assets/86228aff-47ca-4cbc-84e9-f7bbd75f5fc9" />
-Interpretation Rule (Simple)
-- Explicit state → Bucket 2
-- NN helps explicit state → Bucket 4
-- Latent state replaces explicit → Bucket 5
+
+
 
 
 ------------------------------
