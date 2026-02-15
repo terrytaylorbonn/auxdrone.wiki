@@ -2,23 +2,33 @@
 
 ------------------------------
 
-26.0215
+# 26.0215 inventory of RAI docx's
 
 The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content. Things were pretty chaotic at the beginning. I slowly started to reorg things. There are a total of about 70 demos.  The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 
 
-## #510 docx (overview and planning)
+### #510 docx (overview and planning)
 
 <img width="532" height="46" alt="image" src="https://github.com/user-attachments/assets/5aa6e817-2532-40b3-ba16-ae22535435af" />
 
-## #500 - #503 set-1 of initial docs (chaotic)
+### #500 - #503 set-1 of initial docs (chaotic)
 
-## #511 - #515 set-2 (reorg'd first set)
+<img width="562" height="169" alt="image" src="https://github.com/user-attachments/assets/8b9ae4d4-91b4-4373-a470-e5ae001e94cb" />
 
-## #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
+### #511 - #515 set-2 (reorg'd first set)
 
+<img width="579" height="212" alt="image" src="https://github.com/user-attachments/assets/f937af32-07ba-4484-b2ae-50996a70bc99" />
+
+### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
 
 <img width="354" height="128" alt="image" src="https://github.com/user-attachments/assets/b700e5e8-09ee-4fe7-b21b-8eee8d83077d" />
+
+<br>
+
+------------------------------
+------------------------------
+
+<br>
 
 
 ## 26.0213
@@ -31,9 +41,11 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 See also ZAI 2.3 [TF vision (JEPA)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA)
 
 
-------------------------------
 
 ## OLD
+
+
+
 
 The first chapter "The goal of these demos" in docx [#503_3_robotics_AI_JEPA_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) describes the main concept that robotic AI is basically 2 things
 - "traditional" AI such as LLMs, CNNs, ViTs. GPU-based.
