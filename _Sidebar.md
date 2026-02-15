@@ -4,7 +4,7 @@
 
 <!-- ------------------------------------------- -->
 
-Phase 5 [GI](GI) (FUTURE) 
+Phase 5 [GI](GI) 
 
 Phase 4 Study, [books](AI-books), and blogs (FUTURE) 
 
