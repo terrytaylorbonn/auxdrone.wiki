@@ -16,10 +16,10 @@ The following describes in detail the current robotics AI docxs on the [gdrive](
 
 <br><br>
 
-### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
+### #522, #524, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
  
 - #522 Explicit state
-- #523 NN helps explicit state 
+- #524 NN helps explicit state 
 - #524 Latent state replaces explicit
 
 <img width="387" height="131" alt="image" src="https://github.com/user-attachments/assets/560e3714-bd37-463d-9ea8-c9090e938e77" />
