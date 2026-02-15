@@ -29,7 +29,7 @@ I built AI (CNN object recognition) drones while in the USA and Ukraine. The ini
 
 The following diagram shows the core LLM components (input -> computation -> output). 
 
-<img width="443" height="100" alt="image" src="https://github.com/user-attachments/assets/fc5c7c53-ec7c-436c-9c8c-d7b374bc3bf6" />
+<img width="523" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" />
 
 - **ZAI 2b — External agent (binary programmed logic). [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** shows demos of local local agents for self-deployed LLMs. The agent basically allows you to control the LLM programmatically (instead of typing in chat prompts). 
 
