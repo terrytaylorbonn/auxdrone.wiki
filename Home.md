@@ -52,7 +52,7 @@ The following diagram shows the core RI components (input -> computation -> outp
 
 <br>
 
-### **PHASE 4 (FUTURE): Study, [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), and blogs**
+### **PHASE 4 (FUTURE): Study, [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), and [blogs](https://www.youtube.com/@ziptieai)**
 
 What I have accomplished so far (with only GPT for assistance) serves as (1) the basis for studying robotics/AI at a university, (2) writing a few [books about AI](AI-books) (distilled from the docx [lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), and/or (3) making Youtube AI videos. <br> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
