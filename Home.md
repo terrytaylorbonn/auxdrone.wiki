@@ -38,40 +38,27 @@ The following diagram shows the core LLM components (input -> computation -> out
 
 ### **PHASE 3 (2026): Robotic intelligence (RI)** (current focus) 
 
-THe following diagram shows the core LLM components (input -> computation -> output). 
+Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. 
+
+The following diagram shows the core RI components (input -> computation -> output). See [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos).
 
 <img width="416" height="105" alt="image" src="https://github.com/user-attachments/assets/5f51a172-a422-4f50-aa14-a224272b24c8" />
 
-- **ZAI 3b — Robotic control agents (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. ///// - (3b) "Agents" . They interface between the external world and the AI "sensors". 
+- 3.1 Robotic control agent. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. See [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> 
 
- 
-   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> 
+- 3.2 CNN Perception from raw pixels; CNN / ViT features, detection, segmentation (but don’t model dynamics; CNN/ViT features, no world model, No state, no dynamics, no belief). <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
-<!-- 333333333333333333aaaaaa11111111111111111111111111111111111111111111111111111111111 -->
+- 3.5 JEPA Sensor ++ Simulation ("imagination") (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**.  (5 NNs; for demos see [#525_RAI-5_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) [JEPA world model (latent predictive representation)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA). State becomes learned + predictive; enables simulation, imagination, planning. SIMULATION would be like "testing" prompt seqs in LLM, then choosing the best one based on output (for Robot, you want to research the results of actions before actually sending implementing those actions). //// internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
-- **ZAI 3a1 — JEPA Sensor ++ Simulation ("imagination") (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**.  (5 NNs; for demos see [#525_RAI-5_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) [JEPA world model (latent predictive representation)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA). State becomes learned + predictive; enables simulation, imagination, planning. SIMULATION would be like "testing" prompt seqs in LLM, then choosing the best one based on output (for Robot, you want to research the results of actions before actually sending implementing those actions). //// internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- 3.3 Kalman. for demos see [#522_RAI-2_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) Deterministic world state (explicit belief). Explicit math world (Geometry, tracking, Kalman-style state, occlusion, persistence). /// internal deterministic functions (f(x)) that define world physics.  <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
-
-<!-- 333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
-
-- **ZAI 3a — Robotic sensor (world model NN or deterministic function) demos (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**. Drones (ZAI 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated (making functionality like uncertainty-aware belief maintenance a core requirement). 
-  - (4 NNs; for demos see [#524_RAI-4_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) Neural assist (correction / uncertainty / measurement learning). NNs that improve state estimation. NN improves belief quality but does not replace explicit state. residuals. <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
-  - (2 FUNCTIONS; for demos see [#522_RAI-2_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) Deterministic world state (explicit belief). Explicit math world (Geometry, tracking, Kalman-style state, occlusion, persistence). /// internal deterministic functions (f(x)) that define world physics.  <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
-  - (1 NNs) Perception from raw pixels; CNN / ViT features, detection, segmentation (but don’t model dynamics; CNN/ViT features, no world model, No state, no dynamics, no belief). <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
-
-
-
-
-<!-- 44444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
-
+- 3.4 NNs; for demos see [#524_RAI-4_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) Neural assist (correction / uncertainty / measurement learning). NNs that improve state estimation. NN improves belief quality but does not replace explicit state. residuals. <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 <br>
 
 ### **PHASE 4 (FUTURE 2027++)**
 
-Working with ChatGPT has been quite rewarding. However, at some point I in the near future I hope what I have accomplished so far could serve as the basis for studying robotics engineering or AI at a university. A second option would be writing a few [books about AI](AI-books) (distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) or making Youtube videos.
- 
-   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
+Working with ChatGPT has been quite rewarding. However, at some point I in the near future I hope what I have accomplished so far could serve as the basis for studying robotics engineering or AI at a university. A second option would be writing a few [books about AI](AI-books) (distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) or making Youtube videos. <br> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
 
 
