@@ -8,7 +8,7 @@ This wiki documents my work with AI (for a video summary see Youtube video (TODO
 
 <br>
 
-### **PHASE 1 (2023-2024): DRONES** (my first programming with AI (CNNs))
+### **PHASE 1 (2023-2024): DRONES** (CNNs)
 
 **SUMMARY [AI Drones](AI-drone-overview):** 
 The goal was to build AI (CNN object recognition) drones in Ukraine 
