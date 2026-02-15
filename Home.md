@@ -52,18 +52,20 @@ The following diagram shows the core LLM components (input -> computation -> out
 
 **SUMMARY:** RI is 
 - Input -> computation -> output. Simulation of intelligent comprehension of the external world (there is no real intelligence).
-- (3b) "Agents" . They interface between the external world and the AI "sensors". 
-- (3a) AI "sensors" 
-    - internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
-    - internal deterministic functions (f(x)) that define world physics. 
 
 <img width="416" height="105" alt="image" src="https://github.com/user-attachments/assets/5f51a172-a422-4f50-aa14-a224272b24c8" />
 
-- **ZAI 3b — Robotic control agents (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. 
+- **ZAI 3b — Robotic control agents (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**. The agent perceives the state of the external world, imagines action results using its own internal world model, chooses an action, and then interacts with the external world via actuators. ///// - (3b) "Agents" . They interface between the external world and the AI "sensors". 
+
  
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" /> 
 
 <!-- 333333333333333333aaaaaa11111111111111111111111111111111111111111111111111111111111 -->
+
+- (3a) AI "sensors" 
+    - internal NN world models (JEPA) (inputs->iAgent->TF and TF->iAgent->outputs) (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
+    - internal deterministic functions (f(x)) that define world physics. 
+
 
 - **ZAI 3a1 — JEPA Sensor ++ Simulation ("imagination") (see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos))**.  
   - (5 NNs; for demos see [#525_RAI-5_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) [JEPA world model (latent predictive representation)](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA). State becomes learned + predictive; enables simulation, imagination, planning. SIMULATION would be like "testing" prompt seqs in LLM, then choosing the best one based on output (for Robot, you want to research the results of actions before actually sending implementing those actions). <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
