@@ -37,7 +37,7 @@ Phase 5 [GI](GI)
 
 
 
-[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Substack](https://substack.com/@ziptieai), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories), [Youtube](https://www.youtube.com/@ziptieai), [ZiptieAI.com](https://ziptieai.com/), [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki), [docs3.ZiptieAI.com](https://docs3.ziptieai.com/)
+[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO),  [Git](https://github.com/terrytaylorbonn?tab=repositories),[Substack](https://substack.com/@ziptieai), [Youtube](https://www.youtube.com/@ziptieai), [ZiptieAI.com](https://ziptieai.com/), [docs3.ZiptieAI.com](https://docs3.ziptieai.com/)
 
 <!-- =============================================================================== -->
 
