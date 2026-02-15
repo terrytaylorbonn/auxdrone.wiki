@@ -2,14 +2,14 @@
 
 ------------------------------
 
-# 26.0215 inventory of RAI docx's
+# 26.0215 inventory of RAI demo docx's
 
 The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content. Things were pretty chaotic at the beginning. I slowly started to reorg things. There are a total of about 70 demos.  The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 
 
 ### #510 docx (overview and planning)
 
-<img width="499" height="43" alt="image" src="https://github.com/user-attachments/assets/f6f6b1ca-0ee1-4e74-8d63-06d0b0ae5d91" />
+<img width="250" height="22" alt="image" src="https://github.com/user-attachments/assets/f6f6b1ca-0ee1-4e74-8d63-06d0b0ae5d91" />
 
 
 ### #500 - #503 set-1 of initial docs (chaotic)
