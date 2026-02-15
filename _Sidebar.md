@@ -6,7 +6,7 @@
 
 Phase 5 [GI](GI) 
 
-Phase 4 Study, [books](AI-books), and [blogs](https://www.youtube.com/@ziptieai) (FUTURE) 
+Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), and [blogs](https://www.youtube.com/@ziptieai) (FUTURE) 
 
 **Phase 3 [Robotic AI](Robotic-AI-demos) (CURRENT)**
 
