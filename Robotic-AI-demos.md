@@ -1,6 +1,29 @@
-26.0213 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0215 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes ([Gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 ------------------------------
+
+26.0215
+
+The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content.  
+
+Things were pretty chaotic at the beginning. I slowly started to reorg things. 
+
+THere are a total of about 70 demos.  The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
+
+
+## #510 docx (overview and planning)
+
+<img width="532" height="46" alt="image" src="https://github.com/user-attachments/assets/5aa6e817-2532-40b3-ba16-ae22535435af" />
+
+## #500 - #503 set-1 of initial docs (chaotic)
+
+## #511 - #515 set-2 (reorg'd first set)
+
+## #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
+
+
+<img width="354" height="128" alt="image" src="https://github.com/user-attachments/assets/b700e5e8-09ee-4fe7-b21b-8eee8d83077d" />
+
 
 ## 26.0213
 
