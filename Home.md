@@ -8,12 +8,9 @@ This wiki documents my work with AI (for a video summary see Youtube video (TODO
 
 <br>
 
-### **PHASE 1 (2023-2024): DRONES** (CNNs)
+### **PHASE 1 (2023-2024): [AI Drones](AI-drone-overview)**
 
-**SUMMARY [AI Drones](AI-drone-overview):** 
-The goal was to build AI (CNN object recognition) drones in Ukraine 
-(AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN).
-Note: For drone building part, FPV and Pixhawk builds, see EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone). 
+I built AI (CNN object recognition) drones while in the USA and Ukraine. The initial flight tests were in my kitchen workshop (see [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone). 
 
 <img width="407" height="92" alt="image" src="https://github.com/user-attachments/assets/01df3109-5f88-428b-b593-575afbc95e41" />
 
