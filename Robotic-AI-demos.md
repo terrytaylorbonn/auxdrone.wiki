@@ -22,7 +22,7 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 
 ### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
 
-<img width="354" height="128" alt="image" src="https://github.com/user-attachments/assets/b700e5e8-09ee-4fe7-b21b-8eee8d83077d" />
+<img width="387" height="131" alt="image" src="https://github.com/user-attachments/assets/560e3714-bd37-463d-9ea8-c9090e938e77" />
 
 <br>
 
