@@ -4,7 +4,7 @@
 
 
 
-# 26.0215 Demos summary
+## 26.0215 Demos summary
 
 The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). THIS IS A WIP.
 
@@ -31,14 +31,18 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 <img width="550" height="458" alt="image" src="https://github.com/user-attachments/assets/86228aff-47ca-4cbc-84e9-f7bbd75f5fc9" />
 
 
+<br>
+<br>
 
 
 ------------------------------
 
-PRE
+
 
 <br>
+<br>
 
+## Previous docx's
 
 
 ### #500 - #503 set-1 of initial docs (chaotic)
@@ -57,15 +61,13 @@ PRE
 
 
 <br>
-<br>
-<br>
+
 
 ------------------------------
-------------------------------
+
 
 <br>
-<br>
-<br>
+
 
 
 
