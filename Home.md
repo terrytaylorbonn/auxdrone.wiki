@@ -22,6 +22,8 @@ The following diagram shows the core AI components.
     - [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). Very complex (dealing with actual equations). <br> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 
+<br>
+
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
 ### **PHASE 2 (2024-2025): LLMs**. 
@@ -46,6 +48,9 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
    <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+
+
+<br>
 
 ### **PHASE 3 (2026): Robotic intelligence (RI)**. This the current focus. 
 
@@ -79,6 +84,9 @@ The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more ef
 
 
 <!-- 44444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
+
+
+<br>
 
 ### **PHASE 4 (FUTURE 2027++)**
 
