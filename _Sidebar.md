@@ -9,7 +9,7 @@ ZAI 5 [GI](GI) (FUTURE)
 ZAI 4 [ZAI books](AI-books) (FUTURE) 
 
 
-**ZAI 3 [Robotic AI demos](Robotic-AI-demos) (CURRENT)**
+**Phase 3 [Robotic AI demos](Robotic-AI-demos) (CURRENT)**
 
 <!-- mirror AI-tech-stack-sandbox-overview 
 - [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)
