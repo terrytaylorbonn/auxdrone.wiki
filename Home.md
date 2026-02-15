@@ -31,11 +31,11 @@ The following diagram shows the core LLM components (input -> computation -> out
 
 <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" />
 
-- **ZAI 2b — External agent (binary programmed logic). [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** shows demos of local local agents for self-deployed LLMs. The agent basically allows you to control the LLM programmatically (instead of typing in chat prompts). 
+- 2.1 External agent (binary programmed logic). The agent allows control of the LLM programmatically (instead of typing in chat prompts). [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) shows demos of local local agents for self-deployed LLMs. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
 
-- An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). - (2b) "iAgents" (internal model agents) that interface between input and TF.
+- 2.2 An LLM has an internal agent (iAgent) that controls the UFA sensor (TF). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
 
-   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
+<!-- openAI logo + light bulb explanation  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> -->
 
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
