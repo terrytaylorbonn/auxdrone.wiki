@@ -34,11 +34,13 @@ The following diagram shows the core LLM components (input -> computation -> out
 
 - **ZAI 2b — External agent (binary programmed logic). [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** shows demos of local local agents for self-deployed LLMs. The agent basically allows you to control the LLM programmatically (instead of typing in chat prompts). 
 
+- An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). - (2b) "iAgents" (internal model agents) that interface between input and TF.
+
    <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
 
 <!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
-- **ZAI 2a — UFA sensors: transformers (TFs):** An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence.   Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models"). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor". ///   - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic  ////   - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
+- **ZAI 2a — UFA sensor-transformer (TFs):**  Language TFs are the core AI NN inside LLMs. You input a prompt and you get a response. The relationship betweent prompt and response is so complex that it can only be defined by a UFA NN.   
 
 
 
