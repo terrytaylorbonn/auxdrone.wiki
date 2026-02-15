@@ -4,7 +4,7 @@
 
  ------------------------------------------- -->
 
-Phase 1 [AI drone epics](AI-drone-overview) (2023-2024)
+Phase 1 [AI drones](AI-drone-overview) (2023-2024)
 
 <!-- - [Getting into the air ASAP](Getting-into-the-air-ASAP)
 - [Reference](Reference)
