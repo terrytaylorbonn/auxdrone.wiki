@@ -9,13 +9,13 @@
 - [Getting into the air ASAP](https://github.com/terrytaylorbonn/auxdrone/wiki/Getting-into-the-air-ASAP)
 - [Reference](https://github.com/terrytaylorbonn/auxdrone/wiki/Reference)
 - Epics
-- 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone)
-- 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)
-- 3 - [Add AI to Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-3-Add-AI-to-Pixhawk-drone)
-- 4 – [Basic Autonomy](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-4-Basic-autonomy)
-- 5 – [Advanced Autonomy](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-5-Advanced-autonomy)
-- 7 – [Mission platforms / spec projects](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-7-Mission-platforms-and-special-projects)
-- 8 – [PITS (Pie in the sky)](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-8-PITS-Pie-in-the-sky)
+  - 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone)
+  - 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)
+  - 3 - [Add AI to Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-3-Add-AI-to-Pixhawk-drone)
+  - 4 – [Basic Autonomy](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-4-Basic-autonomy)
+  - 5 – [Advanced Autonomy](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-5-Advanced-autonomy)
+  - 7 – [Mission platforms / spec projects](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-7-Mission-platforms-and-special-projects)
+  - 8 – [PITS (Pie in the sky)](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-8-PITS-Pie-in-the-sky)
 
 
 -------------
