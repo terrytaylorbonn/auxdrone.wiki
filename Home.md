@@ -38,7 +38,7 @@ The following diagram shows the core LLM components (input -> computation -> out
 
 ### **PHASE 3 (2026): Robotic intelligence (RI)** (current focus) 
 
-THe following diagram shows the core LLM comonents (Input -> computation -> output). 
+THe following diagram shows the core LLM components (input -> computation -> output). 
 
 <img width="416" height="105" alt="image" src="https://github.com/user-attachments/assets/5f51a172-a422-4f50-aa14-a224272b24c8" />
 
