@@ -14,16 +14,12 @@ I built AI (CNN object recognition) drones while in the USA and Ukraine. The ini
 
 <img width="560" height="125" alt="image" src="https://github.com/user-attachments/assets/148ca004-565b-40a4-ad83-85f7a9df0ddb" />
 
-
 - 1.1 The drone itself contained a STM32 FC (flight controller), sensors (air pressure, GPS, etc), and ESC (electronic speed control) for the propellers. For details see [Basic Autonomy](Epic-4-Basic-autonomy).  <br>   <img width="78" height="76" alt="image" src="https://github.com/user-attachments/assets/19c29ff3-57c6-457f-9c40-0f5112987461" />  <img width="66" height="70" alt="image" src="https://github.com/user-attachments/assets/85449821-98b8-4622-bf28-4d46eafa4577" />    
 - 1.2 The Nvidia Jetson Nano companion computer (CC) for AI. For details see [Advanced Autonomy](Epic-5-Advanced-autonomy).  <br>  <img width="108" height="77" alt="image" src="https://github.com/user-attachments/assets/c69041ef-1a29-4138-ad92-7ae070339320" />    
 - 1.3 Deterministic (functions such as Kalman) for object tracking. Implementing these algorithms in code was more complicated than simply calling a UFA NN API. For details see [Kalman algorithm](15.1-AI-Kamikadze).  <br> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 - 1.4 The CC had an Nvidia GPU that hosted the CNN (for image recognition). The input is pixel data from the camera and the output is classification of an object (the camera+CC is basically a sensor). For details see [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone) and [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog).  <br>   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" /> 
 
-
 <br>
-
-<!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
 ### **PHASE 2 (2024-2025): LLMs** 
 
@@ -32,20 +28,10 @@ The following diagram shows the core LLM components (input -> computation -> out
 <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" />
 
 - 2.1 External agent (binary programmed logic). The agent allows control of the LLM programmatically (instead of typing in chat prompts). [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) shows demos of local local agents for self-deployed LLMs. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
-
 - 2.2 An LLM has an internal agent (iAgent) that controls the UFA sensor (TF). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- 2.3 UFA sensor-transformer (TF) is the core AI NN inside LLMs. You input a prompt and you get a response. The relationship betweent prompt and response is so complex that it can only be defined by a UFA NN. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
-<!-- openAI logo + light bulb explanation  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> -->
-
-<!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
-
-- **ZAI 2a — UFA sensor-transformer (TFs):**  Language TFs are the core AI NN inside LLMs. You input a prompt and you get a response. The relationship betweent prompt and response is so complex that it can only be defined by a UFA NN.   
-
-
-
-   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
-
-<!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+<!-- openAI logo + light bulb explanation  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" />  <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" />  -->
 
 
 <br>
