@@ -497,7 +497,7 @@ old
 
 <!-- ------------------------------------------- -->
 
-**[SANDBOX JUNK](https://github.com/terrytaylorbonn/auxdrone/wiki/SANDBOX-JUNK)**
+**[(other)](https://github.com/terrytaylorbonn/auxdrone/wiki/SANDBOX-JUNK)**
 
 <br>
 
