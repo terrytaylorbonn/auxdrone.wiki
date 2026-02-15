@@ -26,7 +26,7 @@ The following diagram shows the core AI components.
 
 <!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
-### **PHASE 2 (2024-2025): LLMs**. 
+### **PHASE 2 (2024-2025): LLMs** 
 
 The following diagram shows the core LLM components (input -> computation -> output). 
 
@@ -48,7 +48,7 @@ The following diagram shows the core LLM components (input -> computation -> out
 
 <br>
 
-### **PHASE 3 (2026): Robotic intelligence (RI)**. This the current focus. 
+### **PHASE 3 (2026): Robotic intelligence (RI)** (current focus) 
 
 THe following diagram shows the core LLM comonents (Input -> computation -> output). 
 
