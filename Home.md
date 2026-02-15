@@ -21,7 +21,7 @@ I built AI (CNN object recognition) drones while in the USA and Ukraine. The ini
 
 <br>
 
-### **PHASE 2 (2024-2025): LLMs** 
+### **PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** 
 
 The following diagram shows the core LLM components (input -> computation -> output).  See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for demos of deployed LLMs.
 
