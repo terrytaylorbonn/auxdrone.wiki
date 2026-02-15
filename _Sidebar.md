@@ -5,7 +5,8 @@
  ------------------------------------------- -->
 
 Phase 1 [AI drone epics](AI-drone-overview) (PAST)
-- [Getting into the air ASAP](Getting-into-the-air-ASAP)
+
+<!-- - [Getting into the air ASAP](Getting-into-the-air-ASAP)
 - [Reference](Reference)
 - Epics
   - 1 - [Build/fly FPV drone](Epic-1-Build-and-fly-FPV-drone)
@@ -14,10 +15,11 @@ Phase 1 [AI drone epics](AI-drone-overview) (PAST)
   - 4 – [Basic Autonomy](Epic-4-Basic-autonomy)
   - 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy)
   - 7 – [Mission platforms / spec projects](Epic-7-Mission-platforms-and-special-projects)
-  - 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky)
+  - 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky) -->
 
 Phase 2 [AI LLM stacks](AI-stacks) (PAST)
 
+<!-- 
 - 2.2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 2.3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
 - **2.4 [GPT/CPLT demos (NEW)](LLM-stacks-%5C-4-CPLT-demos)**
@@ -25,6 +27,7 @@ Phase 2 [AI LLM stacks](AI-stacks) (PAST)
 - 2.5 [Published docs](LLM-stacks-%5C-5-Published-docs)
   - [Test websites](LLM-stacks-%5C-Websites)
   - [Tech (MERN) stacks](Tech-stacks)
+-->
 
 **Phase 3 [Robotic AI](Robotic-AI-demos) (CURRENT)**
 
