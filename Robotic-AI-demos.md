@@ -2,9 +2,11 @@
 
 <br>
 
-The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). THIS IS A WIP.
+
 
 # 26.0215 Demos summary
+
+The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). THIS IS A WIP.
 
 The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content. Things were pretty chaotic at the beginning. I slowly started to reorg things. There are a total of about 70 demos.  
 
@@ -19,9 +21,9 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 ### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
 
  
-- #522 Explicit state → Bucket 2
-- #523 NN helps explicit state → Bucket 4
-- #524 Latent state replaces explicit → Bucket 5
+- #522 Explicit state
+- #523 NN helps explicit state 
+- #524 Latent state replaces explicit
 
 
 <img width="387" height="131" alt="image" src="https://github.com/user-attachments/assets/560e3714-bd37-463d-9ea8-c9090e938e77" />
