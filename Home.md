@@ -8,14 +8,44 @@ This wiki documents my work with AI (for a video summary see Youtube video (TODO
 
 <br>
 
-<!-- 55555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555 -->
+### **PHASE 1 (2023-2024): DRONES** (my first programming with AI (CNNs))
 
-### **PHASE 4 (FUTURE 2027++)**
+**SUMMARY [AI Drones](AI-drone-overview):** 
+The goal was to build AI (CNN object recognition) drones in Ukraine 
+(AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN).
+Note: For drone building part, FPV and Pixhawk builds, see EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone). 
 
-Working with ChatGPT has been quite rewarding. However, at some point I in the near future I hope what I have accomplished so far could serve as the basis for studying robotics engineering or AI at a university. A second option would be writing a few [books about AI](AI-books) (distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) or making Youtube videos.
- 
-   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
+<img width="407" height="92" alt="image" src="https://github.com/user-attachments/assets/01df3109-5f88-428b-b593-575afbc95e41" />
 
+
+  - 1b Autonomous flight (AGENT (+Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI)). For details see  EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy).  <br>   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />    
+  - 1a Deterministic (functions) and UFA (NN) sensors
+    - Image CNNs (vision AI used on drones). [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something). THIS WAS EASIER THAN KALMAN because just used pre-trained model on Nvidia Jetson Nano via API. <br>   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" /> 
+    - [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). Very complex (dealing with actual equations). <br> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+
+
+<!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+
+### **PHASE 2 (2024-2025): LLMs**. 
+
+The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    
+
+**SUMMARY:** LLM AI is: 
+  - Input -> computation -> output. There is no real intelligence.
+  - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
+  - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
+
+<img width="443" height="100" alt="image" src="https://github.com/user-attachments/assets/fc5c7c53-ec7c-436c-9c8c-d7b374bc3bf6" />
+
+- **ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** (shows demos of MERN stack access to self-deployed LLMs). An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
+
+   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
+
+<!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
+- **ZAI 2a — UFA sensors: transformers (TFs):** Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models"). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor".
+
+   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
 <!-- 333333333333333333bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
 
@@ -48,46 +78,21 @@ Working with ChatGPT has been quite rewarding. However, at some point I in the n
   - (1 NNs) Perception from raw pixels; CNN / ViT features, detection, segmentation (but don’t model dynamics; CNN/ViT features, no world model, No state, no dynamics, no belief). <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 
-<!-- 2222222bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
-
-### **PHASE 2 (2024-2025): LLMs**. 
-
-The latest AI tools (LLMs like GPT) made MERN stack dev (ZAI 1.4) vastly more efficient. These tools were obviously the future. I shifted my focus. <br>    
-
-**SUMMARY:** LLM AI is: 
-  - Input -> computation -> output. There is no real intelligence.
-  - (2b) "iAgents" (internal model agents) that interface between input and TF. they create the illusion of intelligent conversation.
-  - (2a) AI "sensors" (model transformers) use UFAs (universal function approximators, NNs) because no pure function can describe the complex logic
-
-<img width="443" height="100" alt="image" src="https://github.com/user-attachments/assets/fc5c7c53-ec7c-436c-9c8c-d7b374bc3bf6" />
-
-- **ZAI 2b — TF control agent (binary programmed logic) demos: [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** (shows demos of MERN stack access to self-deployed LLMs). An LLM has an internal  agent (iAgent) that controls the UFA sensor (TF). This combination creates the simulation of intelligence. Note that you can also create your own (external) agent (the common meaning of the word "agent") that allows you to control the LLM programmatically (instead of typing in chat prompts). 
-
-   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" /> 
-
-<!-- 2222222aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
-
-- **ZAI 2a — UFA sensors: transformers (TFs):** Language TFs (GPT-3) are the core token sequence generators inside LLMs (storyline recognition for "language models"). You input a prompt and the current accumulated response words, and the LLM gives a single output that is decoded to give you the next word (repeat the cycle to get more response words). To me TF is also a "sensor".
-
-   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
 
 
-### **PHASE 1 (2023-2024): DRONES** (my first programming with AI (CNNs))
+<!-- 44444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
 
-**SUMMARY [AI Drones](AI-drone-overview):** 
-The goal was to build AI (CNN object recognition) drones in Ukraine 
-(AI includes code assist, search engines, "fuzzy" logic, etc.. but this is the first time I programmed an AGENT + NN).
-Note: For drone building part, FPV and Pixhawk builds, see EPIC 1 - [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and  - EPIC 2 - [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone). 
+### **PHASE 4 (FUTURE 2027++)**
 
-<img width="407" height="92" alt="image" src="https://github.com/user-attachments/assets/01df3109-5f88-428b-b593-575afbc95e41" />
+Working with ChatGPT has been quite rewarding. However, at some point I in the near future I hope what I have accomplished so far could serve as the basis for studying robotics engineering or AI at a university. A second option would be writing a few [books about AI](AI-books) (distilled from the docx [lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) or making Youtube videos.
+ 
+   <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
 
-  - 1b Autonomous flight (AGENT (+Pixhawk + Jetson Nano + CNN object recognition (on Nano/PI)). For details see  EPIC 4 – [Basic Autonomy](Epic-4-Basic-autonomy), EPIC 5 – [Advanced Autonomy](Epic-5-Advanced-autonomy).  <br>   <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/1ac2dc77-f0a2-40a7-8bd9-44c19a7981f0" />    
-  - 1a Deterministic (functions) and UFA (NN) sensors
-    - Image CNNs (vision AI used on drones). [Add AI to Pixhawk drone](Epic-3-Add-AI-to-Pixhawk-drone), [10.3 SITL AP AI Yolo obj recog](10.3-SITL-AI-yolo-obj-recog). CNN study is good prep for TFs (2024). A CNN is similar to TF. You input many pixels, and you get a single output that decode to determination the image classification (therefore I refer to it as a "sensor"; it senses something). THIS WAS EASIER THAN KALMAN because just used pre-trained model on Nvidia Jetson Nano via API. <br>   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" /> 
-    - [15.1 AI Kamikadze](15.1-AI-Kamikadze) (Kalman, PID). Very complex (dealing with actual equations). <br> <img width="162" height="80" alt="image" src="https://github.com/user-attachments/assets/7f673587-78e8-426b-9e05-519f3efa664c" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 <br>
+
+
 
 *The "Aux" in "Auxdrone" is part of the name of an NGO I was working with that was active in Ukraine.*
 
