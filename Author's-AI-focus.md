@@ -3,11 +3,33 @@
 
 <br/>
 
-My current/future studies of AI focus on 3 main concepts.
+My main interest is using AI tools to create AI solutions. 
 
-<br/>
+How to do this most efficiently (this will be changing).
 
-## 1 (current) Binary "AI" 
+I would welcome the ability to use my language skills (Russian, German, Chinese, Hebrew)
+
+JEPA (figuring out how to use it).
+
+FOCUS on realistic apps based upon a realistic assessment of AI tools
+- there are amazing AI tools that far exceed human performance for many critical tasks. 
+- binary GPU computation create functionality comparable or maybe even equivalent to biological low-level instinctive (subconscious) behavior. 
+- however, There are no artificial variants of intelligence (or consciousness, thoughts,  emotions,  senses (touch, vision, taste, etc). Not now or in the future.
+- AGI (artificial general intelligence, AI that exceeds human capabilities across almost all cognitive tasks) is based on the idea that intelligence simply depends on computing power. My high school classmates and I had the same theory; 50 years ago were convinced that super fast electronic calculators were already super human.
+- JEPA may greatly improve binary AI (by integrating concepts from how humans think). But Yan LeCun's claim that binary-based JEPA is the real path toward intelligence will be proven wrong.
+
+<br>
+
+
+
+
+<!-- 
+
+There are no artificial variants of intelligence (or consciousness, emotions, senses, etc). 
+No binary machine will ever have the capacity to host any of these. AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior. No consciousness, no thoughts, no emotions, no senses (of touch, vision, taste, etc). Not now or in the future.* 
+- *AGI (artificial general intelligence, AI that exceeds human capabilities across almost all cognitive tasks) is based on the idea that intelligence simply depends on computing power. My high school classmates and I had the same theory; 50 years ago were convinced that super fast electronic calculators were already super human.* 
+- *1.3 JEPA may greatly improve binary AI (by integrating concepts from how humans think). But Yan LeCun's claim that binary-based JEPA is the real path toward intelligence is the same as the hype about LLMs.*
+
 
 Current binary GPU-based AI will continue to focus on being a companion/helper/tool for humans.
 The usefulness of AI tools and their simulation of human intelligence will continue to improve 
@@ -19,17 +41,6 @@ My focus is
 - 1.3 JEPA. World models that internalize the world somewhat like the human brain does. Filters out useless details.
 These simplified world models should be much more easy to train (allowing perhaps even hobbyists to create customized models).
 
-These are my core convictions on AI: 
-- *There are no artificial variants of intelligence (or consciousness, emotions, senses, etc). No binary machine will ever have the capacity to host any of these. AI is (and will remain) binary computation with functionality comparable to biological low-level instinctive (subconscious) behavior. No consciousness, no thoughts, no emotions, no senses (of touch, vision, taste, etc). Not now or in the future.* 
-- *AGI (artificial general intelligence, AI that exceeds human capabilities across almost all cognitive tasks) is based on the idea that intelligence simply depends on computing power. My high school classmates and I had the same theory; 50 years ago were convinced that super fast electronic calculators were already super human.* 
-- *1.3 JEPA may greatly improve binary AI (by integrating concepts from how humans think). But Yan LeCun's claim that binary-based JEPA is the real path toward intelligence is the same as the hype about LLMs.*
-
-<br>
-
-
-
-
-<!-- 
 
 ## 2 (future) Genuine intelligence (GI) 
 
