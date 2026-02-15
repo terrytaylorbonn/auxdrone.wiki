@@ -12,7 +12,8 @@ This wiki documents my work with AI (for a video summary see Youtube video (TODO
 
 I built AI (CNN object recognition) drones while in the USA and Ukraine. The initial flight tests were in my kitchen workshop (see [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)). The following diagram shows the core AI components.
 
-<img width="407" height="92" alt="image" src="https://github.com/user-attachments/assets/01df3109-5f88-428b-b593-575afbc95e41" />
+<img width="716" height="156" alt="image" src="https://github.com/user-attachments/assets/148ca004-565b-40a4-ad83-85f7a9df0ddb" />
+
 
 - 1.1 The drone itself contained a STM32 FC (flight controller), sensors (air pressure, GPS, etc), and ESC (electronic speed control) for the propellers. For details see [Basic Autonomy](Epic-4-Basic-autonomy).  <br>   <img width="78" height="76" alt="image" src="https://github.com/user-attachments/assets/19c29ff3-57c6-457f-9c40-0f5112987461" />  <img width="66" height="70" alt="image" src="https://github.com/user-attachments/assets/85449821-98b8-4622-bf28-4d46eafa4577" />    
 - 1.2 The Nvidia Jetson Nano companion computer (CC) for AI. For details see [Advanced Autonomy](Epic-5-Advanced-autonomy).  <br>  <img width="108" height="77" alt="image" src="https://github.com/user-attachments/assets/c69041ef-1a29-4138-ad92-7ae070339320" />    
