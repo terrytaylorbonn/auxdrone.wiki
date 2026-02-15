@@ -23,11 +23,11 @@ I built AI (CNN object recognition) drones while in the USA and Ukraine. The ini
 
 ### **PHASE 2 (2024-2025): LLMs** 
 
-The following diagram shows the core LLM components (input -> computation -> output). 
+The following diagram shows the core LLM components (input -> computation -> output).  See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for demos of deployed LLMs.
 
 <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" />
 
-- 2.1 External agent (binary programmed logic). The agent allows control of the LLM programmatically (instead of typing in chat prompts). [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) shows demos of local local agents for self-deployed LLMs. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- 2.1 External agent (binary programmed logic). The agent allows control of the LLM programmatically (instead of typing in chat prompts). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
 - 2.2 An LLM has an internal agent (iAgent) that controls the UFA sensor (TF). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
 - 2.3 UFA sensor-transformer (TF) is the core AI NN inside LLMs. You input a prompt and you get a response. The relationship betweent prompt and response is so complex that it can only be defined by a UFA NN. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
