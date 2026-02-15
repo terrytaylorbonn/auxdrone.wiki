@@ -4,7 +4,7 @@
 
 This wiki documents my work with AI (for a video summary see Youtube video (TODO)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
-*Note: On this page I try to avoid tech lingo as much as possible. But there is one core AI term you should understand: UFA (universal function approximator). The logic of many functions can be described by normal f(x) style equations. But the function that a LLM TF NN (neural network) implements is far too complex (it defines the rules of language and contains a massive amount of knowledge). A UFA is the only way to "compute" the response to a prompt. To me the UFA is the core AI concept.*
+*Note: The most important AI term is UFA (universal function approximator). The logic of many functions can be described by normal f(x) style equations. But the function that a LLM TF NN (neural network) implements is far too complex (it defines the rules of language and contains a massive amount of knowledge). A UFA is the only way to "compute" the response to a prompt. To me the UFA is the core AI concept.*
 
 <br>
 
