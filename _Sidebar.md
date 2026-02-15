@@ -35,7 +35,7 @@ Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-foc
 
 Phase 5 [GI](GI) 
 
-**[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)**
+[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
 
 
 <!-- =============================================================================== -->
