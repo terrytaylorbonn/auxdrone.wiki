@@ -4,9 +4,9 @@
 
 <!-- ------------------------------------------- -->
 
-ZAI 5 [GI](GI) (FUTURE) 
+Phase 5 [GI](GI) (FUTURE) 
 
-ZAI 4 [ZAI books](AI-books) (FUTURE) 
+Phase 4 [ZAI books](AI-books) (FUTURE) 
 
 
 **Phase 3 [Robotic AI demos](Robotic-AI-demos) (CURRENT)**
@@ -34,7 +34,7 @@ ZAI 2.3 [TF vision (JEPA)](TF-vision-JEPA) (PAST)
 
 <!-- ------------------------------------------- -->
 
-ZAI 2 [AI LLM stacks](AI-stacks) (PAST)
+Phase 2 [AI LLM stacks](AI-stacks) (PAST)
 
 - 2.2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
 - 2.3 [Youtube demos (NEW)](LLM-stacks-%5C-3-Youtube-demos) 
@@ -149,7 +149,7 @@ ZAI 1.4 [Tech (MERN) stacks](Tech-stacks) (PAST)
 
 <!-- ------------------------------------------- -->
 
-ZAI 1 [AI DRONE EPICS](AI-drone-overview) (PAST)
+Phase 1 [AI DRONE EPICS](AI-drone-overview) (PAST)
 - [Getting into the air ASAP](Getting-into-the-air-ASAP)
 - [Reference](Reference)
 - Epics
