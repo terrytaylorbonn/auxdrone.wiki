@@ -4,7 +4,7 @@
 
  ------------------------------------------- -->
 
-Phase 1 [AI drone epics](AI-drone-overview) (PAST)
+Phase 1 [AI drone epics](AI-drone-overview) (2023-2024)
 
 <!-- - [Getting into the air ASAP](Getting-into-the-air-ASAP)
 - [Reference](Reference)
@@ -17,7 +17,7 @@ Phase 1 [AI drone epics](AI-drone-overview) (PAST)
   - 7 – [Mission platforms / spec projects](Epic-7-Mission-platforms-and-special-projects)
   - 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky) -->
 
-Phase 2 [AI LLM stacks](AI-stacks) (PAST)
+Phase 2 [AI LLM stacks](AI-stacks) (2024-2025)
 
 <!-- 
 - 2.2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
