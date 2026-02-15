@@ -6,11 +6,13 @@
 
 The robotics AI demos started in Jan 2026. GPT determined the exact demos and the series content. Things were pretty chaotic at the beginning. I slowly started to reorg things. There are a total of about 70 demos.  The following describes in detail the documentation (on the [gdrive](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).
 
+<br>
 
 ### #510 docx (overview and planning)
 
 <img width="499" height="45" alt="image" src="https://github.com/user-attachments/assets/f6f6b1ca-0ee1-4e74-8d63-06d0b0ae5d91" />
 
+<br>
 
 ### #500 - #503 set-1 of initial docs (chaotic)
 
@@ -18,6 +20,7 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 
 <img width="555" height="334" alt="image" src="https://github.com/user-attachments/assets/e7bb7af3-2cd2-42aa-8886-8055b07bd598" />
 
+<br>
 
 ### #511 - #515 set-2 (reorg)
 
@@ -25,6 +28,7 @@ The robotics AI demos started in Jan 2026. GPT determined the exact demos and th
 
 <img width="550" height="448" alt="image" src="https://github.com/user-attachments/assets/e3cb9911-4a71-4ee6-8699-444de632a293" />
 
+<br>
 
 ### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
 
