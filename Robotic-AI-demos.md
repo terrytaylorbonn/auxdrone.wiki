@@ -10,13 +10,13 @@ The following describes in detail the current robotics AI docxs on the [gdrive](
 
 <br>
 
-### #510 docx (overview and planning)
+#### #510 docx (overview and planning)
 
 <img width="499" height="45" alt="image" src="https://github.com/user-attachments/assets/f6f6b1ca-0ee1-4e74-8d63-06d0b0ae5d91" />
 
 <br><br>
 
-### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
+#### #522, #523, #525 final set-3 (reorg'd again, but demo details content is still only in set-2)
  
 - #522 Explicit state
 - #523 NN helps explicit state 
