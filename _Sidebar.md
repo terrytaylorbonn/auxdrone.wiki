@@ -1,5 +1,5 @@
 [Wiki home](Home)
-  - [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)
+
 <!--  - [Author's AI study focus](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
 
  ------------------------------------------- -->
@@ -34,6 +34,8 @@ Phase 2 [AI LLM stacks](AI-stacks) (2024-2025)
 Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), and [blogs](https://www.youtube.com/@ziptieai) (FUTURE) 
 
 Phase 5 [GI](GI) 
+
+**[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author)**
 
 
 <!-- =============================================================================== -->
