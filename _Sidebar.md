@@ -6,7 +6,7 @@
 
 Phase 5 [GI](GI) (FUTURE) 
 
-Phase 4 [ZAI books](AI-books) (FUTURE) 
+Phase 4 Study, [books](AI-books), and blogs (FUTURE) 
 
 
 **Phase 3 [Robotic AI demos](Robotic-AI-demos) (CURRENT)**
