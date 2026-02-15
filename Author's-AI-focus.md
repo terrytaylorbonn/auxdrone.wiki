@@ -1,9 +1,28 @@
 26.0125 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# Study focus
-
 <br/>
 
+## Phase 4 — Study Direction (Work in Progress)
+
+My primary interest is using AI tools to build practical AI systems. I want to learn how to do this as efficiently and realistically as possible, knowing that methods and tools will continue to evolve. I would like to leverage my language skills (Russian, German, Chinese, Hebrew) where useful — for research, documentation, communication, or international collaboration. A key technical focus is understanding how JEPA-style world models can be applied in real systems.
+
+### Guiding Principles
+
+Focus on realistic applications based on a clear understanding of current AI capabilities and limits.
+- Some AI systems already exceed human performance in specific narrow tasks (pattern recognition, search, optimization, signal processing).
+- Modern AI is based on large-scale computation and function approximation, which can resemble certain low-level automatic behaviors seen in biological systems.
+- However, current AI systems do not possess consciousness, subjective experience, emotions, or biological senses.
+- Claims that intelligence arises purely from increasing computation are historically recurring; reality is more complex and involves representation, learning, environment, and embodiment.
+- JEPA and similar approaches may significantly improve AI systems by enabling better prediction, world modeling, and planning, but the long-term path toward human-level intelligence remains uncertain.
+
+### Personal Research Direction
+- Study practical robotics / AI systems
+- Understand hybrid systems (model-based + learned)
+- Explore JEPA world-model approaches
+- Build usable, real-world AI tools
+- Document findings clearly (wiki, docx, videos, writing)
+
+<!-- 
 My main interest is using AI tools to create AI solutions. 
 
 How to do this most efficiently (this will be changing).
@@ -21,7 +40,7 @@ FOCUS on realistic apps based upon a realistic assessment of AI tools
 
 <br>
 
-
+-->
 
 
 <!-- 
