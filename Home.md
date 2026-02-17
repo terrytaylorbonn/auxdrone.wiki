@@ -23,13 +23,13 @@ I built AI (CNN object recognition) drones while in the USA and Ukraine. The ini
 
 ### **PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** 
 
-The following diagram shows the core LLM components (input -> computation -> output).  See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for demos of deployed LLMs.
+I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, custom UI, agents, MCP, RAG, etc). See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for deployed demos. The following diagram shows the core LLM components. 
 
 <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" />
 
-- 2.1 External agent (binary programmed logic). The agent allows control of the LLM programmatically (instead of typing in chat prompts). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
-- 2.2 An LLM has an internal agent (iAgent) that controls the UFA sensor (TF). <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
-- 2.3 UFA sensor-transformer (TF) is the core AI NN inside LLMs. You input a prompt and you get a response. The relationship betweent prompt and response is so complex that it can only be defined by a UFA NN. <br> <img width="95" height="66" alt="image" src="https://github.com/user-attachments/assets/795d67fe-7aee-44c6-8f4d-fa0eebd10068" />  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- 2.1 External agent (CPU). The agent script interfaces to the LLM. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- 2.2 Internal LLM agent (iAgent, CPU) that interfaces to the TF. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- 2.3 Transformer (TF) is AI NN (UFA) inside LLMs. TF implements a UFA that inputs prompts and outputs responses. <br> <img width="95" height="66" alt="image" src="https://github.com/user-attachments/assets/795d67fe-7aee-44c6-8f4d-fa0eebd10068" />  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 <!-- openAI logo + light bulb explanation  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" />  <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" />  -->
 
