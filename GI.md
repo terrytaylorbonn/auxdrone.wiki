@@ -10,8 +10,6 @@ https://www.zerohedge.com/military/spacex-enters-secretive-pentagon-build-voice-
 A new [Bloomberg](https://www.bloomberg.com/news/articles/2026-02-16/spacex-to-compete-in-pentagon-contest-for-autonomous-drone-tech) report states that Elon Musk's SpaceX and its wholly owned subsidiary, xAI, are competing in a classified DoW contest to develop voice-controlled, autonomous drone-swarming technology. This report is based solely on "people familiar with the effort.""
 
 
-<br>
-
 ### 2 But is not the real killer app
 
 AI is not what it claims to be. To me the very word "artificial intelligence" is a misnomer. Artificial sweetner is something that creates the same sensation in your mouth than sugar does. And its man-made. So the name is correct. But binary (CPU/GPU) platforms can never host real intelligence (to me real intelligence can be hosted, not created). 
@@ -24,14 +22,14 @@ GI will focus on creating artificial electronic platforms that host genuine inte
 
 <img width="180" height="105" alt="image" src="https://github.com/user-attachments/assets/aae3f9a0-648c-46ed-85f9-ed0265f3f711" />
 
-### My personal interest
+### 4 My personal interest
 
 I doubt that I will be involved in developing or using GI. But what interests me most about it are 2 things:
 (1) how GI development (in the future) can help me learn about the human mind (that's what really fuels my interest in GPU-based AI.
 (2) how humanity will deal with the security and ethical questions GI will raise. These will far exceed anything humanity has done in the past. 
 
 
-### 4 (future) The end game
+### 5 (future) The end game
 Binary GPU-based AI will always do what its programmed to do.
 
 But GI platforms will
