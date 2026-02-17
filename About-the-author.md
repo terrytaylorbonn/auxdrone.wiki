@@ -37,7 +37,7 @@ My AI activities for the past 3 years and plans for the future are summarized on
 Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [YouTube](https://www.youtube.com/@ziptieai) -->
    
 
-<br/><br/>
+<br/>
 
 ## 2 Docx's, code, websites
 
@@ -62,7 +62,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [websites](Tech-stacks), and stack [deployments](Stack-deployments). 
 -->
 
-<br/><br/>
+<br/>
 
 ## 3 Languages 
 
