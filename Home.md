@@ -15,7 +15,7 @@ is the one you probably never heard of. The UFA (universal function approximator
 
 ### **PHASE 1 (2023-2024): [AI Drones](AI-drone-overview)**
 
-I built AI (CNN object recognition) drones while in the USA and Ukraine. The initial flight tests were in my kitchen workshop (see [Build/fly FPV drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and [Build/fly Pixhawk drone](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)). The following diagram shows the drone and AI components.
+I built AI drones using CNN-based object recognition while in the USA and Ukraine. Initial flight tests ([FPV](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and [Pixhawk](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)) were conducted in a small workshop environment. The system combined physical drone hardware with onboard AI for perception and tracking.
 
 <img width="560" height="125" alt="image" src="https://github.com/user-attachments/assets/148ca004-565b-40a4-ad83-85f7a9df0ddb" />
 
