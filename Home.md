@@ -7,7 +7,7 @@ This wiki documents my work with AI (for a video summary see Youtube video (TODO
 <br>
 
 ### **The most important AI concept** 
-is the one you never hear about. The UFA (universal function approximator) is **the source of the I in AI**. The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail** (even for valid input). Note that such failures do not occur with deterministic functions.
+is the one you probably never heard of. The UFA (universal function approximator) is **the source of the I in AI**. The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail** (even for valid input). Note that such failures do not occur with deterministic functions.
 
 *In the diagrams below: The light bulb icon (below) signifies the "intelligent" response of a  UFA (GPU) or deterministic function (CPU).*
 
@@ -30,9 +30,10 @@ I built AI (CNN object recognition) drones while in the USA and Ukraine. The ini
 
 I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, custom UI, agents, MCP, RAG, etc). See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for deployed demos. The following diagram shows the core LLM components. 
 
-<!-- <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" /> -->
+<!-- <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" /> 
+<img width="690" height="120" alt="image" src="https://github.com/user-attachments/assets/9782f645-1bc6-4ab7-af91-6ffedb8edf81" /> -->
 
-<img width="690" height="120" alt="image" src="https://github.com/user-attachments/assets/9782f645-1bc6-4ab7-af91-6ffedb8edf81" />
+<img width="690" height="1120" alt="image" src="https://github.com/user-attachments/assets/6121f965-d37c-446f-81f2-60a737a4f7da" />
 
 
 - 2.1 External agent (CPU). The agent script interfaces to the LLM. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
