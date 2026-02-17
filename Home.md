@@ -36,9 +36,9 @@ I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, cust
 <img width="620" height="109" alt="image" src="https://github.com/user-attachments/assets/6121f965-d37c-446f-81f2-60a737a4f7da" />
 
 
-- 2.1 External agent (CPU). The agent script interfaces to the LLM. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
-- 2.2 Internal LLM agent (iAgent, CPU) that interfaces to the TF. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
-- 2.3 Transformer (TF) is AI NN (UFA) inside LLMs. TF implements a UFA that inputs prompts and outputs responses. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- 2.1 The external agent is a deterministic program that connects an application (in my demos usually a Python script) to the LLM. It prepares inputs, calls the model, and processes outputs. It contains no neural network — only explicit control logic. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- 2.2 The internal LLM agent manages the interaction between the chat interface and the Transformer. It maintains conversation history, formats prompts, and controls response generation. Together with the Transformer, it forms the system’s functional “intelligence”. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- 2.3 The Transformer is the neural network inside the LLM and acts as a Universal Function Approximator. It maps input tokens to output tokens by modeling complex learned relationships, enabling flexible but non-deterministic responses. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 <!-- 
 <img width="95" height="66" alt="image" src="https://github.com/user-attachments/assets/795d67fe-7aee-44c6-8f4d-fa0eebd10068" /> 
