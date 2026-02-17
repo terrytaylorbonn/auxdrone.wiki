@@ -45,9 +45,11 @@ openAI logo + light bulb explanation  <img width="80" height="80" alt="image" sr
 
 ### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (current focus) 
 
-<!-- *(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though not shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.* -->
+<!-- *(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though not shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.*    Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (these demos focus on basic algorithms). The following diagram shows the core RI components. -->
 
-Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (these demos focus on basic algorithms). The following diagram shows the core RI components. 
+Unlike drones, which benefit from forgiving physical dynamics, close-range robots and autonomous systems operate in environments where small errors cannot be tolerated. This makes uncertainty-aware belief and reliable world modeling essential. The [demos]((https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)) in this phase focus on the core algorithms required to maintain and use an internal representation of the world. The diagram below shows the main Robotic AI components.
+
+
 
 <img width="490" height="120" alt="image" src="https://github.com/user-attachments/assets/da9033cd-bb79-4b14-80a9-ac71bf8e1a94" />
 
