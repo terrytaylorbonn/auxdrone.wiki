@@ -1,10 +1,10 @@
-26.0215 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0216 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
 This wiki documents my work with AI (for a video summary see Youtube video (TODO)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
-*Notes: (1) The most important AI term is UFA (universal function approximator). The logic of many functions can be described by normal f(x) style equations. But the function that a LLM TF NN (neural network) implements is far too complex (it defines the rules of language and contains a massive amount of knowledge). A UFA is the only way to "compute" the response to a prompt. To me the UFA is the core AI concept. (2) The light bulb icon signifies the "intelligent" response of a deteriministic function or UFA.* 
+*Notes: (1) The most important AI term is UFA (universal function approximator). The logic of many functions can be described by normal f(x) style equations. But the function that a LLM TF NN (neural network) implements is far too complex (it defines the rules of language and contains a massive amount of knowledge). A UFA (the NN icon below) is the only way to "compute" the response to a prompt. To me the UFA is the core AI concept. (2) The light bulb icon (below) signifies the "intelligent" response of a deteriministic function or UFA.* 
 
 <br>
 
