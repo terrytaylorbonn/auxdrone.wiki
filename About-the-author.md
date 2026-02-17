@@ -20,7 +20,7 @@ My AI activities for the past 3 years and plans for the future are summarized on
 - 1 (2023-2024): [AI Drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus)
-- 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
+- 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
 
 <br>
 
@@ -43,8 +43,6 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 <br/><br/>
 
 ## 2 Websites, code, video, blogs
-
-In order of activity / importance. My main focus is on the docx lab notes (which I hope one day soon to convert to "books" that reference the GIT code). 
 
 <img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Understanding advanced AI/robotics research by always mapping philosophical claims to code implementations and docx documentation. 
 
