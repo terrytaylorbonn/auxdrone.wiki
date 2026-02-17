@@ -22,8 +22,6 @@ My AI activities for the past 3 years and plans for the future are summarized on
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus)
 - 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
 
-<br>
-
 
 <!-- 
 
