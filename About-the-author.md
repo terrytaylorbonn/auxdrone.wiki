@@ -42,8 +42,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 ## 2 Docx's, code, websites
 
 - [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).  
-[Git](https://github.com/terrytaylorbonn?tab=repositories). 
-- [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).  
+- [Git](https://github.com/terrytaylorbonn?tab=repositories). 
 - Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [websites](Tech-stacks), and stack [deployments](Stack-deployments). 
 
 <!--
