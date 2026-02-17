@@ -44,7 +44,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 ## 2 Websites, code, video, blogs
 
-<img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Understanding advanced AI/robotics research by always mapping philosophical claims to code implementations and docx documentation. 
+<img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Understanding advanced AI/robotics research by always mapping philosophical claims to code implementations (and documenting the results). 
 
 <img width="42" height="50" alt="image" src="https://github.com/user-attachments/assets/10fb9d78-0c5f-4720-8daf-145ac2a3715c" /> [Git](https://github.com/terrytaylorbonn?tab=repositories).
 
@@ -55,7 +55,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4ea35347-f2b9-4dae-8f68-e361c9e758a3" /> [Youtube](https://www.youtube.com/watch?v=E9C912Omm7U).
 
-<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), **1.4 [Website creation](Tech-stacks)** ([deployments](Stack-deployments)). 
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [websites](Tech-stacks), and stack [deployments](Stack-deployments). 
 
 
 <br/><br/>
