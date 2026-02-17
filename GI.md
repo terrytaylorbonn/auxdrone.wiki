@@ -2,6 +2,8 @@
 
 <br>
 
+### 1 AI on the battlefield is happening now (drones, LLMs and soon robots)
+
 https://www.zerohedge.com/military/spacex-enters-secretive-pentagon-build-voice-controlled-drone-swarm-tech-report
 "Last week, we [asked](https://www.zerohedge.com/ai/was-anthropics-claude-used-ai-kill-chain-during-maduro-venezuela-raid) whether Anthropic's AI tool, Claude, played a role in the kill chain during the U.S. Delta Force raid targeting Maduro last month. We've also reported on the Department of War's search for "war unicorn" startups, and what appears to us to be the early innings of the rise of dual-use technologies - from humanoid robots to drones - reshaping the modern battlefield.
 
@@ -10,11 +12,11 @@ A new [Bloomberg](https://www.bloomberg.com/news/articles/2026-02-16/spacex-to-c
 
 <br>
 
-The concept of "genuine" intelligence (GI) intrigues me. To me the very word "artificial intelligence" is a misnomer. Artificial sweetner is something that creates the same sensation in your mouth than sugar does. And its man-made. So the name is correct. But binary (CPU/GPU) platforms can never host real intelligence (to me real intelligence can be hosted, not created). 
+### 2 But is not the real killer app
 
-So whats the path "forward" to AGI?
+AI is not what it claims to be. To me the very word "artificial intelligence" is a misnomer. Artificial sweetner is something that creates the same sensation in your mouth than sugar does. And its man-made. So the name is correct. But binary (CPU/GPU) platforms can never host real intelligence (to me real intelligence can be hosted, not created). 
 
-### Genuine intelligence (GI)
+### 3 Genuine intelligence (GI)
 
 GI will focus on creating artificial electronic platforms that host genuine intelligence (and consciousness). Such platforms (I would call them APfI Artificial Platforms for Intelligence) will closely mimic 3d biological NN structures (the comparison of GPU math to biological neural networks is a gross oversimplification).
 
@@ -29,7 +31,7 @@ I doubt that I will be involved in developing or using GI. But what interests me
 (2) how humanity will deal with the security and ethical questions GI will raise. These will far exceed anything humanity has done in the past. 
 
 
-### (future) The end game
+### 4 (future) The end game
 Binary GPU-based AI will always do what its programmed to do.
 
 But GI platforms will
