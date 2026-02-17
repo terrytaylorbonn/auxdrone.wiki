@@ -33,7 +33,7 @@ I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, cust
 <!-- <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" /> 
 <img width="690" height="120" alt="image" src="https://github.com/user-attachments/assets/9782f645-1bc6-4ab7-af91-6ffedb8edf81" /> -->
 
-<img width="690" height="120" alt="image" src="https://github.com/user-attachments/assets/6121f965-d37c-446f-81f2-60a737a4f7da" />
+<img width="620" height="109" alt="image" src="https://github.com/user-attachments/assets/6121f965-d37c-446f-81f2-60a737a4f7da" />
 
 
 - 2.1 External agent (CPU). The agent script interfaces to the LLM. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
