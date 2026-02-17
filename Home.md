@@ -54,7 +54,7 @@ Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but c
 
 ### **PHASE 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)**
 
-What I have accomplished so far (with only GPT for assistance) serves as (1) the basis for [studying](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) robotics/AI at a university, (2) writing a few [books about AI](AI-books) (distilled from the docx [lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), (3) making [Youtube videos](https://www.youtube.com/@ziptieai), (4) creating substack [blogs](https://substack.com/@ziptieai). <br> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
+(1) [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) robotics/AI at a university, (2) write a few [books about AI](AI-books) (distilled from the docx [lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), (3) make [Youtube videos](https://www.youtube.com/@ziptieai), and (4) create substack [blogs](https://substack.com/@ziptieai). <br> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 
 <br><br>
 
