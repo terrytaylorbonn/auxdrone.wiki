@@ -25,7 +25,7 @@ I built AI (CNN object recognition) drones while in the USA and Ukraine. The ini
 
 I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, custom UI, agents, MCP, RAG, etc). See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for deployed demos. The following diagram shows the core LLM components. 
 
-<img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" />
+<!-- <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" /> -->
 
 <img width="690" height="120" alt="image" src="https://github.com/user-attachments/assets/9782f645-1bc6-4ab7-af91-6ffedb8edf81" />
 
