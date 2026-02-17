@@ -4,7 +4,7 @@
 
 This wiki documents my work with AI (for a video summary see Youtube video (TODO)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
-*Notes: (1) The most important AI term is UFA (universal function approximator). The logic of many functions can be described by normal f(x) style equations. But the function that a LLM TF NN (neural network) implements is far too complex (it defines the rules of language and contains a massive amount of knowledge). A UFA (the NN icon below) is the only way to "compute" the response to a prompt. To me the UFA is the core AI concept. (2) The light bulb icon (below) signifies the "intelligent" response of a deteriministic function or UFA.* 
+*Notes: (1) The most important AI concept to me is the UFA (universal function approximator) that is the source of the I in AI. For example, the LLM TF NN (transformer neural network) is a UFA that can input tokens (words) and produce the correct token output. (2) The light bulb icon (below) signifies the "intelligent" response of a deterministic function or UFA.* 
 
 <br>
 
