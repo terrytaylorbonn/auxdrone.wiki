@@ -8,7 +8,7 @@ This wiki documents my work with AI (for a video summary see Youtube video (TODO
 
 **The most important AI concept** to me is the UFA (universal function approximator), **the source of the I in AI**. The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail.**
 
-Note: The light bulb icon (below) signifies the "intelligent" response of a deterministic function (CPU) or UFA (GPU).
+*In the diagrams below: The light bulb icon (below) signifies the "intelligent" response of a deterministic function (CPU) or UFA (GPU).*
 
 <br>
 
