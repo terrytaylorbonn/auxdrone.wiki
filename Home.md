@@ -26,9 +26,7 @@ I built AI drones using CNN-based object recognition while in the USA and Ukrain
 
 ### **PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** 
 
-I developed a range of LLM-based systems including remote and local models, fine-tuned deployments, custom interfaces, agents, MCP, and RAG workflows. These demos explored how neural networks can model complex relationships beyond explicit programming. The diagram below shows the core LLM structure.
-
-I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, custom UI, agents, MCP, RAG, etc). See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for deployed demos. The following diagram shows the core LLM components. 
+I developed a range of LLM-based systems including remote and local models, fine-tuned deployments, custom interfaces, agents, MCP, and RAG workflows. These demos explored how neural networks can model complex relationships beyond explicit programming. The diagram below shows the core LLM ecosystem structure. See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for deployed demos. 
 
 <img width="620" height="109" alt="image" src="https://github.com/user-attachments/assets/6121f965-d37c-446f-81f2-60a737a4f7da" />
 <!-- <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" /> 
