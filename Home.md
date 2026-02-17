@@ -27,6 +27,9 @@ I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, cust
 
 <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" />
 
+<img width="690" height="120" alt="image" src="https://github.com/user-attachments/assets/9782f645-1bc6-4ab7-af91-6ffedb8edf81" />
+
+
 - 2.1 External agent (CPU). The agent script interfaces to the LLM. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
 - 2.2 Internal LLM agent (iAgent, CPU) that interfaces to the TF. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
 - 2.3 Transformer (TF) is AI NN (UFA) inside LLMs. TF implements a UFA that inputs prompts and outputs responses. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
