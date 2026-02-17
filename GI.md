@@ -7,7 +7,7 @@
 https://www.zerohedge.com/military/spacex-enters-secretive-pentagon-build-voice-controlled-drone-swarm-tech-report
 "Last week, we [asked](https://www.zerohedge.com/ai/was-anthropics-claude-used-ai-kill-chain-during-maduro-venezuela-raid) whether Anthropic's AI tool, Claude, played a role in the kill chain during the U.S. Delta Force raid targeting Maduro last month. We've also reported on the Department of War's search for "war unicorn" startups, and what appears to us to be the early innings of the rise of dual-use technologies - from humanoid robots to drones - reshaping the modern battlefield. A new [Bloomberg](https://www.bloomberg.com/news/articles/2026-02-16/spacex-to-compete-in-pentagon-contest-for-autonomous-drone-tech) report states that Elon Musk's SpaceX and its wholly owned subsidiary, xAI, are competing in a classified DoW contest to develop voice-controlled, autonomous drone-swarming technology. This report is based solely on "people familiar with the effort.""
 
-**For now is just the drone and LLM phases. But the robot phase will come soon.** 
+**For now its just the drone and LLM phases. But the robot phase will come soon.** 
 
 
 ### 2 But AI is not the real killer app
