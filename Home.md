@@ -4,6 +4,7 @@
 
 This wiki documents my work with AI (for a video summary see Youtube video (TODO)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
+<br>
 
 **The most important AI concept** to me is the UFA (universal function approximator), the source of the I in AI. The LLM TF NN (transformer neural network) is a UFA that can input any combination of tokens (words) and produce a correct token response. Even for token combinations that do not exactly match anything the NN was "trained" on. **There is a trade off however: The output is determined by a probability statistics, and can therefore fail.**
 
