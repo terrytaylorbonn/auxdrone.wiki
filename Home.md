@@ -26,17 +26,17 @@ I built AI drones using CNN-based object recognition while in the USA and Ukrain
 
 ### **PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** 
 
+I developed a range of LLM-based systems including remote and local models, fine-tuned deployments, custom interfaces, agents, MCP, and RAG workflows. These demos explored how neural networks can model complex relationships beyond explicit programming. The diagram below shows the core LLM structure.
+
 I created various LLM demos (remote LLM, local, deployed to HF, fine-tuned, custom UI, agents, MCP, RAG, etc). See [AI LLM stacks](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) for deployed demos. The following diagram shows the core LLM components. 
 
+<img width="620" height="109" alt="image" src="https://github.com/user-attachments/assets/6121f965-d37c-446f-81f2-60a737a4f7da" />
 <!-- <img width="520" height="120" alt="image" src="https://github.com/user-attachments/assets/e553c755-6348-4b8a-9107-90533004a516" /> 
 <img width="690" height="120" alt="image" src="https://github.com/user-attachments/assets/9782f645-1bc6-4ab7-af91-6ffedb8edf81" /> -->
 
-<img width="620" height="109" alt="image" src="https://github.com/user-attachments/assets/6121f965-d37c-446f-81f2-60a737a4f7da" />
-
-
-- 2.1 The external agent is a deterministic program that connects an application (in my demos usually a Python script) to the LLM. It prepares inputs, calls the model, and processes outputs. It contains no neural network — only explicit control logic. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
-- 2.2 The internal LLM agent manages the interaction between the chat interface and the Transformer. It maintains conversation history, formats prompts, and controls response generation. Together with the Transformer, it forms the system’s functional “intelligence”. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
-- 2.3 The Transformer is the neural network inside the LLM and acts as a Universal Function Approximator. It maps input tokens to output tokens by modeling complex learned relationships, enabling flexible but non-deterministic responses. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- **2.1 External Agent (CPU)**. The external agent is a deterministic program that connects an application (typically a Python script) to the LLM. It prepares inputs, calls the model, and processes outputs. It contains only explicit control logic and no neural network. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- **2.2 Internal LLM Agent (iAgent, CPU)**. The internal agent manages interaction between the chat interface and the Transformer. It maintains conversation history, formats prompts, and controls response generation. Together with the Transformer, it forms the system’s functional “intelligence”. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
+- **2.3 Transformer (TF) — Neural Network (UFA)**. The Transformer is the neural network inside the LLM and acts as a Universal Function Approximator. It maps input tokens to output tokens by modeling complex learned relationships, enabling flexible but non-deterministic responses. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
 <!-- 
 <img width="95" height="66" alt="image" src="https://github.com/user-attachments/assets/795d67fe-7aee-44c6-8f4d-fa0eebd10068" /> 
