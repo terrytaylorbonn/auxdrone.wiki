@@ -38,7 +38,7 @@ Binary GPU-based AI will always do what its programmed to do. But GI platforms w
 - Be wired (NN 3d structure) to create intense driving anger, pain, suffering. Such "Frankensteins" would be vastly more dangerous than the mindless zombies in ["28 days later"](https://en.wikipedia.org/wiki/28_Days_Later).
 - Have a native interface to the digital world (no man-machine interface required).
 - Have pre-programmed instincts, drives and emotions.
-- Be relatively easy to build (compared to nukes and bioweapons). The perfect project for a rogue state or even a lone wolf.
+- Be relatively easy to build (compared to nukes and bioweapons). The perfect project for a rogue state or even a lone wolf (with the help of some future Fauci).
 
 AI is disruption. GI will be the end game.
 
