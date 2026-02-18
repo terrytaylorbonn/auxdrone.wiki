@@ -11,9 +11,9 @@ https://www.zerohedge.com/military/spacex-enters-secretive-pentagon-build-voice-
 
 ### 2 But AI is not the real killer app
 
-AI is not what it claims to be. To me the very word "artificial intelligence" is a misnomer. Artificial sweetner is something that creates the same sensation in your mouth than sugar does. And its man-made. So the name is correct. But binary (CPU/GPU) platforms can never host real intelligence (to me real intelligence can be hosted, not created). 
+AI is revolutionary (it has changed my life; I have built this ZiptieAI project with no human assistance thanks to AI). But AI is not what it claims to be. To me the very word "artificial intelligence" is a misnomer. Artificial sweetner is something that creates the same sensation in your mouth than sugar does. And its man-made. So the name is "artificial sweetner" is correct. But binary (CPU/GPU) platforms can never host real intelligence (intelligence can be hosted, incarnated, not created). 
 
-But what if you had the computational speed of electronic circuits combined with real (animal) intelligence? That would be the ultimate killer app. And its no so far away.
+But what if you had the computational speed of electronic circuits, virtually unlimited NN size and power, but with real (bio brain) intelligence? That would be the ultimate killer app. And its no so far away.
 
 ### 3 Genuine intelligence (GI)
 
