@@ -1,10 +1,12 @@
-26.0216 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0217 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
 <br/>
 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
+
+### I will be in Taiwan and China from 26.0223 to 26.0325.
 
 <br/><br/>
 
