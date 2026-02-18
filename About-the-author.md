@@ -8,7 +8,7 @@
 
 ### I will be in Taiwan and China from 26.0223 to 26.0325.
 
-<br/><br/>
+<br/>
 
 
 ## 1 Professional focus
