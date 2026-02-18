@@ -23,7 +23,7 @@ GI will focus on creating artificial electronic platforms that host genuine inte
 
 <img width="180" height="105" alt="image" src="https://github.com/user-attachments/assets/aae3f9a0-648c-46ed-85f9-ed0265f3f711" />
 
-### 4 My personal interest
+### 4 My personal interest in GI
 
 What interests me most about GI:
 (1) how GI development (in the future) can help to understand the human mind and 
@@ -33,11 +33,12 @@ What interests me most about GI:
 ### 5 The GI end game
 
 Binary GPU-based AI will always do what its programmed to do. But GI platforms will
-- have real thoughts, emotions, consciousness, etc.
-- think millions of times faster than biological brains.
-- have a native interface to the digital world (no man-machine interface required).
-- have pre-programmed instincts, drives and emotions.
-- be relatively easy to build (the perfect project for a rogue state or even a lone wolf).
+- Have real thoughts, emotions, consciousness, etc.
+- Think millions of times faster than biological brains.
+- Be wired (NN 3d structure) to create intense driving anger, pain, suffering. Such "Frankensteins" would be vastly more dangerous than the mindless zombies in ["28 days later"](https://en.wikipedia.org/wiki/28_Days_Later).
+- Have a native interface to the digital world (no man-machine interface required).
+- Have pre-programmed instincts, drives and emotions.
+- Be relatively easy to build (compared to nukes and bioweapons). The perfect project for a rogue state or even a lone wolf.
 
 AI is disruption. GI will be the end game.
 
