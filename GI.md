@@ -1,10 +1,10 @@
-26.0217 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0218 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
 ### 1 Robotic AI drones on the battlefield
 
-**For now its just the drone and LLM phases. But the robot phase will come soon.** 
+**For now its mainly AI (object recognition, tracking) drones on the battlefiled. But the LLM and robot phases are just around the corner.
 
 https://www.zerohedge.com/military/spacex-enters-secretive-pentagon-build-voice-controlled-drone-swarm-tech-report
 "Last week, we [asked](https://www.zerohedge.com/ai/was-anthropics-claude-used-ai-kill-chain-during-maduro-venezuela-raid) whether Anthropic's AI tool, Claude, played a role in the kill chain during the U.S. Delta Force raid targeting Maduro last month. We've also reported on the Department of War's search for "war unicorn" startups, and what appears to us to be the early innings of the rise of dual-use technologies - from humanoid robots to drones - reshaping the modern battlefield. A new [Bloomberg](https://www.bloomberg.com/news/articles/2026-02-16/spacex-to-compete-in-pentagon-contest-for-autonomous-drone-tech) report states that Elon Musk's SpaceX and its wholly owned subsidiary, xAI, are competing in a classified DoW contest to develop voice-controlled, autonomous drone-swarming technology. This report is based solely on "people familiar with the effort.""
