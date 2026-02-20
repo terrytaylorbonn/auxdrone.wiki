@@ -80,7 +80,7 @@ It has to be something like this because of the
 - Inherent limitations of UFA-based "AI"
 - The nature of battle
 
-<img width="609" height="189" alt="image" src="https://github.com/user-attachments/assets/abf87ae4-17aa-4ab5-8495-5baeb2f32445" />
+<img width="548" height="190" alt="image" src="https://github.com/user-attachments/assets/aaa0ca34-fbe1-49c3-88bb-911a5169b215" />
 
 https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-to-introduce-the-activity-7429976554593648640-pkCj
 
