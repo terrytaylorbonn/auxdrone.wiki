@@ -28,6 +28,8 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 
 This is just my thinking... trying to put together a big conceptual picture here.
 
+<br/>
+
 # 2 Diagrams, details
 
 ### P1 Drone AI (CNNs)
@@ -72,6 +74,8 @@ This is just a wild guess at to how this is supposed to work.
 https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-to-introduce-the-activity-7429976554593648640-pkCj
 
 <img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
+
+<br/>
 
 
 # 3 GPT assessment of my idea (agrees)
