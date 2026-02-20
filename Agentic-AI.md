@@ -69,7 +69,7 @@ This is just a wild guess at to how this is supposed to work.
 - (2) AI works with field commander to assess battlefiled units and make plan.
 - (3) Human (field or central command) presses the red button to execute strike.
 
-<img width="620" height="186" alt="image" src="https://github.com/user-attachments/assets/58475857-5f6b-40ed-8c9e-74c98d7381a8" />
+<img width="609" height="189" alt="image" src="https://github.com/user-attachments/assets/abf87ae4-17aa-4ab5-8495-5baeb2f32445" />
 
 https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-to-introduce-the-activity-7429976554593648640-pkCj
 
