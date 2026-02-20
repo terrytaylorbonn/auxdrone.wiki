@@ -58,11 +58,14 @@ This is the
 <img width="544" height="115" alt="image" src="https://github.com/user-attachments/assets/85910410-f3ca-4d4f-bb8b-b6f2f4324df3" />
 
 ### P3b (example) Fury orchestrator 
-https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-to-introduce-the-activity-7429976554593648640-pkCj
-- (1) xxxxxxxxxxx.
-- (2) xxxxxxxxxxxxxxx.
+This is just a wild guess at to how this is supposed to work.
+- (1) Central command sends request to AI (secure foundational model) (or maybe field command first sends suggested operation to central).
+- (2) AI works with field commander to assess battlefiled units and make plan.
+- (3) Human (field or central command) presses the red button to execute strike.
 
 <img width="620" height="186" alt="image" src="https://github.com/user-attachments/assets/58475857-5f6b-40ed-8c9e-74c98d7381a8" />
+
+https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-to-introduce-the-activity-7429976554593648640-pkCj
 
 <img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
 
