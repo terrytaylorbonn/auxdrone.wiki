@@ -72,18 +72,12 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 <img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
 
 
-<br> 
-
----
-
-<br> 
-
 # 3 GPT assessment of my idea (agrees)
 
 ### NOTE: Chatting with GPT about this means that GPT has now take anything of value from my ideas and integrated into its own "intelligent" mind.
 
 
-Here’s a clean P3b wiki page draft you can paste as-is, with your framing kept intact but tightened into something “wiki-ready.”
+GPT: Here’s a clean P3b wiki page draft you can paste as-is, with your framing kept intact but tightened into something “wiki-ready.”
 ________________________________________
 P3b — Agentic AI (“eRobotic AI”)
 Why a new phase?
