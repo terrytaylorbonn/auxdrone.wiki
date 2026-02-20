@@ -27,7 +27,7 @@
 
 <img width="541" height="116" alt="image" src="https://github.com/user-attachments/assets/7c28d3ea-a685-47f4-9b6b-81c822d2086a" />
 
-### Phase 3b example: Fury orchestrator
+### Phase 3b (example) Fury orchestrator 
 - (1) xxxxxxxxxxx.
 - (2) xxxxxxxxxxxxxxx.
 
