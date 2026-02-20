@@ -1,5 +1,7 @@
 26.0220 just thinking..... 
 
+<br/>
+
 # 1 Main concepts (P3b as an evolution of phases 1,2,3)
 
 The idea is This phase P3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
