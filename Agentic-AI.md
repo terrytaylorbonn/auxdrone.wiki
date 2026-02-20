@@ -12,7 +12,7 @@
     - NO UFA has been certified (governments are bending safety rules for Tesla FSD, Waymo, etc)
     - all traffic rules, infrastructure, are designed for human thought patterns, speeds, etc. 
   - 4.4 SOLUTION: HUMAN MUST BE IN THE LOOP TO VERIFY
-    - its ok for UFA to assist (drive assist, search engines, medical imagery analysis)
+    - its ok for UFA to assist (drive assist, search engines, medical imagery analysis (note that JEPA does not even attempt at this point to do anything like surgery; its first applications will be medical analysis)
     - but never in critical situations (FSD, medical surgery)
 - 5 P3b EXAMPLE: for Fury Orchestrator example below, 
   - human is always in the loop before strike 
