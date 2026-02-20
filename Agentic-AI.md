@@ -24,7 +24,7 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 
 This is just my thinking... trying to put together a big conceptual picture here.
 
-The following shows the conceptual progression.
+# Conceptual progression
 
 ### P1 Drone AI (CNNs)
 NOTE: A drone is like an airliner: It flies in a very forgiving environment. So you have flight plans, auto-pilot, etc as long as your sensors are good. So the only AI for (my) drones is CNNs (object recognition).
