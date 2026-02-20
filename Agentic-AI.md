@@ -2,7 +2,7 @@
 
 Phase 1
 
-<img width="411" height="117" alt="image" src="https://github.com/user-attachments/assets/43b43d42-c3bc-42bf-9a72-050e1ad098cb" />
+<img width="392" height="123" alt="image" src="https://github.com/user-attachments/assets/4bc3cb41-0819-437f-b69c-490f2f4000c4" />
 
 Phase 2
 
