@@ -1,7 +1,7 @@
 26.0220 just thinking..... (P = phase as shown on main wiki page) 
 - no agent in P1 (the CNN just spits out whatever you input).. just a barebones UFA
 - agents are used in P2 and P3 (internal to LLM and optionally externally).
-- in P2/P3 LLMs and JEPA the iAagent (CPU) builds conversations, manage history, etc. The UFA (NN in GPU) can do nothing by itself.
+- in P2/P3 LLMs and JEPA the iAgent (CPU) builds conversations, manage history, etc. The UFA (NN in GPU) can do nothing by itself.
 - P3b "agentic AI" is all the rage nowadays. And for good reason. 
 
 ### P1 CNNs
