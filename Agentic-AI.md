@@ -64,7 +64,7 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 <img width="620" height="186" alt="image" src="https://github.com/user-attachments/assets/58475857-5f6b-40ed-8c9e-74c98d7381a8" />
 
-<img width="317" height="175" alt="image" src="https://github.com/user-attachments/assets/a11e0065-cc17-4850-8d8a-aa1cd9893476" />
+<img width="242" height="151" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
 
 
 <br> 
