@@ -16,6 +16,7 @@ This phase 3b will be focused on agentic AI (what I jokingly refer to as eRoboti
     - all traffic rules, infrastructure, are designed for human thought patterns, speeds, etc. 
   - 4.4 SOLUTION: HUMAN MUST BE IN THE LOOP TO VERIFY
     - its ok for UFA to assist (drive assist, search engines, medical imagery analysis (note that JEPA does not even attempt at this point to do anything like surgery; its first applications will be medical analysis)
+    - indeed, many of the claimed robotic performances are fake (humans are secretly controlling; Waymo monitoring drivers, humanoids being remotely contolled, etc)
     - but never in critical situations (FSD, medical surgery)
 - 5 P3b EXAMPLE: for Fury Orchestrator example below, 
   - human is always in the loop before strike 
