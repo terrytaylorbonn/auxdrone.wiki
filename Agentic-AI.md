@@ -77,7 +77,7 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 ## Colby Adcock description (from the LinkedIN post; and my comments)
 
-Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter. ME: AI agents only simulate intelligence. Based on UFAs. That is a CRITICAL distinction.
+Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter. **ME: AI agents only simulate intelligence. Based on UFAs. That is a CRITICAL distinction.**
 
 It is the first agentic system that can take a commander’s high-level mission intent, spoken or typed in natural language, and turn it into coordinated autonomous action across a mixed fleet of unmanned assets. **ME: This will be very effective. It is not deterministic, but does not have to be. The main thing is it will get a very good solution (in much shorter time than a human could), and CAN MASSIVELY SCALE).**
 
