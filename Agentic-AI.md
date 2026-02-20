@@ -26,7 +26,8 @@ This is just my thinking... trying to put together a big conceptual picture here
 
 The following shows the conceptual progression.
 
-### P1 CNNs
+### P1 Drone AI (CNNs)
+NOTE: A drone is like an airliner: It flies in a very forgiving environment. So you have flight plans, auto-pilot, etc as long as your sensors are good. So the only AI for (my) drones is CNNs (object recognition).
 - (1) A human, script, or camera sends image/video to CNN.
 - (2) CNN returns classification.
 
