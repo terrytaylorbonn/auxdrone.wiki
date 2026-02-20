@@ -7,8 +7,8 @@
 <img width="392" height="123" alt="image" src="https://github.com/user-attachments/assets/4bc3cb41-0819-437f-b69c-490f2f4000c4" />
 
 Phase 2**. 
-- (1) A human, script, or camera sends image/video to CNN.
-- (2) CNN returns classification.
+- (1) A hxxxxxxxxxxxxxxxxx CNN.
+- (2) CNN rxxxxxxxxxxion.
 
 <img width="570" height="130" alt="image" src="https://github.com/user-attachments/assets/30fb33d4-882c-432c-aaaf-85e4b3195c71" />
 
