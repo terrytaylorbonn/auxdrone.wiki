@@ -42,7 +42,7 @@ A very forgiving environment for AI like for airliners and drones. Errors in cha
 <img width="556" height="130" alt="image" src="https://github.com/user-attachments/assets/22833ab1-6b2e-442c-99e5-f5495e10cc83" />
 
 ### P3 Robotic AI 
-This where the AI rubber ducky hits the road. Reality. 
+This where the AI rubber (ducky) hits the road (reality; the school of hard knocks). 
 - (1a) Human (text/audio) or script sends commands.
 - (1b) Camera input. 
 - (2) Robotic AI agent works with UFAs (CNN, ViT, JEPA) or deterministic (Kalmman) to determine state, belief, etc.
