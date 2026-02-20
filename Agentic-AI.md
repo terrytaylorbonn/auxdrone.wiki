@@ -75,7 +75,7 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 <img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
 
-<br/>
+<br/><br/>
 
 
 # 3 GPT assessment of my idea (agrees)
