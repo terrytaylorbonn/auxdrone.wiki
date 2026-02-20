@@ -76,7 +76,7 @@ The follwoing is just a wild guess at to how this is supposed to work.
 What I wrote above is some wild guess. The only things that I sure about
 - The Fury Agent is a binary only program hard coded.
 - The NN (UFA) is a foundation model for this battlefield scenario. THIS (along with the agent) IS THE KEY COMPONENT. 
-- A human will press a button (not a voice single) to initial battle (and to modify/stop).
+- A human will press a button (not a voice single) to initial battle (and to modify/stop). A human must always be in control, just like in a Tesla.
 
 It has to be something like this because of the 
 - Inherent limitations of UFA-based "AI"
@@ -115,7 +115,7 @@ A commander gives an objective through our command & control (C2) interface. Fro
 
 Fury Orchestrator acts as an AI interoperability layer, bridging the gap between C2 systems and unmanned assets, without modifying their underlying control stacks. The result is one software layer that can command fleets of heterogeneous robotic systems
 
-It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems. **ME: Fury should simply suggest battle plans, and modifications; A human is SURELY ALWAYS IN COMMAND.**
+It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems. **ME: Fury should simply suggest battle plans, and modifications; A human is SURELY ALWAYS IN COMMAND... just like anyone in a Tesla.**
 
 
 <br/><br/>
