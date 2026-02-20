@@ -75,6 +75,33 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 <img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
 
+## Colby Adcock description
+
+Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter
+
+It is the first agentic system that can take a commander’s high-level mission intent, spoken or typed in natural language, and turn it into coordinated autonomous action across a mixed fleet of unmanned assets
+
+The following is a fully autonomous demo mission using AI agents at our proving grounds. We task Fury Orchestrator to use available unmanned assets (i.e. an unmanned ground vehicle and 2 one way attack drones) to find, fix, and destroy an enemy truck 
+
+This whole mission was done handsfree using commander intent and AI agents, with human operators kept in the loop strictly for safety supervision. Important to note this was not pre-programmed conditional logic or decision trees, it was dynamic translation of mission intent into autonomous action
+
+Here is how it works at a high level:
+
+A commander gives an objective through our command & control (C2) interface. From there:
+
+1/ Fury builds a mission plan and submits it for human approval
+
+2/ Once approved, Fury translates intent into structured instructions native to each vehicle’s API
+
+3/ Fury monitors telemetry, video, C2 data, and each agents system reasoning to maintain a live common operational picture
+
+4/ And when conditions change, it dynamically re-tasks assets in real time
+
+Fury Orchestrator acts as an AI interoperability layer, bridging the gap between C2 systems and unmanned assets, without modifying their underlying control stacks. The result is one software layer that can command fleets of heterogeneous robotic systems
+
+It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems
+
+
 <br/><br/>
 
 
