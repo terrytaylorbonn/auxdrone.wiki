@@ -41,6 +41,7 @@ NOTE: A drone is like an airliner: It flies in a very forgiving environment. So 
 <img width="556" height="130" alt="image" src="https://github.com/user-attachments/assets/22833ab1-6b2e-442c-99e5-f5495e10cc83" />
 
 ### P3 Robotic AI 
+This where the AI rubber ducky hits the road. Reality. 
 - (1a) Human (text/audio) or script sends commands.
 - (1b) Camera input. 
 - (2) Robotic AI agent works with UFAs (CNN, ViT, JEPA) or deterministic (Kalmman) to determine state, belief, etc.
