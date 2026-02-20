@@ -33,7 +33,8 @@ NOTE: A drone is like an airliner: It flies in a very forgiving environment. So 
 
 <img width="392" height="123" alt="image" src="https://github.com/user-attachments/assets/4bc3cb41-0819-437f-b69c-490f2f4000c4" />
 
-### P2 LLMS
+### P2 LLMs
+A very forgiving environment for AI like for airliners and drones. Errors in chats dont cause big problems, so this AI took off quickly. Problem is, many assumed that this meant that robotic AI was also going to take off quickly.
 - (1) Human (via browser chat) or script sends prompt / receives response.
 - (2a) NN adds a token to response and loops again.
 - (2b) Word / response sent back human/script.
