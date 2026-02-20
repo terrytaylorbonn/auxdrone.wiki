@@ -14,6 +14,11 @@
   - SOLUTION: HUMAN MUST BE IN THE LOOP TO VERIFY
     - its ok for UFA to assist (drive assist, search engines, medical imagery analysis)
     - but never in critical situations (FSD, medical surgery)
+    - EXAMPLE: for Fury Orchestrator example below, 
+      - human is always in the loop before strike 
+      - UFA will NEVER be involved in directly in deadly action commands (I am almost certain of this)
+
+This is just my thinking... trying to put together a big conceptual picture here.
 
 ### P1 CNNs
 - (1) A human, script, or camera sends image/video to CNN.
