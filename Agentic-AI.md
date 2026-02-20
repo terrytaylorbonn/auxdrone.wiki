@@ -67,7 +67,7 @@ This is the
 This is just a wild guess at to how this is supposed to work.
 - (1) Central command sends request to AI (secure foundational model) (or maybe field command first sends suggested operation to central).
 - (2) AI works with field commander to assess battlefiled units and make plan.
-- (3) Human (field or central command) presses the red button to execute strike.
+- (4) Human (field or central command) presses the red button to execute strike.
 
 <img width="609" height="189" alt="image" src="https://github.com/user-attachments/assets/abf87ae4-17aa-4ab5-8495-5baeb2f32445" />
 
