@@ -1,6 +1,6 @@
 26.0220 just thinking..... 
 
-# 1 Main concepts
+## 1 Main concepts (P3b as an evolution of phases 1,2,3)
 
 The idea is This phase P3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
 
@@ -26,7 +26,7 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 
 This is just my thinking... trying to put together a big conceptual picture here.
 
-# 2 P3b as an evolution of phases 1,2,3
+# 2 Diagrams, details
 
 ### P1 Drone AI (CNNs)
 NOTE: A drone is like an airliner: It flies in a very forgiving environment. So you have flight plans, auto-pilot, etc as long as your sensors are good. So the only AI for (my) drones is CNNs (object recognition).
@@ -78,7 +78,9 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 <br> 
 
-# GPT REWRITE OF MY INTRO ABOVE
+# 3 GPT assessment of my idea (agrees)
+
+### NOTE: Chatting with GPT about this means that GPT has now take anything of value from my ideas and integrated into its own "intelligent" mind.
 
 
 Here’s a clean P3b wiki page draft you can paste as-is, with your framing kept intact but tightened into something “wiki-ready.”
