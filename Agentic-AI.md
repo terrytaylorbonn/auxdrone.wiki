@@ -65,9 +65,20 @@ This is the
 
 ### P3b (example) Fury orchestrator 
 This is just a wild guess at to how this is supposed to work.
-- (1) Central command sends request to AI (secure foundational model) (or maybe field command first sends suggested operation to central).
-- (2) AI works with field commander to assess battlefiled units and make plan.
-- (4) Human (field or central command) presses the red button to execute strike.
+- (1) Central command monitors intel. 
+- (2) Central command sends request to AI (secure foundational model) for battle plan (or maybe field command first sends suggested operation to central).
+- (3) AI model/agent works with central/field command to to create plan.
+- (4) **Human (field or central command) presses the red button to execute strike.**
+- (5) C2 sends commands to weapons APIs.
+
+What I wrote above is some wild guess. The only things that I sure about
+- The Fury Agent is a binary only program hard coded.
+- The NN (UFA) is a foundation model for this battlefield scenario. THIS (along with the agent) IS THE KEY COMPONENT. 
+- A human will press a button (not a voice single) to initial battle (and to modify/stop).
+
+It has to be something like this because of the 
+- Inherent limitations of UFA-based "AI"
+- The nature of battle
 
 <img width="609" height="189" alt="image" src="https://github.com/user-attachments/assets/abf87ae4-17aa-4ab5-8495-5baeb2f32445" />
 
