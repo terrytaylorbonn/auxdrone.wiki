@@ -1,6 +1,6 @@
 26.0220 just thinking..... 
 
-**Phase 1 CNNs**
+### Phase 1 CNNs**
 - (1) A human, script, or camera sends image/video to CNN.
 - (2) CNN returns classification.
 
