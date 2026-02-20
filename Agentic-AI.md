@@ -64,7 +64,9 @@ This is the
 <img width="544" height="115" alt="image" src="https://github.com/user-attachments/assets/85910410-f3ca-4d4f-bb8b-b6f2f4324df3" />
 
 ### P3b (example) Fury orchestrator 
-This is just a wild guess at to how this is supposed to work.
+I would classify this as an eRobotic AI that cant make mistakes. It will directly be responsible for commands sent to weapons API (so its critical infrastucture such as databases, etc). 
+
+The follwoing is just a wild guess at to how this is supposed to work.
 - (1) Central command monitors intel. 
 - (2) Central command sends request to AI (secure foundational model) for battle plan (or maybe field command first sends suggested operation to central).
 - (3) AI model/agent works with central/field command to to create plan.
