@@ -58,10 +58,13 @@ This is the
 <img width="544" height="115" alt="image" src="https://github.com/user-attachments/assets/85910410-f3ca-4d4f-bb8b-b6f2f4324df3" />
 
 ### P3b (example) Fury orchestrator 
+https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-to-introduce-the-activity-7429976554593648640-pkCj?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAU2UoBySf31xFkwVRW969tcQd8Q2fWwS4 
 - (1) xxxxxxxxxxx.
 - (2) xxxxxxxxxxxxxxx.
 
 <img width="620" height="186" alt="image" src="https://github.com/user-attachments/assets/58475857-5f6b-40ed-8c9e-74c98d7381a8" />
+
+<img width="317" height="175" alt="image" src="https://github.com/user-attachments/assets/a11e0065-cc17-4850-8d8a-aa1cd9893476" />
 
 
 <br> 
