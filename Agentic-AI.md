@@ -1,5 +1,7 @@
 26.0220 just thinking..... 
 
+# 1 Main concepts
+
 The idea is This phase P3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
 
 - 1 no agent in P1 (the CNN just spits out whatever you input).. just a barebones UFA
@@ -24,7 +26,7 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 
 This is just my thinking... trying to put together a big conceptual picture here.
 
-# Conceptual progression
+# 2 P3b as an evolution of phases 1,2,3
 
 ### P1 Drone AI (CNNs)
 NOTE: A drone is like an airliner: It flies in a very forgiving environment. So you have flight plans, auto-pilot, etc as long as your sensors are good. So the only AI for (my) drones is CNNs (object recognition).
