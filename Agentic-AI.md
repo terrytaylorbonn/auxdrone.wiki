@@ -95,7 +95,7 @@ A commander gives an objective through our command & control (C2) interface. Fro
 
 3/ Fury monitors telemetry, video, C2 data, and each agents system reasoning to maintain a live common operational picture
 
-4/ And when conditions change, it dynamically re-tasks assets in real time
+4/ And when conditions change, it dynamically re-tasks assets in real time. **ME: But this will have to be closely monitored by humans.** 
 
 Fury Orchestrator acts as an AI interoperability layer, bridging the gap between C2 systems and unmanned assets, without modifying their underlying control stacks. The result is one software layer that can command fleets of heterogeneous robotic systems
 
