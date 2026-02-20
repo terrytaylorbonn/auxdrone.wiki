@@ -1,6 +1,6 @@
-26.0220 thinking..... 
+26.0220 just thinking..... 
 
-Phase 1
+#### Phase 1
 
 <img width="392" height="123" alt="image" src="https://github.com/user-attachments/assets/4bc3cb41-0819-437f-b69c-490f2f4000c4" />
 
