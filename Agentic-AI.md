@@ -1,4 +1,7 @@
 26.0220 just thinking..... 
+- agents used in stages 2 and 3.
+- in 2/3 LLMs and JEPA have internal agents that build conversations, manage history, etc. These are not normally mentioned, but its quite important to remember that they exist because the UFA can do nothing by itself.
+- 3b is all the rage nowadays. And for good reason. 
 
 ### Phase 1 CNNs
 - (1) A human, script, or camera sends image/video to CNN.
@@ -21,7 +24,8 @@
 
 <img width="718" height="131" alt="image" src="https://github.com/user-attachments/assets/3ae5a5a5-abec-478a-822b-adc86c7b5dcb" />
 
-### Phase 3b eRobotic AI 
+### Phase 3b eRobotic ("agentic") AI
+This is the  
 - (1) xxxxxxxxxxx.
 - (2) xxxxxxxxxxxxxxx.
 
