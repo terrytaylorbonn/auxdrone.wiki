@@ -1,4 +1,3 @@
 26.0220 thinking..... 
 
-
-<img width="540" height="174" alt="image" src="https://github.com/user-attachments/assets/2ba9ff01-1c52-4050-a793-13b96ea39e6f" />
+<img width="411" height="117" alt="image" src="https://github.com/user-attachments/assets/43b43d42-c3bc-42bf-9a72-050e1ad098cb" />
