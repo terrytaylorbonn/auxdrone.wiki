@@ -23,6 +23,8 @@ This phase 3b will be focused on agentic AI (what I jokingly refer to as eRoboti
 
 This is just my thinking... trying to put together a big conceptual picture here.
 
+The following shows the conceptual progression.
+
 ### P1 CNNs
 - (1) A human, script, or camera sends image/video to CNN.
 - (2) CNN returns classification.
