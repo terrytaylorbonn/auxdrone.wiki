@@ -75,6 +75,8 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 <img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
 
+<br/>
+
 ## Colby Adcock description (from the LinkedIN post; and my comments)
 
 Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter. **ME: AI agents only simulate intelligence. Based on UFAs. That is a CRITICAL distinction.**
