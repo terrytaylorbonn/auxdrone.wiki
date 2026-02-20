@@ -102,7 +102,7 @@ A commander gives an objective through our command & control (C2) interface. Fro
 
 Fury Orchestrator acts as an AI interoperability layer, bridging the gap between C2 systems and unmanned assets, without modifying their underlying control stacks. The result is one software layer that can command fleets of heterogeneous robotic systems
 
-It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems
+It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems. **ME: Fury should simply suggest battle plans, and modifications; A human is SURELY ALWAYS IN COMMAND.**
 
 
 <br/><br/>
