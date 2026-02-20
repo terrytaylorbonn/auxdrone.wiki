@@ -1,4 +1,7 @@
 26.0220 just thinking..... (P = phase as shown on main wiki page) 
+
+This phase 3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
+
 - 1 no agent in P1 (the CNN just spits out whatever you input).. just a barebones UFA
 - 2 agents are used in P2 and P3 (internal to LLM and optionally externally).
 - 3 in P2/P3 LLMs and JEPA the iAgent (CPU) builds conversations, manages history, etc. The UFA (NN in GPU) can only spit out tokens that correspond to the tokens for the input (just like CNN with images).
