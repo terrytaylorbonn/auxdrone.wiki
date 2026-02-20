@@ -3,9 +3,17 @@
 - agents are used in P2 and P3 (internal to LLM and optionally externally).
 - in P2/P3 LLMs and JEPA the iAgent (CPU) builds conversations, manages history, etc. The UFA (NN in GPU) can only spit out tokens that correspond to the tokens for the input (just like CNN with images).
 - P3b "agentic AI" is all the rage nowadays. And for good reason. I name it "eRobotic" = electronic robotic... (just thinking out loud)... the idea is that this is very much like P3 robotics. 
+  - just like with P3, you want to operate on an external world (electronic deterministic)
   - the world that you will operate on is very unforgiving
     - in P3 you could not allow the robot to damage or injure physical objects
-    - in P3b must avoid damage to binary objects (DBs, OSs, avoid misuse of APIs, etc)
+    - in P3b must avoid damage to binary deterministic objects (DBs, OSs, avoid misuse of APIs, etc)
+  - PROBLEM: you are dependent on a UFA in P3. unreliable dangerous
+    - almost any human can be certified to operate dangerous machinery (cars, planes, etc)
+    - NO UFA has been certified (governments are bending safety rules for Tesla FSD, Waymo, etc)
+    - all traffic rules, infrastructure, are designed for human thought patterns, speeds, etc. 
+  - SOLUTION: HUMAN MUST BE IN THE LOOP TO VERIFY
+    - its ok for UFA to assist (drive assist, search engines, medical imagery analysis)
+    - but never in critical situations (FSD, medical surgery)
 
 ### P1 CNNs
 - (1) A human, script, or camera sends image/video to CNN.
