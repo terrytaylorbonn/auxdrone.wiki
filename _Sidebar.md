@@ -31,7 +31,7 @@ Phase 2 [LLM stacks](AI-stacks) (2024-2025)
 
 **Phase 3 [Robotic intelligence](Robotic-AI-demos) (CURRENT)**
 
-Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (NEW PAGE 26.0220) 
+Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (NEW PHASE 26.0220) 
 
 Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai) (FUTURE) 
 
