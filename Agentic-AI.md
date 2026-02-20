@@ -1,6 +1,6 @@
-26.0220 just thinking..... (P = phase as shown on main wiki page) 
+26.0220 just thinking..... 
 
-This phase 3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
+The idea is This phase P3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
 
 - 1 no agent in P1 (the CNN just spits out whatever you input).. just a barebones UFA
 - 2 agents are used in P2 and P3 (internal to LLM and optionally externally).
