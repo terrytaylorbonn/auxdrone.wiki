@@ -55,13 +55,20 @@ This is the
 - (1) xxxxxxxxxxx.
 - (2) xxxxxxxxxxxxxxx.
 
-<img width="541" height="116" alt="image" src="https://github.com/user-attachments/assets/7c28d3ea-a685-47f4-9b6b-81c822d2086a" />
+<img width="544" height="115" alt="image" src="https://github.com/user-attachments/assets/85910410-f3ca-4d4f-bb8b-b6f2f4324df3" />
 
 ### P3b (example) Fury orchestrator 
 - (1) xxxxxxxxxxx.
 - (2) xxxxxxxxxxxxxxx.
 
+<img width="620" height="186" alt="image" src="https://github.com/user-attachments/assets/58475857-5f6b-40ed-8c9e-74c98d7381a8" />
+
+
+<br> 
+
 ---
+
+<br> 
 
 # GPT REWRITE OF MY INTRO ABOVE
 
