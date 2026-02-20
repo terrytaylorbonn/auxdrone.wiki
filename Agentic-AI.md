@@ -75,15 +75,15 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 <img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
 
-## Colby Adcock description
+## Colby Adcock description (from the LinkedIN post; and my comments)
 
-Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter
+Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter. ME: AI agents only simulate intelligence. Based on UFAs. That is a CRITICAL distinction.
 
-It is the first agentic system that can take a commander’s high-level mission intent, spoken or typed in natural language, and turn it into coordinated autonomous action across a mixed fleet of unmanned assets
+It is the first agentic system that can take a commander’s high-level mission intent, spoken or typed in natural language, and turn it into coordinated autonomous action across a mixed fleet of unmanned assets. **ME: This will be very effective. It is not deterministic, but does not have to be. The main thing is it will get a very good solution (in much shorter time than a human could), and CAN MASSIVELY SCALE).**
 
-The following is a fully autonomous demo mission using AI agents at our proving grounds. We task Fury Orchestrator to use available unmanned assets (i.e. an unmanned ground vehicle and 2 one way attack drones) to find, fix, and destroy an enemy truck 
+The following is a fully autonomous demo mission using AI agents at our proving grounds. We task Fury Orchestrator to use available unmanned assets (i.e. an unmanned ground vehicle and 2 one way attack drones) to find, fix, and destroy an enemy truck. **ME: What the AI will return is what it has been "trained" on. So this will require a "foundational" model (a custom made model) for warfighting.**
 
-This whole mission was done handsfree using commander intent and AI agents, with human operators kept in the loop strictly for safety supervision. Important to note this was not pre-programmed conditional logic or decision trees, it was dynamic translation of mission intent into autonomous action
+This whole mission was done handsfree using commander intent and AI agents, with human operators kept in the loop strictly for safety supervision. Important to note this was not pre-programmed conditional logic or decision trees, it was dynamic translation of mission intent into autonomous action. **ME: If you are using an LLM, you are dependent upon the LLM understanding you. The human operator in any case will ALWAYS press some red button for instigate attack. You will NEVER do this with voice commands.**
 
 Here is how it works at a high level:
 
