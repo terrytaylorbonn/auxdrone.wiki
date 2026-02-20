@@ -10,7 +10,7 @@ Phase 2**.
 - (1) A hxxxxxxxxxxxxxxxxx CNN.
 - (2) CNN rxxxxxxxxxxion.
 
-<img width="570" height="130" alt="image" src="https://github.com/user-attachments/assets/30fb33d4-882c-432c-aaaf-85e4b3195c71" />
+<img width="556" height="130" alt="image" src="https://github.com/user-attachments/assets/22833ab1-6b2e-442c-99e5-f5495e10cc83" />
 
 Phase 3**. 
 - (1) xxxxxxNN.
