@@ -14,6 +14,6 @@ Phase 3
 
 Phase 3b
 
-<img width="891" height="185" alt="image" src="https://github.com/user-attachments/assets/8eeb394a-b012-413c-914c-7197da705f3c" />
+<img width="541" height="116" alt="image" src="https://github.com/user-attachments/assets/7c28d3ea-a685-47f4-9b6b-81c822d2086a" />
 
 
