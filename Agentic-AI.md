@@ -275,9 +275,6 @@ Not AGI — but architecturally real.
 
 # 4 GPT assessment of my idea (agrees)
 
-### NOTE: Chatting with GPT about this means that GPT has now take anything of value from my ideas and integrated into its own "intelligent" mind.
-
-
 GPT: Here’s a clean P3b wiki page draft you can paste as-is, with your framing kept intact but tightened into something “wiki-ready.”
 ________________________________________
 P3b — Agentic AI (“eRobotic AI”)
