@@ -139,11 +139,128 @@ Fury Orchestrator acts as an AI interoperability layer, bridging the gap between
 
 It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems. **ME: Fury should simply suggest battle plans, and modifications; A human is SURELY ALWAYS IN COMMAND... just like anyone in a Tesla.**
 
+<br/><br/>
+
+--------------
+
+P3b — Agentic (eRobotic) Demo Roadmap
+Goal: add an executive layer above your P3 world-model stack.
+Think: planner of planners, not a chatbot.
+________________________________________
+Phase A — Single-step Tool Use (foundation)
+D71 — Minimal Tool Agent (deterministic loop)
+Agent loop:
+observe → decide → call_tool → verify → update_state
+Tools (safe, local):
+•	file read/write (sandbox folder)
+•	calculator
+•	simple search over local docs
+Focus:
+•	deterministic control loop
+•	structured tool schema
+•	NO autonomy yet
+________________________________________
+D72 — Memory + History Agent
+Add:
+•	conversation state
+•	working memory
+•	tool results stored + reused
+•	simple goal persistence
+This becomes your iAgent skeleton.
+________________________________________
+Phase B — Multi-step Planning
+D73 — Task Decomposition Agent
+Agent receives high-level task:
+“Summarize folder + extract metrics + produce report”
+Agent:
+1.	breaks into subtasks
+2.	executes sequentially
+3.	checks completion
+4.	retries on failure
+Still deterministic — no open-ended autonomy.
+________________________________________
+D74 — Plan-Execute-Replan (PER loop)
+Add classic agent loop:
+plan → act → observe → replan
+Introduce:
+•	tool failure recovery
+•	uncertainty handling
+•	partial progress
+This is the first true agent behavior.
+________________________________________
+Phase C — Safety & Control (your key interest)
+D75 — Deterministic Safety Gate
+Before any “dangerous” action:
+Agent → proposes action
+Deterministic rule engine → validates
+Human (optional) → approves
+Examples:
+•	block file deletion
+•	block API misuse
+•	schema validation
+•	dry-run mode
+This mirrors robotics safety layer from P3.
+________________________________________
+D76 — Human-in-the-Loop Certification
+Add:
+•	approval queue
+•	explain-before-execute
+•	reversible actions
+•	rollback log
+This becomes your “certified agent” model.
+________________________________________
+Phase D — World Interaction (digital robotics)
+D77 — External World Agent (sandbox OS)
+Agent interacts with:
+•	directory tree
+•	structured database
+•	mock API server
+Environment is:
+•	deterministic
+•	unforgiving
+•	auditable
+This is your digital robotics world.
+________________________________________
+D78 — Closed-Loop Agent (Belief over digital state)
+Now connect to your P3 thinking:
+Agent maintains:
+•	belief over world state
+•	uncertainty (missing files, partial data)
+•	recovery strategy
+This is JEPA-style thinking applied to digital world.
+________________________________________
+Phase E — Executive + Subgoal (bridge to P3)
+D79 — Subgoal Agent (hierarchical)
+Like your D36:
+High level goal → subgoals → execute → switch
+Example:
+Goal: build dataset
+Subgoals:
+  collect files
+  clean data
+  verify schema
+  export
+Now you have hierarchical agent planning.
+________________________________________
+Phase F — Capstone
+D80 — Safe Autonomous Orchestrator (minimal)
+Combines:
+•	tool use
+•	memory
+•	planning
+•	replanning
+•	safety gate
+•	human override
+•	environment interaction
+This is your P3b completion demo.
+Not AGI — but architecturally real.
+
 
 
 
 <br/><br/>
 
+--------------
 
 # 3 GPT assessment of my idea (agrees)
 
