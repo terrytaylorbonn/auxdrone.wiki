@@ -102,7 +102,7 @@ The following is just a wild guess at to how this is supposed to work.
 - (5) C2 sends commands to weapons APIs.
 
 What I wrote above is some wild guess. The only things that I sure about
-- The Fury Agent is a binary only program hard coded.
+- The Fury Agent is a CPU based serial processing script / code.
 - The NN (UFA) is a foundation model for this battlefield scenario. THIS (along with the agent) IS THE KEY COMPONENT. 
 - A human will press a button (not a voice single) to initial battle (and to modify/stop). A human must always be in control, just like in a Tesla.
 
