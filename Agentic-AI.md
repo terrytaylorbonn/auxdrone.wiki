@@ -54,19 +54,23 @@ This where the AI rubber (ducky) hits the road (reality; the school of hard knoc
 - (2) Robotic AI agent works with UFAs (CNN, ViT, JEPA) or deterministic (Kalmman) to determine state, belief, etc.
 - (3) Robot controller gets intel from Agent and commands actuators.
 
+The problem with AI and robots (with arms or "self-driving" cars) is that AI UFAs are not up to the task. I dont see JEPA changing this (JEPA will still use UFAs are far as I understand).
+
 <img width="718" height="131" alt="image" src="https://github.com/user-attachments/assets/3ae5a5a5-abec-478a-822b-adc86c7b5dcb" />
 
 ### P3b eRobotic ("agentic") AI
-This is the  
-- (1) xxxxxxxxxxx.
-- (2) xxxxxxxxxxxxxxx.
+I think this is the most common situation when people talk about agentic AI. 
+- (1) The human or script interacts with the agent.
+- (2) The agent has the traditional coded logic for interacting with human and NN UFA, for constructing conversations and managing memory, etc. 
+- (2a) Agent searches for data via info APIs (DBs, etc).
+- (2b) Agent executes APIs that modify things (the dangerous part).
 
-<img width="544" height="115" alt="image" src="https://github.com/user-attachments/assets/85910410-f3ca-4d4f-bb8b-b6f2f4324df3" />
+<img width="534" height="113" alt="image" src="https://github.com/user-attachments/assets/575e8a98-8b98-4003-bda8-05e81aaf37c2" />
 
 ### P3b (example) Fury orchestrator 
 I would classify this as an eRobotic AI that cant make mistakes. It will directly be responsible for commands sent to weapons API (so its critical infrastucture such as databases, etc). 
 
-The follwoing is just a wild guess at to how this is supposed to work.
+The following is just a wild guess at to how this is supposed to work.
 - (1) Central command monitors intel. 
 - (2) Central command sends request to AI (secure foundational model) for battle plan (or maybe field command first sends suggested operation to central).
 - (3) AI model/agent works with central/field command to to create plan.
