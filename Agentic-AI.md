@@ -89,7 +89,7 @@ I think this is the most common situation when people talk about agentic AI.
 
 ### P3b (example) Fury orchestrator 
 I would classify this as an eRobotic AI that
-- Can make mistakes. This means that even if its not perfect, its still a viable product (for non-nuclear forces). The business case here is war. And in war there are mistakes, friendly fire, etc. The main point is: Would this system improve the survival of friendly forces and the destruction of hostile forces?
+- Can make mistakes. This means that even if its not perfect, its still a viable product (EXCEPT for non-nuclear forces). The business case here is war. And in war there are mistakes, friendly fire, etc. The main point is: Would this system improve the survival of friendly forces and the destruction of hostile forces?
 - Must be constantly under human observation (just like driving a Tesla). You cannot allow it to unsupervised like an airliner copilot.
 
 It will directly be responsible for commands sent to weapons API (so its critical infrastucture such as databases, etc). 
