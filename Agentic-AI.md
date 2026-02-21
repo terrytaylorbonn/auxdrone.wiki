@@ -143,7 +143,8 @@ It keeps the human at the center, but enables one operator to direct coordinated
 
 --------------
 
-P3b — Agentic (eRobotic) Demo Roadmap
+# 3 P3b — Agentic (eRobotic) Demo Roadmap (GPT)
+
 Goal: add an executive layer above your P3 world-model stack.
 Think: planner of planners, not a chatbot.
 ________________________________________
@@ -262,7 +263,7 @@ Not AGI — but architecturally real.
 
 --------------
 
-# 3 GPT assessment of my idea (agrees)
+# 4 GPT assessment of my idea (agrees)
 
 ### NOTE: Chatting with GPT about this means that GPT has now take anything of value from my ideas and integrated into its own "intelligent" mind.
 
