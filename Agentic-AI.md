@@ -1,5 +1,11 @@
 26.0220-21 just thinking..... 
 
+TOC 
+- 1 Main concepts (P3b as an evolution of phases 1,2,3)
+- 2 Diagrams, details
+- 3 P3b — Agentic (eRobotic) Demo Roadmap (GPT)
+- 4 GPT assessment of my idea (agrees)
+
 <br/>
 
 
