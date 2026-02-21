@@ -2,6 +2,7 @@
 
 <br/>
 
+
 # 1 Main concepts (P3b as an evolution of phases 1,2,3)
 
 The idea is This phase P3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
@@ -32,12 +33,16 @@ This is just my thinking... trying to put together a big conceptual picture here
 
 # 2 Diagrams, details
 
+
+
 ### P1 Drone AI (CNNs)
 NOTE: A drone is like an airliner: It flies in a very forgiving environment. So you have flight plans, auto-pilot, etc as long as your sensors are good. So the only AI for (my) drones is CNNs (object recognition).
 - (1) A human, script, or camera sends image/video to CNN.
 - (2) CNN returns classification.
 
 <img width="392" height="123" alt="image" src="https://github.com/user-attachments/assets/4bc3cb41-0819-437f-b69c-490f2f4000c4" />
+
+
 
 ### P2 LLMs
 A very forgiving environment for AI like for airliners and drones. Errors in chats dont cause big problems, so this AI took off quickly. Problem is, many assumed that this meant that robotic AI was also going to take off quickly.
@@ -46,6 +51,8 @@ A very forgiving environment for AI like for airliners and drones. Errors in cha
 - (2b) Word / response sent back human/script.
 
 <img width="556" height="130" alt="image" src="https://github.com/user-attachments/assets/22833ab1-6b2e-442c-99e5-f5495e10cc83" />
+
+
 
 ### P3 Robotic AI 
 This where the AI rubber (ducky) hits the road (reality; the school of hard knocks). 
@@ -67,8 +74,14 @@ I think this is the most common situation when people talk about agentic AI.
 
 <img width="534" height="113" alt="image" src="https://github.com/user-attachments/assets/575e8a98-8b98-4003-bda8-05e81aaf37c2" />
 
+
+
 ### P3b (example) Fury orchestrator 
-I would classify this as an eRobotic AI that cant make mistakes. It will directly be responsible for commands sent to weapons API (so its critical infrastucture such as databases, etc). 
+I would classify this as an eRobotic AI that
+- Can make mistakes. This means that even if its not perfect, its still a viable product (for non-nuclear forces). The business case here is war. And in war there are mistakes, friendly fire, etc. The main point is: Would this system improve the survival of friendly forces and the destruction of hostile forces?
+- Must be constantly under human observation (just like driving a Tesla). You cannot allow it to unsupervised like an airliner copilot.
+
+It will directly be responsible for commands sent to weapons API (so its critical infrastucture such as databases, etc). 
 
 The following is just a wild guess at to how this is supposed to work.
 - (1) Central command monitors intel. 
@@ -95,6 +108,8 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 <br/>
 <br/>
 
+
+
 ## Colby Adcock description (from the LinkedIN post; and my comments)
 
 Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter. **ME: AI agents only simulate intelligence. Based on UFAs. That is a CRITICAL distinction.**
@@ -120,6 +135,8 @@ A commander gives an objective through our command & control (C2) interface. Fro
 Fury Orchestrator acts as an AI interoperability layer, bridging the gap between C2 systems and unmanned assets, without modifying their underlying control stacks. The result is one software layer that can command fleets of heterogeneous robotic systems
 
 It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems. **ME: Fury should simply suggest battle plans, and modifications; A human is SURELY ALWAYS IN COMMAND... just like anyone in a Tesla.**
+
+
 
 
 <br/><br/>
