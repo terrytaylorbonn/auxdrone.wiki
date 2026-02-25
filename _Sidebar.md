@@ -18,7 +18,7 @@ Phase 1 [AI drones](AI-drone-overview) (2023-2024)
   - 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky) -->
 
 Phase 2 [LLM stacks](AI-stacks) (2024-2025)
-  - 26.0226 [docx #500](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (FFN concepts)
+  - 26.0226 [docx #510](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (FFN concepts)
 
 <!-- 
 - 2.2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
