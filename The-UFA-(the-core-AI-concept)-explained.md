@@ -6,7 +6,7 @@ My take (much of it my original, verified by ChatGPT) on the basic mechanisms of
 
 Spoiler alert: 
 - AI is based on binary algorithms (number crunchers, not geometry) that run on binary GPUs 
-- AI "neurons" have nothing to do with human neurons (I compare them to transistors)
+- The comparison of AI "neurons" to animal brain neurons is only an analogy (I compare AI neurons to transistors)
 - AI models are programmed (they do not learn)
 - You will only understand AI if you understand the core of how it works (thats why I am writing about it; still learning quite a bit myself)
 
