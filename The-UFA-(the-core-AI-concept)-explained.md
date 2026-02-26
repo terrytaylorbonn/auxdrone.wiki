@@ -12,7 +12,7 @@ Spoiler alert:
 
 See [docx #510](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP). 
 
-*Below: UFA 3d map (left; from {Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and rresulting logic map (right)
+*Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and rresulting logic map (right)
 
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
