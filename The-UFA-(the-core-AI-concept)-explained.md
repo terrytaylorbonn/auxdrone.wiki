@@ -2,7 +2,7 @@
 
 <br>
 
-The awesome science behind the revolutionary engineering marvel that is man-made (artificial) "intelligence".
+The basic mechanisms of the revolutionary engineering marvel that is man-made (artificial) "intelligence".
 
 Spoiler alert: 
 - AI is based on binary algorithms that run on binary GPUs
