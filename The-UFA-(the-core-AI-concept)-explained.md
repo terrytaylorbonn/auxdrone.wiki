@@ -5,7 +5,7 @@
 My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence".
 
 Spoiler alert: 
-- Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) (Elon Musk's much-hyped FSD is a prime example)
+- Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example)
 - AI is based on binary algorithms (number crunchers, not geometry) that run on binary GPUs 
 - The comparison of AI "neurons" to animal brain neurons is only an analogy (I compare AI neurons to transistors)
 - AI models are programmed (they do not learn)
