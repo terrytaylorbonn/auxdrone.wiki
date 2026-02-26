@@ -2,7 +2,7 @@
 
 <br>
 
-My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence".
+My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". See [docx #510](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP). 
 
 Spoiler alert: 
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example)
@@ -11,7 +11,7 @@ Spoiler alert:
 - AI models are programmed (they do not learn)
 - You will only understand AI if you understand the core of how it works (thats why I am writing about it; I still have a lot to learn)
 
-See [docx #510](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP). 
+
 
 *Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and resulting logic map (right)
 
