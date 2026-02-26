@@ -1,4 +1,4 @@
-26.0226 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0227 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -7,7 +7,7 @@ This wiki documents my work with AI (see the [wiki video summary](https://www.yo
 <br>
 
 ### **The most important AI concept** 
-is the UFA (universal function approximator), **the source of the I in AI**. A Transformer neural network inside an LLM is a UFA. It can accept previously unseen combinations of tokens and still produce a correct response (most of the time). However, this power comes from probability and approximation, not exact computation. That means it can sometimes fail, even when the input is valid. Deterministic functions do not fail in this way, but they are limited. *In the diagrams on this wiki, the light bulb icon marks where “intelligence” occurs — either from a deterministic function on a CPU or from a UFA neural network on a GPU.*
+is the [UFA (universal function approximator)(https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained), **the source of the I in AI**. A Transformer neural network inside an LLM is a UFA. It can accept previously unseen combinations of tokens and still produce a correct response (most of the time). However, this power comes from probability and approximation, not exact computation. That means it can sometimes fail, even when the input is valid. Deterministic functions do not fail in this way, but they are limited. *In the diagrams on this wiki, the light bulb icon marks where “intelligence” occurs — either from a deterministic function on a CPU or from a UFA neural network on a GPU.*
 
 
 <!-- The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail** (even for valid input). Note that such failures do not occur with deterministic functions. *In the diagrams below, the light bulb icon (below) signifies the "intelligent" response of a  UFA (GPU) or deterministic function (CPU).* -->
