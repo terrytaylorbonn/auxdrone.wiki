@@ -11,6 +11,8 @@ is the [UFA (universal function approximator)](https://github.com/terrytaylorbon
 
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" />
 
+<br>
+
 
 <!-- The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail** (even for valid input). Note that such failures do not occur with deterministic functions. *In the diagrams below, the light bulb icon (below) signifies the "intelligent" response of a  UFA (GPU) or deterministic function (CPU).* -->
 
