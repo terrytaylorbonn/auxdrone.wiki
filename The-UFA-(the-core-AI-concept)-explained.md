@@ -2,7 +2,7 @@
 
 <br>
 
-My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the revolutionary engineering marvel that is man-made (artificial) "intelligence".
+My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence".
 
 Spoiler alert: 
 - AI is based on binary algorithms (number crunchers, not geometry) that run on binary GPUs 
