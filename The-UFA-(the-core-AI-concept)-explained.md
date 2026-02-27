@@ -23,9 +23,9 @@ Spoiler alert:
 # Chat with GPT about TOC for my draft doc “the gist of AI”
 
 #### NOTE: 
-(1) My prompt below was input to ChatGPT CPU-based internal agent
-(2) The agent created many subprompts sent to the GPT CPU-based UFA
-(3) The agent constructed the responses it sent to me from the many UFA responses 
+- (1) My prompt below was input to ChatGPT CPU-based internal agent
+- (2) The agent created many subprompts sent to the GPT CPU-based UFA
+- (3) The agent constructed the responses it sent to me from the many UFA responses 
 
 <br>
 
