@@ -10,6 +10,11 @@ My comparison of AI building blocks (such as UFAs) to binary transistor building
  
 *The same with AI. Experts are often not sure why it works, but something does, and then seek explanations and theories.  But it will stabilize, and already has made unbelievable gains. I mentioned once to ChatGPT in a chat that the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) showed that The massive investments in AI are not a bubble.*
 
+*Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and resulting logic map (right)
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+
+
 ### The limitations
 
 That being said, I would note that AI hype was around even back in those days of far more primitive binary computing. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
@@ -20,9 +25,6 @@ That being said, I would note that AI hype was around even back in those days of
 - AI models are programmed (they do not learn).
 - You will only understand AI if you understand the core of how it works (thats why I am writing about it; I still have a lot to learn).
 
-*Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and resulting logic map (right)
-
-<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
 
 <br>
