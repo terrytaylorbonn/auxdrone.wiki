@@ -2,9 +2,10 @@
 
 <br>
 
-My comparison of AI building blocks (such as UFAs) to binary transistor building blocks (50 years ago), from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP):
 
 ### The good stuff
+
+My comparison of AI building blocks (such as UFAs) to binary transistor building blocks (50 years ago), from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP):
 
 *at first, 50 years ago, we sometimes did not even know why certain aspects of semiconductors worked… they just tested until something worked and then sought theories to explain. But it all stabilized eventually. And semiconductor transistor based computing made unbelieveable, unimaginable gains since then.* 
  
