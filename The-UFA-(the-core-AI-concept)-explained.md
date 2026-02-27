@@ -26,7 +26,7 @@
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
 
-### Reality check: The limitations of AI
+## Reality check: The limitations of AI
 
 AI hype started even before the semiconductor era. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
@@ -42,7 +42,7 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 <br>
 <br>
 
-# Chat with GPT about TOC for my draft doc “the gist of AI”
+## Chat with GPT about TOC for my draft doc “the gist of AI”
 
 #### NOTE: 
 - (1) My prompt below was received by the ChatGPT (GPT) CPU-based internal agent.
