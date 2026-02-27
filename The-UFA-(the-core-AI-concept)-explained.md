@@ -17,7 +17,9 @@ Spoiler alert:
 
 
 <br>
+<br>
 
+## Chat with GPT about TOC for my draft doc “the gist of AI”
 
 #401 the following is the TOC of my draft doc “the gist of AI” based on our chats from yesterday
 P0 the problem. How to create a function that (1) inputs longitude/lattitude of a location in a town in the netherlands (where half of the town is a patchwork of little pieces that belong to belgium) and (2) outputs what country (netherlands or belgium) the select point belongs to.
