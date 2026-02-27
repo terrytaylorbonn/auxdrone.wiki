@@ -60,7 +60,7 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 <img width="252" height="198" alt="image" src="https://github.com/user-attachments/assets/b0ae67cf-8791-4135-b5ff-be6d4bbf95b7" />
 
 
-<br>
+<br><br>
 
 ## 3 Absolute most basic UFA example in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
