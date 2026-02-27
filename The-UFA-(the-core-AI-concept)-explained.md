@@ -3,7 +3,9 @@
 <br>
 
 
-## The last half century of development that has led to practical AI (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
+## The last half century of development that has led to practical AI 
+
+(from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 ### 1) Binary computing based on semiconductors
 
