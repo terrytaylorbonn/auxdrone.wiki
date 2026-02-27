@@ -21,7 +21,7 @@ Spoiler alert:
 
 ## Chat with GPT about TOC for my draft doc “the gist of AI”
 
-### ME
+### MY PROMPT 
 
 #401 the following is the TOC of my draft doc “the gist of AI” based on our chats from yesterday
 P0 the problem. How to create a function that (1) inputs longitude/lattitude of a location in a town in the netherlands (where half of the town is a patchwork of little pieces that belong to belgium) and (2) outputs what country (netherlands or belgium) the select point belongs to.
@@ -36,7 +36,7 @@ P4 (appendix A) explanation of UFA tech terms (“geometry”, etc)
 P9 (appendix B) basic LANGUAGE THEORY
 
 
-### GPT
+### GPT RESPONSE (generated from prompt using GPT-based UFA under the management of the CPU-based internal LLM agent) 
 
 This is a strong structure. Clear progression from simple → abstract → LLM.
 Below is a refined version that keeps your logic but tightens flow and removes future confusion.
