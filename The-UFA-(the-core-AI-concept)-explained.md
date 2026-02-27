@@ -22,6 +22,11 @@ Spoiler alert:
 
 # Chat with GPT about TOC for my draft doc “the gist of AI”
 
+#### NOTE: 
+(1) My prompt below was input to ChatGPT CPU-based internal agent
+(2) The agent created many subprompts sent to the GPT CPU-based UFA
+(3) The agent constructed the responses it sent to me from the many UFA responses 
+
 <br>
 
 ### MY PROMPT 
@@ -39,7 +44,7 @@ Spoiler alert:
 
 <br>
 
-### GPT RESPONSE (generated from prompt using GPT-based UFA under the management of the CPU-based internal LLM agent) 
+### GPT RESPONSE 
 
 This is a strong structure. Clear progression from simple → abstract → LLM.
 Below is a refined version that keeps your logic but tightens flow and removes future confusion.
