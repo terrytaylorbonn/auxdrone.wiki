@@ -18,7 +18,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 *Below: Intel 4004 from 1971*
 
-<img width="500" height="333" alt="image" src="https://github.com/user-attachments/assets/27d40a0b-e432-4311-b356-b799bfc54795" />
+<img width="250" height="166" alt="image" src="https://github.com/user-attachments/assets/27d40a0b-e432-4311-b356-b799bfc54795" />
 
 
 ### 2) AI based on binary computing
