@@ -40,20 +40,18 @@ TOC
 <img width="266" height="193" alt="image" src="https://github.com/user-attachments/assets/22cbb599-b90c-47d7-8592-459490a52af3" /> <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
 
-
-
 <br>
 <br>
 
 ## 2 Reality check: The limitations of AI
 
-AI hype started even before the semiconductor era. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
+AI hype started even before the semiconductor era. 70 years AI pioneers were confident AI would surpass human intelligence in just a few years. 40 years college classmates (engineering students) were making the same predictions. And so it is today. Below is my "spoiler alert" about the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
-- Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
-- UFA = universal function **approximator**. Note the last word. All results are approximations based on statistical analysis. AI is based on binary algorithms (number crunchers, not geometry) that run on binary GPUs.
 - The comparison of AI "neurons" to animal brain neurons is only an analogy (I compare AI neurons to transistors).
 - AI models are programmed (they do not learn).
-- You will only understand AI if you understand the core of how it works (thats why I am writing about it; I still have a lot to learn).
+- UFA (universal function **approximator**) produces results that are **approximations** based on statistical analysis. While this has its advantages, the drawbacks should be obvious.
+- You will only understand AI if you understand the core of how it works (namely the UFA).
+- Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
 
 *Below: The UFA makes a bad approximation (marketing term:“hallucination”)*
 
@@ -64,7 +62,7 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 
 ## 3 Absolute most basic UFA example in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
-If you understand the absolute most basic UFA example in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the core building block of AI.
+If you understand the absolute most basic UFA example in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the core building blocks of AI (what I call the "AI transistor" and "AI logic gates").
 
 <img width="524" height="178" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
 
