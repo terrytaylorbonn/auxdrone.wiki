@@ -54,6 +54,8 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 
 ## 3 [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
 
+If you understand the absolute most basic UFA example in ch3 of this doc, then you understand the core building block of AI.
+
 <img width="524" height="178" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
 
 <br>
