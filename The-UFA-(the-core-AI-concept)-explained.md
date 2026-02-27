@@ -7,7 +7,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
-- 3 Absolute most basic UFA example in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
+- 3 The most basic UFA example (in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br>
 
@@ -60,7 +60,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were con
 
 <br><br>
 
-## 3 Absolute most basic UFA example in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+## 3 The most basic UFA example (in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 If you understand the absolute most basic UFA example in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the core building blocks of AI (what I call the "AI transistor" and "AI logic gates").
 
