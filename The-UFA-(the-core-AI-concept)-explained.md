@@ -7,7 +7,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
-- 3 [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
+- 3 Absolute most basic UFA example in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) 
 
 <br>
 
@@ -57,7 +57,7 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 
 <br>
 
-## 3 [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
+## 3 Absolute most basic UFA example in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 If you understand the absolute most basic UFA example in ch3 of this doc, then you understand the core building block of AI.
 
