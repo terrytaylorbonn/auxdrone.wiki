@@ -2,7 +2,17 @@
 
 <br>
 
-My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". See [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP). 
+From the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP):
+
+*at first, 50 years ago, we sometimes did not even know why certain aspects of semiconductors worked… they just tested until something worked and then sought theories to explain. But it all stabilized eventually. And semiconductor transistor based computing made unbelieveable, unimaginable gains since then.* 
+ 
+*The same with AI. Experts are often not sure why it works, but something does, and then seek explanations and theories.  But it will stabilize, and already has made unbelievable gains. As I mentioned once to ChatGPT in a chat when I said the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) showed that The massive investments in AI are not a bubble.*
+
+-----
+ 
+
+
+My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
 Spoiler alert: 
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
