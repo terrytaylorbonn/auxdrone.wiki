@@ -4,7 +4,7 @@
 
  ------------------------------------------- -->
 
-The core AI concept (UFA) [explained](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained)
+Core AI concepts (UFA) [explained](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained)
 
 
 Phase 1 [AI drones](AI-drone-overview) (2023-2024)
