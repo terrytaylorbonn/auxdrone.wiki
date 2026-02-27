@@ -39,7 +39,7 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 
 ## [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
 
-<img width="262" height="89" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
+<img width="524" height="178" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
 
 <!--
 
