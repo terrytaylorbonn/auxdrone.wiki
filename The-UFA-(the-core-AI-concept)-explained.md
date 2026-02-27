@@ -23,8 +23,8 @@ Spoiler alert:
 # Chat with GPT about TOC for my draft doc “the gist of AI”
 
 #### NOTE: 
-- (1) My prompt below was received by the ChatGPT CPU-based internal agent.
-- (2) The agent created many subprompts that were sent to the GPT CPU-based UFA.
+- (1) My prompt below was received by the ChatGPT (GPT) CPU-based internal agent.
+- (2) The agent created many subprompts that were sent to the GPT GPU-based UFA.
 - (3) The UFA took the input tokens (words) and responded with the statistically best chain of response tokens (words)most probable output response words. The input/output APPROXIMATION was hard-coded  ("trained" in AI-speak) into the UFA based on vast numbers of example prompt/answer pairs.
 - (4) The agent constructed the response it sent to me from the many UFA responses it received. 
 
