@@ -37,12 +37,11 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 - You will only understand AI if you understand the core of how it works (thats why I am writing about it; I still have a lot to learn).
 
 
+## [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
 
-<br>
-<br>
-<br>
+<img width="262" height="89" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
 
-## Chat with GPT about TOC for my draft doc “the gist of AI”
+<!--
 
 #### NOTE: 
 - (1) My prompt below was received by the ChatGPT (GPT) CPU-based internal agent.
@@ -159,7 +158,7 @@ Draft P1b minimal numeric walkthrough
 Write P3 (FFN detection) in compact form
 Or help build a one-page master diagram of the entire pipeline
 
-
+-->
 
 
 
