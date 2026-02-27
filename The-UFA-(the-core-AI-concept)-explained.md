@@ -10,11 +10,11 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-### 1) Binary computing based on semiconductors
+### 1) Binary computing based on integrated semiconductors
 
-1a) For the past 50 years, we sometimes did not even know why certain aspects of semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
+1a) For the past 50 years, we sometimes did not even know why certain aspects of integrated semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
 
-1b) But it all stabilized gradually. Binary computing based on semiconductor transistors has been making unimaginable gains ever since. When I worked in an IBM VLSI test lab in the early 1980s, state of the art was 2-3 microns (2000-3000 nm and 25MHz with yields ~10%. Now state of the art is clock frequencies in GHz and 3-5 nm. 
+1b) But it all stabilized gradually. Binary computing based on integrated semiconductor transistors has been making unimaginable gains ever since. When I worked in an IBM VLSI test lab in the early 1980s, state of the art was 2-3 microns (2000-3000 nm and 25MHz with yields ~10%. Now state of the art is clock frequencies in GHz and 3-5 nm. 
 
 *Below: Intel 4004 from 1971*
 
