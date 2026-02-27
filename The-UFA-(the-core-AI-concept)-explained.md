@@ -20,7 +20,7 @@ Spoiler alert:
 <br>
 <br>
 
-## Chat with GPT about TOC for my draft doc “the gist of AI”
+# Chat with GPT about TOC for my draft doc “the gist of AI”
 
 <br>
 
