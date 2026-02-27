@@ -62,7 +62,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were con
 
 ## 3 The most basic UFA example (in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-If you understand the absolute most basic UFA example in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the core building blocks of AI (what I call the "AI transistor" and "AI logic gates").
+If you understand the absolute most basic UFA example in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the core building blocks of AI (what I call "AI transistors" and "AI logic gates").
 
 <img width="524" height="178" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
 
