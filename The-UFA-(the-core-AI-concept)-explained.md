@@ -6,7 +6,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 <br>
 
-## The last half century of development that has led to practical AI 
+## 1 The last half century of development that has led to practical AI 
 
 (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
@@ -22,14 +22,13 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 2b) But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
 
-
-
 *Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and resulting logic map (right)
 
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
+<br>
 
-## Reality check: The limitations of AI
+## 2 Reality check: The limitations of AI
 
 AI hype started even before the semiconductor era. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
@@ -39,8 +38,9 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 - AI models are programmed (they do not learn).
 - You will only understand AI if you understand the core of how it works (thats why I am writing about it; I still have a lot to learn).
 
+<br>
 
-## [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
+## 3 [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
 
 <img width="524" height="178" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
 
