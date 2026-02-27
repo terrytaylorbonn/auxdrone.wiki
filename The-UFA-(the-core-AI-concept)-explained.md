@@ -27,16 +27,15 @@ Spoiler alert:
 ### MY PROMPT 
 
 #401 the following is the TOC of my draft doc “the gist of AI” based on our chats from yesterday
-P0 the problem. How to create a function that (1) inputs longitude/lattitude of a location in a town in the netherlands (where half of the town is a patchwork of little pieces that belong to belgium) and (2) outputs what country (netherlands or belgium) the select point belongs to.
-P1a the solution: a UFA. 
-P1b the most basic example of how a UFA works.  Detailed, with example values.
-P2 how UFAs are scaled to solve large complex problems.
-P2b UFAs in LLMs
+- P0 the problem. How to create a function that (1) inputs longitude/lattitude of a location in a town in the netherlands (where half of the town is a patchwork of little pieces that belong to belgium) and (2) outputs what country (netherlands or belgium) the select point belongs to.
+- P1a the solution: a UFA. 
+- P1b the most basic example of how a UFA works.  Detailed, with example values.
+- P2 how UFAs are scaled to solve large complex problems.
+- P2b UFAs in LLMs
    - (P3) FFN (detection in h layers)
    - (P7) how UFA output is used in this is used determine storyline / next token
-------------------------------
-P4 (appendix A) explanation of UFA tech terms (“geometry”, etc)
-P9 (appendix B) basic LANGUAGE THEORY
+- P4 (appendix A) explanation of UFA tech terms (“geometry”, etc)
+- P9 (appendix B) basic LANGUAGE THEORY
 
 <br>
 
