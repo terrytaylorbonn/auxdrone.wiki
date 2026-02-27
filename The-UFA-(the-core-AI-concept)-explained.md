@@ -10,6 +10,13 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
+*Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and resulting logic map (right)*
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+
+
+
+
 ### 1) Binary computing based on integrated semiconductors
 
 1a) For the past 50 years, we sometimes did not even know why certain aspects of integrated semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
@@ -27,9 +34,10 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 2b) But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
 
-*Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and resulting logic map (right)*
+*Below: GeForce RTX*
 
-<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+<img width="400" height="277" alt="image" src="https://github.com/user-attachments/assets/22cbb599-b90c-47d7-8592-459490a52af3" />
+
 
 <br>
 <br>
