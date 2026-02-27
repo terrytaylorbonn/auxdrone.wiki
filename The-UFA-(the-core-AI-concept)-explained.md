@@ -21,22 +21,14 @@
 
 
 
-### The good stuff
-
-My comparison of AI building blocks (such as UFAs) to binary transistor building blocks (50 years ago), from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP):
-
-*at first, 50 years ago, we sometimes did not even know why certain aspects of semiconductors worked… they just tested until something worked and then sought theories to explain. But it all stabilized eventually. And semiconductor transistor based computing made unbelieveable, unimaginable gains since then.* 
- 
-*The same with AI. Experts are often not sure why it works, but something does, and then seek explanations and theories.  But it will stabilize, and already has made unbelievable gains. I mentioned once to ChatGPT in a chat that the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) showed that The massive investments in AI are not a bubble.*
-
 *Below: UFA 3d map (left; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)) and resulting logic map (right)
 
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
 
-### The limitations
+### Reality check: The limitations of AI
 
-That being said, I would note that AI hype was around even back in those days of far more primitive binary computing. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
+AI hype started even before the semiconductor era. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
 - UFA = universal function **approximator**. Note the last word. All results are approximations based on statistical analysis. AI is based on binary algorithms (number crunchers, not geometry) that run on binary GPUs.
