@@ -2,6 +2,7 @@
 
 <br>
 
+I am working with ChatGPT to develop the concept of AI more as a new form of computing based on binary logic platforms (GPUs), and not as a source of man made "intelligence".
 
 ## The last half century of development that has led to practical AI 
 
