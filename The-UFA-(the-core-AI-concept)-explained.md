@@ -18,8 +18,11 @@ Spoiler alert:
 
 <br>
 <br>
+<br>
 
 ## Chat with GPT about TOC for my draft doc “the gist of AI”
+
+<br>
 
 ### MY PROMPT 
 
@@ -35,6 +38,7 @@ P2b UFAs in LLMs
 P4 (appendix A) explanation of UFA tech terms (“geometry”, etc)
 P9 (appendix B) basic LANGUAGE THEORY
 
+<br>
 
 ### GPT RESPONSE (generated from prompt using GPT-based UFA under the management of the CPU-based internal LLM agent) 
 
