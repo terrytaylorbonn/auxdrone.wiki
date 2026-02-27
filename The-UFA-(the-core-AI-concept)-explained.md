@@ -2,7 +2,7 @@
 
 <br>
 
-I am working with ChatGPT to develop the concept of AI more as a new form of computing based on binary logic platforms (GPUs), and not as a source of man made "intelligence". This is my original idea, and I am still busy trying to reach a common ground of consensus with GPT about the validity of my ideas.
+I am working with ChatGPT to develop the concept of AI more as a new form of computing based on binary logic platforms (GPUs), and not as a source of man made "intelligence". I arrived at this conclusion independently (and refined the idea with the help of GPT), and I am still trying to reach a common consensus with GPT about the validity of my ideas.
 
 <br>
 
