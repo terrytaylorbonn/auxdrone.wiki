@@ -1,6 +1,22 @@
-26.0227 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0228 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
+
+
+## The last half century of development that has led to practical AI (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP)
+
+### 1) Binary computing based on semiconductors
+
+1a) For the past 50 years, we sometimes did not even know why certain aspects of semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
+
+1b) But it all stabilized gradually. Binary computing based on semiconductor transistors has been making unimaginable gains ever since. When I worked in an IBM VLSI test lab in the early 1980s, state of the art was 2-3 microns (2000-3000 nm and 25MHz with yields ~10%. Now state of the art is clock frequencies in GHz and 3-5 nm. 
+
+### 2) AI based on binary computing
+
+2a) The era of practical AI has only recently started thanks to recent gains in performance in the semiconductor transistor-based GPUs that it runs on. Experts are often not sure exactly how certain aspects of AI work, but they continue to test, discover, and then develop theories that explain it all.  
+
+2b) But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
+
 
 
 ### The good stuff
