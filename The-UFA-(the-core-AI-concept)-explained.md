@@ -55,7 +55,7 @@ AI hype started even before the semiconductor era. You'd here nonsense such as "
 - AI models are programmed (they do not learn).
 - You will only understand AI if you understand the core of how it works (thats why I am writing about it; I still have a lot to learn).
 
-*Below: The UFA makes a bad approximation*
+*Below: The UFA makes a bad approximation (marketing term:“hallucination”)*
 
 <img width="252" height="198" alt="image" src="https://github.com/user-attachments/assets/b0ae67cf-8791-4135-b5ff-be6d4bbf95b7" />
 
