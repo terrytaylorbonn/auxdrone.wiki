@@ -25,7 +25,7 @@ Spoiler alert:
 #### NOTE: 
 - (1) My prompt below was received by the ChatGPT (GPT) CPU-based internal agent.
 - (2) The agent created many subprompts that were sent to the GPT GPU-based UFA.
-- (3) The UFA took the input tokens (words) and responded with the statistically best (most probably correct) chain of response tokens (words). The (100 billion hard-coded) input/output APPROXIMATION parameters were determined using massive brute-force programming ("training" in AI-speak) techniques based on vast numbers of example prompt/answer pairs (that were assumed to be correct or the preferred politically acceptable answer).
+- (3) The UFA took the input tokens (words) and responded with the statistically best (most probably correct) chain of response tokens (words). The (100 billion hard-coded) input/output APPROXIMATION parameters were determined using massive brute-force programming ("training" in AI-speak) techniques based on vast numbers of example prompt/answer pairs (that were assumed to be the most correct or the most politically acceptable).
 - (4) The agent constructed the response it sent to me from the many UFA responses it received. 
 
 <br>
