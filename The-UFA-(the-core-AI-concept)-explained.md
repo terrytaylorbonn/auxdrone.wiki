@@ -6,7 +6,7 @@ My comparison of AI building blocks (such as UFAs) to binary transistor building
 
 *at first, 50 years ago, we sometimes did not even know why certain aspects of semiconductors worked… they just tested until something worked and then sought theories to explain. But it all stabilized eventually. And semiconductor transistor based computing made unbelieveable, unimaginable gains since then.* 
  
-*The same with AI. Experts are often not sure why it works, but something does, and then seek explanations and theories.  But it will stabilize, and already has made unbelievable gains. As I mentioned once to ChatGPT in a chat when I said the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) showed that The massive investments in AI are not a bubble.*
+*The same with AI. Experts are often not sure why it works, but something does, and then seek explanations and theories.  But it will stabilize, and already has made unbelievable gains. I mentioned once to ChatGPT in a chat that the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) showed that The massive investments in AI are not a bubble.*
 
 That being said, I would note that AI hype was around even back in those days of far more primitive binary computing. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
