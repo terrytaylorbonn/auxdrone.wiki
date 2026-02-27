@@ -4,6 +4,11 @@
 
 I am working with ChatGPT to develop the concept of AI more as a new form of computing based on binary logic platforms (GPUs), and not as a source of man made "intelligence". I am still trying to reach a common consensus with GPT about the validity of my ideas.
 
+TOC
+- 1 The last half century of development that has led to practical A
+- 2 Reality check: The limitations of AI
+- 3 [Docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) TOC
+
 <br>
 
 ## 1 The last half century of development that has led to practical AI 
