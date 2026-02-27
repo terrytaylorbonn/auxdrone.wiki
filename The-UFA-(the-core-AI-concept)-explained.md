@@ -17,7 +17,7 @@ My comparison of AI building blocks (such as UFAs) to binary transistor building
 
 ### The limitations
 
-That being said, I would note that AI hype was around even back in those days of far more primitive binary computing. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
+That being said, I would note that AI hype was around even back in those days of far more primitive binary computing. You'd here nonsense such as "AI will surpass human intelligence" blah blah blah. And so it is today. below is My take (much of it my original, verified by ChatGPT), or better said "spoiler alert",  on the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
 - UFA = universal function **approximator**. Note the last word. All results are approximations based on statistical analysis. AI is based on binary algorithms (number crunchers, not geometry) that run on binary GPUs.
