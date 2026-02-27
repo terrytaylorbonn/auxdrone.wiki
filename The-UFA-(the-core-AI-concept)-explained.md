@@ -36,7 +36,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 *Below: GeForce RTX*
 
-<img width="400" height="277" alt="image" src="https://github.com/user-attachments/assets/22cbb599-b90c-47d7-8592-459490a52af3" />
+<img width="266" height="193" alt="image" src="https://github.com/user-attachments/assets/22cbb599-b90c-47d7-8592-459490a52af3" />
 
 
 <br>
