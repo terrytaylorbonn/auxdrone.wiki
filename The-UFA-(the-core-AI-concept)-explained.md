@@ -2,7 +2,7 @@
 
 <br>
 
-My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". See [docx #510](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP). 
+My take (much of it my original, verified by ChatGPT) on the basic mechanisms of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". See [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) (WIP). 
 
 Spoiler alert: 
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
