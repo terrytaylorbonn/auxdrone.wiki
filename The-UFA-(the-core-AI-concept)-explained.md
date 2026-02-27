@@ -27,6 +27,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
 <br>
+<br>
 
 ## 2 Reality check: The limitations of AI
 
