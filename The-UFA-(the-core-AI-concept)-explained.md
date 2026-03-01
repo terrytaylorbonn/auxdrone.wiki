@@ -47,7 +47,7 @@ TOC
 
 AI hype started even before the semiconductor era. 70 years AI pioneers were "confident" (they knew better, and knew that their hype would fool the general public) that AI would surpass human intelligence in just a few years. 40 years ago my college classmates (engineering students) were making the same scam predictions. And so it is today. Below is my "spoiler alert" about the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
-- The comparison of AI "neurons" to animal brain neurons is misleading (and, in my opinion, intentional). I instead compare AI neurons to binary transistors (an analogy I am still working on).
+- The comparison of AI "neurons" to animal brain neurons is misleading (and, in my opinion, intentionally so). I instead compare AI neurons to binary transistors (an analogy I am still working on).
 - The heart of an LLM is the transformer (TF) that basically is a UFA (universal function **approximator**) that produces results that are **approximations** of inputs based on statistical analysis. While "approximators" have advantages, the drawbacks should be obvious.
 - LLMs are programmed (not trained; they do not learn).
 - You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI workes (see this wiki page section 4 for details).
