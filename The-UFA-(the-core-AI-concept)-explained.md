@@ -9,7 +9,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
-- 3 The most basic UFA example (in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- 3 The most basic UFA example
 - **4 How AI (LLMs) really work (for non-tech readers)**
 
 
