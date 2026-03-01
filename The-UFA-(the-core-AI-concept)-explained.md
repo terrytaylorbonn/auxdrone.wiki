@@ -45,12 +45,12 @@ TOC
 
 ## 2 Reality check: The limitations of AI
 
-AI hype started even before the semiconductor era. 70 years AI pioneers were confident AI would surpass human intelligence in just a few years. 40 years college classmates (engineering students) were making the same predictions. And so it is today. Below is my "spoiler alert" about the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
+AI hype started even before the semiconductor era. 70 years AI pioneers were "confident" (they knew better, and knew that their hype would fool the general public) that AI would surpass human intelligence in just a few years. 40 years ago my college classmates (engineering students) were making the same scam predictions. And so it is today. Below is my "spoiler alert" about the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
-- The comparison of AI "neurons" to animal brain neurons is only an analogy (I compare AI neurons to transistors).
-- AI models are programmed (they do not learn).
-- UFA (universal function **approximator**) produces results that are **approximations** based on statistical analysis. While this has its advantages, the drawbacks should be obvious.
-- You will only understand AI if you understand the core of how it works (namely the UFA).
+- The comparison of AI "neurons" to animal brain neurons is only an analogy (I instead compare AI neurons to binary transistors).
+- The heart of an LLM is the transformer (TF) that basically is a UFA (universal function **approximator**) that produces results that are **approximations** of inputs based on statistical analysis. While "approximators" have advantages, the drawbacks should be obvious.
+- LLMs are programmed (not trained; they do not learn).
+- You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI workes (see this wiki page section 4 for details).
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
 
 *Below: The UFA makes a bad approximation (marketing term:“hallucination”)*
@@ -63,7 +63,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were con
 ## 3 The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
-If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the core building blocks of AI (what I call "AI transistors" and "AI logic gates").
+If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the most difficult to understand core building block of LLM AI.
 
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
