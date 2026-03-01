@@ -134,6 +134,7 @@ This is a rough first draft of my own core AI conceptual framework. I still have
 NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders, not the common man. They try to teach you that “responsible” usage is your supposed moral obligation to do as they tell you (so that they and their stockholders get rich). My meaning of “responsible” is to do whats best for you and your company, and not get scammed by the gurus.
 
 <br>
+<br>
 
 
 
