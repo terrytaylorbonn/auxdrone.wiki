@@ -112,29 +112,26 @@ They are “hidden” layers. Which means they are encoding deep meaning of
 The TF has 96 layers in which these numbers are processed.
 Each layer produces a more exact representation in machine language.
 Each layer has 2 main parts
--	Attention head (AH). This shares info between tokens. This is critical for aspects such determine context (how word meanings changed based on other words; river “bank” or savings “bank” for example). AH does much more complex analysis that just that, but that basic example is understandable for non-experts.
-PS: note the name “attention”. This is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
--	FFN (feed forward network). This is the complex part. It is a neural network (NN) that inputs the 12288 numbers, determines high level meaning from those numbers, and then adds those meanings back into those 12288 numbers. 
-PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNN, a different kind of NN that had a feedback mechanism (instead of AHs). Ahs were a vastly better algorithm. But FFN has no feed “back”, only forward. )I never read this honest straight forward explanation of the name anywhere… I figure it out after repeated chats with GPT). I would call the FFN something like “converation hierarchical meaning detectors”. But that would be politically unacceptable to the experts because it gives the impression that TF are not about intelligence,  but rather number crunching. 
+- Attention head (AH). This shares info between tokens. This is critical for aspects such determine context (how word meanings changed based on other words; river “bank” or savings “bank” for example). AH does much more complex analysis that just that, but that basic example is understandable for non-experts.
+  - PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
+- FFN (feed forward network). This is the complex part. It is a neural network (NN) that inputs the 12288 numbers, detects high level meaning from those numbers, and then adds those detected (or modified) meanings back into those 12288 numbers. 
+  - PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism (instead of AHs; AHs are a vastly better algorithm). But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
+  - PS: I would call the FFN something like “conversation hierarchical meaning detector”. But that would be politically unacceptable to the experts (thats GPT's opinion, and I agree) because it gives the impression that AI LLMs are based on number crunching, not intelligence. 
 
-After 96 layers, the last token 12288 numbers are analyzed to determine the next token.  This is not simply computing the next token from the last token (as you always hear). Those 12288 numbers for the last token contain a vast trove of info about the complete conversation.
+After 96 layers, the last token's 12288 numbers are analyzed to determine what the next token should be (this is a massive distillation of the info in 12288 numbers into a few token ASCII values). This is not simply computing the next token from the last token (as you always hear). Those 12288 numbers for the last token contain a vast trove of info about the complete conversation.
 
-Why only the last token. Because that is how the TF is trained (programmed). The above process in general is a mirror image of the training process. This is a key point to understand. This design is primarily driven by its ability to be programmed using
--	Programming (training) SW
--	Massive example Input prompt/responses
+Why only the last token? Because that is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. This is a key point to understand. The design of the LLM is driven primarily by the requirements of training.
 
-The TF is basically a complex function (UFA, universal function approximator) that can 
--	Input text that does not exacctly match any text it was trained on and 
--	Spit out text that is only 1 of an infinite number of possible responses for the input (all based on massive statistical analysis; this is why AI requires nuclear power stations, and your brain only requires 20W). It does not match anything it was trained on, but is a good approximation of a correct answer
+The LLM TF basically implements a complex universal function approximator (UFA) that can 
+- Input text that does not exactly match any text it was trained on and 
+- Spit out text that is only 1 of an infinite number of possible valid responses.
+This process is based on massive statistical analysis computation. That is why AI requires nuclear power stations, while your brain requires 20W. 
 
-APPROXIMATION. NOT INTELLIGENCE. Never forget that. 
+STATISTICAL APPROXIMATION. NO INTELLIGENCE. 
 
-This is a rough first draft of my own original core explanation of what AI basically is. I have much work yet to do to refine this. I have made many mistakes in the past, because I could not find such an explanation, and ChatGPT is simply trained to give the answers it was trained on.  Modern TFs are vastly more complex than what I wrote above , but the above explanation (flawed and limited as it is) describes the core gist that ALL LLM TFs are based on. Such understanding is critical if you are to use this wonderfull invention properly and not get scammed bu the AI guru/heroes and the snake oil they sell**. 
+This is a rough first draft of my own core AI conceptual framework. I still have much to learn and some misconceptions to correct. Modern TFs are vastly more complex than what I wrote above, but the above explanation describes the core gist that ALL LLM TFs are based on. Such an understanding is critical if you are to use AI successfully.
 
-**Many of these people spent a lifetime working on AI, and stand to make billions of $. They are only doing what any of us would do in their shoes. But They are only your heroes if you understand how to responsibly use what they have created. They try to teach you that “responsible” usage is your supposed moral obligation to do as they tell you do (so that they and their stockholders get rich); my meaning of “responsible” is to do whats best for you and your company, and not get scammed by the gurus.
-
-
-
+NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders, not the common man. They try to teach you that “responsible” usage is your supposed moral obligation to do as they tell you (so that they and their stockholders get rich). My meaning of “responsible” is to do whats best for you and your company, and not get scammed by the gurus.
 
 <br>
 
