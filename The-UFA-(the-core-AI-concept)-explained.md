@@ -1,6 +1,8 @@
-26.0228 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0302 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
+
+**26.0302 I added bullet 4 in the TOC.. a 900-word summary of how AI (LLMs) really work (for non-tech readers)**
 
 I am working with ChatGPT to develop the concept of AI more as a new form of computing based on binary logic platforms (GPUs), and not as a source of man made "intelligence". I am still trying to reach a common consensus with GPT about the validity of my ideas.
 
@@ -8,6 +10,8 @@ TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
 - 3 The most basic UFA example (in ch3 of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- **4 How AI (LLMs) really work (for non-tech readers)**
+
 
 <br>
 
@@ -67,6 +71,81 @@ If you understand the absolute most basic UFA example in ch3 of [docx #600](http
 <img width="524" height="178" alt="image" src="https://github.com/user-attachments/assets/e64af540-e2eb-4d09-bedc-3c44eea74e99" />
 
 <br>
+<br>
+
+## 4 How AI (LLMs) really work (for non-tech readers)
+
+My own explanation of the gist, the magic, of how  AI LLMs (engineerings marvels) work
+
+I love work that involves analysis, getting to the gist of complex topics.
+But AI has been a hard nut to crack.
+But I am making progress.
+this short rough-draft doc summarizes my thinking.
+
+Human conversation is basically
+-	Input = hear or read words.
+-	Language = very primitive inexact method of communicating thoughts, concepts, ideas.
+-	Each language has different structure for approximate communication.
+-	You read words,  you forumlate thoughts, you distill into response.
+This is intelligence that is hosted/incarnated in the brains of higher order mammals.. Marvellous. The most fascinating thing in the universe.
+
+AI
+-	 has no intelligence. No thoughts. 
+-	its not human.
+-	So it can not duplicate intelligent conversation, human or otherwise. It can only simulate.
+
+So how does AI do what it does?  Remember 
+-	What it does is very useful
+-	But has no intelligence 
+Answer:
+-	Uses massive brute force to convert human language into machine language
+-	that is vastly more specific and deterministic about meaning that words.
+-	these are the so-called NN hidden (h) layer embedding (12288 vectors) for each token in TF.
+
+Embeddings?? 12288 vectors?? :) Let me explain…..
+At first you input tokens. 8bits ascii encodings of words.
+Then the TF converts these to 12288 numbers for each token.  The embedding.
+Then the TF starts to run massive computational statistical analysis on these numbers.
+The 12288 numbers are no longer embeddings.
+They are “hidden” layers. Which means they are encoding deep meaning of
+-	the token (part of a word) and
+-	what it means based on other tokens 
+
+The TF has 96 layers in which these numbers are processed.
+Each layer produces a more exact representation in machine language.
+Each layer has 2 main parts
+-	Attention head (AH). This shares info between tokens. This is critical for aspects such determine context (how word meanings changed based on other words; river “bank” or savings “bank” for example). AH does much more complex analysis that just that, but that basic example is understandable for non-experts.
+PS: note the name “attention”. This is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
+-	FFN (feed forward network). This is the complex part. It is a neural network (NN) that inputs the 12288 numbers, determines high level meaning from those numbers, and then adds those meanings back into those 12288 numbers. 
+PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNN, a different kind of NN that had a feedback mechanism (instead of AHs). Ahs were a vastly better algorithm. But FFN has no feed “back”, only forward. )I never read this honest straight forward explanation of the name anywhere… I figure it out after repeated chats with GPT). I would call the FFN something like “converation hierarchical meaning detectors”. But that would be politically unacceptable to the experts because it gives the impression that TF are not about intelligence,  but rather number crunching. 
+
+After 96 layers, the last token 12288 numbers are analyzed to determine the next token.  This is not simply computing the next token from the last token (as you always hear). Those 12288 numbers for the last token contain a vast trove of info about the complete conversation.
+
+Why only the last token. Because that is how the TF is trained (programmed). The above process in general is a mirror image of the training process. This is a key point to understand. This design is primarily driven by its ability to be programmed using
+-	Programming (training) SW
+-	Massive example Input prompt/responses
+
+The TF is basically a complex function (UFA, universal function approximator) that can 
+-	Input text that does not exacctly match any text it was trained on and 
+-	Spit out text that is only 1 of an infinite number of possible responses for the input (all based on massive statistical analysis; this is why AI requires nuclear power stations, and your brain only requires 20W). It does not match anything it was trained on, but is a good approximation of a correct answer
+
+APPROXIMATION. NOT INTELLIGENCE. Never forget that. 
+
+This is a rough first draft of my own original core explanation of what AI basically is. I have much work yet to do to refine this. I have made many mistakes in the past, because I could not find such an explanation, and ChatGPT is simply trained to give the answers it was trained on.  Modern TFs are vastly more complex than what I wrote above , but the above explanation (flawed and limited as it is) describes the core gist that ALL LLM TFs are based on. Such understanding is critical if you are to use this wonderfull invention properly and not get scammed bu the AI guru/heroes and the snake oil they sell**. 
+
+**Many of these people spent a lifetime working on AI, and stand to make billions of $. They are only doing what any of us would do in their shoes. But They are only your heroes if you understand how to responsibly use what they have created. They try to teach you that “responsible” usage is your supposed moral obligation to do as they tell you do (so that they and their stockholders get rich); my meaning of “responsible” is to do whats best for you and your company, and not get scammed by the gurus.
+
+
+
+
+<br>
+
+
+
+
+
+
+
 
 
 <!-- ===============================================================================================
