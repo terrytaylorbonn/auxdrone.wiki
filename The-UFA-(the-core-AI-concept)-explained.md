@@ -73,36 +73,37 @@ If you understand the absolute most basic UFA example in ch3 of [docx #600](http
 <br>
 <br>
 
-## 4 How AI (LLMs) really work (for non-tech readers)
+## (DRAFT) 4 How AI (LLMs) really work (for non-tech readers)
 
-My own explanation of the gist, the magic, of how  AI LLMs (engineerings marvels) work
+My own explanation of the gist, the magic, of how AI LLMs (engineering marvels) work.
 
 I love work that involves analysis, getting to the gist of complex topics.
 But AI has been a hard nut to crack.
 But I am making progress.
-this short rough-draft doc summarizes my thinking.
+This short section summarizes my thinking.
 
 Human conversation is basically
 -	Input = hear or read words.
--	Language = very primitive inexact method of communicating thoughts, concepts, ideas.
--	Each language has different structure for approximate communication.
--	You read words,  you forumlate thoughts, you distill into response.
-This is intelligence that is hosted/incarnated in the brains of higher order mammals.. Marvellous. The most fascinating thing in the universe.
+-	Language = a very primitive inexact method of communicating thoughts, concepts, ideas.
+-	Each language has different structures for distilling / encoding meaning into written form.
+-	You read words, you formulate thoughts, and you distill your response thoughts into language-specific text/words.
+This is the intelligence that is hosted/incarnated in the human brain. The most fascinating thing in the universe.
 
-AI
--	 has no intelligence. No thoughts. 
--	its not human.
--	So it can not duplicate intelligent conversation, human or otherwise. It can only simulate.
+AI (on the other hand)
+-	Has no intelligence, no thoughts. 
+-	Is not human.
+-	Can not duplicate intelligent conversation, human or otherwise. It can only simulate.
 
 So how does AI do what it does?  Remember 
 -	What it does is very useful
 -	But has no intelligence 
-Answer:
--	Uses massive brute force to convert human language into machine language
--	that is vastly more specific and deterministic about meaning that words.
--	these are the so-called NN hidden (h) layer embedding (12288 vectors) for each token in TF.
 
-Embeddings?? 12288 vectors?? :) Let me explain…..
+Answer: AI (LLMs)
+-	Uses massive brute force computing to convert input human language text into "machine" language
+-	that is vastly more specific and deterministic language.
+-	This language is consists of 12288 NN hidden (h) layer large numbers for each token in the TF.
+
+Embeddings?? 12288 vectors?? :) Let me explain...
 At first you input tokens. 8bits ascii encodings of words.
 Then the TF converts these to 12288 numbers for each token.  The embedding.
 Then the TF starts to run massive computational statistical analysis on these numbers.
