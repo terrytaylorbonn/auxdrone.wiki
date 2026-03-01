@@ -67,8 +67,7 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
-<br>
-<br>
+<br><br>
 
 ## (DRAFT) 4 How AI (LLMs) really work (for non-tech readers)
 
