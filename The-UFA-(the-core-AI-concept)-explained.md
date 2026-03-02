@@ -16,6 +16,7 @@ This wiki page TOC
   - 4.1 Overall loop 
   - 4.2 FFN 
   - 4.3 AH
+- 5 The magic (TODO). Describes how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence: Thought patterns. See the chat notes in doc "#600_core_AI_concepts_v04_26.0302" chapter "26.0302-3 afternoon: KEY CONCEPT: AH forms structure".
 
 <br>
 
@@ -203,9 +204,12 @@ In section 17.1.1 of hte docx I created my own notation that makes the details c
 <br>
 
 
+# 5 The magic
 
 
 
+<br>
+<br>
 
 <!-- ===============================================================================================
 =============================================================================================
