@@ -137,9 +137,17 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 
 # 3b AH algorithm basics
 
-<img width="502" height="349" alt="image" src="https://github.com/user-attachments/assets/f81c1d90-4872-4f65-86f6-0c581d40702c" />
+The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think.
+
+Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
 
 <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
+
+Following shows the TF (transformer) overall loop. The AH/FFN are inside the blue box (subloop B).
+
+<img width="502" height="349" alt="image" src="https://github.com/user-attachments/assets/f81c1d90-4872-4f65-86f6-0c581d40702c" />
+
+Following shows the AH / FFN inside the subloop B. Note that AH's for all tokens are run in parallel.
 
 <img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
 
