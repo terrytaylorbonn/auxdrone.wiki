@@ -13,11 +13,11 @@ This wiki page TOC
   - 1.2 AI based on binary computing
 - 2 Reality check: The limitations of AI
 - **3 How LLM AI really works (a 1000-word low-tech summary)**
-- 5 The magic (how LLM AI "intelligence" is computed) (TODO). Describes how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. 
-- 4 Basic LLM transformer (TF) UFA algorithm (tech details) 
-  - 4.1 Overall loop 
-  - 4.2 FFN 
-  - 4.3 AH
+- 4 The magic (how LLM AI "intelligence" is computed) (TODO). Describes how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. 
+- 5 Basic LLM transformer (TF) UFA algorithm (tech details) 
+  - 5.1 Overall loop 
+  - 5.2 FFN 
+  - 5.3 AH
 
 <br>
 
@@ -66,7 +66,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 - The comparison of AI "neurons" to animal brain neurons is misleading (and, in my opinion, intentionally so). I instead compare AI neurons to binary transistors (an analogy I am still working on).
 - The heart of an LLM is the transformer (TF). A TF is a UFA (universal function **approximator**) that produces outputs based on statistical analysis of inputs. While "approximators" have advantages, the drawbacks should be obvious.
 - LLMs are programmed (not trained; they do not learn).
-- You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI works (see this wiki page section 4 for details).
+- You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI works).
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
 
 *Below: The UFA makes a bad approximation (marketing term:“hallucination”)*
@@ -155,7 +155,7 @@ Note that AI gurus have spent a lifetime working on AI, and many stand to get ri
 <br>
 <br>
 
-# 5 The magic (how LLM AI "intelligence" is computed)
+# 4 The magic (how LLM AI "intelligence" is computed)
 
 This section WILL (WIP) describe how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. See the chat notes in doc "#600_core_AI_concepts_v04_26.0302" chapter "26.0302-3 afternoon: KEY CONCEPT: AH forms structure".
 
@@ -163,14 +163,14 @@ This section WILL (WIP) describe how GPT-3 (probably) creates the hierarchical s
 <br>
 <br>
 
-# 4 Basic LLM transformer (TF) UFA algorithm (tech details)
+# 5 Basic LLM transformer (TF) UFA algorithm (tech details)
 This (optional) section goes into tech detail (with my own diagrams).
-  - 4.1 Overall TF loop 
-  - 4.2 AH UFA
-  - 4.3 FFN UFA
+  - 5.1 Overall TF loop 
+  - 5.2 AH UFA
+  - 5.3 FFN UFA
 
 
-## 4.1 Overall loop 
+## 5.1 Overall loop 
 
 Diagrams below from "__ziptieai_BOOK2_LLM_v86_251230.docx" sections
 - "5.1.1 Inference workflow overview" and 
@@ -189,7 +189,7 @@ Following shows the AH / FFN inside the subloop B.
 <img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
 
 
-## 4.2 AH algorithm basics
+## 5.2 AH algorithm basics
 
 The AH algorithm is perhaps more complex than that of the FFN. For details see "__ziptieai_BOOK2_LLM_v86_251230.docx" section
 - "5.1.1 Inference workflow overview" and 
@@ -210,7 +210,7 @@ In section 17.1.1 of hte docx I created my own notation that makes the details c
 
 <!-- <img width="736" height="823" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" /> -->
 
-## 4.3 FFN algorithm basics 
+## 5.3 FFN algorithm basics 
 
 The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
