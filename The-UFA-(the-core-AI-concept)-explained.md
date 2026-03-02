@@ -76,7 +76,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 <br><br>
 
-# 3 How LLM AI really works (a minimal 1000-word low-tech summary)
+# 3 How LLM AI really works (a minimal 1000-word low-tech summary of GPT-3)
 
 *AI is first and foremost algorithms and math (not intelligence). Understanding AI requires effort. This section 3 tries to minimize that effort. Sections 4 and 5 go into more detail.*
 
@@ -122,28 +122,35 @@ Each layer has 2 main parts:
 AH's basically share info between tokens. This is critical for 2 things:
 - Determine token context (how word meanings changed based on other words; river “bank” or savings “bank” for example). 
 - Build a hierarchical high level context of the meaning of all tokens taken together.
+
 PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
 
 #### 3.4.2 FFN (feed forward network)
-This is the complex part. It is a neural network (NN) that inputs the 12288 numbers, detects high level meaning from those numbers, and then adds those detected (or modified) meanings back into those 12288 numbers. 
-  - PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism (instead of AHs; AHs are a vastly better algorithm). But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
-  - PS: I would call the FFN something like “conversation hierarchical meaning detector”. But that would be politically unacceptable to the experts (thats GPT's opinion, and I agree) because it gives the impression that AI LLMs are based on number crunching, not intelligence. 
+FFN is a neural network (NN) that 
+- inputs the 12288 numbers for a token, 
+- detects high level meaning from those numbers, and then 
+- adds those detected (or modified) meanings back into those 12288 numbers for the same token. 
 
-### 3.5 After 96 layers, 
-the last token's 12288 numbers are analyzed to determine what the next token should be (this is a massive distillation of the info in 12288 numbers into a few token ASCII values). This is not simply computing the next token from the last token (as you always hear). Those 12288 numbers for the last token contain a vast trove of info about the complete conversation.
+PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism. But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
 
-Why only the last token? Because that is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. This is a key point to understand. The design of the LLM is driven primarily by the requirements of training.
+### 3.5 To create the next token requires 96 AH/FFN layers 
+Those 96 layers gradually compute the detailed hierarchical meaning of the entire set of input tokesn (original prompt + previously generated answer tokens). The final hierarchical meaning is stored in the last token's 12288 numbers. These are analyzed to determine what the next token should be. Note that this is not simply computing the next token from the last token (as you always hear). 
+
+### 3.6 Why generate the final token like this? 
+Because this is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. The design of the LLM is driven primarily by the requirements of training.
+
+### 3.7 The LLM TF is a UFA (not intelligent)
 
 The LLM TF basically implements a complex universal function approximator (UFA) that can 
 - Input text that does not exactly match any text it was trained on and 
-- Spit out text that is only 1 of an infinite number of possible valid responses.
+- Spit out valid response text (that is only 1 of an infinite number of possible valid responses).
 This process is based on massive statistical analysis computation. That is why AI requires nuclear power stations, while your brain requires 20W. 
 
-### 3.6 STATISTICAL APPROXIMATION = NO INTELLIGENCE 
+### 3.8 Summary 
 
-This is a rough first draft of my own core AI conceptual framework. I still have much to learn and some misconceptions to correct. Modern TFs are vastly more complex than what I wrote above, but the above explanation describes the core gist that ALL LLM TFs are based on. Such an understanding is critical if you are to use AI successfully.
+This is a rough first draft of my own core AI conceptual framework. I still have much to learn and some misconceptions to correct. Modern TFs are vastly more complex than what I wrote above (for GPT-3), but the above explanation describes the core gist that ALL LLM TFs are based on. Such an understanding is critical if you are to use AI successfully.
 
-NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders, not the common man. They try to teach you that “responsible” usage is your supposed moral obligation to do as they tell you (so that they and their stockholders get rich). My meaning of “responsible” is to do whats best for you and your company, and not get scammed by the gurus.
+Note that AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders, not the common man. They try to teach you that “responsible” usage is your supposed moral obligation to do as they tell you (so that they and their stockholders get rich). My meaning of “responsible” is to do whats best for you and your company, and not get scammed by the gurus.
 
 <br>
 <br>
