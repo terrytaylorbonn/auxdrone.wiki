@@ -18,12 +18,14 @@ This wiki page TOC
 
 # 1 The last half century of development that has led to practical AI 
 
-Nothing better shows the ridiculous hype of the AI gurus that this [video](https://www.youtube.com/watch?v=eK192Kleqp4) which claims that Marc Andreessen claims that computers 80 years ago took the wrong turn when industry decided to build binary computers rather than AI computers. That is one very bizarre claim (I find it hard to believe Andreessen really said that). So I asked GPT "Were “AI Computers” Possible 80 years ago? The answer: "Modern AI systems require:
+There is no better example of AI hype than this [video](https://www.youtube.com/watch?v=eK192Kleqp4) which at the very beginning says that Marc Andreessen claims that the computer industry 80 years took a wrong turn when it decided to build binary computers rather than AI computers. That is one very bizarre claim (I find it hard to believe Andreessen really said that). So I asked GPT "Were “AI Computers” Possible 80 years ago? The answer: "Modern AI systems require:
 - Massive matrix multiplications
 - Floating-point arithmetic
 - Huge memory bandwidth
 - Billions of parameters
-Even a small GPT-class model would have been unimaginable in 1950 hardware terms. So saying the industry “chose binary instead of AI” is historically misleading. AI requires digital computation. It was not an alternative path.
+Even a small GPT-class model would have been unimaginable in 1950 hardware terms. So saying the industry “chose binary instead of AI” is historically misleading. AI requires digital computation. It was not an alternative path." 
+
+"Historically misleading". Typical GPT.
 
 The following summarizes my own take on why AI has just recently become viable (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). If you understand how AI really works, then the reason for its appearance just now is obvious.
 
