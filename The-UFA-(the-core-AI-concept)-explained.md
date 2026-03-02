@@ -12,7 +12,7 @@ This wiki page TOC
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
 - 2 Reality check: The limitations of AI
-- **3 How LLM AI really works (a 900-word low-tech summary**; you will never understand AI if you dont put the effort into learning at least the basic tech concepts)
+- **3 How LLM AI really works (a 1000-word low-tech summary)**
 - 4 Basic LLM transformer (TF) UFA algorithm (technical): 
   - 4.1 Overall loop 
   - 4.2 FFN 
@@ -76,9 +76,9 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 <br><br>
 
-# 3 How LLM AI really works (a 900-word low-tech summary)
+# 3 How LLM AI really works (a minimal 1000-word low-tech summary)
 
-My own explanation of the gist, the magic, of how AI LLMs (engineering marvels) work.
+*AI is first and foremost algorithms and math (not intelligence). Understanding AI requires effort. This section 3 tries to minimize that effort. Sections 4 and 5 go into more detail.*
 
 I love work that involves analysis, getting to the gist of complex topics.
 But AI has been a hard nut to crack.
