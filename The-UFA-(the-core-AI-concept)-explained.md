@@ -82,49 +82,49 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 I love work that involves analysis, getting to the gist of complex topics.
 But AI has been a hard nut to crack.
-But I am making progress.
-This short section summarizes my thinking.
+I am making progress, but still work to do.
+This short section summarizes my current conceptual take on (LLM) AI.
 
 ### 3.1 Human conversation vs AI
 Human conversation is basically
--	Input = hear or read words.
--	Language = a very primitive inexact method of communicating thoughts, concepts, ideas.
--	Each language has different structures for distilling / encoding meaning into written form.
--	You read words, you formulate thoughts, and you distill your response thoughts into language-specific text/words.
+- Input = hear or read words.
+- Language = a very primitive inexact method of communicating thoughts, concepts, ideas.
+- Each language has different structures for distilling / encoding meaning into written/audio form.
+- You read words, you formulate thoughts, and you distill your response into language-specific text/words.
 This is the intelligence that is hosted/incarnated in the human brain. The most fascinating thing in the universe.
 
 AI (on the other hand)
--	Has no intelligence, no thoughts. 
--	Is not human.
--	Can not duplicate intelligent conversation, human or otherwise. It can only simulate.
+- Has no intelligence, no thoughts. 
+- Can not duplicate intelligent conversation, human or otherwise. It can only simulate.
 
 ### 3.2 So how does AI do what it does?  
-Remember 
--	What it does is very useful
--	But has no intelligence 
+- Works at electronic speeds and power levels (the brain is limited to 10-100 m/sec and 20W).
+- Thus it can use massive brute force computing 
+- to convert input human language text into "machine" language that is vastly more deterministic than human language.
 
-Answer: AI (LLMs)
--	Uses massive brute force computing to convert input human language text into "machine" language
--	that is vastly more specific and deterministic language.
--	This language is consists of 12288 NN hidden (h) layer large numbers for each token in the TF.
+### 3.3 12288 floating point vectors per token
+LLM machine language "spells" a token with 12288 FP numbers (in reality those numbers do a lot more than just define the token; more on that later).
 
-### 3.3 12288 vectors, embeddings, hidden layers, etc
-At first you input tokens. 8bits ascii encodings of words.
-Then the TF converts these to 12288 numbers for each token.  The embedding.
+At first you input tokens. 8 bit ASCII encodings of words.
+Then the TF converts these to an embedding (12288 numbers for each token).
 Then the TF starts to run massive computational statistical analysis on these numbers.
 The 12288 numbers are no longer embeddings.
 They are “hidden” layers. Which means they are encoding deep meaning of
--	the token (part of a word) and
--	what it means based on other tokens 
+- the token (what it means based on other tokens)
+- the hierarchical collective meaning of the complete set of input tokens 
+
 
 ### 3.4 The TF has 96 layers in which these numbers are processed.
-Each layer produces a more exact representation in machine language.
-Each layer has 2 main parts
+Each layer produces a more exact representation of each token and the collective meaning.
+Each layer has 2 main parts:
 
-#### 3.4.1 Attention head (AH) (see section 4a below for details)
-This shares info between tokens. This is critical for aspects such determine context (how word meanings changed based on other words; river “bank” or savings “bank” for example). AH does much more complex analysis that just that, but that basic example is understandable for non-experts.
-  - PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
-#### 3.4.2 FFN (feed forward network) (see section 4b below for details)
+#### 3.4.1 Attention head (AH)
+AH's basically share info between tokens. This is critical for 2 things:
+- Determine token context (how word meanings changed based on other words; river “bank” or savings “bank” for example). 
+- Build a hierarchical high level context of the meaning of all tokens taken together.
+PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
+
+#### 3.4.2 FFN (feed forward network)
 This is the complex part. It is a neural network (NN) that inputs the 12288 numbers, detects high level meaning from those numbers, and then adds those detected (or modified) meanings back into those 12288 numbers. 
   - PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism (instead of AHs; AHs are a vastly better algorithm). But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
   - PS: I would call the FFN something like “conversation hierarchical meaning detector”. But that would be politically unacceptable to the experts (thats GPT's opinion, and I agree) because it gives the impression that AI LLMs are based on number crunching, not intelligence. 
