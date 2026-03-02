@@ -8,6 +8,8 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 
 This wiki page TOC
 - 1 The last half century of development that has led to practical AI
+  - 1.1 Binary computing based on integrated semiconductors
+  - 1.2 AI based on binary computing
 - 2 Reality check: The limitations of AI
 - **3 How LLM AI really works (a 900-word low-tech summary**; you will never understand AI if you dont put the effort into learning at least the basic tech concepts)
 - 4 Basic LLM transformer (TF) UFA algorithm (technical): 
