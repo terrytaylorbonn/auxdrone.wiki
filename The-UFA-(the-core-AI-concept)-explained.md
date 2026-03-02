@@ -9,7 +9,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 This wiki page TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
-- **3 How LLM AI really works (a 900-word low-tech summary)** (AI is tech; you will never understand it if you dont put the effort into learning the basic tech concepts)
+- **3 How LLM AI really works (a 900-word low-tech summary**; you will never understand it if you dont put the effort into learning at least the basic tech concepts)
 - 4 Basic LLM transformer (TF) UFA algorithm (technical): 
   - 4.1 Overall loop 
   - 4.2 FFN 
