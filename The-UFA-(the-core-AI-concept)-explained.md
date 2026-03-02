@@ -105,10 +105,10 @@ They are “hidden” layers. Which means they are encoding deep meaning of
 Each layer produces a more exact representation in machine language.
 Each layer has 2 main parts
 
-#### Attention head (AH) (see section 4a below for details)
+#### 3.4.1 Attention head (AH) (see section 4a below for details)
 This shares info between tokens. This is critical for aspects such determine context (how word meanings changed based on other words; river “bank” or savings “bank” for example). AH does much more complex analysis that just that, but that basic example is understandable for non-experts.
   - PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
-#### FFN (feed forward network) (see section 4b below for details)
+#### 3.4.2 FFN (feed forward network) (see section 4b below for details)
 This is the complex part. It is a neural network (NN) that inputs the 12288 numbers, detects high level meaning from those numbers, and then adds those detected (or modified) meanings back into those 12288 numbers. 
   - PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism (instead of AHs; AHs are a vastly better algorithm). But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
   - PS: I would call the FFN something like “conversation hierarchical meaning detector”. But that would be politically unacceptable to the experts (thats GPT's opinion, and I agree) because it gives the impression that AI LLMs are based on number crunching, not intelligence. 
