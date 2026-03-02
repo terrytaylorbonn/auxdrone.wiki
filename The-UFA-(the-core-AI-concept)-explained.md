@@ -9,9 +9,9 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
-- **4 How LLM AI really works (a 900 word summary for non-tech readers)**
-- 3 The most basic UFA example
-- 3b AH algorithm basics
+- **3 How LLM AI really works (a 900 word summary for non-tech readers)**
+- 4a The most basic UFA example
+- 4b AH algorithm basics
 
 <br>
 
@@ -60,7 +60,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 <br><br>
 
-# (DRAFT) 4 How AI (LLMs) really work (for non-tech readers)
+# (DRAFT) 3 How AI (LLMs) really work (for non-tech readers)
 
 My own explanation of the gist, the magic, of how AI LLMs (engineering marvels) work.
 
@@ -126,7 +126,7 @@ NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich f
 <br>
 <br>
 
-## 3 The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+## 4a The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
 If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the most difficult to understand core building block of LLM AI.
@@ -135,7 +135,7 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 
 <br><br>
 
-# 3b AH algorithm basics
+# 4b AH algorithm basics
 
 The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think. See in docx "__ziptieai_BOOK2_LLM_v86_251230.docx" section
 - "5.1.1 Inference workflow overview" and 
