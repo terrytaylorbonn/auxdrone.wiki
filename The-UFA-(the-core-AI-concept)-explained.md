@@ -69,6 +69,7 @@ But AI has been a hard nut to crack.
 But I am making progress.
 This short section summarizes my thinking.
 
+### 3.1 Human conversation vs AI
 Human conversation is basically
 -	Input = hear or read words.
 -	Language = a very primitive inexact method of communicating thoughts, concepts, ideas.
@@ -81,7 +82,8 @@ AI (on the other hand)
 -	Is not human.
 -	Can not duplicate intelligent conversation, human or otherwise. It can only simulate.
 
-So how does AI do what it does?  Remember 
+### 3.2 So how does AI do what it does?  
+Remember 
 -	What it does is very useful
 -	But has no intelligence 
 
@@ -90,7 +92,7 @@ Answer: AI (LLMs)
 -	that is vastly more specific and deterministic language.
 -	This language is consists of 12288 NN hidden (h) layer large numbers for each token in the TF.
 
-Embeddings?? 12288 vectors?? :) Let me explain...
+### 3.3 12288 vectors, embeddings, hidden layers, etc
 At first you input tokens. 8bits ascii encodings of words.
 Then the TF converts these to 12288 numbers for each token.  The embedding.
 Then the TF starts to run massive computational statistical analysis on these numbers.
@@ -99,19 +101,20 @@ They are “hidden” layers. Which means they are encoding deep meaning of
 -	the token (part of a word) and
 -	what it means based on other tokens 
 
-The TF has 96 layers in which these numbers are processed.
+### 3.4 The TF has 96 layers in which these numbers are processed.
 Each layer produces a more exact representation in machine language.
 Each layer has 2 main parts
 
-### Attention head (AH) (see section 4a below for details)
+#### Attention head (AH) (see section 4a below for details)
 This shares info between tokens. This is critical for aspects such determine context (how word meanings changed based on other words; river “bank” or savings “bank” for example). AH does much more complex analysis that just that, but that basic example is understandable for non-experts.
   - PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
-### FFN (feed forward network) (see section 4b below for details)
+#### FFN (feed forward network) (see section 4b below for details)
 This is the complex part. It is a neural network (NN) that inputs the 12288 numbers, detects high level meaning from those numbers, and then adds those detected (or modified) meanings back into those 12288 numbers. 
   - PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism (instead of AHs; AHs are a vastly better algorithm). But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
   - PS: I would call the FFN something like “conversation hierarchical meaning detector”. But that would be politically unacceptable to the experts (thats GPT's opinion, and I agree) because it gives the impression that AI LLMs are based on number crunching, not intelligence. 
 
-After 96 layers, the last token's 12288 numbers are analyzed to determine what the next token should be (this is a massive distillation of the info in 12288 numbers into a few token ASCII values). This is not simply computing the next token from the last token (as you always hear). Those 12288 numbers for the last token contain a vast trove of info about the complete conversation.
+### 3.5 After 96 layers, 
+the last token's 12288 numbers are analyzed to determine what the next token should be (this is a massive distillation of the info in 12288 numbers into a few token ASCII values). This is not simply computing the next token from the last token (as you always hear). Those 12288 numbers for the last token contain a vast trove of info about the complete conversation.
 
 Why only the last token? Because that is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. This is a key point to understand. The design of the LLM is driven primarily by the requirements of training.
 
@@ -120,7 +123,7 @@ The LLM TF basically implements a complex universal function approximator (UFA) 
 - Spit out text that is only 1 of an infinite number of possible valid responses.
 This process is based on massive statistical analysis computation. That is why AI requires nuclear power stations, while your brain requires 20W. 
 
-STATISTICAL APPROXIMATION. NO INTELLIGENCE. 
+### 3.6 STATISTICAL APPROXIMATION = NO INTELLIGENCE 
 
 This is a rough first draft of my own core AI conceptual framework. I still have much to learn and some misconceptions to correct. Modern TFs are vastly more complex than what I wrote above, but the above explanation describes the core gist that ALL LLM TFs are based on. Such an understanding is critical if you are to use AI successfully.
 
