@@ -10,7 +10,7 @@ TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
 - **3 How LLM AI really works (a 900 word summary for non-tech readers)**
-- 4 For the techies:
+- 4 Techical stuff:
   - 4a Most basic UFA example
   - 4b AH algorithm basics
 
