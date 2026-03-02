@@ -10,9 +10,10 @@ This wiki page TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
 - **3 How LLM AI really works (a 900-word low-tech summary)** (AI is tech; you will never understand it if you dont put the effort into learning the basic tech concepts)
-- 4 Technical stuff:
-  - 4a Most basic UFA example
-  - 4b AH algorithm basics
+- 4 Basic LLM transformer (TF) UFA algorithm (technical): 
+  - 4.1 Overall loop 
+  - 4.2 FFN 
+  - 4.3 AH
 
 <br>
 
@@ -143,7 +144,18 @@ NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich f
 <br>
 <br>
 
-# 4a The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+# 4 Basic LLM transformer (TF) UFA algorithm (technical): 
+  - 4.1 Overall TF loop 
+  - 4.2 FFN UFA
+  - 4.3 AH UFA
+
+<br>
+
+## 4.1 Overall loop 
+
+<br>
+
+## 4.2 The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
 If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the most difficult to understand core building block of LLM AI.
