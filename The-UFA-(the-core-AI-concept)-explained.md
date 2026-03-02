@@ -15,7 +15,7 @@ TOC
 
 <br>
 
-## 1 The last half century of development that has led to practical AI 
+# 1 The last half century of development that has led to practical AI 
 
 (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
@@ -43,7 +43,7 @@ TOC
 <br>
 <br>
 
-## 2 Reality check: The limitations of AI
+# 2 Reality check: The limitations of AI
 
 AI hype started even before the semiconductor era. 70 years AI pioneers were "confident" (they knew better, and knew that their hype would fool the general public) that AI would surpass human intelligence in just a few years. 40 years ago my college classmates (engineering students) were making the same scam predictions. And so it is today. Below is my "spoiler alert" about the very significant (compared to real intelligence) limitations of the **revolutionary engineering marvel** that is man-made (artificial) "intelligence". 
 
