@@ -140,9 +140,9 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 <img width="212" height="80" alt="image" src="https://github.com/user-attachments/assets/9724ef9d-51d1-4545-9553-0a979191527b" />
 
 
-<img width="584" height="270" alt="image" src="https://github.com/user-attachments/assets/d9a28493-0473-4096-926d-1809b40b1666" />
+<img width="395" height="180" alt="image" src="https://github.com/user-attachments/assets/d9a28493-0473-4096-926d-1809b40b1666" />
 
-<img width="500" height="361" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
+<img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
 
 
 <br>
