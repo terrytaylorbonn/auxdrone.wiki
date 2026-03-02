@@ -176,7 +176,7 @@ The FFN (to me) is the main part of the UFA. The most basic FFN example is discu
 
 
 
-# 4.3 AH algorithm basics
+## 4.3 AH algorithm basics
 
 The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think. See in docx "__ziptieai_BOOK2_LLM_v86_251230.docx" section
 - "5.1.1 Inference workflow overview" and 
