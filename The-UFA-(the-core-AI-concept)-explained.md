@@ -13,11 +13,11 @@ This wiki page TOC
   - 1.2 AI based on binary computing
 - 2 Reality check: The limitations of AI
 - **3 How LLM AI really works (a 1000-word low-tech summary)**
-- 4 Basic LLM transformer (TF) UFA algorithm (technical): 
+- 5 The magic (how LLM AI "intelligence" is computed) (TODO). Describes how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. 
+- 4 Basic LLM transformer (TF) UFA algorithm (tech details) 
   - 4.1 Overall loop 
   - 4.2 FFN 
   - 4.3 AH
-- 5 The magic (TODO). Describes how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. 
 
 <br>
 
@@ -155,7 +155,15 @@ Note that AI gurus have spent a lifetime working on AI, and many stand to get ri
 <br>
 <br>
 
-# 4 Basic LLM transformer (TF) UFA algorithm (technical)
+# 5 The magic (how LLM AI "intelligence" is computed)
+
+This section WILL (WIP) describe how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. See the chat notes in doc "#600_core_AI_concepts_v04_26.0302" chapter "26.0302-3 afternoon: KEY CONCEPT: AH forms structure".
+
+
+<br>
+<br>
+
+# 4 Basic LLM transformer (TF) UFA algorithm (tech details)
 This section goes into more tech than section 3. 
   - 4.1 Overall TF loop 
   - 4.2 AH UFA
@@ -211,14 +219,6 @@ The FFN (to me) is the main part of the UFA. The most basic FFN example is discu
 <br>
 <br>
 
-
-# 5 The magic
-
-This final section WILL (WIP) describe how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. See the chat notes in doc "#600_core_AI_concepts_v04_26.0302" chapter "26.0302-3 afternoon: KEY CONCEPT: AH forms structure".
-
-
-<br>
-<br>
 
 <!-- ===============================================================================================
 =============================================================================================
