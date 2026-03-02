@@ -23,9 +23,9 @@ This wiki page TOC
 
 # 1 The last half century of development that has led to practical AI 
 
-There is no better example of AI hype than at the beginning of this [video](https://www.youtube.com/watch?v=eK192Kleqp4) when Marc Andreessen claims that the computer industry 80 years took a wrong turn when it decided to build binary computers rather than AI computers. That is one very bizarre claim (I find it hard to believe Andreessen really said that). So I asked GPT "Were “AI Computers” Possible 80 years ago? 
+There is no better example of AI hype than at the beginning of this [video](https://www.youtube.com/watch?v=eK192Kleqp4) when Marc Andreessen claims that the computer industry 80 years took a wrong turn when it decided to build binary computers rather than AI computers. That is one very bizarre claim (I find it hard to believe Andreessen really said that). So I asked GPT "Were “AI Computers” Possible 80 years ago? The answer: 
 
-*The answer: "Modern AI systems require:*
+"Modern AI systems require:*
 - *Massive matrix multiplications*
 - *Floating-point arithmetic*
 - *Huge memory bandwidth*
