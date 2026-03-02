@@ -2,7 +2,7 @@
 
 <br>
 
-*26.0302 I added section 4 (see TOC below), a 900-word summary of how AI (LLMs) really work (for non-tech readers)*
+*This page is very WIP. I added sections 4 and 5 on 26.0302.* 
 
 I am working with ChatGPT to develop the concept of AI more as a new form of computing based on binary logic platforms (GPUs) (not as a source of man made "intelligence"). I am still trying to reach a common consensus with GPT about the validity of my ideas.
 
