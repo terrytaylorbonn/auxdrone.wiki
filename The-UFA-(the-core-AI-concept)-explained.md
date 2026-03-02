@@ -60,7 +60,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 <br><br>
 
-# (DRAFT) 3 How AI (LLMs) really work (for non-tech readers)
+# 3 (DRAFT) How AI (LLMs) really work (for non-tech readers)
 
 My own explanation of the gist, the magic, of how AI LLMs (engineering marvels) work.
 
@@ -126,7 +126,7 @@ NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich f
 <br>
 <br>
 
-## 4a The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+# 4a The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 
 If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the most difficult to understand core building block of LLM AI.
