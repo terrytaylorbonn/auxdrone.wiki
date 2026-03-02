@@ -65,7 +65,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 - The comparison of AI "neurons" to animal brain neurons is misleading (and, in my opinion, intentionally so). I instead compare AI neurons to binary transistors (an analogy I am still working on).
 - The heart of an LLM is the transformer (TF). A TF is a UFA (universal function **approximator**) that produces outputs based on statistical analysis of inputs. While "approximators" have advantages, the drawbacks should be obvious.
 - LLMs are programmed (not trained; they do not learn).
-- You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI workes (see this wiki page section 4 for details).
+- You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI works (see this wiki page section 4 for details).
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
 
 *Below: The UFA makes a bad approximation (marketing term:“hallucination”)*
