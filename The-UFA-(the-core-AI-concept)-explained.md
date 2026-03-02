@@ -164,7 +164,7 @@ This section WILL (WIP) describe how GPT-3 (probably) creates the hierarchical s
 <br>
 
 # 4 Basic LLM transformer (TF) UFA algorithm (tech details)
-This section goes into more tech than section 3. 
+This (optional) section goes into tech detail (with my own diagrams).
   - 4.1 Overall TF loop 
   - 4.2 AH UFA
   - 4.3 FFN UFA
