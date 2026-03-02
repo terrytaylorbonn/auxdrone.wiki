@@ -23,6 +23,7 @@ There is no better example of AI hype than this [video](https://www.youtube.com/
 - Floating-point arithmetic
 - Huge memory bandwidth
 - Billions of parameters
+
 Even a small GPT-class model would have been unimaginable in 1950 hardware terms. So saying the industry “chose binary instead of AI” is historically misleading. AI requires digital computation. It was not an alternative path." 
 
 "Historically misleading". Typical GPT.
