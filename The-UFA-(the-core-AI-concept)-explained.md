@@ -158,8 +158,8 @@ Note that AI gurus have spent a lifetime working on AI, and many stand to get ri
 # 4 Basic LLM transformer (TF) UFA algorithm (technical)
 This section goes into more tech than section 3. 
   - 4.1 Overall TF loop 
-  - 4.2 FFN UFA
-  - 4.3 AH UFA
+  - 4.2 AH UFA
+  - 4.3 FFN UFA
 
 
 ## 4.1 Overall loop 
@@ -167,7 +167,6 @@ This section goes into more tech than section 3.
 Diagrams below from "__ziptieai_BOOK2_LLM_v86_251230.docx" sections
 - "5.1.1 Inference workflow overview" and 
 - "17.1.1 AH (attention heads) 25.1215" 
-
 
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
 
@@ -182,17 +181,7 @@ Following shows the AH / FFN inside the subloop B.
 <img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
 
 
-
-
-## 4.2 FFN algorithm basics 
-
-The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-
-<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
-
-
-
-## 4.3 AH algorithm basics
+## 4.2 AH algorithm basics
 
 The AH algorithm is perhaps more complex than that of the FFN. For details see "__ziptieai_BOOK2_LLM_v86_251230.docx" section
 - "5.1.1 Inference workflow overview" and 
@@ -212,6 +201,12 @@ In section 17.1.1 of hte docx I created my own notation that makes the details c
 <img width="553" height="618" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" />
 
 <!-- <img width="736" height="823" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" /> -->
+
+## 4.3 FFN algorithm basics 
+
+The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
 <br>
 <br>
