@@ -137,7 +137,7 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 
 # 3b AH algorithm basics
 
-The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think.
+The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think. See secion "17.1.1 AH (attention heads) 25.1215" in docx "__ziptieai_BOOK2_LLM_v86_251230.docx".
 
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
 
@@ -147,15 +147,15 @@ Following shows the TF (transformer) overall loop. The AH/FFN are inside the blu
 
 <img width="502" height="349" alt="image" src="https://github.com/user-attachments/assets/f81c1d90-4872-4f65-86f6-0c581d40702c" />
 
-Following shows the AH / FFN inside the subloop B. Note that AH's for all tokens are run in parallel.
+Following shows the AH / FFN inside the subloop B. 
 
 <img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
 
+Note that AH's for all tokens are run in parallel.
 
 <img width="212" height="80" alt="image" src="https://github.com/user-attachments/assets/9724ef9d-51d1-4545-9553-0a979191527b" />
 
-
-<img width="395" height="180" alt="image" src="https://github.com/user-attachments/assets/d9a28493-0473-4096-926d-1809b40b1666" />
+Following shows how AH is computed. Again, this is much more complex than meets the eye (see 
 
 <img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
 
