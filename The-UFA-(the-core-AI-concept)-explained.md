@@ -144,7 +144,8 @@ NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich f
 <br>
 <br>
 
-# 4 Basic LLM transformer (TF) UFA algorithm (technical): 
+# 4 Basic LLM transformer (TF) UFA algorithm (technical)
+If you understand UFA basics, then you understand the core building block of LLM AI.
   - 4.1 Overall TF loop 
   - 4.2 FFN UFA
   - 4.3 AH UFA
@@ -167,9 +168,9 @@ Following shows the AH / FFN inside the subloop B.
 
 
 
-## 4.2 The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+## 4.2 FFN algorithm basics 
 
-If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the most difficult to understand core building block of LLM AI.
+The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
