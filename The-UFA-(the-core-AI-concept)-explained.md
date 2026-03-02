@@ -137,6 +137,13 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 
 # 3b AH algorithm basics
 
+<img width="502" height="349" alt="image" src="https://github.com/user-attachments/assets/f81c1d90-4872-4f65-86f6-0c581d40702c" />
+
+<img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
+
+<img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
+
+
 <img width="212" height="80" alt="image" src="https://github.com/user-attachments/assets/9724ef9d-51d1-4545-9553-0a979191527b" />
 
 
