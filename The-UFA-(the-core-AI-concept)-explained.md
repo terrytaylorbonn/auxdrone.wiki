@@ -156,6 +156,11 @@ If you understand UFA basics, then you understand the core LLM AI.
 
 ## 4.1 Overall loop 
 
+Diagrams below from "__ziptieai_BOOK2_LLM_v86_251230.docx" sections
+- "5.1.1 Inference workflow overview" and 
+- "17.1.1 AH (attention heads) 25.1215" 
+
+
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
 
 <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
