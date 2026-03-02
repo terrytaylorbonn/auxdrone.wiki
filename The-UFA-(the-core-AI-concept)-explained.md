@@ -2,9 +2,10 @@
 
 <br>
 
-*This page is very WIP. I added sections 4 and 5 on 26.0302.* 
+*This page is very WIP. I am still working with ChatGPT to develop my own conceptual presentation of AI. I added sections 4 and 5 on 26.0302.* 
 
-I am working with ChatGPT to develop the concept of AI more as a new form of computing based on binary logic platforms (GPUs) (not as a source of man made "intelligence"). I am still trying to reach a common consensus with GPT about the validity of my ideas.
+
+<!-- the concept of AI more as a new form of computing based on binary logic platforms (GPUs) (not as a source of man made "intelligence"). I am still trying to reach a common consensus with GPT about the validity of my ideas. -->
 
 This wiki page TOC
 - 1 The last half century of development that has led to practical AI
