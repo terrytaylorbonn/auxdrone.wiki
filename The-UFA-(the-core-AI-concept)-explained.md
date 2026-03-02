@@ -27,8 +27,8 @@ Even a small GPT-class model would have been unimaginable in 1950 hardware terms
 
 "Historically misleading". Typical GPT.
 
-The following summarizes my own take on why AI has just recently become viable (from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). If you understand how AI really works, then the reason for its appearance just now is obvious.
-
+The following summarizes the basic history of binary and AI computing (my own perspective, from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). AI is booming now because the required foundational tech only recently became available. 
+ 
 ### 1.1 Binary computing based on integrated semiconductors
 
 1.1a For the past 50 years, we sometimes did not even know why certain aspects of integrated semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
