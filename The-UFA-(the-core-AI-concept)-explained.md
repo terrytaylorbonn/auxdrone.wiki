@@ -149,7 +149,6 @@ NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich f
   - 4.2 FFN UFA
   - 4.3 AH UFA
 
-<br>
 
 ## 4.1 Overall loop 
 
@@ -166,7 +165,7 @@ Following shows the AH / FFN inside the subloop B.
 <img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
 
 
-<br>
+
 
 ## 4.2 The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
@@ -174,7 +173,7 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
-<br>
+
 
 # 4.3 AH algorithm basics
 
