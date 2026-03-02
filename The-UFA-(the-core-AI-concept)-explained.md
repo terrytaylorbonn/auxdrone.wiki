@@ -145,7 +145,7 @@ NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich f
 <br>
 
 # 4 Basic LLM transformer (TF) UFA algorithm (technical)
-If you understand UFA basics, then you understand the core building block of LLM AI.
+If you understand UFA basics, then you understand the core LLM AI.
   - 4.1 Overall TF loop 
   - 4.2 FFN UFA
   - 4.3 AH UFA
