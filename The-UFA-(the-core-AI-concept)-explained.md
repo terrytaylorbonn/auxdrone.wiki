@@ -153,23 +153,6 @@ NOTE: AI gurus have spent a lifetime working on AI, and many stand to get rich f
 
 ## 4.1 Overall loop 
 
-<br>
-
-## 4.2 The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-
-
-If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the most difficult to understand core building block of LLM AI.
-
-<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
-
-<br><br>
-
-# 4b AH algorithm basics
-
-The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think. See in docx "__ziptieai_BOOK2_LLM_v86_251230.docx" section
-- "5.1.1 Inference workflow overview" and 
-- "17.1.1 AH (attention heads) 25.1215" 
-
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
 
 <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
@@ -181,6 +164,24 @@ Following shows the TF (transformer) overall loop. The AH/FFN are inside the blu
 Following shows the AH / FFN inside the subloop B. 
 
 <img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
+
+
+<br>
+
+## 4.2 The most basic UFA example (in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+
+If you understand the absolute most basic UFA example in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), then you understand the most difficult to understand core building block of LLM AI.
+
+<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
+
+<br>
+
+# 4.3 AH algorithm basics
+
+The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think. See in docx "__ziptieai_BOOK2_LLM_v86_251230.docx" section
+- "5.1.1 Inference workflow overview" and 
+- "17.1.1 AH (attention heads) 25.1215" 
+
 
 Note that AH's for all tokens are run in parallel.
 
