@@ -137,7 +137,9 @@ If you understand the absolute most basic UFA example in "3 Very basic UFA examp
 
 # 3b AH algorithm basics
 
-The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think. See secion "17.1.1 AH (attention heads) 25.1215" in docx "__ziptieai_BOOK2_LLM_v86_251230.docx".
+The AH algorith is perhaps more complex to grasp that the FFN. Its much more complicated than you probably think. See in docx "__ziptieai_BOOK2_LLM_v86_251230.docx" section
+- "5.1.1 Inference workflow overview" and 
+- "17.1.1 AH (attention heads) 25.1215" 
 
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
 
@@ -155,7 +157,7 @@ Note that AH's for all tokens are run in parallel.
 
 <img width="212" height="80" alt="image" src="https://github.com/user-attachments/assets/9724ef9d-51d1-4545-9553-0a979191527b" />
 
-Following shows how AH is computed. Again, this is much more complex than meets the eye (see 
+Following shows how AH is computed. Again, this is much more complex than meets the eye.
 
 <img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
 
