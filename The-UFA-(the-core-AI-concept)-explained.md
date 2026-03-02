@@ -9,7 +9,7 @@ I am working with ChatGPT to develop the concept of AI more as a new form of com
 This wiki page TOC
 - 1 The last half century of development that has led to practical AI
 - 2 Reality check: The limitations of AI
-- **3 How LLM AI really works (a 900 word summary for non-tech readers)**
+- **3 How LLM AI really works (a 900-word low-tech summary)** (AI is tech; you will never understand it if you dont put the effort into learning the basic tech concepts)
 - 4 Technical stuff:
   - 4a Most basic UFA example
   - 4b AH algorithm basics
@@ -71,7 +71,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 <br><br>
 
-# 3 (DRAFT) How AI (LLMs) really work (for non-tech readers)
+# 3 How LLM AI really works (a 900-word low-tech summary)
 
 My own explanation of the gist, the magic, of how AI LLMs (engineering marvels) work.
 
