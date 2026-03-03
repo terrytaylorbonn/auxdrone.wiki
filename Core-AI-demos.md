@@ -1,0 +1,13 @@
+26.0303 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+<br>
+
+See docx [#601_core_AI_demos_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+## Core AI demos (future)
+
+<img width="188" height="114" alt="image" src="https://github.com/user-attachments/assets/21bcb13c-a468-40a1-a13b-081699a9a436" />
+
+
+
+<br>
