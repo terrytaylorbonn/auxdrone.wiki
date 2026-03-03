@@ -14,7 +14,7 @@ This wiki page TOC
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
-- 4 The main component of (LLM) AI intelligence is "Simple Emergent Structure Diagrams" (LLM Attention Across Layers). 
+- 4 The main component of (LLM) AI intelligence ("Simple Emergent Structure Diagrams", LLM Attention Across Layers) 
 - 2 The limitations of AI
 - **3 How LLM AI really works (a 1000-word low-tech summary)**
 - 5 LLM transformer (TF) algorithm details 
