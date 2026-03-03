@@ -7,7 +7,7 @@ This wiki documents my work with AI (see the [wiki video summary](https://www.yo
 <br>
 
 ### What is AI? 
-[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) explains the [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) and provides [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) that answer this question. In the simplest way possible.
+[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) (WIP) explains the [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) (WIP) and provides [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (WIP) that answer this question. In the simplest way possible.
 
 
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" />
