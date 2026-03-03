@@ -13,5 +13,11 @@ I created this section because I have not seen these concepts/demos presented cl
 
 <br> 
 
-### **The most important AI concept**  (moved from the main wiki page; after long long discussions with GPT I understood that UFA is not quite the most imporant AI concept)
+On 26.0303 after long chats with GPt we came to the conclusion that UFA and "intelligence" are not exactly the same. 
+
+<img width="188" height="114" alt="image" src="https://github.com/user-attachments/assets/55f09786-2544-4f76-9d89-debe060f9efb" />
+
+So the following text was removed from the main wiki page. 
+
+### **The most important AI concept**  
 is the [UFA (universal function approximator)](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained), **the source of the I in AI**. A transformer (TF) neural network (NN) inside an LLM can accept previously unseen combinations of tokens and still produce a correct response (most of the time). This is made possible by TF UFAs (and a few other GPU-based components). However, this power comes from probability and approximation, not exact computation. That means it can sometimes fail, even when the input is valid. Deterministic functions do not fail in this way, but the must be programmed (not trained) and the range of valid inputs is much more restricted. *In the diagrams on this wiki, the light bulb icon marks where “intelligence” occurs — either from a a GPU-based UFA NN (my focus) or a CPU-based deterministic function (to me calling this AI is stretching things a bit too much).*
