@@ -166,6 +166,8 @@ Note that AI gurus have spent a lifetime working on AI, and many stand to get ri
 
 This section WILL (WIP) describe how GPT-3 (probably) creates the hierarchical structure (using primarily AH/FFN) that I consider the core simulation of human intelligence thought patterns. See the chat notes in doc "#600_core_AI_concepts_v04_26.0302" chapter "26.0302-3 afternoon: KEY CONCEPT: AH forms structure".
 
+<img width="321" height="188" alt="image" src="https://github.com/user-attachments/assets/b77eb852-c825-4e9d-bcba-d138552a9719" />
+
 
 <br>
 <br>
