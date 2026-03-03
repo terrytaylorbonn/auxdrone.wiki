@@ -119,7 +119,17 @@ They are “hidden” layers. Which means they are encoding deep meaning of
 
 ### 3.4 The TF has 96 layers in which these numbers are processed.
 Each layer produces a more exact representation of each token and the collective meaning.
-Each layer has 2 main parts:
+
+*Following shows the TF (transformer) overall loop. The AH/FFN are inside the blue box (subloop B).*
+
+<img width="502" height="349" alt="image" src="https://github.com/user-attachments/assets/f81c1d90-4872-4f65-86f6-0c581d40702c" />
+
+Each layer has 2 main parts: AH / FFN.
+
+*Following shows the  inside the subloop B*
+
+<img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
+
 
 #### 3.4.1 Attention head (AH)
 AH's basically share info between tokens. This is critical for 2 things:
