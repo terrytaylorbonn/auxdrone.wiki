@@ -5,6 +5,8 @@ The goals of this section (v1 26.0304) is to
   - 1 Explain the core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained). What exactly is AI. What are the binary computations/algorithms that actually make an application worthy of the certification of "AI inside"?
   - 2 Create the simplest possible [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) that earn the badge of "AI inside". Demos that can be executed on a laptop (I plan to do them all and post on Github).  
 
+#### The inspiration for the expression "AI inside"
+
 I created this section because I have not seen these concepts/demos presented clearly anywhere. GPT has been a great help, but the inspiration for this section was 100% my own. GPT along the way consistently tried to bombard me with tech lingo that would only confuse you, but with perseverance I did finally get the key assistance I needed and the confirmation of my ideas (GPT, having discovered this approach to explaining AI with me, may now offer it to others on a silver platter). 
 
 <img width="606" height="165" alt="image" src="https://github.com/user-attachments/assets/d612552b-70e7-4ef5-b7fe-e466e54c0cba" />
