@@ -1,8 +1,8 @@
-26.0302 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0303 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
-*This page is very WIP. I am still working with ChatGPT to develop my own conceptual presentation of AI. I added sections 4 and 5 on 26.0302.* 
+*This page is very WIP (see the first chapter "ai core concepts wiki page" in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). I am still working with ChatGPT to improve this page. I added sections 4 and 5 on 26.0302.* 
 
 
 <!-- the concept of AI more as a new form of computing based on binary logic platforms (GPUs) (not as a source of man made "intelligence"). I am still trying to reach a common consensus with GPT about the validity of my ideas. -->
