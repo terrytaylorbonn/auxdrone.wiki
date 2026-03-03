@@ -13,7 +13,7 @@ I created this section because I have not seen these concepts/demos presented cl
 
 <br> 
 
-On 26.0303 after long chats with GPt we came to the conclusion that UFA and "intelligence" are not exactly the same. 
+On 26.0303 after long chats with GPt we came to the conclusion that UFA and "intelligence" are not exactly the same. I took me a long time to coax this core distinction from ChatGPT.
 
 <img width="188" height="114" alt="image" src="https://github.com/user-attachments/assets/55f09786-2544-4f76-9d89-debe060f9efb" />
 
