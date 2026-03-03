@@ -7,7 +7,7 @@ This wiki documents my work with AI (see the [wiki video summary](https://www.yo
 <br>
 
 ### What is AI? 
-Having gone through the phases listed below, doing many demos, I still had one burning question: What binary algorithms/computations are required to earn a binary application the badge of "AI" (artificial, man-made "intelligence")?  [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) (WIP) explains the [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) (WIP) and provides [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (WIP) that answer this question. In the simplest way possible.
+Having gone through phases 1-3 (listed below), I still had one burning question: What binary algorithms/computations are required to earn a binary application the badge of "AI" (artificial, man-made "intelligence")? [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) (WIP) explains the [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) (WIP) and provides [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (WIP) that answer this question. In the simplest way possible (but not simpler).
 
 
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" />
