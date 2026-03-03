@@ -13,6 +13,8 @@ See docx [#601_core_AI_demos_.docx](https://drive.google.com/drive/folders/1-Ada
 
 ### UFA demos
 
+Note that GPT say that "Structure" is missing. So its no really "AI inside".
+
 <img width="679" height="675" alt="image" src="https://github.com/user-attachments/assets/e43b6c8d-3ce1-4231-8580-dd3626e5723d" />
 
 <br><br>
