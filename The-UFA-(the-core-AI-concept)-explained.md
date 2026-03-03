@@ -168,6 +168,12 @@ This section WILL (WIP) describe how GPT-3 (probably) creates the hierarchical s
 
 <img width="321" height="188" alt="image" src="https://github.com/user-attachments/assets/b77eb852-c825-4e9d-bcba-d138552a9719" />
 
+<img width="337" height="259" alt="image" src="https://github.com/user-attachments/assets/f5d8af22-750d-44b6-9569-f46bc9f1b77a" />
+
+<img width="319" height="195" alt="image" src="https://github.com/user-attachments/assets/99203712-186f-48b8-b155-9921dca070f4" />
+
+<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/3e1ff3bf-71f9-4107-af37-39e5b918a78c" />
+
 
 <br>
 <br>
