@@ -7,6 +7,8 @@ The goals of this section (v1 26.0304) is to
 
 I created this section because I have not seen these concepts/demos presented clearly anywhere. GPT has been a great help, but the inspiration for this section was 100% my own. GPT along the way consistently tried to bombard me with tech lingo that would only confuse you, but with perseverance I did finally get the key assistance I needed and the confirmation of my ideas (GPT, having discovered this approach to explaining AI with me, may now offer it to others on a silver platter). 
 
+<img width="808" height="219" alt="image" src="https://github.com/user-attachments/assets/d612552b-70e7-4ef5-b7fe-e466e54c0cba" />
+
 <br> 
 
 ------------
