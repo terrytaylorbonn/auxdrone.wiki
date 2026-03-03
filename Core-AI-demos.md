@@ -2,6 +2,14 @@
 
 <br>
 
+# #600
+
+<img width="520" height="263" alt="image" src="https://github.com/user-attachments/assets/4ebed8d2-b6c5-4390-8a35-b1c1d1f894d2" />
+
+
+
+# #601 
+
 See docx [#601_core_AI_demos_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
 
 <img width="188" height="114" alt="image" src="https://github.com/user-attachments/assets/21bcb13c-a468-40a1-a13b-081699a9a436" />
