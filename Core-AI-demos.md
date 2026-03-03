@@ -3,11 +3,15 @@
 <br>
 
 I see basically 2 sets of demo for now
-- #600: Very simple demos in #600 (my original idea, follows my phases 1-3). Just to show the mechanics.
-- #601: LLM AI demos suggested by CPT #601. This is to show apps targeted at specific kinds of problems. To explain why the same LLM AI style algorithms can be used, bascially replacing "tokens" with some other kind of input.
-
-    <img width="450" height="236" alt="image" src="https://github.com/user-attachments/assets/f58af6aa-bfe9-4011-9b86-f245e6e966bf" />
-
+- #600: Very simple demos in docx #600 (follows my phases 1-3). Just to show the mechanics.
+- #601: LLM AI demos suggested by GPT in docx #601. This is to show apps targeted at specific kinds of problems. To explain why the same LLM AI style algorithms can be used, basically replacing "tokens" with some other kind of input. 
+  - 1️⃣ Financial Time Series (Next State Prediction)
+  - >>>2️⃣ Robot State Prediction (Very Clean Example)
+  - 3️⃣ Medical Monitoring
+  - 4️⃣ DNA / Protein Sequences
+  - 5️⃣ Code Execution State
+  - 6️⃣ Chess / Game States
+  - 7️⃣ Sensor Fusion (Autonomous Driving)
 
 # #600
 
