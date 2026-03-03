@@ -15,7 +15,7 @@ This wiki page TOC
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
 - 2a The intelligent thinking magic trick: The main component of (LLM) AI intelligence ("Simple Emergent Structure Diagrams", LLM Attention Across Layers) 
-- 2b The limitations of AI
+- 2b The superpowers and limitations of AI (compared to human intelligence)
 - **3 How LLM AI really works (a minimal 1000-word low-tech summary of GPT-3)
 - 5 Basic LLM transformer (TF) UFA algorithm (tech details) 
   - 5.1 Overall loop 
