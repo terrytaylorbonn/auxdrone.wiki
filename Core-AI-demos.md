@@ -17,4 +17,11 @@ Note that GPT say that "Structure" is missing. So its no really "AI inside".
 
 <img width="679" height="675" alt="image" src="https://github.com/user-attachments/assets/e43b6c8d-3ce1-4231-8580-dd3626e5723d" />
 
+<br> 
+
+### Intelligence "structure" demos
+
+<img width="751" height="400" alt="image" src="https://github.com/user-attachments/assets/8aad9fe9-2cac-4720-9ce2-6f22ef89a9cc" />
+
+
 <br><br>
