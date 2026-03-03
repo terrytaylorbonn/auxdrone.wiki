@@ -13,7 +13,7 @@ I see basically 2 sets of demo for now
     - 5️⃣ Code Execution State
     - 6️⃣ Chess / Game States
     - 7️⃣ Sensor Fusion (Autonomous Driving)
-  - B: Structure demos
+  - B: Intelligence "structure" demos
 
 
 # #600
