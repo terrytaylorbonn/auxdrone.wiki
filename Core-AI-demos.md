@@ -11,7 +11,8 @@ See docx [#601_core_AI_demos_.docx](https://drive.google.com/drive/folders/1-Ada
 
 <br>
 
-<img width="631" height="377" alt="image" src="https://github.com/user-attachments/assets/ac9f0505-0655-4707-b336-35af666c3d90" />
+### UFA demos
 
+<img width="679" height="675" alt="image" src="https://github.com/user-attachments/assets/e43b6c8d-3ce1-4231-8580-dd3626e5723d" />
 
 <br><br>
