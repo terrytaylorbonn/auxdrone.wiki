@@ -40,3 +40,5 @@ is the [UFA (universal function approximator)](https://github.com/terrytaylorbon
 
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" />
 
+<br> <br> 
+
