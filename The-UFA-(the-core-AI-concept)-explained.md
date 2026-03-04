@@ -146,8 +146,7 @@ PS: FFN is also a very misleading term. It does not say what the FFN is, but rat
 
 *Below: Simple FFN (vastly simplified, needs work) from docx #600*
 
-<img width="609" height="546" alt="image" src="https://github.com/user-attachments/assets/1b0c8b18-97d8-4bd4-bc89-7bb042c96f52" />
-
+<img width="611" height="248" alt="image" src="https://github.com/user-attachments/assets/89f33341-7648-4545-a3dc-29013940e464" />
 
 
    
