@@ -4,7 +4,7 @@
 
  ------------------------------------------- -->
 
-[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI) ("AI inside") 26.0304 
+[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI) 26.0304 
   - 1 [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) (WIP)
   - 2 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (WIP)
 <!-- (AI "transistors", AI logic gates, UFA)  -->
