@@ -278,6 +278,9 @@ In section 17.1.1 of hte docx I created my own notation that makes the details c
 
 ## 5.3 FFN algorithm basics 
 
+<img width="609" height="546" alt="image" src="https://github.com/user-attachments/assets/bb593da6-ff3a-4091-b9eb-e0c64d1762eb" />
+
+
 The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
