@@ -28,7 +28,7 @@ AI can be used for such applications and perform so well not because AI has "int
 - #4 Based on all my sensor data and the mission goals, what weapon usage decisions should I make? (for Operating Fury)
 
 Conclusions:
-- Using an approximator for #1 and #2 can be fatal. Mistakes can not be tolerated. 
+- Using an approximator for #1 and #2 can be fatal. Mistakes can not be tolerated. But that wont stop someone trying to make a quick buck off of it.
 - For #3 and #4 mistakes can be tolerated. These are good applications.
 
 I am working hard to sift thru the BS of AI, and get to the gist of AI. Its a work in progress.
