@@ -205,7 +205,7 @@ This process is based on massive statistical analysis computation. That is why A
 
 This is a rough first draft of my own core AI conceptual framework. I still have much to learn and some misconceptions to correct. Modern TFs are vastly more complex than what I wrote above (for GPT-3), but the above explanation describes the core gist that ALL LLM TFs are based on. Such an understanding is critical if you are to use AI successfully.
 
-Note that AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders, not the common man. They try to teach you that “responsible” usage is your supposed moral obligation to do as they tell you (so that they and their stockholders get rich). My meaning of “responsible” is to do whats best for you and your company, and not get scammed by the gurus.
+Note that AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders. So they are motivated to say whatever it takes to the sell their product (makes sense). And their product is quite complex. But the basic concepts shown in this example (for GPT-3) are going to the same for even the latest LLM models. So it pays to understand the reality of AI.
 
 <br>
 <br>
