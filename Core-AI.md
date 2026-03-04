@@ -31,7 +31,7 @@ Conclusions:
 - Using an approximator for #1 and #2 can be fatal. Mistakes can not be tolerated. But that wont stop some snake oil salesman from trying to make a quick buck off of it.
 - For #3 and #4 mistakes can be tolerated. These are good applications.
 
-I am working hard to sift thru the BS of AI, and get to the gist of AI. Its a work in progress.
+I am working hard to sift thru the BS of AI, and get to the gist of AI (see docx [#600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), chapter "26.0305 all this “geometry” talk is total BS"). Its a work in progress.
 
 <br>
 
