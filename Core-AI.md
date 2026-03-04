@@ -36,6 +36,8 @@ On 26.0303 after endless long chats with GPT we came to the conclusion that UFA 
 
 <img width="188" height="114" alt="image" src="https://github.com/user-attachments/assets/55f09786-2544-4f76-9d89-debe060f9efb" />
 
+<br>
+
 So the following text was removed from the main wiki page. 
 
 ### **The most important AI concept**  
