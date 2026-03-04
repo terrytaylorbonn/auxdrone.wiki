@@ -5,25 +5,6 @@
 I see basically 2 sets of demos for now
 - #600: Very simple demos in docx #600 (follows my phases 1-3). Just to show the mechanics.
 - #601: LLM AI demos suggested by GPT in docx #601. 
-  - A: UFA demos for specific application types using modifications of the standard LLM AI (replacing "tokens" with some other kind of input). 
-    - 1️⃣ Financial Time Series (Next State Prediction)
-    - 2️⃣ Robot State Prediction (Very Clean Example)
-    - 3️⃣ Medical Monitoring
-    - 4️⃣ DNA / Protein Sequences
-    - 5️⃣ Code Execution State
-    - 6️⃣ Chess / Game States
-    - 7️⃣ Sensor Fusion (Autonomous Driving)
-  - B: Intelligence "structure" demos
-    - Level 0 — Tiny UFA (you already understand this)
-    - Level 1 — Structured Behavior Demo (Moderate)
-    - Level 2 — Relational Structure Demo (Transformer-lite)
-    - Level 3 — Emergent Multi-Step Reasoning (Harder)
-    - Example of a Very Achievable Intelligence Demo: Mini bracket matcher
-    - If: You want a small, clean, synthetic demonstration of emergent structure… Then: Not easy like UFA, but very doable for someone with your background.
-    - The simplest demos with training instructions, etc, 
-      - Bracket matching / balanced parentheses generalization
-      - Minimal “Intelligence” Demo: Balanced Parentheses (Transformer vs length)
-      - Bag-of-words FFN classifier on counts of ( and ) will look good on short lengths but fail on tricky cases (like ())() and longer OOD lengths.
 
 # #600
 
@@ -44,6 +25,7 @@ See docx [#601_core_AI_demos_.docx](https://drive.google.com/drive/folders/1-Ada
 
 ### UFA demos
 
+UFA demos for specific application types using modifications of the standard LLM AI (replacing "tokens" with some other kind of input). 
 Note that GPT say that "Structure" is missing. So its no really "AI inside".
 
 <img width="679" height="675" alt="image" src="https://github.com/user-attachments/assets/e43b6c8d-3ce1-4231-8580-dd3626e5723d" />
