@@ -14,10 +14,9 @@ This wiki page TOC
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
-- **3 How LLM AI really works (a minimal 1000-word low-tech summary of GPT-3)
-- 4a The strengths of AI. The intelligent thinking magic trick: The main component of (LLM) AI intelligence ("Simple Emergent Structure Diagrams", LLM Attention Across Layers) 
-- 4b The weaknesses of AI (limitations compared to human intelligence)
-- 5 Basic LLM transformer (TF) UFA algorithm (tech details) 
+- **3 How LLM AI really works (GPT-3)**
+- 4 The limitations of AI
+- 5 Basic LLM transformer (TF) algorithm details (GPT-3)
   - 5.1 Overall loop 
   - 5.2 FFN 
   - 5.3 AH
@@ -25,6 +24,8 @@ This wiki page TOC
 
 
 <!-- =================================================================
+- 4a he strengths of AI. The intelligent thinking magic trick: The main component of (LLM) AI intelligence ("Simple Emergent Structure Diagrams", LLM Attention Across Layers) 
+
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
@@ -79,7 +80,7 @@ The following summarizes the basic history of binary and AI computing (my own pe
 <br>
 <br>
 
-# 3 How LLM AI really works (a minimal 1000-word low-tech summary of GPT-3)
+# 3 How LLM AI really works (GPT-3)
 
 *AI is first and foremost algorithms and math (not intelligence). Understanding AI requires effort. This section 3 tries to minimize that effort. Sections 4 and 5 go into more detail.*
 
@@ -182,12 +183,12 @@ Because this is how the LLM was trained (programmed). The above inference (runti
 
 
 
-# 4b The limitations of AI (compared to human intelligence)
+# 4 The limitations of AI
 
 - You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI works).
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
 
-### 4b.1 The LLM TF is a UFA (not intelligent)
+### 4.1 AI is not intelligent
 
 The LLM TF basically implements a complex universal function approximator (UFA) that can 
 - Input text that does not exactly match any text it was trained on and 
@@ -197,7 +198,7 @@ This process is based on massive statistical analysis computation. That is why A
 - The heart of an LLM is the transformer (TF). A TF is a UFA (universal function **approximator**) that produces outputs based on statistical analysis of inputs. While "approximators" have advantages, the drawbacks should be obvious.
 
 
-### 4b.2 Hype (AI is very useful, and very difficult to understand; that can be very profitable to a small group of people)
+### 4.2 Hype (AI is very useful, and very difficult to understand; that can be very profitable to a small group of people)
 
 Note that AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders. So they are motivated to say whatever it takes to the sell their product (makes sense). And their product is quite complex. But the basic concepts shown in this example (for GPT-3) are going to the same for even the latest LLM models. So it pays to understand the reality of AI.
 
@@ -215,11 +216,11 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 <br><br>
 
-# 5 Basic LLM transformer (TF) UFA algorithm (tech details)
+# 5 Basic LLM transformer (TF) algorithm details (GPT-3)
 This (optional) section goes into tech detail (with my own diagrams).
   - 5.1 Overall TF loop 
-  - 5.2 AH UFA
-  - 5.3 FFN UFA
+  - 5.2 AH 
+  - 5.3 FFN 
 
 
 ## 5.1 Overall loop 
