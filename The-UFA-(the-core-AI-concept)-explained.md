@@ -197,7 +197,7 @@ This process is based on massive statistical analysis computation. That is why A
 - The heart of an LLM is the transformer (TF). A TF is a UFA (universal function **approximator**) that produces outputs based on statistical analysis of inputs. While "approximators" have advantages, the drawbacks should be obvious.
 
 
-### 4b.2 Hype 
+### 4b.2 Hype (AI is very useful, and very difficult to understand; that can be very profitable to a small group of people)
 
 Note that AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders. So they are motivated to say whatever it takes to the sell their product (makes sense). And their product is quite complex. But the basic concepts shown in this example (for GPT-3) are going to the same for even the latest LLM models. So it pays to understand the reality of AI.
 
