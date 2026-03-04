@@ -20,7 +20,7 @@ This wiki page TOC
   - 5.1 Overall loop 
   - 5.2 FFN 
   - 5.3 AH
-
+- 6 The analogous similarites of AI GPU algorithms for different types of apps
 
 
 <!-- =================================================================
@@ -271,6 +271,10 @@ The FFN (to me) is the main part of the UFA. The most basic FFN example is discu
 
 <br>
 <br>
+
+## 6 The analogous similarites of AI GPU algorithms for different types of apps
+
+(basic idea: for example, CNN and TF similarities)
 
 
 <!-- ===============================================================================================
