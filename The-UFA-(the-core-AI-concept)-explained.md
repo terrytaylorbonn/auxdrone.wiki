@@ -184,6 +184,9 @@ PS: FFN is also a very misleading term. It does not say what the FFN is, but rat
 ### 3.5 To create the next token requires 96 AH/FFN layers 
 Those 96 layers gradually compute the detailed hierarchical meaning of the entire set of input tokesn (original prompt + previously generated answer tokens). The final hierarchical meaning is stored in the last token's 12288 numbers. These are analyzed to determine what the next token should be. Note that this is not simply computing the next token from the last token (as you always hear). 
 
+<img width="221" height="22" alt="image" src="https://github.com/user-attachments/assets/9dff650b-cb81-43b3-961e-3fe85a1a683f" />
+
+
 ### 3.6 Why generate the final token like this? 
 Because this is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. The design of the LLM is driven primarily by the requirements of training.
 
