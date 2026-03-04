@@ -17,7 +17,7 @@ MY summary: The goals of this section (v1 26.0304) is to
 
 
 
-The inspiration for this section was 100% my own. GPT provided assistance and confirmation of my ideas. The inspiration for the expression "AI inside" came from "Intel inside".
+The inspiration for this section was 100% my own. GPT provided assistance and confirmation of my ideas. The inspiration for the expression "AI inside" came from "Intel inside". GEMINI:
 
 
 <img width="606" height="165" alt="image" src="https://github.com/user-attachments/assets/d612552b-70e7-4ef5-b7fe-e466e54c0cba" />
