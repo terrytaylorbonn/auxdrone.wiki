@@ -133,6 +133,9 @@ AH's basically share info between tokens. This is critical for 2 things:
 
 PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
 
+<img width="500" height="361" alt="image" src="https://github.com/user-attachments/assets/13176097-4480-4a54-a40c-a68c9bc32c97" />
+
+
 #### 3.4.2 FFN (feed forward network)
 FFN is a neural network (NN) that 
 - inputs the 12288 numbers for a token, 
