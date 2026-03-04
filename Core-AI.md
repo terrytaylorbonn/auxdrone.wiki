@@ -33,6 +33,7 @@ Conclusions:
 
 I am working hard to sift thru the BS of AI, and get to the gist of AI. Its a work in progress.
 
+<br>
 
 ### The inspiration for the expression "AI inside" 
 came from "Intel inside". GEMINI:
