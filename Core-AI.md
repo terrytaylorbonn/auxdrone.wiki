@@ -22,11 +22,11 @@ The inspiration for this section was 100% my own. GPT provided assistance and co
 
 <img width="606" height="165" alt="image" src="https://github.com/user-attachments/assets/d612552b-70e7-4ef5-b7fe-e466e54c0cba" />
 
-<br> 
+<br> <br> 
 
 ------------
 
-<br> 
+<br> <br> 
 
 On 26.0303 after endless long chats with GPT we came to the conclusion that UFA and "intelligence" are not exactly the same. For details see docx [#601_core_AI_demos_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
