@@ -1,5 +1,10 @@
 26.0304 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+GPT: 
+- This section investigates the fundamental mechanisms that produce intelligent behavior in modern AI systems.
+- Concepts are paired with minimal reproducible demos designed to isolate specific architectural capabilities.
+
+
 The goals of this section (v1 26.0304) is to
 
   - 1 Explain the core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained). What exactly is AI. What are the binary computations/algorithms that actually make an application worthy of the certification of "AI inside"?
