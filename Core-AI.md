@@ -28,7 +28,7 @@ The inspiration for this section was 100% my own. GPT provided assistance and co
 
 <br> 
 
-On 26.0303 after endless longs chats with GPT we came to the conclusion that UFA and "intelligence" are not exactly the same. 
+On 26.0303 after endless long chats with GPT we came to the conclusion that UFA and "intelligence" are not exactly the same. 
 
 <img width="188" height="114" alt="image" src="https://github.com/user-attachments/assets/55f09786-2544-4f76-9d89-debe060f9efb" />
 
