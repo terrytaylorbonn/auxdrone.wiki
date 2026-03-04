@@ -182,9 +182,13 @@ FFN is a neural network (NN) that
 PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism. But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
 
 ### 3.5 To create the next token requires 96 AH/FFN layers 
-Those 96 layers gradually compute the detailed hierarchical meaning of the entire set of input tokesn (original prompt + previously generated answer tokens). The final hierarchical meaning is stored in the last token's 12288 numbers. These are analyzed to determine what the next token should be. Note that this is not simply computing the next token from the last token (as you always hear). 
+Those 96 layers gradually compute the detailed hierarchical meaning of the entire set of input tokesn (original prompt + previously generated answer tokens). 
 
 <img width="333" height="33" alt="image" src="https://github.com/user-attachments/assets/9dff650b-cb81-43b3-961e-3fe85a1a683f" />
+
+The final hierarchical meaning is stored in the last token's 12288 numbers. These are analyzed to determine what the next token should be. Note that this is not simply computing the next token from the last token (as you always hear). 
+
+<img width="329" height="73" alt="image" src="https://github.com/user-attachments/assets/e4721704-9972-453a-9639-ed55dcfecf13" />
 
 
 ### 3.6 Why generate the final token like this? 
