@@ -20,7 +20,7 @@ This wiki page TOC
   - 5.1 Overall loop 
   - 5.2 FFN 
   - 5.3 AH
-- 6 The analogous similarites of AI GPU algorithms for different types of apps
+- 6 (TODO) The analogous similarites of AI GPU algorithms for different types of apps
 
 
 <!-- =================================================================
