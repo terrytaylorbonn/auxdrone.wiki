@@ -3,7 +3,7 @@
 <br>
 
 
-*This page is very WIP... I am still working out some core concepts (see the first chapter "ai core concepts wiki page" in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for my latest working notes; chatting with GPT about core concepts is a long process).* 
+*This page is a WIP; working notes are in chapter "ai core concepts wiki page" in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).* 
 
 
 <br>
