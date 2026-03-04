@@ -2,7 +2,7 @@
 
 <br>
 
-I see basically 2 sets of demo for now
+I see basically 2 sets of demos for now
 - #600: Very simple demos in docx #600 (follows my phases 1-3). Just to show the mechanics.
 - #601: LLM AI demos suggested by GPT in docx #601. 
   - A: UFA demos. This is to show apps targeted at specific kinds of problems. To explain why the same LLM AI style algorithms can be used, basically replacing "tokens" with some other kind of input. 
