@@ -8,7 +8,7 @@ GPT summary:
 
 <br>
 
-The goals of this section (v1 26.0304) is to
+MY summary: The goals of this section (v1 26.0304) is to
 
   - 1 Explain the core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained). What exactly is AI. What are the binary computations/algorithms that actually make an application worthy of the certification of "AI inside"?
   - 2 Create the simplest possible [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) that earn the badge of "AI inside". Demos that can be executed on a laptop (I plan to do them all and post on Github).  
