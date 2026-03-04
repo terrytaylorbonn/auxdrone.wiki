@@ -141,6 +141,16 @@ FFN is a neural network (NN) that
 
 PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism. But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
 
+*Below: Simple FFN (vastly simplified, needs work) from docx #600*
+
+<img width="609" height="546" alt="image" src="https://github.com/user-attachments/assets/1b0c8b18-97d8-4bd4-bc89-7bb042c96f52" />
+
+
+
+   
+
+
+
 ### 3.5 "Simple Emergent Structure Diagrams (LLM Attention Across Layers)" (requires 96 AH/FFN layers) 
 Those 96 layers gradually compute the detailed hierarchical meaning of the entire set of input tokesn (original prompt + previously generated answer tokens). 
 
