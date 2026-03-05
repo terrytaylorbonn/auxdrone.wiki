@@ -25,6 +25,8 @@ This process is based on massive statistical analysis computation. That is why A
 - The heart of an LLM is the transformer (TF). A TF is a UFA (universal function **approximator**) that produces outputs based on statistical analysis of inputs. While "approximators" have advantages, the drawbacks should be obvious.
 
 
+<br>
+
 # 2 Hype 
 
 AI gurus have spent a lifetime working on AI, and many stand to get rich from it. They answer to their stockholders. So they are motivated to say whatever it takes to the sell their product (makes sense). And their product is quite complex. But the basic concepts shown in this example (for GPT-3) are going to the same for even the latest LLM models. So it pays to understand the reality of AI.
@@ -34,6 +36,12 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 - The comparison of AI "neurons" to animal brain neurons is misleading (and intentionally so). I instead compare AI neurons to binary transistors (an analogy I am still working on).
 
 - LLMs are programmed (not trained; they do not learn).
+
+- LLM have no Intelligence
+
+This diagram shows where the core "intelligence" is created and store in a TF.
+
+<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/98749af2-070a-4518-976a-732930bc29db" />
 
 
 *Below: The UFA makes a bad approximation (marketing term:“hallucination”)*
@@ -54,17 +62,11 @@ On 26.0303 after endless long chats with GPT we came to the conclusion that UFA 
 ## UFA 
 A transformer (TF) neural network (NN) inside an LLM can accept previously unseen combinations of tokens and still produce a correct response (most of the time). This is made possible by TF UFAs (and a few other GPU-based components). However, this power comes from probability and approximation, not exact computation. That means it can sometimes fail, even when the input is valid. Deterministic functions do not fail in this way, but the must be programmed (not trained) and the range of valid inputs is much more restricted. 
 
-### Common fascinating TF diagrams (that really dont tell you much about TFs)
+## Common fascinating TF diagrams (that really dont tell you much about TFs)
 
 This from Welch labs.
 
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" />
-
-## Intelligence
-
-<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/72915f52-4881-4e1c-8db5-172355aa9725" />
-
-<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/98749af2-070a-4518-976a-732930bc29db" />
 
 
 
