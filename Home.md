@@ -6,7 +6,7 @@ This wiki documents my work with AI (see the [wiki video summary](https://www.yo
 
 
 ### What is [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)? 
-While going through the phases listed below the during past 2+ years, I had one burning question: What are the mininum requirements for a binary application to earn the label of "AI inside" (AI = artificial (man-made) "intelligence")? [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) answers this question. In the simplest way possible (but not simpler).
+While going through the phases listed below the during past 2+ years, I had one burning question: What are the mininum requirements for a binary application to earn the label of "AI inside" (AI = artificial (man-made) "intelligence")? [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) answers this question in the simplest way possible (but not simpler).
 
 <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
