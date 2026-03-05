@@ -14,7 +14,7 @@ TOC
 <br>
 
 
-# 2 The limitations of AI
+# 1 The limitations of AI
 
 - You will only understand AI if you understand these limitations. That means understanding the core of how LLM AI works).
 - Applications of AI based on misconceptions and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example).
