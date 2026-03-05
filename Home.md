@@ -92,7 +92,7 @@ I've done various agentic AI demos, but I need to organize into this phase (and 
 
 <br>
 
-### **PHASE 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)**
+### **PHASE 4: [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)**
 
 This project forms the foundation for future work. Planned directions include formal [study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) of robotics and AI, writing [books](AI-books) distilled from the lab notes, producing educational [Youtube videos](https://www.youtube.com/@ziptieai), and publishing structured articles and research insights through blogs and [Substack](https://substack.com/@ziptieai).
 
