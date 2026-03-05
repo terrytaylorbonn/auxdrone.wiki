@@ -15,7 +15,7 @@ This wiki page TOC
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
 - **3 How LLM AI really works (GPT-3)**
-- 6 (TODO) The analogous similarites of AI GPU algorithms for different types of apps
+- 4 (TODO) The analogous similarites of AI GPU algorithms for different types of apps
 - 5 Basic LLM transformer (TF) algorithm details (GPT-3)
   - 5.1 Overall loop 
   - 5.2 FFN 
@@ -191,7 +191,7 @@ Because this is how the LLM was trained (programmed). The above inference (runti
 <br>
 
 
-## 6 The analogous similarites of AI GPU algorithms for different types of apps
+# 4 The analogous similarites of AI GPU algorithms for different types of apps
 
 (basic idea: for example, CNN and TF similarities)
 
