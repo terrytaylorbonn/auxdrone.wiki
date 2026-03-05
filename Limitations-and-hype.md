@@ -24,6 +24,14 @@ This process is based on massive statistical analysis computation. That is why A
 
 - The heart of an LLM is the transformer (TF). A TF is a UFA (universal function **approximator**) that produces outputs based on statistical analysis of inputs. While "approximators" have advantages, the drawbacks should be obvious.
 
+- LLMs are programmed (not trained; they do not learn).
+
+- LLM have no Intelligence
+
+This diagram shows where the core "intelligence" is created and store in a TF.
+
+<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/98749af2-070a-4518-976a-732930bc29db" />
+
 
 <br>
 
@@ -35,13 +43,6 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 
 - The comparison of AI "neurons" to animal brain neurons is misleading (and intentionally so). I instead compare AI neurons to binary transistors (an analogy I am still working on).
 
-- LLMs are programmed (not trained; they do not learn).
-
-- LLM have no Intelligence
-
-This diagram shows where the core "intelligence" is created and store in a TF.
-
-<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/98749af2-070a-4518-976a-732930bc29db" />
 
 
 *Below: The UFA makes a bad approximation (marketing term:“hallucination”)*
