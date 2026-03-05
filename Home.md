@@ -16,7 +16,19 @@ Having gone through phases 1-3 (listed below) the during past 2 years, I still h
 <br><br>
 
 # The 5 development phases
-The following summarizes the 4 main phase of my AI projects. *Note: The light bulb icon below marks where “intelligence” occurs — either from a a GPU-based UFA NN (my focus) or a CPU-based deterministic function (to me calling this AI is stretching things a bit too much).*
+The following are the 5 main phases of my AI projects. 
+- PHASE 1 (2023-2024): [AI Drones](AI-drone-overview)
+- PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
+- PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus) 
+- PHASE 3b (TODO) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (NEW 26.0220)
+- PHASE 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books]
+
+*Note: The light bulb icon below marks where “intelligence” occurs — either from a a GPU-based UFA NN (my focus) or a CPU-based deterministic function (to me calling this AI is stretching things a bit too much).*
+
+
+
+
+
 
 
 <!-- The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail** (even for valid input). Note that such failures do not occur with deterministic functions. *In the diagrams below, the light bulb icon (below) signifies the "intelligent" response of a  UFA (GPU) or deterministic function (CPU).* -->
@@ -73,7 +85,7 @@ Unlike drones, which benefit from forgiving physical dynamics, close-range robot
 
 <br>
 
-### Phase 3b (TODO) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (NEW 26.0220)
+### **PHASE 3b (TODO) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (NEW 26.0220)
 
 I've done various agentic AI demos, but I need to organize into this phase (and focus more on the agentic aspect).
 
