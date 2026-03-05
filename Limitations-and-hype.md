@@ -33,7 +33,7 @@ This diagram shows where the core "intelligence" is created and store in a TF.
 <img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/98749af2-070a-4518-976a-732930bc29db" />
 
 
-<br>
+<br><br>
 
 # 2 Hype 
 
