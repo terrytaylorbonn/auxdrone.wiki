@@ -65,7 +65,7 @@ A transformer (TF) neural network (NN) inside an LLM can accept previously unsee
 
 ## Common fascinating TF diagrams (that really dont tell you much about TFs)
 
-This from Welch labs.
+This from Welch labs. I had some long conversations with GPT about such diagrams.. will explain details later.
 
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" />
 
