@@ -1,4 +1,4 @@
-26.0305 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0306 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -10,8 +10,9 @@
 
 ### MY summary: The goals of this section (v1 26.0304) are to
 
-  - 1 Explain core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained). What are the binary computations/algorithms required to make an application worthy of the label "AI inside"?
-  - 2 Create the simplest possible "AI inside" [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (tested on my laptop).  
+- 1 Explain core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained). What are the binary computations/algorithms required to make an application worthy of the label "AI inside"?
+- 2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype) (WIP)
+- 3 Create the simplest possible "AI inside" [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (tested on my laptop).  
 
     <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
