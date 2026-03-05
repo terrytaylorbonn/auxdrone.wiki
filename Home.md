@@ -73,6 +73,12 @@ Unlike drones, which benefit from forgiving physical dynamics, close-range robot
 
 <br>
 
+### Phase 3b (TODO) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (NEW 26.0220)
+
+I've done various agentic AI demos, but I need to organize into this phase (and focus more on the agentic aspect).
+
+<br>
+
 ### **PHASE 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)**
 
 This project forms the foundation for future work. Planned directions include formal [study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) of robotics and AI, writing [books](AI-books) distilled from the lab notes, producing educational [Youtube videos](https://www.youtube.com/@ziptieai), and publishing structured articles and research insights through blogs and [Substack](https://substack.com/@ziptieai).
