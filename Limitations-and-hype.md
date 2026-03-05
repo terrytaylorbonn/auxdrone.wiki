@@ -7,7 +7,7 @@ TOC
 - 4 The limitations of AI
 - 5 Common misconceptions in AI videos (3B1B, Welch, etc)
 
-
+<br>
 
 
 # 4 The limitations of AI
@@ -41,7 +41,7 @@ AI hype started even before the semiconductor era. 70 years AI pioneers were "co
 <img width="252" height="198" alt="image" src="https://github.com/user-attachments/assets/b0ae67cf-8791-4135-b5ff-be6d4bbf95b7" />
 
 
-<br><br>
+<br>
 
 
 # 5 Common misconceptions in AI videos (3B1B, Welch, etc)
