@@ -15,7 +15,6 @@ This wiki page TOC
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
 - **3 How LLM AI really works (GPT-3)**
-- xxxx4 The limitations of AI
 - 6 (TODO) The analogous similarites of AI GPU algorithms for different types of apps
 - 5 Basic LLM transformer (TF) algorithm details (GPT-3)
   - 5.1 Overall loop 
@@ -188,7 +187,13 @@ The final hierarchical meaning is stored in the last token's 12288 numbers. Thes
 ### 3.7 Why generate the final token like this? 
 Because this is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. The design of the LLM is driven primarily by the requirements of training.
 
+<br>
+<br>
 
+
+## 6 The analogous similarites of AI GPU algorithms for different types of apps
+
+(basic idea: for example, CNN and TF similarities)
 
 <br>
 <br>
@@ -253,10 +258,6 @@ The FFN (to me) is the main part of the UFA. The most basic FFN example is discu
 
 <br>
 <br>
-
-## 6 The analogous similarites of AI GPU algorithms for different types of apps
-
-(basic idea: for example, CNN and TF similarities)
 
 
 <!-- ===============================================================================================
