@@ -14,7 +14,7 @@ Having gone through phases 1-3 (listed below) the during past 2 years, I still h
 
 <!-- <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" /> -->
 
-<br>
+<br><br>
 
 *Note: The light bulb icon below marks where “intelligence” occurs — either from a a GPU-based UFA NN (my focus) or a CPU-based deterministic function (to me calling this AI is stretching things a bit too much).*
 
