@@ -86,7 +86,7 @@ Unlike drones, which benefit from forgiving physical dynamics, close-range robot
 
 <br>
 
-### **PHASE 3b (TODO) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (NEW 26.0220)
+### **PHASE 3b: [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
 I've done various agentic AI demos, but I need to organize into this phase (and focus more on the agentic aspect).
 
