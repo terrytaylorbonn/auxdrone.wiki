@@ -4,6 +4,7 @@
 
 This wiki documents my work with AI (see the [wiki video summary](https://www.youtube.com/watch?v=FPmAVaKj46U)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
+<br>
 
 ### What is [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)? 
 While going through the phases listed below the during past 2+ years, I had one burning question: What are the mininum requirements for a binary application to earn the label of "AI inside" (AI = artificial (man-made) "intelligence")? [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) answers this question in the simplest way possible (but not simpler).
