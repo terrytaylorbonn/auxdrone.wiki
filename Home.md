@@ -16,7 +16,7 @@ Having gone through phases 1-3 (listed below) the during past 2 years, I still h
 
 <br><br>
 
-## The 4 development phases
+# The 4 development phases
 The following summarizes the 4 main phase of my AI projects. *Note: The light bulb icon below marks where “intelligence” occurs — either from a a GPU-based UFA NN (my focus) or a CPU-based deterministic function (to me calling this AI is stretching things a bit too much).*
 
 
