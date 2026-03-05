@@ -16,12 +16,12 @@ Having gone through phases 1-3 (listed below) the during past 2 years, I still h
 <br><br>
 
 # The 5 development phases
-The following are the 5 main phases of my AI projects. 
-- PHASE 1 (2023-2024): [AI Drones](AI-drone-overview)
-- PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
-- PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus) 
-- PHASE 3b (TODO) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (NEW 26.0220)
-- PHASE 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books]
+The following are the 5 main phases of my AI projects:
+- 1 (2023-2024): [AI Drones](AI-drone-overview)
+- 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
+- 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus) 
+- 3b (TODO) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (NEW 26.0220)
+- 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books]
 
 *Note: The light bulb icon below marks where “intelligence” occurs — either from a a GPU-based UFA NN (my focus) or a CPU-based deterministic function (to me calling this AI is stretching things a bit too much).*
 
