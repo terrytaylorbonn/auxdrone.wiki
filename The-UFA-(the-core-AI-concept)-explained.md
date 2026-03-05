@@ -14,9 +14,9 @@ This wiki page TOC
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
-- **3 How LLM AI really works (GPT-3)**
-- 4 (TODO) The analogous similarites of AI GPU algorithms for different types of apps
-- 5 Basic LLM transformer (TF) algorithm details (GPT-3)
+- 3 How LLM AI really works (GPT-3) (basics)
+- 4 The analogous similarites of AI GPU algorithms for different types of apps
+- 5 Basic LLM transformer (TF) algorithm details (GPT-3) (like section 3 but more in depth)
   - 5.1 Overall loop 
   - 5.2 FFN 
   - 5.3 AH
