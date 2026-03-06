@@ -166,9 +166,9 @@ Until the TF or the agent stops the generation of tokens.
 TOC 
 - 3b.1 AH transistors
 - 3b.2 FFN transistors and logic gates
-  - H transistor
-  - Y transistor
-  - H and Y combined: AI logic gates
+  - h transistor
+  - y transistor
+  - h and y combined: AI logic gates
 
 
 ## 3b.1 AH transistors
@@ -187,17 +187,17 @@ These are Wx + b computations like for FFN
  
 ## 3b.2 FFN transistors and logic gates
 
-### H transistor
+### h transistor
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
  
 
-### Y transistor
+### y transistor
 
 <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
  
  
-### H and Y combined: AI logic gates
+### h and y combined: AI logic gates
 
 This used sigma (not gelu) but shows how an XOR is created for a simple 2 input, 2 hidden, one y output. I found this example somewhere… diagam is mine. I came up with the idea of logic gates (not seen anyone else talk about AI NN like this… surely someone has… seems obvious to me…).
    
