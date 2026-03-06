@@ -341,6 +341,12 @@ For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/fold
 - 14 Next big AI thing (JEPA robots; future book 2)
 - 16 LLM analogies 
 
+<img width="747" height="404" alt="image" src="https://github.com/user-attachments/assets/711f2289-e7c0-438e-ad7c-4d53f9c50321" />
+
+Docx #600.
+
+<img width="558" height="241" alt="image" src="https://github.com/user-attachments/assets/241e2c68-4413-4ffb-9da3-d538d35ccc00" />
+
 
 <br>
 <br>
@@ -354,6 +360,9 @@ For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/fold
 For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters
 - 5.1.4 
 - 19 LLM transformer training 
+
+<img width="569" height="848" alt="image" src="https://github.com/user-attachments/assets/46691cae-6a38-4bb2-af7f-88f8d8bb6dbf" />
+
 
 <br>
 <br>
