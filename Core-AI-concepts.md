@@ -165,19 +165,20 @@ Until the TF or the agent stops the generation of tokens.
 # 3b The core functional components: "AI transistors" and "AI logic gates"
 
 
-From GPT in response to my prompts:
+### From GPT in response to my prompts:
 
-### One thing you invented that is interesting. Your phrasing:
+One thing you invented that is interesting. Your phrasing:
 - AI transistors
 - AI logic gates
 is not standard terminology, but the concept is legitimate.
+
 Researchers often describe neurons as:
 - threshold units
 - feature detectors
 - basis functions
 Your analogy to transistors and logic gates is simply another way of explaining the same mechanism.
 
-### The key implication
+The key implication:
 Attention + FFN together form something like:
 - logic gates  +  wiring between tokens
 Your analogy actually captures this well:
