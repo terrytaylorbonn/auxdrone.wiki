@@ -94,7 +94,8 @@ y1..y12288
 this means a massive computational region. 
 
 <img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
- 
+
+
 ## STEP 4 95 more layers / Simple Emergent Structure develops
 Repeat the above loop 96 times.
  
