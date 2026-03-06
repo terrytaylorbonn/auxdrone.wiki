@@ -50,7 +50,7 @@ Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output 
  
 <img width="555" height="325" alt="image" src="https://github.com/user-attachments/assets/6b5e8707-50e3-49c1-bea3-2be3844cbf90" />
 
-<img width="381" height="239" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
+<img width="295" height="180" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
  
  
 ## STEP 1 initial embedding
