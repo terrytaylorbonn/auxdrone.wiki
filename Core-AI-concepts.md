@@ -234,12 +234,24 @@ h1 ... x49152 as inputs, each multiplied by its own weight W. Results added toge
  
 ### h and y combined: AI logic gates
 
-Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. 
-   
+Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
+ 
  
 <img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
 
+Below shows 
+- x1 and x2 (12288) are input to the FFN. 
+- 2 hidden layer neurons (h1, h2).  
+- y1 (12288) is the output. 
 
+In reality, there are 
+- x1… x12288 inputs to each h layer. 
+- 49152 (12288x4) total h layers (h1… h49152). 
+- y outputs y1..y12288. 
+
+A super massive computational surface.
+
+<img width="589" height="219" alt="image" src="https://github.com/user-attachments/assets/7786e4c8-b8cf-4307-a672-3303147f4b70" />
 
 
 <br><br>
