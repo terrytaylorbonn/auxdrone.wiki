@@ -110,6 +110,15 @@ AHs share info between related tokens.
 <img width="320" height="56" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
  
 <img width="240" height="180" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
+
+The algorithm is quite complex. Following shows how AH is computed. 
+
+<img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
+
+In section 17.1.1 of hte docx I created my own notation that makes the details clear (requires a bit of study to figure it out). GPT confirmed that my notation and text are correct.
+
+<img width="553" height="618" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" />
+
        
  
 ## STEP 3 FFN (overview)
