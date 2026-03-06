@@ -41,21 +41,22 @@ I disagree with many of the accepted narratives about AI (especially for LLMs li
 
 A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
 
-Human conversation is basically
-- Input = hear or read words.
-- Language = a very primitive inexact method of communicating thoughts, concepts, ideas.
-- Each language has different structures for distilling / encoding meaning into written/audio form.
-- You read words, you formulate thoughts, and you distill your response into language-specific text/words.
+Human communication is pure magic:
+- Input = hearing or reading words. Humans can hear and see. AI just has no senses. None.
+- Language (written, spoken) = a very primitive inexact method of communicating the vastly complex thoughts, concepts, and ideas of humans.
+- Each language has different structures for distilling / encoding meaning into written/audio form (I speak 4 languages, I know this from personal experience).
+- You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token.
 
-But what is intelligence? Its the ability to understand things, imagine things, see relationships, or to just be alive? In any case, AI has none of these things. None.
+Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans.
 
 <br>
 <br>
 
 # 2 How LLM AI really works (GPT-3) (transformer (TF) basics)
 
-Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
-(inference and training). I am only concerning myself with the gist of whats going on.
+
+The gist of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
+(inference only; for training see section 6). 
 
 TOC
 - Overview diagram
