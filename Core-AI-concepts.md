@@ -48,7 +48,7 @@ Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output 
 
 All steps. 
 
-<img width="666" height="96" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
+<img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
  
 Steps diagram.
 
