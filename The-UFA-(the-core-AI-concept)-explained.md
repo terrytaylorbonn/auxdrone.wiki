@@ -17,12 +17,9 @@ This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be aft
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
 - 2 What is human intelligence? 
-- 3 How LLM AI really works (GPT-3) (basics). AI is computational binary algorithms. Understanding AI requires effort. This section tries to minimize that effort.
+- 3 How LLM AI really works (GPT-3) (basics). 
 - 4 The analogous similarites of AI GPU algorithms for different types of apps
-- 5 Basic LLM transformer (TF) algorithm details (GPT-3) (like section 3 but more in depth)
-  - 5.1 Overall loop 
-  - 5.2 FFN 
-  - 5.3 AH
+- 5 LLM transformer (TF) algorithm details (GPT-3). AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
 
 
 
