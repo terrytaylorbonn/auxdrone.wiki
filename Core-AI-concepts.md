@@ -131,13 +131,13 @@ Final
 ## STEP 5 (after layer 96) predict next token from final state
 https://youtu.be/wjZofJX0v4M?t=1317 
  
-<img width="551" height="278" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
+<img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
 
  
 ## STEP 6 then start whole process all over at STEP 1 (with new token appended)
 Until the TF or the agent stops the generation of tokens.
  
-<img width="856" height="191" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
+<img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
 
 <br><br>
