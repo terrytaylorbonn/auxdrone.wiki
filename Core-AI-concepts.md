@@ -185,10 +185,13 @@ These are Wx + b computations like for FFN
   - This is the equivalent of 128 transistors 
 
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
- 
+
+
 ## 3b.2 FFN transistors and logic gates
 
 ### h transistor
+
+12288 inputs, all multiplied by weight W. Then added together, bias added to result, then put through GELU.
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
  
