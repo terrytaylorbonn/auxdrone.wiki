@@ -99,24 +99,38 @@ this means a massive computational region.
 STEP 4 95 more layers / Simple Emergent Structure develops
 Repeat the above loop 96 times.
  
+<img width="885" height="346" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
+
+
 (LLM Attention Across Layers)
 See “#514 Simple emergent structure (as layers progress)”
 The 12288 scalars that define each token state “interact” during these 96 layers.
 Inside those 12288 scalars an “emergent structure” is created.
-this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
-  
-  
+### this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
   
  
+<img width="553" height="253" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
+
+<img width="519" height="265" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
+
+<img width="533" height="303" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
+
+<img width="172" height="109" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
+
+<img width="574" height="308" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
+
      
  
 STEP 5 (after layer 96) predict next token from final state
 https://youtu.be/wjZofJX0v4M?t=1317 
  
+<img width="1125" height="557" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
+
  
 STEP 6 then start whole process all over at STEP 1 (with new token appended)
 Until the TF or the agent stops the generation of tokens.
  
+<img width="856" height="191" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
 
 <br>
