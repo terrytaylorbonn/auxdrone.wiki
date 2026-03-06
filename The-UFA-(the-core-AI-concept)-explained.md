@@ -13,10 +13,10 @@ I am making progress, but still work to do.
 <br>
 
 This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
+- 2 What is human intelligence? 
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
-- 2 What is human intelligence? 
 - 3 How LLM AI really works (GPT-3) (basics). 
 - 4 The analogous similarites of AI GPU algorithms for different types of apps
 - 5 LLM transformer (TF) algorithm details (GPT-3). AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
@@ -24,6 +24,19 @@ This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be aft
 
 
 
+<br>
+
+# 2 What is human intelligence?
+
+A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe.
+
+Human conversation is basically
+- Input = hear or read words.
+- Language = a very primitive inexact method of communicating thoughts, concepts, ideas.
+- Each language has different structures for distilling / encoding meaning into written/audio form.
+- You read words, you formulate thoughts, and you distill your response into language-specific text/words.
+
+<br>
 <br>
 
 # 1 The last half century of development that has led to practical AI 
@@ -62,19 +75,6 @@ The following summarizes the basic history of binary and AI computing (my own pe
 *Below: GeForce RTX (left), UFA 3d map (center; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)), and resulting logic map (right)*
 
 <img width="266" height="193" alt="image" src="https://github.com/user-attachments/assets/22cbb599-b90c-47d7-8592-459490a52af3" /> <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
-
-<br>
-<br>
-
-# 2 What is human intelligence?
-
-A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe.
-
-Human conversation is basically
-- Input = hear or read words.
-- Language = a very primitive inexact method of communicating thoughts, concepts, ideas.
-- Each language has different structures for distilling / encoding meaning into written/audio form.
-- You read words, you formulate thoughts, and you distill your response into language-specific text/words.
 
 <br>
 <br>
