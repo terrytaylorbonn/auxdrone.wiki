@@ -2,7 +2,7 @@
 
 <br>
 
-### This page is no longer maintained. See the [new page](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained)
+### This page is no longer maintained. See the [new page](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
 <br>
 
