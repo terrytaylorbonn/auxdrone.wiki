@@ -9,7 +9,7 @@ Goal of this page is to explain what AI can not do. And to explain the hype and 
 
 TOC 
 - 1 AI limitations. This is the most important thing to understand about AI if you plan to use it for anything critical.
-- 2 AI hype. AI gurus are feeding you hype. Constantly. Applications of AI based on misconceptions (and hype are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example). AI is very useful, and very difficult to understand; that can be very profitable to a small group of people.
+- 2 AI hype. AI gurus are feeding you hype. Constantly. Applications of AI based on misconceptions are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example). AI is very useful, and very difficult to understand; such a situation can be very profitable to AI insiders.
 - 3 Common misconceptions (errors) in AI videos.
 
 <br>
