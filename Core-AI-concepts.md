@@ -45,22 +45,29 @@ Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output 
 (inference and training). I am only concerning myself with the gist of whats going on.
 
 ## 0 Overview diagram
- 
+
+All steps. 
+
 <img width="666" height="96" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
  
+Steps diagram.
+
 <img width="555" height="325" alt="image" src="https://github.com/user-attachments/assets/6b5e8707-50e3-49c1-bea3-2be3844cbf90" />
+
+3 tokens input, AH (attention head), FFN.
 
 <img width="295" height="180" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
  
  
 ## STEP 1 initial embedding
- 
-<img width="122" height="103" alt="image" src="https://github.com/user-attachments/assets/a6dc476c-7e82-491f-a6ff-0cef985a65b7" />
 
+Input 3 tokens.
  
-<img width="438" height="82" alt="image" src="https://github.com/user-attachments/assets/1cb47f72-10f7-4d77-80e7-5fde1cb6ac7d" />
+<img width="96" height="81" alt="image" src="https://github.com/user-attachments/assets/a6dc476c-7e82-491f-a6ff-0cef985a65b7" /> <img width="355" height="65" alt="image" src="https://github.com/user-attachments/assets/1cb47f72-10f7-4d77-80e7-5fde1cb6ac7d" />
 
-<img width="295" height="215" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
+Each token has 12288 scalars that define everything about the token.
+
+<img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
        
  
 ## STEP 2 AH (NEEDS WORK)
