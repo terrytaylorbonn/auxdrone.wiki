@@ -19,7 +19,7 @@ I disagree with many of the accepted narratives about AI (especially for LLMs li
 This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
 - **2 What is human intelligence?** Something magical that AI does not have. 
 - **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. It may be pure computational statistics, but AI has its own magic: Lightspeed signals and virtually unlimited power/size.
-- **3b The core component: The AI LOGIC GATE** (implemented on GPU). This is my own idea. 
+- **3b The core functional components: "AI transistors" and "AI logic gates"** (implemented on GPU). This is my own idea. 
 - **1 The last half century of development that has led to practical AI**. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
@@ -161,7 +161,7 @@ Until the TF or the agent stops the generation of tokens.
 
 <br><br>
 
-# 3b The core component: The **AI LOGIC GATE**.
+# 3b The core functional components: "AI transistors" and "AI logic gates"
 
 ## AH  
 
