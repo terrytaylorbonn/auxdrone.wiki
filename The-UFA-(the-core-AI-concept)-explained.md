@@ -4,7 +4,7 @@
 
 ### This page is no longer maintained. See the [new page](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained)
 
-
+<br>
 
 I love work that involves analysis, getting to the gist of complex topics.
 But AI has been a hard nut to crack.
