@@ -31,7 +31,7 @@ I dont quite agree with some aspects of the accepted narratives about AI (especi
   - 4.1 Binary computing based on integrated semiconductors
   - 4.2 AI based on binary computing
 - **5 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
-- **6 Training (GPT-3) details** (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
+- **6 Training (GPT-3) details** (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF is programmed; it is not capable of learning. 
 
 <br>
 
