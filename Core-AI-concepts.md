@@ -53,7 +53,7 @@ Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output 
 <img width="381" height="239" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
  
  
-STEP 1 initial embedding
+## STEP 1 initial embedding
  
 <img width="122" height="103" alt="image" src="https://github.com/user-attachments/assets/a6dc476c-7e82-491f-a6ff-0cef985a65b7" />
 
@@ -63,27 +63,20 @@ STEP 1 initial embedding
 <img width="295" height="215" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
        
  
-STEP 2 AH (NEEDS WORK)
+## STEP 2 AH (NEEDS WORK)
 
 <img width="499" height="88" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
  
 <img width="300" height="224" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
        
-
-
- 
- 
- 
- 
  
-STEP 3 FFN (overview)
+## STEP 3 FFN (overview)
  
 <img width="466" height="86" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
 
 <img width="301" height="220" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
 
-      
-
+     
 Below shows how x1 (12288 scalars) is input to NN.
 and y1 (12288 scalars) is the output.
 In reality, there are x1… x12288 inputs to each h layer.
@@ -92,11 +85,8 @@ y1..y12288
 this means a massive computational region. 
 
 <img width="597" height="223" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
-
-
-
  
-STEP 4 95 more layers / Simple Emergent Structure develops
+## STEP 4 95 more layers / Simple Emergent Structure develops
 Repeat the above loop 96 times.
  
 <img width="885" height="346" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
@@ -121,13 +111,13 @@ Inside those 12288 scalars an “emergent structure” is created.
 
      
  
-STEP 5 (after layer 96) predict next token from final state
+## STEP 5 (after layer 96) predict next token from final state
 https://youtu.be/wjZofJX0v4M?t=1317 
  
 <img width="1125" height="557" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
 
  
-STEP 6 then start whole process all over at STEP 1 (with new token appended)
+## STEP 6 then start whole process all over at STEP 1 (with new token appended)
 Until the TF or the agent stops the generation of tokens.
  
 <img width="856" height="191" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
