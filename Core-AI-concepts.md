@@ -133,16 +133,7 @@ Until the TF or the agent stops the generation of tokens.
 <img width="856" height="191" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
 
-<br>
 <br><br>
-<br><br>
-<br><br>
-<br><br>
-<br><br>
-<br>
-
-
-
 
 
 # 1 The last half century of development that has led to practical AI 
