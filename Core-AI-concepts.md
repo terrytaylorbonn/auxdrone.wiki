@@ -16,10 +16,15 @@ I disagree with many of the accepted narratives about AI (especially for LLMs li
 
 <br>
 
-This wiki page TOC **(currently 2 and 6 are kind of the same... they wont be after I clean them up)**
+### The minimum you need to understand  
+
+**Main concepts ((currently 2 and 6 are kind of the same... they wont be after I clean them up)**
 - **1 What is human intelligence?** Something magical that AI does not have. 
 - **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. It may be pure computational statistics, but AI has its own magic: Lightspeed signals and virtually unlimited power/size.
 - **3 The core functional components: "AI transistors" and "AI logic gates"** (implemented on GPU). To me this concept is a more accurate explanation of how AI tools work.  
+
+### Also good to know  
+
 - **4 The last half century of development that has led to practical AI**. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
   - 4.1 Binary computing based on integrated semiconductors
   - 4.2 AI based on binary computing
