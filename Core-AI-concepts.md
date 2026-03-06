@@ -9,12 +9,16 @@ But AI has been a hard nut to crack.
 I am making progress, but still work to do.
 *This page is a WIP; working notes are in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).* 
 
+I disagree with many of the accepted narratives about AI (especially for LLMs like GPT), about it having intelligence and what makes it tick (and what exactly makes a computational binary algorithm worthy of the “AI inside” label). This “Core AI concepts” is my OWN take on AI. My original interpretation. I have worked a lot with GPT to verify my ideas. I could be wrong, but in any case I think if you read how I explain AI, you will make rapid progress in understanding what it really is. And understanding what it is is the key to using it successfully (and not getting ripped off).
+
+
+
 
 <br>
 
 This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
 - **2 What is human intelligence?** Something magical that AI does not have. 
-- **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. Pure computational statistics.
+- **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. It may be pure computational statistics, but AI has its own magic: Lightspeed signals and virtually unlimited power/size.
 - **3b The core component: The AI LOGIC GATE** (implemented on GPU). This is my own idea. 
 - **1 The last half century of development that has led to practical AI**. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
   - 1.1 Binary computing based on integrated semiconductors
