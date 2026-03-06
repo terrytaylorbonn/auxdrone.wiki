@@ -231,7 +231,7 @@ h1 ... x49152 as inputs, each multiplied by its own weight W. Results added toge
  
 ### h and y combined: AI logic gates
 
-Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I found this example somewhere, but the diagam and the idea of logic gates is mine (not seen anyone else talk about AI NN like this; surely someone has (or else I am wrong)).
+Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. 
    
  
 <img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
