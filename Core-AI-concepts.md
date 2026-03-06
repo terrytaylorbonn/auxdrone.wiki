@@ -16,22 +16,22 @@ I disagree with many of the accepted narratives about AI (especially for LLMs li
 
 <br>
 
-This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
-- **2 What is human intelligence?** Something magical that AI does not have. 
-- **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. It may be pure computational statistics, but AI has its own magic: Lightspeed signals and virtually unlimited power/size.
-- **3b The core functional components: "AI transistors" and "AI logic gates"** (implemented on GPU). To me this concept is a more accurate explanation of how AI tools work.  
-- **1 The last half century of development that has led to practical AI**. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
-  - 1.1 Binary computing based on integrated semiconductors
-  - 1.2 AI based on binary computing
-- **4 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
-- **5 TF (GPT-3) algorithm details** (my unique analysis). WILL BE REWRITTEN SOON. AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
+This wiki page TOC **(currently 2 and 6 are kind of the same... they wont be after I clean them up)**
+- **1 What is human intelligence?** Something magical that AI does not have. 
+- **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. It may be pure computational statistics, but AI has its own magic: Lightspeed signals and virtually unlimited power/size.
+- **3 The core functional components: "AI transistors" and "AI logic gates"** (implemented on GPU). To me this concept is a more accurate explanation of how AI tools work.  
+- **4 The last half century of development that has led to practical AI**. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
+  - 4.1 Binary computing based on integrated semiconductors
+  - 4.2 AI based on binary computing
+- **5 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
+- **6 TF (GPT-3) algorithm details** (my unique analysis). WILL BE REWRITTEN SOON. AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
 
 
 
 
 <br>
 
-# 2 What is human intelligence?
+# 1 What is human intelligence?
 
 A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe.
 
@@ -46,13 +46,13 @@ But what is intelligence? Its the ability to understand things, imagine things, 
 <br>
 <br>
 
-# 3 How LLM AI really works (GPT-3) (transformer (TF) basics). **AI LOGIC GATES.**
+# 2 How LLM AI really works (GPT-3) (transformer (TF) basics). **AI LOGIC GATES.**
 
 Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
 (inference and training). I am only concerning myself with the gist of whats going on.
 
 TOC
-- 0 Overview diagram
+- Overview diagram
 - STEP 1 initial embedding
 - STEP 2 AH
 - STEP 3 FFN (overview)
@@ -61,7 +61,7 @@ TOC
 - STEP 6 then start whole process all over at STEP 1 (with new token appended)
 
 
-## 0 Overview diagram
+## Overview diagram
 
 All steps. 
 
@@ -162,7 +162,7 @@ Until the TF or the agent stops the generation of tokens.
 
 <br><br>
 
-# 3b The core functional components: "AI transistors" and "AI logic gates"
+# 3 The core functional components: "AI transistors" and "AI logic gates"
 
 
 ### From GPT in response to my prompts:
@@ -192,14 +192,14 @@ That combination is what allows transformers to build complex reasoning structur
 
 
 ### TOC 
-- 3b.1 AH transistors
-- 3b.2 FFN transistors and logic gates
+- 3.1 AH transistors
+- 3.2 FFN transistors and logic gates
   - h transistor
   - y transistor
   - h and y combined: AI logic gates
 
 
-## 3b.1 AH transistors
+## 3.1 AH transistors
 
 This drawing summarizes all the computations in (__ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 AH (attention heads) 25.1215). crazy complicated :)
 
@@ -214,7 +214,7 @@ These are Wx + b computations like for FFN
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
 
 
-## 3b.2 FFN transistors and logic gates
+## 3.2 FFN transistors and logic gates
 
 ### h transistor
 
@@ -243,7 +243,7 @@ Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 
 <br><br>
 
 
-# 1 The last half century of development that has led to practical AI 
+# 4 The last half century of development that has led to practical AI 
 
 There is no better example of AI hype than at the beginning of this [video](https://www.youtube.com/watch?v=eK192Kleqp4) when Marc Andreessen claims that the computer industry 80 years took a wrong turn when it decided to build binary computers rather than AI computers. That is one very bizarre claim (I find it hard to believe Andreessen really said that). So I asked GPT "Were “AI Computers” Possible 80 years ago? The answer: 
 
@@ -259,22 +259,22 @@ There is no better example of AI hype than at the beginning of this [video](http
 
 The following summarizes the basic history of binary and AI computing (my own perspective, from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). AI is booming now because the required foundational tech only recently became available. 
  
-### 1.1 Binary computing based on integrated semiconductors
+### 4.1 Binary computing based on integrated semiconductors
 
-1.1a For the past 50 years, we sometimes did not even know why certain aspects of integrated semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
+4.1a For the past 50 years, we sometimes did not even know why certain aspects of integrated semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
 
-1.1b But it all stabilized gradually. Binary computing based on integrated semiconductor transistors has been making unimaginable gains ever since. When I worked in an IBM VLSI test lab in the early 1980s, state of the art was 2-3 microns (2000-3000 nm) and 25MHz with yields ~10%. Now state of the art (set by world leader Taiwan) is clock frequencies in GHz and 3-5 nm. 
+4.1b But it all stabilized gradually. Binary computing based on integrated semiconductor transistors has been making unimaginable gains ever since. When I worked in an IBM VLSI test lab in the early 1980s, state of the art was 2-3 microns (2000-3000 nm) and 25MHz with yields ~10%. Now state of the art (set by world leader Taiwan) is clock frequencies in GHz and 3-5 nm. 
 
 *Below: Intel 4004 from 1971*
 
 <img width="250" height="166" alt="image" src="https://github.com/user-attachments/assets/27d40a0b-e432-4311-b356-b799bfc54795" />
 
 
-### 1.2 AI based on binary computing
+### 4.2 AI based on binary computing
 
-1.2a The era of practical AI has only recently started thanks to recent gains in performance in the semiconductor transistor-based GPUs that it runs on. Experts are often not sure exactly how certain aspects of AI work, but they continue to test, discover, and then develop theories that explain it all.  
+4.2a The era of practical AI has only recently started thanks to recent gains in performance in the semiconductor transistor-based GPUs that it runs on. Experts are often not sure exactly how certain aspects of AI work, but they continue to test, discover, and then develop theories that explain it all.  
 
-1.2b But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
+4.2b But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
 
 *Below: GeForce RTX (left), UFA 3d map (center; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)), and resulting logic map (right)*. The map is of a UFA that has 2 inputs (lat/longitude), and the output is binary (in Belgium or Netherlands). So the pic on right is perfect.  The pic on the left (the mosaic) is, I believe, a visualization of the parameter training "geometry" (a typically very confusing concept that has little value to me). 
 
@@ -286,7 +286,7 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 
 
-# 4 Why TFs can be used for many types of applications (not just for LLMs)
+# 5 Why TFs can be used for many types of applications (not just for LLMs)
 
 The analogous similarites of AI GPU algorithms for different types of apps
 
@@ -297,14 +297,14 @@ The analogous similarites of AI GPU algorithms for different types of apps
 
 
 
-# 5 Basic LLM transformer (TF) algorithm details (GPT-3) (WILL BE REWRITTEN SOON)
+# 6 Basic LLM transformer (TF) algorithm details (GPT-3) (WILL BE REWRITTEN SOON)
 This (optional) section goes into tech detail (with my own diagrams).
-  - 5.1 Overall TF loop 
-  - 5.2 AH 
-  - 5.3 FFN 
+  - 6.1 Overall TF loop 
+  - 6.2 AH 
+  - 6.3 FFN 
 
 
-## 5.1 Overall loop 
+## 6.1 Overall loop 
 
 Diagrams below from "__ziptieai_BOOK2_LLM_v86_251230.docx" sections
 - "5.1.1 Inference workflow overview" and 
@@ -323,7 +323,7 @@ Following shows the AH / FFN inside the subloop B.
 <img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
 
 
-## 5.2 AH algorithm basics
+## 6.2 AH algorithm basics
 
 The AH algorithm is perhaps more complex than that of the FFN. For details see "__ziptieai_BOOK2_LLM_v86_251230.docx" section
 - "5.1.1 Inference workflow overview" and 
@@ -344,7 +344,7 @@ In section 17.1.1 of hte docx I created my own notation that makes the details c
 
 <!-- <img width="736" height="823" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" /> -->
 
-## 5.3 FFN algorithm basics 
+## 6.3 FFN algorithm basics 
 
 <img width="609" height="546" alt="image" src="https://github.com/user-attachments/assets/bb593da6-ff3a-4091-b9eb-e0c64d1762eb" />
 
