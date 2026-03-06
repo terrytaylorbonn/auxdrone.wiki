@@ -204,11 +204,11 @@ That combination is what allows transformers to build complex reasoning structur
 
 ## 3.1 AH transistors
 
-This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". Crazy complicated :)
+This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". 
 
 <img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
 
-These are Wx + b computations similar to those for FFN 
+AH is based on Wx + b computations similar to those for FFN with Softmax (not GELU)
 - Softmax (SM) creates “routes” only to strongly related tokens.
 - Below: The upper (single) transistor example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors: many inputs, one output).
 - Below: The lower half shows a W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs (AH is more modification and sharing of info, not FFN style detection). This is the equivalent of 128 transistors. 
