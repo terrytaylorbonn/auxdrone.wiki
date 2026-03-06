@@ -39,103 +39,148 @@ Human conversation is basically
 <br>
 <br>
 
+# 3 How LLM AI really works (GPT-3) (transformer (TF) basics). **AI LOGIC GATES.**
 
-# 3 How LLM AI really works (GPT-3)
+Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
+(inference and training). I am only concerning myself with the gist of whats going on.
 
+0 Overview diagram
+ 
+ 
+ 
+ 
+STEP 1 initial embedding
+ 
+ 
+       
+ 
+STEP 2 AH (NEEDS WORK)
 
-### 3.1 AI (on the other hand)
-- Has no intelligence, no thoughts. 
-- Can not duplicate intelligent conversation, human or otherwise. It can only simulate.
+ 
+       
 
-### 3.2 So how does AI do what it does?  
-- Works at electronic speeds and power levels (the brain is limited to 10-100 m/sec and 20W).
-- Thus it can use massive brute force computing 
-- to convert input human language text into "machine" language that is vastly more deterministic than human language.
+QK + softmax determines what token’s (or maybe 2,3 tokens’ ) V will be added to the target token.
+ 
+ 
+ 
+ 
+ 
+ 
 
-### 3.3 12288 floating point vectors per token
-LLM machine language "spells" a token with 12288 FP numbers (in reality those numbers do a lot more than just define the token; more on that later).
+17.1.1
 
-At first you input tokens. 8 bit ASCII encodings of words.
-Then the TF converts these to an embedding (12288 numbers for each token).
-Then the TF starts to run massive computational statistical analysis on these numbers.
-The 12288 numbers are no longer embeddings.
-They are “hidden” layers. Which means they are encoding deep meaning of
-- the token (what it means based on other tokens)
-- the hierarchical collective meaning of the complete set of input tokens 
+ 
+The box above for h1 (token t=1) is a simplification. Below explains in more detail (there are small errors (which are big errors when describing algorithms) that I still need to fix in both diagrams). Again, I found no similar diagram:
+-	h1 (token t=1) modifies the contextual meaning of h2 (t=2) 
+-	Q, K, V, are weights
+-	K t=1 T (transpose) x Q t=2  =  C q=2,k=1 (C=context)
+-	Cqk is the context relationship value
+-	Softmax Cqk over all values of k<=t
+-	Multiply x V t=1 
+-	Result is the adjustment embedding vector 128x1 for t=2 AH1 from t=1
+-	+= to the existing attention values 
+-	Concatenate/project (mix the 96 heads for token (h)
+         
+For training. Softmax derivative determines loss slope.
+ 
+STEP 3 FFN (overview)
+ 
+       
 
+Below shows how x1 (12288 scalars) is input to NN.
+and y1 (12288 scalars) is the output.
+In reality, there are x1… x12288 inputs to each h layer.
+~49K (12288x4) total h layers (h1… h49152)
+y1..y12288
+this means a massive computational region. 
 
-### 3.4 The TF has 96 layers in which these numbers are processed.
-Each layer produces a more exact representation of each token and the collective meaning.
+ >     =  
+ 
+3.1 FFN h layer
 
-*Following shows the TF (transformer) overall loop. Each layer has 2 main parts: AH / FFN. The AH/FFN are inside the blue box (subloop B).*
+3.1.1 each W determines the slope of line (goes thru origin) on plot
+- x axis = x-in-1  (12288 total)
+- y axis = h-out-1 (for x-in-1) (12288 total) 
+ 
+ 
+ 
+3.1.2 training
+Assume W = 0.5 is the best fit. Then 
+as W goes to + infinity the square(slope) gets bigger.. 
+as W goes  to – infinity then the square(slope) gets bigger (but not quite as fast)
+these are the gradients.
+ 
+ 
+3.1.3 bias 
+All the 12288 gradients sum up linearly for an h neuron.
+Bias is added to the sum. 
+if bias = -2, the output I shifted right by 2.
+this means that sum does not go positive until the output >2.
+ 
+ 
+ 
+3.1.4 GELU (I am simplifying GELU here around 0)
+GELU graph x axis is the the biased sum.
+GELU graph y axis = h neuron final output (which = x)
+ 
+ 
+ 
+3.2 FFN y (output) layer
 
-<img width="551" height="307" alt="image" src="https://github.com/user-attachments/assets/8fe27e30-d36f-4cb5-921d-6652f9b42e98" />
+3.2.1 each W determines the slope of line (that starts at origin) on plot
+- x axis = h-in-1  (49k total)
+- y axis = y-out-1 (for h-in-1) (49K total) 
+ 
+ 
+ 
+3.2.2 training (Similar to 1.2)
+ 
+ 
+3.2.3 bias 
+All the 49K gradients sum up linearly for an y neuron.
+Bias is added to the sum. 
+if bias = -2, the output is shifted right by 2.
+this means that sum does not go positive until the output >2.
+ 
+ 
+ 
+3.2.4 NO GELU
+ 
+ 
+STEP 4 95 more layers / Simple Emergent Structure develops
+Repeat the above loop 96 times.
+ 
+(LLM Attention Across Layers)
+See “#514 Simple emergent structure (as layers progress)”
+The 12288 scalars that define each token state “interact” during these 96 layers.
+Inside those 12288 scalars an “emergent structure” is created.
+this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
+  
+  
+  
+ 
+     
+ 
+STEP 5 (after layer 96) predict next token from final state
+https://youtu.be/wjZofJX0v4M?t=1317 
+ 
+ 
+STEP 6 then start whole process all over at STEP 1 (with new token appended)
+Until the TF or the agent stops the generation of tokens.
+ 
 
-
-#### 3.4.1 Attention head (AH)
-AH's basically share info between tokens. This is critical for 2 things:
-- Determine token context (how word meanings changed based on other words; river “bank” or savings “bank” for example). 
-- Build a hierarchical high level context of the meaning of all tokens taken together.
-
-PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
-
-<img width="500" height="361" alt="image" src="https://github.com/user-attachments/assets/13176097-4480-4a54-a40c-a68c9bc32c97" />
-
-
-#### 3.4.2 FFN (feed forward network)
-FFN is a neural network (NN) that 
-- inputs the 12288 numbers for a token, 
-- detects high level meaning from those numbers, and then 
-- adds those detected (or modified) meanings back into those 12288 numbers for the same token. 
-
-PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism. But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
-
-*Below: Simple FFN (vastly simplified, needs work) from docx #600*
-
-<img width="611" height="248" alt="image" src="https://github.com/user-attachments/assets/89f33341-7648-4545-a3dc-29013940e464" />
-
-
-   
-
-
-
-### 3.5 "Simple Emergent Structure Diagrams (LLM Attention Across Layers)" (requires 96 AH/FFN layers) 
-Those 96 layers gradually compute the detailed hierarchical meaning of the entire set of input tokesn (original prompt + previously generated answer tokens). 
-
-<img width="333" height="33" alt="image" src="https://github.com/user-attachments/assets/9dff650b-cb81-43b3-961e-3fe85a1a683f" />
-
-These structures are what I consider to be foundational tools used to create seemingly intelligent chat responses. See the chat notes in doc "#600_core_AI_concepts_v04_26.0302" chapter "26.0302-3 afternoon: KEY CONCEPT: AH forms structure".
-
-Input tokens
-
-<img width="321" height="188" alt="image" src="https://github.com/user-attachments/assets/b77eb852-c825-4e9d-bcba-d138552a9719" />
-
-Middle layer
-
-<img width="337" height="259" alt="image" src="https://github.com/user-attachments/assets/f5d8af22-750d-44b6-9569-f46bc9f1b77a" />
-
-Late layer 
-
-<img width="319" height="195" alt="image" src="https://github.com/user-attachments/assets/99203712-186f-48b8-b155-9921dca070f4" />
-
-Final layer 
-
-<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/3e1ff3bf-71f9-4107-af37-39e5b918a78c" />
-
-
-### 3.6 Determine the next token
-
-
-The final hierarchical meaning is stored in the last token's 12288 numbers. These are analyzed to determine what the next token should be. Note that this is not simply computing the next token from the last token (as you always hear). 
-
-<img width="329" height="73" alt="image" src="https://github.com/user-attachments/assets/e4721704-9972-453a-9639-ed55dcfecf13" />
-
-
-### 3.7 Why generate the final token like this? 
-Because this is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. The design of the LLM is driven primarily by the requirements of training.
 
 <br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
 <br>
+
+
+
+
 
 # 1 The last half century of development that has led to practical AI 
 
@@ -250,8 +295,121 @@ The FFN (to me) is the main part of the UFA. The most basic FFN example is discu
 <br>
 
 
+
+
+
 <!-- ===============================================================================================
 =============================================================================================
+=============================================================================================
+=============================================================================================
+=============================================================================================
+=============================================================================================
+
+
+
+# 3 How LLM AI really works (GPT-3)
+
+
+### 3.1 AI (on the other hand)
+- Has no intelligence, no thoughts. 
+- Can not duplicate intelligent conversation, human or otherwise. It can only simulate.
+
+### 3.2 So how does AI do what it does?  
+- Works at electronic speeds and power levels (the brain is limited to 10-100 m/sec and 20W).
+- Thus it can use massive brute force computing 
+- to convert input human language text into "machine" language that is vastly more deterministic than human language.
+
+### 3.3 12288 floating point vectors per token
+LLM machine language "spells" a token with 12288 FP numbers (in reality those numbers do a lot more than just define the token; more on that later).
+
+At first you input tokens. 8 bit ASCII encodings of words.
+Then the TF converts these to an embedding (12288 numbers for each token).
+Then the TF starts to run massive computational statistical analysis on these numbers.
+The 12288 numbers are no longer embeddings.
+They are “hidden” layers. Which means they are encoding deep meaning of
+- the token (what it means based on other tokens)
+- the hierarchical collective meaning of the complete set of input tokens 
+
+
+### 3.4 The TF has 96 layers in which these numbers are processed.
+Each layer produces a more exact representation of each token and the collective meaning.
+
+*Following shows the TF (transformer) overall loop. Each layer has 2 main parts: AH / FFN. The AH/FFN are inside the blue box (subloop B).*
+
+<img width="551" height="307" alt="image" src="https://github.com/user-attachments/assets/8fe27e30-d36f-4cb5-921d-6652f9b42e98" />
+
+
+#### 3.4.1 Attention head (AH)
+AH's basically share info between tokens. This is critical for 2 things:
+- Determine token context (how word meanings changed based on other words; river “bank” or savings “bank” for example). 
+- Build a hierarchical high level context of the meaning of all tokens taken together.
+
+PS: The name “attention” is a misleading marketing term to give non-experts the feeling that AI has intelligence. TFs have no “attention” ability. Its all number crunching, statistics. 
+
+<img width="500" height="361" alt="image" src="https://github.com/user-attachments/assets/13176097-4480-4a54-a40c-a68c9bc32c97" />
+
+
+#### 3.4.2 FFN (feed forward network)
+FFN is a neural network (NN) that 
+- inputs the 12288 numbers for a token, 
+- detects high level meaning from those numbers, and then 
+- adds those detected (or modified) meanings back into those 12288 numbers for the same token. 
+
+PS: FFN is also a very misleading term. It does not say what the FFN is, but rather what it is not. Before TFs there were RNNs, a different kind of NN that had a feedback mechanism. But modern TFs have no feed “back”, only "feed forward". :) I never read this honest straight forward explanation of the name anywhere (I figured it out after repeated chats with GPT). 
+
+*Below: Simple FFN (vastly simplified, needs work) from docx #600*
+
+<img width="611" height="248" alt="image" src="https://github.com/user-attachments/assets/89f33341-7648-4545-a3dc-29013940e464" />
+
+
+   
+
+
+
+### 3.5 "Simple Emergent Structure Diagrams (LLM Attention Across Layers)" (requires 96 AH/FFN layers) 
+Those 96 layers gradually compute the detailed hierarchical meaning of the entire set of input tokesn (original prompt + previously generated answer tokens). 
+
+<img width="333" height="33" alt="image" src="https://github.com/user-attachments/assets/9dff650b-cb81-43b3-961e-3fe85a1a683f" />
+
+These structures are what I consider to be foundational tools used to create seemingly intelligent chat responses. See the chat notes in doc "#600_core_AI_concepts_v04_26.0302" chapter "26.0302-3 afternoon: KEY CONCEPT: AH forms structure".
+
+Input tokens
+
+<img width="321" height="188" alt="image" src="https://github.com/user-attachments/assets/b77eb852-c825-4e9d-bcba-d138552a9719" />
+
+Middle layer
+
+<img width="337" height="259" alt="image" src="https://github.com/user-attachments/assets/f5d8af22-750d-44b6-9569-f46bc9f1b77a" />
+
+Late layer 
+
+<img width="319" height="195" alt="image" src="https://github.com/user-attachments/assets/99203712-186f-48b8-b155-9921dca070f4" />
+
+Final layer 
+
+<img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/3e1ff3bf-71f9-4107-af37-39e5b918a78c" />
+
+
+### 3.6 Determine the next token
+
+
+The final hierarchical meaning is stored in the last token's 12288 numbers. These are analyzed to determine what the next token should be. Note that this is not simply computing the next token from the last token (as you always hear). 
+
+<img width="329" height="73" alt="image" src="https://github.com/user-attachments/assets/e4721704-9972-453a-9639-ed55dcfecf13" />
+
+
+### 3.7 Why generate the final token like this? 
+Because this is how the LLM was trained (programmed). The above inference (runtime) process in general is a mirror image of the training process. The design of the LLM is driven primarily by the requirements of training.
+
+<br>
+<br>
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
 
 #### NOTE: 
 - (1) My prompt below was received by the ChatGPT (GPT) CPU-based internal agent.
