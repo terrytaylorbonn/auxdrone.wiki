@@ -13,14 +13,14 @@ I am making progress, but still work to do.
 <br>
 
 This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
-- 2 What is human intelligence? Something magical that AI does not have. 
-- 3 How LLM AI really works (GPT-3) (transformer (TF) basics). Pure computational statistics.
-- 3b The core component: The **AI LOGIC GATE** (implemented on GPU). This is my own idea. 
-- 1 The last half century of development that has led to practical AI. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
+- **2 What is human intelligence?** Something magical that AI does not have. 
+- **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. Pure computational statistics.
+- **3b The core component: The AI LOGIC GATE** (implemented on GPU). This is my own idea. 
+- **1 The last half century of development that has led to practical AI**. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
-- 4 Why TFs can be used for many types of applications (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
-- 5 TF (GPT-3) algorithm details (my unique analysis). AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
+- **4 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
+- **5 TF (GPT-3) algorithm details** (my unique analysis). AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
 
 
 
