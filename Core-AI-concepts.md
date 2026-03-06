@@ -332,6 +332,12 @@ The analogous similarites of AI GPU algorithms for different types of apps
 
 (basic idea: for example, CNN and TF similarities)
 
+For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters
+- 15a Other UFA (TODO)
+- 14 Next big AI thing (JEPA robots; future book 2)
+- 16 LLM analogies 
+
+
 <br>
 <br>
 
