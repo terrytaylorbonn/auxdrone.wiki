@@ -10,7 +10,7 @@
 
 ### MY summary: The goals of this section (v1 26.0304) are to
 
-- 1 Explain core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained). What are the binary computations/algorithms required to make an application worthy of the label "AI inside"?
+- 1 Explain core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts). What are the binary computations/algorithms required to make an application worthy of the label "AI inside"?
 - 2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype) (WIP)
 - 3 Create the simplest possible "AI inside" [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (tested on my laptop).  
 
