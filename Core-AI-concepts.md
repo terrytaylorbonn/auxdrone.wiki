@@ -36,6 +36,8 @@ Human conversation is basically
 - Each language has different structures for distilling / encoding meaning into written/audio form.
 - You read words, you formulate thoughts, and you distill your response into language-specific text/words.
 
+But what is intelligence? Its the ability to understand things, imagine things, see relationships, or to just be alive? In any case, AI has none of these things. None.
+
 <br>
 <br>
 
