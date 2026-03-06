@@ -163,13 +163,12 @@ Until the TF or the agent stops the generation of tokens.
 
 # 3b The core component: The **AI LOGIC GATE**.
 
-AH  
+## AH  
+
 This drawing summarizes all the computations in (__ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 AH (attention heads) 25.1215). crazy complicated :)
 
 <img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
 
- 
- 
 These are Wx + b computations like for FFN 
 - Softmax (SM) (creates “routes” only to strongly related tokens
 - Below The upper (single) transistor example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors… many inputs, one output)
@@ -180,22 +179,24 @@ These are Wx + b computations like for FFN
 
  
  
-FFN
-H transistor
+## FFN
 
-<img width="623" height="433" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+### H transistor
+
+<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
  
 
-Y transistor
+### Y transistor
 
-<img width="490" height="496" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
+<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
  
  
-H and Y combined: AI logic gates
+### H and Y combined: AI logic gates
+
 This used sigma (not gelu) but shows how an XOR is created for a simple 2 input, 2 hidden, one y output. I found this example somewhere… diagam is mine. I came up with the idea of logic gates (not seen anyone else talk about AI NN like this… surely someone has… seems obvious to me…).
    
  
-<img width="788" height="311" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
+<img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
 
 
 
