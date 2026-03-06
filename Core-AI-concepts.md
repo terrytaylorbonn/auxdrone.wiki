@@ -110,6 +110,7 @@ In reality, there are
 - x1… x12288 inputs to each h layer.
 - ~49K (12288x4) total h layers (h1… h49152)
 - y1..y12288
+
 this creates a massive computational, encoding region. 
 
 <img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
