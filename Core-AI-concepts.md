@@ -349,7 +349,7 @@ For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/fold
 
 
 
-# 6 Training (GPT-3) details** 
+# 6 Training (GPT-3) details
 
 (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
 
