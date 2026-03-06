@@ -202,7 +202,8 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 1.2b But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
 
-*Below: GeForce RTX (left), UFA 3d map (center; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)), and resulting logic map (right)*
+*Below: GeForce RTX (left), UFA 3d map (center; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)), and resulting logic map (right)*. The map is of a UFA that has 2 inputs (lat/longitude), and the output is binary (in Belgium or Netherlands). So the pic on right is perfect.  The pic on the left (the mosaic) is, I believe, a visualization of the parameter training "geometry" (a typically very confusing concept that has little value to me). 
+
 
 <img width="266" height="193" alt="image" src="https://github.com/user-attachments/assets/22cbb599-b90c-47d7-8592-459490a52af3" /> <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
