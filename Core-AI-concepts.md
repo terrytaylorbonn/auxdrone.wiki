@@ -54,9 +54,10 @@ Intelligence is the ability to understand things, imagine things, see relationsh
 The gist of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
 (inference only; for training see section 6). 
 
-Many of diagrams below are from ["__ziptieai_BOOK2_LLM_v86_251230.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) sections
-- "5.1.1 Inference workflow overview" and 
-- "17.1.1 AH (attention heads) 25.1215" 
+See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for 
+- Ch1 "LLM basics" 
+- Sections "5.1.1 Inference workflow overview" and "17.1.1 AH (attention heads)" (for more diagrams)
+
 
 
 TOC
@@ -278,11 +279,13 @@ There is no better example of AI hype than at the beginning of this [video](http
 - *Huge memory bandwidth*
 - *Billions of parameters*
 
-*Even a small GPT-class model would have been unimaginable in 1950 hardware terms. So saying the industry “chose binary instead of AI” is historically misleading. AI requires digital computation. It was not an alternative path."* 
+*Even a small GPT-class model would have been unimaginable in 1950 hardware terms. So saying the industry “chose binary instead of AI” is historically misleading. AI requires digital computation. It was not an alternative path."*  "Historically misleading". Typical GPT politicized answer. AI is booming now because the required foundational tech only recently became available. Pretty basic stuff.
 
-"Historically misleading". Typical GPT politicized answer.
+The following summarizes the basic history of binary and AI computing (my own perspective). See also
+- ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch2 "How we got here".  
+- [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).  
 
-The following summarizes the basic history of binary and AI computing (my own perspective, from the first page of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)). AI is booming now because the required foundational tech only recently became available. 
+
  
 ### 4.1 Binary computing based on integrated semiconductors
 
