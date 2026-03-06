@@ -7,7 +7,7 @@
 I love work that involves analysis, getting to the gist of complex topics.
 But AI has been a hard nut to crack.
 I am making progress, but still work to do.
-*This page is a WIP; working notes are in chapter "ai core concepts wiki page" in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).* 
+*This page is a WIP; working notes are in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).* 
 
 
 <br>
