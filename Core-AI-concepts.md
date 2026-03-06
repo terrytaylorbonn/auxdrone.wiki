@@ -163,6 +163,14 @@ Until the TF or the agent stops the generation of tokens.
 
 # 3b The core functional components: "AI transistors" and "AI logic gates"
 
+TOC 
+- 3b.1 AH transistors
+- 3b.2 FFN transistors and logic gates
+  - H transistor
+  - Y transistor
+  - H and Y combined: AI logic gates
+
+
 ## 3b.1 AH transistors
 
 This drawing summarizes all the computations in (__ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 AH (attention heads) 25.1215). crazy complicated :)
