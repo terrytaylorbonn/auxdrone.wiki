@@ -196,7 +196,7 @@ The analogous similarites of AI GPU algorithms for different types of apps
 
 
 
-# 5 Basic LLM transformer (TF) algorithm details (GPT-3)
+# 5 Basic LLM transformer (TF) algorithm details (GPT-3) (WILL BE REWRITTEN SOON)
 This (optional) section goes into tech detail (with my own diagrams).
   - 5.1 Overall TF loop 
   - 5.2 AH 
