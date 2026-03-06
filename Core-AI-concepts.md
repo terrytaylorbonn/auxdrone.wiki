@@ -27,7 +27,7 @@ I dont quite agree with some aspects of the accepted narratives about AI (especi
 
 #### Also good to know  
 
-- **4 The last half century of development that has led to practical AI**. Its only recently become possible to implment this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
+- **4 The last half century of development that has led to practical AI**. Its only recently become possible to implement this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
   - 4.1 Binary computing based on integrated semiconductors
   - 4.2 AI based on binary computing
 - **5 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
