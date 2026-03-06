@@ -12,7 +12,7 @@ I am making progress, but still work to do.
 
 <br>
 
-This wiki page TOC
+This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
