@@ -10,7 +10,7 @@ I've made great progress, but still work to do.
 *This page is a WIP; much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
 
-I disagree with many of the accepted narratives about AI (especially for LLMs like GPT), about it having intelligence and what makes it tick (and what exactly makes a computational binary algorithm worthy of the “AI inside” label). This “Core AI concepts” is my OWN take on AI. My original interpretation. I have worked a lot with GPT to verify my ideas. 
+I disagree with many of the accepted narratives about AI (especially for LLMs like GPT), about it having intelligence and what makes it tick (and what exactly makes a computational binary algorithm worthy of the “AI inside” label). I spent a lot of time trying to understand those narratives, and came to the surprising conclusion that they were often misleading. This “Core AI concepts” is my OWN take on AI. 
 
 
 
