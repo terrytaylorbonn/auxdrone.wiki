@@ -9,7 +9,7 @@ But AI has been a hard nut to crack.
 I've made great progress, but still work to do.
 *This page is a WIP; working notes are in [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).* 
 
-I disagree with many of the accepted narratives about AI (especially for LLMs like GPT), about it having intelligence and what makes it tick (and what exactly makes a computational binary algorithm worthy of the “AI inside” label). This “Core AI concepts” is my OWN take on AI. My original interpretation. I have worked a lot with GPT to verify my ideas. I could be wrong, but in any case I think if you read how I explain AI, you will make rapid progress in understanding what it really is. And understanding what it is is the key to using it successfully (and not getting ripped off).
+I disagree with many of the accepted narratives about AI (especially for LLMs like GPT), about it having intelligence and what makes it tick (and what exactly makes a computational binary algorithm worthy of the “AI inside” label). This “Core AI concepts” is my OWN take on AI. My original interpretation. I have worked a lot with GPT to verify my ideas. 
 
 
 
