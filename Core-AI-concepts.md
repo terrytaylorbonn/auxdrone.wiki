@@ -108,12 +108,19 @@ The 12288 scalars that define each token state “interact” during these 96 la
 Inside those 12288 scalars an “emergent structure” is created.
 ### this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
   
+First
  
 <img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
 
-<img width="415" height="210" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
+Middle
 
 <img width="424" height="240" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
+
+Late
+
+<img width="415" height="210" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
+
+Final
 
 <img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
 
