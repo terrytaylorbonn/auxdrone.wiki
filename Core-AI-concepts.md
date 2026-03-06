@@ -191,7 +191,7 @@ Your analogy actually captures this well:
 That combination is what allows transformers to build complex reasoning structures over many layers.
 
 
-TOC 
+### TOC 
 - 3b.1 AH transistors
 - 3b.2 FFN transistors and logic gates
   - h transistor
