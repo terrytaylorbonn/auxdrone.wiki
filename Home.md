@@ -1,4 +1,4 @@
-26.0306 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0307 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -7,7 +7,7 @@ This wiki documents my work with AI (see the [wiki video summary](https://www.yo
 <br>
 
 ### What is [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)? 
-While going through the phases listed below the during past 2+ years, I had one burning question: What are the mininum requirements for a binary application to earn the label of "AI inside" (AI = artificial (man-made) "intelligence")? Wiki section [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) answers this question in the simplest way possible (but not simpler).
+While going through the 5 phases listed below (my own AI dev plan) during past 2+ years, I had one burning question: What are the mininum requirements for a binary application (binary logic on binary transistors) to earn the label of "AI inside" (AI = artificial (man-made) "intelligence")? Wiki section [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) answers this question in the simplest way possible (but not simpler).
 
 <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
