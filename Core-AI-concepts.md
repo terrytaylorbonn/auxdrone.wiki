@@ -163,7 +163,7 @@ Until the TF or the agent stops the generation of tokens.
 
 # 3b The core functional components: "AI transistors" and "AI logic gates"
 
-## AH  
+## 3b.1 AH transistors
 
 This drawing summarizes all the computations in (__ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 AH (attention heads) 25.1215). crazy complicated :)
 
@@ -176,10 +176,8 @@ These are Wx + b computations like for FFN
   - This is the equivalent of 128 transistors 
 
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
-
- 
  
-## FFN
+## 3b.2 FFN transistors and logic gates
 
 ### H transistor
 
