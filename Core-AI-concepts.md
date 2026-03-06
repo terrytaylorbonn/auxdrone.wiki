@@ -33,7 +33,7 @@ I disagree with many of the accepted narratives about AI (especially for LLMs li
   - 4.1 Binary computing based on integrated semiconductors
   - 4.2 AI based on binary computing
 - **5 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
-- **6 TF (GPT-3) algorithm details** (my unique analysis). WILL BE REWRITTEN SOON. AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
+- **6 Training (GPT-3) details** (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
 
 <br>
 
@@ -142,6 +142,12 @@ In reality, there are
 this creates a massive computational, encoding region. 
 
 <img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
+
+NOTE: The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
+
+
 
 
 ## STEP 4 95 more layers / Simple Emergent Structure develops
@@ -343,61 +349,7 @@ For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/fold
 
 
 
-# 6 Basic LLM transformer (TF) algorithm details (GPT-3) (WILL BE REWRITTEN SOON)
-This (optional) section goes into tech detail (with my own diagrams).
-  - 6.1 Overall TF loop 
-  - 6.2 AH 
-  - 6.3 FFN 
-
-
-## 6.1 Overall loop 
-
-Diagrams below from "__ziptieai_BOOK2_LLM_v86_251230.docx" sections
-- "5.1.1 Inference workflow overview" and 
-- "17.1.1 AH (attention heads) 25.1215" 
-
-Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
-
-<img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
-
-Following shows the TF (transformer) overall loop. The AH/FFN are inside the blue box (subloop B).
-
-<img width="502" height="349" alt="image" src="https://github.com/user-attachments/assets/f81c1d90-4872-4f65-86f6-0c581d40702c" />
-
-Following shows the AH / FFN inside the subloop B. 
-
-<img width="485" height="470" alt="image" src="https://github.com/user-attachments/assets/c824b960-5758-4d42-ab19-cb4a34e3ae78" />
-
-
-## 6.2 AH algorithm basics
-
-The AH algorithm is perhaps more complex than that of the FFN. For details see "__ziptieai_BOOK2_LLM_v86_251230.docx" section
-- "5.1.1 Inference workflow overview" and 
-- "17.1.1 AH (attention heads) 25.1215" 
-
-
-Note that AH's for all tokens are run in parallel.
-
-<img width="212" height="80" alt="image" src="https://github.com/user-attachments/assets/9724ef9d-51d1-4545-9553-0a979191527b" />
-
-Following shows how AH is computed. Again, this is much more complex than meets the eye.
-
-<img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
-
-In section 17.1.1 of hte docx I created my own notation that makes the details clear (requires a bit of study to figure it out). GPT confirmed that my notation and text are correct.
-
-<img width="553" height="618" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" />
-
-<!-- <img width="736" height="823" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" /> -->
-
-## 6.3 FFN algorithm basics (CONTENT OF THIS SECTION IS WRONG)
-
-<img width="609" height="546" alt="image" src="https://github.com/user-attachments/assets/bb593da6-ff3a-4091-b9eb-e0c64d1762eb" />
-
-
-The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-
-<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
+# 6 Training (GPT-3) details** (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
 
 <br>
 <br>
