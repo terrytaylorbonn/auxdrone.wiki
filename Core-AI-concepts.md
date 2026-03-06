@@ -20,7 +20,7 @@ This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be aft
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
 - **4 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
-- **5 TF (GPT-3) algorithm details** (my unique analysis). AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
+- **5 TF (GPT-3) algorithm details** (my unique analysis). WILL BE REWRITTEN SOON. AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
 
 
 
