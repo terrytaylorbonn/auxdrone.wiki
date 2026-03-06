@@ -32,9 +32,6 @@ I disagree with many of the accepted narratives about AI (especially for LLMs li
 - **5 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
 - **6 TF (GPT-3) algorithm details** (my unique analysis). WILL BE REWRITTEN SOON. AI is computational binary algorithms. Therefore understanding AI requires a bit of effort. This section tries to minimize that effort.
 
-
-
-
 <br>
 
 # 1 What is human intelligence?
@@ -47,13 +44,12 @@ Human communication is pure magic:
 - Each language has different structures for distilling / encoding meaning into written/audio form (I speak 4 languages, I know this from personal experience).
 - You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token.
 
-Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans.
+Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans. And in that role AI is revolutionary.
 
 <br>
 <br>
 
 # 2 How LLM AI really works (GPT-3) (transformer (TF) basics)
-
 
 The gist of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
 (inference only; for training see section 6). 
