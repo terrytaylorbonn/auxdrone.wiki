@@ -251,8 +251,7 @@ In reality, there are
 
 A super massive computational surface.
 
-<img width="589" height="219" alt="image" src="https://github.com/user-attachments/assets/7786e4c8-b8cf-4307-a672-3303147f4b70" />
-
+<img width="738" height="189" alt="image" src="https://github.com/user-attachments/assets/38654c9a-ec72-49d4-b413-85cd06aa4cea" />
 
 <br><br>
 
