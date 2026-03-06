@@ -343,7 +343,7 @@ In section 17.1.1 of hte docx I created my own notation that makes the details c
 
 <!-- <img width="736" height="823" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" /> -->
 
-## 6.3 FFN algorithm basics 
+## 6.3 FFN algorithm basics (CONTENT OF THIS SECTION IS WRONG)
 
 <img width="609" height="546" alt="image" src="https://github.com/user-attachments/assets/bb593da6-ff3a-4091-b9eb-e0c64d1762eb" />
 
