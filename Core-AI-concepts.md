@@ -88,12 +88,14 @@ AHs share info between related tokens.
 <img width="191" height="150" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
 
      
-Below shows how x1 (12288 scalars) is input to NN.
-and y1 (12288 scalars) is the output.
-In reality, there are x1… x12288 inputs to each h layer.
-~49K (12288x4) total h layers (h1… h49152)
-y1..y12288
-this means a massive computational region. 
+Below shows how 
+- x1 (12288 scalars) is input to NN.
+- y1 (12288 scalars) is the output.
+In reality, there are 
+- x1… x12288 inputs to each h layer.
+- ~49K (12288x4) total h layers (h1… h49152)
+- y1..y12288
+this creates a massive computational, encoding region. 
 
 <img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
 
