@@ -46,7 +46,7 @@ Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output 
 
 ## 0 Overview diagram
  
-<img width="839" height="117" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
+<img width="666" height="96" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
  
 <img width="555" height="325" alt="image" src="https://github.com/user-attachments/assets/6b5e8707-50e3-49c1-bea3-2be3844cbf90" />
 
