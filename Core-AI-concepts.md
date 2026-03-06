@@ -70,11 +70,13 @@ Each token has 12288 scalars that define everything about the token.
 <img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
        
  
-## STEP 2 AH (NEEDS WORK)
+## STEP 2 AH
 
-<img width="499" height="88" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
+AHs share info between related tokens.
+
+<img width="400" height="72" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
  
-<img width="300" height="224" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
+<img width="240" height="180" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
        
  
 ## STEP 3 FFN (overview)
