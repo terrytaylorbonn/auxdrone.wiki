@@ -46,6 +46,16 @@ But what is intelligence? Its the ability to understand things, imagine things, 
 Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
 (inference and training). I am only concerning myself with the gist of whats going on.
 
+TOC
+- 0 Overview diagram
+- STEP 1 initial embedding
+- STEP 2 AH
+- STEP 3 FFN (overview)
+- STEP 4 95 more layers / Simple Emergent Structure develops
+- STEP 5 (after layer 96) predict next token from final state
+- STEP 6 then start whole process all over at STEP 1 (with new token appended)
+
+
 ## 0 Overview diagram
 
 All steps. 
