@@ -128,8 +128,22 @@ The algorithm is quite complex. Following shows how AH is computed.
 
 <img width="191" height="150" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
 
+
+Below shows 
+- x1 and x2 (12288) are input to the FFN. 
+- 2 hidden layer neurons (h1, h2).  
+- y1 (12288) is the output. 
+
+In reality, there are 
+- x1… x12288 inputs to each h layer. 
+- 49152 (12288x4) total h layers (h1… h49152). 
+- y outputs y1..y12288. 
+
+A super massive computational surface.
+
+<img width="738" height="189" alt="image" src="https://github.com/user-attachments/assets/38654c9a-ec72-49d4-b413-85cd06aa4cea" />
      
-Below shows how 
+<!-- Below shows how 
 - x1 (12288 scalars) is input to NN.
 - y1 (12288 scalars) is the output.
 In reality, there are 
@@ -140,6 +154,8 @@ In reality, there are
 this creates a massive computational, encoding region. 
 
 <img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
+-->
+
 
 NOTE: The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
@@ -268,19 +284,7 @@ Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 
  
 <img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
 
-Below shows 
-- x1 and x2 (12288) are input to the FFN. 
-- 2 hidden layer neurons (h1, h2).  
-- y1 (12288) is the output. 
 
-In reality, there are 
-- x1… x12288 inputs to each h layer. 
-- 49152 (12288x4) total h layers (h1… h49152). 
-- y outputs y1..y12288. 
-
-A super massive computational surface.
-
-<img width="738" height="189" alt="image" src="https://github.com/user-attachments/assets/38654c9a-ec72-49d4-b413-85cd06aa4cea" />
 
 <br><br>
 
