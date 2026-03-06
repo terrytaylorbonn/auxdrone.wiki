@@ -99,7 +99,7 @@ this means a massive computational region.
 ## STEP 4 95 more layers / Simple Emergent Structure develops
 Repeat the above loop 96 times.
  
-<img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
+<img width="560" height="211" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
 
 
 (LLM Attention Across Layers)
