@@ -191,19 +191,21 @@ These are Wx + b computations like for FFN
 
 ### h transistor
 
-12288 inputs, all multiplied by weight W. Then added together, bias added to result, then put through GELU.
+x1 ... x12288 as inputs, each multiplied by its own weight W. Results added together, bias added to sum, then that result put through GELU.
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
  
 
 ### y transistor
 
+h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
+
 <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
  
  
 ### h and y combined: AI logic gates
 
-This used sigma (not gelu) but shows how an XOR is created for a simple 2 input, 2 hidden, one y output. I found this example somewhere… diagam is mine. I came up with the idea of logic gates (not seen anyone else talk about AI NN like this… surely someone has… seems obvious to me…).
+Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I found this example somewhere, but the diagam and the idea of logic gates is mine (not seen anyone else talk about AI NN like this; surely someone has (or else I am wrong)).
    
  
 <img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
