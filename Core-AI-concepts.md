@@ -163,7 +163,41 @@ Until the TF or the agent stops the generation of tokens.
 
 # 3b The core component: The **AI LOGIC GATE**.
 
-(TODO)
+AH  
+This drawing summarizes all the computations in (__ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 AH (attention heads) 25.1215). crazy complicated :)
+
+<img width="1124" height="736" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
+
+ 
+ 
+These are Wx + b computations like for FFN 
+-	Softmax (SM) (creates “routes” only to strongly related tokens
+-	Below The upper (single) transistor example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors… many inputs, one output)
+-	Below shows W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs. (AH is more modification and sharing of info, not FFN style detection)
+o	This is the equivalent of 128 transistors 
+
+<img width="471" height="618" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
+
+ 
+ 
+FFN
+H transistor
+
+<img width="623" height="433" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+ 
+
+Y transistor
+
+<img width="490" height="496" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
+ 
+ 
+H and Y combined: AI logic gates
+This used sigma (not gelu) but shows how an XOR is created for a simple 2 input, 2 hidden, one y output. I found this example somewhere… diagam is mine. I came up with the idea of logic gates (not seen anyone else talk about AI NN like this… surely someone has… seems obvious to me…).
+   
+ 
+<img width="788" height="311" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
+
+
 
 
 <br><br>
