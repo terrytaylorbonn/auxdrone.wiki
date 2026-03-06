@@ -81,9 +81,9 @@ AHs share info between related tokens.
  
 ## STEP 3 FFN (overview)
  
-<img width="466" height="86" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
+<img width="370" height="68" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
 
-<img width="301" height="220" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
+<img width="240" height="175" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
 
      
 Below shows how x1 (12288 scalars) is input to NN.
@@ -93,7 +93,7 @@ In reality, there are x1… x12288 inputs to each h layer.
 y1..y12288
 this means a massive computational region. 
 
-<img width="597" height="223" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
+<img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
  
 ## STEP 4 95 more layers / Simple Emergent Structure develops
 Repeat the above loop 96 times.
