@@ -81,9 +81,9 @@ AHs share info between related tokens.
  
 ## STEP 3 FFN (overview)
  
-<img width="370" height="68" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
+<img width="300" height="55" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
 
-<img width="240" height="175" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
+<img width="191" height="150" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
 
      
 Below shows how x1 (12288 scalars) is input to NN.
