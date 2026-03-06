@@ -14,7 +14,8 @@ I am making progress, but still work to do.
 
 This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
 - 2 What is human intelligence? 
-- 3 How LLM AI really works (GPT-3) (transformer (TF) basics). **AI LOGIC GATES.**
+- 3 How LLM AI really works (GPT-3) (transformer (TF) basics). 
+- 3b The core component: The **AI LOGIC GATE**.
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
@@ -152,6 +153,13 @@ https://youtu.be/wjZofJX0v4M?t=1317
 Until the TF or the agent stops the generation of tokens.
  
 <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
+
+
+<br><br>
+
+# 3b The core component: The **AI LOGIC GATE**.
+
+(TODO)
 
 
 <br><br>
