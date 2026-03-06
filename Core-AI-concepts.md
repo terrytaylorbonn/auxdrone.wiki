@@ -39,7 +39,7 @@ I disagree with many of the accepted narratives about AI (especially for LLMs li
 
 # 1 What is human intelligence?
 
-A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe.
+A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
 
 Human conversation is basically
 - Input = hear or read words.
