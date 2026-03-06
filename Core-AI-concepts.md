@@ -44,7 +44,7 @@ Human conversation is basically
 Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
 (inference and training). I am only concerning myself with the gist of whats going on.
 
-0 Overview diagram
+## 0 Overview diagram
  
 <img width="839" height="117" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
  
