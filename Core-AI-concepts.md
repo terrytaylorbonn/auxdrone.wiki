@@ -46,46 +46,43 @@ Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output 
 
 0 Overview diagram
  
+<img width="839" height="117" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
  
+<img width="785" height="435" alt="image" src="https://github.com/user-attachments/assets/6b5e8707-50e3-49c1-bea3-2be3844cbf90" />
+
+<img width="381" height="239" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
  
  
 STEP 1 initial embedding
  
+<img width="122" height="103" alt="image" src="https://github.com/user-attachments/assets/a6dc476c-7e82-491f-a6ff-0cef985a65b7" />
+
  
+<img width="438" height="82" alt="image" src="https://github.com/user-attachments/assets/1cb47f72-10f7-4d77-80e7-5fde1cb6ac7d" />
+
+<img width="295" height="215" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
        
  
 STEP 2 AH (NEEDS WORK)
 
+<img width="499" height="88" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
  
+<img width="300" height="224" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
        
 
-QK + softmax determines what token’s (or maybe 2,3 tokens’ ) V will be added to the target token.
- 
- 
- 
- 
- 
- 
-
-17.1.1
 
  
-The box above for h1 (token t=1) is a simplification. Below explains in more detail (there are small errors (which are big errors when describing algorithms) that I still need to fix in both diagrams). Again, I found no similar diagram:
--	h1 (token t=1) modifies the contextual meaning of h2 (t=2) 
--	Q, K, V, are weights
--	K t=1 T (transpose) x Q t=2  =  C q=2,k=1 (C=context)
--	Cqk is the context relationship value
--	Softmax Cqk over all values of k<=t
--	Multiply x V t=1 
--	Result is the adjustment embedding vector 128x1 for t=2 AH1 from t=1
--	+= to the existing attention values 
--	Concatenate/project (mix the 96 heads for token (h)
-         
-For training. Softmax derivative determines loss slope.
+ 
+ 
+ 
  
 STEP 3 FFN (overview)
  
-       
+<img width="466" height="86" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
+
+<img width="301" height="220" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
+
+      
 
 Below shows how x1 (12288 scalars) is input to NN.
 and y1 (12288 scalars) is the output.
@@ -94,58 +91,10 @@ In reality, there are x1… x12288 inputs to each h layer.
 y1..y12288
 this means a massive computational region. 
 
- >     =  
- 
-3.1 FFN h layer
+<img width="597" height="223" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
 
-3.1.1 each W determines the slope of line (goes thru origin) on plot
-- x axis = x-in-1  (12288 total)
-- y axis = h-out-1 (for x-in-1) (12288 total) 
- 
- 
- 
-3.1.2 training
-Assume W = 0.5 is the best fit. Then 
-as W goes to + infinity the square(slope) gets bigger.. 
-as W goes  to – infinity then the square(slope) gets bigger (but not quite as fast)
-these are the gradients.
- 
- 
-3.1.3 bias 
-All the 12288 gradients sum up linearly for an h neuron.
-Bias is added to the sum. 
-if bias = -2, the output I shifted right by 2.
-this means that sum does not go positive until the output >2.
- 
- 
- 
-3.1.4 GELU (I am simplifying GELU here around 0)
-GELU graph x axis is the the biased sum.
-GELU graph y axis = h neuron final output (which = x)
- 
- 
- 
-3.2 FFN y (output) layer
 
-3.2.1 each W determines the slope of line (that starts at origin) on plot
-- x axis = h-in-1  (49k total)
-- y axis = y-out-1 (for h-in-1) (49K total) 
- 
- 
- 
-3.2.2 training (Similar to 1.2)
- 
- 
-3.2.3 bias 
-All the 49K gradients sum up linearly for an y neuron.
-Bias is added to the sum. 
-if bias = -2, the output is shifted right by 2.
-this means that sum does not go positive until the output >2.
- 
- 
- 
-3.2.4 NO GELU
- 
+
  
 STEP 4 95 more layers / Simple Emergent Structure develops
 Repeat the above loop 96 times.
