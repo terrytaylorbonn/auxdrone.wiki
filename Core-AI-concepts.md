@@ -46,7 +46,7 @@ But what is intelligence? Its the ability to understand things, imagine things, 
 <br>
 <br>
 
-# 2 How LLM AI really works (GPT-3) (transformer (TF) basics). **AI LOGIC GATES.**
+# 2 How LLM AI really works (GPT-3) (transformer (TF) basics)
 
 Describes my understanding of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
 (inference and training). I am only concerning myself with the gist of whats going on.
