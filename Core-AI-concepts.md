@@ -74,7 +74,7 @@ Each token has 12288 scalars that define everything about the token.
 
 AHs share info between related tokens.
 
-<img width="400" height="72" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
+<img width="320" height="56" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
  
 <img width="240" height="180" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
        
