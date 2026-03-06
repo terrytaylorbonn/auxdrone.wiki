@@ -99,7 +99,7 @@ this means a massive computational region.
 ## STEP 4 95 more layers / Simple Emergent Structure develops
 Repeat the above loop 96 times.
  
-<img width="885" height="346" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
+<img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
 
 
 (LLM Attention Across Layers)
@@ -109,15 +109,15 @@ Inside those 12288 scalars an “emergent structure” is created.
 ### this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
   
  
-<img width="553" height="253" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
+<img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
 
-<img width="519" height="265" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
+<img width="415" height="210" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
 
-<img width="533" height="303" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
+<img width="424" height="240" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
 
-<img width="172" height="109" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
+<img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
 
-<img width="574" height="308" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
+<img width="450" height="245" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
      
  
