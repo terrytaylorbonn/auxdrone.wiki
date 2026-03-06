@@ -14,7 +14,7 @@ I am making progress, but still work to do.
 
 This wiki page TOC **(currently 3 and 5 are kind of the same... they wont be after I clean them up)**
 - 2 What is human intelligence? 
-- 3 How LLM AI really works (GPT-3) (transformer (TF) basics). 
+- 3 How LLM AI really works (GPT-3) (transformer (TF) basics). **AI LOGIC GATES.**
 - 1 The last half century of development that has led to practical AI
   - 1.1 Binary computing based on integrated semiconductors
   - 1.2 AI based on binary computing
