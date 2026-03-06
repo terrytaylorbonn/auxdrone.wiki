@@ -179,7 +179,9 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 
 
-# 4 The analogous similarites of AI GPU algorithms for different types of apps
+# 4 Why TFs can be used for many types of applications (not just for LLMs)
+
+The analogous similarites of AI GPU algorithms for different types of apps
 
 (basic idea: for example, CNN and TF similarities)
 
