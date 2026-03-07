@@ -316,9 +316,9 @@ How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 
 
 <br><br>
 
-**STOP TRYING TO VISUALIZE INFERENCE "GEOMETRY" !!**
+**3D VISUALIZATIONS OF INFERENCE ALGORITHMS ARE USELESS**
 
-THis (left below) is a typical visualization of inference that you see. Many W*x plots are superimposed on each other, so its almost impossible to recognize the the end result is a single surface. The detector demo above shows that the resulting output value depends on the SUM of all h outputs (the areas inside the diagram on right show where the detection was positive. 
+The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).  
 
 
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
