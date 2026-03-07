@@ -261,25 +261,38 @@ That combination is what allows transformers to build complex reasoning structur
 
 
 ### TOC 
-- 3.1 AH transistors
+- 3.1 AH 
+  - transistors
+  - detectors
+  - logic gates
 - 3.2 FFN 
   - transistors
   - detectors
   - logic gates
 
 
-## 3.1 AH transistors
+## 3.1 AH
 
-This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". 
+AH is based on Wx + b computations with "activation" function Softmax (not GELU).
+
+This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". Quite complex.
 
 <img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
 
-AH is based on Wx + b computations similar to those for FFN with Softmax (not GELU)
-- Softmax (SM) creates “routes” only to strongly related tokens.
+### 3.1.1 AH transistors
+
+
 - Below: The upper (single) transistor example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors: many inputs, one output).
 - Below: The lower half shows a W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs (AH is more modification and sharing of info, not FFN style detection). This is the equivalent of 128 transistors. 
 
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
+
+### 3.1.2 AH detectors
+
+Softmax (SM) creates “routes” only to strongly related tokens.
+
+### 3.1.3 AH logic gates (none??)
+
 
 
 ## 3.2 FFN transistors, detectors, logic gates 
