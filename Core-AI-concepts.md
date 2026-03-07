@@ -427,7 +427,7 @@ as W goes to + infinity the square(slope) gets bigger..
 as W goes  to – infinity then the square(slope) gets bigger (but not quite as fast)
 these are the gradients.
 
-<img width="532" height="422" alt="image" src="https://github.com/user-attachments/assets/e3b8c060-a585-4edb-9a72-db8cb452deba" />
+<img width="266" height="211" alt="image" src="https://github.com/user-attachments/assets/e3b8c060-a585-4edb-9a72-db8cb452deba" />
 
  
 ### h layer bias ??
@@ -438,11 +438,11 @@ this means that sum does not go positive until the output >2.
  
 ### h layer GELU ??
 
-<img width="427" height="194" alt="image" src="https://github.com/user-attachments/assets/a4e4ede3-75f5-4f99-b0b9-404975daef42" />
+<img width="214" height="97" alt="image" src="https://github.com/user-attachments/assets/a4e4ede3-75f5-4f99-b0b9-404975daef42" />
 
 ### y (output) layer W
 
-<img width="599" height="519" alt="image" src="https://github.com/user-attachments/assets/abd69704-3d1f-4a2c-9f56-85f5b397e3c0" />
+<img width="300" height="260" alt="image" src="https://github.com/user-attachments/assets/abd69704-3d1f-4a2c-9f56-85f5b397e3c0" />
 
 ### y (output) layer b (??)
 
