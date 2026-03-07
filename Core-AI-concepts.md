@@ -139,7 +139,9 @@ In reality in GPT-3 there (I believe about 500 million AH connections for 2048 t
  
 ## STEP 3 FFN (overview) NEW
  
-<img width="575" height="423" alt="image" src="https://github.com/user-attachments/assets/bc722252-9cec-4d8d-afe2-e97fd2aee688" />
+NOTE: The FFN (to me) is the main part of the UFA. "3.2.2 detectors" of this wiki page shows a simple 2 x, 4 h, and 1 y FFN. A basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
 In reality, there are 
 - x1… x12288 inputs to each h layer. 
@@ -148,6 +150,10 @@ In reality, there are
 
 A super massive computational surface.
 
+
+<img width="575" height="423" alt="image" src="https://github.com/user-attachments/assets/bc722252-9cec-4d8d-afe2-e97fd2aee688" />
+
+<!-- -----------------------------------------------------------------------------------------
 ## STEP 3 FFN (overview) OLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
  
 <img width="300" height="55" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
@@ -162,7 +168,8 @@ Below shows
 
 
 
-<img width="738" height="189" alt="image" src="https://github.com/user-attachments/assets/38654c9a-ec72-49d4-b413-85cd06aa4cea" />
+<img width="738" height="189" alt="image" src="https://github.com/user-attachments/assets/38654c9a-ec72-49d4-b413-85cd06aa4cea" /> 
+------------------------------------------------------ -->
      
 <!-- Below shows how 
 - x1 (12288 scalars) is input to NN.
@@ -177,10 +184,6 @@ this creates a massive computational, encoding region.
 <img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
 -->
 
-
-NOTE: The FFN (to me) is the main part of the UFA. The most basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-
-<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
 
 
