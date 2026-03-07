@@ -2,12 +2,7 @@
 
 <br>
 
-NOTE: This page is a WIP (work in progress). Its quite complicated creating my own original way of explaining AI... its an iterative process. I think this page on 26.0307 is more or less correct.. but it needs CLEANUP!
-
-I love work that involves analysis, getting to the gist of complex topics.
-But AI (specifically GPT-3) has been a hard nut to crack.
-I've made great progress, but still work to do.
-*This page is a WIP; much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
+NOTE: This page is a WIP (work in progress). Its quite complicated creating my own original way of explaining AI... its an iterative process. I think this page on 26.0307 is more or less correct.. but it needs CLEANUP! much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
 
 I dont quite agree with some aspects of the accepted narratives about AI (especially for LLMs like GPT), about it (1) having intelligence, (2) what makes it tick, and (3) what exactly makes a computational binary algorithm worthy of the “AI inside” label. I spent a lot of time trying to understand those narratives, and only got more confused. Maybe I just missed something. In any case, this “Core AI concepts” is my OWN take on AI. 
