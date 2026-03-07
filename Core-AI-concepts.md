@@ -2,7 +2,7 @@
 
 <br>
 
-
+NOTE: This page is a WIP (work in progress). Its quite complicated creating my own original way of explaining AI... its an iterative process. I think this page on 26.0307 is more or less correct.. but it needs CLEANUP!
 
 I love work that involves analysis, getting to the gist of complex topics.
 But AI (specifically GPT-3) has been a hard nut to crack.
@@ -326,7 +326,7 @@ How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 
 
 **STOP TRYING TO VISUALIZE "GEOMETRY" !!**
 
-THis is a typical visualization of inference that you see. Many are 3d. The problem is they are totally confusing. The detector demo above shows that the resulting output value depends on the SUM of all h outputs. Therefore, if you try to make a 3d diagram showing the surfaces, you only get confused, because its too much to portray. 
+THis (left below) is a typical visualization of inference that you see. Many are 3d. The problem is they are totally confusing. The detector demo above shows that the resulting output value depends on the SUM of all h outputs (the areas inside the diagram on right show where the detection was positive... you cant possibly figure this out from the mosaic on the left). Therefore, if you try to make a 3d diagram showing the surfaces, you only get confused, because its too much to portray. 
 
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
