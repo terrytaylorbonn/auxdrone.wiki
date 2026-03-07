@@ -409,7 +409,40 @@ Docx #600.
 
 (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
 
-For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters
+## AH softmax
+
+https://www.geeksforgeeks.org/machine-learning/derivative-of-the-softmax-function-and-the-categorical-cross-entropy-loss/
+
+I dont quite understand the math.. but basically the loss function is a very simple math function (best for easy computing).
+
+<img width="550" height="496" alt="image" src="https://github.com/user-attachments/assets/c01f2646-0d10-42cc-9587-9907287f56ec" />
+
+
+## FFN training
+
+### W
+Assume W = 0.5 is the best fit. Then 
+as W goes to + infinity the square(slope) gets bigger.. 
+as W goes  to – infinity then the square(slope) gets bigger (but not quite as fast)
+these are the gradients.
+
+<img width="532" height="422" alt="image" src="https://github.com/user-attachments/assets/e3b8c060-a585-4edb-9a72-db8cb452deba" />
+
+ 
+### bias 
+All the 12288 gradients sum up linearly for an h neuron.
+Bias is added to the sum. 
+if bias = -2, the output I shifted right by 2.
+this means that sum does not go positive until the output >2.
+ 
+
+<img width="427" height="194" alt="image" src="https://github.com/user-attachments/assets/a4e4ede3-75f5-4f99-b0b9-404975daef42" />
+
+
+
+### For details 
+
+see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters
 - 5.1.4 
 - 19 LLM transformer training 
 
