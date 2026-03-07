@@ -17,7 +17,7 @@ See docx [#600_core_AI_concepts_.docx](https://drive.google.com/drive/folders/1-
 
 <img width="520" height="263" alt="image" src="https://github.com/user-attachments/assets/4ebed8d2-b6c5-4390-8a35-b1c1d1f894d2" />
 
-<br>
+<br><br>
 
 # #601 
 
