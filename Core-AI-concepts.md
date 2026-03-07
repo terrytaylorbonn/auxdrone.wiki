@@ -104,7 +104,9 @@ Each token has 12288 scalars that define everything about the token.
 <img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
        
  
-## STEP 2 AH
+## STEP 2 AH NEW
+
+The algorithm is quite complex. 
 
 AHs share info between related tokens.
 
@@ -112,17 +114,30 @@ AHs share info between related tokens.
  
 <img width="240" height="180" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
 
-The algorithm is quite complex. Following shows how AH is computed. 
+The handwritten diagram below shows what is happening in the second diagram below.
+
+<img width="329" height="196" alt="image" src="https://github.com/user-attachments/assets/58a7bce3-1860-4731-8dda-fcf200d9d18b" />
 
 <img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
+
+
+<!-- ------------------------------------------------------
+## xxx STEP 2 AH OLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+The algorithm is quite complex. Following shows how AH is computed. 
+<img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
+------------------------------------------------------- --> 
 
 ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 shows the notation I created that makes the details clear (GPT confirmed that my notation and text are correct).
 
 <img width="553" height="618" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" />
 
+In reality in GPT-3 there (I believe about 500 million AH connections for 2048 tokens (max size).
+
+<img width="579" height="241" alt="image" src="https://github.com/user-attachments/assets/dd599b70-dc15-49eb-9f5d-6c84fb6d04b1" />
+
        
  
-## STEP 3 FFN (overview) NEWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+## STEP 3 FFN (overview) NEW
  
 <img width="575" height="423" alt="image" src="https://github.com/user-attachments/assets/bc722252-9cec-4d8d-afe2-e97fd2aee688" />
 
@@ -277,7 +292,7 @@ x1 ... x12288 as inputs, each multiplied by its own weight W. Results added toge
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
  
-### y transistor
+#### y transistor
 
 h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
 
