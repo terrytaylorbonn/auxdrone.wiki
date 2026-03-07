@@ -325,7 +325,13 @@ How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 
 
 THis (left below) is a typical visualization of inference that you see. Many W*x plots are superimposed on each other, so its almost impossible to recognize the the end result is a single surface. The detector demo above shows that the resulting output value depends on the SUM of all h outputs (the areas inside the diagram on right show where the detection was positive. 
 
+
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+
+Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
+
+<img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
+
 
 ### 3.2.3 logic gates (h and y combined: AI logic gates)
 
@@ -424,7 +430,16 @@ I dont quite understand the math.. but basically the loss function is a very sim
 <img width="275" height="249" alt="image" src="https://github.com/user-attachments/assets/c01f2646-0d10-42cc-9587-9907287f56ec" />
 
 
+
 ## FFN training
+
+### About the 3d loss "hills and valleys" diagrams
+
+The loss function should be a 2d f(x) = (loss equation). But you often see these 3d visualizations. Not really such what these are supposed to be. Changing a single Wx will change the loss curve to some extent for all other Wx's. But this diagram shows apparently 2 inputs and output on the z axis. I still have not figure out the meaning. 
+
+https://youtu.be/qx7hirqgfuU?t=900 
+
+<img width="373" height="174" alt="image" src="https://github.com/user-attachments/assets/4f9854b0-8ff8-4b8d-aac2-e9c1f7ba9e47" />
 
 
 ### h layer W
