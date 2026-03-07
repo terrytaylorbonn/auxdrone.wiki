@@ -5,7 +5,7 @@
 NOTE: This page is a WIP (work in progress). Its my flavor of explaining how AI (GPT-3) works. Still needs work, but the outline is solid. Much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
 
-I dont agree that (1) AI has intelligence and I am not sure (2) what exactly makes a computational binary algorithm worthy of the “AI inside” label. The more I understood, the more those narratives confused me (Maybe I just missed something). 
+I dont agree that (1) AI has intelligence and I am not sure (2) what exactly makes a computational binary algorithm worthy of the “AI inside” label. The more I studied those narratives, the more they confused me (or maybe I just missed something). 
 
 https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
 
