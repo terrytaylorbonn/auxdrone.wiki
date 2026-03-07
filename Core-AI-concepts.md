@@ -16,7 +16,7 @@ This wiki page is my explanation of how AI (GPT-3) works (it still a work in pro
 - **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 - **3 The core functional components: "AI transistors", "AI detectors", and "AI logic gates"**. These are the basic components of AI.  
 
-#### Also good to know:
+#### Also good to understand:
 
 - **4 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed). The key developments were
   - 4.1 Binary computing based on integrated semiconductors
