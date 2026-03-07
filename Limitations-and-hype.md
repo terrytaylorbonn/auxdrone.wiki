@@ -15,7 +15,7 @@ TOC
 
 <br>
 
-# 0 Acceptable AI applications (only where approximate outputs are acceptable).
+# 0 Acceptable AI applications (only where approximate outputs are acceptable)
 
 
 AI can be used for such applications and perform so well not because AI has "intelligence" (it has none), but because AI implements UFAs (universal function approximators). **APPROXIMATORS** (AI algorithms can make a good output guess for an input combination it has never seen, based on a massive number of "training" input/ouput combinations that were used to program the AI model). AI can approximate any function, such as 
@@ -80,9 +80,18 @@ On 26.0303 after endless long chats with GPT we came to the conclusion that UFA 
 ## UFA 
 A transformer (TF) neural network (NN) inside an LLM can accept previously unseen combinations of tokens and still produce a correct response (most of the time). This is made possible by TF UFAs (and a few other GPU-based components). However, this power comes from probability and approximation, not exact computation. That means it can sometimes fail, even when the input is valid. Deterministic functions do not fail in this way, but the must be programmed (not trained) and the range of valid inputs is much more restricted. 
 
-## Common fascinating TF diagrams (that really dont tell you much about TFs)
+## Fascinating TF input/output diagrams (that in reality are only confusing)
 
-This from Welch labs. I had some long conversations with GPT about such diagrams.. will explain details later.
+The 3D demos below 
+- On the left: Superimposes many individual 3D plots of inference output components.
+- On the right: Plots training loss curves. 
+  - The z axis is loss squared. 
+  - I am not sure what the x,y axis are. Maybe x for one Wx, y for another Wx. Its meant to show that changes for one Wx causes changes of the loss curve for all Wx's (I've never seen a video that explains what the x,y axis are for).
+  - The problem is such a complex surface would only be generated in a TF with a massive number of Wx's. Which would require a massive number of x,y axis.  
+
+<!-- The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).
+
+I had some long conversations with GPT about such diagrams.. will explain details later. -->
 
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" />
 
