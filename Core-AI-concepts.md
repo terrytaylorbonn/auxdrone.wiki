@@ -2,10 +2,10 @@
 
 <br>
 
-NOTE: This page is a WIP (work in progress). Its quite complicated creating my own original way of explaining AI... its an iterative process. I think this page on 26.0307 is more or less correct.. but it needs CLEANUP! much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
+NOTE: This page is a WIP (work in progress). Its my own way of explaining AI. Still needs work, but the outline is solid. much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
 
-I dont quite agree with some aspects of the accepted narratives about AI (especially for LLMs like GPT), about it (1) having intelligence, (2) what makes it tick, and (3) what exactly makes a computational binary algorithm worthy of the “AI inside” label. I spent a lot of time trying to understand those narratives, and only got more confused. Maybe I just missed something. In any case, this “Core AI concepts” is my OWN take on AI. 
+I dont agree with the accepted narratives about AI (especially for LLMs like GPT), about it (1) having intelligence, (2) what makes it tick, and (3) what exactly makes a computational binary algorithm worthy of the “AI inside” label. The more I understood, the more those narratives confused me (Maybe I just missed something). 
 
 
 
@@ -14,13 +14,13 @@ I dont quite agree with some aspects of the accepted narratives about AI (especi
 
 ### TOC 
 
-#### The minimum you need to understand  
+#### The minimum you need to understand: 
 
 - **1 What is human intelligence?** Something magical that AI does not have. 
-- **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. It may be pure computational statistics, but AI has its own magic: Lightspeed signals and virtually unlimited power/size.
-- **3 The core functional components: "AI transistors", "AI detectors", and "AI logic gates"**. To me this concept is a more accurate explanation of how AI tools work.  
+- **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. Its just computational statistics. But AI does have its own magic: Lightspeed signals and virtually unlimited power/size.
+- **3 The core functional components: "AI transistors", "AI detectors", and "AI logic gates"**. To me these concepts best explain how AI works.  
 
-#### Also good to know  
+#### Also good to know:
 
 - **4 The last half century of development that has led to practical AI**. Its only recently become possible to implement this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
   - 4.1 Binary computing based on integrated semiconductors
