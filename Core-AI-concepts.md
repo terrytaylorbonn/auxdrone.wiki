@@ -83,7 +83,7 @@ Steps diagram.
 
 <img width="555" height="325" alt="image" src="https://github.com/user-attachments/assets/6b5e8707-50e3-49c1-bea3-2be3844cbf90" />
 
-For simplicity, I used example diagrams with 3 tokens input, AH (attention head), FFN.
+For simplicity, I use example diagrams with 3 tokens input.
 
 <img width="295" height="180" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
  
