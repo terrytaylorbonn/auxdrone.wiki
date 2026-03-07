@@ -8,10 +8,29 @@ Goal of this page is to explain what AI can not do. And to explain the hype and 
 <br>
 
 TOC 
+- 0 Acceptable AI applications (only where approximate outputs are acceptable).
 - 1 AI limitations. This is the most important thing to understand about AI if you plan to use it for anything critical.
 - 2 AI hype. AI gurus are feeding you hype. Constantly. Applications of AI based on misconceptions are costly (and sometimes dangerous) to the end user (Elon Musk's much-hyped FSD is a prime example). AI is very useful, and very difficult to understand; such a situation can be very profitable to AI insiders.
 - 3 Common misconceptions (errors) in AI videos.
 
+<br>
+
+# 0 Acceptable AI applications (only where approximate outputs are acceptable).
+
+
+AI can be used for such applications and perform so well not because AI has "intelligence" (it has none), but because AI implements UFAs (universal function approximators). **APPROXIMATORS** (AI algorithms can make a good output guess for an input combination it has never seen, based on a massive number of "training" input/ouput combinations that were used to program the AI model). AI can approximate any function, such as 
+- #1 INPUT = Sensor data / OUTPUT = Control signals for car (self-driving cars)
+- #2 INPUT = Sensor data / OUTPUT = Control signals for powerful electric actuators (humanoid robots)
+- #3 INPUT = Tokens (ASCII encodings of parts of words) / OUTPUT = Next token (LLMs)
+- #4 INPUT = Sensor data and mission goals / OUTPUT = Strategic advice and weapons system commands (Operation Epic Fury)
+
+Conclusions:
+- Using an approximator for #1, #2, and #4 can be fatal. 
+- Mistakes can NOT be tolerated for #1 and #2. 
+- AI usage is only acceptable for #3 and #4.
+
+
+<br>
 <br>
 
 
@@ -29,17 +48,6 @@ This diagram shows where the core "intelligence" is created and store in a TF.
 
 <img width="306" height="222" alt="image" src="https://github.com/user-attachments/assets/98749af2-070a-4518-976a-732930bc29db" />
 
-
-AI can be used for such applications and perform so well not because AI has "intelligence" (it has none), but because AI implements UFAs (universal function approximators). **APPROXIMATORS** (AI algorithms can make a good output guess for an input combination it has never seen, based on a massive number of "training" input/ouput combinations that were used to program the AI model). AI can approximate any function, such as 
-- #1 INPUT = Sensor data / OUTPUT = Control signals for car (self-driving cars)
-- #2 INPUT = Sensor data / OUTPUT = Control signals for powerful electric actuators (humanoid robots)
-- #3 INPUT = Tokens (ASCII encodings of parts of words) / OUTPUT = Next token (LLMs)
-- #4 INPUT = Sensor data and mission goals / OUTPUT = Strategic advice and weapons system commands (Operation Epic Fury)
-
-Conclusions:
-- Using an approximator for #1, #2, and #4 can be fatal. 
-- Mistakes can NOT be tolerated for #1 and #2. 
-- AI usage is only acceptable for #3 and #4.
 
 
 <br><br>
