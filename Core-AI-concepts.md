@@ -424,12 +424,9 @@ For details see the following.
 <img width="915" height="289" alt="image" src="https://github.com/user-attachments/assets/cf7b3e77-3563-4d16-aae0-204d2105e27d" />
 
 
-<img width="747" height="404" alt="image" src="https://github.com/user-attachments/assets/711f2289-e7c0-438e-ad7c-4d53f9c50321" />
+### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA 
 
-
-
-### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA (TODO)
-### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 14 Next big AI thing (JEPA robots; future book 2)
+<img width="904" height="588" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
 
 
 <br>
