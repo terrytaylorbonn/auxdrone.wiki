@@ -83,7 +83,7 @@ A transformer (TF) neural network (NN) inside an LLM can accept previously unsee
 ## Fascinating TF input/output diagrams (that in reality are only confusing)
 
 The 3D demos below 
-- On the left: Superimposes many individual 3D plots of inference output components.
+- On the left: Superimposes many individual 3D plots of inference output components. The resulting confusion needs no explanation.
 - On the right: Plots training loss curves. 
   - The z axis is loss squared. 
   - I am not sure what the x,y axis are. Maybe x for one Wx, y for another Wx. Its meant to show that changes for one Wx causes changes of the loss curve for all Wx's (I've never seen a video that explains what the x,y axis are for).
