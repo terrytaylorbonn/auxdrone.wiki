@@ -319,7 +319,7 @@ How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 
 
 <img width="734" height="718" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
 
-<br>
+<br><br>
 
 **STOP TRYING TO VISUALIZE INFERENCE "GEOMETRY" !!**
 
