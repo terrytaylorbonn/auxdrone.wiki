@@ -18,7 +18,7 @@ I dont quite agree with some aspects of the accepted narratives about AI (especi
 
 - **1 What is human intelligence?** Something magical that AI does not have. 
 - **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. It may be pure computational statistics, but AI has its own magic: Lightspeed signals and virtually unlimited power/size.
-- **3 The core functional components: "AI transistors" and "AI logic gates"** (implemented on GPU). To me this concept is a more accurate explanation of how AI tools work.  
+- **3 The core functional components: "AI transistors", "AI detectors", and "AI logic gates"**. To me this concept is a more accurate explanation of how AI tools work.  
 
 #### Also good to know  
 
