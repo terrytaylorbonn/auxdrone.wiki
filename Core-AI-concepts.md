@@ -2,7 +2,7 @@
 
 <br>
 
-This wiki page is my explanation of how AI (GPT-3) works (it still a work in progress (WIP), but the outline is solid).  I wrote this page because I do not agree with the established narratives about many aspects of AI. Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
+This wiki page is my explanation of how AI (GPT-3) works (it still a work in progress (WIP), but the outline is solid).  I wrote this page because I do not agree with the established narratives about how many aspects of AI are implemented. Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
 
 
