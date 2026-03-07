@@ -421,12 +421,12 @@ For details see the following.
 
 ### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 16 LLM analogies 
 
-<img width="915" height="289" alt="image" src="https://github.com/user-attachments/assets/cf7b3e77-3563-4d16-aae0-204d2105e27d" />
+<img width="570" height="205" alt="image" src="https://github.com/user-attachments/assets/cf7b3e77-3563-4d16-aae0-204d2105e27d" />
 
 
 ### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA 
 
-<img width="904" height="588" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
+<img width="630" height="410" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
 
 
 <br>
