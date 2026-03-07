@@ -293,7 +293,9 @@ Softmax (SM) creates “routes” only to strongly related tokens.
 
 ### 3.1.3 AH logic gates (none??)
 
+I believe there are no logic gates (like AND, XOR, etc in FFN).
 
+<br> 
 
 ## 3.2 FFN transistors, detectors, logic gates 
 
