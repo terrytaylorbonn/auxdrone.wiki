@@ -12,9 +12,9 @@ This wiki page is my explanation of how AI (GPT-3) works (it still a work in pro
 
 #### The minimum you need to understand: 
 
-- **1 What is human intelligence?** Something magical that AI does not have. 
-- **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. Its just computational statistics. But AI does have its own magic: Lightspeed signals and virtually unlimited power/size.
-- **3 The core functional components: "AI transistors", "AI detectors", and "AI logic gates"**. To me these concepts best explain how AI works.  
+- **1 What is human intelligence?** Something magical (that AI does not have). 
+- **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
+- **3 The core functional components: "AI transistors", "AI detectors", and "AI logic gates"**. These are the basic components of AI.  
 
 #### Also good to know:
 
@@ -43,8 +43,7 @@ Intelligence is the ability to understand things, imagine things, see relationsh
 
 # 2 How LLM AI really works (GPT-3) (transformer (TF) basics)
 
-The gist of how AH, FFN h layer, and (2) FFN y output layer work
-(inference only; for training see section 6). 
+This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 6). 
 
 See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for 
 - Ch1 "LLM basics" 
