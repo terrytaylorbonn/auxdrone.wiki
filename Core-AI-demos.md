@@ -8,6 +8,8 @@ I see basically 2 sets of demos for now
 
 I will probably start to do these demos after my return to USA 26.0325.
 
+<br>
+
 # #600
 
 See docx [#600_core_AI_concepts_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
@@ -15,7 +17,7 @@ See docx [#600_core_AI_concepts_.docx](https://drive.google.com/drive/folders/1-
 
 <img width="520" height="263" alt="image" src="https://github.com/user-attachments/assets/4ebed8d2-b6c5-4390-8a35-b1c1d1f894d2" />
 
-
+<br>
 
 # #601 
 
