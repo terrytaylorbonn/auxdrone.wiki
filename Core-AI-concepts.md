@@ -7,7 +7,7 @@ NOTE: This page is a WIP (work in progress). Its my flavor of explaining how AI 
 
 I dont agree that (1) AI has intelligence and I am not sure (2) what exactly makes a computational binary algorithm worthy of the “AI inside” label. The more I understood, the more those narratives confused me (Maybe I just missed something). 
 
-
+https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
 
 
 <br>
