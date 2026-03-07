@@ -142,7 +142,7 @@ A basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](ht
 
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
-In reality, there are 
+In reality, in GPT-3 there are 
 - x1… x12288 inputs to each h layer. 
 - 49152 (12288x4) total h layers (h1… h49152). 
 - y outputs y1..y12288. 
