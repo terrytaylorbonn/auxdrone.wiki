@@ -18,11 +18,11 @@ This wiki page is my explanation of how AI (GPT-3) works (it still a work in pro
 
 #### Also good to know:
 
-- **4 The last half century of development that has led to practical AI**. Its only recently become possible to implement this brute-force method (similar to how PC-based video was not possible until the CPUs became powerful enough; also 3D graphics required the GPU before it really worked).
+- **4 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed). The key developments were
   - 4.1 Binary computing based on integrated semiconductors
   - 4.2 AI based on binary computing
-- **5 Why TFs can be used for many types of applications** (not just for LLMs). Basically for any function that (1) is too complex to model with equations and (2) can be "trained" (programmed) using massive amounts of training data. Typically many inputs result in a single output (LLM generates a token; CNN recognizes bitmap objects, etc).
-- **6 Training (GPT-3) details** (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF is programmed; it is not capable of learning. 
+- **5 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
+- **6 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  
 
 <br>
 
