@@ -2,10 +2,10 @@
 
 <br>
 
-NOTE: This page is a WIP (work in progress). Its my own way of explaining AI. Still needs work, but the outline is solid. much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
+NOTE: This page is a WIP (work in progress). Its my flavor of explaining how AI (GPT-3) works. Still needs work, but the outline is solid. Much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
 
-I dont agree with the accepted narratives about AI (especially for LLMs like GPT), about it (1) having intelligence, (2) what makes it tick, and (3) what exactly makes a computational binary algorithm worthy of the “AI inside” label. The more I understood, the more those narratives confused me (Maybe I just missed something). 
+I dont agree that (1) AI has intelligence and I am not sure (2) what exactly makes a computational binary algorithm worthy of the “AI inside” label. The more I understood, the more those narratives confused me (Maybe I just missed something). 
 
 
 
