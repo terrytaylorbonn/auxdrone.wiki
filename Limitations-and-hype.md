@@ -17,15 +17,12 @@ TOC
 
 # 1 The limitations of AI (AI is not intelligent)
 
-The LLM TF basically implements a complex universal function approximator (UFA) that can 
-- Input text that does not exactly match any text it was trained on and 
-- Spit out valid response text (that is only 1 of an infinite number of possible valid responses).
-This process is based on massive statistical analysis computation. That is why AI requires nuclear power stations, while your brain requires 20W. 
-
+- The LLM TF basically implements a complex universal function approximator (UFA) that can 
+  - Input text that does not exactly match any text it was trained on and 
+  - Spit out valid response text (that is only 1 of an infinite number of possible valid responses).
+  - This process is based on massive statistical analysis computation. That is why AI requires nuclear power stations, while your brain requires 20W. 
 - The heart of an LLM is the transformer (TF). A TF is a UFA (universal function **approximator**) that produces outputs based on statistical analysis of inputs. While "approximators" have advantages, the drawbacks should be obvious.
-
 - LLMs are programmed (not trained; they do not learn).
-
 - LLM have no Intelligence
 
 This diagram shows where the core "intelligence" is created and store in a TF.
