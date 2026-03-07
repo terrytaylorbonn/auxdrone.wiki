@@ -415,7 +415,7 @@ https://www.geeksforgeeks.org/machine-learning/derivative-of-the-softmax-functio
 
 I dont quite understand the math.. but basically the loss function is a very simple math function (best for easy computing).
 
-<img width="550" height="496" alt="image" src="https://github.com/user-attachments/assets/c01f2646-0d10-42cc-9587-9907287f56ec" />
+<img width="275" height="249" alt="image" src="https://github.com/user-attachments/assets/c01f2646-0d10-42cc-9587-9907287f56ec" />
 
 
 ## FFN training
