@@ -420,7 +420,8 @@ I dont quite understand the math.. but basically the loss function is a very sim
 
 ## FFN training
 
-### W
+
+### h layer W
 Assume W = 0.5 is the best fit. Then 
 as W goes to + infinity the square(slope) gets bigger.. 
 as W goes  to – infinity then the square(slope) gets bigger (but not quite as fast)
@@ -429,15 +430,21 @@ these are the gradients.
 <img width="532" height="422" alt="image" src="https://github.com/user-attachments/assets/e3b8c060-a585-4edb-9a72-db8cb452deba" />
 
  
-### bias 
+### h layer bias ??
 All the 12288 gradients sum up linearly for an h neuron.
 Bias is added to the sum. 
 if bias = -2, the output I shifted right by 2.
 this means that sum does not go positive until the output >2.
  
+### h layer GELU ??
 
 <img width="427" height="194" alt="image" src="https://github.com/user-attachments/assets/a4e4ede3-75f5-4f99-b0b9-404975daef42" />
 
+### y (output) layer W
+
+<img width="599" height="519" alt="image" src="https://github.com/user-attachments/assets/abd69704-3d1f-4a2c-9f56-85f5b397e3c0" />
+
+### y (output) layer b (??)
 
 
 ### For details 
