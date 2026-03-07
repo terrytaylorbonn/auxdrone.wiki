@@ -122,7 +122,18 @@ The algorithm is quite complex. Following shows how AH is computed.
 
        
  
-## STEP 3 FFN (overview)
+## STEP 3 FFN (overview) NEWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+ 
+<img width="575" height="423" alt="image" src="https://github.com/user-attachments/assets/bc722252-9cec-4d8d-afe2-e97fd2aee688" />
+
+In reality, there are 
+- x1… x12288 inputs to each h layer. 
+- 49152 (12288x4) total h layers (h1… h49152). 
+- y outputs y1..y12288. 
+
+A super massive computational surface.
+
+## STEP 3 FFN (overview) OLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
  
 <img width="300" height="55" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
 
@@ -134,12 +145,7 @@ Below shows
 - 2 hidden layer neurons (h1, h2).  
 - y1 (12288) is the output. 
 
-In reality, there are 
-- x1… x12288 inputs to each h layer. 
-- 49152 (12288x4) total h layers (h1… h49152). 
-- y outputs y1..y12288. 
 
-A super massive computational surface.
 
 <img width="738" height="189" alt="image" src="https://github.com/user-attachments/assets/38654c9a-ec72-49d4-b413-85cd06aa4cea" />
      
