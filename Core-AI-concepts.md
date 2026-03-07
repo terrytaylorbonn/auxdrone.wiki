@@ -52,17 +52,17 @@ See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1
 
 
 TOC
-- Overview diagram
-- STEP 1 initial embedding
-- STEP 2 AH
-- STEP 3 FFN (overview)
-- STEP 4 95 more layers / Simple Emergent Structure develops
-- STEP 5 (after layer 96) predict next token from final state
-- STEP 6 then start whole process all over at STEP 1 (with new token appended)
+- 2.0 Overview diagram
+- STEP 2.1 initial embedding
+- STEP 2.2 AH
+- STEP 2.3 FFN (overview)
+- STEP 2.4 95 more layers / Simple Emergent Structure develops
+- STEP 2.5 (after layer 96) predict next token from final state
+- STEP 2.6 then start whole process all over at STEP 1 (with new token appended)
 
 
 
-## Overview diagram
+## 2.0 Overview diagram
 
 
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
@@ -83,7 +83,7 @@ For simplicity, I use example diagrams with 3 tokens as input.
 <img width="295" height="180" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
  
  
-## STEP 1 initial embedding
+## STEP 2.1 initial embedding
 
 Input 3 tokens (3 sets of about 1-6 ASCII numbers). These are converted to 12288 FP numbers per token (embedding).
  
@@ -96,7 +96,7 @@ Each token has 12288 scalars that define everything about the token.
 The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
        
  
-## STEP 2 AH NEW (insider hidden layers)
+## STEP 2.2 AH NEW (insider hidden layers)
 
 The algorithm is quite complex. 
 
@@ -129,7 +129,7 @@ In reality in GPT-3 there (I believe about 500 million AH connections for 2048 t
 
        
  
-## STEP 3 FFN (overview) NEW
+## STEP 2.3 FFN (overview) NEW
  
 NOTE: The FFN (to me) is the main part of the UFA. "3.2.2 detectors" of this wiki page shows a simple 2 x, 4 h, and 1 y FFN. 
 
@@ -181,7 +181,7 @@ this creates a massive computational, encoding region.
 
 
 
-## STEP 4 95 more layers / Simple Emergent Structure develops
+## STEP 2.4 95 more layers / Simple Emergent Structure develops
 
 - Repeat the above loop 95 times. 
 - The 12288 scalars that define each token state “interact” during these 96 layers.
@@ -217,13 +217,13 @@ Final
 
      
  
-## STEP 5 (after layer 96) predict next token from final state
+## STEP 2.5 (after layer 96) predict next token from final state
 https://youtu.be/wjZofJX0v4M?t=1317 
  
 <img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
 
  
-## STEP 6 then start whole process all over at STEP 1 (with new token appended)
+## STEP 2.6 Then start whole process all over at STEP 2.1 (with new token appended)
 Until the TF or the agent stops the generation of tokens.
  
 <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
@@ -262,13 +262,13 @@ That combination is what allows transformers to build complex reasoning structur
 
 ### TOC 
 - 3.1 AH 
-  - transistors
-  - detectors
-  - logic gates
+  - 3.1.1 transistors
+  - 3.1.2 detectors
+  - 3.1.3 logic gates
 - 3.2 FFN 
-  - transistors
-  - detectors
-  - logic gates
+  - 3.2.1 transistors
+  - 3.2.2 detectors
+  - 3.2.3 logic gates
 
 
 ## 3.1 AH
