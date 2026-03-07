@@ -102,7 +102,7 @@ This project forms the foundation for future work. Planned directions include fo
 
 <br><br>
 
-*The "Aux" in "Auxdrone" is part of the name of an NGO I was working with that was active in Ukraine.*
+*Note: "Aux" or "Auxdrone" appears in various URLs in this Wiki. "Aux" is part of the name of an NGO I was working with that was active in Ukraine building drones.*
 
 <!-- ############################################################################################## -->
 <!-- ############################################################################################## -->
