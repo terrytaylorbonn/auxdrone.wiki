@@ -47,7 +47,7 @@ Intelligence is the ability to understand things, imagine things, see relationsh
 
 # 2 How LLM AI really works (GPT-3) (transformer (TF) basics)
 
-The gist of how (0) AH, (1) FFN h layer, and (2) FFN y output layer work
+The gist of how AH, FFN h layer, and (2) FFN y output layer work
 (inference only; for training see section 6). 
 
 See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for 
