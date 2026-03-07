@@ -300,8 +300,25 @@ h1 ... x49152 as inputs, each multiplied by its own weight W. Results added toge
  
 ### 3.2.2 detectors  
 
+Following diagram shows how to create a simple detector. For
+- x1 h1
+  - The Wx1 line with GELU. 
+  - That line inverted (W < 0).
+  - Add bias. For x1 < ~1 we get output.
+- x1 h2 same, except W > 0. 
+- x2 h3,h4 do the same but for x2
+
+If input these all to y, then they only positie where they all add up >0. 
+
+How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 y the actual outputs are not simple 2-planes like what I showed above. and they are not all around the origin. Need to check this with GPT.
+
 <img width="734" height="718" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
 
+**STOP TRYING TO VISUALIZE "GEOMETRY" !!**
+
+THis is a typical visualization of inference that you see. Many are 3d. The problem is they are totally confusing. The detector demo above shows that the resulting output value depends on the SUM of all h outputs. Therefore, if you try to make a 3d diagram showing the surfaces, you only get confused, because its too much to portray. 
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
 ### 3.2.3 logic gates (h and y combined: AI logic gates)
 
