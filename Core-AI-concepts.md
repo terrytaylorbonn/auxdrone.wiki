@@ -260,6 +260,7 @@ Your analogy actually captures this well:
 That combination is what allows transformers to build complex reasoning structures over many layers.
 
 
+
 ### TOC 
 - 3.1 AH 
   - 3.1.1 Transistors (matrix math)
@@ -287,6 +288,10 @@ This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
 
 ### 3.1.2 AH detectors (QK + Softmax)
+
+Softmax ref: https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
+
+
 
 - QK determines how much one token (128 dims) influences another token (the 128 dim V matrix is added to target token).  
 - Softmax (SM) zeroes out the influence of all but 1-3 strongly related tokens (similar to how GELU zeroes out the influence of negative sums).
@@ -489,9 +494,6 @@ see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag
 
 <br>
 <br>
-
-
-https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
 
 
 
