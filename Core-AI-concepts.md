@@ -188,7 +188,7 @@ this creates a massive computational, encoding region.
 
 ## STEP 4 95 more layers / Simple Emergent Structure develops
 
-- Repeat the above loop 96 times. 
+- Repeat the above loop 95 times. 
 - The 12288 scalars that define each token state “interact” during these 96 layers.
 - Inside those 12288 scalars an “emergent structure” is created.
 
