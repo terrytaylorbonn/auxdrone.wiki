@@ -411,20 +411,25 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 # 5 Why TFs can be used for many types of applications (not just for LLMs)
 
-The analogous similarites of AI GPU algorithms for different types of apps
+The analogous similarites of AI GPU algorithms for different types of apps (basic idea: for example, CNN and TF similarities).
+For details see the following.
 
-(basic idea: for example, CNN and TF similarities)
 
-For details see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters
-- 15a Other UFA (TODO)
-- 14 Next big AI thing (JEPA robots; future book 2)
-- 16 LLM analogies 
+### Docx #600
+
+<img width="558" height="241" alt="image" src="https://github.com/user-attachments/assets/241e2c68-4413-4ffb-9da3-d538d35ccc00" />
+
+### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 16 LLM analogies 
+
+<img width="915" height="289" alt="image" src="https://github.com/user-attachments/assets/cf7b3e77-3563-4d16-aae0-204d2105e27d" />
+
 
 <img width="747" height="404" alt="image" src="https://github.com/user-attachments/assets/711f2289-e7c0-438e-ad7c-4d53f9c50321" />
 
-Docx #600.
 
-<img width="558" height="241" alt="image" src="https://github.com/user-attachments/assets/241e2c68-4413-4ffb-9da3-d538d35ccc00" />
+
+### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA (TODO)
+### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 14 Next big AI thing (JEPA robots; future book 2)
 
 
 <br>
