@@ -319,9 +319,9 @@ How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 
 
 <img width="734" height="718" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
 
-**STOP TRYING TO VISUALIZE "GEOMETRY" !!**
+**STOP TRYING TO VISUALIZE INFERENCE "GEOMETRY" !!**
 
-THis (left below) is a typical visualization of inference that you see. Many are 3d. The problem is they are totally confusing. The detector demo above shows that the resulting output value depends on the SUM of all h outputs (the areas inside the diagram on right show where the detection was positive... you cant possibly figure this out from the mosaic on the left). Therefore, if you try to make a 3d diagram showing the surfaces, you only get confused, because its too much to portray. 
+THis (left below) is a typical visualization of inference that you see. Many W*x plots are superimposed on each other, so its almost impossible to recognize the the end result is a single surface. The detector demo above shows that the resulting output value depends on the SUM of all h outputs (the areas inside the diagram on right show where the detection was positive. 
 
 <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 
