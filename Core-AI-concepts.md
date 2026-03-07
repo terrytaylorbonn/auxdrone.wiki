@@ -5,7 +5,7 @@
 
 
 I love work that involves analysis, getting to the gist of complex topics.
-But AI has been a hard nut to crack.
+But AI (specifically GPT-3) has been a hard nut to crack.
 I've made great progress, but still work to do.
 *This page is a WIP; much of the content taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
@@ -88,23 +88,25 @@ Steps diagram.
 
 <img width="555" height="325" alt="image" src="https://github.com/user-attachments/assets/6b5e8707-50e3-49c1-bea3-2be3844cbf90" />
 
-3 tokens input, AH (attention head), FFN.
+For simplicity, I used example diagrams with 3 tokens input, AH (attention head), FFN.
 
 <img width="295" height="180" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
  
  
 ## STEP 1 initial embedding
 
-Input 3 tokens.
+Input 3 tokens (3 sets of about 1-6 ASCII numbers). These are converted to 12288 FP numbers per token (embedding).
  
 <img width="96" height="81" alt="image" src="https://github.com/user-attachments/assets/a6dc476c-7e82-491f-a6ff-0cef985a65b7" /> <img width="355" height="65" alt="image" src="https://github.com/user-attachments/assets/1cb47f72-10f7-4d77-80e7-5fde1cb6ac7d" />
 
 Each token has 12288 scalars that define everything about the token.
 
 <img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
+
+The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
        
  
-## STEP 2 AH NEW
+## STEP 2 AH NEW (insider hidden layers)
 
 The algorithm is quite complex. 
 
@@ -139,7 +141,9 @@ In reality in GPT-3 there (I believe about 500 million AH connections for 2048 t
  
 ## STEP 3 FFN (overview) NEW
  
-NOTE: The FFN (to me) is the main part of the UFA. "3.2.2 detectors" of this wiki page shows a simple 2 x, 4 h, and 1 y FFN. A basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+NOTE: The FFN (to me) is the main part of the UFA. "3.2.2 detectors" of this wiki page shows a simple 2 x, 4 h, and 1 y FFN. 
+
+A basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
 
@@ -187,20 +191,23 @@ this creates a massive computational, encoding region.
 
 
 
-
 ## STEP 4 95 more layers / Simple Emergent Structure develops
-Repeat the above loop 96 times.
- 
+
+- Repeat the above loop 96 times. 
+- The 12288 scalars that define each token state “interact” during these 96 layers.
+- Inside those 12288 scalars an “emergent structure” is created.
+
+### this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
+See “#514 Simple emergent structure (as layers progress)”.
+
 <img width="560" height="211" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
 
 
+During these 96 loops, 
 (LLM Attention Across Layers)
-See “#514 Simple emergent structure (as layers progress)”
-The 12288 scalars that define each token state “interact” during these 96 layers.
-Inside those 12288 scalars an “emergent structure” is created.
-### this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
+
   
-First
+First (the 12288 means the 12288 number for each token are being (1) AH shared and (2) FFN detected within a token. 
  
 <img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
 
