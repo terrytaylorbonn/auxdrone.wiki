@@ -30,13 +30,9 @@ The goals of this section are to
 came from the recent Youtube video ["The Era of AI Warfare Begins"](https://www.youtube.com/watch?v=LAKY3Ewb3M0): 
 - *"What would the world be like if the outcome of war no longer depended on the number of tanks, but on the speed of algorithm iteration? This video takes you behind the scenes to uncover the truth behind Operation Fury, the epic operation that shocked the world in 2026. We will dissect the Silicon Valley kill chain comprised of Palantir, OpenAI, SpaceX, and Anduril, to see how AI can compress 100 days of work into 90 minutes and complete global cross-domain command synchronization within 200 milliseconds. When Silicon Valley's "software thinking" collides with the steel behemoth of the Pentagon, this ultimate game of technological sovereignty, ethical red lines, and geopolitics officially ushers in a chaotic era where algorithms define power.*
 
-
-<br>
-
 ### The inspiration for the expression "AI inside"
  
 came from the "Intel inside" ad campaign of the 1990's. From GEMINI:
-
 
 <img width="606" height="165" alt="image" src="https://github.com/user-attachments/assets/d612552b-70e7-4ef5-b7fe-e466e54c0cba" />
 
