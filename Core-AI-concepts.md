@@ -262,13 +262,13 @@ That combination is what allows transformers to build complex reasoning structur
 
 ### TOC 
 - 3.1 AH 
-  - 3.1.1 transistors (matrix math)
-  - 3.1.2 detectors (Softmax)
-  - 3.1.3 logic gates (none??)
+  - 3.1.1 Transistors (matrix math)
+  - 3.1.2 Detectors (QK + Softmax)
+  - 3.1.3 Logic gates (none??)
 - 3.2 FFN 
-  - 3.2.1 transistors
-  - 3.2.2 detectors
-  - 3.2.3 logic gates 
+  - 3.2.1 Transistors
+  - 3.2.2 Detectors
+  - 3.2.3 Logic gates 
 
 
 ## 3.1 AH
@@ -286,19 +286,20 @@ This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 
 
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
 
-### 3.1.2 AH detectors (Softmax)
+### 3.1.2 AH detectors (QK + Softmax)
 
-Softmax (SM) creates “routes” only to the 1-3 strongly related tokens.
+- QK determines how much one token (128 dims) influences another token (the 128 dim V matrix is added to target token).  
+- Softmax (SM) zeroes out the influence of all but 1-3 strongly related tokens (similar to how GELU zeroes out the influence of negative sums).
 
-### 3.1.3 AH logic gates (none??)
+### 3.1.3 AH Logic gates (none??)
 
-I believe there are no logic gates (like AND, XOR, etc in FFN).
+I believe there are no logic gates (like AND, XOR, etc in FFN). There are no hidden layers within AH itself (??).
 
 <br> 
 
 ## 3.2 FFN transistors, detectors, logic gates 
 
-### 3.2.1 transistors 
+### 3.2.1 FFN transistors 
 
 #### h transistor
 
@@ -312,7 +313,7 @@ h1 ... x49152 as inputs, each multiplied by its own weight W. Results added toge
 
 <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
  
-### 3.2.2 detectors  
+### 3.2.2 FFN detectors  
 
 Following diagram shows how to create a simple detector. For
 - x1 h1
@@ -342,7 +343,7 @@ Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
 <img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
 
-### 3.2.3 logic gates (h and y combined: AI logic gates)
+### 3.2.3 FFN logic gates (h and y combined: AI logic gates)
 
 Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
  
