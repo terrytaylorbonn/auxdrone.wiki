@@ -247,10 +247,10 @@ That combination is what allows transformers to build complex reasoning structur
 
 ### TOC 
 - 3.1 AH transistors
-- 3.2 FFN transistors and logic gates
-  - h transistor
-  - y transistor
-  - h and y combined: AI logic gates
+- 3.2 FFN 
+  - transistors
+  - detectors
+  - logic gates
 
 
 ## 3.1 AH transistors
@@ -267,23 +267,28 @@ AH is based on Wx + b computations similar to those for FFN with Softmax (not GE
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
 
 
-## 3.2 FFN transistors and logic gates
+## 3.2 FFN transistors, detectors, logic gates 
 
-### h transistor
+### 3.2.1 transistors 
+
+#### h transistor
 
 x1 ... x12288 as inputs, each multiplied by its own weight W. Results added together, bias added to sum, then that result put through GELU.
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
  
-
 ### y transistor
 
 h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
 
 <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
  
- 
-### h and y combined: AI logic gates
+### 3.2.2 detectors  
+
+<img width="734" height="718" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
+
+
+### 3.2.3 logic gates (h and y combined: AI logic gates)
 
 Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
  
