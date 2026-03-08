@@ -38,7 +38,7 @@ Phase 2 [LLM stacks](AI-stacks) (2024-2025)
   - [Tech (MERN) stacks](Tech-stacks)
 -->
 
-Phase 3 [Robotic intelligence](Robotic-AI-demos)
+Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
 
 **Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0309**
 
