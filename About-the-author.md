@@ -1,4 +1,4 @@
-26.0226 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0308 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -13,10 +13,19 @@
 
 ## 1 Professional focus
 
+Research focus (2026)
+Current interests:
+- transformer architecture fundamentals
+- AI system design
+- agent-based AI systems
+- practical deployment of LLM technologies
+
+<!--
 Teaming up with AI tools to 
 - build and deploy demo AI apps and
 - write detailed documentation (in various formats) that
 - reveal the gist of AI. 
+-->
 
 My AI activities for the past 3 years and plans for the future are summarized on the [wiki home page](https://github.com/terrytaylorbonn/auxdrone/wiki) as 4 phases
 - 1 (2023-2024): [AI Drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)
