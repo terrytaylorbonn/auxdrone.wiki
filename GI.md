@@ -1,4 +1,14 @@
-26.0218 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0309 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+
+<br>
+
+### 26.0309 An interesting twist... brain cells as computational platform
+
+https://www.zerohedge.com/technology/scientists-train-lab-grown-human-brain-cells-play-doom
+
+<img width="403" height="506" alt="image" src="https://github.com/user-attachments/assets/baf46bc4-8c69-4d73-8ddb-3c974b4d2f09" />
+
 
 <br>
 
