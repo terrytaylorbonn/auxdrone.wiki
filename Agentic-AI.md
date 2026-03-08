@@ -1,6 +1,9 @@
-26.0308 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0309 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
+
+26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
+
 
 26.0220-21 just thinking..... 
 
