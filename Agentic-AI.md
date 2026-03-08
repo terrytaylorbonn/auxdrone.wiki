@@ -22,7 +22,7 @@ https://lnkd.in/gbVmQ-Ck. "Two operations in early 2026 shocked global military 
 <br>
 <br>
 
-## 26.0220-21 just thinking..... 
+# 26.0220-21 just thinking..... 
 
 TOC 
 - 1 Main concepts (P3b as an evolution of phases 1,2,3)
@@ -40,7 +40,7 @@ TOC
 <br/>
 
 
-# 1 Main concepts (P3b as an evolution of phases 1,2,3)
+## 1 Main concepts (P3b as an evolution of phases 1,2,3)
 
 The idea is This phase P3b will be focused on agentic AI (what I jokingly refer to as eRobotic AI). My thinking:
 
@@ -69,7 +69,7 @@ This is just my thinking... trying to put together a big conceptual picture here
 
 <br/>
 
-# 2 Diagrams, details
+## 2 Diagrams, details
 
 
 
@@ -150,7 +150,7 @@ https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-
 
 
 
-## Colby Adcock description (from the LinkedIN post; and my comments)
+### Colby Adcock description (from the LinkedIN post; and my comments)
 
 Just like AI agents are transforming the digital world, Fury Orchestrator brings that same agentic intelligence into the physical world for the U.S. warfighter. **ME: AI agents only simulate intelligence. Based on UFAs. That is a CRITICAL distinction.**
 
@@ -180,7 +180,7 @@ It keeps the human at the center, but enables one operator to direct coordinated
 
 --------------
 
-# 3 P3b — Agentic (eRobotic) Demo Roadmap (GPT)
+## 3 P3b — Agentic (eRobotic) Demo Roadmap (GPT)
 
 Goal: add an executive layer above your P3 world-model stack.
 Think: planner of planners, not a chatbot.
