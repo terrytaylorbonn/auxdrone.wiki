@@ -6,7 +6,9 @@
 
 <br><br>
 
-## Palantir.. how it works, why it works. Model independence. The ultimate AI agents. 
+# Palantir
+
+## how it works, why it works. Model independence. The ultimate AI agents. 
 
 The key: ontology. Since the UFA is an approximator, we lessen the chance of errors by limiting the world view. We make reality more granular. https://www.supplychaintoday.com/palantir-ontology-overview/
 
