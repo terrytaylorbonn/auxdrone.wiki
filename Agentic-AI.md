@@ -1,4 +1,4 @@
-26.0221 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0308 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -9,6 +9,13 @@ TOC
 - 2 Diagrams, details
 - 3 P3b — Agentic (eRobotic) Demo Roadmap (GPT)
 - 4 GPT assessment of my idea (agrees)
+
+26.0308 GPT: If you add even 2–3 small agent demos to your wiki, such as:
+- an AI research assistant agent
+- an automated document analysis agent
+- a multi-tool workflow agent
+
+
 
 <br/>
 
