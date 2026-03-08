@@ -10,9 +10,11 @@ https://lnkd.in/gbVmQ-Ck. "Two operations in early 2026 shocked global military 
 
 <img width="705" height="157" alt="image" src="https://github.com/user-attachments/assets/f23be520-11cd-4ddc-acf6-77a97fef1f0c" />
 
+<img width="390" height="190" alt="image" src="https://github.com/user-attachments/assets/50bd5779-a474-4eef-a958-40644b5f7639" />
+
 
 <br>
-
+<br>
 
 26.0220-21 just thinking..... 
 
