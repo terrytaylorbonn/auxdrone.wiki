@@ -6,6 +6,11 @@
 
 
 ### Palantir.. how it works, why it works. Model independence. The ultimate AI agents. 
+
+The key: ontology. Since the UFA is an approximator, we lessen the chance of errors by limiting the world view. We make reality more granular. https://www.supplychaintoday.com/palantir-ontology-overview/
+
+
+
 https://lnkd.in/gbVmQ-Ck. "Two operations in early 2026 shocked global military experts: the Caracas raid and Operation Epic Fury. This was not only a victory for AI, but also a complete rewriting of the rules of warfare. But you may not know that behind this AI war, the real winner wasn't OpenAI or Anthropic, the developers of the models, but the mysterious company that provided the underlying "skeleton"—Palantir."  https://www.linkedin.com/posts/activity-7436522849521115137-WpNX
 
 <img width="705" height="157" alt="image" src="https://github.com/user-attachments/assets/f23be520-11cd-4ddc-acf6-77a97fef1f0c" />
