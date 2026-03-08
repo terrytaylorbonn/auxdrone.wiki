@@ -5,6 +5,15 @@
 26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
 
 
+### Palantir.. how it works, why it works. Model independence. The ultimate AI agents. 
+https://lnkd.in/gbVmQ-Ck. "Two operations in early 2026 shocked global military experts: the Caracas raid and Operation Epic Fury. This was not only a victory for AI, but also a complete rewriting of the rules of warfare. But you may not know that behind this AI war, the real winner wasn't OpenAI or Anthropic, the developers of the models, but the mysterious company that provided the underlying "skeleton"—Palantir."
+
+<img width="705" height="157" alt="image" src="https://github.com/user-attachments/assets/f23be520-11cd-4ddc-acf6-77a97fef1f0c" />
+
+
+<br>
+
+
 26.0220-21 just thinking..... 
 
 TOC 
