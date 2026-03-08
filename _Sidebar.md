@@ -44,7 +44,7 @@ Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-A
 
 Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
 
-Phase 5 [GI](GI) 
+Phase 5 [GI](GI) 26.0309
 
 
 
