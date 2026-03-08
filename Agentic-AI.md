@@ -300,7 +300,7 @@ Not AGI — but architecturally real.
 
 --------------
 
-# 4 GPT assessment of my idea (agrees)
+## 4 GPT assessment of my idea (agrees)
 
 GPT: Here’s a clean P3b wiki page draft you can paste as-is, with your framing kept intact but tightened into something “wiki-ready.”
 ________________________________________
