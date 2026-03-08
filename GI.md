@@ -3,7 +3,7 @@
 
 <br>
 
-### 26.0309 An interesting twist... brain cells as computational platform
+### 26.0309 Brain cells as computational platform
 
 Something I did not know was being research. Instead of an electronic platform, just tuse brain cells as the platform.
 
