@@ -11,10 +11,8 @@
 <br/>
 
 
-## 1 Professional focus
+## 1 Research focus (2026)
 
-Research focus (2026)
-Current interests:
 - transformer architecture fundamentals
 - AI system design
 - agent-based AI systems
