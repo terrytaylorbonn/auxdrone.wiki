@@ -1,4 +1,4 @@
-26.0309 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0310 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -9,6 +9,14 @@
 <br>
 
 # Palantir
+
+## AI OS: Palantir MIL compared to POSIX
+
+GPT likes my analogy. Interesting conversation in [Lab notes docx #600 (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+<img width="460" height="120" alt="image" src="https://github.com/user-attachments/assets/ef33299a-5607-476f-926d-fa62e41aa5ef" />
+
+
 
 ## how it works, why it works. Model independence. The ultimate AI agents. 
 
