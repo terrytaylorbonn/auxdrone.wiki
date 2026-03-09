@@ -1,8 +1,11 @@
 26.0104 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+# 26.0310 I discovered that these links are BROKEN... I renamed some files, moved things around... will fix these links soon
+
+
 # ZAI 2.2c AI LLM stacks
 
-26.0215 taken out of right sidebar (THESE LINKS ARE STALE...)
+26.0215 taken out of right sidebar 
 
 - 2.2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)
 - 2.3 [Youtube demos (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Youtube-demos)
