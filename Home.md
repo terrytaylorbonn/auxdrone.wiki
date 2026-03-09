@@ -2,18 +2,18 @@
 
 <br>
 
-This wiki documents my work with AI (see the [wiki video summary](https://www.youtube.com/watch?v=FPmAVaKj46U)). I alone (with the help of ChatGPT) determined the structure, content, and main concepts. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+This wiki documents my work with artificial intelligence (see the [wiki video summary](https://www.youtube.com/watch?v=FPmAVaKj46U)). The structure, content, and main concepts were developed independently, with assistance from ChatGPT as a research and learning tool. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 <br>
 
 ### What is [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)? 
-While going through the 5 AI dev phases listed below (my own AI dev plan) during past 2+ years, I kept asking myself what were the mininum requirements for a binary application (binary logic running on binary transistors) to earn the label of "AI inside"? [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts) answers this question in the simplest way possible.
+While working through the five AI development phases listed below (my personal AI development plan) over the past two years, I repeatedly asked a simple question: what are the minimum requirements for an application to legitimately claim “AI inside”? The concept of [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts) answers this question in the simplest way possible.
 
 <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
 ### Agent-based systems that leverage core AI (ohase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI))
 
-My core focus is designing agent-based AI systems that leverage the capabilities of modern foundation models and structured world representations. Practical systems that interact reliably with real-world environments.
+My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
 <!-- <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" /> -->
 
