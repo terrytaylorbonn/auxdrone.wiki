@@ -4,7 +4,7 @@
 
 26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
 
-<br><br>
+<br>
 
 # Palantir
 
