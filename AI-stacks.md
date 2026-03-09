@@ -1,8 +1,9 @@
 26.0104 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 # 26.0310 I discovered that links on this page are BROKEN... 
-## I renamed some files, moved things around... will fix these links soon
+I renamed some files, moved things around... will fix these links soon
 
+<br>
 
 # ZAI 2.2c AI LLM stacks
 
