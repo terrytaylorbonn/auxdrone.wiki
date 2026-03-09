@@ -14,7 +14,7 @@
 
 GPT likes my analogy. Interesting conversation in [Lab notes docx #600 (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-<img width="890" height="180" alt="image" src="https://github.com/user-attachments/assets/ef33299a-5607-476f-926d-fa62e41aa5ef" />
+<img width="820" height="180" alt="image" src="https://github.com/user-attachments/assets/ef33299a-5607-476f-926d-fa62e41aa5ef" />
 
 
 
