@@ -11,7 +11,7 @@ While going through the 5 AI dev phases listed below (my own AI dev plan) during
 
 <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
-### Agent-based systems that leverage core AI (phase 3b)
+### Agent-based systems that leverage core AI (ohase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI))
 
 Designing agent-based AI systems that leverage the capabilities of modern foundation models and structured world representations. Building practical systems that interact reliably with real-world environments.
 
