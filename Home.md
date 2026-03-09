@@ -1,4 +1,4 @@
-26.0308 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0309 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -11,6 +11,9 @@ While going through the 5 AI dev phases listed below (my own AI dev plan) during
 
 <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
+### Agent-based systems that leverage core AI (phase 3b)
+
+Designing agent-based AI systems that leverage the capabilities of modern foundation models and structured world representations. Building practical systems that interact reliably with real-world environments.
 
 <!-- <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" /> -->
 
