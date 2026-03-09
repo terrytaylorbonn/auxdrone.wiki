@@ -2,9 +2,7 @@
 
 <br>
 
-*From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):*
-
-<img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" />
+*From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" />
 
 
 This wiki page is my explanation of how AI (GPT-3) works (it still a work in progress (WIP), but the outline is solid).  I wrote this page because I do not agree with the established narratives about how many aspects of AI are implemented. Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
