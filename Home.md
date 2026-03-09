@@ -2,7 +2,7 @@
 
 <br>
 
-This wiki documents my work with artificial intelligence (see the [wiki video summary](https://www.youtube.com/watch?v=FPmAVaKj46U)). The structure, content, and main concepts were developed independently, with assistance from ChatGPT as a research and learning tool. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
+This wiki documents my work with artificial intelligence (see the [wiki video summary (needs an update)](https://www.youtube.com/watch?v=FPmAVaKj46U)). The structure, content, and main concepts were developed independently, with assistance from ChatGPT as a research and learning tool. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
 <br>
 
