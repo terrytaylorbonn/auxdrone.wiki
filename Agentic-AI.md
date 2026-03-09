@@ -2,6 +2,9 @@
 
 <br>
 
+In 2024-2025 I did quite a few agentic demos. In 2026 I am shifting my focus back to agentic AI, but with a new "twist". Right now (while in Taiwan) mainly planning out strategy with GPT.
+
+Notes:
 - 26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
 - https://www.youtube.com/watch?v=UabBYexBD4k "is RAG still needed?" (IBM)... answer ... maybe yes....
 
