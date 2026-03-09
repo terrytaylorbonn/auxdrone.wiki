@@ -2,7 +2,9 @@
 
 <br>
 
-26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
+- 26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
+- https://www.youtube.com/watch?v=UabBYexBD4k "is RAG still needed?" (IBM)... answer ... maybe not
+
 
 <br>
 
