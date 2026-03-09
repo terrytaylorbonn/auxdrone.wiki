@@ -90,7 +90,7 @@ Unlike drones, which benefit from forgiving physical dynamics, close-range robot
 - **3.4 Neural Assist (Correction / Uncertainty / Measurement Learning)**. Neural networks refine the deterministic state by correcting errors, estimating uncertainty, and improving measurement quality. They enhance the belief but do not replace the explicit state. For details see [#524-RAI-4_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).  <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 - **3.5 JEPA++ World Model and Simulation**. JEPA-based models enable internal simulation of world dynamics. The system can apply actions to its internal model and predict resulting changes without affecting the real world, enabling imagination, planning, and decision-making under uncertainty. For details see [#525_RAI-5_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [JEPA world model](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA).   <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="165" height="152" alt="image" src="https://github.com/user-attachments/assets/38c30d51-c0b6-4598-bdd6-b3948922fd44" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
-<br>
+<br><br>
 
 ### **PHASE 3b: [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
@@ -101,7 +101,7 @@ My primary focus is designing agent-based AI systems that leverage the capabilit
 
 
 
-<br>
+<br><br>
 
 ### **PHASE 4: [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)**
 
