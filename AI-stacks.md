@@ -2,7 +2,7 @@
 
 # ZAI 2.2c AI LLM stacks
 
-26.0215 taken out of right sidebar
+26.0215 taken out of right sidebar (THESE LINKS ARE STALE...)
 
 - 2.2 [Demo deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)
 - 2.3 [Youtube demos (NEW)](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-3-Youtube-demos)
