@@ -1,4 +1,4 @@
-26.0308 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0309 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -14,7 +14,7 @@ This wiki page is my explanation of how AI (GPT-3) works (it still a work in pro
 
 - **1 What is human intelligence?** Something magical (that AI does not have). 
 - **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **3 The core AI functional components: "AI transistors", "AI detectors", and "AI logic gates"**. These are the basic components of AI.  
+- **3 The core AI functional components: "AI transistors", "AI detectors", and "AI logic gates"**. These are the basic components of AI.  (ADD AI OS CONCEPT?) 
 
 #### Also good to understand:
 
