@@ -11,7 +11,7 @@ While working through the five AI development phases listed below (my personal A
 
 <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
-### Agent-based systems that leverage core AI (ohase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI))
+### Agent-based systems that leverage core AI (phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI))
 
 My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
