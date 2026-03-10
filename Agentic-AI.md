@@ -4,15 +4,16 @@
 
 In 2024-2025 I did quite a few agentic demos. In 2026 I am shifting my focus back to agentic AI, but with a new "twist". Right now (while in Taiwan) mainly planning out strategy with GPT.
 
-Notes:
+MISSING AGENTIC LINKS (there are probably more): 
+- https://github.com/terrytaylorbonn/auxdrone/wiki/AI-agents
+- https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-agents
+
+YTs, articles:
 - 26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
 - https://www.youtube.com/watch?v=UabBYexBD4k "is RAG still needed?" (IBM)... answer ... maybe yes....
 - https://youtu.be/cqDQV5g7zHo  Don't Waste 2026 on the Wrong Career (ML vs AI Engineer) [Zen van Riel](https://www.youtube.com/@zenvanriel)
 - https://youtu.be/PEFso88LkC4 My Honest Thoughts on AI and the Job Market in 2026 (No Hype) Tech With Tim
 
-OLD AGENT LINKS (there are probably more): 
-- https://github.com/terrytaylorbonn/auxdrone/wiki/AI-agents
-- https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-agents
 
 <br>
 
