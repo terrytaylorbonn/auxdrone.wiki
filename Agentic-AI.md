@@ -10,6 +10,9 @@ Notes:
 - https://youtu.be/cqDQV5g7zHo  Don't Waste 2026 on the Wrong Career (ML vs AI Engineer) [Zen van Riel](https://www.youtube.com/@zenvanriel)
 - https://youtu.be/PEFso88LkC4 My Honest Thoughts on AI and the Job Market in 2026 (No Hype) Tech With Tim
 
+OLD AGENT LINKS (there are probably more): 
+- https://github.com/terrytaylorbonn/auxdrone/wiki/AI-agents
+- https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-agents
 
 <br>
 
