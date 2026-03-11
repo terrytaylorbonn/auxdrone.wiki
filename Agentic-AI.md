@@ -1,4 +1,4 @@
-26.0310 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0311 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -21,7 +21,7 @@ YTs, articles:
 
 ## AI OS: Palantir MIL compared to POSIX
 
-GPT likes my analogy. Interesting conversation in [Lab notes docx #600 (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+GPT likes my analogy. Interesting conversation in [Lab notes docx #600-2 (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
 <img width="821" height="218" alt="image" src="https://github.com/user-attachments/assets/c148ceec-897e-4e42-959f-9244b75ec745" />
 
