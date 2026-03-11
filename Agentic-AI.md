@@ -23,7 +23,7 @@ YTs, articles:
 
 GPT likes my analogy. Interesting conversation in [Lab notes docx #600-2 (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-<img width="340" height="253" alt="image" src="https://github.com/user-attachments/assets/6d4ce482-2f0e-4ec1-aebf-ae514a35a4df" />
+<img width="510" height="377" alt="image" src="https://github.com/user-attachments/assets/6d4ce482-2f0e-4ec1-aebf-ae514a35a4df" />
 
 
 <img width="821" height="218" alt="image" src="https://github.com/user-attachments/assets/c148ceec-897e-4e42-959f-9244b75ec745" />
