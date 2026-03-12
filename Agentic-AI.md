@@ -1,4 +1,4 @@
-26.0311 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0312 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -13,7 +13,7 @@ YTs, articles:
 - https://www.youtube.com/watch?v=UabBYexBD4k "is RAG still needed?" (IBM)... answer ... maybe yes....
 - https://youtu.be/cqDQV5g7zHo  Don't Waste 2026 on the Wrong Career (ML vs AI Engineer) [Zen van Riel](https://www.youtube.com/@zenvanriel)
 - https://youtu.be/PEFso88LkC4 My Honest Thoughts on AI and the Job Market in 2026 (No Hype) Tech With Tim
-
+- https://www.youtube.com/watch?v=d_LbQwoWI7I AI Engineering: A Realistic Roadmap for Beginners [Tech With Tim](https://www.youtube.com/@TechWithTim)
 
 <br>
 
