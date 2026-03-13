@@ -1,8 +1,13 @@
-26.0312 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0313 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
 In 2024-2025 I did quite a few agentic demos. In 2026 I am shifting my focus back to agentic AI, but with a new "twist". Right now (while in Taiwan) mainly planning out strategy with GPT.
+
+
+2 recent (draft, WIP) Substack posts about agents in AIP:
+- https://ziptieai.substack.com/p/68-what-is-an-ai-platform
+- https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 
 MISSING AGENTIC LINKS (there are probably more): 
 - https://github.com/terrytaylorbonn/auxdrone/wiki/AI-agents
