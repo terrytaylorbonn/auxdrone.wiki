@@ -1,19 +1,45 @@
 [Wiki home](Home)
 
-<!--  - [Author's AI study focus](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
-
- ------------------------------------------- -->
-
 **[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI) 26.0308**
   - 1 [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)  
   - 2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype) 
   - 3 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) 
+
+Phase 1 [AI drones](AI-drone-overview) (2023-2024)
+
+Phase 2 [LLM stacks](AI-stacks) (2024-2025)
+
+Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
+
+**Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0313**
+
+Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
+
+Phase 5 [GI](GI) 
+
+[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO),  [Git](https://github.com/terrytaylorbonn?tab=repositories),  [ZiptieAI.com](https://ziptieai.com/)
+
+<!-- ===============================================================================
+================================================================================================================
+================================================================================================================
+================================================================================================================
+================================================================================================================
+================================================================================================================
+================================================================================================================
+================================================================================================================
+================================================================================================================
+
+[Substack](https://substack.com/@ziptieai), [Youtube](https://www.youtube.com/@ziptieai),
+
+ -->
+
+<!--  - [Author's AI study focus](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus)
+
+ ------------------------------------------- -->
 <!-- (AI "transistors", AI logic gates, UFA) 
 (old [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/The-UFA-(the-core-AI-concept)-explained) page)
  -->
 
-
-Phase 1 [AI drones](AI-drone-overview) (2023-2024)
 
 <!-- - [Getting into the air ASAP](Getting-into-the-air-ASAP)
 - [Reference](Reference)
@@ -26,7 +52,6 @@ Phase 1 [AI drones](AI-drone-overview) (2023-2024)
   - 7 – [Mission platforms / spec projects](Epic-7-Mission-platforms-and-special-projects)
   - 8 – [PITS (Pie in the sky)](Epic-8-PITS-Pie-in-the-sky) -->
 
-Phase 2 [LLM stacks](AI-stacks) (2024-2025)
 
 <!-- 
 - 2.2 [Demo deployments](LLM-stacks-%5C-2-Demo-deployments) 
@@ -37,23 +62,6 @@ Phase 2 [LLM stacks](AI-stacks) (2024-2025)
   - [Test websites](LLM-stacks-%5C-Websites)
   - [Tech (MERN) stacks](Tech-stacks)
 -->
-
-Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
-
-**Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0309**
-
-Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
-
-Phase 5 [GI](GI) 
-
-
-
-[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO),  [Git](https://github.com/terrytaylorbonn?tab=repositories),  [ZiptieAI.com](https://ziptieai.com/)
-
-<!-- ===============================================================================
-[Substack](https://substack.com/@ziptieai), [Youtube](https://www.youtube.com/@ziptieai),
-
- -->
 
 <!-- mirror AI-tech-stack-sandbox-overview 
 - [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)
