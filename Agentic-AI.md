@@ -14,8 +14,7 @@ MISSING AGENTIC LINKS (there are probably more):
 - https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-agents
 
 YTs, articles:
-- https://www.youtube.com/watch?v=2LcxRQJuA54 [Artificial Intelligence] Hardware Trends in Deep Learning | AI Explosion Doesn't Rely on Moore's...
-[Best Partners TV](https://www.youtube.com/@bestpartners)[Artificial Intelligence] [Best Partners TV](https://www.youtube.com/@bestpartners)
+- AI HW dev over decades: https://www.youtube.com/watch?v=2LcxRQJuA54 [Artificial Intelligence] Hardware Trends in Deep Learning | AI Explosion Doesn't Rely on Moore's... [Best Partners TV](https://www.youtube.com/@bestpartners)[Artificial Intelligence] [Best Partners TV](https://www.youtube.com/@bestpartners)
 - 26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
 - https://www.youtube.com/watch?v=UabBYexBD4k "is RAG still needed?" (IBM)... answer ... maybe yes....
 - https://youtu.be/cqDQV5g7zHo  Don't Waste 2026 on the Wrong Career (ML vs AI Engineer) [Zen van Riel](https://www.youtube.com/@zenvanriel)
