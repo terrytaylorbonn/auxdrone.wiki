@@ -2,7 +2,7 @@
 
 <br>
 
-In 2024-2025 I did quite a few agentic demos. In 2026 I am shifting my focus back to agentic AI, but with a new "twist". Right now (while in Taiwan) mainly planning out strategy with GPT.
+In 2024-2025 I did agentic demos (mainly LangChain). In 2026 I am shifting my focus back to agentic AI, but with a new "twist". Right now (while in Taiwan) mainly planning out strategy with GPT.
 
 
 2 recent (draft, WIP) Substack posts about agents in AIP:
