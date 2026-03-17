@@ -13,10 +13,10 @@ Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
 
 **Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0317**
 
-- [xxx](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-My-take-on-agents)
-- [xxx](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
-- [xxx](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%903-Agent-concepts)
-- [xxx](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
+- [3b-1 My take on agents](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-My-take-on-agents)
+- [3b-2 Demo roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
+- [3b-3 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%903-Agent-concepts)
+- [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
 
 Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
 
