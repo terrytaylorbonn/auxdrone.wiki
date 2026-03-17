@@ -1,4 +1,4 @@
-26.0314 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0317 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -15,9 +15,10 @@ While working through the five AI development phases listed below (my personal A
 
 My current primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
-Note: 2 recent (draft, WIP) Substack posts about agents in AIP:
-- https://ziptieai.substack.com/p/68-what-is-an-ai-platform
-- https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
+Note: Recent (draft, WIP) Substack posts about agents in AIP:
+- #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
+- #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
+- #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
 
 <img width="131" height="121" alt="image" src="https://github.com/user-attachments/assets/49d259a7-cf8f-4eae-ac18-d9801c5bf4d0" />
 
