@@ -49,14 +49,12 @@ Slowly the limitations of AI (it is not intelligent and never will be) are being
 
 <br><br>
 
-5 My demo roadmap
+## 5 My demo roadmap
 This is still under development. I will start on this on 26.0326. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap .  
 
 <br><br>
 
-## 5 My Substack posts
-
-6 My Substack posts
+## 6 My Substack posts
 - #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder). This post explains (with analogies) the core differences between AI and real (human) intelligence (v2).” https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
