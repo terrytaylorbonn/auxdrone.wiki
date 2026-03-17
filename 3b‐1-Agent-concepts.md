@@ -1,6 +1,6 @@
 26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-This page describes my take on the 6core AI agent concepts. 
+This page describes my take on core AI agent concepts. 
 
 - 1 Agentic AI **on rails** is the future of AI
 - 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
