@@ -48,21 +48,30 @@ So instead of selling the hype, the focus is now on controlling the input into t
 ## 7 My Substack posts
 
 - #70 AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder). This post explains (with analogies) the core differences between AI and real (human) intelligence (v2). https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow 
+- #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
+- #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
  
 ## 8 YT videos
 
 Recent videos from my favorite AI blogger “Best Partner” that sum things up almost perfectly.
  
-### 8.1 SUTTON: An example of how the gurus (even the best of them) are misleading you
-The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ).
- 
-<img width="1003" height="372" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
+### 8.4 A VC sums up perfectly the market, the future (it belongs to those who adapt quickly to reality)
+
+https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
+
+<img width="1051" height="630" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" />
+
  
 ### 8.2 HARNESS: The future of AI belongs to tools that use non-intelligent AI models effectively
 【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
 https://www.youtube.com/watch?v=qua6FfJmydo 
  
 <img width="610" height="438" alt="image" src="https://github.com/user-attachments/assets/91b2b833-88ff-47a3-afaf-2731ca6fbc26" />
+
+### 8.1 SUTTON: An example of how the gurus (even the best of them) are misleading you
+The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ).
+ 
+<img width="1003" height="372" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
 
 ### 8.3 AGI NG: A top guru who takes an honest view (he does not make $ from selling models; but he does sell learning videos)
 【人工智能】AGI还早着呢 | 吴恩达 | Agentic AI | 规模化Scaling Laws瓶颈 | 持续学习难题 | 灾难性遗忘 | 开源模型优势 | 赋能人类 | 职业重构 | 行业泡沫
@@ -71,13 +80,9 @@ https://www.youtube.com/watch?v=D5rlQiSvbek
  
 <img width="273" height="284" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
  
-### 8.4 A VC sums up perfectly the market, the future (it belongs to those who adapt quickly to reality)
+<br><br><br><br><br>
 
-https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
-
-<img width="1051" height="630" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" />
-
-<br>
+---------- 
 
 # Notes
 
