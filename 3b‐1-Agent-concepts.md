@@ -1,6 +1,6 @@
 26.0317 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-This page is for now mainly notes about the AI agent frameworks (like Harness, etc). The latest dev directions. Will start doing demos after return to USA 26.0326.
+This page describes my take on the core AI agent concepts. Focus will be on the latest frameworks (like Harness, etc). I will start doing demos after my return to the USA 26.0326.
 
 - 1 The evolution of my AI focus
 - 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
