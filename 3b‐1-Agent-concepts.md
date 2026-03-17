@@ -16,7 +16,7 @@ This page describes my take on the core AI agent concepts. Focus will be on the 
 - Phase 1 drones (with CNN) (2.5  years ago).
 - Phase 2 LLMs.
 - Phase 3 robotics AI (early 2026).
-- (now) Phase 3b AI agents (I was working a year ago primarily on Langchain; AI agents have become much more interesting lately).
+- (now) Phase 3b agentic AI (I was working a year ago primarily on Langchain; AI agents have become much more interesting lately).
 
 <img width="234" height="301" alt="image" src="https://github.com/user-attachments/assets/308f84d6-0e54-4dde-84d3-a4ef088ae428" />
 
