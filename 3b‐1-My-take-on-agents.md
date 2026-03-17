@@ -64,7 +64,10 @@ This is still under development. I will start on this on 26.0326. Wiki page: htt
 ## 7 Youtube videos
 
 Recent videos from my favorite AI blogger “Best Partner” that sum things up perfectly. 
-
+- 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly)
+- 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness)
+- 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI
+- 7.4  An AI guru who has far more modest expectations (promises) for AI
  
 <br><br>
 
@@ -77,6 +80,7 @@ https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么
 <br><br>
 
 ### 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness)
+
 【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
 https://www.youtube.com/watch?v=qua6FfJmydo 
  
