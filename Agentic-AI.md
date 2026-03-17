@@ -18,7 +18,7 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 
 <img width="234" height="301" alt="image" src="https://github.com/user-attachments/assets/308f84d6-0e54-4dde-84d3-a4ef088ae428" />
 
-<br>
+<br><br>
 
 ## 2 The AI fallacy: Put junk into a transformer/CNN and .. you get junk out. This is “intelligence” ??
 - Put in junk and the AI gives you the most probable match.
@@ -27,7 +27,7 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 
 <img width="878" height="354" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
 
-<br>
+<br><br>
 
 ## 3 The solution? AI will never have intelligence, so we need to limit the inputs
 
@@ -36,7 +36,7 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 
 <img width="610" height="438" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
-<br>
+<br><br>
  
 ## 4 Honesty is the best policy for the end users
 I have been focusing a lot recently on my long-standing claim that GPU-based AI has absolutely no intelligence and never will. The reasons for this
@@ -44,18 +44,18 @@ I have been focusing a lot recently on my long-standing claim that GPU-based AI 
 - 2 I believe that the AI gurus know that AI has no intelligence.  
 - 3 To truly exploit the latest amazing AI engineeering tech, you need to understand what it can do.
 
-<br>
+<br><br>
  
 ## 5 The truth about unintelligent AI is finally getting airtime
 Things are changing quickly in AI. Finally the truth about AI is being acknowledged… that it is not intelligent and never will be. 
 
-<br>
+<br><br>
 
 ## 6 Its getting airtime because the gig is up, and the new gig acknowledges the facts about AI (kind of)
 
 So instead of selling the hype, the focus is now on controlling the input into the AI models as the path forward. Excellent! Progress!
  
-<br>
+<br><br>
 
 ## 7 My Substack posts
 
@@ -63,7 +63,7 @@ So instead of selling the hype, the focus is now on controlling the input into t
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
  
-<br>
+<br><br>
 
 ## 8 YT videos
 
