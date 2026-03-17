@@ -79,7 +79,7 @@ https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么
 
 <br><br>
 
-### 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness)
+### 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 
 【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
 https://www.youtube.com/watch?v=qua6FfJmydo 
