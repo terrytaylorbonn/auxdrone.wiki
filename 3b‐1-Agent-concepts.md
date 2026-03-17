@@ -8,7 +8,7 @@ This page describes my take on the core AI agent concepts. Focus will be on the 
 - 4 AI will never have intelligence, so how to move forward? Limit AI inputs
 - 5 My demo roadmap
 - 6 My Substack posts
-- 7 Youtube videos
+- 7 Youtube videos (4 YT videos that give great insight into agents)
 
 <br>
 
