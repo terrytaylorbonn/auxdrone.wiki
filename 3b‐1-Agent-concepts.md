@@ -8,7 +8,7 @@ This page describes my take on the core AI agent concepts. Focus will be on the 
 - 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
 - 5 My demo roadmap
 - 6 My Substack posts
-- 7 Youtube videos (4 YT videos that give great insight into agents)
+- 7 Youtube videos (4 YT videos that give great insight into agents) *(all have English subtitles and audio available)*
 
 *Harness engineering (AI on rails; constraining inputs to ensure valid outputs* <br>
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
