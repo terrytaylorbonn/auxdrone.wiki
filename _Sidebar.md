@@ -5,7 +5,7 @@
   - 2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype) 
   - 3 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) 
 
-[Overview of phases 1-3b (concepts)](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%903-Agent-concepts)
+[Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)
 
 
 Phase 1 [AI drones](AI-drone-overview) (2023-2024)
