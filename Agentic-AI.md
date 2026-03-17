@@ -3,7 +3,6 @@
 
 
 - [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-My-take-on-agents) (my take)
-  - [(old concepts)](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%903-Agent-concepts)
 - [3b-2 Demo roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
 
