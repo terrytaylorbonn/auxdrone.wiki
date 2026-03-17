@@ -17,6 +17,9 @@ https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-My-take-on-agents
 
 https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap
 
+https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%903-Agent-concepts
+
+
 Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
 
 
