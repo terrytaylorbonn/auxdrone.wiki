@@ -71,7 +71,7 @@ Recent videos from my favorite AI blogger “Best Partner” that sum things up 
  
 <br><br>
 
-### 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly)
+### 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 
 https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
 
@@ -89,7 +89,7 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 <br><br>
 
-### 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI
+### 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
 
 The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it is a bitter lesson to discover that the “contents” of minds are “irredeemably” complex (I think he means “intelligent”). 
 
@@ -100,7 +100,7 @@ The answer: Use the same tech that failed to created intelligence to instead sea
 
 <br><br>
 
-### 7.4  An AI guru who has far more modest expectations (promises) for AI
+### 7.4  An AI guru who has far more modest expectations (promises) for AI (#376)
 
 Perhaps not coincidentally he does not make money or get investment directly from AI (his main projects now are educational).
 
