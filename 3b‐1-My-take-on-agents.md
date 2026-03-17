@@ -3,9 +3,7 @@
 This page is for now mainly notes about the AI agent frameworks (like Harness, etc). The latest dev directions. Will start doing demos after return to USA 26.0326.
 
 
-<br><br>
 
-# My approach to AI agents 26.0317 
 
 <br>
 
