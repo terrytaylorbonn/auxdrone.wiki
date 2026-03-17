@@ -81,7 +81,8 @@ https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么
 【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
 https://www.youtube.com/watch?v=qua6FfJmydo 
  
-<img width="610" height="438" alt="image" src="https://github.com/user-attachments/assets/91b2b833-88ff-47a3-afaf-2731ca6fbc26" />
+
+<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
 <br><br>
 
