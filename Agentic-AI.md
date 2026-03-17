@@ -54,7 +54,7 @@ Things are changing quickly in AI. Finally the truth about AI is being acknowled
 ## 6 Its getting airtime because the gig is up, and the new gig acknowledges the facts about AI (kind of)
 
 So instead of selling the hype, the focus is now on controlling the input into the AI models as the path forward. Excellent! Progress!
- 
+
 <br><br>
 
 ## 7 My Substack posts
@@ -62,7 +62,7 @@ So instead of selling the hype, the focus is now on controlling the input into t
 - #70 AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder). This post explains (with analogies) the core differences between AI and real (human) intelligence (v2). https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow 
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
- 
+
 <br><br>
 
 ## 8 YT videos
