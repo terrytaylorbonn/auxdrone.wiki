@@ -1,8 +1,8 @@
-26.0317 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-This page describes my take on the core AI agent concepts. Focus will be on the latest frameworks (like Harness, etc). I will start doing demos after my return to the USA 26.0326.
+This page describes my take on the 6core AI agent concepts. 
 
-- 1 The evolution of my AI focus
+- 1 Agentic AI **on rails** is the future of AI
 - 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
 - 3 End users need a realistic (honest) assessment of AI
 - 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
@@ -16,7 +16,7 @@ This page describes my take on the core AI agent concepts. Focus will be on the 
 
 <br>
 
-## 1 The evolution of my AI focus
+## 1 Agentic AI **on rails** is the future of AI
 - Phase 1 drones (with CNN) (2.5  years ago).
 - Phase 2 LLMs.
 - Phase 3 robotics AI (early 2026).
