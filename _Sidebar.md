@@ -5,6 +5,9 @@
   - 2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype) 
   - 3 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) 
 
+[Overview of phases 1-3b (concepts)](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%903-Agent-concepts)
+
+
 Phase 1 [AI drones](AI-drone-overview) (2023-2024)
 
 Phase 2 [LLM stacks](AI-stacks) (2024-2025)
@@ -14,7 +17,6 @@ Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
 **Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0317**
 
 - [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-My-take-on-agents) (my take)
-  - [(old concepts)](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%903-Agent-concepts)
 - [3b-2 Demo roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
 
