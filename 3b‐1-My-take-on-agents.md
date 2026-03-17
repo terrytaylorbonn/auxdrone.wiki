@@ -6,7 +6,7 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 - 1 My AI path the past 2 years
 - 2 The AI fallacy: Put junk into a transformer/CNN and .. you get junk out. This is “intelligence” ??
 - 3 Honesty is the best policy for the end users
-- 4 The solution? AI will never have intelligence, so we need to limit the inputs
+- 4 The solution? AI will never have intelligence, so limit the inputs
 - 5 My Substack posts
 - 6 YT videos
 
@@ -50,7 +50,7 @@ Its getting airtime because the gig is up, and the new gig acknowledges the fact
 
 
 
-## 4 The solution? AI will never have intelligence, so we need to limit the inputs
+## 4 The solution? AI will never have intelligence, so limit the inputs
 
 So instead of selling the hype, the focus is now on a "patch" that will open the path forward. 
 - The only solution: Controlling what goes into the LLM. And this control will be traditional deterministic programming.  The control program will be the agent. And you write AI apps that run in this system.
