@@ -3,7 +3,12 @@
 This page is for now mainly notes about the AI agent frameworks (like Harness, etc). The latest dev directions. Will start doing demos after return to USA 26.0326.
 
 
-
+- 1 My AI path the past 2 years
+- 2 The AI fallacy: Put junk into a transformer/CNN and .. you get junk out. This is “intelligence” ??
+- 3 Honesty is the best policy for the end users
+- 4 The solution? AI will never have intelligence, so we need to limit the inputs
+- 5 My Substack posts
+- 6 YT videos
 
 <br>
 
@@ -19,6 +24,7 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 <br><br>
 
 ## 2 The AI fallacy: Put junk into a transformer/CNN and .. you get junk out. This is “intelligence” ??
+
 - Put in junk and the AI gives you the most probable match.
 - BUT WORSE: Put in something thats not junk, but for some reason the UFA does not approximate correctly, then you get junk out. 
 - WORST OF ALL: The AI does not tell you its junk.
@@ -28,6 +34,8 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 <br><br>
 
 ## 3 Honesty is the best policy for the end users
+
+
 I have been focusing a lot recently on my long-standing claim that GPU-based AI has absolutely no intelligence and never will. The reasons for this
 - 1 Honesty pays (If you are using AI; But maybe not if you are selling AI). 
 - 2 I believe that the AI gurus know that AI has no intelligence.  
@@ -43,6 +51,7 @@ Its getting airtime because the gig is up, and the new gig acknowledges the fact
 
 
 ## 4 The solution? AI will never have intelligence, so we need to limit the inputs
+
 So instead of selling the hype, the focus is now on a "patch" that will open the path forward. 
 - The only solution: Controlling what goes into the LLM. And this control will be traditional deterministic programming.  The control program will be the agent. And you write AI apps that run in this system.
 - Analogous to apps running on OS. The OS creates a “sandbox” that the app runs in. So that the app can not crash the OS.  Same now for AI computing.
