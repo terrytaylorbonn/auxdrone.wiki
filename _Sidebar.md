@@ -15,7 +15,10 @@ Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
 
 https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-My-take-on-agents
 
+https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap
+
 Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
+
 
 Phase 5 [GI](GI) 
 
