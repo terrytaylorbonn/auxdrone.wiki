@@ -29,7 +29,7 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 - BUT WORSE: Put in something thats not junk, but for some reason the UFA does not approximate correctly, then you get junk out. 
 - WORST OF ALL: The AI does not tell you its junk.
 
-<img width="878" height="354" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
+<img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
 
 <br><br>
 
