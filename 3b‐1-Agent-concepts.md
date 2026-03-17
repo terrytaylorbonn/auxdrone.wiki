@@ -15,7 +15,8 @@ This page describes my take on core AI agent concepts.
 
 ## 1 Agentic AI **on rails** is the future of AI
 
-*Harness engineering (AI on rails; constraining inputs to ensure valid outputs* <br>
+Constraining model inputs (harness engineering, AI on rails) is the only answer.
+
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
 
