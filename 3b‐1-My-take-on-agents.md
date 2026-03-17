@@ -15,9 +15,9 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 ## 1 My AI path the past 2 years
 
 - 2 years ago phase 1 drones (with CNN). 
-- Then phase 2 LLMs (and now "Core AI" that focuses on LLM internals). 
-- Phase 3 was robotics AI. 
-- And now phase 3b is AI agents. A year ago I was working mainly on Langchain. Now things have become far more interesting. Its now about the AI OS. 
+- Then phase 2 LLMs. 
+- Phase 3 robotics AI. 
+- And now phase 3b AI agents. A year ago I was working mainly on Langchain. Now things have become far more interesting. Its now about the AI OS. 
 
 <img width="234" height="301" alt="image" src="https://github.com/user-attachments/assets/308f84d6-0e54-4dde-84d3-a4ef088ae428" />
 
