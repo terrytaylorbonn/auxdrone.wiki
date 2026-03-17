@@ -108,9 +108,7 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 ### 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
 
-The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it is a bitter lesson to discover that the “contents” of minds are “irredeemably” complex (I think he means “intelligent”). 
-
-The answer: Use the same tech that failed to created intelligence to instead search and discover the world by itself (not sure if this means visually, sound, touch, etc). This will somehow solve the problem of a lack of intelligence (??; I don’t quite understand the logic). 
+The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence. The answer: Use the same AI tech to search and discover the world by itself. 
 
  
 <img width="600" height="233" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
