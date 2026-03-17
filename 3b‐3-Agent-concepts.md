@@ -99,13 +99,3 @@ It has to be something like this because of the
 
 <img width="548" height="190" alt="image" src="https://github.com/user-attachments/assets/aaa0ca34-fbe1-49c3-88bb-911a5169b215" />
 
-Really nice screenshot below. I would image this is not from a working system. In any case, the most important thing would be the performance of the UFA and the agent.
-
-https://www.linkedin.com/posts/colby-adcock-277ab42a_today-i-am-extremely-proud-to-introduce-the-activity-7429976554593648640-pkCj
-
-<img width="484" height="302" alt="image" src="https://github.com/user-attachments/assets/4a1afbdd-ec16-4a4c-a6c2-67c2ff22efa0" />
-
-<br/>
-<br/>
-
-
