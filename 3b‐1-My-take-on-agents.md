@@ -89,7 +89,7 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 ### 8.3 SUTTON: An example of how the gurus (even the best of them) are misleading you
 The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ).
  
-<img width="1003" height="372" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
+<img width="600" height="233" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
 
 <br><br>
 
@@ -98,4 +98,4 @@ The following is a quote from Richard Sutton (AI guru) in the recent YT video �
 
 https://www.youtube.com/watch?v=D5rlQiSvbek 
  
-<img width="273" height="284" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
+<img width="160" height="170" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
