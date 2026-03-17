@@ -10,19 +10,22 @@ This page describes my take on core AI agent concepts.
 - 6 My Substack posts
 - 7 Youtube videos (4 YT videos that give great insight into agents) *(all have English subtitles and audio available)*
 
-*Harness engineering (AI on rails; constraining inputs to ensure valid outputs* <br>
-<img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
-
 
 <br>
 
 ## 1 Agentic AI **on rails** is the future of AI
+
+*Harness engineering (AI on rails; constraining inputs to ensure valid outputs* <br>
+<img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
+
+
+<!-- 
 - Phase 1 drones (with CNN) (2.5  years ago).
 - Phase 2 LLMs.
 - Phase 3 robotics AI (early 2026).
 - (now) Phase 3b agentic AI (I was working a year ago primarily on Langchain; AI agents have become much more interesting lately).
-
 <img width="271" height="485" alt="image" src="https://github.com/user-attachments/assets/c34b929d-a5e8-4256-bf49-4e3a63a4f6f4" />
+-->
 
 <br><br>
 
