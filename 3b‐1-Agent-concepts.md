@@ -55,9 +55,15 @@ This is still under development. I will start on this on 26.0326. Wiki page: htt
 <br><br>
 
 ## 6 My Substack posts
-- #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) // This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
-- #69 "The future of AI platforms (AIPs) // AIPs will always be binary agentic deterministic programs wrapped around an AI NN (such as an LLM)" https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
-- #68 "What is an AI platform? // Basically a new iteration of the traditional app/POSIX/OS architecture" https://ziptieai.substack.com/p/68-what-is-an-ai-platform
+- #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
+  - This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” 
+  - https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
+- #69 "The future of AI platforms (AIPs)
+  - AIPs will always be binary agentic deterministic programs wrapped around an AI NN (such as an LLM)" 
+  - https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
+- #68 "What is an AI platform? 
+  - Basically a new iteration of the traditional app/POSIX/OS architecture" 
+  - https://ziptieai.substack.com/p/68-what-is-an-ai-platform
 
 <br><br>
 
