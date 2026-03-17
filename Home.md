@@ -30,6 +30,8 @@ Note: Recent (draft, WIP) Substack posts about agents in AIP:
 <br><br>
 
 # The 5 development phases
+[Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)
+
 The following are the 5 main phases of my AI projects:
 - 1 (2023-2024): [AI Drones](AI-drone-overview)
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
