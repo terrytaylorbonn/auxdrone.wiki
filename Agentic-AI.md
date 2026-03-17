@@ -13,6 +13,10 @@ This page is for now mainly notes about AI agents, harness, etc. The latest dev 
 - BUT EVEN WORSE: Put in something good that for some reason the UFA does not approximate correctly… and you get junk out. 
 - WORST OF ALL: The AI does not tell you its junk.
 
+
+<img width="878" height="354" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
+
+
 ## 0b The solution
 
 
