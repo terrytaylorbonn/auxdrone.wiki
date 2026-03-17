@@ -5,8 +5,14 @@ This page is for now mainly notes about AI agents, harness, etc. The latest dev 
 
 <br>
 
-# 26.0317 The future of AI OS / harness / agents (whatever you call them) 
+# 26.0317 My approach to AI agents 
 
+- 2 years ago phase 1 drones (with CNN). 
+- Then phase 2 LLMs. 
+- Phase 3 was robotics. 
+- And now phase 3b is AI agents. A year ago I was working mainly on Langchain. Now things have become far more interesting. Its now about the AI OS. 
+
+<img width="234" height="301" alt="image" src="https://github.com/user-attachments/assets/308f84d6-0e54-4dde-84d3-a4ef088ae428" />
 
 ## 0a The AI fallacy: PUT JUNK INTO A CNN… get the closest matching number… this is “intelligence” ??
 - No different with LLMs. Put in junk and you get junk out.
