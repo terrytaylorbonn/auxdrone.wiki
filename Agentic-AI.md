@@ -62,9 +62,11 @@ https://www.youtube.com/watch?v=D5rlQiSvbek
 <img width="273" height="284" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
 
  
-### 4.4 other YT’s
+### 4.4 A VC sums up perfectly the market, the future (it belongs to those who adapt quickly to reality)
 
 https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
+
+<img width="1051" height="630" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" />
 
 
 <br>
