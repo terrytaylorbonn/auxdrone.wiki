@@ -1,5 +1,8 @@
 26.0317 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+This page is for now mainly notes about AI agents, harness, etc. The latest dev directions. Will start doing demos after return to US 26.0326.
+
+
 <br>
 
 # 26.0317 The future of AI OS / harness / agents (whatever you call them) 
