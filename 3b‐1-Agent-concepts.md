@@ -18,7 +18,7 @@ This page describes my take on the core AI agent concepts. Focus will be on the 
 - Phase 3 robotics AI (early 2026).
 - (now) Phase 3b agentic AI (I was working a year ago primarily on Langchain; AI agents have become much more interesting lately).
 
-<img width="180" height="322" alt="image" src="https://github.com/user-attachments/assets/a4e048ee-a4f2-4f36-97fb-507b6e1644fe" />
+<img width="271" height="485" alt="image" src="https://github.com/user-attachments/assets/c34b929d-a5e8-4256-bf49-4e3a63a4f6f4" />
 
 <br><br>
 
