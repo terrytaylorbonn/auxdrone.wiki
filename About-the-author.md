@@ -1,4 +1,4 @@
-26.0308 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0317 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
@@ -25,10 +25,11 @@ Teaming up with AI tools to
 - reveal the gist of AI. 
 -->
 
-My AI activities for the past 3 years and plans for the future are summarized on the [wiki home page](https://github.com/terrytaylorbonn/auxdrone/wiki) as 4 phases
+My AI activities for the past 3 years and plans for the future are summarized on the [wiki home page](https://github.com/terrytaylorbonn/auxdrone/wiki):
 - 1 (2023-2024): [AI Drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus)
+- 3b (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0317
 - 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
 
 
