@@ -9,22 +9,26 @@ This page is for now mainly notes about AI agents, harness, etc. The latest dev 
 
 
 ## 0 The AI fallacy: PUT JUNK INTO A CNN… get the closest matching number… this is “intelligence” ??
-No different with LLMs. Put in junk and you get junk out.
-BUT EVEN WORSE: Put in something good that for some reason the UFA does not approximate correctly… and you get junk out. 
-WORST OF ALL: The AI does not tell you its junk.
-The only solution: Controlling what goes into the LLM. And this control will be traditional deterministic programming.  The control program will be the agent. And you write AI apps that run in this system.
-Analogous to apps running on OS. The OS creates a “sandbox” that the app runs in. So that the app can not crash the OS.  Same now for AI computing.
+- No different with LLMs. Put in junk and you get junk out.
+- BUT EVEN WORSE: Put in something good that for some reason the UFA does not approximate correctly… and you get junk out. 
+- WORST OF ALL: The AI does not tell you its junk.
+- The only solution: Controlling what goes into the LLM. And this control will be traditional deterministic programming.  The control program will be the agent. And you write AI apps that run in this system.
+- Analogous to apps running on OS. The OS creates a “sandbox” that the app runs in. So that the app can not crash the OS.  Same now for AI computing.
 
 ADD DIAGRAM OF NEW OS/HARNESS paradigm
  
 ## 1 Honesty is the best policy for the end users
 I have been focusing a lot recently on my long-standing claim that GPU-based AI has absolutely no intelligence and never will. The reasons for this
--	1 Honesty pays (If you are using AI; But maybe not if you are selling AI). 
--	2 I believe that the AI gurus know that AI has no intelligence.  
--	3 To truly exploit the latest amazing AI engineeering tech, you need to understand what it can do.
+- 1 Honesty pays (If you are using AI; But maybe not if you are selling AI). 
+- 2 I believe that the AI gurus know that AI has no intelligence.  
+- 3 To truly exploit the latest amazing AI engineeering tech, you need to understand what it can do.
  
-## 2 The truth about unintelligent AI is finally getting airtime
-Things are changing quickly in AI. Finally the truth about AI is being acknowledged… that it is not intelligent and never will be. So instead of selling the hype, the focus is now on controlling the input into the AI models as the path forward. Excellent! Progress!
+## 2a The truth about unintelligent AI is finally getting airtime
+Things are changing quickly in AI. Finally the truth about AI is being acknowledged… that it is not intelligent and never will be. 
+
+## 2b Its getting airtime because the gig is up, and the new gig acknowledges the facts about AI (kind of)
+
+So instead of selling the hype, the focus is now on controlling the input into the AI models as the path forward. Excellent! Progress!
  
 ## 3 my Substack posts
 
