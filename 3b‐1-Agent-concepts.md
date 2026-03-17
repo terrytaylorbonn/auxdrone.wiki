@@ -5,7 +5,7 @@ This page describes my take on the core AI agent concepts. Focus will be on the 
 - 1 The evolution of my AI focus
 - 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
 - 3 End users need a realistic (honest) assessment of AI
-- 4 AI will never have intelligence, so how to move forward? Limit AI inputs
+- 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
 - 5 My demo roadmap
 - 6 My Substack posts
 - 7 Youtube videos (4 YT videos that give great insight into agents)
@@ -45,7 +45,7 @@ Slowly the limitations of AI (it is not intelligent and never will be) are being
 
 <br><br>
 
-## 4 AI will never have intelligence, so how to move forward? Limit AI inputs
+## 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
 - Create a “sandbox” for the LLM that will limit the input to the LLM.
 - This will be analogous to binary apps running on an OS “sandbox” (preventing the app from crashing the OS).
 
@@ -77,7 +77,7 @@ Recent videos from my favorite AI blogger “Best Partner” that sum things up 
 - 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 - 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 - 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
-- 7.4  An AI guru who has far more modest expectations (promises) for AI (#376)
+- 7.4 An AI guru who has far more modest expectations (promises) for AI (#376)
  
 <br><br>
 
