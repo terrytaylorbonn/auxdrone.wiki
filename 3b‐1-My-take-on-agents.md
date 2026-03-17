@@ -32,7 +32,7 @@ This page is for now mainly notes about the AI agent frameworks (like Harness, e
 - The only solution: Controlling what goes into the LLM. And this control will be traditional deterministic programming.  The control program will be the agent. And you write AI apps that run in this system.
 - Analogous to apps running on OS. The OS creates a “sandbox” that the app runs in. So that the app can not crash the OS.  Same now for AI computing.
 
-<img width="610" height="438" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
+<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
 <br><br>
  
