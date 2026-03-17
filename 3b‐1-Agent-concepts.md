@@ -120,7 +120,6 @@ The answer: Use the same tech that failed to created intelligence to instead sea
 
 ### 7.4  An AI guru who has far more modest expectations (promises) for AI (#376)
 
-Perhaps not coincidentally he does not make money or get investment directly from AI (his main projects now are educational).
 
 
 【人工智能】AGI还早着呢 | 吴恩达 | Agentic AI | 规模化Scaling Laws瓶颈 | 持续学习难题 | 灾难性遗忘 | 开源模型优势 | 赋能人类 | 职业重构 | 行业泡沫
