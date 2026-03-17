@@ -8,14 +8,21 @@ This page is for now mainly notes about AI agents, harness, etc. The latest dev 
 # 26.0317 The future of AI OS / harness / agents (whatever you call them) 
 
 
-## 0 The AI fallacy: PUT JUNK INTO A CNN… get the closest matching number… this is “intelligence” ??
+## 0a The AI fallacy: PUT JUNK INTO A CNN… get the closest matching number… this is “intelligence” ??
 - No different with LLMs. Put in junk and you get junk out.
 - BUT EVEN WORSE: Put in something good that for some reason the UFA does not approximate correctly… and you get junk out. 
 - WORST OF ALL: The AI does not tell you its junk.
+
+## 0b The solution
+
+
+
 - The only solution: Controlling what goes into the LLM. And this control will be traditional deterministic programming.  The control program will be the agent. And you write AI apps that run in this system.
 - Analogous to apps running on OS. The OS creates a “sandbox” that the app runs in. So that the app can not crash the OS.  Same now for AI computing.
 
-ADD DIAGRAM OF NEW OS/HARNESS paradigm
+
+<img width="610" height="438" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
+
  
 ## 1 Honesty is the best policy for the end users
 I have been focusing a lot recently on my long-standing claim that GPU-based AI has absolutely no intelligence and never will. The reasons for this
