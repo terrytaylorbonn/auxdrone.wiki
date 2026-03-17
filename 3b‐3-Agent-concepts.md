@@ -21,9 +21,7 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
     - its ok for UFA to assist (drive assist, search engines, medical imagery analysis (note that JEPA does not even attempt at this point to do anything like surgery; its first applications will be medical analysis)
     - indeed, many of the claimed robotic performances are fake (humans are secretly controlling; Waymo monitoring drivers, humanoids being remotely contolled, etc)
     - but never in critical situations (FSD, medical surgery)
-- 4 P3b EXAMPLE: for Fury Orchestrator example below, 
-  - human is always in the loop before strike 
-  - UFA will NEVER be involved in directly in deadly action commands (I am almost certain of this)
+
 
 This is just my thinking... trying to put together a big conceptual picture here.
 
@@ -71,31 +69,4 @@ I think this is the most common situation when people talk about agentic AI.
 - (2b) Agent executes APIs that modify things (the dangerous part).
 
 <img width="534" height="113" alt="image" src="https://github.com/user-attachments/assets/575e8a98-8b98-4003-bda8-05e81aaf37c2" />
-
-
-
-### P3b (example) Fury orchestrator 
-I would classify this as an eRobotic AI that
-- Can make mistakes. This means that even if its not perfect, its still a viable product (EXCEPT for non-nuclear forces). The business case here is war. And in war there are mistakes, friendly fire, etc. The main point is: Would this system improve the survival of friendly forces and the destruction of hostile forces?
-- Must be constantly under human observation (just like driving a Tesla). You cannot allow it to unsupervised like an airliner copilot.
-
-It will directly be responsible for commands sent to weapons API (so its critical infrastucture such as databases, etc). 
-
-The following is just a wild guess at to how this is supposed to work.
-- (1) Central command monitors intel. 
-- (2) Central command sends request to AI (secure foundational model) for battle plan (or maybe field command first sends suggested operation to central).
-- (3) AI model/agent works with central/field command to to create plan.
-- (4) **Human (field or central command) presses the red button to execute strike.**
-- (5) C2 sends commands to weapons APIs.
-
-What I wrote above is some wild guess. The only things that I sure about
-- The Fury Agent is a CPU based serial processing script / code.
-- The NN (UFA) is a foundation model for this battlefield scenario. THIS (along with the agent) IS THE KEY COMPONENT. 
-- A human will press a button (not a voice single) to initial battle (and to modify/stop). A human must always be in control, just like in a Tesla.
-
-It has to be something like this because of the 
-- Inherent limitations of UFA-based "AI"
-- The nature of battle
-
-<img width="548" height="190" alt="image" src="https://github.com/user-attachments/assets/aaa0ca34-fbe1-49c3-88bb-911a5169b215" />
 
