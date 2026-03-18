@@ -54,7 +54,7 @@ Brain neuron connections are massively parallel. They are 3d structures with EM 
 GPU-based AI computers simply compute an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically, not practically) create a mechanical or [electromechanical relay](https://en.wikipedia.org/wiki/Relay) "GPU" that could perform the exact functionality of a GPU (but a trillion times slower).
 
 <img width="515" height="163" alt="image" src="https://github.com/user-attachments/assets/ab3441bc-09d0-4fe1-9bbd-62000005be2e" />  
-<img width="136" height="136" alt="image" src="https://github.com/user-attachments/assets/b389d9a3-2389-4b1c-8045-b316a7093121" />
+<img width="163" height="163" alt="image" src="https://github.com/user-attachments/assets/b389d9a3-2389-4b1c-8045-b316a7093121" />
 
 
 
