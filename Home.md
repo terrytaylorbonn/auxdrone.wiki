@@ -43,7 +43,7 @@ The following are the 5 main phases of my AI projects:
 - **3b (2026) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 - 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), and [blogs](https://substack.com/@ziptieai)
 
-*Note: The light bulb icon in the text below marks where (according to GPT) “intelligence” occurs — running on GPU-based code (UFA NN) or a CPU-based deterministic function. I dont agree with the assessment that this has anything to do with real intelligence.*
+
 
 *OLD [Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)*
 
