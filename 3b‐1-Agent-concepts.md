@@ -19,19 +19,17 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
 In any business, hype or lying is bad for long-term business. Example: Elon Musk recently said (or so I read) that in a year we will have AGI (super human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). 
 
-Non-tech people are not stupid. Unlike with binary computers, any person can very easily (with time) start to notice that GPU-based "intelligence" is fake intelligence. They may realize that its incredibly useful, a revolutionary tool, but claims of intelligence are simple false. With binary computers they learned to accept the constant errors and instability, because they never expected a computer to be perfect. 
+Non-technical people are intelligent. They can (with time) figure out that GPU-based "intelligence" is fake intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but understand that claims of intelligence are simple false. With binary computers they learned to accept the constant errors and instability, because they never expected a computer to be perfect (the did not understand what the benchmark was for realistic computer performance; they understand intrinsically what intelligence is). 
 
-"Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just a few hard lessons. 
+"Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 2 it all started with the word "intelligence"
 
-When a human sees a printed word, thoughts, imagination, concepts magically appear (its also true magic that the person actually sees the words in the first place). 
+When a human sees a printed word, the brain magically creats thoughts, imagination, concepts, etc etc (its also magic that the person can actually see the words in the first place). 
 
-An AI LLM sees nothing. It simply runs computations on the numerical versions of the words and output numerical versions of the answer. Absolutely No thoughts, imagination, or concepts.
-
-People are starting to realize this. They don't have to be AI experts to figure it out eventually.
+An AI LLM sees nothing. It simply runs computations on the numerical versions of the words and outputs numerical versions of the answer. Absolutely no thoughts, no imagination, no concepts. People are starting to realize this. They don't have to be AI experts to figure it out eventually.
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
