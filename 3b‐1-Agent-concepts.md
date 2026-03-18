@@ -14,8 +14,7 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 - 8 my posts (mainly substack articles, wiki pages)
 
 
-
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 1 disillusionment with AI is building
 
@@ -25,7 +24,8 @@ Non-tech people are not stupid. Unlike with binary computers, any person can ver
 
 "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just a few hard lessons. 
 
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
+
 
 ## 2 it all started with the word "intelligence"
 
@@ -35,7 +35,8 @@ An AI LLM sees nothing. It simply runs computations on the numerical versions of
 
 People are starting to realize this. They don't have to be AI experts to figure it out eventually.
 
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
+
 
 ## 3 the brain plays a symphony; an LLM is a clocked number cruncher
 
@@ -43,7 +44,8 @@ Brain neuron connections are massively parallel. They are 3d structures with EM 
 
 GPU-based AI computers simply computer an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically, not practically) create a mechanical or electromechanical "GPU" that could perform the exact functionality of a GPU (but a trillion times slower).
 
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
+
 
 ## 4 input the wrong stuff into AI and you get junk output (with no error messages)
 
@@ -54,7 +56,8 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 <img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
 
 
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
+
 
 ## 5 (4,1) AI agent "on rails" is the only way forward 
 
