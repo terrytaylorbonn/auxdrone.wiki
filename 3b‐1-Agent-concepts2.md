@@ -1,0 +1,136 @@
+26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+This page describes my take on core AI agent concepts. 
+
+- 1 Agentic AI **"on rails"** is the future of AI
+- 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
+- 3 End users need a realistic (honest) assessment of AI
+- 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
+- 5 My demo roadmap
+- 6 My Substack posts
+- 7 Youtube videos (4 YT videos that give great insight into agents) *(all have English subtitles and audio available)*
+
+
+<br>
+
+## 1 Agentic AI "on rails"" is the future of AI
+
+Constraining model inputs (harness engineering, AI on rails) is the only way to avoid junk AI outputs.
+
+<img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
+
+<br>
+
+The term "on rails" is borrowed from Ruby on rails.
+
+<img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
+
+
+
+<!-- 
+- Phase 1 drones (with CNN) (2.5  years ago).
+- Phase 2 LLMs.
+- Phase 3 robotics AI (early 2026).
+- (now) Phase 3b agentic AI (I was working a year ago primarily on Langchain; AI agents have become much more interesting lately).
+<img width="271" height="485" alt="image" src="https://github.com/user-attachments/assets/c34b929d-a5e8-4256-bf49-4e3a63a4f6f4" />
+-->
+
+<br><br>
+
+## 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
+- Input junk and AI outputs the most probable match.
+- Input something thats not junk, but for some reason the UFA does not approximate correctly, then the result is junk.
+- AI does not warn you when it outputs junk.
+
+<img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
+
+<br><br>
+
+## 3 End users need a realistic (honest) assessment of AI
+I have been focusing a lot recently on my long-standing claim that GPU-based AI has no intelligence and never will. The reasons for this
+- 1 Honesty pays (especially if you are an AI end-user).
+- 2 AI gurus know that AI has no intelligence.
+- 3 To truly exploit AI, you need to have a realistic assessment of its capabilities.
+
+Slowly the limitations of AI (it is not intelligent and never will be) are being acknowledged. Part of the reason is the rapidly growing customer base is accumulating a lot more hands-on experience.
+
+<br><br>
+
+## 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
+- Create a “sandbox” for the LLM that will limit the input to the LLM.
+- This will be analogous to binary apps running on an OS “sandbox” (preventing the app from crashing the OS).
+
+<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
+
+<br><br>
+
+## 5 My demo roadmap
+This is still under development. I will start on this on 26.0326. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap .  
+
+<br><br>
+
+## 6 My Substack posts
+- #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
+  - This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” 
+  - https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
+- #69 "The future of AI platforms (AIPs)
+  - AIPs will always be binary agentic deterministic programs wrapped around an AI NN (such as an LLM)" 
+  - https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
+- #68 "What is an AI platform? 
+  - Basically a new iteration of the traditional app/POSIX/OS architecture" 
+  - https://ziptieai.substack.com/p/68-what-is-an-ai-platform
+
+<br><br>
+
+## 7 Youtube videos
+
+Recent videos from my favorite AI blogger “Best Partner” that sum things up perfectly.
+- 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
+- 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
+- 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
+- 7.4 An AI guru who has far more modest expectations (promises) for AI (#376)
+ 
+<br><br>
+
+### 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
+
+https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
+
+<img width="700" height="420" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" />
+
+<br><br>
+
+### 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
+
+【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
+https://www.youtube.com/watch?v=qua6FfJmydo 
+ 
+
+<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
+
+
+<img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
+
+<br><br>
+
+### 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
+
+The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence. The answer: Use the same AI tech to search and discover the world by itself. 
+
+ 
+<img width="600" height="233" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
+
+
+<br><br>
+
+### 7.4  An AI guru who has far more modest expectations (promises) for AI (#376)
+
+
+
+【人工智能】AGI还早着呢 | 吴恩达 | Agentic AI | 规模化Scaling Laws瓶颈 | 持续学习难题 | 灾难性遗忘 | 开源模型优势 | 赋能人类 | 职业重构 | 行业泡沫
+
+https://www.youtube.com/watch?v=D5rlQiSvbek 
+ 
+<img width="160" height="170" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
+
+<br><br>
