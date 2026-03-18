@@ -1,7 +1,18 @@
 26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-This page describes my take on core AI agent concepts. 
+This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
+- 1 disillusionment with AI
+- 2 it all started with the word "intelligence"
+- 3 the brain plays a symphony; an LLM is a clocked number cruncher
+- 4 (2) input the wrong stuff into AI and you get junk output (with no error messages)
+- 5 (4,1) AI agent "on rails" is the only way forward 
+- 6 my agent demos roadmap (WIP)
+- 7 guru posts (mainly YT's)
+- 8 my posts (mainly substack articles, wiki pages)
+
+
+old 
 - 1 Agentic AI **"on rails"** is the future of AI
 - 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
 - 3 End users need a realistic (honest) assessment of AI
