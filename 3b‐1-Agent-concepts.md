@@ -45,11 +45,10 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 
 <br><br>
 
-## 4 (2) input the wrong stuff into AI and you get junk output (with no error messages)
+## 4 input the wrong stuff into AI and you get junk output (with no error messages)
 
-### 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
 - Input junk and AI outputs the most probable match.
-- Input something thats not junk, but for some reason the UFA does not approximate correctly, then the result is junk.
+- Input something thats not junk, but if its too unlike anything the model has been programmed ("trained") on, the result will probably be junk.
 - AI does not warn you when it outputs junk.
 
 <img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
