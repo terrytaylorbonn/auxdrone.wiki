@@ -62,8 +62,7 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 
 ## 4 input the wrong stuff into AI and you get junk output (with no error messages)
 
-- Input junk and AI outputs the most probable match.
-- Input something thats not junk, but if its too unlike anything the model has been programmed ("trained") on, the result will probably be junk.
+- If you input (1) junk or (2) good data that is too unlike anything the model has been programmed ("trained") on, then the (3) AI outputs the most probable match (an error).
 - AI does not warn you when it outputs junk.
 
 <img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
