@@ -68,7 +68,6 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
-
 - The term "on rails" is borrowed from Ruby on rails.
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
@@ -77,7 +76,8 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 
 ## 6 my agent demos roadmap (WIP)
 
-This is still under development. I will start on this on 26.0326. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap .  
+This is still under development. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap.
+
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 7 my posts (mainly substack articles, wiki pages)
