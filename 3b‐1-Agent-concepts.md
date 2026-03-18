@@ -5,7 +5,7 @@
 This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
 - 1 disillusionment with AI is building
-- 2 it all started with the word "intelligence"
+- 2 the hype started 70 years ago with the word "intelligence"
 - 3 the brain plays a symphony; an LLM is a clocked number cruncher
 - 4 input the wrong stuff into AI and you get junk output (with no error messages)
 - 5 AI agents "on rails" are the only way forward 
@@ -30,7 +30,7 @@ Non-technical people are intelligent. They can (with time) figure out that GPU-b
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 2 it all started with the word "intelligence"
+## 2 the hype started 70 years ago with the word "intelligence"
 
 When a human sees a printed word, the brain magically creats thoughts, imagination, concepts, etc etc (its also magic that the person can actually see the words in the first place). 
 
