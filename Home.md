@@ -15,11 +15,12 @@ While working through the five AI development phases listed below (my personal A
 
 My current primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
+<!-- 
 My recent Substack posts about agents:
 - #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
-
+-->
 
 
 <img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/ab04bf77-d88e-4cbe-9da4-28087c8101a2" />
