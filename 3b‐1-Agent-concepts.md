@@ -8,10 +8,11 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 - 2 it all started with the word "intelligence"
 - 3 the brain plays a symphony; an LLM is a clocked number cruncher
 - 4 input the wrong stuff into AI and you get junk output (with no error messages)
-- 5 AI agent "on rails" is the only way forward 
+- 5 AI agents "on rails" are the only way forward 
 - 6 my agent demos roadmap (WIP)
-- 7 guru posts (mainly YT's)
-- 8 my posts (mainly substack articles, wiki pages)
+- 7 my posts (mainly substack articles, wiki pages)
+- 8 guru posts (mainly YT's)
+
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
