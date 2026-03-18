@@ -74,7 +74,7 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 
 ## 6 my agent demos roadmap (WIP)
 
-This is still under development. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap.
+This is still under development. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap. A year ago I focused mainly on Langchain and Langgraph. But now I will probably focus on agents "on rails".
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
@@ -94,7 +94,7 @@ This is still under development. Wiki page: https://github.com/terrytaylorbonn/a
 
 ## 8 guru posts (mainly YT's)
 
-Recent videos from my favorite AI blogger “Best Partner” that sum things up perfectly.
+Recent videos (most from my favorite AI blogger “Best Partner”) that are very relevant to my agent demos focus.
 - 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 - 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 - 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
