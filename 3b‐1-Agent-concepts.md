@@ -73,22 +73,17 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 
 ## 5 AI agents "on rails" are the only way forward 
 
-So how can we realistically use AI (LLMs) to do something more than just chatting? 
-If you want a traditional binary deterministic (not AI) program (the "agent") to use an LLM in its processing, 
-then how can you 
-- guarantee your binary program wont crash on bad data?
-- allow your agent program to control anything that really needs to not get out of control? (like a car)?
+Question: How can a traditional binary deterministic (not AI, not "intelligent") program (the "agent") use AI (LLM) without crashing (on bad LLM output)?
 
-The answer: 
-- To tightly control what is input to the AI LLM (Constraining model inputs (harness engineering, AI on rails)).
+Answer (the only answer): Constraining model inputs with "AI on rails" ("harness engineering").
 
 <img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
-- This is the latest (third) iteration of prompt engineering.
+This is the latest (third) iteration of prompt engineering.
 
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
-- The term "on rails" is borrowed from Ruby on rails.
+The term "AI on rails" is my own (borrowed from [Ruby on rails](https://en.wikipedia.org/wiki/Ruby_on_Rails)).
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
 
