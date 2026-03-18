@@ -26,6 +26,8 @@ Non-technical people are intelligent. They can (with time) figure out that GPU-b
 
 "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
 
+*One woman's faith in Elon Musk's empty promises almost got her and her child killed.*
+
 <img width="375" height="333" alt="image" src="https://github.com/user-attachments/assets/2b2cd5ed-6ba8-44b2-97ab-cd765c186661" />
 
 
