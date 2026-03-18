@@ -62,13 +62,16 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 - Create a “sandbox” for the LLM that will limit the input to the LLM.
 - This will be analogous to binary apps running on an OS “sandbox” (preventing the app from crashing the OS).
 
+<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
+
+- This is the latest (third) iteration of prompt engineering.
+
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
-The term "on rails" is borrowed from Ruby on rails.
+
+- The term "on rails" is borrowed from Ruby on rails.
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
-
-<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
