@@ -34,7 +34,7 @@ My recent Substack posts about agents:
 
 <br><br>
 
-# The 5 development phases
+## Summary of my AI activities over the past 3 years
 
 The following are the 5 main phases of my AI projects:
 - 1 (2023-2024): [AI Drones](AI-drone-overview)
