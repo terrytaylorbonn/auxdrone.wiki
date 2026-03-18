@@ -1,4 +1,6 @@
-[Wiki home](Home) (OLD [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts))
+[Wiki home](Home) 
+
+<!-- (OLD [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)) -->
 
 
 **[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI) 26.0308**
