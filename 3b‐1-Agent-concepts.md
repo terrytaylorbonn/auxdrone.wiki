@@ -36,7 +36,7 @@ When a human sees a printed word, the brain magically creats thoughts, imaginati
 
 An AI LLM sees nothing. It simply runs computations on the numerical versions of the words and outputs numerical versions of the answer. Absolutely no thoughts, no imagination, no concepts. People are starting to realize this. They don't have to be AI experts to figure it out eventually.
 
-<img width="540" height="195" alt="image" src="https://github.com/user-attachments/assets/9428987b-19c4-4514-af12-946334645383" />
+<img width="540" height="195"  alt="image" src="https://github.com/user-attachments/assets/2568b47e-f50a-4cf3-a5bf-da38a758cf28" />
 
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
