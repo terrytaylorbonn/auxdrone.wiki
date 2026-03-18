@@ -1,5 +1,4 @@
-[Wiki home](Home)
-- [OLD Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts) 26.0317
+[Wiki home](Home) (OLD [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts))
 
 
 **[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI) 26.0308**
