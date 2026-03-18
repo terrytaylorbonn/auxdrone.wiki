@@ -19,6 +19,12 @@ Constraining model inputs (harness engineering, AI on rails) is the only way to 
 
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
+I am borrowing the term "on rails" from Ruby on rails.
+
+<img width="819" height="249" alt="image" src="https://github.com/user-attachments/assets/8f1386ea-effc-413b-a09e-1c4b9f2e4ec8" />
+
+
+
 
 <!-- 
 - Phase 1 drones (with CNN) (2.5  years ago).
