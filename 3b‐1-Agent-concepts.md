@@ -89,7 +89,9 @@ This is the latest (third) iteration of prompt engineering.
 
 The term "AI on rails" is my own (borrowed from [Ruby on rails](https://en.wikipedia.org/wiki/Ruby_on_Rails)).
 
-<img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
+<img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" />
+
+
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
