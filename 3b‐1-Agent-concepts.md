@@ -7,8 +7,8 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 - 1 disillusionment with AI is building
 - 2 it all started with the word "intelligence"
 - 3 the brain plays a symphony; an LLM is a clocked number cruncher
-- 4 (2) input the wrong stuff into AI and you get junk output (with no error messages)
-- 5 (4,1) AI agent "on rails" is the only way forward 
+- 4 input the wrong stuff into AI and you get junk output (with no error messages)
+- 5 AI agent "on rails" is the only way forward 
 - 6 my agent demos roadmap (WIP)
 - 7 guru posts (mainly YT's)
 - 8 my posts (mainly substack articles, wiki pages)
@@ -75,11 +75,13 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 6 (5) My demo roadmap
+## 6 my agent demos roadmap (WIP)
+
 This is still under development. I will start on this on 26.0326. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap .  
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 7 (6) My Substack posts
+## 7 my posts (mainly substack articles, wiki pages)
+
 - #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
   - This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” 
   - https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
@@ -92,7 +94,7 @@ This is still under development. I will start on this on 26.0326. Wiki page: htt
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 8 (7) Youtube videos
+## 8 guru posts (mainly YT's)
 
 Recent videos from my favorite AI blogger “Best Partner” that sum things up perfectly.
 - 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
