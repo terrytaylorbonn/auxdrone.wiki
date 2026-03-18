@@ -2,7 +2,7 @@
 
 This page describes my take on core AI agent concepts. 
 
-- 1 Agentic AI **on rails** is the future of AI
+- 1 Agentic AI **"on rails"** is the future of AI
 - 2 Input junk into a transformer/CNN and you get junk output. Intelligence?
 - 3 End users need a realistic (honest) assessment of AI
 - 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
@@ -13,7 +13,7 @@ This page describes my take on core AI agent concepts.
 
 <br>
 
-## 1 Agentic AI **on rails** is the future of AI
+## 1 Agentic AI "on rails"" is the future of AI
 
 Constraining model inputs (harness engineering, AI on rails) is the only way to avoid junk AI outputs.
 
