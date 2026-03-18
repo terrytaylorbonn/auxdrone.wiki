@@ -4,7 +4,6 @@
 
 This wiki documents my work with artificial intelligence. The structure, content, and main concepts were developed independently, with assistance from ChatGPT as a research and learning tool. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
-<br>
 
 ### What is [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)? 
 While working through the five AI development phases listed below (my personal AI development plan) over the past two years, I repeatedly asked a simple question: what are the minimum requirements for an application to legitimately claim “AI inside”? The concept of [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts) answers this question in the simplest way possible.
