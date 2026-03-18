@@ -4,7 +4,7 @@ REORG IN PROGRESS.....
 
 This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
-- 1 disillusionment with AI
+- 1 disillusionment with AI is building
 - 2 it all started with the word "intelligence"
 - 3 the brain plays a symphony; an LLM is a clocked number cruncher
 - 4 (2) input the wrong stuff into AI and you get junk output (with no error messages)
@@ -25,27 +25,31 @@ old
 
 <br><br>
 
-## 1 disillusionment with AI
+## 1 disillusionment with AI is building
 
-### 3 End users need a realistic (honest) assessment of AI
-I have been focusing a lot recently on my long-standing claim that GPU-based AI has no intelligence and never will. The reasons for this
-- 1 Honesty pays (especially if you are an AI end-user).
-- 2 AI gurus know that AI has no intelligence.
-- 3 To truly exploit AI, you need to have a realistic assessment of its capabilities.
+In any business, hype or lying is bad for long-term business. Example: Elon Musk recently said (or so I read) that in a year we will have AGI (super human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). 
 
-Slowly the limitations of AI (it is not intelligent and never will be) are being acknowledged. Part of the reason is the rapidly growing customer base is accumulating a lot more hands-on experience.
+Non-tech people are not stupid. Unlike with binary computers, any person can very easily (with time) start to notice that GPU-based "intelligence" is fake intelligence. They may realize that its incredibly useful, a revolutionary tool, but claims of intelligence are simple false. With binary computers they learned to accept the constant errors and instability, because they never expected a computer to be perfect. 
 
-
-
+"Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just a few hard lessons. 
 
 <br><br>
 
-## 2 (TODO) it all started with the word "intelligence"
+## 2 it all started with the word "intelligence"
+
+When a human sees a printed word, thoughts, imagination, concepts magically appear (its also true magic that the person actually sees the words in the first place). 
+
+An AI LLM sees nothing. It simply runs computations on the numerical versions of the words and output numerical versions of the answer. Absolutely No thoughts, imagination, or concepts.
+
+People are starting to realize this. They don't have to be AI experts to figure it out eventually.
 
 <br><br>
 
-## 3 (TODO) the brain plays a symphony; an LLM is a clocked number cruncher
+## 3 the brain plays a symphony; an LLM is a clocked number cruncher
 
+Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). 
+
+GPU-based AI computers simply computer an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically, not practically) create a mechanical or electromechanical "GPU" that could perform the exact functionality of a GPU (but a trillion times slower).
 
 <br><br>
 
