@@ -4,7 +4,7 @@
 
 This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
-- 1 disillusionment with AI is building
+- 1 the general public's honeymoon with AI is over
 - 2 the hype started 70 years ago with the word "intelligence"
 - 3 the brain plays a symphony; an LLM is a clocked number cruncher
 - 4 input the wrong stuff into AI and you get junk output (with no error messages)
@@ -16,7 +16,7 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 1 disillusionment with AI is building
+## 1 the general public's honeymoon with AI is over
 
 In any business, hype or lying is bad for long-term business. Example: Elon Musk recently said (or so I read) that in a year we will have AGI (super human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). 
 
