@@ -95,31 +95,14 @@ This is still under development. Wiki page: https://github.com/terrytaylorbonn/a
 ## 8 guru posts (mainly YT's)
 
 Recent videos (most from my favorite AI blogger “Best Partner”) that are very relevant to my agent demos focus.
-- 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
-- 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
-- 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
-- 7.4 An AI guru who has far more modest expectations (promises) for AI (#376)
+- 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
+- 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
+- 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
+- 8.4 An AI guru who has far more modest expectations (promises) for AI (#376)
  
 <br><br>
 
-### 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
-
-https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
-
-<img width="700" height="420" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" />
-
-<br><br>
-## 7 Youtube videos
-
-Recent videos from my favorite AI blogger “Best Partner” that sum things up perfectly.
-- 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
-- 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
-- 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
-- 7.4 An AI guru who has far more modest expectations (promises) for AI (#376)
- 
-<br><br>
-
-### 7.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
+### 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 
 https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
 
@@ -127,18 +110,8 @@ https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么
 
 <br><br>
 
-### 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 
-【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
-https://www.youtube.com/watch?v=qua6FfJmydo 
- 
-
-<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
-
-
-<img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
-
-### 7.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
+### 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 
 【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
 https://www.youtube.com/watch?v=qua6FfJmydo 
@@ -151,7 +124,7 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 <br><br>
 
-### 7.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
+### 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
 
 The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence. The answer: Use the same AI tech to search and discover the world by itself. 
 
@@ -161,7 +134,7 @@ The following is a quote from Richard Sutton (AI guru) in the recent YT video �
 
 <br><br>
 
-### 7.4  An AI guru who has far more modest expectations (promises) for AI (#376)
+### 8.4  An AI guru who has far more modest expectations (promises) for AI (#376)
 
 
 
