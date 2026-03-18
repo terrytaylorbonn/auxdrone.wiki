@@ -1,6 +1,6 @@
 26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-REORG IN PROGRESS.....
+<br>
 
 This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
