@@ -35,7 +35,6 @@ My recent Substack posts about agents:
 <br><br>
 
 # The 5 development phases
-[Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)
 
 The following are the 5 main phases of my AI projects:
 - 1 (2023-2024): [AI Drones](AI-drone-overview)
@@ -46,6 +45,7 @@ The following are the 5 main phases of my AI projects:
 
 *Note: The light bulb icon in the text below marks where (according to GPT) “intelligence” occurs — running on GPU-based code (UFA NN) or a CPU-based deterministic function. I dont agree with the assessment that this has anything to do with real intelligence.*
 
+*OLD [Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)*
 
 
 
