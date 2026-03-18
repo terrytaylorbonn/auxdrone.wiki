@@ -117,7 +117,10 @@ Recent videos (most from my favorite AI blogger “Best Partner”) that are ver
 
 https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
 
-<img width="700" height="420" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" />
+<img width="282" height="243" alt="image" src="https://github.com/user-attachments/assets/5499c5be-c16e-4949-b436-2bee2f50c520" />
+
+
+<!-- <img width="700" height="420" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" /> -->
 
 <br><br>
 
