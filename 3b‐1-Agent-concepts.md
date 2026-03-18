@@ -1,4 +1,4 @@
-26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0319 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -49,7 +49,7 @@ An AI LLM sees nothing. It simply runs computations on the numerical versions of
 
 ## 3 the brain plays a symphony; an LLM is a clocked number cruncher
 
-Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). 
+Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). They somehow form a platform that hosts human intelligence, the most amazing thing in the universe.
 
 GPU-based AI computers simply compute an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically, not practically) create a mechanical or electromechanical "GPU" that could perform the exact functionality of a GPU (but a trillion times slower).
 
