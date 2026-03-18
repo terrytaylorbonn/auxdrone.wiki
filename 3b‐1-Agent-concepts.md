@@ -146,10 +146,14 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 ### 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
 
-The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence. The answer: Use the same AI tech to search and discover the world by itself. 
+The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence.  
 
+*Sutton's comments (I struggle to understand exactly what he is saying, but basically its sounds like "(1) AI is not intelligent. (2) The answer:Use the same AI tech to search and discover the world by itself."*
  
 <img width="600" height="233" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
+
+
+<img width="804" height="279" alt="image" src="https://github.com/user-attachments/assets/2524dbe7-f44b-46a1-ae82-20c14f16d78e" />
 
 
 <br><br>
