@@ -72,10 +72,14 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 
 ## 5 AI agents "on rails" are the only way forward 
 
+So how can we realistically use AI (LLMs) to do something more than just chatting? 
+If you want a traditional binary deterministic (not AI) program (the "agent") to use an LLM in its processing, 
+then how can you 
+- guarantee your binary program wont crash on bad data?
+- allow your agent program to control anything that really needs to not get out of control? (like a car)?
 
-- Constraining model inputs (harness engineering, AI on rails) is the only way to avoid junk AI outputs.
-- Create a “sandbox” for the LLM that will limit the input to the LLM.
-- This will be analogous to binary apps running on an OS “sandbox” (preventing the app from crashing the OS).
+The answer: 
+- To tightly control what is input to the AI LLM (Constraining model inputs (harness engineering, AI on rails)).
 
 <img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
