@@ -21,8 +21,7 @@ Constraining model inputs (harness engineering, AI on rails) is the only way to 
 
 I am borrowing the term "on rails" from Ruby on rails.
 
-<img width="819" height="249" alt="image" src="https://github.com/user-attachments/assets/8f1386ea-effc-413b-a09e-1c4b9f2e4ec8" />
-
+<img width="819" height="147" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
 
 
 
