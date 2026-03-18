@@ -24,6 +24,10 @@ Non-technical people are intelligent. They can (with time) figure out that GPU-b
 
 "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
 
+<img width="248" height="222" alt="image" src="https://github.com/user-attachments/assets/2b2cd5ed-6ba8-44b2-97ab-cd765c186661" />
+
+
+
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 2 it all started with the word "intelligence"
