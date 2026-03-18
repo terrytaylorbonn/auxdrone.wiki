@@ -4,7 +4,7 @@
 
 This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
-- 1 the general public's honeymoon with AI is over
+- 1 the general public's honeymoon with AI (and its gurus) is over
 - 2 the hype started 70 years ago with the word "intelligence"
 - 3 the brain plays a symphony; an LLM is a clocked number cruncher
 - 4 input the wrong stuff into AI and you get junk output (with no error messages)
@@ -16,7 +16,9 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 1 the general public's honeymoon with AI is over
+## 1 the general public's honeymoon with AI (and its gurus) is over
+
+*Section 8.3 near the end of this wiki page talks about a famous concept from one of my favorite AI gurus (Richard Sutton). Richard coined the term "bitter lesson" to describe how the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence.*
 
 In any business, hype or lying is bad for long-term business. Example: Elon Musk recently said (or so I read) that in a year we will have AGI (super human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). 
 
@@ -148,13 +150,12 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence.  
 
-*Sutton's comments (I struggle to understand exactly what he is saying, but basically its sounds like "(1) AI is not intelligent. (2) The answer:Use the same AI tech to search and discover the world by itself."*
+*Sutton's comments (I struggle to understand exactly what he is saying, but basically its sounds like "(1) AI is not intelligent. (2) The answer:Use the same AI tech to search and discover the world by itself)."*
  
 <img width="600" height="233" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
 
 
-<img width="804" height="279" alt="image" src="https://github.com/user-attachments/assets/2524dbe7-f44b-46a1-ae82-20c14f16d78e" />
-
+<img width="643" height="223" alt="image" src="https://github.com/user-attachments/assets/43de3a08-96c5-4416-bcf1-6a36124d9187" />
 
 <br><br>
 
