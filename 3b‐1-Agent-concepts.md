@@ -13,7 +13,6 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 - 7 guru posts (mainly YT's)
 - 8 my posts (mainly substack articles, wiki pages)
 
-
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 1 disillusionment with AI is building
@@ -26,7 +25,6 @@ Non-tech people are not stupid. Unlike with binary computers, any person can ver
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-
 ## 2 it all started with the word "intelligence"
 
 When a human sees a printed word, thoughts, imagination, concepts magically appear (its also true magic that the person actually sees the words in the first place). 
@@ -37,7 +35,6 @@ People are starting to realize this. They don't have to be AI experts to figure 
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-
 ## 3 the brain plays a symphony; an LLM is a clocked number cruncher
 
 Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). 
@@ -45,7 +42,6 @@ Brain neuron connections are massively parallel. They are 3d structures with EM 
 GPU-based AI computers simply computer an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically, not practically) create a mechanical or electromechanical "GPU" that could perform the exact functionality of a GPU (but a trillion times slower).
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
-
 
 ## 4 input the wrong stuff into AI and you get junk output (with no error messages)
 
@@ -59,33 +55,26 @@ GPU-based AI computers simply computer an output for the input on every clock pu
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 
-## 5 (4,1) AI agent "on rails" is the only way forward 
+## 5 AI agents "on rails" are the only way forward 
 
 
-### 1 Agentic AI "on rails"" is the future of AI
-
-Constraining model inputs (harness engineering, AI on rails) is the only way to avoid junk AI outputs.
+- Constraining model inputs (harness engineering, AI on rails) is the only way to avoid junk AI outputs.
+- Create a “sandbox” for the LLM that will limit the input to the LLM.
+- This will be analogous to binary apps running on an OS “sandbox” (preventing the app from crashing the OS).
 
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
-
-<br>
 
 The term "on rails" is borrowed from Ruby on rails.
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
 
-
-### 4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
-- Create a “sandbox” for the LLM that will limit the input to the LLM.
-- This will be analogous to binary apps running on an OS “sandbox” (preventing the app from crashing the OS).
-
 <img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 6 (5) My demo roadmap
 This is still under development. I will start on this on 26.0326. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap .  
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 7 (6) My Substack posts
 - #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
@@ -98,7 +87,7 @@ This is still under development. I will start on this on 26.0326. Wiki page: htt
   - Basically a new iteration of the traditional app/POSIX/OS architecture" 
   - https://ziptieai.substack.com/p/68-what-is-an-ai-platform
 
-<br><br>
+<br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 ## 8 (7) Youtube videos
 
@@ -180,6 +169,13 @@ https://www.youtube.com/watch?v=D5rlQiSvbek
 <img width="160" height="170" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
 
 <br><br>
+
+
+
+
+
+
+
 
 
 
