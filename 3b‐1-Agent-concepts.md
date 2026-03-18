@@ -38,7 +38,8 @@ An AI LLM sees nothing. It simply runs computations on the numerical versions of
 
 
 *AI was first coined in 1955, when computers looked like this*
-<img width="385" height="240" alt="image" src="https://github.com/user-attachments/assets/f77b50cc-2901-48f0-9bb3-87be702d54cf" />
+
+<img width="348" height="216" alt="image" src="https://github.com/user-attachments/assets/f77b50cc-2901-48f0-9bb3-87be702d54cf" />
 
 <!-- 
 <img width="540" height="195"  alt="image" src="https://github.com/user-attachments/assets/2568b47e-f50a-4cf3-a5bf-da38a758cf28" /> -->
