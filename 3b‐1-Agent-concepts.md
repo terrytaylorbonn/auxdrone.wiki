@@ -19,6 +19,8 @@ Constraining model inputs (harness engineering, AI on rails) is the only way to 
 
 <img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
+<br>
+
 The term "on rails" is borrowed from Ruby on rails.
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/36bf8c42-6f15-483a-9722-29643ad7d199" />
