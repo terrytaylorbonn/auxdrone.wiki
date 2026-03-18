@@ -20,7 +20,7 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 
 In any business, hype or lying is bad for long-term business. Example: Elon Musk recently said (or so I read) that in a year we will have AGI (super human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). 
 
-Non-technical people are intelligent. They can (with time) figure out that GPU-based "intelligence" is fake intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but understand that claims of intelligence are simple false. With binary computers they learned to accept the constant errors and instability, because they never expected a computer to be perfect (the did not understand what the benchmark was for realistic computer performance; they understand intrinsically what intelligence is). 
+Non-technical people are intelligent. They can (with time) figure out that GPU-based "intelligence" is fake intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but understand that claims of intelligence are simply false. With binary computers they learned to accept the constant errors and instability, because they never expected a computer to be perfect (they did not understand what the benchmark was for realistic computer performance; they understand intrinsically what intelligence is). 
 
 "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
 
