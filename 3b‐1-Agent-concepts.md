@@ -14,14 +14,6 @@ This page describes my take on core AI agent concepts. (reorg'd 26.0318)
 - 8 my posts (mainly substack articles, wiki pages)
 
 
-old 
-- x1 Agentic AI **"on rails"** is the future of AI
-- x2 Input junk into a transformer/CNN and you get junk output. Intelligence?
-- x3 End users need a realistic (honest) assessment of AI
-- x4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
-- x5 My demo roadmap
-- x6 My Substack posts
-- x7 Youtube videos (4 YT videos that give great insight into agents) *(all have English subtitles and audio available)*
 
 <br><br>
 
@@ -197,6 +189,17 @@ https://www.youtube.com/watch?v=D5rlQiSvbek
 - Phase 3 robotics AI (early 2026).
 - (now) Phase 3b agentic AI (I was working a year ago primarily on Langchain; AI agents have become much more interesting lately).
 <img width="271" height="485" alt="image" src="https://github.com/user-attachments/assets/c34b929d-a5e8-4256-bf49-4e3a63a4f6f4" />
+
+
+old 
+- x1 Agentic AI **"on rails"** is the future of AI
+- x2 Input junk into a transformer/CNN and you get junk output. Intelligence?
+- x3 End users need a realistic (honest) assessment of AI
+- x4 AI will never have intelligence, so how to move forward? Limit ("harness") AI inputs
+- x5 My demo roadmap
+- x6 My Substack posts
+- x7 Youtube videos (4 YT videos that give great insight into agents) *(all have English subtitles and audio available)*
+
 -->
 
 
