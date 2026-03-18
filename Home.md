@@ -110,9 +110,11 @@ Unlike drones, which benefit from forgiving physical dynamics, close-range robot
 
 My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
+<img width="323" height="115" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" />
 
+<!-- 
 <img width="131" height="121" alt="image" src="https://github.com/user-attachments/assets/49d259a7-cf8f-4eae-ac18-d9801c5bf4d0" />
-
+-->
 
 
 <br><br>
