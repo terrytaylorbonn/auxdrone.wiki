@@ -128,7 +128,7 @@ Recent videos (most from my favorite AI blogger “Best Partner”) that are ver
 - 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 - 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 - 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
-- 8.4 An AI guru who has far more modest expectations (promises) for AI (#376)
+- 8.4 An AI guru who has far more modest expectations (and fewer empty promises) for AI (#376)
  
 <br><br>
 
@@ -161,19 +161,17 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence.  
 
-*Sutton's comments (I struggle to understand exactly what he is saying, but basically its sounds like "(1) AI is not intelligent. (2) The answer:Use the same AI tech to search and discover the world by itself)."*
+*Sutton's comments (I struggle to understand exactly what he is saying, but basically its sounds like "(1) AI is not intelligent. (2) The answer: Use the same AI tech to search and discover the world by itself)."*
  
 <img width="600" height="233" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
 
-Yan LeCun has some harsh words for LLMs. I spent a few months exploring his JEPA concept. From what I could tell its a rehash of the LLM model concept. Just another transformer based UFA. I am still a bit confused by how Yan thinks this will make robots intelligent, to perceive the world, to learn autonomously, or reach a basic level of safety that they could ever get near a human.
+Yan LeCun has some harsh words for LLMs. I spent a few months exploring (running demos of) JEPA concepts. From what I could tell its a rehash of the LLM model concept. Just another transformer based UFA. I am still a bit confused by how Yan thinks this will make robots intelligent, to perceive the world, to learn autonomously, or reach a basic level of safety that they could ever get near a human.
 
 <img width="643" height="223" alt="image" src="https://github.com/user-attachments/assets/43de3a08-96c5-4416-bcf1-6a36124d9187" />
 
 <br><br>
 
-### 8.4  An AI guru who has far more modest expectations (promises) for AI (#376)
-
-
+### 8.4  An AI guru who has far more modest expectations (and fewer empty promises) for AI (#376)
 
 【人工智能】AGI还早着呢 | 吴恩达 | Agentic AI | 规模化Scaling Laws瓶颈 | 持续学习难题 | 灾难性遗忘 | 开源模型优势 | 赋能人类 | 职业重构 | 行业泡沫
 
