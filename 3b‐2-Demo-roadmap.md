@@ -6,7 +6,7 @@ Agentic AI demos.
 
 See docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-<img width="581" height="275" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
+<img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
 
 
 Possible goals:
