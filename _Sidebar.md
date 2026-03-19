@@ -16,7 +16,7 @@ Phase 2 [LLM stacks](AI-stacks) (2024-2025)
 
 Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
 
-**Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0318**
+**Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) 26.0319**
 
 - [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) (my take)
 - [3b-2 Demo roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
