@@ -36,6 +36,10 @@ My recent Substack posts about agents:
 
 <br><br>
 
+-------------
+
+<br><br>
+
 ## Summary of my AI activities over the past 3 years
 
 The following are the 5 main phases of my AI projects:
