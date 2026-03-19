@@ -95,9 +95,13 @@ The term "AI on rails" is my own (borrowed from [Ruby on rails](https://en.wikip
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 6 my agent demos roadmap (WIP)
+## 6 My [agent demos roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) (WIP)
 
-This is still under development. Wiki page: https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap. A year ago I focused mainly on Langchain and Langgraph. But now I will probably focus on agents "on rails".
+My near term focus (after I get back to the USA) will be agents "on rails" (a year ago I focused mainly on Langchain and Langgraph). My possible goals:
+- Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
+- Test the most common tools and apps (get to know the market)
+- Create a fairly realistic project
+- Document (1) steps and (2) concepts (my own take on these systems).
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
