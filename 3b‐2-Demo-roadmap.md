@@ -1,6 +1,16 @@
-26.0317 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0319 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+Possible goals:
+- Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
+- Test the most common tools and apps (get to know the market)
+- Create a fairly realistic project
+- Document (1) steps and (2) concepts (my own take on these systems).
 
+<br><br><br><br><br>
+
+---------------------------------------
+
+### OLD
 
 Goal: add an executive layer above your P3 world-model stack.
 Think: planner of planners, not a chatbot.
