@@ -2,7 +2,7 @@
 
 <br>
 
-This page describes my take on core AI agent concepts. (reorg'd 26.0318)
+This page describes my take on core AI agent concepts (reorg'd 26.0318):
 
 - 1 the general public's honeymoon with AI (and its gurus) is over
 - 2 the hype started 70 years ago with the word "intelligence"
