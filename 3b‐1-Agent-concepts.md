@@ -18,7 +18,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 1 the general public's honeymoon with AI (and its gurus) is over
+## 1 The general public's honeymoon with AI (and its gurus) is over
 
 *Section 8.3 near the end of this wiki page talks about a famous concept from one of my favorite AI gurus (Richard Sutton). Richard coined the term "bitter lesson" to describe how the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence.*
 
@@ -28,20 +28,17 @@ Non-technical people are intelligent. They can (with time) figure out that GPU-b
 
 "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
 
-*One woman's faith in Elon Musk's empty promises almost got her and her child killed.*
+*One woman's faith in Elon Musk's empty AI promises almost got her and her child killed.*
 
 <img width="375" height="333" alt="image" src="https://github.com/user-attachments/assets/2b2cd5ed-6ba8-44b2-97ab-cd765c186661" />
 
-
-
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 2 the hype started 70 years ago with the word "intelligence"
+## 2 The hype started 70 years ago with the word "intelligence"
 
-When a human sees a printed word, the brain magically creats thoughts, imagination, concepts, etc etc (its also magic that the person can actually see the words in the first place). 
+When a human sees a printed word, the brain magically creates thoughts, imagination, concepts, etc etc. Its also magic that a human actually sees the words in the first place. 
 
-An AI LLM sees nothing. It simply runs computations on the numerical versions of the words and outputs numerical versions of the answer. Absolutely no thoughts, no imagination, no concepts. People are starting to realize this. They don't have to be AI experts to figure it out eventually.
-
+An AI LLM sees nothing. It simply runs computations on the numerical representations the words and outputs numerical versions of the answer. Absolutely no thoughts, no imagination, no concepts. Non-experts are all smart enough to figure this out eventually.
 
 *AI was first coined in 1955, when computers looked like this*
 
@@ -53,14 +50,13 @@ An AI LLM sees nothing. It simply runs computations on the numerical versions of
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 3 the brain plays a symphony; an LLM is a clocked number cruncher
+## 3 The brain plays a symphony; an LLM is a clocked number cruncher
 
-Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). They somehow form a platform that hosts human intelligence, the most amazing thing in the universe.
+Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). They form a platform that somehow hosts human intelligence (the most amazing thing in the universe).
 
 <img width="395" height="190" alt="image" src="https://github.com/user-attachments/assets/ee497eaa-4edc-425e-bd2d-08a2df0f9293" />
 
-
-GPU-based AI computers simply compute an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically, not practically) create a mechanical or [electromechanical relay](https://en.wikipedia.org/wiki/Relay) "GPU" that could perform the exact functionality of a GPU (but a trillion times slower).
+GPU-based AI computers simply compute an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically) create a mechanical or [electromechanical relay](https://en.wikipedia.org/wiki/Relay) "GPU" that could perform the exact functionality of a GPU (but it would run many trillions of times slower).
 
 <img width="515" height="163" alt="image" src="https://github.com/user-attachments/assets/ab3441bc-09d0-4fe1-9bbd-62000005be2e" />  
 <img width="163" height="163" alt="image" src="https://github.com/user-attachments/assets/b389d9a3-2389-4b1c-8045-b316a7093121" />
@@ -69,7 +65,7 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 4 input the wrong stuff into AI and you get junk output (with no error messages)
+## 4 Input the wrong stuff into AI and you get junk output (with no error messages)
 
 - If you input (1) junk or (2) good data that is too unlike anything the model has been programmed ("trained") on, then the (3) AI outputs the most probable match (an error).
 - AI does not warn you when it outputs junk.
@@ -110,7 +106,7 @@ My near term focus (after I get back to the USA) will be agents "on rails" (a ye
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 7 my posts (mainly substack articles, wiki pages)
+## 7 My posts (mainly Substack articles, wiki pages)
 
 - #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
   - This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” 
@@ -124,9 +120,9 @@ My near term focus (after I get back to the USA) will be agents "on rails" (a ye
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 8 guru posts (mainly YT's)
+## 8 Guru posts (mainly Youtube videos)
 
-Recent videos (most from my favorite AI blogger “Best Partner”) that are very relevant to my agent demos focus.
+Recent videos (most are from my favorite AI blogger “Best Partner”) that are very relevant to my agent demos focus.
 - 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 - 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 - 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
