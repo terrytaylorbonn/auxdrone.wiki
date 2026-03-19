@@ -8,7 +8,7 @@ The wiki pages for this phase were reorg'd 26.0317.
 - [3b-2 Demo roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap). My discusssions with GPT about creating "from the ground up" small demos of core concepts.
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples). Palantir, Fury orchestrator, etc. 
 
-<br> 
+<br> <br> 
 
 My recent Substack posts about agents:
 - #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
