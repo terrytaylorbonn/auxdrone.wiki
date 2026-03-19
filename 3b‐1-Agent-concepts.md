@@ -4,14 +4,16 @@
 
 This page describes my take on core AI agent concepts (reorg'd 26.0318):
 
-- 1 the general public's honeymoon with AI (and its gurus) is over
-- 2 the hype started 70 years ago with the word "intelligence"
-- 3 the brain plays a symphony; an LLM is a clocked number cruncher
-- 4 input the wrong stuff into AI and you get junk output (with no error messages)
+- 1 The general public's honeymoon with AI (and its gurus) is over
+- 2 The hype started 70 years ago with the word "intelligence"
+- 3 The brain plays a symphony; an LLM is a clocked number cruncher
+- 4 Input the wrong stuff into AI and you get junk output (with no error messages)
 - 5 AI agents "on rails" are the only way forward 
-- 6 my agent demos roadmap (WIP)
-- 7 my posts (mainly substack articles, wiki pages)
-- 8 guru posts (mainly YT's)
+- 6 My agent demos roadmap (WIP)
+- 7 My posts (mainly Substack articles, wiki pages)
+- 8 Guru posts (mainly YT's)
+
+*Note: The last section on this page "8.4 An AI guru who has far more modest expectations (and fewer empty promises) for AI" is an interview with Andrew Ng. To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk.
 
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
