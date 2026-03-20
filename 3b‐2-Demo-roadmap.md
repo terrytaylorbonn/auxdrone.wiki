@@ -8,7 +8,7 @@ Agentic AI demos. I started doing these demos 26.0319 while staying in Airbnb's 
 
 <br><br>
 
-Possible goals:
+Possible goals (not yet sure where these demos will lead...):
 - Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
 - Test the most common tools and apps (get to know the market)
 - Create a fairly realistic project
