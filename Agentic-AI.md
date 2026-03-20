@@ -1,11 +1,11 @@
-26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0320 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
 The wiki pages for this phase were reorg'd 26.0317. 
 
 - [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) (my take). My main interest is in concepts like "Harness" (the AI "OS"). Those tools that will provide a "safe space" for AI models so that the inputs to the models will avoid AI model "blind spots" (and thus avoid model "hallucinations").
-- [3b-2 Demo roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap). My discusssions with GPT about creating "from the ground up" small demos of core concepts.
+- [3b-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap). Working with GPT to create original "from the ground up" demos of core concepts.
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples). Palantir, Fury orchestrator, etc. 
 
 <br> <br> 
