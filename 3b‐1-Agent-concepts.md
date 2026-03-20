@@ -125,7 +125,7 @@ Recent videos (most are from my favorite AI blogger “Best Partner”) that are
 - 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 - 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 - 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
-- 8.4 An AI guru who has far more modest expectations (and fewer empty promises) for AI (#376)
+- 8.4 An AI guru who has far more modest expectations (and no empty promises) for AI (#376)
  
 <br><br>
 
@@ -168,9 +168,9 @@ Note: Yan LeCun has some harsh words for LLMs. I spent a few months doing variou
 
 <br><br>
 
-### 8.4  An AI guru who has far more modest expectations (and fewer empty promises) for AI (#376)
+### 8.4  An AI guru who has far more modest expectations (and no empty promises) for AI (#376)
 
-Andrew Ng is brilliant, soft-spoken and unassuming. This video is full of his brilliant insights (too many to list) on what AI really is. A must watch for anyone who really wants to understand AI.
+Andrew Ng is brilliant, soft-spoken and unassuming. This video is full of his brilliant insights (too many to list) on what AI really is. The biggest thing I took from this video is that he originally tried to study the human brain to understand how it hosts intelligence. But the brain was too complex, so he dropped the idea and instead focused on GPU-based binary AI. Such honesty is refreshing. This video is a must watch for anyone who really wants to understand AI.
 
 【人工智能】AGI还早着呢 | 吴恩达 | Agentic AI | 规模化Scaling Laws瓶颈 | 持续学习难题 | 灾难性遗忘 | 开源模型优势 | 赋能人类 | 职业重构 | 行业泡沫
 
