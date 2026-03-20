@@ -8,7 +8,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 - 2 The hype started 70 years ago with the word "intelligence"
 - 3 The brain plays a symphony; an LLM is a clocked number cruncher
 - 4 Input the wrong stuff into AI and you get junk output (with no error messages)
-- **5 AI agents "on rails" are the only way forward ([my demos (WIP)](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)) 
+- **5 AI agents "on rails" are the only way forward ([my demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap))**
 - 6 My agent demos roadmap (WIP)
 - 7 My posts (mainly Substack articles, wiki pages)
 - 8 Guru posts (mainly Youtube videos)
