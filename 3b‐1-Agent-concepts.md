@@ -170,6 +170,8 @@ Note: Yan LeCun has some harsh words for LLMs. I spent a few months doing variou
 
 ### 8.4  An AI guru who has far more modest expectations (and fewer empty promises) for AI (#376)
 
+Andrew Ng is brilliant, soft-spoken and unassuming. This video is full of his brilliant insights (too many to list) on what AI really is. A must watch for anyone who really wants to understand AI.
+
 【人工智能】AGI还早着呢 | 吴恩达 | Agentic AI | 规模化Scaling Laws瓶颈 | 持续学习难题 | 灾难性遗忘 | 开源模型优势 | 赋能人类 | 职业重构 | 行业泡沫
 
 https://www.youtube.com/watch?v=D5rlQiSvbek 
