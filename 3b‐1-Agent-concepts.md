@@ -10,7 +10,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 - 4 Input the wrong stuff into an AI model/CNN and you get junk output (with no error messages)
 - **5 AI agents "on rails" are the only way forward**
 - **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
-- 7 My posts (mainly Substack articles, wiki pages)
+- 7 My Substack posts
 - 8 Guru posts (mainly Youtube videos)
 
 *Note: The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever). Andrew's style is very non-combative and polite, while remaining brutally honest. The Youtube video in 8.4 is well worth watching.*
@@ -104,8 +104,9 @@ My near term focus (after I get back to the USA) will be agents "on rails" (a ye
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 7 My posts (mainly Substack articles, wiki pages)
+## 7 My Substack posts
 
+These are typically quick rough draft posts on various topics.
 - #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
   - This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” 
   - https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
