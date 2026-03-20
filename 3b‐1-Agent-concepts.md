@@ -13,7 +13,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 - 7 My posts (mainly Substack articles, wiki pages)
 - 8 Guru posts (mainly Youtube videos)
 
-*Note: The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever). Andrew's style is very non-combative and polite (I need to learn from him :) ). The Youtube video in 8.4 is well worth watching.*
+*Note: The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever). Andrew's style is very non-combative and polite, while remaining brutally honest. The Youtube video in 8.4 is well worth watching.*
 
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
