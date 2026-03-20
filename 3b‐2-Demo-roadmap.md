@@ -6,6 +6,7 @@ Agentic AI demos. I started doing these demos 26.0319 while staying in Airbnb's 
 
 <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
 
+<br>
 
 Possible goals:
 - Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
