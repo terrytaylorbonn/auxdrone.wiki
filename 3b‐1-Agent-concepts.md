@@ -9,7 +9,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 - 3 The brain plays a symphony; an LLM is a clocked number cruncher
 - 4 Input the wrong stuff into AI and you get junk output (with no error messages)
 - **5 AI agents "on rails" are the only way forward**
-- **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)** (WIP)
+- **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
 - 7 My posts (mainly Substack articles, wiki pages)
 - 8 Guru posts (mainly Youtube videos)
 
@@ -74,7 +74,7 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 
-## 5 AI agents "on rails" are the only way forward ([my demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap))
+## 5 AI agents "on rails" are the only way forward
 
 Question: How can a traditional binary deterministic (not AI, not "intelligent") program (the "agent") use AI (LLM) without crashing (on bad LLM output)?
 
@@ -94,7 +94,7 @@ The term "AI on rails" is my own (borrowed from [Ruby on rails](https://en.wikip
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 6 My [agent demos roadmap](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) (WIP)
+## 6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
 
 My near term focus (after I get back to the USA) will be agents "on rails" (a year ago I focused mainly on Langchain and Langgraph). My possible goals:
 - Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
