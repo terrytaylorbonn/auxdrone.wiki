@@ -162,7 +162,7 @@ The following is a quote from Richard Sutton (AI guru) in the recent YT video â€
  
 <img width="600" height="233" alt="image" src="https://github.com/user-attachments/assets/db9d8714-e02d-4f62-a646-5b88e8bc9d53" />
 
-Note: (not a part of the above video) Yan LeCun has some harsh words for LLMs. I spent a few months exploring (running demos of) JEPA concepts. From what I could tell its a rehash of the LLM model concept. Just another transformer based UFA. I am still a bit confused by how Yan thinks this will make robots (1) intelligent, (2) able to perceive the world, (3) able to learn autonomously, or (4) safe enough to be allowed anywhere near humans (let alone in the home).
+Note (not a part of the above video): Yan LeCun has some harsh words for LLMs. I spent a few months exploring (running demos of) JEPA concepts. From what I could tell its a rehash of the LLM model concept. Just another transformer based UFA. I am still a bit confused by how Yan thinks this will make robots (1) intelligent, (2) able to perceive the world, (3) able to learn autonomously, or (4) safe enough to be allowed anywhere near humans (let alone in the home).
 
 <img width="515" height="180" alt="image" src="https://github.com/user-attachments/assets/43de3a08-96c5-4416-bcf1-6a36124d9187" />
 
