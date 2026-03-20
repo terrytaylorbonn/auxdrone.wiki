@@ -74,7 +74,7 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
 
-## 5 AI agents "on rails" are the only way forward 
+## 5 AI agents "on rails" are the only way forward ([my demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap))
 
 Question: How can a traditional binary deterministic (not AI, not "intelligent") program (the "agent") use AI (LLM) without crashing (on bad LLM output)?
 
