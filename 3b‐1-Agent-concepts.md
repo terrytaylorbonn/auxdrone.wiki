@@ -20,7 +20,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 
 ## 1 The general public's honeymoon with AI (and its gurus) is over
 
-In any business, hype or lying is bad for long-term business. Non-technical people are intelligent. They can (with time) figure out that AI (GPU-based "intelligence") is fake (simulated, not artificial) intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but they are starting to understand that claims of intelligence are simply false. "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
+In any business, hype or lying is bad for long-term business. Non-technical people are intelligent. They can (with time) figure out that AI (GPU-based "intelligence") is simulated (not artificial) intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but they are starting to understand that claims of intelligence are simply false. "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
 
 For example: 
 - Section 8.3 near the end of this wiki page talks about a famous concept from one of my favorite AI gurus (Richard Sutton). Richard coined the term "bitter lesson" to describe how the “contents” of human minds are so “irredeemably” complex (I think he means intelligent) that AI can not fake human intelligence.
