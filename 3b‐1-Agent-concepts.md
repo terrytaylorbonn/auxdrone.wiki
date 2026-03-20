@@ -22,9 +22,9 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 
 In any business, hype or lying is bad for long-term business. Non-technical people are intelligent. They can (with time) figure out that GPU-based "intelligence" is fake intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but they are starting to understand that claims of intelligence are simply false. "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
 
-Examples: 
-- *Section 8.3 near the end of this wiki page talks about a famous concept from one of my favorite AI gurus (Richard Sutton). Richard coined the term "bitter lesson" to describe how the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence.*
-- Elon Musk recently said (or so I read) that in a year we will have AGI (super human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). Elon has fooled us before. It will not be so easy this time around. 
+For example: 
+- Section 8.3 near the end of this wiki page talks about a famous concept from one of my favorite AI gurus (Richard Sutton). Richard coined the term "bitter lesson" to describe how the “contents” of human minds are so “irredeemably” complex (I think he means intelligent) that AI can not fake human intelligence.
+- Elon Musk recently said (or so I read) that in a year we will have AGI (super-duper super-human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). Elon has fooled the public with his AI claims before. Hopefully this time around it will not be so easy. 
 
 *One woman's faith in Elon Musk's empty AI promises almost got her and her child killed.*
 
