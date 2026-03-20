@@ -7,7 +7,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 - 1 The general public's honeymoon with AI (and its gurus) is over
 - 2 The hype started 70 years ago with the word "intelligence"
 - 3 The brain plays a symphony; an LLM is a clocked number cruncher
-- 4 Input the wrong stuff into AI and you get junk output (with no error messages)
+- 4 Input the wrong stuff into an AI model/CNN and you get junk output (with no error messages)
 - **5 AI agents "on rails" are the only way forward**
 - **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
 - 7 My posts (mainly Substack articles, wiki pages)
@@ -63,7 +63,7 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 4 Input the wrong stuff into AI and you get junk output (with no error messages)
+## 4 Input the wrong stuff into an AI model/CNN and you get junk output (with no error messages)
 
 - If you input (1) junk or (2) good data that is too unlike anything the model has been programmed ("trained") on, then the (3) AI outputs the most probable match (an error).
 - AI does not warn you when it outputs junk.
