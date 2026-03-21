@@ -22,7 +22,7 @@ For details see docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/f
 
 <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
 
-<br><br>
+<br>
 
 Search for "#110" and "#111" (GPT chats).
 
