@@ -15,6 +15,13 @@ For details see docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/f
 
 <br><br>
 
+Search for "#110" and "#111" (GPT chats).
+
+<img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
+
+
+<br><br>
+
 Possible goals of demos (not yet sure where these demos will lead...):
 - **Create a mini ["AI-on-rails"](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) system from the ground up that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).**
 - Test the most common tools and apps (get to know the market)
