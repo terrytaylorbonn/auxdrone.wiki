@@ -19,7 +19,7 @@ Possible goals of demos (not yet sure where these demos will lead...):
 - **Create a mini ["AI-on-rails"](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) system from the ground up that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).**
 - Test the most common tools and apps (get to know the market)
 - Create a fairly realistic project
-- Document (1) steps and (2) concepts (my own take on these systems).
+
 
 <br><br><br><br><br>
 
