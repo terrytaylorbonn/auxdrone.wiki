@@ -1,7 +1,8 @@
 26.0322 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br>
 
-Substack post #71 https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes m
+Substack post #71 https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my first Agentic AI demo. This is minimal demo (code on GIT) that shows the core of that Agentic AI really is.
 
 <img width="360" height="400" alt="image" src="https://github.com/user-attachments/assets/bf7424aa-617b-4c33-96d2-75493cada7b0" />
 
