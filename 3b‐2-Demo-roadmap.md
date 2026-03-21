@@ -2,6 +2,15 @@
 
 <br>
 
+Possible goals of demos (not yet sure where these demos will lead...):
+- **Create a mini ["AI-on-rails"](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) system from the ground up that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).**
+- Test the most common tools and apps (get to know the market)
+- Create a fairly realistic project
+
+<br><br>
+
+## First basic demo (D4b)
+
 Substack post #71 https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my first 2026 Agentic AI demo. This is minimal demo (code on GIT) that shows the core of that Agentic AI really is. I started doing this demos 26.0319 while staying in Airbnb's in Taiwan (I will start making real progress after my return to the USA 26.0326). 
 
 <img width="360" height="400" alt="image" src="https://github.com/user-attachments/assets/bf7424aa-617b-4c33-96d2-75493cada7b0" />
@@ -20,12 +29,6 @@ Search for "#110" and "#111" (GPT chats).
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
 
 
-<br><br>
-
-Possible goals of demos (not yet sure where these demos will lead...):
-- **Create a mini ["AI-on-rails"](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) system from the ground up that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).**
-- Test the most common tools and apps (get to know the market)
-- Create a fairly realistic project
 
 
 <br><br><br><br><br>
