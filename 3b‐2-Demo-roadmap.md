@@ -2,20 +2,20 @@
 
 <br>
 
-Substack post #71 https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my first Agentic AI demo. This is minimal demo (code on GIT) that shows the core of that Agentic AI really is. I started doing this demos 26.0319 while staying in Airbnb's in Taiwan (I will start making real progress after my return to the USA 26.0326). For details see docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
+Substack post #71 https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my first Agentic AI demo. This is minimal demo (code on GIT) that shows the core of that Agentic AI really is. I started doing this demos 26.0319 while staying in Airbnb's in Taiwan (I will start making real progress after my return to the USA 26.0326). 
 
 <img width="360" height="400" alt="image" src="https://github.com/user-attachments/assets/bf7424aa-617b-4c33-96d2-75493cada7b0" />
 
 
 <br><br>
 
-Agentic AI demos. 
+For details see docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
 <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
 
 <br><br>
 
-Possible goals (not yet sure where these demos will lead...):
+Possible goals of demos (not yet sure where these demos will lead...):
 - Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
 - Test the most common tools and apps (get to know the market)
 - Create a fairly realistic project
