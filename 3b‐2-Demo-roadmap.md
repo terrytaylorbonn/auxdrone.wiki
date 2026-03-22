@@ -11,7 +11,7 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 ## 1 First basic demo (D4b)
 
-<br><br>
+<br>
 
 ### 1.1 Substack post #71 
 
