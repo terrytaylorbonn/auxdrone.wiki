@@ -34,7 +34,7 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <br> <br>
 
-### 1.3 The core concepts (STUDY THIS) (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+### 1.3 Code algorithm (STUDY THIS) (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 #112 describes the interaction between the AI app and the model.  
 
@@ -42,7 +42,7 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <br> <br>
 
-### 1.4 Core concept summarized / distilled
+Code algorithm summarized / distilled
 
 - #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
 - #2 CREATE STRUCTURED PLAN (make_valid_plan, build_initial_messages): The LLM can break up a task into atomic actions according to a JSON spec. 
@@ -52,7 +52,7 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <br> 
 
-### 1.5 The key capabilities of the model that make this possible
+### 1.4 The key capabilities of the model that make this possible
 
 - Model is a UFA (universal function approximation).
 - Universal means any function.
