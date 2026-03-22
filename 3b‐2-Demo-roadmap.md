@@ -28,6 +28,13 @@ Search for "#110" and "#111" (GPT chats).
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
 
+<br> 
+
+READ THIS: #112 describes the interaction between the AI app and the model.  
+
+<img width="951" height="749" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
+
+
 
 
 
