@@ -32,7 +32,7 @@ Search for "#110" and "#111" (GPT chats).
 
 <br> 
 
-1.3 THE CORE CONCEPT: #112 describes the interaction between the AI app and the model.  
+### 1.3 THE CORE CONCEPT: #112 describes the interaction between the AI app and the model.  
 
 <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
 
