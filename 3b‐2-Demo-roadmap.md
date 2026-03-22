@@ -78,7 +78,7 @@ Code algorithm summarized / distilled
 - This **simulates** (to a certain (very useful) degree) reasoning, thinking, and intelligence.
 
 
-
+<!-- 
 <br><br><br><br><br>
 
 ---------------------------------------
@@ -407,5 +407,5 @@ If you want, next I can help you:
 •	define UFA / iAgent / Tool / Human safety layers
 •	or design a minimal P3b demo architecture matching your JEPA robotics ladder
 
-
+-->
 
