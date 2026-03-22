@@ -81,7 +81,7 @@ Code algorithm summarized / distilled
 
 ---------------------------------------
 
-### OLD
+# OLD STUFF
 
 Goal: add an executive layer above your P3 world-model stack.
 Think: planner of planners, not a chatbot.
