@@ -40,6 +40,8 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
 
+<br> <br>
+
 ### 1.4 Core concept summarized / distilled
 
 - #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
@@ -48,6 +50,7 @@ Search for GPT chats "#110" (code) and "#111" (results).
 - #4 REPAIR INVALIDATED PLAN (build_repair_messages): The model can actually fix its own mistakes. 
 - #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  
 
+<br> 
 
 ### 1.5 The key capabilities of the model that make this possible
 
