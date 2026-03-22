@@ -40,13 +40,23 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
 
-### The key capabilities of the model that make this possible
+### 1.4 Core concept summarized / distilled
 
-- #1 The LLM model can interpret correctly user_input word combinations it has never seen before. This is absolutely key, and requires the massive NN and expensive training. This **simulates** (to a certain (very useful) degree) reasoning and thinking.
-- #2 The LLM can make_valid_plan (build_initial_messages) from the user_input. This meaning breaking up a task into atomic actions. This is again a key incredible capability of the model.  
-- #3 2.1.2 + 2.2 LLM can formulate the plan according to a JSON spec. This is again a key ability, because it makes possible creating the deterministic validate_plan (if the format of the reply was not predictable, this would be impossible). 
-- #4 2.3 build_repair_messages: the model can actually fix its own mistakes. Again, this is not intelligence, but just exploitation of the UFA (universal function approximation) ability of the model.
-- #5 execute_plan. Model can call tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  
+- #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
+- #2 CREATE STRUCTURED PLAN (make_valid_plan, build_initial_messages): The LLM can break up a task into atomic actions according to a JSON spec. 
+- #3 VALIDATE STRUCTURED PLAN (validate_plan): The predictable structure makes it possible to create deterministic code to validate_plan (if the format of the reply was not predictable, this would be impossible). 
+- #4 REPAIR INVALIDATED PLAN (build_repair_messages): The model can actually fix its own mistakes. 
+- #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  
+
+
+### 1.5 The key capabilities of the model that make this possible
+
+- Model is a UFA (universal function approximation).
+- Universal means any function.
+- Approximation means it can make good guesses for inputs it was never trained on but are semantic close to inputs it was trained on. 
+- This requires the massive NN and training.
+- This **simulates** (to a certain (very useful) degree) reasoning, thinking, and intelligence.
+
 
 
 <br><br><br><br><br>
