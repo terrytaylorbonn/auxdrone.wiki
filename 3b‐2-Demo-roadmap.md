@@ -11,6 +11,12 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 ## 1 First basic demo (D4b)
 
+- 1.1 Substack post #71 
+- 1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- 1.3 Code algorithm (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+- 1.4 The key capabilities of the model that make this possible
+
+
 <br>
 
 ### 1.1 Substack post #71 
@@ -34,7 +40,7 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <br> <br>
 
-### 1.3 Code algorithm (STUDY THIS) (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+### 1.3 Code algorithm (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <br>
 
