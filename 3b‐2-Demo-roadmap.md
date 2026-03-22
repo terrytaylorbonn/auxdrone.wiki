@@ -77,6 +77,7 @@ Code algorithm summarized / distilled
 - This requires the massive NN and training.
 - This **simulates** (to a certain (very useful) degree) reasoning, thinking, and intelligence.
 
+<br> 
 
 <!-- 
 <br><br><br><br><br>
