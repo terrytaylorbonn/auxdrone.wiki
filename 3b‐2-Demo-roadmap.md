@@ -36,6 +36,8 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 ### 1.3 Code algorithm (STUDY THIS) (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
+<br>
+
 #112 describes the interaction between the AI app and the model.  
 
 <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
