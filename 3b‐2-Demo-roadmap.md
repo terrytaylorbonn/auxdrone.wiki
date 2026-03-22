@@ -11,6 +11,8 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 ## 1 First basic demo (D4b)
 
+<br><br>
+
 ### 1.1 Substack post #71 
 
 https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my first 2026 Agentic AI demo. This is minimal demo (code on GIT) that shows the core of that Agentic AI really is. I started doing this demos 26.0319 while staying in Airbnb's in Taiwan (I will start making real progress after my return to the USA 26.0326). 
@@ -30,7 +32,7 @@ Search for "#110" and "#111" (GPT chats).
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
 
-<br> 
+<br> <br>
 
 ### 1.3 THE CORE CONCEPT: #112 describes the interaction between the AI app and the model.  
 
