@@ -3,7 +3,7 @@
 <br>
 
 Possible goals of demos (not yet sure where these demos will lead...):
-- Create demos that clearly show core concepts (like D4b)
+- Create demos (like D4b) that clearly show core concepts 
 - Test the most common tools and apps (get to know the market)
 - Create fairly realistic projects
   - That includes a **mini ["AI-on-rails"](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) system from the ground up that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).**
