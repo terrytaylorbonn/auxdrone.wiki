@@ -22,24 +22,31 @@ https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my
 
 <br><br>
 
-### 1.2 For details see docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+### 1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
 
 <br>
 
-Search for "#110" and "#111" (GPT chats).
+Search for GPT chats "#110" (code) and "#111" (results).
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
 
 <br> <br>
 
-### 1.3 THE CORE CONCEPT: #112 describes the interaction between the AI app and the model.  
+### 1.3 The core concepts (STUDY THIS) (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+
+#112 describes the interaction between the AI app and the model.  
 
 <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
 
+### The key capabilities of the model that make this possible
 
-
+- #1 The LLM model can interpret correctly user_input word combinations it has never seen before. This is absolutely key, and requires the massive NN and expensive training. This **simulates** (to a certain (very useful) degree) reasoning and thinking.
+- #2 The LLM can make_valid_plan (build_initial_messages) from the user_input. This meaning breaking up a task into atomic actions. This is again a key incredible capability of the model.  
+- #3 2.1.2 + 2.2 LLM can formulate the plan according to a JSON spec. This is again a key ability, because it makes possible creating the deterministic validate_plan (if the format of the reply was not predictable, this would be impossible). 
+- #4 2.3 build_repair_messages: the model can actually fix its own mistakes. Again, this is not intelligence, but just exploitation of the UFA (universal function approximation) ability of the model.
+- #5 execute_plan. Model can call tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  
 
 
 <br><br><br><br><br>
