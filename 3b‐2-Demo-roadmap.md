@@ -9,6 +9,13 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 <br><br>
 
+## List of demos
+
+- 1 First basic demo (D4b) 26.0321 
+
+
+<br><br>
+
 ## 1 First basic demo (D4b)
 
 - 1.1 Substack post #71 
