@@ -40,7 +40,7 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
 
-<br> <br>
+<br> 
 
 Code algorithm summarized / distilled
 
