@@ -30,12 +30,10 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 ### 1.1 Substack post #71 
 
-https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my first 2026 Agentic AI demo. This is minimal demo (code on GIT) that shows the core of that Agentic AI really is. I started doing this demos 26.0319 while staying in Airbnb's in Taiwan (I will start making real progress after my return to the USA 26.0326). 
+https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my first 2026 Agentic AI demo. This is minimal demo (code on GIT) that shows the core of that Agentic AI really is (hint: its AI apps, not AI agents). 
 
-<img width="318" height="405" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
+<img width="350" height="444" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
 
-
-<img width="360" height="400" alt="image" src="https://github.com/user-attachments/assets/bf7424aa-617b-4c33-96d2-75493cada7b0" />
 
 
 <br><br>
