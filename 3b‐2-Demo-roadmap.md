@@ -72,10 +72,10 @@ Code algorithm summarized / distilled
 
 ### 1.4 The key capabilities of the model that make this possible
 
-- Model is a UFA (universal function approximation).
+- The model is a UFA (universal function approximator).
 - Universal means any function.
-- Approximation means it can make good guesses for inputs it was never trained on but are semantic close to inputs it was trained on. 
-- This requires the massive NN and training.
+- Approximation means it can make good guesses for inputs it was never trained on but are semanticly close to an input that it was trained on. 
+- This requires a massive NN and extensive training input.
 - This **simulates** (to a certain (very useful) degree) reasoning, thinking, and intelligence.
 
 <br> 
