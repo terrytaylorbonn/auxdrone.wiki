@@ -1,4 +1,4 @@
-26.0321 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0323 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -101,6 +101,13 @@ My near term focus (after I get back to the USA) will be agents "on rails" (a ye
 - Test the most common tools and apps (get to know the market)
 - Create a fairly realistic project
 - Document (1) steps and (2) concepts (my own take on these systems).
+
+https://youtu.be/mNhHjkf_ahM?t=468
+
+<img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
+
+
+
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
