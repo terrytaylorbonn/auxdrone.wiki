@@ -13,12 +13,12 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 # List of demos
 
-- 1 First basic demo (D4b) 26.0321 
+- 1 First basic AI app demo (D4b) 26.0321 
 
 
 <br><br>
 
-## 1 First basic demo (D4b)
+## 1 First basic AI app demo (D4b)
 
 - 1.1 Substack post #71 
 - 1.2 Code and test results 
