@@ -1,4 +1,4 @@
-26.0318 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0323 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -26,6 +26,7 @@ My recent Substack posts about agents:
 
 <img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/ab04bf77-d88e-4cbe-9da4-28087c8101a2" />
 
+<img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
 
 
 
