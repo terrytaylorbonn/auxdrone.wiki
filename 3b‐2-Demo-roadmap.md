@@ -50,17 +50,11 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <br> <br>
 
-### 1.3 Code algorithm (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+### 1.3 Code algorithm 
 
 <br>
 
-#112 describes the interaction between the AI app and the model.  
-
-<img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
-
-<br><br> 
-
-Code algorithm summarized / distilled
+Code algorithm summarized
 
 - #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
 - #2 CREATE STRUCTURED PLAN (make_valid_plan, build_initial_messages): The LLM can break up a task into atomic actions according to a JSON spec. 
@@ -69,6 +63,14 @@ Code algorithm summarized / distilled
 - #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  
 
 <br> 
+
+#112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).  
+
+<img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
+
+<br><br>
+
+
 
 ### 1.4 The key capabilities of the model that make this possible
 
