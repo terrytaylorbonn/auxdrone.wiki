@@ -4,11 +4,11 @@
 
 Possible goals of demos (not yet sure where these demos will lead...):
 - Create demos (like D4b) that clearly show core concepts 
-  - https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
+  - 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
 - Test the most common tools and apps (get to know the market)
 - Create fairly realistic projects
   - That includes a **mini ["AI-on-rails"](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) system from the ground up that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).**
-    - https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="519" height="322" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />
+    - Palantir’s Maven Smart System https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="519" height="322" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />
 
 
 
