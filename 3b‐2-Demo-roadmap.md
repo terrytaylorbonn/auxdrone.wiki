@@ -36,6 +36,9 @@ https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my
 
 <img width="350" height="444" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
 
+https://youtu.be/mNhHjkf_ahM?t=468
+
+<img width="837" height="512" alt="image" src="https://github.com/user-attachments/assets/dc1257ee-0956-4de4-b9e8-dabc81481813" />
 
 
 <br><br>
