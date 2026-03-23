@@ -36,7 +36,7 @@ https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic describes my
 
 <img width="350" height="444" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
 
-Its an AI app, not an agent https://youtu.be/mNhHjkf_ahM?t=468
+I think my focus will be strictly on AI apps (no significant human involvement in control loop; the "agent" for the human becomes an AI app) https://youtu.be/mNhHjkf_ahM?t=468
 
 <img width="418" height="256" alt="image" src="https://github.com/user-attachments/assets/dc1257ee-0956-4de4-b9e8-dabc81481813" />
 
