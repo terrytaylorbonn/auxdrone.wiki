@@ -1,4 +1,4 @@
-26.0321 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0324 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -11,7 +11,7 @@ The wiki pages for this phase were reorg'd 26.0317.
 <br> <br> 
 
 My recent Substack posts about agents:
-- #71 https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic
+- #71 A very basic AI application (that also describes core "AI agent" concepts) https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo
 - #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
