@@ -229,9 +229,6 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 <img width="271" height="485" alt="image" src="https://github.com/user-attachments/assets/c34b929d-a5e8-4256-bf49-4e3a63a4f6f4" />
 
 
-## Notes
-
-https://www.youtube.com/@webb8020
 
 ## Old 
 - x1 Agentic AI **"on rails"** is the future of AI
@@ -244,5 +241,12 @@ https://www.youtube.com/@webb8020
 
 -->
 
+<br><br>
+
+## Notes
+
+https://www.youtube.com/@webb8020
+
+<br><br>
 
 
