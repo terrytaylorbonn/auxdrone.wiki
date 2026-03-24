@@ -32,7 +32,7 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
 
-<img width="308" height=452" alt="image" src="https://github.com/user-attachments/assets/672ade52-8eb1-4d3e-a5ed-1dc7ac41b370" />
+<img width="308" height="452" alt="image" src="https://github.com/user-attachments/assets/672ade52-8eb1-4d3e-a5ed-1dc7ac41b370" />
 
 
 
