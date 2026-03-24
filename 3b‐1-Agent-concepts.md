@@ -2,6 +2,8 @@
 
 <br>
 
+*Note: Need to add sections 0 and 1 from https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo to this page.*
+
 This page describes my take on core AI agent concepts (reorg'd 26.0318):
 
 - 1 The general public's honeymoon with AI (and its gurus) is over
