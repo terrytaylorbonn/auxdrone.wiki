@@ -1,4 +1,4 @@
-26.0323 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0324 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -114,8 +114,8 @@ https://youtu.be/mNhHjkf_ahM?t=468
 ## 7 My Substack posts
 
 These are typically quick rough draft posts on various topics.
-- #71 The so-called "agent" in AI is not the real agent
-  - https://ziptieai.substack.com/p/71-who-is-the-real-agent-in-agentic
+- #71 A very basic AI application (that also describes core "AI agent" concepts)
+  - https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo
 - #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
   - This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” 
   - https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
