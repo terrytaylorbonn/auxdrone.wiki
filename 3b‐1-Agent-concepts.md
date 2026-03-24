@@ -229,7 +229,11 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 <img width="271" height="485" alt="image" src="https://github.com/user-attachments/assets/c34b929d-a5e8-4256-bf49-4e3a63a4f6f4" />
 
 
-old 
+## Notes
+
+https://www.youtube.com/@webb8020
+
+## Old 
 - x1 Agentic AI **"on rails"** is the future of AI
 - x2 Input junk into a transformer/CNN and you get junk output. Intelligence?
 - x3 End users need a realistic (honest) assessment of AI
