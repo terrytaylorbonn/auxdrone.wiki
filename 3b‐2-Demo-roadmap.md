@@ -1,4 +1,4 @@
-26.0324 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0326 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -20,7 +20,7 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 ## 1 First basic AI app demo (D4b)
 
-- 1.1 Substack post #71 
+- 1.1 Substack post #71b 
 - 1.2 Code and test results 
 - 1.3 Code algorithm 
 - **1.4 The key capabilities of the model that make this possible**
@@ -28,9 +28,9 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 <br>
 
-### 1.1 Substack post #71 (26.0324)
+### 1.1 Substack post #71b (26.0326)
 
-https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
+https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
 
 <img width="308" height="452" alt="image" src="https://github.com/user-attachments/assets/672ade52-8eb1-4d3e-a5ed-1dc7ac41b370" />
 
