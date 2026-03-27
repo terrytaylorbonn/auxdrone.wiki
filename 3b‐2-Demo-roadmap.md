@@ -13,7 +13,16 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 # List of demos
 
+- 2 PAL v1 26.0327 
 - 1 First basic AI app demo (D4b) 26.0321 
+
+<br><br>
+
+
+## 2 PAL v1 26.0327 
+
+<img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
+
 
 
 <br><br>
