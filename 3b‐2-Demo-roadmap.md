@@ -24,7 +24,7 @@ The current plan is for 3 types of demos:
 
 For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-<img width="415 height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
+<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
 
 <img width="432" height="371" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
 
