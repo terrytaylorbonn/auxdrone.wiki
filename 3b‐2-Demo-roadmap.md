@@ -12,7 +12,7 @@ The current plan is for 3 types of demos:
 
 <br><br>
 
-# List of demos
+# Demo list
 
 - 2 PAL v1 26.0327 
 - 1 First basic AI app demo (D4b) 26.0321 
