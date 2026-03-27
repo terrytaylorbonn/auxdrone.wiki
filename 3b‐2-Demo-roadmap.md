@@ -23,7 +23,7 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-<img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
+<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
 
 
 
