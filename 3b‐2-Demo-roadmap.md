@@ -3,7 +3,7 @@
 <br>
 
 # Demo goals
-Seems to me there will be 3 types of demos:
+The current plan is for 3 types of demos:
 - 1 Demos that clearly show core concepts (see "1 First basic AI app demo (D4b)" in demo list below). Good video about agents: 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="416" height="250" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
 - 2 Demo project that builds AI project from the ground up (see "2 PAL" in demo list below). Something like a **mini ["AI-on-rails"](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) that demos the main concepts of the Maven Smart System (MSS) https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />
 - 3 Test the most common tools and apps (get to know the market) <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" />
