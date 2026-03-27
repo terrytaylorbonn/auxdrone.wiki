@@ -21,6 +21,8 @@ Possible goals of demos (not yet sure where these demos will lead...):
 
 ## 2 PAL v1 26.0327 
 
+For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
 <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
 
 
