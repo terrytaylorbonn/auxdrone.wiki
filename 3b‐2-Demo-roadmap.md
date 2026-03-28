@@ -141,12 +141,33 @@ GPT: Where this sits in your demo ladder. This is now:
 
 This is your first real “agent-like” system, even if you don’t like the word.
 
-
-
 <br><br>
 
 
+# 3 Demos of AI app ("agentic AI") IDE's (TODO)
 
+GPT recommends start with:
+
+1. OpenWebUI + Ollama → fastest bridge from your current local stack
+
+2. LangChain or LangGraph → maps almost directly to PAL v4 concepts
+
+3. Pydantic AI → closest to your “structured + deterministic” philosophy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>
 <br> 
 
 <!-- 
