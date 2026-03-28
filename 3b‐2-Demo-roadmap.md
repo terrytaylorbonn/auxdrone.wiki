@@ -75,17 +75,19 @@ Following shows test results.
 
 <br><br>
 
-## 1 First basic AI app demo (D4b)
+# 1 Demos that clearly show the core AI app low-level mechanical concepts
 
-- 1.1 Substack post #71b 
-- 1.2 Code and test results 
-- 1.3 Code algorithm 
-- **1.4 The key capabilities of the model that make this possible**
+## 1.1 First basic AI app demo (D4b)
+
+- 1.1.1 Substack post #71b 
+- 1.1.2 Code and test results 
+- 1.1.3 Code algorithm 
+- **1.1.4 The key capabilities of the model that make this possible**
 
 
 <br>
 
-### 1.1 Substack post #71b (26.0326)
+### 1.1.1 Substack post #71b (26.0326)
 
 https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
 
@@ -103,7 +105,7 @@ I think my focus will be strictly on AI apps (no significant human involvement i
 
 <br><br>
 
-### 1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+### 1.1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
 
@@ -115,7 +117,7 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <br> <br>
 
-### 1.3 Code algorithm 
+### 1.1.3 Code algorithm 
 
 Summarized:
 
@@ -134,7 +136,7 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 
 
 
-### 1.4 The key capabilities of the model that make this possible
+### 1.1.4 The key capabilities of the model that make this possible
 
 - The model is a UFA (universal function approximator).
 - Universal means any function.
