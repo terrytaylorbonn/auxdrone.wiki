@@ -40,6 +40,19 @@ GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural
 
 <img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
 
+
+GPT: Where this sits in your demo ladder. This is now:
+- D4b → single-step structured interaction 
+- D4c → memory usage 
+- PAL v1 → storage + analysis 
+- PAL v2 → retrieval 
+- PAL v3 → NL → filter 
+- PAL v4 → NL → plan → multi-step reasoning 
+
+This is your first real “agent-like” system, even if you don’t like the word.
+
+
+
 <br><br>
 
 
