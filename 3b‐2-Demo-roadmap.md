@@ -14,6 +14,8 @@ The current plan is for 3 types of demos:
 
 # AI app demo list
 
+For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
 - 3 PAL v4 26.0328 
 - 2 PAL v1 26.0327 
 - 1 First basic AI app demo (D4b) 26.0321 
@@ -30,7 +32,7 @@ The current plan is for 3 types of demos:
 
 ## 2 PAL v1 26.0327 
 
-For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
 
 Following shows the code for the core call to the LLM API.
 
