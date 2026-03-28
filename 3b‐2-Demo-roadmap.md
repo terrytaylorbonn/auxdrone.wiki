@@ -6,13 +6,13 @@
 
 For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
-I do these demos with GPT. Almost all of my time is spent on
+I did these demos with GPT. Almost all of my time was spent on
 - SW requirements planning (chats with GPT)
 - Creating files / testing (VS code)
 - Analyzing code (learning details of how it works)
 - Documentation (of chats+code in docx files)
 
-Almost no time is spent on writing/debugging python code.
+Almost no time was spent on writing/debugging python code.
 
 ### TOC 
 - Types (3) of AI app demos
