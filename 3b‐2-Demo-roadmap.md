@@ -2,6 +2,8 @@
 
 <br>
 
+# AI app demos
+
 For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
 Almost all of my time is spent on
