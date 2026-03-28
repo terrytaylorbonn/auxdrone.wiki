@@ -29,49 +29,6 @@ Almost all of my time is spent on
 Almost no time is spent on writing/debugging python code.
 
 
-<br><br>
-
-# 2 Demos that build an AI app project from the ground up
-
-## 2.2 PAL v1 26.0327 
-
-Following shows the code for the core call to the LLM API.
-
-<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
-
-<img width="432" height="371" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
-
-Following shows test results.
-
-<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
-
-
-
-## 2.4 PAL v4 26.0328 
-
-Enter free form language request to run complex analysis of DB (JSON file) event history. 
-
-GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural-language analysis request into a multi-step plan, executes each step deterministically on stored data, and produces a structured comparison result."
-
-
-<img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
-
-
-GPT: Where this sits in your demo ladder. This is now:
-- D4b → single-step structured interaction 
-- D4c → memory usage 
-- PAL v1 → storage + analysis 
-- PAL v2 → retrieval 
-- PAL v3 → NL → filter 
-- PAL v4 → NL → plan → multi-step reasoning 
-
-This is your first real “agent-like” system, even if you don’t like the word.
-
-
-
-<br><br>
-
-
 
 
 
@@ -145,6 +102,51 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 - Approximation means it can make good guesses for inputs it was never trained on but are semanticly close to an input that it was trained on. 
 - This requires a massive NN and extensive training input.
 - This **simulates** (to a certain (very useful) degree) reasoning, thinking, and intelligence.
+
+
+<br><br>
+
+# 2 Demos that build an AI app project from the ground up
+
+## 2.2 PAL v1 26.0327 
+
+Following shows the code for the core call to the LLM API.
+
+<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
+
+<img width="432" height="371" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
+
+Following shows test results.
+
+<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
+
+
+
+## 2.4 PAL v4 26.0328 
+
+Enter free form language request to run complex analysis of DB (JSON file) event history. 
+
+GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural-language analysis request into a multi-step plan, executes each step deterministically on stored data, and produces a structured comparison result."
+
+
+<img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
+
+
+GPT: Where this sits in your demo ladder. This is now:
+- D4b → single-step structured interaction 
+- D4c → memory usage 
+- PAL v1 → storage + analysis 
+- PAL v2 → retrieval 
+- PAL v3 → NL → filter 
+- PAL v4 → NL → plan → multi-step reasoning 
+
+This is your first real “agent-like” system, even if you don’t like the word.
+
+
+
+<br><br>
+
+
 
 <br> 
 
