@@ -20,7 +20,7 @@ For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folder
 - 2 PAL v1 26.0327 
 - 1 First basic AI app demo (D4b) 26.0321 
 
-Almost all of my time ont these apps is spent on
+Almost all of my time is spent on
 - SW requirements planning
 - Testing
 - Analyzing code (learning details of how it works)
