@@ -4,9 +4,9 @@
 
 # AI app (agentic AI) demos
 
-For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
+For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
-Almost all of my time is spent on
+I do these demos with GTP. Almost all of my time is spent on
 - SW requirements planning (chats with GPT)
 - Creating files / testing (VS code)
 - Analyzing code (learning details of how it works)
