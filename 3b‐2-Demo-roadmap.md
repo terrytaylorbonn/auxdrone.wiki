@@ -2,7 +2,7 @@
 
 <br>
 
-# AI app demos
+# AI app (agentic AI) demos
 
 For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
