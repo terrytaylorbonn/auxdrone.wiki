@@ -62,7 +62,6 @@ I think my focus will be strictly on AI apps (no significant human involvement i
 <img width="418" height="256" alt="image" src="https://github.com/user-attachments/assets/dc1257ee-0956-4de4-b9e8-dabc81481813" />
 -->
 
-<br><br>
 
 ### 1.1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
@@ -74,7 +73,6 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
 
-<br> <br>
 
 ### 1.1.3 Code algorithm 
 
@@ -90,9 +88,6 @@ Summarized:
 See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) for details.  
 
 <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
-
-<br><br>
-
 
 
 ### 1.1.4 The key capabilities of the model that make this possible
