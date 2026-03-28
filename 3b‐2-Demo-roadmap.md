@@ -22,7 +22,7 @@ The current plan is for 3 types of demos:
 
 ## 3 PAL v4 26.0328 
 
-<img width="449" height="92" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
+<img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
 
 <br><br>
 
