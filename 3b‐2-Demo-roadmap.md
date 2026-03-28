@@ -24,6 +24,8 @@ For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folder
 
 ## 3 PAL v4 26.0328 
 
+Enter free form language request to run complex analysis of DB (JSON file) event history.
+
 <img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
 
 <br><br>
