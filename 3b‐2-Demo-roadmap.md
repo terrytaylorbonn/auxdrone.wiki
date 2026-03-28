@@ -21,10 +21,10 @@ For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folder
 - 1 First basic AI app demo (D4b) 26.0321 
 
 Almost all of my time is spent on
-- SW requirements planning
-- Testing
+- SW requirements planning (chats with GPT)
+- Creating files / testing (VS code)
 - Analyzing code (learning details of how it works)
-- Documentation
+- Documentation (of chats+code in docx files)
 
 Almost no time is spent on writing/debugging python code.
 
