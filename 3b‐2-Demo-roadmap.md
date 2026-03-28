@@ -2,23 +2,7 @@
 
 <br>
 
-# AI app demo goals
-The current plan is for 3 types of demos:
-- 1 Demos that clearly show the core AI app low-level mechanical concepts (see "1 First basic AI app demo (D4b)" in demo list below). <br> *Pic below from video about agents https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="416" height="250" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />*
-- 2 Demos that build an AI app project from the ground up (see "2 PAL" in demo list below). <br> *Pic below about the Maven Smart System (MSS) is from https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />*
-- 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" />
-
-
-
-<br><br>
-
-# AI app demo list
-
 For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
-
-- 5 PAL v4 26.0328 
-- 2 PAL v1 26.0327 
-- 1 First basic AI app demo (D4b) 26.0321 
 
 Almost all of my time is spent on
 - SW requirements planning (chats with GPT)
@@ -28,6 +12,30 @@ Almost all of my time is spent on
 
 Almost no time is spent on writing/debugging python code.
 
+
+
+<br>
+
+### TOC 
+-  0 AI app demo goals
+- 1 Demos that clearly show the core AI app low-level mechanical concepts
+  - 1.1 First basic AI app demo (D4b)
+- 2 PAL 
+  - 2.1 PAL v1 26.0327 
+  - 2.5 PAL v4 26.0328 
+
+
+
+
+
+
+<br>
+
+# 0 AI app demo goals
+The current plan is for 3 types of demos:
+- 0.1 Demos that clearly show the core AI app low-level mechanical concepts (see "1 First basic AI app demo (D4b)" in demo list below). <br> *Pic below from video about agents https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="416" height="250" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />*
+- 0.2 Demos that build an AI app project from the ground up (see "2 PAL" in demo list below). <br> *Pic below about the Maven Smart System (MSS) is from https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />*
+- 0.3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" />
 
 
 
