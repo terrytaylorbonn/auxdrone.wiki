@@ -14,13 +14,11 @@ Almost no time is spent on writing/debugging python code.
 
 
 
-<br>
-
 ### TOC 
 -  0 AI app demo goals
 - 1 Demos that clearly show the core AI app low-level mechanical concepts
   - 1.1 First basic AI app demo (D4b)
-- 2 PAL 
+- 2 Demos that build an AI app project from the ground up
   - 2.1 PAL v1 26.0327 
   - 2.5 PAL v4 26.0328 
 
