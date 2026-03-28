@@ -14,10 +14,18 @@ The current plan is for 3 types of demos:
 
 # AI app demo list
 
+- 3 PAL v4 26.0328 
 - 2 PAL v1 26.0327 
 - 1 First basic AI app demo (D4b) 26.0321 
 
 <br><br>
+
+## 3 PAL v4 26.0328 
+
+<img width="449" height="92" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
+
+<br><br>
+
 
 
 ## 2 PAL v1 26.0327 
