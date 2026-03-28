@@ -20,7 +20,7 @@ Almost no time is spent on writing/debugging python code.
   - 1.1 First basic AI app demo (D4b)
 - 2 Demos that build an AI app project from the ground up
   - 2.1 PAL v1 26.0327 
-  - 2.5 PAL v4 26.0328 
+  - 2.4 PAL v4 26.0328 
 - 3 Demos of AI app ("agentic AI") IDE's (TODO)
 
 
@@ -109,7 +109,7 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 
 # 2 Demos that build an AI app project from the ground up
 
-## 2.2 PAL v1 26.0327 
+## 2.1 PAL v1 26.0327 
 
 Following shows the code for the core call to the LLM API.
 
