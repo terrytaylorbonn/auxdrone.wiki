@@ -35,6 +35,9 @@ Almost no time is spent on writing/debugging python code.
 
 Enter free form language request to run complex analysis of DB (JSON file) event history. 
 
+GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural-language analysis request into a multi-step plan, executes each step deterministically on stored data, and produces a structured comparison result."
+
+
 <img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
 
 <br><br>
