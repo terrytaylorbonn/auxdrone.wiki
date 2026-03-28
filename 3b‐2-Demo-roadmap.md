@@ -5,7 +5,7 @@
 # AI app demo goals
 The current plan is for 3 types of demos:
 - 1 Demos that clearly show the core AI app low-level mechanical concepts (see "1 First basic AI app demo (D4b)" in demo list below). <br> *Pic below from video about agents https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="416" height="250" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />*
-- 2 Demo that builds an AI app project from the ground up (see "2 PAL" in demo list below). <br> *Pic below about the Maven Smart System (MSS) is from https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />*
+- 2 Demos that build an AI app project from the ground up (see "2 PAL" in demo list below). <br> *Pic below about the Maven Smart System (MSS) is from https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />*
 - 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" />
 
 
@@ -31,7 +31,23 @@ Almost no time is spent on writing/debugging python code.
 
 <br><br>
 
-## 5 PAL v4 26.0328 
+# 2 Demos that build an AI app project from the ground up
+
+## 2.2 PAL v1 26.0327 
+
+Following shows the code for the core call to the LLM API.
+
+<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
+
+<img width="432" height="371" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
+
+Following shows test results.
+
+<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
+
+
+
+## 2.4 PAL v4 26.0328 
 
 Enter free form language request to run complex analysis of DB (JSON file) event history. 
 
@@ -56,20 +72,6 @@ This is your first real “agent-like” system, even if you don’t like the wo
 <br><br>
 
 
-
-## 2 PAL v1 26.0327 
-
-
-
-Following shows the code for the core call to the LLM API.
-
-<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
-
-<img width="432" height="371" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
-
-Following shows test results.
-
-<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
 
 
 
