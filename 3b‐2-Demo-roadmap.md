@@ -37,15 +37,14 @@ Almost no time is spent on writing/debugging python code.
 
 # 1 Demos that clearly show the core AI app low-level mechanical concepts
 
+<br>
+
 ## 1.1 First basic AI app demo (D4b)
 
 - 1.1.1 Substack post #71b 
 - 1.1.2 Code and test results 
 - 1.1.3 Code algorithm 
 - **1.1.4 The key capabilities of the model that make this possible**
-
-
-<br>
 
 ### 1.1.1 Substack post #71b (26.0326)
 
@@ -109,6 +108,9 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 
 # 2 Demos that build an AI app project from the ground up
 
+
+<br>
+
 ## 2.1 PAL v1 26.0327 
 
 Following shows the code for the core call to the LLM API.
@@ -122,6 +124,7 @@ Following shows test results.
 <img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
 
 
+<br>
 
 ## 2.4 PAL v4 26.0328 
 
