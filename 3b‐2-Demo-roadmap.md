@@ -16,7 +16,7 @@ The current plan is for 3 types of demos:
 
 For details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
 
-- 3 PAL v4 26.0328 
+- 5 PAL v4 26.0328 
 - 2 PAL v1 26.0327 
 - 1 First basic AI app demo (D4b) 26.0321 
 
@@ -31,7 +31,7 @@ Almost no time is spent on writing/debugging python code.
 
 <br><br>
 
-## 3 PAL v4 26.0328 
+## 5 PAL v4 26.0328 
 
 Enter free form language request to run complex analysis of DB (JSON file) event history. 
 
