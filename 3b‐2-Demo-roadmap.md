@@ -21,6 +21,7 @@ Almost no time was spent on writing/debugging python code.
 - 2 Demos that build an AI app project from the ground up
   - 2.1 PAL v1 26.0327 
   - 2.4 PAL v4 26.0328 
+    - 2.4b PAL v4 deployed on Render 26.0329
 - 3 Demos of AI app ("agentic AI") IDE's (TODO)
   - 3.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
 
@@ -140,6 +141,17 @@ GPT: Where this sits in your demo ladder. This is now:
 - PAL v4 → NL → plan → multi-step reasoning 
 
 This is your first real “agent-like” system, even if you don’t like the word.
+
+<br>
+
+## 2.4b PAL v4 deployed on Render 26.0329
+
+Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "PAL_v4 DEPLOYMENT (to RENDER)".
+Right now runs, but need to add ingest, access control, UI, DB, etc. 
+Deployment SUSPENDED (until I get security on the endpoint).
+
+<img width="404" height="75" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" />
+
 
 <br><br>
 
