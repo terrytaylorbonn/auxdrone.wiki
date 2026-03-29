@@ -163,27 +163,27 @@ Deployment SUSPENDED (until I get security on the endpoint).
 <br><br>
 
 
-# 3a Demos of AI app ("agentic AI") IDE's (TODO)
+# 3a Demos of AI app frameworks
 
-GPT recommends start with:
-
-## 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
+## 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack.
 
 26.0329 got ollama running locally in wsl2 on SSD (on win11 on my laptop cant recognize the nvidia gpu).
 but failed to get openwebui (running on docker win11) to connect to wsl2 (it only saw models in win11).
 gave up. for details search for "No results found this reminds me of my experience with openwebui the last time.. utter chaos."
 in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-## 3a.2 Pydantic AI → closest to your “structured + deterministic” philosophy
+## 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
+
+## 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
+
 
 <br><br>
 
 
-# 3b Demos of AI app ("agentic AI") IDE's (TODO)
+# 3b Demos of AI app ("agentic AI") IDE's
 
-## 3b.1 n8n
+## 3b.1 (TODO) n8n
 
-## 3b.2 LangChain or LangGraph → maps almost directly to PAL v4 concepts
 
 
 
@@ -331,9 +331,6 @@ Combines:
 •	environment interaction
 This is your P3b completion demo.
 Not AGI — but architecturally real.
-
-
-
 
 <br/><br/>
 
