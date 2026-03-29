@@ -22,8 +22,15 @@ Almost no time was spent on writing/debugging python code.
   - 2.1 PAL v1 26.0327 
   - 2.4 PAL v4 26.0328 
     - 2.4b PAL v4 deployed on Render 26.0329
-- 3 Demos of AI app ("agentic AI") IDE's (TODO)
-  - 3.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
+- 3a Demos of AI app frameworks
+  - 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
+  - 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
+  - 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
+- 3b Demos of AI app ("agentic AI") IDE's
+  - 3b.1 (TODO) n8n
+
+
+
 
 <br>
 
