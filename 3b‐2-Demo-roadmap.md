@@ -14,7 +14,7 @@ I did these demos with GPT. Almost all of my time was spent on
 
 Almost no time was spent on writing/debugging python code.
 
-### TOC 
+### TOC (see <<<<<<<<<<<<<<<<<<<<)
 - Types (3) of AI app demos
 - 1 Demos that clearly show the core AI app low-level mechanical concepts
   - 1.1 First basic AI app demo (D4b)
