@@ -22,7 +22,7 @@ Almost no time was spent on writing/debugging python code.
   - 2.1 PAL v1 26.0327 
   - 2.4 PAL v4 26.0328 
 - 3 Demos of AI app ("agentic AI") IDE's (TODO)
-
+  - 3.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
 
 <br>
 
@@ -148,16 +148,16 @@ This is your first real “agent-like” system, even if you don’t like the wo
 
 GPT recommends start with:
 
-## 1. OpenWebUI + Ollama → fastest bridge from your current local stack
+## 3.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
 
 26.0329 got ollama running locally in wsl2 on SSD (on win11 on my laptop cant recognize the nvidia gpu).
 but failed to get openwebui (running on docker win11) to connect to wsl2 (it only saw models in win11).
 gave up. for details search for "No results found this reminds me of my experience with openwebui the last time.. utter chaos."
 in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
 
-## 2. LangChain or LangGraph → maps almost directly to PAL v4 concepts
+## 3.2 LangChain or LangGraph → maps almost directly to PAL v4 concepts
 
-## 3. Pydantic AI → closest to your “structured + deterministic” philosophy
+## 3.3 Pydantic AI → closest to your “structured + deterministic” philosophy
 
 
 
