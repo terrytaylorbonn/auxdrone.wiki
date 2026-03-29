@@ -150,7 +150,7 @@ Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 Right now runs, but need to add ingest, access control, UI, DB, etc. 
 Deployment SUSPENDED (until I get security on the endpoint).
 
-<img width="404" height="75" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" />
+<img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" />
 
 
 <br><br>
