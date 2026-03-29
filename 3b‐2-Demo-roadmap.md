@@ -154,10 +154,9 @@ This is your first real “agent-like” system, even if you don’t like the wo
 ## 2.4b PAL v4 deployed on Render 26.0329
 
 Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "PAL_v4 DEPLOYMENT (to RENDER)".
-Right now runs, but need to add ingest, access control, UI, DB, etc. 
-Deployment SUSPENDED (until I get security on the endpoint).
+Runs with ingest and inference. Need to add UI, DB, etc. 
 
-<img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" />
+<!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> -->
 
 <img width="661" height="217" alt="image" src="https://github.com/user-attachments/assets/b9ec1766-bad1-4860-839b-08d492716dc4" />
 
