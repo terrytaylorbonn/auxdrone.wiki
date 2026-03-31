@@ -1,3 +1,6 @@
+26.0331 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+This page posts notes (job ads).. the main goal is to get an idea of what's happening in the field. Whats being used.
 
 # Vantor 26.0331
 
