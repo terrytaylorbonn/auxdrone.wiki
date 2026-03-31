@@ -117,7 +117,8 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 These are typically quick rough draft posts on various topics.
 
-- #72 Demo: A simple AI app ("agentic" AI) // Created based only on chats with GPT; deployed on Render.com; uses the GPT LLM (v1 26.0330)
+- #72 Demo: A simple AI app ("agentic" AI)
+  - Created based only on chats with GPT; deployed on Render.com; uses the GPT LLM (v1 26.0330)
   - https://ziptieai.substack.com/p/72-demo-a-simple-ai-app-agentic-ai
 - #71 A very basic AI application (that also describes core "AI agent" concepts)
   - https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo
