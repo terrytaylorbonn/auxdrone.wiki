@@ -166,7 +166,7 @@ Runs with ingest and inference. Need to add UI, DB, etc.
 
 Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "pal_v5 (with mongo) deploy". 
 
-<img width="1858" height="533" alt="image" src="https://github.com/user-attachments/assets/9d2c7e44-f0b8-4499-86f2-36e0bc619394" />
+<img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
 
 
 <br><br>
