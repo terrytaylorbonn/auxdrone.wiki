@@ -1,4 +1,4 @@
-26.0329 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0331 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -159,6 +159,14 @@ Runs with ingest and inference. Need to add UI, DB, etc.
 <!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> -->
 
 <img width="661" height="217" alt="image" src="https://github.com/user-attachments/assets/b9ec1766-bad1-4860-839b-08d492716dc4" />
+
+<br>
+
+## 2.4c PAL v5 with MongoDB 26.0331
+
+Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "pal_v5 (with mongo) deploy". 
+
+<img width="1858" height="533" alt="image" src="https://github.com/user-attachments/assets/9d2c7e44-f0b8-4499-86f2-36e0bc619394" />
 
 
 <br><br>
