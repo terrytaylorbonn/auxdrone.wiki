@@ -1,6 +1,10 @@
-26.0331 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0401 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 This page posts notes (job ads).. the main goal is to get an idea of what's happening in the field. Whats being used.
+
+
+The Strange Math That Predicts (Almost) Anything
+https://www.youtube.com/watch?v=KZeIEiBrT_w
 
 # Vantor 26.0331
 
