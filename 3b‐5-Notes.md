@@ -1,4 +1,4 @@
-26.0401 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0402 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 This page posts notes (job ads).. the main goal is to get an idea of what's happening in the field. Whats being used.
 
@@ -13,6 +13,18 @@ https://www.linkedin.com/jobs/view/4380967475/?trk=eml-email_jobs_qualification_
 is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what’s happening now and shape what’s coming next.
 
 <img width="644" height="869" alt="image" src="https://github.com/user-attachments/assets/23c5c2e4-3c7a-4f9d-9230-0c227992fd7c" />
+
+
+About the job
+Vantor is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what’s happening now and shape what’s coming next. Vantor is a place for problem solvers, changemakers, and go-getters—where people are working together to help our customers see the world differently, and in doing so, be seen differently. Come be part of a mission, not just a job, where you can: Shape your own future, build the next big thing, and change the world.
+
+To be eligible for this position, you must be a U.S. Person, defined as a U.S. citizen, permanent resident, Asylee, or Refugee.
+
+Export Control/ITAR: Certain roles may be subject to U.S. export control laws, requiring U.S. person status as defined by 8 U.S.C. 1324b(a)(3).
+
+Please review the job details below.
+
+Team Overview
 
 Insights is redefining how the world understands what’s happening on Earth. We are an AI-native, agentic intelligence platform built from the ground up to operate at planetary scale – transforming vast streams of geospatial data into predictive signals that matter. Powered by cutting-edge Google Cloud infrastructure, frontier Gen AI models, and collaboration with Google Research on next-generation Earth AI, we are pushing the boundaries of how AI can help enterprise see, reason about, and act on. 
 Our mission is clear: deliver decision superiority in moments that matter. From national security to global enterprise operations, our platform provides contextual spatial awareness and anticipatory threat detection for customers operating in high-stakes environments. This is not incremental AI – this is intelligence engineered for global impact. 
