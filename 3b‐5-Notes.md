@@ -56,3 +56,16 @@ Preferred Skills
 •	Excellent communication and interpersonal skills 
 •	Ability to work independently and collaboratively with remote and/or geographically distributed teams  
 •	Ability to work effectively in a fast-paced, dynamic environment and manage multiple priorities simultaneously 
+
+-----------
+
+https://youtu.be/Ln8pV1AXAgQ?t=20
+
+Visualization of the universal approximation theorem
+
+[Hugo Mougard](https://www.youtube.com/@hugomougard)
+
+<img width="1297" height="725" alt="image" src="https://github.com/user-attachments/assets/d5f7d263-c752-46a2-8636-5cd960f1f432" />
+
+
+
