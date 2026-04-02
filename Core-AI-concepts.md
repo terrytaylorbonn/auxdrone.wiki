@@ -1,4 +1,4 @@
-26.0310 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0402 (0310) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -6,6 +6,13 @@
 
 
 This wiki page is my explanation of how AI (GPT-3) works (it still a work in progress (WIP), but the outline is solid).  I wrote this page because I have my own interpretation and analogies for many aspects of AI (LLMs). Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
+
+
+
+https://youtu.be/Ln8pV1AXAgQ?t=20 Visualization of the universal approximation theorem [Hugo Mougard](https://www.youtube.com/@hugomougard)
+
+<img width="520" height="290" alt="image" src="https://github.com/user-attachments/assets/d5f7d263-c752-46a2-8636-5cd960f1f432" />
+
 
 
 
