@@ -65,7 +65,7 @@ Visualization of the universal approximation theorem
 
 [Hugo Mougard](https://www.youtube.com/@hugomougard)
 
-<img width="1297" height="725" alt="image" src="https://github.com/user-attachments/assets/d5f7d263-c752-46a2-8636-5cd960f1f432" />
+<img width="520" height="290" alt="image" src="https://github.com/user-attachments/assets/d5f7d263-c752-46a2-8636-5cd960f1f432" />
 
 
 
