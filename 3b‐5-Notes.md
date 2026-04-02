@@ -10,6 +10,8 @@ https://www.youtube.com/watch?v=KZeIEiBrT_w
 
 # Vantor 26.0331
 
+JOB SUMMARY: " AI-native, agentic intelligence platform built from the ground up to operate at planetary scale – transforming vast streams of geospatial data into predictive signals that matter"
+
 https://www.linkedin.com/jobs/view/4380967475/?trk=eml-email_jobs_qualification_board-JOBS_POSTING_SECTION_1-0-job_card_3_fmid_taa2~mnf6w4if~3q
 
 is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what’s happening now and shape what’s coming next.
