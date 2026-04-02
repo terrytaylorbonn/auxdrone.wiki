@@ -13,7 +13,7 @@ https://youtu.be/Ln8pV1AXAgQ?t=20 Visualization of the universal approximation t
 
 <img width="520" height="290" alt="image" src="https://github.com/user-attachments/assets/d5f7d263-c752-46a2-8636-5cd960f1f432" />
 
-
+https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem for neural networks [Michael Nielsen](https://www.youtube.com/@MichaelNielsen)
 
 
 <br>
