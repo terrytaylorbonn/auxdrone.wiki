@@ -2,6 +2,11 @@
 
 <br>
 
+<!-- 
+The Strange Math That Predicts (Almost) Anything
+https://www.youtube.com/watch?v=KZeIEiBrT_w
+-->
+
 ## I am reorganizing this page 26.0404
 
 <br> 
