@@ -29,14 +29,14 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 
 #### The minimum you need to understand: 
 
-- **1 What is human intelligence?** Something magical (that AI does not have). 
+- **1a What is human intelligence?** Something magical (that AI does not have). 
 - **1b What is machine (AI) intelligence?**. Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **1c What is an LLM (GPT-3)?**. An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
+- **2 What is an LLM (GPT-3)?**. An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF. 
-- **2 The 2 main transformer (TF) components.** The FFN (that detects meanings) and the AH (that xxxx).  
-- **3 The TF main loop (GPT-3)**. AI is computational statistics running on clocked binary logic.
-- **3b How the iAgent really works.** (TODO)
+- **3a The 2 main transformer (TF) components.** The FFN (that detects meanings) and the AH (that xxxx).  
+- **3b The TF main loop (GPT-3)**. AI is computational statistics running on clocked binary logic.
+- **3c How the iAgent really works.** (TODO)
 
 #### Also good to understand:
 
@@ -48,7 +48,7 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 
 <br>
 
-# 1 What is human intelligence?
+# 1a What is human intelligence?
 
 A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
 
@@ -79,7 +79,16 @@ after enough time has passed for the output signals to reach the inputs of other
 
 <!-- 22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
-# 2 The core AI functional components 26.0404 (rewrite in progress....)
+# 2 What is an LLM (GPT-3)
+
+An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
+    - Transformer (TF) that generates output tokens based on input tokens (the NN).
+    - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
+
+
+# 3a The 2 main transformer (TF) components (FFN/AH)
+
+xxxxwas The core AI functional components 26.0404 (rewrite in progress....)
 
 
 GPT: Researchers often describe neurons as:
@@ -147,7 +156,7 @@ Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
 <img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
 
-### 3.2.3 FFN logic gates (h and y combined: AI logic gates)
+### FFN logic gates (h and y combined: AI logic gates)
 
 Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
  
@@ -188,7 +197,7 @@ Softmax ref: https://towardsdatascience.com/understanding-sigmoid-logistic-softm
 <!-- 333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
 
-# 3 How LLM AI really works (GPT-3) (transformer (TF) basics)
+# 3b The TF main loop (GPT-3)
 
 This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 6). 
 
@@ -377,6 +386,13 @@ Until the TF or the agent stops the generation of tokens.
 
 
 <br><br>
+
+
+# 3c How the iAgent really works.
+
+
+<br><br>
+
 
 
 # 4 The last half century of development that has led to practical AI 
