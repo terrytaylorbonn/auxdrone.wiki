@@ -4,17 +4,9 @@
 
 # 3b-2 AI app (agentic AI) demos
 
-For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). 
+For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). I did these demos with GPT. Almost no time was spent on writing/debugging python code.
 
-I did these demos with GPT. Almost all of my time was spent on
-- SW requirements planning (chats with GPT)
-- Creating files / testing (VS code)
-- Analyzing code (learning details of how it works)
-- Documentation (of chats+code in docx files)
-
-Almost no time was spent on writing/debugging python code.
-
-### TOC (see <<<<<<<<<<<<<<<<<<<<)
+### TOC
 - Types (3) of AI app demos
 - 1 Demos that clearly show the core AI app low-level mechanical concepts
   - 1.1 First basic AI app demo (D4b)
