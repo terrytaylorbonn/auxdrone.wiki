@@ -25,30 +25,5 @@ My recent Substack posts about agents:
 -->
 
 
-<br><br><br>
-
----------- 
-
-# Notes
-
-In 2024-2025 I did agentic demos (mainly LangChain). In 2026 I am shifting my focus back to agentic AI, but with a new "twist". Right now (while in Taiwan) mainly planning out strategy with GPT.
-
-
-2 recent (draft, WIP) Substack posts about agents in AIP:
-- https://ziptieai.substack.com/p/68-what-is-an-ai-platform
-- https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
-
-MISSING AGENTIC LINKS (there are probably more): 
-- https://github.com/terrytaylorbonn/auxdrone/wiki/AI-agents
-- https://github.com/terrytaylorbonn/auxdrone/wiki/4.0-AI-agents
-
-YTs, articles:
-- AI HW dev over decades: https://www.youtube.com/watch?v=2LcxRQJuA54 [Artificial Intelligence] Hardware Trends in Deep Learning | AI Explosion Doesn't Rely on Moore's... [Best Partners TV](https://www.youtube.com/@bestpartners)[Artificial Intelligence] [Best Partners TV](https://www.youtube.com/@bestpartners)
-- 26.0309 https://www.zerohedge.com/medical/ai-beats-human-research-teams-crunching-medical-data
-- https://www.youtube.com/watch?v=UabBYexBD4k "is RAG still needed?" (IBM)... answer ... maybe yes....
-- https://youtu.be/cqDQV5g7zHo  Don't Waste 2026 on the Wrong Career (ML vs AI Engineer) [Zen van Riel](https://www.youtube.com/@zenvanriel)
-- https://youtu.be/PEFso88LkC4 My Honest Thoughts on AI and the Job Market in 2026 (No Hype) Tech With Tim
-- https://www.youtube.com/watch?v=d_LbQwoWI7I AI Engineering: A Realistic Roadmap for Beginners [Tech With Tim](https://www.youtube.com/@TechWithTim)
-
 <br>
 
