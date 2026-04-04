@@ -27,7 +27,7 @@ This page describes basic agent concepts:
 
 ## 4 LLM outputs are unpredictable
 
-How can you run reliably a python loop that interacts with a model?
+How can a python loop reliably interact with a model?
 
 
 <!--
