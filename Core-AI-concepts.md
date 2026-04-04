@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=KZeIEiBrT_w
 -->
 
 
-**Models are mostly black boxes. The recent Antrophic leak revealed the reason for that.** 
+**LLMs are mostly black boxes. The recent Anthrophic leak revealed the reason for that.** 
 
 This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visualizations of inference algorithms. Beautiful. But I am still not sure how they (like many of the accepted technical narratives) are supposed to help someone understand how LLM AI really works.*  
 
