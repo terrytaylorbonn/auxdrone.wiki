@@ -51,6 +51,20 @@ Intelligence is the ability to understand things, imagine things, see relationsh
 <br>
 <br>
 
+
+# 1b What is machine (AI) intelligence?
+
+Human intel is bound to time. Its like music.. a snapshot in time means nothing. 
+
+AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs.
+after enough time has passed for the output signals to reach the inputs of other circuits, the next clock pulse is generated. and so on. AI intel is simply a state machine. time itself means nothing. you can take a snapshot that reveals the entire state of the machine and its "intel".
+
+
+
+
+<br>
+<br>
+
 <!-- 22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
 # 2 The core AI functional components 26.0404 (rewrite in progress....)
