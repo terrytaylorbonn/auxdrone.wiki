@@ -11,6 +11,9 @@ I see basically 2 sets of demos for now
 - #601: LLM AI demos suggested by GPT in docx #601. 
 
 
+<img width="808" height="219" alt="image" src="https://github.com/user-attachments/assets/22e075ea-07c0-4a5e-b768-4d8a8569dff8" />
+
+
 <br>
 
 # #600
