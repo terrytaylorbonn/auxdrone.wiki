@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=KZeIEiBrT_w
 
 
 *From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <br> <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" /> <br> 
-There is a reason for that (the Antrophic leak revealed the reason).
+The recent Antrophic leak revealed the reason for that.
 
 <br>
 
