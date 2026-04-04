@@ -10,12 +10,12 @@
 
 **[AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)** 26.0404 
 
-**Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
+**Phase 4 [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
-- [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) 26.0404
-- [3b-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) 26.0331
-- [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
-- [3b-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
+- [4-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) 26.0404
+- [4-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) 26.0331
+- [4-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
+- [4-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
 
 
 
