@@ -56,11 +56,11 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 <br>
 
-## Main wiki topics:
-- 1 (2023-2024): [AI Drones](AI-drone-overview)
-- 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
+## Main wiki topics :
+- **3b (2026) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus)
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)
-- **3b (2026) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
+- 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
+- 1 (2023-2024): [AI Drones](AI-drone-overview)
 
 <!-- - 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), and [blogs](https://substack.com/@ziptieai)
 *OLD [Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)*
@@ -74,18 +74,33 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 <br>
 
-### **PHASE 1 (2023-2024): [AI Drones](AI-drone-overview)**
+### **PHASE 3b: [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
-I built AI drones using CNN-based object recognition while in the USA and Ukraine. Initial flight tests ([FPV](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and [Pixhawk](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)) were conducted in a small workshop environment. The system combined physical drone hardware with onboard AI for perception and tracking.
+My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
-<img width="560" height="125" alt="image" src="https://github.com/user-attachments/assets/148ca004-565b-40a4-ad83-85f7a9df0ddb" />
+<img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" />
 
-- **1.1 AI Drone Platform (Pixhawk).** The drone included a camera, STM32 flight controller, sensors (air pressure, GPS, etc.), and ESCs controlling the motors. This formed the deterministic control and sensing layer of the system. See [Basic Autonomy](Epic-4-Basic-autonomy).  <br>  <img width="84" height="67" alt="image" src="https://github.com/user-attachments/assets/335acc94-68a6-4490-b32e-e4ba29612f23" />  <img width="78" height="76" alt="image" src="https://github.com/user-attachments/assets/19c29ff3-57c6-457f-9c40-0f5112987461" />  <img width="66" height="70" alt="image" src="https://github.com/user-attachments/assets/85449821-98b8-4622-bf28-4d46eafa4577" />    
-- **1.2 Jetson Nano Companion Computer (AI).** An Nvidia Jetson Nano served as the companion computer (CC), providing GPU compute for running neural network models onboard the drone. <br>  <img width="108" height="77" alt="image" src="https://github.com/user-attachments/assets/c69041ef-1a29-4138-ad92-7ae070339320" />   
-- **1.3 Deterministic Tracking and Control**. Object tracking relied on explicit mathematical algorithms (geometry, Kalman-style tracking, state estimation). Implementing these deterministic methods was often more complex than calling a neural network API. See [Advanced Autonomy](Epic-5-Advanced-autonomy) and [Kalman algorithm](15.1-AI-Kamikadze).   <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="200" height="73" alt="image" src="https://github.com/user-attachments/assets/8f6da3e5-19b8-4c16-88d0-04b3baae2537" />  <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
-- **1.4 CNN Object Recognition (GPU)**. The Jetson Nano GPU ran a CNN that processed camera input to detect and classify objects. This provided the perception layer used by the drone for autonomous behavior. See [Pixhawk drone AI](Epic-3-Add-AI-to-Pixhawk-drone) and [drone AI simulation](10.3-SITL-AI-yolo-obj-recog) (simulation).  <br>   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" /> 
+### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (current focus) 
 
-<br>
+<!-- *(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though not shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.*    Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (these demos focus on basic algorithms). The following diagram shows the core RI components. -->
+
+Unlike drones, which benefit from forgiving physical dynamics, close-range robots and autonomous systems operate in environments where small errors cannot be tolerated. This makes uncertainty-aware belief and reliable world modeling essential. The [demos]((https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)) in this phase focus on the core algorithms required to maintain and use an internal representation of the world. The diagram below shows the main Robotic AI components.
+
+
+
+<img width="490" height="120" alt="image" src="https://github.com/user-attachments/assets/da9033cd-bb79-4b14-80a9-ac71bf8e1a94" />
+
+- **3.1 Robotic control agent**.  The control agent perceives the external world, predicts action outcomes using an internal world model, selects an action, and interacts with the environment through actuators. This forms a continuous closed loop: perceive → predict → decide → act. See the [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos). <br>  <img width="84" height="67" alt="image" src="https://github.com/user-attachments/assets/335acc94-68a6-4490-b32e-e4ba29612f23" /> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
+- **3.2 Perception (CNN / ViT)**. CNN and ViT models perform feature extraction, detection, and segmentation from sensor input. They provide observations but do not maintain state, dynamics, or belief about the world. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- **3.3 Deterministic World State (Explicit Belief)**. The system maintains an explicit mathematical representation of the world using geometry, tracking, Kalman-style state estimation, occlusion handling, and persistence. This deterministic belief provides a stable internal world model. For details see [#522-RAI-2_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).   <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="200" height="73" alt="image" src="https://github.com/user-attachments/assets/8f6da3e5-19b8-4c16-88d0-04b3baae2537" />  <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- **3.4 Neural Assist (Correction / Uncertainty / Measurement Learning)**. Neural networks refine the deterministic state by correcting errors, estimating uncertainty, and improving measurement quality. They enhance the belief but do not replace the explicit state. For details see [#524-RAI-4_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).  <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- **3.5 JEPA++ World Model and Simulation**. JEPA-based models enable internal simulation of world dynamics. The system can apply actions to its internal model and predict resulting changes without affecting the real world, enabling imagination, planning, and decision-making under uncertainty. For details see [#525_RAI-5_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [JEPA world model](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA).   <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="165" height="152" alt="image" src="https://github.com/user-attachments/assets/38c30d51-c0b6-4598-bdd6-b3948922fd44" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+
+
+
+<br><br>
+
+
 
 ### **PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** 
 
@@ -106,29 +121,23 @@ openAI logo + light bulb explanation  <img width="80" height="80" alt="image" sr
 
 <br>
 
-### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (current focus) 
-
-<!-- *(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though not shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.*    Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (these demos focus on basic algorithms). The following diagram shows the core RI components. -->
-
-Unlike drones, which benefit from forgiving physical dynamics, close-range robots and autonomous systems operate in environments where small errors cannot be tolerated. This makes uncertainty-aware belief and reliable world modeling essential. The [demos]((https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)) in this phase focus on the core algorithms required to maintain and use an internal representation of the world. The diagram below shows the main Robotic AI components.
 
 
+### **PHASE 1 (2023-2024): [AI Drones](AI-drone-overview)**
 
-<img width="490" height="120" alt="image" src="https://github.com/user-attachments/assets/da9033cd-bb79-4b14-80a9-ac71bf8e1a94" />
+I built AI drones using CNN-based object recognition while in the USA and Ukraine. Initial flight tests ([FPV](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-1-Build-and-fly-FPV-drone) and [Pixhawk](https://github.com/terrytaylorbonn/auxdrone/wiki/Epic-2-Build-and-fly-Pixhawk-drone)) were conducted in a small workshop environment. The system combined physical drone hardware with onboard AI for perception and tracking.
 
-- **3.1 Robotic control agent**.  The control agent perceives the external world, predicts action outcomes using an internal world model, selects an action, and interacts with the environment through actuators. This forms a continuous closed loop: perceive → predict → decide → act. See the [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos). <br>  <img width="84" height="67" alt="image" src="https://github.com/user-attachments/assets/335acc94-68a6-4490-b32e-e4ba29612f23" /> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d275b239-ce43-4406-98f6-564200b4231d" />
-- **3.2 Perception (CNN / ViT)**. CNN and ViT models perform feature extraction, detection, and segmentation from sensor input. They provide observations but do not maintain state, dynamics, or belief about the world. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
-- **3.3 Deterministic World State (Explicit Belief)**. The system maintains an explicit mathematical representation of the world using geometry, tracking, Kalman-style state estimation, occlusion handling, and persistence. This deterministic belief provides a stable internal world model. For details see [#522-RAI-2_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).   <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> <img width="200" height="73" alt="image" src="https://github.com/user-attachments/assets/8f6da3e5-19b8-4c16-88d0-04b3baae2537" />  <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
-- **3.4 Neural Assist (Correction / Uncertainty / Measurement Learning)**. Neural networks refine the deterministic state by correcting errors, estimating uncertainty, and improving measurement quality. They enhance the belief but do not replace the explicit state. For details see [#524-RAI-4_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).  <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
-- **3.5 JEPA++ World Model and Simulation**. JEPA-based models enable internal simulation of world dynamics. The system can apply actions to its internal model and predict resulting changes without affecting the real world, enabling imagination, planning, and decision-making under uncertainty. For details see [#525_RAI-5_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [JEPA world model](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA).   <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="165" height="152" alt="image" src="https://github.com/user-attachments/assets/38c30d51-c0b6-4598-bdd6-b3948922fd44" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+<img width="560" height="125" alt="image" src="https://github.com/user-attachments/assets/148ca004-565b-40a4-ad83-85f7a9df0ddb" />
 
-<br><br>
+- **1.1 AI Drone Platform (Pixhawk).** The drone included a camera, STM32 flight controller, sensors (air pressure, GPS, etc.), and ESCs controlling the motors. This formed the deterministic control and sensing layer of the system. See [Basic Autonomy](Epic-4-Basic-autonomy).  <br>  <img width="84" height="67" alt="image" src="https://github.com/user-attachments/assets/335acc94-68a6-4490-b32e-e4ba29612f23" />  <img width="78" height="76" alt="image" src="https://github.com/user-attachments/assets/19c29ff3-57c6-457f-9c40-0f5112987461" />  <img width="66" height="70" alt="image" src="https://github.com/user-attachments/assets/85449821-98b8-4622-bf28-4d46eafa4577" />    
+- **1.2 Jetson Nano Companion Computer (AI).** An Nvidia Jetson Nano served as the companion computer (CC), providing GPU compute for running neural network models onboard the drone. <br>  <img width="108" height="77" alt="image" src="https://github.com/user-attachments/assets/c69041ef-1a29-4138-ad92-7ae070339320" />   
+- **1.3 Deterministic Tracking and Control**. Object tracking relied on explicit mathematical algorithms (geometry, Kalman-style tracking, state estimation). Implementing these deterministic methods was often more complex than calling a neural network API. See [Advanced Autonomy](Epic-5-Advanced-autonomy) and [Kalman algorithm](15.1-AI-Kamikadze).   <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" />  <img width="200" height="73" alt="image" src="https://github.com/user-attachments/assets/8f6da3e5-19b8-4c16-88d0-04b3baae2537" />  <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
+- **1.4 CNN Object Recognition (GPU)**. The Jetson Nano GPU ran a CNN that processed camera input to detect and classify objects. This provided the perception layer used by the drone for autonomous behavior. See [Pixhawk drone AI](Epic-3-Add-AI-to-Pixhawk-drone) and [drone AI simulation](10.3-SITL-AI-yolo-obj-recog) (simulation).  <br>   <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" /> 
 
-### **PHASE 3b: [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
+<br>
 
-My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
-<img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" />
+
 
 <!-- 
 <img width="131" height="121" alt="image" src="https://github.com/user-attachments/assets/49d259a7-cf8f-4eae-ac18-d9801c5bf4d0" />
