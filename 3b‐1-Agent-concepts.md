@@ -249,11 +249,6 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 
 -->
 
-<br><br>
-
-## Notes
-
-https://www.youtube.com/@webb8020
 
 <br><br>
 
