@@ -263,93 +263,13 @@ diagram 2.3c: y1 as f (h1, h2) #########################################
 
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
-<br><br>
 
 <br>
 <br>
 
------------------------
 
 
-# 3a The 2 main transformer (TF) components (FFN/AH)
-
-xxxxwas The core AI functional components 26.0404 (rewrite in progress....)
-
-
-GPT: Researchers often describe neurons as:
-- threshold units
-- feature detectors
-- basis functions
-
-Attention + FFN together form something like:
-- logic gates  +  wiring between tokens
-
-Your analogy actually captures this well:
-- FFN  ≈ logic gates
-- AH   ≈ signal routing / wiring
-
-That combination is what allows transformers to build complex reasoning structures over many layers.
-
-
-
-### TOC 
-- 2.1 FFN 
-- 2.2 AH 
-
-## 2.1 FFN detectors, logic gates 
-
-
-#### h gates
-
-x1 ... x12288 as inputs, each multiplied by its own weight W. Results added together, bias added to sum, then that result put through GELU.
-
-<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
- 
-#### y gates
-
-h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
-
-<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
- 
-### FFN detectors  
-
-Following diagram shows how to create a simple detector. For
-- x1 h1
-  - The Wx1 line with GELU. 
-  - That line inverted (W < 0).
-  - Add bias. For x1 < ~1 we get output.
-- x1 h2 same, except W > 0. 
-- x2 h3,h4 do the same but for x2
-
-If input these all to y, then they only positie where they all add up >0. 
-
-How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 y the actual outputs are not simple 2-planes like what I showed above. and they are not all around the origin. Need to check this with GPT.
-
-<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
-
-<br><br>
-
-**3D VISUALIZATIONS OF INFERENCE ALGORITHMS ARE USELESS**
-
-The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).  
-
-
-<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
-
-Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
-
-<img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
-
-
-### FFN logic gates (h and y combined: AI logic gates)
-
-Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
- 
- 
-<img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
-
-
-## 2.2 AH
+## 3a.2 AH
 
 AH is based on Wx + b computations with "activation" function Softmax (not GELU).
 
@@ -946,6 +866,89 @@ Help you write P0 in your exact style
 Draft P1b minimal numeric walkthrough
 Write P3 (FFN detection) in compact form
 Or help build a one-page master diagram of the entire pipeline
+
+
+
+# 3a The 2 main transformer (TF) components (FFN/AH)
+
+xxxxwas The core AI functional components 26.0404 (rewrite in progress....)
+
+
+GPT: Researchers often describe neurons as:
+- threshold units
+- feature detectors
+- basis functions
+
+Attention + FFN together form something like:
+- logic gates  +  wiring between tokens
+
+Your analogy actually captures this well:
+- FFN  ≈ logic gates
+- AH   ≈ signal routing / wiring
+
+That combination is what allows transformers to build complex reasoning structures over many layers.
+
+
+
+### TOC 
+- 2.1 FFN 
+- 2.2 AH 
+
+## 2.1 FFN detectors, logic gates 
+
+
+#### h gates
+
+x1 ... x12288 as inputs, each multiplied by its own weight W. Results added together, bias added to sum, then that result put through GELU.
+
+<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+ 
+#### y gates
+
+h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
+
+<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
+ 
+### FFN detectors  
+
+Following diagram shows how to create a simple detector. For
+- x1 h1
+  - The Wx1 line with GELU. 
+  - That line inverted (W < 0).
+  - Add bias. For x1 < ~1 we get output.
+- x1 h2 same, except W > 0. 
+- x2 h3,h4 do the same but for x2
+
+If input these all to y, then they only positie where they all add up >0. 
+
+How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 y the actual outputs are not simple 2-planes like what I showed above. and they are not all around the origin. Need to check this with GPT.
+
+<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
+
+<br><br>
+
+**3D VISUALIZATIONS OF INFERENCE ALGORITHMS ARE USELESS**
+
+The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).  
+
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+
+Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
+
+<img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
+
+
+### FFN logic gates (h and y combined: AI logic gates)
+
+Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
+ 
+ 
+<img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
+
+
+
+
 
 -->
 
