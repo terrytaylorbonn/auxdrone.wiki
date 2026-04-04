@@ -10,20 +10,20 @@
 
 **[AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)** 26.0404 
 
-
-
-Phase 1 [AI drones](AI-drone-overview) (2023-2024)
-
-Phase 2 [LLM stacks](AI-stacks) (2024-2025)
-
-Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
-
 **Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
 - [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) 26.0404
 - [3b-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) 26.0331
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
 - [3b-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
+
+
+
+Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
+
+Phase 2 [LLM stacks](AI-stacks) (2024-2025)
+
+Phase 1 [AI drones](AI-drone-overview) (2023-2024)
 
 
 
