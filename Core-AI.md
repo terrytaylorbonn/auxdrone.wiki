@@ -18,7 +18,7 @@ I am working hard to sift thru the hype of AI, and get to the gist of AI (see do
 
 
 - 1 Core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts). What are the binary computations/algorithms required to make an application worthy of the label "AI inside"?
-- 3 Simplest possible "AI inside" [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (tested on my laptop) (TODO).  
+- 2 Simple "AI inside" [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (tested on my laptop) (TODO).  
 
     <img width="115" height="93" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
