@@ -140,13 +140,12 @@ My primary focus is designing agent-based AI systems that leverage the capabilit
 -->
 
 
-<br><br>
+<!-- <br><br>
 
 ### **PHASE 4: [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)**
 
 This project forms the foundation for future work. Planned directions include formal [study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) of robotics and AI, writing [books](AI-books) distilled from the lab notes, producing educational [Youtube videos](https://www.youtube.com/@ziptieai), and publishing structured articles and research insights through blogs and [Substack](https://substack.com/@ziptieai).
 
-<!--
 (1) [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) robotics/AI at a university, (2) write a few [books about AI](AI-books) (distilled from the docx [lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), (3) make [Youtube videos](https://www.youtube.com/@ziptieai), and (4) create substack [blogs](https://substack.com/@ziptieai). <br> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
 -->
 
