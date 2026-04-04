@@ -6,17 +6,15 @@
 <!-- 
 The Strange Math That Predicts (Almost) Anything
 https://www.youtube.com/watch?v=KZeIEiBrT_w
+*From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <br> <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" /> <br> 
 -->
 
 
-*From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <br> <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" /> <br> 
-The recent Antrophic leak revealed the reason for that.
+**Models are mostly black boxes. The recent Antrophic leak revealed the reason for that.**
 
 <br>
 
-I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). This wiki page (WIP) summarizes my take on AI (based on GPT-3).
-
-*typical 3d visualizations of inference algorithms are beautiful. they only confuse me.*  
+I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visualizations of inference algorithms. Beautiful. I am still not sure how they will help you understand AI.*  
 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
