@@ -6,31 +6,37 @@ This wiki documents my work with artificial intelligence. The structure, content
 
 <!-- *Note: The light bulb icon in the text below marks where (according to GPT) “intelligence” occurs — running on GPU-based code (UFA NN) or a CPU-based deterministic function. I dont agree with the assessment that this has anything to do with real intelligence.*
 .[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)
+While working through the five AI development phases listed below (my personal AI development plan) over the past two years, I repeatedly asked a simple question: what are the minimum requirements for an application to legitimately claim “AI inside”? The concept of [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts) answers this question in the simplest way possible.
 
 -->
 
 ### Core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
-While working through the five AI development phases listed below (my personal AI development plan) over the past two years, I repeatedly asked a simple question: what are the minimum requirements for an application to legitimately claim “AI inside”? The concept of [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts) answers this question in the simplest way possible.
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
 ### Agent-based systems that leverage core AI (phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI))
 
-My current primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
+Practical systems that can interact reliably with real-world environments.
+
+<img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/ab04bf77-d88e-4cbe-9da4-28087c8101a2" />
+
+
 
 <!-- 
+My current primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build 
+
 My recent Substack posts about agents:
 - #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
--->
-
-
-<img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/ab04bf77-d88e-4cbe-9da4-28087c8101a2" />
 
 https://youtu.be/mNhHjkf_ahM?t=468
 
 <img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
+
+-->
+
+
 
 
 
