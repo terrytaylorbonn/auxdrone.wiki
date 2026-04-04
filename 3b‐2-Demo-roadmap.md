@@ -1,4 +1,4 @@
-26.0331 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0404 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -190,10 +190,13 @@ in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA
 <br><br>
 
 
-# 3b Demos of AI app ("agentic AI") IDE's
+# 3b Demos of AI app ("agentic AI") IDE's (n8n etc)
 
-## 3b.1 (TODO) n8n
+n8n is interesting. Great tool for automating tasks... but dont like giving access to everything.
 
+but not really my focus right now.... more interested in palantir style stuff.
+
+<img width="711" height="156" alt="image" src="https://github.com/user-attachments/assets/da44795f-b4b6-4a0a-905a-eeea09d5f8b1" />
 
 
 
