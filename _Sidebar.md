@@ -2,13 +2,13 @@
 
 <!-- (OLD [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)) 
   - **2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype)** 
+**[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)**
+  - 2 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (stale)
 
 -->
 
 
-**[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)**
-  - **1 [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)** 26.0404 
-  - 2 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) (stale)
+**[AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)** 26.0404 
 
 
 
