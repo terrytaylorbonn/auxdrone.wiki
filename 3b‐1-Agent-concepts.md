@@ -10,7 +10,7 @@
 -->
 
 
-This page describes my take on core AI agent concepts (reorg'd 26.0318):
+This page describes basic agent concepts:
 
 - 4 Input the wrong stuff into an AI model/CNN and you get junk output (with no error messages)
 - **5 AI agents "on rails" are the only way forward**
@@ -18,8 +18,9 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 - 7 My Substack posts
 - 8 Guru posts (mainly Youtube videos) **
 
-** *The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever; he says the only way it will be sooner is if the AI titans redefine what super-human intelligence is). Andrew's style is very non-combative and polite, while remaining brutally honest. The Youtube video in 8.4 is well worth watching.*
+** *The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. The Youtube video in 8.4 is well worth watching.*
 
+<!-- To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever; he says the only way it will be sooner is if the AI titans redefine what super-human intelligence is). Andrew's style is very non-combative and polite, while remaining brutally honest.  -->
 
 <br><br> 
 
