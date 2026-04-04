@@ -12,7 +12,6 @@ https://www.youtube.com/watch?v=KZeIEiBrT_w
 
 **Models are mostly black boxes. The recent Antrophic leak revealed the reason for that.**
 
-<br>
 
 I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visualizations of inference algorithms. Beautiful. I am still not sure how they will help you understand AI.*  
 
