@@ -184,12 +184,12 @@ An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example fo
 diagram 2.1: boolean xor gate #########################################
  
 
-The following table shows example values
-x1    x2    y 
-0     0     0  
-0     1     1
-1     0     1
-1     1     0
+The following table shows example values <br>
+x1    x2    y <br> 
+0     0     0 <br>  
+0     1     1 <br>
+1     0     1 <br>
+1     1     0 <br>
  
 #### 2.2 boolean XOR using "simple" gates
 
@@ -198,12 +198,12 @@ The reason for doing it this way is that to implement an XOR in the FFN we dont 
 diagram 2.2: boolean xor using simple gates #########################################
   
 
-The following table shows example values
-x1  x2  h1  h2  y 
-0   0   0   1   0  
-0   1   0   0   1
-1   0   0   0   1
-1   1   1   0   0
+The following table shows example values <br>
+x1  x2  h1  h2  y <br>
+0   0   0   1   0 <br>
+0   1   0   0   1 <br>
+1   0   0   0   1 <br>
+1   1   1   0   0 <br>
  
 #### 2.3 ai neuron xor using additive gates
 
@@ -218,28 +218,28 @@ using neurons that
   - add the weighted inputs 
   - add bias to the sum
   - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
----
+
 h1 (Hidden layer neuron):
 input x1 with W(h1.x1) = 1
 input x2 with W(h1.x2) = 1
 bias = -1 
 GELU
 h1 = x1 AND x2
----
+
 h2: 
 input x1 with W(h2.x1) = -1
 input x2 with W(h2.x2) = -1
 bias = +1                
 GELU     
 h2 = x1 NOR x2   
----
+
 y (output layer neuron):
 input h1 with W(y.h1) = -1
 input h2 with W(y.h2) = -1
 bias = +0.5             
 GELU (?)
 y = h1 NOR h2
----
+
 result:
 y = x1 XOR x2
  
@@ -252,9 +252,6 @@ diagram 2.3c: y1 as f (h1, h2) #########################################
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
 <br><br>
-
-
-
 
 
 <br>
