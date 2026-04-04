@@ -128,7 +128,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
  
 ### 1 Neurons and interconnections 
 
-#### overview for a single token
+#### 1.1 overview for a single token
 
 - 1) Each of 12288 token hidden layer dimensions (floating point numbers x1...x12288) are input to each of 49152 h layer detector neurons (h1... h49152).
 - 2) Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288).
@@ -137,8 +137,7 @@ NEW DIAGRAM ####################################################
  
 
 
-
-#### h neurons
+#### 1.2 h neurons
 
 The h neurons perform detection (detection is explained later).
 
@@ -153,7 +152,7 @@ For each h layer neuron
 
   
 
-#### y neurons
+#### 1.3 y neurons
 
 The detections are merged back into the 12288 dims in the y layer.
 
@@ -186,7 +185,7 @@ diagram 2.1: boolean xor gate #########################################
 
 The following table shows example values <br>
 x1    x2    y <br> 
-0     0     0 <br>  
+0     0     0 <br>
 0     1     1 <br>
 1     0     1 <br>
 1     1     0 <br>
