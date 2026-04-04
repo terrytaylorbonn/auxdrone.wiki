@@ -26,10 +26,10 @@ Teaming up with AI tools to
 -->
 
 My AI activities for the past 3 years and plans for the future are summarized on the [wiki home page](https://github.com/terrytaylorbonn/auxdrone/wiki):
-- 1 (2023-2024): [AI Drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)
-- 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)
+- 4 (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus)
-- 3b (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)
+- 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)
+- 1 (2023-2024): [AI Drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)
 
 
 <!-- 
