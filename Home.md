@@ -57,17 +57,15 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 ## Summary of my AI activities over the past 3 years
 
-The following are the 5 main phases of my AI projects:
+Main wiki topics:
 - 1 (2023-2024): [AI Drones](AI-drone-overview)
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)
 - **3b (2026) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
-- 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), and [blogs](https://substack.com/@ziptieai)
 
-
-
+<!-- - 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), and [blogs](https://substack.com/@ziptieai)
 *OLD [Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)*
-
+-->
 
 
 
