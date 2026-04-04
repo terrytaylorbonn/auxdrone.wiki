@@ -23,7 +23,7 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 #### The minimum you need to understand: 
 
 - **1 What is human intelligence?** Something magical (that AI does not have). 
-- **2 The core transformer (TF) functional components: AI detectors and logic gates 
+- **2 The core transformer (TF) functional components.** AI detectors and logic gates 
 - **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 
 #### Also good to understand:
