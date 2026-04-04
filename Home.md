@@ -10,6 +10,12 @@ While working through the five AI development phases listed below (my personal A
 
 -->
 
+<br> 
+
+----
+
+<br>
+
 ### Core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
