@@ -3,8 +3,8 @@
 <!-- (OLD [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)) -->
 
 
-**[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI) 26.0308**
-  - **1 [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)**  
+**[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)**
+  - **1 [Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)** 26.0404 
   - **2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype)** 
   - 3 [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-demos) 
 
@@ -18,8 +18,8 @@ Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
 
 **Phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
-- [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) 
-- [3b-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) ****** 26.0331 ******
+- [3b-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) 26.0404
+- [3b-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) 26.0331
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
 - [3b-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
 
