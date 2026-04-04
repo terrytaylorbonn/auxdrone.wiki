@@ -27,7 +27,7 @@ Phase 1 [AI drones](AI-drone-overview) (2023-2024)
 
 
 
-[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO),  [Git](https://github.com/terrytaylorbonn?tab=repositories),  [ZiptieAI.com](https://ziptieai.com/) [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai), [GI](GI) 
+[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO),  [Git](https://github.com/terrytaylorbonn?tab=repositories),  [ZiptieAI.com](https://ziptieai.com/), [study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai), [GI](GI) 
 
 <!-- ===============================================================================
 ================================================================================================================
