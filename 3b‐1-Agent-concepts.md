@@ -12,7 +12,7 @@
 
 This page describes basic agent concepts:
 
-- 4 AI models/CNNs cant handle bad input
+- 4 LLM outputs are unpredictable
 - **5 AI agents "on rails" are the only way forward**
 - **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
 - 7 My Substack posts
@@ -25,12 +25,17 @@ This page describes basic agent concepts:
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 4 AI models/CNNs cant handle bad input
+## 4 LLM outputs are unpredictable
 
+How can you run reliably a python loop that interacts with a model?
+
+
+<!--
 - If you input (1) junk or (2) good data that is too unlike anything the model has been programmed ("trained") on, then the (3) AI outputs the most probable match (an error).
 - AI does not warn you when it outputs junk.
 
 <img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
+-->
 
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
