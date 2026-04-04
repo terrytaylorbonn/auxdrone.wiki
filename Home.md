@@ -16,13 +16,11 @@ While working through the five AI development phases listed below (my personal A
 
 <br>
 
-### Core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
+#### Core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
-<img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
+<img width="95" height="75" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
-### Agent-based systems that leverage core AI (phase 3b [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI))
-
-Practical systems that can interact reliably with real-world environments.
+#### [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)). Practical systems that can interact reliably with real-world environments.
 
 <img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/ab04bf77-d88e-4cbe-9da4-28087c8101a2" />
 
