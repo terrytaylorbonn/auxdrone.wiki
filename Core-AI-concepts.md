@@ -54,6 +54,7 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 - **6 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  
 
 <br>
+<br>
 
 # 1a What is human intelligence?
 
@@ -84,8 +85,6 @@ after enough time has passed for the output signals to reach the inputs of other
 
 GPT: Why current AI succeeded. Not because we solved “thinking”. But because we used: language = already-encoded human thought. 
 
-
-
 <br>
 <br>
 
@@ -97,6 +96,9 @@ An LLM is programmed (not "trained") to output a text response to text input (an
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
 
+
+<br>
+<br>
 
 # 3a The 2 main transformer (TF) components (FFN/AH)
 
