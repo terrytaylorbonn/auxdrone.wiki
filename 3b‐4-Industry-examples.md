@@ -4,7 +4,7 @@
 
 # Palantir
 
-<br><br>
+
 
 https://www.youtube.com/@webb8020 (Webb videos)
 
