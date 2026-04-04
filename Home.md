@@ -10,10 +10,10 @@ While working through the five AI development phases listed below (my personal A
 
 -->
 
-<br> 
 
 
-### AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
+
+## AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
@@ -50,8 +50,8 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 <br>
 
-## Main wiki topics :
-- **3b (2026) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus)
+## Project phases:
+- **4 (2026) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus)
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
 - 1 (2023-2024): [AI Drones](AI-drone-overview)
@@ -68,13 +68,13 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 <br>
 
-### **PHASE 3b: [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
+### **PHASE 4: [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
 My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
 <img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" />
 
-<br>
+<br><br>
 
 ### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (current focus) 
 
