@@ -2,7 +2,7 @@
 
 <br>
 
-
+<!-- 
 I am working hard to sift thru the hype of AI, and get to the gist of AI (see docx [#600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), chapter "26.0305 all this “geometry” talk"). Its a work in progress.
 
 
@@ -10,10 +10,10 @@ I am working hard to sift thru the hype of AI, and get to the gist of AI (see do
 ### GPT summary: 
 - This section investigates the fundamental mechanisms that produce intelligent behavior in modern AI systems.
 - Concepts are paired with minimal reproducible demos designed to isolate specific architectural capabilities.
+-->
 
 
 
-### MY summary: 
 
 The goals of this section are to
 
