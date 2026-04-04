@@ -35,7 +35,7 @@ Examples of AI guru hype:
 
 <img width="375" height="333" alt="image" src="https://github.com/user-attachments/assets/2b2cd5ed-6ba8-44b2-97ab-cd765c186661" />
 
-<br><br> <!-- 
+<br><br> 
 
 ## 2 The hype started 70 years ago with the word "intelligence"
 
@@ -47,11 +47,10 @@ An AI LLM sees nothing. It simply runs computations on the numerical representat
 
 <img width="348" height="216" alt="image" src="https://github.com/user-attachments/assets/f77b50cc-2901-48f0-9bb3-87be702d54cf" />
 
-<!-- 
-<img width="540" height="195"  alt="image" src="https://github.com/user-attachments/assets/2568b47e-f50a-4cf3-a5bf-da38a758cf28" /> -->
 
 
-<br><br> <!-- -
+
+<br><br> 
 
 ## 3 The brain plays a symphony; an LLM is a clocked number cruncher
 
