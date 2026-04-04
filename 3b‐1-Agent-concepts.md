@@ -9,12 +9,12 @@
 
 -->
 
+[Agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
 
 This page describes basic agent concepts:
 
 - 4 LLM outputs are unpredictable
 - **5 AI agents "on rails" are the only way forward**
-- **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
 - 7 My Substack posts
 - 8 Guru posts (mainly Youtube videos) **
 
