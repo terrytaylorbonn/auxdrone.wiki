@@ -59,7 +59,8 @@ The term "AI on rails" is my own (borrowed from [Ruby on rails](https://en.wikip
 
 
 
-<br><br> <!-- 
+<br><br> 
+<!-- 
 
 ## 6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
 
