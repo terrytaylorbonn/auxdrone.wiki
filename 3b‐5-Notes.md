@@ -5,9 +5,6 @@
 This page posts notes (job ads).. the main goal is to get an idea of what's happening in the field. Whats being used.
 
 
-The Strange Math That Predicts (Almost) Anything
-https://www.youtube.com/watch?v=KZeIEiBrT_w
-
 # Vantor 26.0331
 
 JOB SUMMARY: " AI-native, agentic intelligence platform built from the ground up to operate at planetary scale – transforming vast streams of geospatial data into predictive signals that matter"
