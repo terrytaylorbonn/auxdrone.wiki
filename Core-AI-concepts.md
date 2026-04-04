@@ -137,14 +137,14 @@ This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 
 
 <img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
 
-### 3.1.1 AH logic gates
+### AH logic gates
 
 - Below: The upper example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors: many inputs, one output).
 - Below: The lower half shows a W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs (AH is more modification and sharing of info, not FFN style detection). This is the equivalent of 128 transistors. 
 
 <img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
 
-### 3.1.2 AH detectors (QK + Softmax)
+### AH detectors (QK + Softmax)
 
 Softmax ref: https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
 
