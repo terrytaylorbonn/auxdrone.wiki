@@ -41,7 +41,7 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 
 - **1a Human intelligence** is Something magical (that AI does not have). 
 - **1b Machine (AI) intelligence** is merely Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **2 An LLM (GPT-3)** is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
+- **2 An LLM (GPT-3)** is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components: 
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF. 
 - **3a Transformer (TF) main components.** The FFN (that detects meanings) and the AH (that xxxx).  
