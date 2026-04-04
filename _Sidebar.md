@@ -25,12 +25,11 @@ Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
 - [3b-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
 
-Phase 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
 
 
 Phase 5 [GI](GI) 
 
-[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO),  [Git](https://github.com/terrytaylorbonn?tab=repositories),  [ZiptieAI.com](https://ziptieai.com/)
+[About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO),  [Git](https://github.com/terrytaylorbonn?tab=repositories),  [ZiptieAI.com](https://ziptieai.com/) [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
 
 <!-- ===============================================================================
 ================================================================================================================
