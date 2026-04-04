@@ -12,7 +12,7 @@
 
 This page describes basic agent concepts:
 
-- 4 AI models/CNNs cant handle bad input
+-  AI models/CNNs cant handle bad input
 - **5 AI agents "on rails" are the only way forward**
 - **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
 - 7 My Substack posts
