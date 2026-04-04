@@ -16,11 +16,11 @@ While working through the five AI development phases listed below (my personal A
 
 <br>
 
-#### Core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
+### Core AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
-<img width="95" height="75" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
+<img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
-#### [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)). Practical systems that can interact reliably with real-world environments.
+### [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)). Practical systems that can interact reliably with real-world environments.
 
 <img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/ab04bf77-d88e-4cbe-9da4-28087c8101a2" />
 
@@ -55,9 +55,7 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 <br>
 
-## Summary of my AI activities over the past 3 years
-
-Main wiki topics:
+## Main wiki topics:
 - 1 (2023-2024): [AI Drones](AI-drone-overview)
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)
