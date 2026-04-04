@@ -13,8 +13,6 @@ While working through the five AI development phases listed below (my personal A
 <br> 
 
 
-<br>
-
 ### AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
@@ -75,6 +73,8 @@ https://youtu.be/mNhHjkf_ahM?t=468
 My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
 <img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" />
+
+<br>
 
 ### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (current focus) 
 
