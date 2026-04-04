@@ -22,7 +22,7 @@ This page describes basic agent concepts:
 
 <!-- To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever; he says the only way it will be sooner is if the AI titans redefine what super-human intelligence is). Andrew's style is very non-combative and polite, while remaining brutally honest.  -->
 
-<br><br> 
+
 
 <!--
 
