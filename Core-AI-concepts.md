@@ -12,6 +12,22 @@
 
 I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). The more I understood, the more I disagreed with much of what I was reading. I am writing this wiki page to summarize my take on AI (based on GPT-3).
 
+**3D VISUALIZATIONS OF INFERENCE ALGORITHMS ARE USELESS**
+
+The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).  
+
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+
+ 
+
+Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
+
+<img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
+
+ 
+
+
 This wiki page is my explanation of how AI (GPT-3) works (it still a work in progress (WIP), but the outline is solid).  I wrote this page because I have my own interpretation and analogies for many aspects of AI (LLMs). Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
 
