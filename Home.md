@@ -66,7 +66,7 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 <br>
 
-### **PHASE 4: [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
+### **PHASE 4 (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus) 
 
 My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
@@ -74,7 +74,7 @@ My primary focus is designing agent-based AI systems that leverage the capabilit
 
 <br><br>
 
-### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)** (current focus) 
+### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)**
 
 <!-- *(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though not shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.*    Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (these demos focus on basic algorithms). The following diagram shows the core RI components. -->
 
