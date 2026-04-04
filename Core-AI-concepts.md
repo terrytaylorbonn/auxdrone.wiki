@@ -2,9 +2,6 @@
 
 <br>
 
-<img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
-
-<br><br>
 
 <!-- 
 The Strange Math That Predicts (Almost) Anything
@@ -84,6 +81,10 @@ Human intel is bound to time. Its like music.. a snapshot in time means nothing.
 
 
 # 1b What is machine (AI) intelligence?
+
+<img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
+
+
 
 AI intel is a marketing gimmick.
 
