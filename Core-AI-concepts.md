@@ -138,6 +138,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 NEW DIAGRAM ####################################################
  
+<img width="452" height="362" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
 
 
 #### 1.2 h neurons
@@ -184,6 +185,8 @@ This section describes detector with an example.  **Many of the concepts and dia
 An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
 
 diagram 2.1: boolean xor gate #########################################
+
+<img width="483" height="119" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
  
 
 The following table shows example values <br>
@@ -199,6 +202,8 @@ The reason for doing it this way is that to implement an XOR in the FFN we dont 
 
 diagram 2.2: boolean xor using simple gates #########################################
   
+<img width="682" height="229" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
+
 
 The following table shows example values <br>
 x1  x2  h1  h2  y <br>
@@ -213,6 +218,7 @@ The h and y neurons will serve as our "additive" gates. That means that you have
 
 diagram 2.3a: neuron xor #########################################
  
+<img width="872" height="299" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
 
 
 We want an XOR FFN
@@ -246,10 +252,14 @@ result: <br>
 y = x1 XOR x2 <br>
  
 diagram 2.3b: h1, h2 as f ( x1, x2) ######################################### 
+
+<img width="534" height="320" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
  
 
 diagram 2.3c: y1 as f (h1, h2) #########################################
  
+<img width="567" height="315" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
+
 
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
