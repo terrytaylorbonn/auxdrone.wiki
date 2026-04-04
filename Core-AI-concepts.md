@@ -97,8 +97,171 @@ An LLM is programmed (not "trained") to output a text response to text input (an
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
 
 
+<br><br>
+
+
+<!-- 3333333333333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
+# 3a The 2 main transformer (TF) components (FFN / AH)
+
+GPT-3 LLM consists of
+- transformer (TF) (the token sequence generator NN)
+- an "internal agent", the code that interfaces between the human user and the TF. 
+
+
+This section describes the 2 main components of the TF
+- FFN (red box below)
+- AH (orange box)
+
+The diagram below shows (GPT-3) the FFN/AH for1 of 2048 tokens and 1 of 96 layers.
+
+NEW DIAGRAM #######################################################
+ 
+
+
+ 
+## 3a.1 FFN 
+
+The FFN detects meanings or patterns in the 12288 dimensions for each token. This section discusses
+- 1 Neurons and interconnections
+- 2 Detectors
+ 
+### 1 Neurons and interconnections 
+
+#### overview for a single token
+
+- 1) Each of 12288 token hidden layer dimensions (floating point numbers x1...x12288) are input to each of 49152 h layer detector neurons (h1... h49152).
+- 2) Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288).
+
+NEW DIAGRAM ####################################################
+ 
+
+
+
+#### h neurons
+
+The h neurons perform detection (detection is explained later).
+
+For each h layer neuron
+- multiply x1 * W(x1) (weight)
+- repeat for x2...x12288
+- add all 12288 results
+- add bias
+- run GELU and output as result
+
+<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+
+  
+
+#### y neurons
+
+The detections are merged back into the 12288 dims in the y layer.
+
+For each y layer neuron
+- multiply h1 * W(h1) (weight)
+- repeat for h2...h49152
+- add all 49152 results
+- add bias
+- run GELU (??) and output as final result 
+
+<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
+
+ 
+ 
+
+
+ 
+### 2 Detector (example)
+
+A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors.
+
+This section describes detector with an example.  **Many of the concepts and diagrams in this section are my original.**
+
+#### 2.1 boolean XOR 
+
+An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
+
+diagram 2.1: boolean xor gate #########################################
+ 
+
+The following table shows example values
+x1    x2    y 
+0     0     0  
+0     1     1
+1     0     1
+1     1     0
+ 
+#### 2.2 boolean XOR using "simple" gates
+
+The reason for doing it this way is that to implement an XOR in the FFN we dont have the AI gate equivalents of an XOR.  We need to use "simple" gates (I am not sure what else to call them).
+
+diagram 2.2: boolean xor using simple gates #########################################
+  
+
+The following table shows example values
+x1  x2  h1  h2  y 
+0   0   0   1   0  
+0   1   0   0   1
+1   0   0   0   1
+1   1   1   0   0
+ 
+#### 2.3 ai neuron xor using additive gates
+
+The h and y neurons will serve as our "additive" gates. That means that you have 12K or 49K inputs, each of which is multiplied by a weight and **added** to the internal sum. Add the bias ot the sum, then do GELU and output.
+
+diagram 2.3a: neuron xor #########################################
+ 
+
+
+We want an XOR FFN
+using neurons that 
+  - add the weighted inputs 
+  - add bias to the sum
+  - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
+---
+h1 (Hidden layer neuron):
+input x1 with W(h1.x1) = 1
+input x2 with W(h1.x2) = 1
+bias = -1 
+GELU
+h1 = x1 AND x2
+---
+h2: 
+input x1 with W(h2.x1) = -1
+input x2 with W(h2.x2) = -1
+bias = +1                
+GELU     
+h2 = x1 NOR x2   
+---
+y (output layer neuron):
+input h1 with W(y.h1) = -1
+input h2 with W(y.h2) = -1
+bias = +0.5             
+GELU (?)
+y = h1 NOR h2
+---
+result:
+y = x1 XOR x2
+ 
+diagram 2.3b: h1, h2 as f ( x1, x2) ######################################### 
+ 
+
+diagram 2.3c: y1 as f (h1, h2) #########################################
+ 
+
+What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
+
+<br><br>
+
+
+
+
+
 <br>
 <br>
+
+-----------------------
+
 
 # 3a The 2 main transformer (TF) components (FFN/AH)
 
