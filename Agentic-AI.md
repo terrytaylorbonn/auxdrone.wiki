@@ -9,13 +9,15 @@ The wiki pages for this phase were reorg'd 26.0317.
 - [3b-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples). Palantir, Fury orchestrator, etc. 
 - [3b-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
 
-<br> <br> 
+<!-- <br> <br> 
+
 
 My recent Substack posts about agents:
 - #71b A very basic AI application demo https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo
 - #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
+-->
 
 <br>
 
