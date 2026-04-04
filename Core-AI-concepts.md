@@ -4,8 +4,9 @@
 
 *From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <br> <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" />
 
-**I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). The more I understood, the more I disagreed with much of what I was reading.**
+<br>
 
+I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). The more I understood, the more I disagreed with much of what I was reading. I am writing this wiki page to summarize my take on AI (based on GPT-3).
 
 This wiki page is my explanation of how AI (GPT-3) works (it still a work in progress (WIP), but the outline is solid).  I wrote this page because I have my own interpretation and analogies for many aspects of AI (LLMs). Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
