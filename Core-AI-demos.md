@@ -10,7 +10,6 @@ I see basically 2 sets of demos for now
 - #600: Very simple demos in docx #600 (follows my phases 1-3). Just to show the mechanics.
 - #601: LLM AI demos suggested by GPT in docx #601. 
 
-I will probably start to do these demos after my return to USA 26.0325.
 
 <br>
 
