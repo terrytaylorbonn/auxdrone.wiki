@@ -30,14 +30,14 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 #### The minimum you need to understand: 
 
 - **1 What is human intelligence?** Something magical (that AI does not have). 
-- **1b What is machine (AI) intelligence?**. Binary computation. Nothing more. No real intelligence. 0. 
+- **1b What is machine (AI) intelligence?**. Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 - **1c What is an LLM (GPT-3)?**. 
   - An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network).
   - An LLM has 2 main components:
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF. 
 - **2 The 2 main transformer (TF) components.** The FFN (that detects meanings) and the AH (that xxxx).  
-- **3 The TF main loop (GPT-3)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
+- **3 The TF main loop (GPT-3)**. AI is computational statistics running on clocked binary logic.
 - **3b How the iAgent really works.** (TODO)
 
 #### Also good to understand:
