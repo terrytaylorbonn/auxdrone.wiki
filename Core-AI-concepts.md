@@ -100,6 +100,7 @@ An LLM is programmed (not "trained") to output a text response to text input (an
 <br><br>
 
 
+
 <!-- 3333333333333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
 # 3a The 2 main transformer (TF) components (FFN / AH)
@@ -218,29 +219,29 @@ using neurons that
   - add bias to the sum
   - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
 
-h1 (Hidden layer neuron):
-input x1 with W(h1.x1) = 1
-input x2 with W(h1.x2) = 1
-bias = -1 
-GELU
-h1 = x1 AND x2
+h1 (Hidden layer neuron): <br>
+input x1 with W(h1.x1) = 1 <br>
+input x2 with W(h1.x2) = 1 <br>
+bias = -1 <br> 
+GELU <br>
+h1 = x1 AND x2 <br>
 
-h2: 
-input x1 with W(h2.x1) = -1
-input x2 with W(h2.x2) = -1
-bias = +1                
-GELU     
-h2 = x1 NOR x2   
+h2: <br>
+input x1 with W(h2.x1) = -1 <br>
+input x2 with W(h2.x2) = -1 <br>
+bias = +1 <br>
+GELU <br>
+h2 = x1 NOR x2 <br>
 
-y (output layer neuron):
-input h1 with W(y.h1) = -1
-input h2 with W(y.h2) = -1
-bias = +0.5             
-GELU (?)
-y = h1 NOR h2
+y (output layer neuron): <br>
+input h1 with W(y.h1) = -1 <br>
+input h2 with W(y.h2) = -1 <br>
+bias = +0.5 <br>
+GELU (?)<br>
+y = h1 NOR h2 <br>
 
-result:
-y = x1 XOR x2
+result: <br>
+y = x1 XOR x2 <br>
  
 diagram 2.3b: h1, h2 as f ( x1, x2) ######################################### 
  
@@ -251,7 +252,6 @@ diagram 2.3c: y1 as f (h1, h2) #########################################
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
 <br><br>
-
 
 <br>
 <br>
