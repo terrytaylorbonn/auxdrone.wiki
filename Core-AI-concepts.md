@@ -13,7 +13,7 @@ The recent Antrophic leak revealed the reason for that.
 
 <br>
 
-I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). The more I understood, the more I disagreed with much of what I was reading. This wiki page (WIP) summarizes my take on AI (based on GPT-3).
+I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). This wiki page (WIP) summarizes my take on AI (based on GPT-3).
 
 *typical 3d visualizations of inference algorithms are beautiful. they only confuse me.*  
 
