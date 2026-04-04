@@ -1,4 +1,4 @@
-26.0402 (0310) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0404 (reorg) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -23,8 +23,8 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 #### The minimum you need to understand: 
 
 - **1 What is human intelligence?** Something magical (that AI does not have). 
-- **2 How LLM AI really works (GPT-3) (transformer (TF) basics)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **3 The core AI functional components: "AI transistors", "AI detectors", and "AI logic gates"**. These are the basic components of AI.  (ADD AI OS CONCEPT?) 
+- **2 The core AI functional components: "AI transistors", "AI detectors", and "AI logic gates"**. These are the basic components of AI.  (ADD AI OS CONCEPT?) 
+- **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 
 #### Also good to understand:
 
@@ -51,7 +51,121 @@ Intelligence is the ability to understand things, imagine things, see relationsh
 <br>
 <br>
 
-# 2 How LLM AI really works (GPT-3) (transformer (TF) basics)
+<!-- 22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
+
+# 2 The core AI functional components 26.0404 (rewrite in progress....)
+
+
+GPT: Researchers often describe neurons as:
+- threshold units
+- feature detectors
+- basis functions
+
+Attention + FFN together form something like:
+- logic gates  +  wiring between tokens
+
+Your analogy actually captures this well:
+- FFN  ≈ logic gates
+- AH   ≈ signal routing / wiring
+
+That combination is what allows transformers to build complex reasoning structures over many layers.
+
+
+
+### TOC 
+- 2.1 FFN 
+- 2.2 AH 
+
+## 2.1 FFN detectors, logic gates 
+
+
+#### h gates
+
+x1 ... x12288 as inputs, each multiplied by its own weight W. Results added together, bias added to sum, then that result put through GELU.
+
+<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+ 
+#### y gates
+
+h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
+
+<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
+ 
+### FFN detectors  
+
+Following diagram shows how to create a simple detector. For
+- x1 h1
+  - The Wx1 line with GELU. 
+  - That line inverted (W < 0).
+  - Add bias. For x1 < ~1 we get output.
+- x1 h2 same, except W > 0. 
+- x2 h3,h4 do the same but for x2
+
+If input these all to y, then they only positie where they all add up >0. 
+
+How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 y the actual outputs are not simple 2-planes like what I showed above. and they are not all around the origin. Need to check this with GPT.
+
+<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
+
+<br><br>
+
+**3D VISUALIZATIONS OF INFERENCE ALGORITHMS ARE USELESS**
+
+The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).  
+
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+
+Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
+
+<img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
+
+
+### 3.2.3 FFN logic gates (h and y combined: AI logic gates)
+
+Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
+ 
+ 
+<img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
+
+
+
+
+
+## 2.2 AH
+
+AH is based on Wx + b computations with "activation" function Softmax (not GELU).
+
+This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". Quite complex.
+
+<img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
+
+### 3.1.1 AH transistors (matrix math)
+
+- Below: The upper (single) transistor example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors: many inputs, one output).
+- Below: The lower half shows a W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs (AH is more modification and sharing of info, not FFN style detection). This is the equivalent of 128 transistors. 
+
+<img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
+
+### 3.1.2 AH detectors (QK + Softmax)
+
+Softmax ref: https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
+
+
+
+- QK determines how much one token (128 dims) influences another token (the 128 dim V matrix is added to target token).  
+- Softmax (SM) zeroes out the influence of all but 1-3 strongly related tokens (similar to how GELU zeroes out the influence of negative sums).
+
+
+
+
+<br><br>
+
+
+<!-- 333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
+
+
+# 3 How LLM AI really works (GPT-3) (transformer (TF) basics)
 
 This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 6). 
 
@@ -237,134 +351,6 @@ https://youtu.be/wjZofJX0v4M?t=1317
 Until the TF or the agent stops the generation of tokens.
  
 <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
-
-
-<br><br>
-
-# 3 The core AI functional components: "AI transistors", "AI detectors", and "AI logic gates"
-
-
-### From GPT in response to my prompts:
-
-One thing you invented that is interesting. Your phrasing:
-- AI transistors
-- AI logic gates
-
-is not standard terminology, but the concept is legitimate.
-
-Researchers often describe neurons as:
-- threshold units
-- feature detectors
-- basis functions
-
-Your analogy to transistors and logic gates is simply another way of explaining the same mechanism.
-
-The key implication:
-Attention + FFN together form something like:
-- logic gates  +  wiring between tokens
-
-Your analogy actually captures this well:
-- FFN  ≈ logic gates
-- AH   ≈ signal routing / wiring
-
-That combination is what allows transformers to build complex reasoning structures over many layers.
-
-
-
-### TOC 
-- 3.1 AH 
-  - 3.1.1 Transistors (matrix math)
-  - 3.1.2 Detectors (QK + Softmax)
-  - 3.1.3 Logic gates (none??)
-- 3.2 FFN 
-  - 3.2.1 Transistors
-  - 3.2.2 Detectors
-  - 3.2.3 Logic gates 
-
-
-## 3.1 AH
-
-AH is based on Wx + b computations with "activation" function Softmax (not GELU).
-
-This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". Quite complex.
-
-<img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
-
-### 3.1.1 AH transistors (matrix math)
-
-- Below: The upper (single) transistor example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors: many inputs, one output).
-- Below: The lower half shows a W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs (AH is more modification and sharing of info, not FFN style detection). This is the equivalent of 128 transistors. 
-
-<img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
-
-### 3.1.2 AH detectors (QK + Softmax)
-
-Softmax ref: https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
-
-
-
-- QK determines how much one token (128 dims) influences another token (the 128 dim V matrix is added to target token).  
-- Softmax (SM) zeroes out the influence of all but 1-3 strongly related tokens (similar to how GELU zeroes out the influence of negative sums).
-
-### 3.1.3 AH Logic gates (none??)
-
-I believe there are no logic gates (like AND, XOR, etc in FFN). There are no hidden layers within AH itself (??).
-
-<br> 
-
-## 3.2 FFN transistors, detectors, logic gates 
-
-### 3.2.1 FFN transistors 
-
-#### h transistor
-
-x1 ... x12288 as inputs, each multiplied by its own weight W. Results added together, bias added to sum, then that result put through GELU.
-
-<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
- 
-#### y transistor
-
-h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
-
-<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
- 
-### 3.2.2 FFN detectors  
-
-Following diagram shows how to create a simple detector. For
-- x1 h1
-  - The Wx1 line with GELU. 
-  - That line inverted (W < 0).
-  - Add bias. For x1 < ~1 we get output.
-- x1 h2 same, except W > 0. 
-- x2 h3,h4 do the same but for x2
-
-If input these all to y, then they only positie where they all add up >0. 
-
-How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 y the actual outputs are not simple 2-planes like what I showed above. and they are not all around the origin. Need to check this with GPT.
-
-<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
-
-<br><br>
-
-**3D VISUALIZATIONS OF INFERENCE ALGORITHMS ARE USELESS**
-
-The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).  
-
-
-<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
-
-Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
-
-<img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
-
-
-### 3.2.3 FFN logic gates (h and y combined: AI logic gates)
-
-Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
- 
- 
-<img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
-
 
 
 <br><br>
