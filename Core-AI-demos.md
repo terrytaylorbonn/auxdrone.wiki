@@ -1,8 +1,8 @@
-26.0308 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0404 (0308) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
-## 26.0404 this page is out of date ... will update later....
+26.0404: The original idea of this page was basic demos of AI (not agentic, but (I think) small models). In any case, the focus is now on [agentic ai](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI), so this page is no longer of interest. Just leave it here for now.
 
 <br>
 
