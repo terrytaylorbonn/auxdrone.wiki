@@ -12,7 +12,7 @@
 
 I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). The more I understood, the more I disagreed with much of what I was reading. I am writing this wiki page to summarize my take on AI (based on GPT-3).
 
-*typical 3d visualizations of inference algorithms are beautiful. and totally confusing.*  
+*typical 3d visualizations of inference algorithms are beautiful. they only confuse me.*  
 
 <img width="150" height="163" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
