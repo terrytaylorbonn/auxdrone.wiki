@@ -11,7 +11,7 @@ While working through the five AI development phases listed below (my personal A
 -->
 
 
-
+<br>
 
 ## AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
