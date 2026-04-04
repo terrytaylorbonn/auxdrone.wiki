@@ -2,6 +2,9 @@
 
 <br>
 
+<img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
+
+
 <!-- 
 The Strange Math That Predicts (Almost) Anything
 https://www.youtube.com/watch?v=KZeIEiBrT_w
