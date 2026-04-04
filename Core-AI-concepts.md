@@ -118,6 +118,8 @@ The diagram below shows (GPT-3) the FFN/AH for1 of 2048 tokens and 1 of 96 layer
 
 NEW DIAGRAM #######################################################
  
+<img width="733" height="435" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
+
 
 
  
