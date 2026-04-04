@@ -39,7 +39,11 @@ Almost no time was spent on writing/debugging python code.
 
 - 1 Demos that clearly show the core AI app low-level mechanical concepts. <br> *Pic below from video about agents https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="416" height="250" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />*
 - 2 Demos that build an AI app project from the ground up. <br> *Pic below about the Maven Smart System (MSS) is from https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />*
-- 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" />
+- 3a Demos of AI app frameworks
+ (Pydantic, langx, openwebui, 
+- 3b Demos of AI app ("agentic AI") IDE's (n8n etc)
+
+<!-- - 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" /> -->
 
 
 <br><br>
