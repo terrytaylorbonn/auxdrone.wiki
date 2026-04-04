@@ -4,6 +4,8 @@
 
 *From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <br> <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" />
 
+**I spent months struggling to understand so much of what I read about AI (including the accepted technical narratives). The more I understood, the more I disagreed with much of what I was reading.**
+
 
 This wiki page is my explanation of how AI (GPT-3) works (it still a work in progress (WIP), but the outline is solid).  I wrote this page because I have my own interpretation and analogies for many aspects of AI (LLMs). Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
 
@@ -23,6 +25,7 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 #### The minimum you need to understand: 
 
 - **1 What is human intelligence?** Something magical (that AI does not have). 
+- **1b What is machine (AI) intelligence?**
 - **2 The core transformer (TF) functional components.** AI detectors and logic gates 
 - **3 How LLM AI really works (GPT-3) (transformer (TF) basics)**. AI is computational statistics running on clocked binary logic. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 
