@@ -116,9 +116,9 @@ This section describes the 2 main components of the TF
 
 The diagram below shows (GPT-3) the FFN/AH for1 of 2048 tokens and 1 of 96 layers.
 
-NEW DIAGRAM #######################################################
+DIAGRAM 3a
  
-<img width="360" height="218" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
+<img width="430" height="2608" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
 
 
 
@@ -136,9 +136,9 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 - 1) Each of 12288 token hidden layer dimensions (floating point numbers x1...x12288) are input to each of 49152 h layer detector neurons (h1... h49152).
 - 2) Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288).
 
-NEW DIAGRAM ####################################################
+DIAGRAM 
  
-<img width="225" height="180" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
+<img width="247" height="200" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
 
 
 #### 1.2 h neurons
@@ -169,11 +169,7 @@ For each y layer neuron
 
 <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
 
- 
- 
-
-
- 
+  
 ### 2 Detector (example)
 
 A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors.
@@ -184,9 +180,9 @@ This section describes detector with an example.  **Many of the concepts and dia
 
 An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
 
-diagram 2.1: boolean xor gate #########################################
+diagram 2.1: boolean xor gate
 
-<img width="240" height="60" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
+<img width="264" height="66" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
  
 
 The following table shows example values <br>
@@ -200,9 +196,9 @@ x1    x2    y <br>
 
 The reason for doing it this way is that to implement an XOR in the FFN we dont have the AI gate equivalents of an XOR.  We need to use "simple" gates (I am not sure what else to call them).
 
-diagram 2.2: boolean xor using simple gates #########################################
+diagram 2.2: boolean xor using simple gates
   
-<img width="340" height="115" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
+<img width="374" height="126" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
 
 
 The following table shows example values <br>
@@ -216,9 +212,9 @@ x1  x2  h1  h2  y <br>
 
 The h and y neurons will serve as our "additive" gates. That means that you have 12K or 49K inputs, each of which is multiplied by a weight and **added** to the internal sum. Add the bias ot the sum, then do GELU and output.
 
-diagram 2.3a: neuron xor #########################################
+diagram 2.3a: neuron xor
  
-<img width="435" height="150" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
+<img width="478" height="165" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
 
 
 We want an XOR FFN
@@ -251,14 +247,14 @@ y = h1 NOR h2 <br>
 result: <br>
 y = x1 XOR x2 <br>
  
-diagram 2.3b: h1, h2 as f ( x1, x2) ######################################### 
+diagram 2.3b: h1, h2 as f ( x1, x2)
 
-<img width="267" height="160" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
+<img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
  
 
-diagram 2.3c: y1 as f (h1, h2) #########################################
+diagram 2.3c: y1 as f (h1, h2)
  
-<img width="258" height="157" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
+<img width="285" height="173" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
 
 
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
