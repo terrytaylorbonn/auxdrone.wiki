@@ -44,9 +44,9 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
 - **2 An LLM (GPT-3)** is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components: 
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF. 
-- **3a Transformer (TF) main components.** The FFN (that detects meanings) and the AH (that xxxx).  
-- **3b TF main loop (GPT-3)**. AI is computational statistics running on clocked binary logic.
-- **3c iAgent main loop.** (TODO)
+- **3a LLM TF main components.** The FFN (that detects meanings) and the AH (that xxxx).  
+- **3b LLM TF main loop (GPT-3)**. AI is computational statistics running on clocked binary logic.
+- **3c LLM internal Agent (iAgent) main loop.** (TODO)
 
 #### Also good to understand:
 
