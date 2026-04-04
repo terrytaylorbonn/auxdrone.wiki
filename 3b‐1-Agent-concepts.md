@@ -1,14 +1,17 @@
-26.0331 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0404 (0331) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
-*Note: Need to add sections 0 and 1 from https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo to this page.*
-
-This page describes my take on core AI agent concepts (reorg'd 26.0318):
-
+<!-- *Note: Need to add sections 0 and 1 from https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo to this page.* 
 - 1 The general public's honeymoon with AI (and its gurus) is over
 - 2 The hype started 70 years ago with the word "intelligence"
 - 3 The brain plays a symphony; an LLM is a clocked number cruncher
+
+-->
+
+
+This page describes my take on core AI agent concepts (reorg'd 26.0318):
+
 - 4 Input the wrong stuff into an AI model/CNN and you get junk output (with no error messages)
 - **5 AI agents "on rails" are the only way forward**
 - **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
@@ -18,7 +21,7 @@ This page describes my take on core AI agent concepts (reorg'd 26.0318):
 ** *The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever; he says the only way it will be sooner is if the AI titans redefine what super-human intelligence is). Andrew's style is very non-combative and polite, while remaining brutally honest. The Youtube video in 8.4 is well worth watching.*
 
 
-<br><br> <!-- ------------------------------------------------------------------------------------ -->
+<br><br> <!-- -
 
 ## 1 The general public's honeymoon with AI (and its gurus) is over
 
@@ -32,7 +35,7 @@ Examples of AI guru hype:
 
 <img width="375" height="333" alt="image" src="https://github.com/user-attachments/assets/2b2cd5ed-6ba8-44b2-97ab-cd765c186661" />
 
-<br><br> <!-- ------------------------------------------------------------------------------------ -->
+<br><br> <!-- 
 
 ## 2 The hype started 70 years ago with the word "intelligence"
 
@@ -48,7 +51,7 @@ An AI LLM sees nothing. It simply runs computations on the numerical representat
 <img width="540" height="195"  alt="image" src="https://github.com/user-attachments/assets/2568b47e-f50a-4cf3-a5bf-da38a758cf28" /> -->
 
 
-<br><br> <!-- ------------------------------------------------------------------------------------ -->
+<br><br> <!-- -
 
 ## 3 The brain plays a symphony; an LLM is a clocked number cruncher
 
@@ -60,7 +63,7 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 
 <img width="515" height="163" alt="image" src="https://github.com/user-attachments/assets/ab3441bc-09d0-4fe1-9bbd-62000005be2e" />  
 <img width="163" height="163" alt="image" src="https://github.com/user-attachments/assets/b389d9a3-2389-4b1c-8045-b316a7093121" />
-
+-->
 
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
