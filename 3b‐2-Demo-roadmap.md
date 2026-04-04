@@ -33,7 +33,8 @@ For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/f
 - 2 Demos that build an AI app project from the ground up. <br> *Pic below about the Maven Smart System (MSS) is from https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />*
 - 3a Demos of AI app frameworks
  (Pydantic, langx, openwebui, 
-- 3b Demos of AI app ("agentic AI") IDE's (n8n etc)
+- # 3b Demos of agent workflow IDE's (n8n etc)
+
 
 <!-- - 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" /> -->
 
@@ -189,7 +190,7 @@ in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA
 <br><br>
 
 
-# 3b Demos of AI app ("agentic AI") IDE's (n8n etc)
+# 3b Demos of agent workflow IDE's (n8n etc)
 
 n8n is interesting. Great tool for automating tasks... but dont like giving access to everything.
 
