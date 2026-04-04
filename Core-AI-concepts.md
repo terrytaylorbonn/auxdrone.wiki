@@ -14,7 +14,7 @@ I spent months struggling to understand so much of what I read about AI (includi
 
 *typical 3d visualizations of inference algorithms are beautiful. and totally confusing.*  
 
-<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" /> <img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
+<img width="298" height="325" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
  
 
