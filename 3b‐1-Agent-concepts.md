@@ -59,7 +59,7 @@ The term "AI on rails" is my own (borrowed from [Ruby on rails](https://en.wikip
 
 
 
-<br><br> <!-- ------------------------------------------------------------------------------------ -->
+<br><br> <!-- 
 
 ## 6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
 
@@ -72,7 +72,7 @@ My near term focus (after I get back to the USA) will be agents "on rails" (a ye
 https://youtu.be/mNhHjkf_ahM?t=468
 
 <img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
-
+------------------------------------------------------------------------------------ -->
 
 
 
