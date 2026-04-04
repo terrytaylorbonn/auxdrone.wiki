@@ -4,13 +4,13 @@
 
 
 
-- [4-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) (my take). My main interest is in concepts like "Harness" (the AI "OS"). Those tools that will provide a "safe space" for AI models so that the inputs to the models will avoid AI model "blind spots" (and thus avoid model "hallucinations").
+- [4-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) (my take). 
 - **[4-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap). Working with GPT to create original "from the ground up" demos of core concepts.**
 - [4-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples). Palantir, Fury orchestrator, etc. 
 - [4-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
 
 <!-- <br> <br> 
-
+My main interest is in concepts like "Harness" (the AI "OS"). Those tools that will provide a "safe space" for AI models so that the inputs to the models will avoid AI model "blind spots" (and thus avoid model "hallucinations").
 
 My recent Substack posts about agents:
 - #71b A very basic AI application demo https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo
