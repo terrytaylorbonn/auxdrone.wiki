@@ -11,6 +11,9 @@ I see basically 2 sets of demos for now
 - #601: LLM AI demos suggested by GPT in docx #601. 
 
 
+The inspiration for the expression "AI inside"
+came from the "Intel inside" ad campaign of the 1990's. From GEMINI:
+
 <img width="808" height="219" alt="image" src="https://github.com/user-attachments/assets/22e075ea-07c0-4a5e-b768-4d8a8569dff8" />
 
 
