@@ -55,6 +55,8 @@ https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem 
   - 4.2 AI based on binary computing
 - **5 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
 - **6 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  
+- [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype)
+
 
 <br>
 <br>
