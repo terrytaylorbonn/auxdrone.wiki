@@ -1,3 +1,133 @@
+
+<!-- 22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
+
+# 2 The core AI functional components (FFN / AH)
+
+
+GPT: Researchers often describe neurons as:
+- threshold units
+- feature detectors
+- basis functions
+
+Attention + FFN together form something like:
+- logic gates  +  wiring between tokens
+
+Your analogy actually captures this well:
+- FFN  ≈ logic gates
+- AH   ≈ signal routing / wiring
+
+That combination is what allows transformers to build complex reasoning structures over many layers.
+
+
+
+### TOC 
+- 2.1 FFN 
+- 2.2 AH 
+
+## 2.1 FFN detectors, logic gates 
+
+
+#### h gates
+
+x1 ... x12288 as inputs, each multiplied by its own weight W. Results added together, bias added to sum, then that result put through GELU.
+
+<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+
+  
+
+#### y gates
+
+h1 ... x49152 as inputs, each multiplied by its own weight W. Results added together, bias added to sum. This is final result (no GELU?).
+
+<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
+
+ 
+ 
+### FFN detectors  
+
+Following diagram shows how to create a simple detector. For
+- x1 h1
+  - The Wx1 line with GELU. 
+  - That line inverted (W < 0).
+  - Add bias. For x1 < ~1 we get output.
+- x1 h2 same, except W > 0. 
+- x2 h3,h4 do the same but for x2
+
+If input these all to y, then they only positie where they all add up >0. 
+
+How to get away from the x origin? I think with 12288 x, and 49152 h, and 12288 y the actual outputs are not simple 2-planes like what I showed above. and they are not all around the origin. Need to check this with GPT.
+
+<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/eb235901-f37a-4765-9c32-ed9cf7560e6c" />
+
+ 
+
+<br><br>
+
+**3D VISUALIZATIONS OF INFERENCE ALGORITHMS ARE USELESS**
+
+The detector demo described above shows that the resulting output value depends on the SUM of all h outputs. But the diagram below (left) is a typical 3D visualization of inference that attempts to show the output graphs of all h outputs (many W*x plots are superimposed on each other, making it impossible to recognize the the end result as a single surface (right)).  
+
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
+
+ 
+
+Another such diagram (https://youtu.be/qx7hirqgfuU?t=1681):
+
+<img width="420" height="166" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
+
+ 
+
+
+### 3.2.3 FFN logic gates (h and y combined: AI logic gates)
+
+Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 input x, 2 hidden h, one y output. I included this diagram because it shows how logic gates are created. 
+ 
+ 
+<img width="395" height="156" alt="image" src="https://github.com/user-attachments/assets/eb7ab577-f202-49af-b495-76e0337feb1e" />
+
+ 
+
+## 2.2 AH
+
+AH is based on Wx + b computations with "activation" function Softmax (not GELU).
+
+This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". Quite complex.
+
+<img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
+
+ 
+
+### AH logic gates
+
+- Below: The upper example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors: many inputs, one output).
+- Below: The lower half shows a W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs (AH is more modification and sharing of info, not FFN style detection). This is the equivalent of 128 transistors. 
+
+<img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
+
+ 
+
+### AH detectors (QK + Softmax)
+
+Softmax ref: https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
+
+
+
+- QK determines how much one token (128 dims) influences another token (the 128 dim V matrix is added to target token).  
+- Softmax (SM) zeroes out the influence of all but 1-3 strongly related tokens (similar to how GELU zeroes out the influence of negative sums).
+
+
+
+
+<br><br>
+
+
+
+
+
+
+------------------
+
 26.0402 (0310) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
