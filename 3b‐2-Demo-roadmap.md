@@ -170,6 +170,9 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 <img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
 
 
+<img width="430" height="218" alt="image" src="https://github.com/user-attachments/assets/43d740f6-a019-4c55-8ea0-357ddffed157" />
+
+
 <br><br>
 
 
