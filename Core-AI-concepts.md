@@ -118,7 +118,7 @@ The diagram below shows (GPT-3) the FFN/AH for1 of 2048 tokens and 1 of 96 layer
 
 NEW DIAGRAM #######################################################
  
-<img width="733" height="435" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
+<img width="360" height="218" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
 
 
 
@@ -138,7 +138,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 NEW DIAGRAM ####################################################
  
-<img width="452" height="362" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
+<img width="225" height="180" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
 
 
 #### 1.2 h neurons
@@ -186,7 +186,7 @@ An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example fo
 
 diagram 2.1: boolean xor gate #########################################
 
-<img width="483" height="119" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
+<img width="240" height="60" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
  
 
 The following table shows example values <br>
@@ -202,7 +202,7 @@ The reason for doing it this way is that to implement an XOR in the FFN we dont 
 
 diagram 2.2: boolean xor using simple gates #########################################
   
-<img width="682" height="229" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
+<img width="340" height="115" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
 
 
 The following table shows example values <br>
@@ -218,7 +218,7 @@ The h and y neurons will serve as our "additive" gates. That means that you have
 
 diagram 2.3a: neuron xor #########################################
  
-<img width="872" height="299" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
+<img width="435" height="150" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
 
 
 We want an XOR FFN
@@ -253,12 +253,12 @@ y = x1 XOR x2 <br>
  
 diagram 2.3b: h1, h2 as f ( x1, x2) ######################################### 
 
-<img width="534" height="320" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
+<img width="267" height="160" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
  
 
 diagram 2.3c: y1 as f (h1, h2) #########################################
  
-<img width="567" height="315" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
+<img width="258" height="157" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
 
 
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
