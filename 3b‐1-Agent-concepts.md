@@ -12,7 +12,7 @@
 
 This page describes basic agent concepts:
 
-- 4 Input the wrong stuff into an AI model/CNN and you get junk output (with no error messages)
+- 4 AI models/CNNs cant handle bad input
 - **5 AI agents "on rails" are the only way forward**
 - **6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)**
 - 7 My Substack posts
@@ -23,51 +23,9 @@ This page describes basic agent concepts:
 <!-- To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever; he says the only way it will be sooner is if the AI titans redefine what super-human intelligence is). Andrew's style is very non-combative and polite, while remaining brutally honest.  -->
 
 
-
-<!--
-
-## 1 The general public's honeymoon with AI (and its gurus) is over
-
-In any business, hype or lying is bad for long-term business. Non-technical people are intelligent. They can (with time) figure out that AI (GPU-based "intelligence") is simulated (not artificial) intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but they are starting to understand that claims of intelligence are simply false. "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
-
-Examples of AI guru hype: 
-- Section 8.3 near the end of this wiki page talks about a famous concept from one of my favorite AI gurus (Richard Sutton). Richard coined the term "bitter lesson" to describe how the “contents” of human minds are so “irredeemably” complex (I think he means intelligent) that AI can not fake human intelligence. That lesson is "bitter".
-- Elon Musk recently said (or so I read) that in a year we will have AGI (super-duper super-human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). Elon has fooled the public with his AI claims before. Hopefully this time around it will not be so easy. 
-
-*One woman's faith in Elon Musk's empty AI promises almost got her and her child killed.*
-
-<img width="375" height="333" alt="image" src="https://github.com/user-attachments/assets/2b2cd5ed-6ba8-44b2-97ab-cd765c186661" />
-
-<br><br> 
-
-## 2 The hype started 70 years ago with the word "intelligence"
-
-When a human sees a printed word, the brain magically creates thoughts, imagination, concepts, etc etc. Its also magic that a human actually sees the words in the first place. 
-
-An AI LLM sees nothing. It simply runs computations on the numerical representations the words and outputs numerical versions of the answer. Absolutely no thoughts, no imagination, no concepts. Non-experts are all smart enough to figure this out eventually.
-
-*AI was first coined in 1955, when computers looked like this*
-
-<img width="348" height="216" alt="image" src="https://github.com/user-attachments/assets/f77b50cc-2901-48f0-9bb3-87be702d54cf" />
-
-<br><br> 
-
-## 3 The brain plays a symphony; an LLM is a clocked number cruncher
-
-Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). They form a platform that somehow hosts human intelligence (the most amazing thing in the universe).
-
-<img width="395" height="190" alt="image" src="https://github.com/user-attachments/assets/ee497eaa-4edc-425e-bd2d-08a2df0f9293" />
-
-GPU-based AI computers simply compute an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically) create a mechanical or [electromechanical relay](https://en.wikipedia.org/wiki/Relay) "GPU" that could perform the exact functionality of a GPU (but it would run many trillions of times slower).
-
-<img width="515" height="163" alt="image" src="https://github.com/user-attachments/assets/ab3441bc-09d0-4fe1-9bbd-62000005be2e" />  
-<img width="163" height="163" alt="image" src="https://github.com/user-attachments/assets/b389d9a3-2389-4b1c-8045-b316a7093121" />
--->
-
-
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
-## 4 Input the wrong stuff into an AI model/CNN and you get junk output (with no error messages)
+## 4 4 AI models/CNNs cant handle bad input
 
 - If you input (1) junk or (2) good data that is too unlike anything the model has been programmed ("trained") on, then the (3) AI outputs the most probable match (an error).
 - AI does not warn you when it outputs junk.
@@ -251,5 +209,49 @@ The idea is This phase P3b will be focused on agentic AI (what I jokingly refer 
 
 
 <br><br>
+
+
+
+<!--
+
+## 1 The general public's honeymoon with AI (and its gurus) is over
+
+In any business, hype or lying is bad for long-term business. Non-technical people are intelligent. They can (with time) figure out that AI (GPU-based "intelligence") is simulated (not artificial) intelligence. They may realize that AI tools are incredibly useful, even revolutionary, but they are starting to understand that claims of intelligence are simply false. "Fool me once shame on you, fool me twice shame on me". Business customers quickly change their attitude toward investments in AI after just one or a few failed projects (that were based on false assumptions).  
+
+Examples of AI guru hype: 
+- Section 8.3 near the end of this wiki page talks about a famous concept from one of my favorite AI gurus (Richard Sutton). Richard coined the term "bitter lesson" to describe how the “contents” of human minds are so “irredeemably” complex (I think he means intelligent) that AI can not fake human intelligence. That lesson is "bitter".
+- Elon Musk recently said (or so I read) that in a year we will have AGI (super-duper super-human intelligence). This from the man who has been promising FSD "in a year" for over a decade (and has apparently abandoned that idea). Elon has fooled the public with his AI claims before. Hopefully this time around it will not be so easy. 
+
+*One woman's faith in Elon Musk's empty AI promises almost got her and her child killed.*
+
+<img width="375" height="333" alt="image" src="https://github.com/user-attachments/assets/2b2cd5ed-6ba8-44b2-97ab-cd765c186661" />
+
+<br><br> 
+
+## 2 The hype started 70 years ago with the word "intelligence"
+
+When a human sees a printed word, the brain magically creates thoughts, imagination, concepts, etc etc. Its also magic that a human actually sees the words in the first place. 
+
+An AI LLM sees nothing. It simply runs computations on the numerical representations the words and outputs numerical versions of the answer. Absolutely no thoughts, no imagination, no concepts. Non-experts are all smart enough to figure this out eventually.
+
+*AI was first coined in 1955, when computers looked like this*
+
+<img width="348" height="216" alt="image" src="https://github.com/user-attachments/assets/f77b50cc-2901-48f0-9bb3-87be702d54cf" />
+
+<br><br> 
+
+## 3 The brain plays a symphony; an LLM is a clocked number cruncher
+
+Brain neuron connections are massively parallel. They are 3d structures with EM signals. The signals are not switched on a clock pulse (as in a computer). They form a platform that somehow hosts human intelligence (the most amazing thing in the universe).
+
+<img width="395" height="190" alt="image" src="https://github.com/user-attachments/assets/ee497eaa-4edc-425e-bd2d-08a2df0f9293" />
+
+GPU-based AI computers simply compute an output for the input on every clock pulse. The EM field interactions between connections are an annoyance, not an integral part of the LLM functionality. You could (theoretically) create a mechanical or [electromechanical relay](https://en.wikipedia.org/wiki/Relay) "GPU" that could perform the exact functionality of a GPU (but it would run many trillions of times slower).
+
+<img width="515" height="163" alt="image" src="https://github.com/user-attachments/assets/ab3441bc-09d0-4fe1-9bbd-62000005be2e" />  
+<img width="163" height="163" alt="image" src="https://github.com/user-attachments/assets/b389d9a3-2389-4b1c-8045-b316a7093121" />
+-->
+
+
 
 
