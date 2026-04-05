@@ -37,7 +37,11 @@ This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visua
   - 4.1 Binary computing based on integrated semiconductors
   - 4.2 AI based on binary computing
 - **5 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
-- **6 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  
+- **6 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  This is perhaps the most important topic:
+  - TF design is driven by trainability.
+  - Training is hit or miss, trial and error. Its a art. It often fails, and must start from 0.
+  - The trainers do not see weight and bias values. They do not control the exact values.
+  - Researchers run tests to discover where model "intelligence" is actually implemented in the TF. 
 - [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype)
 
 
