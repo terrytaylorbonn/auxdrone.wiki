@@ -1,4 +1,4 @@
-26.0404 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0405 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -6,11 +6,6 @@
 
 <br>
 
-<!-- 
-The Strange Math That Predicts (Almost) Anything
-https://www.youtube.com/watch?v=KZeIEiBrT_w
-*From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <br> <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" /> <br> 
--->
 
 
 **LLMs are mostly black boxes. The recent Anthrophic leak revealed the reason for that.** 
@@ -19,19 +14,7 @@ This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visua
 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
-<!-- Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
- -->
 
-
-
-
-<!--
-https://youtu.be/Ln8pV1AXAgQ?t=20 Visualization of the universal approximation theorem [Hugo Mougard](https://www.youtube.com/@hugomougard)
-
-<img width="520" height="290" alt="image" src="https://github.com/user-attachments/assets/d5f7d263-c752-46a2-8636-5cd960f1f432" />
-
-https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem for neural networks [Michael Nielsen](https://www.youtube.com/@MichaelNielsen)
--->
 
 <br>
 
@@ -958,5 +941,22 @@ Example below uses sigma (not GELU). Shows how an XOR is created for a simple 2 
 -->
 
 
+<!-- 
+The Strange Math That Predicts (Almost) Anything
+https://www.youtube.com/watch?v=KZeIEiBrT_w
+*From [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO):* <br> <img width="344" height="29" alt="image" src="https://github.com/user-attachments/assets/81a7739f-c586-488c-acb5-0ec1588e782e" /> <br> 
+-->
+<!-- Much of the content below has been taken from ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)*.
+ -->
 
+
+
+
+<!--
+https://youtu.be/Ln8pV1AXAgQ?t=20 Visualization of the universal approximation theorem [Hugo Mougard](https://www.youtube.com/@hugomougard)
+
+<img width="520" height="290" alt="image" src="https://github.com/user-attachments/assets/d5f7d263-c752-46a2-8636-5cd960f1f432" />
+
+https://www.youtube.com/watch?v=Ijqkc7OLenI The Universal Approximation Theorem for neural networks [Michael Nielsen](https://www.youtube.com/@MichaelNielsen)
+-->
 <br>
