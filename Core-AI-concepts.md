@@ -75,7 +75,7 @@ Human intel is bound to time. Its like music.. a snapshot in time means nothing.
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
 
-<br>
+<br><br>
 
 AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs.
 after enough time has passed for the output signals to reach the inputs of other circuits, the next clock pulse is generated. and so on. AI intel is simply a state machine. time itself means nothing. you can take a snapshot that reveals the entire state of the machine and its "intel".
