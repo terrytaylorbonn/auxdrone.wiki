@@ -2,6 +2,7 @@
 
 <br>
 
+#### This page is a work in progress (WIP).
 
 <!-- 
 The Strange Math That Predicts (Almost) Anything
