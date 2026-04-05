@@ -6,15 +6,11 @@
 
 <br>
 
-
-
 **LLMs are mostly black boxes. The recent Anthrophic leak revealed the reason for that.** 
 
 This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visualizations of inference algorithms. Beautiful. But I am still not sure how they (like many of the accepted technical narratives) are supposed to help someone understand how LLM AI really works.*  
 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
-
-
 
 <br>
 
@@ -44,9 +40,12 @@ This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visua
   - Researchers run tests to discover where model "intelligence" is actually implemented in the TF. 
 - [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype)
 
+<br>
+<br>
 
-<br>
-<br>
+
+
+<!-- 111111111111111111111111111111aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
 
 # 1a What is human intelligence?
 
@@ -66,13 +65,15 @@ Human intel is bound to time. Its like music.. a snapshot in time means nothing.
 <br>
 
 
+
+
+<!-- 11111111111111111111111111111111bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+
 # 1b What is machine (AI) intelligence?
 
+*Diagram: The very term "artificial (man-made) intelligence" is a marketing gimmick*
+
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" />
-
-
-
-AI intel is a marketing gimmick.
 
 AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs.
 after enough time has passed for the output signals to reach the inputs of other circuits, the next clock pulse is generated. and so on. AI intel is simply a state machine. time itself means nothing. you can take a snapshot that reveals the entire state of the machine and its "intel".
