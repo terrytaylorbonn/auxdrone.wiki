@@ -486,7 +486,7 @@ Final
 
 <!-- 5555555555555555555555555555555555555555555555555555555555555 -->
  
-# 5 iAgent 
+# 5 LLM internal agent 
 
 from BOOK 2 18.2 Overall workflow
 
@@ -494,6 +494,10 @@ Following is from [BOOK 2](https://drive.google.com/drive/folders/1-Adawag9uA8_b
 
 <img width="365" height="451" alt="image" src="https://github.com/user-attachments/assets/e955d37e-1ea8-4f50-9d91-21cf38b2ff1d" />
 
+
+<!-- 5555555555555555555555555555555555bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+ 
+# 5b External agents 
 
 
 The following is from [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) on the gdrive.
