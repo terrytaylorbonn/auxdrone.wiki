@@ -71,7 +71,7 @@ Written languages are an amazing invention customized to the unique capabilities
 - You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token. 
 Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms -->
 
-AI "intelligence" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. AI inteligence is a state machine. The state can exist without the passage of time. 
+AI "intelligence" is based on clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. AI inteligence is a state machine. The state can exist without the passage of time. 
 
 *Artificial intelligence is computation*
 
@@ -94,17 +94,15 @@ Noteable is that such MMI tech is based on electromagnetic fields (EMF), which I
 
 # 3 LLM
 
-An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
+An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on the text used to program ("train") the LLM NN (neural network). An LLM has 2 main components:
 - Transformer (TF) that generates output tokens based on input tokens (the NN).
-- Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
+- Internal "agent". The deterministic (Python, etc) program loop that interfaces between the human user and the TF.
 
-from BOOK 2 18.2 Overall workflow
+*GPT: LLM overall workflow (from [BOOK 2](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))*
 
 <img width="380" height="466" alt="image" src="https://github.com/user-attachments/assets/cd48ca7e-f753-4bd9-bbe6-a17ffbff57a2" />
 
 <br><br>
-
-
 
 
 
