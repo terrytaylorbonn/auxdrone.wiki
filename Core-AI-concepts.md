@@ -137,9 +137,7 @@ The following describes the 6 main steps of the TF loop:
 - S3 FFN 
 - S4 Repeat AH/FFN (total of 96 subloops)
 - S5 (after layer 96) Select new token
-- S6 Repeat the main loop (at S2) (with new token added)
-
-<img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
+- S6 Repeat the main loop (at S2) (with new token added) <br><br> <img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
 
 <br><br>
 
