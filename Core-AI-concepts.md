@@ -8,7 +8,7 @@
 
 **LLMs are mostly black boxes. The recent Anthrophic leak revealed the reason for that.** 
 
-This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visualizations of inference algorithms. Beautiful. But I am still not sure how they (like many of the accepted technical narratives) are supposed to help someone understand how LLM AI really works.*  
+This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.*  
 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
