@@ -7,11 +7,12 @@ This Wiki page (WIP)
 - Focuses on the mechanics of how GPT-3 works (code, algorithms, math, etc don't lie) while avoiding hype and marketing terms. ML engineers experiment with everything while trying to improve LLM TF (transformer) capabilities and performance. When something works, they then come up with theories and marketing terms that are sometime a bit removed from reality.  
 - Only touches on basic (TF) training concepts, although training is quite important. The main constraint of TF (transformer) design is training convergence. 
 
-*Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
+<!-- *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
 <br>
+-->
 
 ### TOC 
 
