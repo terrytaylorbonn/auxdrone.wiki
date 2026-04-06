@@ -18,7 +18,7 @@ This wiki page (WIP)
 
 ### TOC 
 
-#### The minimum you need to understand: 
+#### The most important stuff: 
 
 - **[1 Real intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-Real-intelligence)** is something magical (that AI does not even remotely have). 
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely binary computation. Nothing more, nothing less. No real intelligence. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
@@ -29,7 +29,7 @@ This wiki page (WIP)
 - **[5a Internal agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent)** (iAgents) are deterministic (non-AI) program loops that interface between the human user and the TF. 
 - **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents)** (typically Python scripts) are external to the LLM (written by app devs).
 
-#### Also good to understand:
+#### Also good to know:
 
 - **6 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed).
 - **7 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
@@ -68,16 +68,15 @@ Written languages are an amazing invention customized to the unique capabilities
 
 # 2 Machine (AI) intelligence
 
-Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans. And in that role AI is revolutionary.
-
-- You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token.
-
+<!-- Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans. And in that role AI is revolutionary.
+- You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token. 
 Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms
+-->
 
-AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs.
-after enough time has passed for the output signals to reach the inputs of other circuits, the next clock pulse is generated. and so on. AI intel is simply a state machine. time itself means nothing. you can take a snapshot that reveals the entire state of the machine and its "intel".
 
-*Diagram: "Artificial (man-made) intelligence" is a marketing slogan*
+AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. AI inteligence is a state machine. The state can exist without the passage of time. 
+
+*Diagram: Artificial intelligence is computation*
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br>
 
