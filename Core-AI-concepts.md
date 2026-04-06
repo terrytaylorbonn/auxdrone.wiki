@@ -20,7 +20,7 @@ This wiki page (WIP)
 
 #### The minimum you need to understand: 
 
-- **[1 Human intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-human-intelligence)** is something magical (that AI does not even remotely have). 
+- **[1 Real intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-Real-intelligence)** is something magical (that AI does not even remotely have). 
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely binary computation. Nothing more, nothing less. No real intelligence. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 - **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF; a NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
 - **[4 LLM TFs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** (GPT-3) generate output tokens based on input tokens. TFs contain
@@ -45,11 +45,11 @@ This wiki page (WIP)
 
 
 
-<!-- 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
+<!-- 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
-# 1 Human intelligence
+# 1 Real intelligence
 
-A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
+Intelligence is the A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
 
 Human communication is pure magic:
 - Input = hearing or reading words. Humans can hear and see. AI just has no senses. None.
