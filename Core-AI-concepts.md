@@ -74,7 +74,7 @@ Human intel is bound to time. Its like music.. a snapshot in time means nothing.
 
 <!-- 222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
-# 2 What is machine (AI) intelligence?
+# 2 Machine (AI) intelligence
 
 *Diagram: The very term "artificial (man-made) intelligence" is a marketing gimmick*
 
@@ -98,7 +98,7 @@ GPT: Why current AI succeeded. Not because we solved “thinking”. But because
 
 <!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
-# 3 What is an LLM (GPT-3)
+# 3 LLM
 
 An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
 - Transformer (TF) that generates output tokens based on input tokens (the NN).
@@ -117,7 +117,7 @@ from BOOK 2 18.2 Overall workflow
 
 <!-- 444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
 
-# 4 Transformer (TF) 
+# 4 LLM transformer (TF) 
 
 <img width="173" height="305" alt="image" src="https://github.com/user-attachments/assets/5f885272-83c9-4f10-afca-cac013ba9b42" />
 
