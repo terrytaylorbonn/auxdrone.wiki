@@ -25,7 +25,8 @@ About this page:
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF. 
 - **[4 LLM TF](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** contains the FFN (that detects meanings) and the AH (that xxxx).  
-- **[5 LLM internal Agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-iagent) (iAgent) main loop.**
+- **[5a Internal agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent) (iAgent) main loop.**
+- **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents) (typically Python scripts).**
 
 #### Also good to understand:
 
