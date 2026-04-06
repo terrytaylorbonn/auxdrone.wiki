@@ -63,6 +63,9 @@ Intelligence is the ability to understand things, imagine things, see relationsh
 
 Human intel is bound to time. Its like music.. a snapshot in time means nothing. 
 
+<img width="467" height="267" alt="image" src="https://github.com/user-attachments/assets/e040f51c-0861-4737-916f-b13879e66e1a" />
+
+
 <br>
 <br>
 
