@@ -24,8 +24,9 @@ This wiki page (WIP)
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely binary computation. Nothing more, nothing less. No real intelligence. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 - **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF; a NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
 - **[4 LLM TFs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** (GPT-3) generate output tokens based on input tokens. TFs contain
-  - AHs ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings") and    
-  - FFNs ("feed forward networks"; the name is historical, not descriptive) that modify the hidden layer within individual tokens.
+  - [4.1 TF main loop](). 
+  - [4.2 AHs]() ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings") and    
+  - [4.3 FFNs]() ("feed forward networks"; the name is historical, not descriptive) that modify the hidden layer within individual tokens.
 - **[5a Internal agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent)** (iAgents) are deterministic (non-AI) program loops that interface between the human user and the TF. 
 - **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents)** (typically Python scripts) are external to the LLM (written by app devs).
 
@@ -253,7 +254,8 @@ Until the TF or the agent stops the generation of tokens.
 
 <!-- AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH -->
 
-## 4.2 AH details
+## 4.2 AHs
+
 
 See [__ziptieai_BOOK2_LLM_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 for details.
 
@@ -316,7 +318,7 @@ These diagrams are my own. Created 26.0405. The numbering system is my own. The 
 
 <!-- FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN -->
  
-## 4.3 FFN 
+## 4.3 FFNs 
 
 The FFN detects meanings or patterns in the 12288 dimensions for each token. This section discusses
 - 1 Neurons and interconnections
