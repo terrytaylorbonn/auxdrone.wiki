@@ -3,7 +3,7 @@
 <br>
 
 About this page:
-- This wiki page (WIP) summarizes my take on AI LLMs (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models).
+- This wiki page (WIP) summarizes my take on AI LLMs (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models). Much of the material is my original.
 - I focus on showing the mechanics of how GPT-3 works (code, algorithms, math, etc don't lie).  
 - The most important things you can take from this page: 
   - The experts hack around with LLM TFs (transformers) until they get something to work. They then try to come up with the theories and marketing terms to explain it all (the internals of LLM design and especially TF design/training are tightly held secrets). 
