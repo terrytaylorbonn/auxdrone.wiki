@@ -53,7 +53,8 @@ Real intelligence is the a mystery that is
 - Hosted/incarnated exclusively (as far as we know) in brains of advanced animals. Such animals have feelings, senses (vision, hearing, touch, etc) and an awareness of one's self. AI devices do not.
 - Bound to time. Thoughts are like music in that they only exist with the passage of time.
 
-<img width="376" height="212" alt="image" src="https://github.com/user-attachments/assets/e040f51c-0861-4737-916f-b13879e66e1a" />
+<img width="376" height="212" alt="image" src="https://github.com/user-attachments/assets/e040f51c-0861-4737-916f-b13879e66e1a" /> <br>
+
 
 Written languages are an amazing invention customized to the unique capabilities of humans. 
 - They are a primitive but effective method of communicating complex thoughts, concepts, and ideas.
