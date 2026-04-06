@@ -26,7 +26,7 @@ This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visua
 - **4 LLM TF functional overview.** The FFN (that detects meanings) and the AH (that xxxx).  
 - **5 LLM internal Agent (iAgent) main loop.**
 
-#### Also good to understand (need to renumber):
+#### Also good to understand:
 
 - **6 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed). The key developments were
   - 6.1 Binary computing based on integrated semiconductors
