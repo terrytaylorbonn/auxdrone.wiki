@@ -445,7 +445,7 @@ during the 96 layers and 96 loops.
 
 First (the 12288 means the 12288 number for each token are being (1) AH shared and (2) FFN detected within a token. 
  
-<img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
+<img width="302" height="140" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
 
 Middle
 
