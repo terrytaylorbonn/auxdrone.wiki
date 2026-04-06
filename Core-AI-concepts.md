@@ -8,7 +8,7 @@ About this page:
 - The main constraint of TF (transformer) design iis training convergence. Training is where the real magic of TFs occurs (normal usage is called inference; the TF "infers" the response from the prompt). 
 - The most important things you can take from this page: 
   - The experts try everything to improve LLM TF (transformer) capabilities and performance. When something works, then then come up with the theories and marketing terms to explain it all (the internals of LLM design and especially TF design/training are tightly held secrets). 
-  - They then wrap the TF in an "internal agent" (the code leaked recently by Anthropic was for the iAgent I believe). Deterministic glue logic. Also a tightly held secret. For good reason: iAgent code exposes the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic).
+  - 
 - This page is a work in progress (WIP). Its a bit long. I might shrink it down in the future and references external docs for the details.
 
 *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
@@ -501,6 +501,8 @@ Following is from [BOOK 2](https://drive.google.com/drive/folders/1-Adawag9uA8_b
 The following is from [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) on the gdrive.
 
 Demo PAL v1. The simplest example of how a python program (the external agent) interacts with a model API to create "agentic AI". 
+
+The TF is an "internal agent" (the code leaked recently by Anthropic was for the iAgent I believe) that interface between the human and the LLM. Its design is confidential (for good reason: iAgent code would expose the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic)).
 
  
 <img width="380" height="162" alt="image" src="https://github.com/user-attachments/assets/4bc06068-0f86-4e27-911e-0f7a46f343d0" />
