@@ -91,8 +91,6 @@ GPT: Why current AI succeeded. Not because we solved “thinking”. But because
 
 # 3 What is an LLM (GPT-3)
 
-### studying GPT-3 is worthwhile because the core aspects are still same for newest models.
-
 An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
@@ -246,11 +244,18 @@ Until the TF or the agent stops the generation of tokens.
 
 ## 4.2 AH details
 
+The description and diagrams in this section are my own original, put together with painstaking chats with GPT. Diagram below shows where AH is located in the overall TF algorithm (my original diagram).
+
+The attention head algorithm is quite complex. it should be called "context adjustment", not "attention". But "attention" alludes to intelligent thinking, so its a better marketing hype term. 
+
 <img width="452" height="250" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" />
 
 <br><br>
 
 ### 4.2.1 Main steps
+
+The main purposed is to adjust a token's hidden layer values (12288 numbers) based on its relationship with the 1 or few tokens that define the token's context. (T1 = token 1; GPT-3 has 2048 tokens).
+
 
 <img width="332" height="247" alt="image" src="https://github.com/user-attachments/assets/bc254ea1-5095-4770-8eeb-08f1bef728b1" />
 
@@ -264,6 +269,8 @@ Until the TF or the agent stops the generation of tokens.
 <br><br>
 
 ### 4.2.2 Details (diagrams)
+
+These diagrams are my own. Created 26.0405. The numbering system is my own. The AH algorithm is quite complex, but can be understood with a bit of effort. I will sometime soon create a docx with text descriptions for the diagrams below. 
 
 <img width="292" height="264" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
 
