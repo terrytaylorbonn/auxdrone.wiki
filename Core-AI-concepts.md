@@ -141,17 +141,18 @@ The following describes the 6 main steps of the TF loop:
 
 ### S1 Create initial embedding
 
-These are converted to 12288 FP numbers per token (embedding).that define everything about the token. (3 tokens shown in diagram below).
+The input tokens are converted to 12288 numbers per token (embedding).
 
 <img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
-
-The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
 
 <br><br>
 
 
 
-### S2 AH (10^12): adjust token hidden layer based on other tokens (and self)
+### S2 AH (10^12 FLOPs): Adjust token hidden layer based on context (from other tokens (and self))
+
+Note: If this is the first layer (AH/FFN subloop 1 of 96) then the token embeddings are converted to hidden states. 
+
 
 Details in 4.2.
 
@@ -173,8 +174,7 @@ from 3a.2 <br>
 <br><br>
 
 
-
-### S3 FFN (10^12): within TOKEN: detect from and add to hidden layer
+### S3 FFN (10^12 FLOPs): Within each token detect features and feed back into the token hidden layer
 
 Details in 4.3.
 
@@ -192,7 +192,9 @@ in one GPT-3 layer. <br>
 
 
 
-### S4 repeat AH/FFN 95 times (10^14) / Simple Emergent Structure develops
+### S4 Repeat AH/FFN (total of 96 loops (10^14 FLOPs) 
+
+Simple Emergent Structure develops
 
 See 4.4 for details.
 
@@ -215,7 +217,7 @@ for the 96 transformer layers, considering just: <br>
 
 
 
-### S5 (after layer 96) predict next token from final hidden state (in last token)
+### S5 (after AH/FFN layer 96): Select new token based on final hidden state of last token
 
 <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
 
@@ -229,10 +231,10 @@ https://youtu.be/wjZofJX0v4M?t=1317
 
 
 
-### S6 Repeat the main loop 
+### S6 Repeat the main loop (until stop occurs)
 
-Then start whole process all over at STEP 2.1 (with new token appended)
-Until the TF or the agent stops the generation of tokens.
+- End token generation if the TF detects a stop condition or agent commands to stop.
+- Otherwise repeat the main loop starting at S1 (with new token appended).
 
 <img width="80" height="105" alt="image" src="https://github.com/user-attachments/assets/808a1355-2f29-4588-8e1c-ed736d3a7578" />
 
