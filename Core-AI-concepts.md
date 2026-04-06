@@ -2,9 +2,9 @@
 
 <br>
 
-This Wiki page (WIP)
+This wiki page (WIP)
 - Summarizes my take on AI LLMs (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models). Much of the material is my original.   
-- Focuses on the mechanics of how GPT-3 works (code, algorithms, math, etc don't lie) while avoiding hype and marketing terms. ML engineers experiment with everything while trying to improve LLM TF (transformer) capabilities and performance. When something works, they then come up with theories and marketing terms that are sometime a bit removed from reality.  
+- Focuses on the mechanics of how GPT-3 works (code, algorithms, math, etc) while avoiding hype and marketing terms. ML engineers experiment with everything while trying to improve LLM TF (transformer) capabilities and performance. When something works, they come up with theories and marketing terms that are sometimes a bit overdone.  
 - Only touches on basic (TF) training concepts, although training is quite important. The main constraint of TF (transformer) design is training convergence. 
 
 <!-- *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
@@ -20,15 +20,13 @@ This Wiki page (WIP)
 
 #### The minimum you need to understand: 
 
-- **[1 Human intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-human-intelligence)** is Something magical (that AI does not have). 
-- **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **[3 LLM](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** (GPT-3) has 2 main components:
-    - Transformer (TF) that generates output tokens based on input tokens (the NN).
-    - Internal "agent". A deterministic (Python) program loop that interfaces between the human user and the TF. 
-- **[4 LLM TF](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** contains the 
-  - AH (that mixes context info between tokens).  
-  - FFN (that detects meaning)
-- **[5a Internal agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent) (iAgent) main loop.**
+- **[1 Human intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-human-intelligence)** is something magical (that AI does not even remotely have). 
+- **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely binary computation. Nothing more, nothing less. No real intelligence. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
+- **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF) (the NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
+- **[4 LLM TFs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** (GPT-3) generate output tokens based on input tokens. TFs contain
+  - AHs ("attention heads") that mix context info between tokens (hidden layers) and    
+  - FFNs ("feed forward networks"; the name is historical, not descriptive) that modify the the hidden layer within a single token.
+- **[5a Internal agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent)** (iAgents) are deterministic (non-AI) program loops that interface between the human user and the TF.
 - **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents) (typically Python scripts).**
 
 #### Also good to understand:
