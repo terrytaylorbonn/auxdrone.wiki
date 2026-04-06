@@ -259,10 +259,13 @@ The main purposed is to adjust a token's hidden layer values (12288 numbers) bas
 
 <img width="332" height="247" alt="image" src="https://github.com/user-attachments/assets/bc254ea1-5095-4770-8eeb-08f1bef728b1" />
 
+The diagrams below show the internals of the AH algorithm. Problem is, AH is too complex to describe good enough with such diagrams. The next section does the job.
 
 <img width="363" height="161" alt="image" src="https://github.com/user-attachments/assets/aebaae68-ee0c-442d-ad58-791d9789b62c" />
 
 <img width="320" height="225" alt="image" src="https://github.com/user-attachments/assets/9154c331-775d-4ebf-9e33-4b9cc4501c91" />
+
+Note that in GPT-3 the 12288 numbers were broken up in 96 "heads" of 128 numbers. The reason for this was probably because of HW limitations. Diagram below shows how the adjusted (for context) shows how at the end of AH the 96 heads are mixed. 
 
 <img width="512" height="261" alt="image" src="https://github.com/user-attachments/assets/16634665-401d-48e3-aae9-b3413b02c6cb" />
 
