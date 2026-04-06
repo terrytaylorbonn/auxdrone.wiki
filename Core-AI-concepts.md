@@ -544,7 +544,7 @@ For details see the following.
 
 ### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA 
 
-<img width="630" height="410" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
+<img width="504" height="328" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
 
 
 <br><br>
