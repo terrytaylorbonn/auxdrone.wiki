@@ -502,7 +502,7 @@ The following is from [#603_PAL_.docx](https://drive.google.com/drive/folders/1-
 
 Demo PAL v1. The simplest example of how a python program (the external agent) interacts with a model API to create "agentic AI". 
 
-The TF is an "internal agent" (the code leaked recently by Anthropic was for the iAgent I believe) that interface between the human and the LLM. Its design is confidential (for good reason: iAgent code would expose the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic)).
+The LLM has an "internal agent" (the code leaked recently by Anthropic was probably for the iAgent) that interfaces between the human and the LLM. Its design is confidential (for good reason: iAgent code would expose the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic)).
 
  
 <img width="380" height="162" alt="image" src="https://github.com/user-attachments/assets/4bc06068-0f86-4e27-911e-0f7a46f343d0" />
