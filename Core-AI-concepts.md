@@ -112,8 +112,6 @@ from BOOK 2 18.2 Overall workflow
 
 # 4 Transformer (TF) 
 
-See [__ziptieai_BOOK2_LLM_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 for details.
-
 <img width="173" height="305" alt="image" src="https://github.com/user-attachments/assets/5f885272-83c9-4f10-afca-cac013ba9b42" />
 
 This section describes the TF
@@ -247,6 +245,9 @@ Until the TF or the agent stops the generation of tokens.
 <!-- AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH -->
 
 ## 4.2 AH details
+
+See [__ziptieai_BOOK2_LLM_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 for details.
+
 
 The description and diagrams in this section are my own original, put together with painstaking chats with GPT. Diagram below shows where AH is located in the overall TF algorithm (my original diagram).
 
