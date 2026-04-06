@@ -273,20 +273,22 @@ Until the TF or the agent stops the generation of tokens.
 The FFN detects meanings or patterns in the 12288 dimensions for each token. This section discusses
 - 1 Neurons and interconnections
 - 2 Detectors
- 
-### 1 Neurons and interconnections 
 
-#### 1.1 overview for a single token
+<img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
 
-- 1) Each of 12288 token hidden layer dimensions (floating point numbers x1...x12288) are input to each of 49152 h layer detector neurons (h1... h49152).
-- 2) Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288).
+### 4.3.1 Neurons and interconnections 
+
+#### 1) overview for a single token
+
+- Each of 12288 token hidden layer dimensions (floating point numbers x1...x12288) are input to each of 49152 h layer detector neurons (h1... h49152).
+- Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288).
 
 DIAGRAM 
  
 <img width="247" height="200" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
 
 
-#### 1.2 h neurons
+#### 2) h neurons
 
 The h neurons perform detection (detection is explained later).
 
@@ -299,9 +301,8 @@ For each h layer neuron
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
 
-  
 
-#### 1.3 y neurons
+#### 3) y neurons
 
 The detections are merged back into the 12288 dims in the y layer.
 
@@ -314,8 +315,8 @@ For each y layer neuron
 
 <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
 
-  
-### 2 Detector (example)
+
+### 4.3.2 Detector (example)
 
 A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors.
 
@@ -325,7 +326,7 @@ This section describes detector with an example.  **Many of the concepts and dia
 
 An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
 
-diagram 2.1: boolean xor gate
+diagram: boolean xor gate
 
 <img width="264" height="66" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
  
@@ -337,11 +338,11 @@ x1    x2    y <br>
 1     0     1 <br>
 1     1     0 <br>
  
-#### 2.2 boolean XOR using "simple" gates
+#### 2) boolean XOR using "simple" gates
 
 The reason for doing it this way is that to implement an XOR in the FFN we dont have the AI gate equivalents of an XOR.  We need to use "simple" gates (I am not sure what else to call them).
 
-diagram 2.2: boolean xor using simple gates
+diagram: boolean xor using simple gates
   
 <img width="374" height="126" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
 
@@ -353,11 +354,11 @@ x1  x2  h1  h2  y <br>
 1   0   0   0   1 <br>
 1   1   1   0   0 <br>
  
-#### 2.3 ai neuron xor using additive gates
+#### 3) ai neuron xor using additive gates
 
 The h and y neurons will serve as our "additive" gates. That means that you have 12K or 49K inputs, each of which is multiplied by a weight and **added** to the internal sum. Add the bias ot the sum, then do GELU and output.
 
-diagram 2.3a: neuron xor
+diagram: neuron xor
  
 <img width="478" height="165" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
 
@@ -392,12 +393,12 @@ y = h1 NOR h2 <br>
 result: <br>
 y = x1 XOR x2 <br>
  
-diagram 2.3b: h1, h2 as f ( x1, x2)
+diagram: h1, h2 as f ( x1, x2)
 
 <img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
  
 
-diagram 2.3c: y1 as f (h1, h2)
+diagram: y1 as f (h1, h2)
  
 <img width="285" height="173" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
 
@@ -406,11 +407,6 @@ What the diagrams above show is that our additive gates will perform the (rough)
 
 
 <br><br>
-
-
-
-
-
 
 
 <!-- ===============================================================================================================================
