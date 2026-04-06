@@ -110,27 +110,60 @@ from BOOK 2 18.2 Overall workflow
 
 <!-- 444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
 
-# 3a The 2 main transformer (TF) components (FFN / AH)
+# 4 Transformer (TF) 
 
-GPT-3 LLM consists of
-- transformer (TF) (the token sequence generator NN)
-- an "internal agent", the code that interfaces between the human user and the TF. 
+<img width="173" height="305" alt="image" src="https://github.com/user-attachments/assets/5f885272-83c9-4f10-afca-cac013ba9b42" />
 
+This section describes the TF
+- 4.1 (TF) main loop
+- 4.2 AH details
+- 4.3 FFN details
+ 
+## 4.1 MAIN LOOP (TF algorithm) (GPT-3)
 
-This section describes the 2 main components of the TF
-- FFN (red box below)
-- AH (orange box)
+This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 6). 
 
-The diagram below shows (GPT-3) the FFN/AH for1 of 2048 tokens and 1 of 96 layers.
+See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for 
+- Ch1 "LLM basics" 
+- Sections "5.1.1 Inference workflow overview" and "17.1.1 AH (attention heads)" (for more diagrams)
 
-DIAGRAM 3a
+The diagram below shows the general GPT-3 workflow.
  
 <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
+ 
+### 4.1.1 goal (create new tokens) 
+
+Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
+
+<img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
+
+### 4.1.2 algorithm steps 
+
+<img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
+ 
+ 
+### 4.1.3 S1 initial embedding
+
+These are converted to 12288 FP numbers per token (embedding).that define everything about the token. (3 tokens shown in diagram below).
+
+<img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
+
+The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
+       
+<!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
+
+
+
+
+
+
+
+
 
 
 
  
-## 3a.1 FFN 
+## 4.3 FFN 
 
 The FFN detects meanings or patterns in the 12288 dimensions for each token. This section discusses
 - 1 Neurons and interconnections
@@ -267,241 +300,16 @@ diagram 2.3c: y1 as f (h1, h2)
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
 
-<br>
-<br>
-
-
-
-## 3a.2 AH
-
-AH is based on Wx + b computations with "activation" function Softmax (not GELU).
-
-This drawing summarizes all the computations in __ziptieai_BOOK2_LLM_v86_251230 section 17.1.1 "AH (attention heads)". Quite complex.
-
-<img width="551" height="350" alt="image" src="https://github.com/user-attachments/assets/62345d1e-8dc3-44b4-82c2-d6019b62e964" />
-
-### AH logic gates
-
-- Below: The upper example shows 2 matrices multiplied. A 1x128 W matrix on left and 128x1 hidden layer on right produces 1x1 scaler (like FFN transistors: many inputs, one output).
-- Below: The lower half shows a W maxtrix 128 x 12288 dot 12288 x 1 (all hidden layer vectors). Very typical for AH, many inputs, many outputs (AH is more modification and sharing of info, not FFN style detection). This is the equivalent of 128 transistors. 
-
-<img width="235" height="309" alt="image" src="https://github.com/user-attachments/assets/6fa3c20c-2ea9-422c-bbec-1aa254ff2d1d" />
-
-### AH detectors (QK + Softmax)
-
-Softmax ref: https://towardsdatascience.com/understanding-sigmoid-logistic-softmax-functions-and-cross-entropy-loss-log-loss-dbbbe0a17efb/
-
-
-
-- QK determines how much one token (128 dims) influences another token (the 128 dim V matrix is added to target token).  
-- Softmax (SM) zeroes out the influence of all but 1-3 strongly related tokens (similar to how GELU zeroes out the influence of negative sums).
-
-
-
-
 <br><br>
 
 
-<!-- 333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
 
 
-# 3b The TF main loop (GPT-3)
 
-This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 6). 
 
-See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for 
-- Ch1 "LLM basics" 
-- Sections "5.1.1 Inference workflow overview" and "17.1.1 AH (attention heads)" (for more diagrams)
 
-
-
-TOC
-- 2.0 Overview diagram
-- STEP 2.1 initial embedding
-- STEP 2.2 AH
-- STEP 2.3 FFN (overview)
-- STEP 2.4 95 more layers / Simple Emergent Structure develops
-- STEP 2.5 (after layer 96) predict next token from final state
-- STEP 2.6 then start whole process all over at STEP 1 (with new token appended)
-
-
-
-## 2.0 Overview diagram
-
-
-Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
-
-<img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
-
-
-All steps. 
-
-<img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
- 
-Steps diagram.
-
-<img width="555" height="325" alt="image" src="https://github.com/user-attachments/assets/6b5e8707-50e3-49c1-bea3-2be3844cbf90" />
-
-For simplicity, I use example diagrams with 3 tokens as input.
-
-<img width="295" height="180" alt="image" src="https://github.com/user-attachments/assets/a5a973c9-d1a4-4aa0-9afc-c5451be8b1ad" />
- 
- 
-## STEP 2.1 initial embedding
-
-Input 3 tokens (3 sets of about 1-6 ASCII numbers). These are converted to 12288 FP numbers per token (embedding).
- 
-<img width="96" height="81" alt="image" src="https://github.com/user-attachments/assets/a6dc476c-7e82-491f-a6ff-0cef985a65b7" /> <img width="355" height="65" alt="image" src="https://github.com/user-attachments/assets/1cb47f72-10f7-4d77-80e7-5fde1cb6ac7d" />
-
-Each token has 12288 scalars that define everything about the token.
-
-<img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
-
-The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
-       
- 
-## STEP 2.2 AH NEW (insider hidden layers)
-
-The algorithm is quite complex. 
-
-AHs share info between related tokens.
-
-<img width="320" height="56" alt="image" src="https://github.com/user-attachments/assets/73302212-c0ec-444d-9870-39cdd34c4c93" />
- 
-<img width="240" height="180" alt="image" src="https://github.com/user-attachments/assets/610f8686-c20f-475a-838b-fee1443555f7" />
-
-The handwritten diagram below shows what is happening in the second diagram below.
-
-<img width="329" height="196" alt="image" src="https://github.com/user-attachments/assets/58a7bce3-1860-4731-8dda-fcf200d9d18b" />
-
-<img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
-
-
-<!-- ------------------------------------------------------
-## xxx STEP 2 AH OLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
-The algorithm is quite complex. Following shows how AH is computed. 
-<img width="333" height="240" alt="image" src="https://github.com/user-attachments/assets/fe427e9e-e644-4567-a852-fbb7c0272dd6" />
-------------------------------------------------------- --> 
-
-["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 shows the notation I created that makes the details clear (GPT confirmed that my notation and text are correct).
-
-<img width="553" height="618" alt="image" src="https://github.com/user-attachments/assets/1c12d431-b310-492f-913a-91eaa46a23af" />
-
-In reality in GPT-3 there (I believe about 500 million AH connections for 2048 tokens (max size).
-
-<img width="579" height="241" alt="image" src="https://github.com/user-attachments/assets/dd599b70-dc15-49eb-9f5d-6c84fb6d04b1" />
-
-       
- 
-## STEP 2.3 FFN (overview) NEW
- 
-NOTE: The FFN (to me) is the main part of the UFA. "3.2.2 detectors" of this wiki page shows a simple 2 x, 4 h, and 1 y FFN. 
-
-A basic FFN example is discussed in "3 Very basic UFA example" of [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-
-<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/4be47aeb-d056-4726-b1a8-8de5721e33d2" />
-
-In reality, in GPT-3 there are 
-- x1… x12288 inputs to each h layer. 
-- 49152 (12288x4) total h layers (h1… h49152). 
-- y outputs y1..y12288. 
-
-A super massive computational surface.
-
-
-<img width="575" height="423" alt="image" src="https://github.com/user-attachments/assets/bc722252-9cec-4d8d-afe2-e97fd2aee688" />
-
-<!-- -----------------------------------------------------------------------------------------
-## STEP 3 FFN (overview) OLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
- 
-<img width="300" height="55" alt="image" src="https://github.com/user-attachments/assets/811fb455-a733-4de8-980a-16a259375930" />
-
-<img width="191" height="150" alt="image" src="https://github.com/user-attachments/assets/f29b232c-3155-4f82-87f7-f9b24d0fdafa" />
-
-
-Below shows 
-- x1 and x2 (12288) are input to the FFN. 
-- 2 hidden layer neurons (h1, h2).  
-- y1 (12288) is the output. 
-
-
-
-<img width="738" height="189" alt="image" src="https://github.com/user-attachments/assets/38654c9a-ec72-49d4-b413-85cd06aa4cea" /> 
------------------------------------------------------- -->
-     
-<!-- Below shows how 
-- x1 (12288 scalars) is input to NN.
-- y1 (12288 scalars) is the output.
-In reality, there are 
-- x1… x12288 inputs to each h layer.
-- ~49K (12288x4) total h layers (h1… h49152)
-- y1..y12288
-
-this creates a massive computational, encoding region. 
-
-<img width="380" height="144" alt="image" src="https://github.com/user-attachments/assets/39a47028-ea56-4ee7-99aa-ac59ca71fdfe" />
--->
-
-
-
-
-## STEP 2.4 95 more layers / Simple Emergent Structure develops
-
-- Repeat the above loop 95 times. 
-- The 12288 scalars that define each token state “interact” during these 96 layers.
-- Inside those 12288 scalars an “emergent structure” is created.
-
-### this is the core “intelligence” of the LLM (yep, that’s it, a bunch of numbers).
-See “#514 Simple emergent structure (as layers progress)”.
-
-<img width="560" height="211" alt="image" src="https://github.com/user-attachments/assets/9ad914d5-4290-482f-a01f-41e7e9c958e1" />
-
-
-During these 96 loops, 
-(LLM Attention Across Layers)
-
-  
-First (the 12288 means the 12288 number for each token are being (1) AH shared and (2) FFN detected within a token. 
- 
-<img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
-
-Middle
-
-<img width="424" height="240" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
-
-Late
-
-<img width="415" height="210" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
-
-Final
-
-<img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
-
-<img width="450" height="245" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
-
-     
- 
-## STEP 2.5 (after layer 96) predict next token from final state
-https://youtu.be/wjZofJX0v4M?t=1317 
- 
-<img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
-
- 
-## STEP 2.6 Then start whole process all over at STEP 2.1 (with new token appended)
-Until the TF or the agent stops the generation of tokens.
- 
-<img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
-
-
-<br><br>
-
-
-# 3c How the iAgent really works.
-
-
-<br><br>
-
-
+<!-- ===============================================================================================================================
+================================================================================================================================ -->
 
 # 4 The last half century of development that has led to practical AI 
 
