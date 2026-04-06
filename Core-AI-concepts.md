@@ -449,17 +449,17 @@ First (the 12288 means the 12288 number for each token are being (1) AH shared a
 
 Middle
 
-<img width="424" height="240" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
+<img width="296" height="168" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
 
 Late
 
-<img width="415" height="210" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
+<img width="290" height="141" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
 
 Final
 
-<img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
+<img width="101" height="59" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
 
-<img width="450" height="245" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
+<img width="315" height="171" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
    
 
 <!-- 5555555555555555555555555555555555555555555555555555555555555 -->
