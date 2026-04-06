@@ -124,11 +124,13 @@ This section describes the (GPT-3) TF
 
 This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 8). *See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch1 "LLM basics" and sections "5.1.1 Inference workflow overview" / "17.1.1 AH (attention heads)" for more diagrams)*.
 
-The diagram below shows the general GPT-3 workflow.
+*GPT-3 TF main loop*
  
 <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
 
 <br><br>
+
+
 
 ### 4.1.1 goal (create new tokens) 
 
@@ -138,11 +140,15 @@ Following shows how the input to the TF starts out as a prompt, and then after e
 
 <br><br>
 
+
+
 ### 4.1.2 algorithm steps 
 
 <img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
 
 <br> 
+
+
 
 ### 4.1.3 S1 initial embedding
 
@@ -151,14 +157,16 @@ These are converted to 12288 FP numbers per token (embedding).that define everyt
 <img width="237" height="172" alt="image" src="https://github.com/user-attachments/assets/3f74b2a8-ba97-4c38-bce7-b561301bf909" />
 
 The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
-       
-<!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
 
 <br>
+
+
 
 ### 4.1.4 AH/FFN loop (B)
 
 <br>
+
+
 
 #### S2 AH (10^12): adjust token hidden layer based on other tokens (and self)
 
@@ -179,6 +187,8 @@ from 3a.2 <br>
 
 <br><br>
 
+
+
 #### S3 FFN (10^12): within TOKEN: detect from and add to hidden layer
 
 Details in 4.3.
@@ -194,6 +204,8 @@ in one GPT-3 layer. <br>
 <img width="522" height="185" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" />
 
 <br><br>
+
+
 
 #### S4 repeat 95 times (10^14) / Simple Emergent Structure develops
 
@@ -216,6 +228,8 @@ for the 96 transformer layers, considering just: <br>
 
 <br><br>
 
+
+
 ### 4.1.5 S5 (after layer 96) predict next token from final hidden state (in last token)
 
 <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
@@ -228,6 +242,8 @@ https://youtu.be/wjZofJX0v4M?t=1317
 
 <br><br>
 
+
+
 ### 4.1.6 S6 Repeat the main loop
 
 Then start whole process all over at STEP 2.1 (with new token appended)
@@ -237,12 +253,13 @@ Until the TF or the agent stops the generation of tokens.
 
 <br><br>
 
+
+
 <!-- AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH -->
 
 ## 4.2 AH details
 
 See [__ziptieai_BOOK2_LLM_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 for details.
-
 
 The description and diagrams in this section are my own original, put together with painstaking chats with GPT. Diagram below shows where AH is located in the overall TF algorithm (my original diagram).
 
@@ -252,10 +269,11 @@ The attention head algorithm is quite complex. it should be called "context adju
 
 <br><br>
 
+
+
 ### 4.2.1 Main steps
 
 The main purposed is to adjust a token's hidden layer values (12288 numbers) based on its relationship with the 1 or few tokens that define the token's context. (T1 = token 1; GPT-3 has 2048 tokens).
-
 
 <img width="332" height="247" alt="image" src="https://github.com/user-attachments/assets/bc254ea1-5095-4770-8eeb-08f1bef728b1" />
 
@@ -270,6 +288,8 @@ Note that in GPT-3 the 12288 numbers were broken up in 96 "heads" of 128 numbers
 <img width="512" height="261" alt="image" src="https://github.com/user-attachments/assets/16634665-401d-48e3-aae9-b3413b02c6cb" />
 
 <br><br>
+
+
 
 ### 4.2.2 Details (diagrams)
 
@@ -297,6 +317,7 @@ These diagrams are my own. Created 26.0405. The numbering system is my own. The 
 
 
 
+
 <!-- FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN -->
  
 ## 4.3 FFN 
@@ -309,7 +330,11 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 <br><br>
 
+
+
 ### 4.3.1 Neurons and interconnections 
+
+
 
 #### 1) overview for a single token
 
@@ -319,6 +344,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 DIAGRAM 
  
 <img width="247" height="200" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
+
 
 
 #### 2) h neurons
@@ -333,6 +359,7 @@ For each h layer neuron
 - run GELU and output as result
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+
 
 
 #### 3) y neurons
@@ -360,6 +387,8 @@ This section describes detector with an example.  **Many of the concepts and dia
 
 <br>
 
+
+
 #### 1) boolean XOR 
 
 An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
@@ -367,7 +396,6 @@ An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example fo
 diagram: boolean xor gate
 
 <img width="264" height="66" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
- 
 
 The following table shows example values <br>
 x1    x2    y <br> 
@@ -376,6 +404,8 @@ x1    x2    y <br>
 1     0     1 <br>
 1     1     0 <br>
  
+
+
 #### 2) boolean XOR using "simple" gates
 
 The reason for doing it this way is that to implement an XOR in the FFN we dont have the AI gate equivalents of an XOR.  We need to use "simple" gates (I am not sure what else to call them).
@@ -384,14 +414,15 @@ diagram: boolean xor using simple gates
   
 <img width="374" height="126" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
 
-
 The following table shows example values <br>
 x1  x2  h1  h2  y <br>
 0   0   0   1   0 <br>
 0   1   0   0   1 <br>
 1   0   0   0   1 <br>
 1   1   1   0   0 <br>
- 
+
+
+
 #### 3) ai neuron xor using additive gates
 
 The h and y neurons will serve as our "additive" gates. That means that you have 12K or 49K inputs, each of which is multiplied by a weight and **added** to the internal sum. Add the bias ot the sum, then do GELU and output.
@@ -399,7 +430,6 @@ The h and y neurons will serve as our "additive" gates. That means that you have
 diagram: neuron xor
  
 <img width="478" height="165" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
-
 
 We want an XOR FFN
 using neurons that 
@@ -434,16 +464,16 @@ y = x1 XOR x2 <br>
 diagram: h1, h2 as f ( x1, x2)
 
 <img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
- 
 
 diagram: y1 as f (h1, h2)
  
 <img width="285" height="173" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
 
-
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
 <br><br>
+
+
 
 <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ -->
 
@@ -472,6 +502,8 @@ Final
 <img width="315" height="171" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
    
 
+
+
 <!-- 5555555555555555555555555555555555555555555555555555555555555 -->
  
 # 5 LLM internal agent 
@@ -483,10 +515,11 @@ Following is from [BOOK 2](https://drive.google.com/drive/folders/1-Adawag9uA8_b
 <img width="365" height="451" alt="image" src="https://github.com/user-attachments/assets/e955d37e-1ea8-4f50-9d91-21cf38b2ff1d" />
 
 
+
+
 <!-- 5555555555555555555555555555555555bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
  
 # 5b External agents 
-
 
 The following is from [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) on the gdrive.
 
@@ -494,9 +527,7 @@ Demo PAL v1. The simplest example of how a python program (the external agent) i
 
 The LLM has an "internal agent" (the code leaked recently by Anthropic was probably for the iAgent) that interfaces between the human and the LLM. Its design is confidential (for good reason: iAgent code would expose the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic)).
 
- 
 <img width="380" height="162" alt="image" src="https://github.com/user-attachments/assets/4bc06068-0f86-4e27-911e-0f7a46f343d0" />
-
 
 The real magic (see code below):
 - you dont have to program the LLM. You merely use human language to tell it what data structure to repond with.
@@ -505,19 +536,17 @@ The real magic (see code below):
 
 Magic.
 
- 
 <img width="435" height="367" alt="image" src="https://github.com/user-attachments/assets/03d63e37-1404-46ef-8375-f47e3fa0173a" />
 
- 
 <img width="443" height="301" alt="image" src="https://github.com/user-attachments/assets/710312ac-435c-4fb7-881d-9f6b9ec72f0e" />
-
 
 response. 
 
 <img width="396" height="194" alt="image" src="https://github.com/user-attachments/assets/76323522-9e6f-4227-b33f-fb4ecf256957" />
 
-
 <br><br>
+
+
 
 <!-- ===============================================================================================================================
 ================================================================================================================================ -->
@@ -527,6 +556,8 @@ response.
 ------------
 
 <br><br>
+
+
 
 # 6 The last half century of development that has led to practical AI 
 
@@ -557,6 +588,7 @@ The following summarizes the basic history of binary and AI computing (my own pe
 <img width="250" height="166" alt="image" src="https://github.com/user-attachments/assets/27d40a0b-e432-4311-b356-b799bfc54795" />
 
 
+
 ### 6.2 AI based on binary computing
 
 6.2a The era of practical AI has only recently started thanks to recent gains in performance in the semiconductor transistor-based GPUs that it runs on. Experts are often not sure exactly how certain aspects of AI work, but they continue to test, discover, and then develop theories that explain it all.  
@@ -574,11 +606,12 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 <br><br>
 
+
+
 # 7 Why TFs can be used for many types of applications (not just for LLMs)
 
 The analogous similarites of AI GPU algorithms for different types of apps (basic idea: for example, CNN and TF similarities).
 For details see the following.
-
 
 ### Docx #600
 
@@ -588,13 +621,12 @@ For details see the following.
 
 <img width="570" height="205" alt="image" src="https://github.com/user-attachments/assets/cf7b3e77-3563-4d16-aae0-204d2105e27d" />
 
-
 ### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA 
 
 <img width="504" height="328" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
 
-
 <br><br>
+
 
 
 # 8 Training (GPT-3) details
@@ -612,6 +644,7 @@ I dont quite understand the math.. but basically the loss function is a very sim
 
 
 ## FFN training
+
 
 ### About the 3d loss "hills and valleys" diagrams
 
@@ -637,13 +670,16 @@ Bias is added to the sum.
 if bias = -2, the output I shifted right by 2.
 this means that sum does not go positive until the output >2.
  
+
 ### h layer GELU ??
 
 <img width="214" height="97" alt="image" src="https://github.com/user-attachments/assets/a4e4ede3-75f5-4f99-b0b9-404975daef42" />
 
+
 ### y (output) layer W
 
 <img width="300" height="260" alt="image" src="https://github.com/user-attachments/assets/abd69704-3d1f-4a2c-9f56-85f5b397e3c0" />
+
 
 ### y (output) layer b (??)
 
@@ -655,7 +691,6 @@ see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag
 - 19 LLM transformer training 
 
 <img width="399" height="595" alt="image" src="https://github.com/user-attachments/assets/46691cae-6a38-4bb2-af7f-88f8d8bb6dbf" />
-
 
 <br>
 <br>
