@@ -135,6 +135,16 @@ This section describes the AH, FFN h layer, and FFN y output layer (inference on
 
 <br> 
 
+The following describes the 6 main steps of the TF loop:
+- S1 Create initial embedding 
+- S2 AH
+- S3 FFN 
+- S4 Repeat AH/FFN (total of 96 subloops)
+- S5 (after layer 96) Select new token
+- S6 Repeat the main loop (at S2) (with new token added)
+
+<br>
+
 
 
 ### S1 Create initial embedding
