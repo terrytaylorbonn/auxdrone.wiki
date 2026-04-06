@@ -547,9 +547,7 @@ For details see the following.
 <img width="630" height="410" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
 
 
-<br>
-<br>
-
+<br><br>
 
 
 # 8 Training (GPT-3) details
@@ -609,7 +607,7 @@ see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag
 - 5.1.4 
 - 19 LLM transformer training 
 
-<img width="569" height="848" alt="image" src="https://github.com/user-attachments/assets/46691cae-6a38-4bb2-af7f-88f8d8bb6dbf" />
+<img width="399" height="595" alt="image" src="https://github.com/user-attachments/assets/46691cae-6a38-4bb2-af7f-88f8d8bb6dbf" />
 
 
 <br>
