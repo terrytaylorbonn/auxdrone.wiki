@@ -624,7 +624,7 @@ There is no better example of AI hype than at the beginning of this [video](http
 
 # 8 TF training 
 
-(WIP) Training is the most important, most complex, and most secretive aspect of LLM development. 
+(WIP) Training is the most important, most complex, and most secretive aspect of LLM development. It's also the aspect that most of us will never be involved in.
   - The number one requirement for TF design is trainability.
   - Training uses complex SW tools and techniques that program TF weights and biases based on massive amounts of training text. The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF itself learns nothing.
   - Training is hit or miss, trial and error. Its a art. It often fails (requiring a restart from zero).
@@ -638,54 +638,44 @@ There is no better example of AI hype than at the beginning of this [video](http
 
 ## 8.1 AH training
 
-https://www.geeksforgeeks.org/machine-learning/derivative-of-the-softmax-function-and-the-categorical-cross-entropy-loss/
-
-I dont quite understand the math.. but basically the loss function is a very simple math function (best for easy computing).
+I dont understand much about AH training. Basically the [loss function](https://www.geeksforgeeks.org/machine-learning/derivative-of-the-softmax-function-and-the-categorical-cross-entropy-loss/) is a very simple math function (best for easy computing).
 
 <img width="275" height="249" alt="image" src="https://github.com/user-attachments/assets/c01f2646-0d10-42cc-9587-9907287f56ec" />
 
 
 
-## 8.1 FFN training
+## 8.2 FFN training
 
+(WIP) The loss function should be a 2d f(x) = (loss equation). But you often see these 3d visualizations. Not really sure what these are supposed to represent. Changing a single Wx will change the loss curve to some extent for all other Wx's. But this diagram shows apparently 2 inputs (x,y) and the output (z). Not sure.
 
-### About the 3d loss "hills and valleys" diagrams
-
-The loss function should be a 2d f(x) = (loss equation). But you often see these 3d visualizations. Not really such what these are supposed to be. Changing a single Wx will change the loss curve to some extent for all other Wx's. But this diagram shows apparently 2 inputs and output on the z axis. I still have not figure out the meaning. 
-
-https://youtu.be/qx7hirqgfuU?t=900 
+*Gradient decent ([Youtube](https://youtu.be/qx7hirqgfuU?t=900))*
 
 <img width="373" height="174" alt="image" src="https://github.com/user-attachments/assets/4f9854b0-8ff8-4b8d-aac2-e9c1f7ba9e47" />
 
 
 ### h layer W
-Assume W = 0.5 is the best fit. Then 
-as W goes to + infinity the square(slope) gets bigger.. 
-as W goes  to – infinity then the square(slope) gets bigger (but not quite as fast)
-these are the gradients.
+Assume W = 0.5 is the best fit. Then as W goes to + infinity square(slope) gets bigger. As W goes to – infinity then square(slope) gets bigger (but not quite as fast). These are the gradients.
 
 <img width="266" height="211" alt="image" src="https://github.com/user-attachments/assets/e3b8c060-a585-4edb-9a72-db8cb452deba" />
 
  
-### h layer bias ??
-All the 12288 gradients sum up linearly for an h neuron.
-Bias is added to the sum. 
-if bias = -2, the output I shifted right by 2.
-this means that sum does not go positive until the output >2.
- 
+### h layer bias
 
-### h layer GELU ??
+All 12288 gradients sum up linearly for an h neuron. Bias is added to the sum. If bias = -2, the output is shifted right by 2. This means that sum does not go positive until the output >2.
 
 <img width="214" height="97" alt="image" src="https://github.com/user-attachments/assets/a4e4ede3-75f5-4f99-b0b9-404975daef42" />
 
+### h layer GELU
+
+xxx
 
 ### y (output) layer W
 
 <img width="300" height="260" alt="image" src="https://github.com/user-attachments/assets/abd69704-3d1f-4a2c-9f56-85f5b397e3c0" />
 
+### y (output) layer b
 
-### y (output) layer b (??)
-
+xxx
 
 <br>
 <br>
