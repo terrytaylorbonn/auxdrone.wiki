@@ -118,6 +118,8 @@ This section describes the TF
 - 4.1 (TF) main loop
 - 4.2 AH details
 - 4.3 FFN details
+
+<br>
  
 ## 4.1 MAIN LOOP (TF algorithm) (GPT-3)
 
@@ -130,7 +132,7 @@ See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1
 The diagram below shows the general GPT-3 workflow.
  
 <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
- 
+
 ### 4.1.1 goal (create new tokens) 
 
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
@@ -152,8 +154,11 @@ The initial embedding is then input to the 96 layer loop. When input, it is conv
        
 <!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
 
+<br>
+
 ### 4.1.4 AH/FFN loop (B)
 
+<br>
 
 #### S2 AH (10^12): adjust token hidden layer based on other tokens (and self)
 
@@ -170,7 +175,7 @@ Key point: For GPT-3 sized models: <br>
 
 from 3a.2 <br>
 
-<img width="756" height="560" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
+<img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
 
 #### S3 FFN (10^12): within TOKEN: detect from and add to hidden layer
 
