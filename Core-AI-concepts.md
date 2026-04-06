@@ -259,25 +259,25 @@ Until the TF or the agent stops the generation of tokens.
 
 ### 4.2.2 Details (diagrams)
 
-<img width="292" height="265" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
+<img width="146" height="132" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
 
-<img width="594" height="520" alt="image" src="https://github.com/user-attachments/assets/b2813e1d-9ce0-41d7-9a0a-574e5f4ded12" />
+<img width="297" height="260" alt="image" src="https://github.com/user-attachments/assets/b2813e1d-9ce0-41d7-9a0a-574e5f4ded12" />
 
-<img width="672" height="386" alt="image" src="https://github.com/user-attachments/assets/a9658886-94a1-4086-ad22-51502be0af98" />
+<img width="336" height="193" alt="image" src="https://github.com/user-attachments/assets/a9658886-94a1-4086-ad22-51502be0af98" />
 
-<img width="553" height="203" alt="image" src="https://github.com/user-attachments/assets/5a7f7b19-2bbd-4d1f-ae77-039300df7278" />
+<img width="226" height="101" alt="image" src="https://github.com/user-attachments/assets/5a7f7b19-2bbd-4d1f-ae77-039300df7278" />
 
-<img width="584" height="528" alt="image" src="https://github.com/user-attachments/assets/9a4a3fff-33b3-4c27-b691-630b4b92cc70" />
+<img width="292" height="264" alt="image" src="https://github.com/user-attachments/assets/9a4a3fff-33b3-4c27-b691-630b4b92cc70" />
 
-<img width="845" height="277" alt="image" src="https://github.com/user-attachments/assets/1f6f674d-8941-43ee-b11d-c63b5399c0fb" />
+<img width="422" height="138" alt="image" src="https://github.com/user-attachments/assets/1f6f674d-8941-43ee-b11d-c63b5399c0fb" />
 
-<img width="1003" height="391" alt="image" src="https://github.com/user-attachments/assets/12eefa78-f8a7-47b4-a5a9-f5581ec38cbb" />
+<img width="501" height="195" alt="image" src="https://github.com/user-attachments/assets/12eefa78-f8a7-47b4-a5a9-f5581ec38cbb" />
 
-<img width="595" height="586" alt="image" src="https://github.com/user-attachments/assets/d0802ad6-10ae-459e-8b2b-9a259166aa38" />
+<img width="298" height="293" alt="image" src="https://github.com/user-attachments/assets/d0802ad6-10ae-459e-8b2b-9a259166aa38" />
 
-<img width="858" height="652" alt="image" src="https://github.com/user-attachments/assets/68993456-52e5-4101-9560-ad0302242e73" />
+<img width="429" height="326" alt="image" src="https://github.com/user-attachments/assets/68993456-52e5-4101-9560-ad0302242e73" />
 
-<img width="711" height="161" alt="image" src="https://github.com/user-attachments/assets/0cdbac05-d7d1-43a9-bf5a-ef5e283b6230" />
+<img width="355" height="81" alt="image" src="https://github.com/user-attachments/assets/0cdbac05-d7d1-43a9-bf5a-ef5e283b6230" />
 
 
 
