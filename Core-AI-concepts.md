@@ -76,12 +76,14 @@ Human intel is bound to time. Its like music.. a snapshot in time means nothing.
 
 # 2 Machine (AI) intelligence
 
+
+AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs.
+after enough time has passed for the output signals to reach the inputs of other circuits, the next clock pulse is generated. and so on. AI intel is simply a state machine. time itself means nothing. you can take a snapshot that reveals the entire state of the machine and its "intel".
+
 *Diagram: The very term "artificial (man-made) intelligence" is a marketing gimmick*
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br>
 
-AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs.
-after enough time has passed for the output signals to reach the inputs of other circuits, the next clock pulse is generated. and so on. AI intel is simply a state machine. time itself means nothing. you can take a snapshot that reveals the entire state of the machine and its "intel".
 
 **AI as a man-machine interface.** previous attempts were putting the machine in the human brain. that failed mostly (noteable were attempt to read magnetic fields to determine what the human was thinking... the brain is not electromagnetic, electrochemical, not mechanical). Current AI is a succesfull MMI. the interface? words, audio, video, imagery.
 
