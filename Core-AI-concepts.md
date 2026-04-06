@@ -6,8 +6,8 @@ About this page:
 - This wiki page (WIP) summarizes my take on AI LLMs (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models). Much of the material is my original.
 - I focus on showing the mechanics of how GPT-3 works (code, algorithms, math, etc don't lie).  
 - The most important things you can take from this page: 
-  - The experts hack around with LLM TFs (transformers) until they get something to work. They then try to come up with the theories and marketing terms to explain it all (the internals of LLM design and especially TF design/training are tightly held secrets). 
-  - They then wrap the TF in an "internal agent" (the code leaked recently by Anthropic was for the iAgent I believe). Also a tightly held secret. For good reason: iAgent code exposes the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic).
+  - The experts try everything to improve LLM TF (transformer) capabilities and performance. When something works, then then come up with the theories and marketing terms to explain it all (the internals of LLM design and especially TF design/training are tightly held secrets). 
+  - They then wrap the TF in an "internal agent" (the code leaked recently by Anthropic was for the iAgent I believe). Deterministic glue logic. Also a tightly held secret. For good reason: iAgent code exposes the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic).
 - This page is a work in progress (WIP).
 
 *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
