@@ -566,8 +566,6 @@ There is no better example of AI hype than at the beginning of this [video](http
 *Even a small GPT-class model would have been unimaginable in 1950 hardware terms. So saying the industry “chose binary instead of AI” is historically misleading. AI requires digital computation. It was not an alternative path."*  AI is booming now because the required foundational tech only recently became available. Pretty basic stuff.
 
 *The following docs summarize the basic history of binary and AI computing (my own perspective): ["\_\_ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch2 "How we got here" and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).*
-
-<br>
  
 
 
@@ -582,7 +580,6 @@ There is no better example of AI hype than at the beginning of this [video](http
 <img width="200" height="133" alt="image" src="https://github.com/user-attachments/assets/27d40a0b-e432-4311-b356-b799bfc54795" />
 
 <br>
-
 
 
 ### 6.2 AI based on binary computing
@@ -607,7 +604,7 @@ There is no better example of AI hype than at the beginning of this [video](http
 
 # 7 TF versatility
 
-TFs can be used for many types of applications (not just for LLMs). 
+(WIP) TFs can be used for many types of applications (not just for LLMs). 
 
 #### Docx #600
 
@@ -627,19 +624,19 @@ TFs can be used for many types of applications (not just for LLMs).
 
 # 8 TF training 
 
-(GPT-3)
-
-Training is the most important, most complex, and most secretive aspect of LLM development. The number one requirement for TF design is trainability.
-
-
+(WIP) Training is the most important, most complex, and most secretive aspect of LLM development. 
   - The number one requirement for TF design is trainability.
-  - Training uses complex SW tools and techniques that program TF weights and biases based on massive amounts of training text. 
+  - Training uses complex SW tools and techniques that program TF weights and biases based on massive amounts of training text. The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF itself learns nothing.
   - Training is hit or miss, trial and error. Its a art. It often fails (requiring a restart from zero).
   - Researchers run tests to discover how AI functionality is actually implemented in the TF. 
 
-(my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
+*See ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters 5.1.4 and 19 "LLM transformer training"*. 
 
-## AH softmax
+<!-- <img width="399" height="595" alt="image" src="https://github.com/user-attachments/assets/46691cae-6a38-4bb2-af7f-88f8d8bb6dbf" /> -->
+
+
+
+## 8.1 AH training
 
 https://www.geeksforgeeks.org/machine-learning/derivative-of-the-softmax-function-and-the-categorical-cross-entropy-loss/
 
@@ -649,7 +646,7 @@ I dont quite understand the math.. but basically the loss function is a very sim
 
 
 
-## FFN training
+## 8.1 FFN training
 
 
 ### About the 3d loss "hills and valleys" diagrams
@@ -689,14 +686,6 @@ this means that sum does not go positive until the output >2.
 
 ### y (output) layer b (??)
 
-
-### For details 
-
-see ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) chapters
-- 5.1.4 
-- 19 LLM transformer training 
-
-<img width="399" height="595" alt="image" src="https://github.com/user-attachments/assets/46691cae-6a38-4bb2-af7f-88f8d8bb6dbf" />
 
 <br>
 <br>
