@@ -19,7 +19,7 @@ About this page:
 
 ### TOC 
 
-#### The minimum you need to understand: 
+#### The minimum you need to understand (user browser forwrd icon to skip to): 
 
 - **[1 Human intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-human-intelligence)** is Something magical (that AI does not have). 
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
