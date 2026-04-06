@@ -27,7 +27,7 @@ This wiki page (WIP)
   - AHs ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings") and    
   - FFNs ("feed forward networks"; the name is historical, not descriptive) that modify the hidden layer within individual tokens.
 - **[5a Internal agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent)** (iAgents) are deterministic (non-AI) program loops that interface between the human user and the TF. 
-- **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents) (typically Python scripts) are external to the LLM (written by app devs).**
+- **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents)** (typically Python scripts) are external to the LLM (written by app devs).
 
 #### Also good to understand:
 
