@@ -49,7 +49,7 @@ About this page:
 
 <!-- 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
-# 1 What is human intelligence?
+# 1 Human intelligence
 
 A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
 
