@@ -567,7 +567,7 @@ There is no better example of AI hype than at the beginning of this [video](http
 
 *The following docs summarize the basic history of binary and AI computing (my own perspective): ["\_\_ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch2 "How we got here" and [docx #600](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).*
 
-<br><br>
+<br>
  
 
 
@@ -581,7 +581,7 @@ There is no better example of AI hype than at the beginning of this [video](http
 
 <img width="200" height="133" alt="image" src="https://github.com/user-attachments/assets/27d40a0b-e432-4311-b356-b799bfc54795" />
 
-<br><br>
+<br>
 
 
 
@@ -607,20 +607,17 @@ There is no better example of AI hype than at the beginning of this [video](http
 
 # 7 TF versatility
 
-Why TFs can be used for many types of applications (not just for LLMs)
+TFs can be used for many types of applications (not just for LLMs). 
 
-The analogous similarites of AI GPU algorithms for different types of apps (basic idea: for example, CNN and TF similarities).
-For details see the following.
+#### Docx #600
 
-### Docx #600
+<img width="400" height="170" alt="image" src="https://github.com/user-attachments/assets/241e2c68-4413-4ffb-9da3-d538d35ccc00" />
 
-<img width="558" height="241" alt="image" src="https://github.com/user-attachments/assets/241e2c68-4413-4ffb-9da3-d538d35ccc00" />
-
-### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 16 LLM analogies 
+#### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 16 LLM analogies 
 
 <img width="570" height="205" alt="image" src="https://github.com/user-attachments/assets/cf7b3e77-3563-4d16-aae0-204d2105e27d" />
 
-### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA 
+#### ["_ziptieai_BOOK2_LLM.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch 15a Other UFA 
 
 <img width="504" height="328" alt="image" src="https://github.com/user-attachments/assets/95a99288-748a-48b2-baae-62ec597c4dd1" />
 
