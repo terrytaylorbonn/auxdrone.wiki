@@ -21,7 +21,7 @@ About this page:
 
 #### The minimum you need to understand: 
 
-- **[1 Human intelligence](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** is Something magical (that AI does not have). 
+- **[1 Human intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-human-intelligence)** is Something magical (that AI does not have). 
 - **2 Machine (AI) intelligence** is merely Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 - **3 An LLM (GPT-3)** is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components: 
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
