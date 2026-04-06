@@ -557,7 +557,9 @@ response.
 
 
 
-# 6 The last half century of development that has led to practical AI 
+# 6 AI technical foundations
+
+The last half century of development that has led to practical AI 
 
 There is no better example of AI hype than at the beginning of this [video](https://www.youtube.com/watch?v=eK192Kleqp4) when Marc Andreessen claims that the computer industry 80 years took a wrong turn when it decided to build binary computers rather than AI computers. That is one very bizarre claim (I find it hard to believe Andreessen really said that). So I asked GPT "Were “AI Computers” Possible 80 years ago? The answer: 
 
@@ -606,7 +608,9 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 
 
-# 7 Why TFs can be used for many types of applications (not just for LLMs)
+# 7 TF versatility
+
+Why TFs can be used for many types of applications (not just for LLMs)
 
 The analogous similarites of AI GPU algorithms for different types of apps (basic idea: for example, CNN and TF similarities).
 For details see the following.
@@ -627,7 +631,9 @@ For details see the following.
 
 
 
-# 8 Training (GPT-3) details
+# 8 TF training 
+
+(GPT-3)
 
 (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
 
