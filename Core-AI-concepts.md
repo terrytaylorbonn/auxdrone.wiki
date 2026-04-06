@@ -259,7 +259,7 @@ Until the TF or the agent stops the generation of tokens.
 
 ### 4.2.2 Details (diagrams)
 
-<img width="146" height="132" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
+<img width="292" height="264" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
 
 <img width="297" height="260" alt="image" src="https://github.com/user-attachments/assets/b2813e1d-9ce0-41d7-9a0a-574e5f4ded12" />
 
