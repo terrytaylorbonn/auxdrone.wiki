@@ -24,8 +24,8 @@ This wiki page (WIP)
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely binary computation. Nothing more, nothing less. No real intelligence. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 - **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF; a NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
 - **[4 LLM TFs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** (GPT-3) generate output tokens based on input tokens. TFs contain
-  - [4.1 TF main loop](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#41-tf-main-loop). 
-  - [4.2 AHs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#42-ahs) ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings") and    
+  - [4.1 TF main loop](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#41-tf-main-loop), 
+  - [4.2 AHs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#42-ahs) ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings"), and
   - [4.3 FFNs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#43-ffns) ("feed forward networks"; the name is historical, not descriptive) that modify the hidden layer within individual tokens.
 - **[5a Internal agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent)** (iAgents) are deterministic (non-AI) program loops that interface between the human user and the TF. 
 - **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents)** (typically Python scripts) are external to the LLM (written by app devs).
