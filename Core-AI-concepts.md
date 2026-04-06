@@ -74,16 +74,16 @@ Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us
 -->
 
 
-AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. AI inteligence is a state machine. The state can exist without the passage of time. 
+AI "intelligence" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. AI inteligence is a state machine. The state can exist without the passage of time. 
 
-*Diagram: Artificial intelligence is computation*
+*Artificial intelligence is computation*
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br>
 
 
-**AI as a man-machine interface.** previous attempts were putting the machine in the human brain. that failed mostly (noteable were attempt to read magnetic fields to determine what the human was thinking... the brain is not electromagnetic, electrochemical, not mechanical). Current AI is a succesfull MMI. the interface? words, audio, video, imagery.
+**AI is a very successful man-machine interface (MMI).** Previous MMI attempts included putting the MMI inside or near the human brain. Recently some MMI has succeeded in giving human limited control over artificial limbs and a limited sense of sight. 
 
-GPT: Why current AI succeeded. Not because we solved “thinking”. But because we used: language = already-encoded human thought. 
+Noteable is that these are based on electromagnetic fields (EMF), which I believe are a key component to the incarnation of consciousness in the brains of higher order animals. GPT: *"Why current AI succeeded. Not because we solved “thinking”. But because we used: language = already-encoded human thought."* 
 
 <img width="230" height="126" alt="image" src="https://github.com/user-attachments/assets/c1b8b8aa-c33b-4cf7-b6ca-bbcdd05c4129" />
 
