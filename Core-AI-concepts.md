@@ -129,11 +129,7 @@ This section describes the AH, FFN h layer, and FFN y output layer (inference on
 
 <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
 
-**Algorithm steps**. 
 
-<img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
-
-<br> 
 
 The following describes the 6 main steps of the TF loop:
 - S1 Create initial embedding 
@@ -143,7 +139,9 @@ The following describes the 6 main steps of the TF loop:
 - S5 (after layer 96) Select new token
 - S6 Repeat the main loop (at S2) (with new token added)
 
-<br>
+<img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
+
+<br><br>
 
 
 
