@@ -495,7 +495,7 @@ The following is from [#603_PAL_.docx](https://drive.google.com/drive/folders/1-
 Demo PAL v1. The simplest example of how a python program (the external agent) interacts with a model API to create "agentic AI". 
 
  
-<img width="757" height="322" alt="image" src="https://github.com/user-attachments/assets/4bc06068-0f86-4e27-911e-0f7a46f343d0" />
+<img width="380" height="162" alt="image" src="https://github.com/user-attachments/assets/4bc06068-0f86-4e27-911e-0f7a46f343d0" />
 
 
 The real magic (see code below):
@@ -506,15 +506,15 @@ The real magic (see code below):
 Magic.
 
  
-<img width="870" height="735" alt="image" src="https://github.com/user-attachments/assets/03d63e37-1404-46ef-8375-f47e3fa0173a" />
+<img width="435" height="367" alt="image" src="https://github.com/user-attachments/assets/03d63e37-1404-46ef-8375-f47e3fa0173a" />
 
  
-<img width="887" height="603" alt="image" src="https://github.com/user-attachments/assets/710312ac-435c-4fb7-881d-9f6b9ec72f0e" />
+<img width="443" height="301" alt="image" src="https://github.com/user-attachments/assets/710312ac-435c-4fb7-881d-9f6b9ec72f0e" />
 
 
 response. 
 
-<img width="792" height="388" alt="image" src="https://github.com/user-attachments/assets/76323522-9e6f-4227-b33f-fb4ecf256957" />
+<img width="396" height="194" alt="image" src="https://github.com/user-attachments/assets/76323522-9e6f-4227-b33f-fb4ecf256957" />
 
 
 <br><br>
