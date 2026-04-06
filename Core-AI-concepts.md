@@ -22,12 +22,12 @@ This wiki page (WIP)
 
 - **[1 Human intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-human-intelligence)** is something magical (that AI does not even remotely have). 
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely binary computation. Nothing more, nothing less. No real intelligence. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF) (the NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
+- **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF; a NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
 - **[4 LLM TFs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** (GPT-3) generate output tokens based on input tokens. TFs contain
-  - AHs ("attention heads") that mix context info between tokens (hidden layers) and    
-  - FFNs ("feed forward networks"; the name is historical, not descriptive) that modify the the hidden layer within a single token.
-- **[5a Internal agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent)** (iAgents) are deterministic (non-AI) program loops that interface between the human user and the TF.
-- **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents) (typically Python scripts).**
+  - AHs ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings") and    
+  - FFNs ("feed forward networks"; the name is historical, not descriptive) that modify the hidden layer within individual tokens.
+- **[5a Internal agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent)** (iAgents) are deterministic (non-AI) program loops that interface between the human user and the TF. 
+- **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents) (typically Python scripts) are external to the LLM (written by app devs).**
 
 #### Also good to understand:
 
