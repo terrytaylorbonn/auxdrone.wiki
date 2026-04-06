@@ -243,23 +243,23 @@ Until the TF or the agent stops the generation of tokens.
 
 ## 4.2 AH details
 
-<img width="905" height="501" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" />
+<img width="452" height="250" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" />
 
 ### 4.2.1 Main steps
 
-<img width="665" height="493" alt="image" src="https://github.com/user-attachments/assets/bc254ea1-5095-4770-8eeb-08f1bef728b1" />
+<img width="332" height="247" alt="image" src="https://github.com/user-attachments/assets/bc254ea1-5095-4770-8eeb-08f1bef728b1" />
 
 
-<img width="726" height="343" alt="image" src="https://github.com/user-attachments/assets/aebaae68-ee0c-442d-ad58-791d9789b62c" />
+<img width="363" height="161" alt="image" src="https://github.com/user-attachments/assets/aebaae68-ee0c-442d-ad58-791d9789b62c" />
 
-<img width="640" height="451" alt="image" src="https://github.com/user-attachments/assets/9154c331-775d-4ebf-9e33-4b9cc4501c91" />
+<img width="320" height="225" alt="image" src="https://github.com/user-attachments/assets/9154c331-775d-4ebf-9e33-4b9cc4501c91" />
 
-<img width="1027" height="522" alt="image" src="https://github.com/user-attachments/assets/16634665-401d-48e3-aae9-b3413b02c6cb" />
+<img width="512" height="261" alt="image" src="https://github.com/user-attachments/assets/16634665-401d-48e3-aae9-b3413b02c6cb" />
 
 
 ### 4.2.2 Details (diagrams)
 
-<img width="583" height="531" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
+<img width="292" height="265" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
 
 <img width="594" height="520" alt="image" src="https://github.com/user-attachments/assets/b2813e1d-9ce0-41d7-9a0a-574e5f4ded12" />
 
