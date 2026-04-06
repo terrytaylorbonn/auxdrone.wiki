@@ -217,13 +217,13 @@ for the 96 transformer layers, considering just: <br>
 
 <img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
 
-<img width="450" height="245" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
+<img width="405" height="220" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
 <br><br>
 
 ### 4.1.5 S5 (after layer 96) predict next token from final hidden state (in last token)
 
-<img width="400" height="99" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
+<img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
 
 <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
