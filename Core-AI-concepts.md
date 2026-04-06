@@ -177,7 +177,7 @@ from 3a.2 <br> -->
 
 This section describes the basics. For more details see 4.3.
 
-<! -- GPT: Comparison to attention <br>
+<!-- GPT: Comparison to attention <br>
 From the previous result for T = 2048: <br>
 •	attention per layer ≈ 1.34 × 10^12  <br>
 •	FFN per layer ≈ 2.47 × 10^12  <br>
