@@ -31,9 +31,7 @@ This wiki page (WIP)
 
 #### Also good to understand:
 
-- **6 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed). The key developments were
-  - 6.1 Binary computing based on integrated semiconductors
-  - 6.2 AI based on binary computing
+- **6 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed).
 - **7 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
 - **8 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  This is perhaps the most important topic:
   - TF design is driven by trainability.
