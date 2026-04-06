@@ -24,7 +24,9 @@ About this page:
 - **[3 LLM](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** (GPT-3) has 2 main components:
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (Python) program loop that interfaces between the human user and the TF. 
-- **[4 LLM TF](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** contains the FFN (that detects meanings) and the AH (that xxxx).  
+- **[4 LLM TF](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** contains the 
+  - AH (that mixes context info between tokens).  
+  - FFN (that detects meaning)
 - **[5a Internal agent](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5-llm-internal-agent) (iAgent) main loop.**
 - **[5b External agents](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#5b-external-agents) (typically Python scripts).**
 
