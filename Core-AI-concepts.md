@@ -1,4 +1,4 @@
-26.0405 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0406 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -18,16 +18,15 @@ This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visua
 
 #### The minimum you need to understand: 
 
-- **1a Human intelligence** is Something magical (that AI does not have). 
-- **1b Machine (AI) intelligence** is merely Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **2 An LLM (GPT-3)** is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components: 
+- **1 Human intelligence** is Something magical (that AI does not have). 
+- **2 Machine (AI) intelligence** is merely Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
+- **3 An LLM (GPT-3)** is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components: 
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF. 
-- **3a LLM TF main components.** The FFN (that detects meanings) and the AH (that xxxx).  
-- **3b LLM TF main loop (GPT-3)**. AI is computational statistics running on clocked binary logic.
-- **3c LLM internal Agent (iAgent) main loop.** (TODO)
+- **4 LLM TF functional overview.** The FFN (that detects meanings) and the AH (that xxxx).  
+- **5 LLM internal Agent (iAgent) main loop.**
 
-#### Also good to understand:
+#### Also good to understand (need to renumber):
 
 - **4 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed). The key developments were
   - 4.1 Binary computing based on integrated semiconductors
@@ -45,9 +44,9 @@ This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visua
 
 
 
-<!-- 111111111111111111111111111111aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+<!-- 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 -->
 
-# 1a What is human intelligence?
+# 1 What is human intelligence?
 
 A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
 
@@ -67,9 +66,9 @@ Human intel is bound to time. Its like music.. a snapshot in time means nothing.
 
 
 
-<!-- 11111111111111111111111111111111bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb -->
+<!-- 222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
-# 1b What is machine (AI) intelligence?
+# 2 What is machine (AI) intelligence?
 
 *Diagram: The very term "artificial (man-made) intelligence" is a marketing gimmick*
 
@@ -85,20 +84,31 @@ GPT: Why current AI succeeded. Not because we solved “thinking”. But because
 <br>
 <br>
 
-<!-- 22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222 -->
 
-# 2 What is an LLM (GPT-3)
+
+
+<!-- 3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333 -->
+
+# 3 What is an LLM (GPT-3)
+
+### studying GPT-3 is worthwhile because the core aspects are still same for newest models.
 
 An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
 
+from BOOK 2 18.2 Overall workflow
+
+<img width="380" height="466" alt="image" src="https://github.com/user-attachments/assets/cd48ca7e-f753-4bd9-bbe6-a17ffbff57a2" />
 
 <br><br>
 
 
 
-<!-- 3333333333333333333333333333aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa -->
+
+
+
+<!-- 444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444 -->
 
 # 3a The 2 main transformer (TF) components (FFN / AH)
 
