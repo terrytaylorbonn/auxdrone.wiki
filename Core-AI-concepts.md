@@ -113,20 +113,16 @@ An LLM is programmed (not "trained") to output a text response to text input (an
 
 <img width="173" height="305" alt="image" src="https://github.com/user-attachments/assets/5f885272-83c9-4f10-afca-cac013ba9b42" />
 
-This section describes the TF
-- 4.1 (TF) main loop
-- 4.2 AH details
-- 4.3 FFN details
+This section describes the (GPT-3) TF
+- 4.1 Main loop
+- 4.2 AH (attention heads)
+- 4.3 FFN (feed forwar networks)
 
 <br>
 
-## 4.1 MAIN LOOP (TF algorithm) (GPT-3)
+## 4.1 TF main loop
 
-This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 6). 
-
-See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for 
-- Ch1 "LLM basics" 
-- Sections "5.1.1 Inference workflow overview" and "17.1.1 AH (attention heads)" (for more diagrams)
+This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 8). *See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch1 "LLM basics" and sections "5.1.1 Inference workflow overview" / "17.1.1 AH (attention heads)" for more diagrams)*.
 
 The diagram below shows the general GPT-3 workflow.
  
