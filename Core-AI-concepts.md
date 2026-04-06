@@ -145,6 +145,8 @@ These are converted to 12288 FP numbers per token (embedding).that define everyt
 
 The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
 
+<br><br>
+
 
 
 ### S2 AH (10^12): adjust token hidden layer based on other tokens (and self)
