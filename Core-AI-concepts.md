@@ -21,7 +21,7 @@ About this page:
 
 - **[1 Human intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-human-intelligence)** is Something magical (that AI does not have). 
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is merely Binary computation. Nothing more. No real intelligence. 0.   The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **[3 LLM](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** (GPT-3) is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components: 
+- **[3 LLM](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** (GPT-3) is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM TF NN ("neural" network). An LLM has 2 main components: 
     - Transformer (TF) that generates output tokens based on input tokens (the NN).
     - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF. 
 - **[4 LLM TF](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** contains the FFN (that detects meanings) and the AH (that xxxx).  
