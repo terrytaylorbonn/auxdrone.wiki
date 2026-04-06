@@ -330,6 +330,7 @@ For each y layer neuron
 
 <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
 
+<br>
 
 ### 4.3.2 Detector (example)
 
@@ -337,7 +338,9 @@ A hidden layer turns a problem that cannot be solved by adding inputs into one t
 
 This section describes detector with an example.  **Many of the concepts and diagrams in this section are my original.**
 
-#### 2.1 boolean XOR 
+<br>
+
+#### 1) boolean XOR 
 
 An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
 
