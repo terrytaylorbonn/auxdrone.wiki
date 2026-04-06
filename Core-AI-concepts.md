@@ -405,12 +405,53 @@ diagram: y1 as f (h1, h2)
 
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
+<br><br>
+
+<!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ -->
+
+## 4.4 Simple Emergent Structure development
+
+during the 96 layers and 96 loops. 
+- The 12288 scalars that define each token state “interact”.
+- Inside those 12288 scalars an “emergent structure” is created.
+
+First (the 12288 means the 12288 number for each token are being (1) AH shared and (2) FFN detected within a token. 
+ 
+<img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/d86a6e10-f40e-42c2-b81e-1f758be0d01c" />
+
+Middle
+
+<img width="424" height="240" alt="image" src="https://github.com/user-attachments/assets/e02c9bcd-74ef-4efc-887f-135a45647598" />
+
+Late
+
+<img width="415" height="210" alt="image" src="https://github.com/user-attachments/assets/655bff02-d6d5-42ce-8e80-283329dea700" />
+
+Final
+
+<img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
+
+<img width="450" height="245" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
+   
+
+<!-- 5555555555555555555555555555555555555555555555555555555555555 -->
+ 
+# 5 iAgent 
+
+from BOOK 2 18.2 Overall workflow
+
+<img width="731" height="901" alt="image" src="https://github.com/user-attachments/assets/e955d37e-1ea8-4f50-9d91-21cf38b2ff1d" />
 
 <br><br>
 
-
 <!-- ===============================================================================================================================
 ================================================================================================================================ -->
+
+<br><br>
+
+------------
+
+<br><br>
 
 # 4 The last half century of development that has led to practical AI 
 
