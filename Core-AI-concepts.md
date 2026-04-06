@@ -8,7 +8,7 @@ About this page:
 - The most important things you can take from this page: 
   - The experts try everything to improve LLM TF (transformer) capabilities and performance. When something works, then then come up with the theories and marketing terms to explain it all (the internals of LLM design and especially TF design/training are tightly held secrets). 
   - They then wrap the TF in an "internal agent" (the code leaked recently by Anthropic was for the iAgent I believe). Deterministic glue logic. Also a tightly held secret. For good reason: iAgent code exposes the truth about LLMs that we are told will have "super human intelligence" in just a year (Musk) or a few years (Anthropic).
-- This page is a work in progress (WIP).
+- This page is a work in progress (WIP). Its rather long. I might shrink it down in the future and references external docs for the details.
 
 *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
 
