@@ -129,7 +129,7 @@ This section describes the AH, FFN h layer, and FFN y output layer (inference on
 
 <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
 
-
+<br><br>
 
 The following describes the 6 main steps of the TF loop:
 - S1 Create initial embedding 
