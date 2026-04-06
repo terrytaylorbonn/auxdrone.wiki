@@ -33,11 +33,7 @@ This wiki page (WIP)
 
 - **[6 AI technical foundations](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#6-ai-technical-foundations)**. Half a century of development has led to practical AI. This situation is similar to how PC-based video was not possible until the required computing HW for 3D graphics was developed.
 - **[7 TF versatility](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#7-tf-versatility)**. TFs can be used for many types of applications (not just LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
-- **[8 TF training](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#8-tf-training)**.
-  - The number one requirement for TF design is trainability.
-  - Training uses complex SW tools and techniques that program TF weights and biases based on massive amounts of training text. 
-  - Training is hit or miss, trial and error. Its a art. It often fails (requiring a restart from zero).
-  - Researchers run tests to discover how AI functionality is actually implemented in the TF. 
+- **[8 TF training](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#8-tf-training)**. Training is the most important, most complex, and most secretive aspect of LLM development. The number one requirement for TF design is trainability.
 - [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype).
 
 <br>
@@ -634,6 +630,14 @@ For details see the following.
 # 8 TF training 
 
 (GPT-3)
+
+Training is the most important, most complex, and most secretive aspect of LLM development. The number one requirement for TF design is trainability.
+
+
+  - The number one requirement for TF design is trainability.
+  - Training uses complex SW tools and techniques that program TF weights and biases based on massive amounts of training text. 
+  - Training is hit or miss, trial and error. Its a art. It often fails (requiring a restart from zero).
+  - Researchers run tests to discover how AI functionality is actually implemented in the TF. 
 
 (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
 
