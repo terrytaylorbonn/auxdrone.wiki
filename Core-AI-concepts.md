@@ -119,15 +119,11 @@ This section describes the (GPT-3) TF
 
 ## 4.1 TF main loop
 
-This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 8). *See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch1 "LLM basics" and sections "5.1.1 Inference workflow overview" / "17.1.1 AH (attention heads)" for more diagrams)*.
+This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 8). *See also ["__ziptieai_BOOK2_LLM_.docx"](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) ch1 "LLM basics", "5.1.1 Inference workflow overview", and "17.1.1 AH (attention heads)" for more diagrams)*.
 
-*GPT-3 TF main loop*
- 
-<img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
+Each *GPT-3 TF main loop* creates a new token that is then appended to the existing [ prompt + response ] input to the TF for the next loop. 
 
-**Goal (create new tokens)**. Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
-
-<img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
+<img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" /> <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
 
 <br><br>
 
