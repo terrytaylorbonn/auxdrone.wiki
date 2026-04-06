@@ -28,11 +28,11 @@ This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visua
 
 #### Also good to understand (need to renumber):
 
-- **4 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed). The key developments were
-  - 4.1 Binary computing based on integrated semiconductors
-  - 4.2 AI based on binary computing
-- **5 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
-- **6 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  This is perhaps the most important topic:
+- **6 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed). The key developments were
+  - 6.1 Binary computing based on integrated semiconductors
+  - 6.2 AI based on binary computing
+- **7 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
+- **8 Training (GPT-3)**. "training" uses complex SW tools and techniques to program TF weights and biases. The training SW compares the input and output of massive amounts of training text to tweak TF weight/bias values.  This is perhaps the most important topic:
   - TF design is driven by trainability.
   - Training is hit or miss, trial and error. Its a art. It often fails, and must start from 0.
   - The trainers do not see weight and bias values. They do not control the exact values.
@@ -453,7 +453,7 @@ from BOOK 2 18.2 Overall workflow
 
 <br><br>
 
-# 4 The last half century of development that has led to practical AI 
+# 6 The last half century of development that has led to practical AI 
 
 There is no better example of AI hype than at the beginning of this [video](https://www.youtube.com/watch?v=eK192Kleqp4) when Marc Andreessen claims that the computer industry 80 years took a wrong turn when it decided to build binary computers rather than AI computers. That is one very bizarre claim (I find it hard to believe Andreessen really said that). So I asked GPT "Were “AI Computers” Possible 80 years ago? The answer: 
 
@@ -471,22 +471,22 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 
  
-### 4.1 Binary computing based on integrated semiconductors
+### 6.1 Binary computing based on integrated semiconductors
 
-4.1a For the past 50 years, we sometimes did not even know why certain aspects of integrated semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
+6.1a For the past 50 years, we sometimes did not even know why certain aspects of integrated semiconductors worked. Researchers simply tested, discovered, and then tried to figure out why it worked. 
 
-4.1b But it all stabilized gradually. Binary computing based on integrated semiconductor transistors has been making unimaginable gains ever since. When I worked in an IBM VLSI test lab in the early 1980s, state of the art was 2-3 microns (2000-3000 nm) and 25MHz with yields ~10%. Now state of the art (set by world leader Taiwan) is clock frequencies in GHz and 3-5 nm. 
+6.1b But it all stabilized gradually. Binary computing based on integrated semiconductor transistors has been making unimaginable gains ever since. When I worked in an IBM VLSI test lab in the early 1980s, state of the art was 2-3 microns (2000-3000 nm) and 25MHz with yields ~10%. Now state of the art (set by world leader Taiwan) is clock frequencies in GHz and 3-5 nm. 
 
 *Below: Intel 4004 from 1971*
 
 <img width="250" height="166" alt="image" src="https://github.com/user-attachments/assets/27d40a0b-e432-4311-b356-b799bfc54795" />
 
 
-### 4.2 AI based on binary computing
+### 6.2 AI based on binary computing
 
-4.2a The era of practical AI has only recently started thanks to recent gains in performance in the semiconductor transistor-based GPUs that it runs on. Experts are often not sure exactly how certain aspects of AI work, but they continue to test, discover, and then develop theories that explain it all.  
+6.2a The era of practical AI has only recently started thanks to recent gains in performance in the semiconductor transistor-based GPUs that it runs on. Experts are often not sure exactly how certain aspects of AI work, but they continue to test, discover, and then develop theories that explain it all.  
 
-4.2b But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
+6.2b But AI is developing at a much faster rate than semiconductors. Where this will lead is hard to say. But as I recently mentioned in a chat with ChatGPT,  the stunning performance and usefulness of GPT (something I could not have imagined just  a few years ago) shows that the massive investments in AI are not a bubble.
 
 *Below: GeForce RTX (left), UFA 3d map (center; from [Welch labs](https://www.youtube.com/watch?v=qx7hirqgfuU)), and resulting logic map (right)*. The map is of a UFA that has 2 inputs (lat/longitude), and the output is binary (in Belgium or Netherlands).  
 
@@ -502,7 +502,7 @@ The following summarizes the basic history of binary and AI computing (my own pe
 
 
 
-# 5 Why TFs can be used for many types of applications (not just for LLMs)
+# 7 Why TFs can be used for many types of applications (not just for LLMs)
 
 The analogous similarites of AI GPU algorithms for different types of apps (basic idea: for example, CNN and TF similarities).
 For details see the following.
@@ -527,7 +527,7 @@ For details see the following.
 
 
 
-# 6 Training (GPT-3) details
+# 8 Training (GPT-3) details
 
 (my own take). "training" uses training SW to program the TF (set the weights and biases). The training SW compares the input and output for massive amounts of text to compute the weights/bias values. The TF learns nothing. 
 
