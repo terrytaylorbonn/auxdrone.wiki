@@ -525,10 +525,7 @@ The following summarizes the basic history of binary and AI computing (my own pe
 <img width="266" height="193" alt="image" src="https://github.com/user-attachments/assets/22cbb599-b90c-47d7-8592-459490a52af3" /> <img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/2d9d60c8-6656-40d0-96d5-151c75926a9b" />
 ----------------------------------------------------------------------- -->
 
-<br>
-<br>
-
-
+<br><br>
 
 # 7 Why TFs can be used for many types of applications (not just for LLMs)
 
