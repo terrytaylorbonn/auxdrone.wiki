@@ -125,21 +125,11 @@ This section describes the AH, FFN h layer, and FFN y output layer (inference on
  
 <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
 
-<br><br>
-
-
-
-### 4.1.1 goal (create new tokens) 
-
-Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
+**Goal (create new tokens)**. Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
 
 <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
 
-<br><br>
-
-
-
-### 4.1.2 algorithm steps 
+**Algorithm steps**. 
 
 <img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
 
@@ -147,7 +137,7 @@ Following shows how the input to the TF starts out as a prompt, and then after e
 
 
 
-### 4.1.3 S1 initial embedding
+### S1 Create initial embedding
 
 These are converted to 12288 FP numbers per token (embedding).that define everything about the token. (3 tokens shown in diagram below).
 
@@ -155,17 +145,11 @@ These are converted to 12288 FP numbers per token (embedding).that define everyt
 
 The initial embedding is then input to the 96 layer loop. When input, it is converted into whats called hidden state (still 12288 numbers), in the "hidden layer".
 
-<br>
 
 
+### S2 AH (10^12): adjust token hidden layer based on other tokens (and self)
 
-### 4.1.4 AH/FFN loop (B)
-
-<br>
-
-
-
-#### S2 AH (10^12): adjust token hidden layer based on other tokens (and self)
+Details in 4.2.
 
 The algorithm is quite complex. AHs share info between related tokens. Details in 4.2.
 
@@ -186,7 +170,7 @@ from 3a.2 <br>
 
 
 
-#### S3 FFN (10^12): within TOKEN: detect from and add to hidden layer
+### S3 FFN (10^12): within TOKEN: detect from and add to hidden layer
 
 Details in 4.3.
 
@@ -204,7 +188,7 @@ in one GPT-3 layer. <br>
 
 
 
-#### S4 repeat 95 times (10^14) / Simple Emergent Structure develops
+### S4 repeat AH/FFN 95 times (10^14) / Simple Emergent Structure develops
 
 See 4.4 for details.
 
@@ -227,7 +211,7 @@ for the 96 transformer layers, considering just: <br>
 
 
 
-### 4.1.5 S5 (after layer 96) predict next token from final hidden state (in last token)
+### S5 (after layer 96) predict next token from final hidden state (in last token)
 
 <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
 
@@ -241,7 +225,7 @@ https://youtu.be/wjZofJX0v4M?t=1317
 
 
 
-### 4.1.6 S6 Repeat the main loop
+### S6 Repeat the main loop 
 
 Then start whole process all over at STEP 2.1 (with new token appended)
 Until the TF or the agent stops the generation of tokens.
