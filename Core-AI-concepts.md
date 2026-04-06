@@ -69,9 +69,7 @@ Written languages are an amazing invention customized to the unique capabilities
 
 <!-- Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans. And in that role AI is revolutionary.
 - You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token. 
-Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms
--->
-
+Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms -->
 
 AI "intelligence" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. AI inteligence is a state machine. The state can exist without the passage of time. 
 
@@ -79,18 +77,15 @@ AI "intelligence" is clocked binary computation. A clock pulse causes circuits t
 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br>
 
-
 **AI is a very successful man-machine interface (MMI).** Previous MMI attempts included putting the MMI inside or near the human brain. Recently some MMI has succeeded in giving humans limited control over artificial limbs and a limited sense of sight. 
 
 Noteable is that such MMI tech is based on electromagnetic fields (EMF), which I believe are a key component to the incarnation of intelligent consciousness in the brains of higher order animals. 
 
-*GPT: "Why current AI succeeded. Not because we solved “thinking”. But because we used: language = already-encoded human thought."* 
+*GPT: "Why current AI succeeded? Not because we solved “thinking”. But because we used: language = already-encoded human thought."* 
 
 <img width="230" height="126" alt="image" src="https://github.com/user-attachments/assets/c1b8b8aa-c33b-4cf7-b6ca-bbcdd05c4129" />
 
-
-<br>
-<br>
+<br><br>
 
 
 
