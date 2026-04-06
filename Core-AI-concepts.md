@@ -49,20 +49,15 @@ This wiki page (WIP)
 
 # 1 Real intelligence
 
-Intelligence is the A mystery that is hosted/incarnated in the human brain. The most fascinating thing in the universe. Something brilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms.
+Real intelligence is the a mystery that is 
+- Hosted/incarnated exclusively (as far as we know) in brains of advanced animals. Such animals have feelings, senses (vision, hearing, touch, etc) and an awareness of one's self. AI devices do not.
+- Bound to time. Thoughts are like music in that they only exist with the passage of time.
 
-Human communication is pure magic:
-- Input = hearing or reading words. Humans can hear and see. AI just has no senses. None.
-- Language (written, spoken) = a very primitive inexact method of communicating the vastly complex thoughts, concepts, and ideas of humans.
-- Each language has different structures for distilling / encoding meaning into written/audio form (I speak 4 languages, I know this from personal experience).
-- You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token.
-
-Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans. And in that role AI is revolutionary.
-
-Human intel is bound to time. Its like music.. a snapshot in time means nothing. 
+Written languages are an amazing invention customized to the unique capabilities of humans. 
+- They are a primitive but effective method of communicating complex thoughts, concepts, and ideas.
+- Each language has different structures for distilling / encoding meaning into written/audio form (I speak 4 languages, so I know this from personal experience).
 
 <img width="376" height="212" alt="image" src="https://github.com/user-attachments/assets/e040f51c-0861-4737-916f-b13879e66e1a" />
-
 
 <br>
 <br>
@@ -74,6 +69,11 @@ Human intel is bound to time. Its like music.. a snapshot in time means nothing.
 
 # 2 Machine (AI) intelligence
 
+Intelligence is the ability to understand things, imagine things, see relationships. Its what makes us human. AI has none of these things. None. AI's only value is as a tool for intelligent humans. And in that role AI is revolutionary.
+
+- You read words, you formulate thoughts, and you distill your response into language-specific text/words. Your thoughts are the driving force. AI (LLM TFs) just compute the next token.
+
+Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us to a more enlightened future, compare to crude brute-force clocked binary circuit algorithms
 
 AI "intel" is clocked binary computation. A clock pulse causes circuits to compute outputs from inputs.
 after enough time has passed for the output signals to reach the inputs of other circuits, the next clock pulse is generated. and so on. AI intel is simply a state machine. time itself means nothing. you can take a snapshot that reveals the entire state of the machine and its "intel".
