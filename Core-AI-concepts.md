@@ -53,7 +53,6 @@ Real intelligence is the a mystery that is
 - Hosted/incarnated exclusively (as far as we know) in brains of advanced animals. Such animals have feelings, senses (vision, hearing, touch, etc) and an awareness of one's self. AI devices do not.
 - Bound to time. Thoughts are like music in that they only exist with the passage of time. <br><br> <img width="376" height="212" alt="image" src="https://github.com/user-attachments/assets/e040f51c-0861-4737-916f-b13879e66e1a" /> 
 
-
 Written languages are an amazing invention customized to the unique capabilities of humans. 
 - They are a primitive but effective method of communicating complex thoughts, concepts, and ideas.
 - Each language has different structures for distilling / encoding meaning into written/audio form (I speak 4 languages, so I know this from personal experience).
@@ -81,9 +80,11 @@ AI "intelligence" is clocked binary computation. A clock pulse causes circuits t
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br>
 
 
-**AI is a very successful man-machine interface (MMI).** Previous MMI attempts included putting the MMI inside or near the human brain. Recently some MMI has succeeded in giving human limited control over artificial limbs and a limited sense of sight. 
+**AI is a very successful man-machine interface (MMI).** Previous MMI attempts included putting the MMI inside or near the human brain. Recently some MMI has succeeded in giving humans limited control over artificial limbs and a limited sense of sight. 
 
-Noteable is that these are based on electromagnetic fields (EMF), which I believe are a key component to the incarnation of consciousness in the brains of higher order animals. GPT: *"Why current AI succeeded. Not because we solved “thinking”. But because we used: language = already-encoded human thought."* 
+Noteable is that such MMI tech is based on electromagnetic fields (EMF), which I believe are a key component to the incarnation of intelligent consciousness in the brains of higher order animals. 
+
+*GPT: "Why current AI succeeded. Not because we solved “thinking”. But because we used: language = already-encoded human thought."* 
 
 <img width="230" height="126" alt="image" src="https://github.com/user-attachments/assets/c1b8b8aa-c33b-4cf7-b6ca-bbcdd05c4129" />
 
