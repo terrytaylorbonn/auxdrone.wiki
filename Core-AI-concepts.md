@@ -2,13 +2,13 @@
 
 <br>
 
-#### This page is a work in progress (WIP).
+- This wiki page (WIP) summarizes my take on AI (based on GPT-3).  
+- The most important thing you can take from this page: 
+  - The experts hack around with LLM TFs (transformers) until they get something to work. They then try to come up with the theories and marketing terms to explain it all (the internals of LLM design and especially TF design/training are tightly held secrets). 
+  - They then wrap the TF in an "internal agent" (the code leaked recently by Anthropic was for the iAgent I believe). Also a tightly held secret. For good reason: iAgent code exposes the severe limitations of an LLM that was hyped as almost possessing "super duper super human intelligence".
+- This page is a work in progress (WIP).
 
-<br>
-
-**LLMs are mostly black boxes. The recent Anthrophic leak revealed the reason for that.** 
-
-This wiki page (WIP) summarizes my take on AI (based on GPT-3). *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.*  
+*Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" />
 
