@@ -179,7 +179,7 @@ from 3a.2 <br>
 
 <img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
 
-<br>
+<br><br>
 
 #### S3 FFN (10^12): within TOKEN: detect from and add to hidden layer
 
@@ -195,7 +195,7 @@ in one GPT-3 layer. <br>
 
 <img width="522" height="185" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" />
 
-<br>
+<br><br>
 
 #### S4 repeat 95 times (10^14) / Simple Emergent Structure develops
 
@@ -216,7 +216,7 @@ for the 96 transformer layers, considering just: <br>
 
 <img width="450" height="245" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
-<br>
+<br><br>
 
 ### 4.1.5 S5 (after layer 96) predict next token from final hidden state (in last token)
 
@@ -228,7 +228,7 @@ https://youtu.be/wjZofJX0v4M?t=1317
  
 <img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
 
-<br>
+<br><br>
 
 ### 4.1.6 S6 Repeat the main loop
 
@@ -290,6 +290,8 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 - 2 Detectors
 
 <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
+
+<br><br>
 
 ### 4.3.1 Neurons and interconnections 
 
