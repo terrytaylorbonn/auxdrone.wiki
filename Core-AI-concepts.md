@@ -101,8 +101,8 @@ GPT: Why current AI succeeded. Not because we solved “thinking”. But because
 # 3 What is an LLM (GPT-3)
 
 An LLM is programmed (not "trained") to output a text response to text input (and recently other media). The response is a statistical approximation based on text input used to program ("train") the LLM NN ("neural" network). An LLM has 2 main components:
-    - Transformer (TF) that generates output tokens based on input tokens (the NN).
-    - Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
+- Transformer (TF) that generates output tokens based on input tokens (the NN).
+- Internal "agent". A deterministic (like Python) program loop that interfaces between the human user and the TF.
 
 from BOOK 2 18.2 Overall workflow
 
