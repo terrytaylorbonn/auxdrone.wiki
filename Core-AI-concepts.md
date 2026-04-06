@@ -145,7 +145,7 @@ The following describes the 6 main steps of the TF loop:
 
 The input tokens are converted to 12288 numbers per token (embedding).
 
-<img width="57" height="126" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
+<img width="63" height="139" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
 
 
 <br><br>
@@ -154,23 +154,19 @@ The input tokens are converted to 12288 numbers per token (embedding).
 
 ### S2 AH (10^12 FLOPs): Adjust token hidden layer based on context (from other tokens (and self))
 
+This section describes the basic. For more details see 4.2.
+
 Note: If this is the first layer (AH/FFN subloop 1 of 96) then the token embeddings are converted to hidden states. 
 
-
-Details in 4.2.
-
-The algorithm is quite complex. AHs share info between related tokens. Details in 4.2.
-
+<!-- The algorithm is quite complex. AHs share info between related tokens. Details in 4.2.
 ME: what are the total number of computations in GPT-3 for Attention heads in one layer?
-
 Total: <br>
 ≈ 1.34 × 10^12 <br>
 main multiply-add operations for attention in one layer. <br>
 Key point: For GPT-3 sized models: <br>
 •	Q/K/V and output projections dominate for moderate T  <br>
 •	T² attention term becomes dominant only for very long context <br>
-
-from 3a.2 <br>
+from 3a.2 <br> -->
 
 <img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
 
