@@ -328,9 +328,9 @@ For each y layer neuron
 - add bias
 - run GELU (??) and output as final result 
 
-<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" />
+<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" /> <br>
 
-<br>
+
 
 ### 4.3.2 Detector (example)
 
