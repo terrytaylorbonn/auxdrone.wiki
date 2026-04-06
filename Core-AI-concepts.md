@@ -248,6 +248,8 @@ Until the TF or the agent stops the generation of tokens.
 
 <img width="452" height="250" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" />
 
+<br><br>
+
 ### 4.2.1 Main steps
 
 <img width="332" height="247" alt="image" src="https://github.com/user-attachments/assets/bc254ea1-5095-4770-8eeb-08f1bef728b1" />
@@ -259,6 +261,7 @@ Until the TF or the agent stops the generation of tokens.
 
 <img width="512" height="261" alt="image" src="https://github.com/user-attachments/assets/16634665-401d-48e3-aae9-b3413b02c6cb" />
 
+<br><br>
 
 ### 4.2.2 Details (diagrams)
 
@@ -465,7 +468,7 @@ Final
 
 from BOOK 2 18.2 Overall workflow
 
-<img width="731" height="901" alt="image" src="https://github.com/user-attachments/assets/e955d37e-1ea8-4f50-9d91-21cf38b2ff1d" />
+<img width="365" height="451" alt="image" src="https://github.com/user-attachments/assets/e955d37e-1ea8-4f50-9d91-21cf38b2ff1d" />
 
 <br><br>
 
