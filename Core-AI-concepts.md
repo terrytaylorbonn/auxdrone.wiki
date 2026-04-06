@@ -87,7 +87,7 @@ after enough time has passed for the output signals to reach the inputs of other
 
 GPT: Why current AI succeeded. Not because we solved “thinking”. But because we used: language = already-encoded human thought. 
 
-<img width="330" height="180" alt="image" src="https://github.com/user-attachments/assets/c1b8b8aa-c33b-4cf7-b6ca-bbcdd05c4129" />
+<img width="230" height="126" alt="image" src="https://github.com/user-attachments/assets/c1b8b8aa-c33b-4cf7-b6ca-bbcdd05c4129" />
 
 
 <br>
