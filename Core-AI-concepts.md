@@ -31,9 +31,9 @@ This wiki page (WIP)
 
 #### Also good to know:
 
-- **6 The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed).
-- **7 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
-- **8 Training (GPT-3)**.
+- **[6 AI technical foundations](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#6-ai-technical-foundations) The last half century of development that has led to practical AI**. Its only recently become possible to implement brute-force AI computing methods (this situation is similar to how PC-based video was not possible until required computing HW for 3D graphics was developed).
+- **[7 TF versatility](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#7-tf-versatility) 7 Why LLM transformers (TFs) can be used for many types of applications** (not just for LLMs). TFs can be used for any function that (1) is too complex to model with deterministic equations and (2) can be "trained" (programmed) using massive amounts of training data.
+- **[8 TF training](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#8-tf-training) 8 Training (GPT-3)**.
   - The number one requirement for TF design is trainability.
   - Training uses complex SW tools and techniques that program TF weights and biases based on massive amounts of training text. 
   - Training is hit or miss, trial and error. Its a art. It often fails (requiring a restart from zero).
