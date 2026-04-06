@@ -145,7 +145,7 @@ The following describes the 6 main steps of the TF loop:
 
 The input tokens are converted to 12288 numbers per token (embedding).
 
-<img width="63" height="139" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
+<img width="69" height="153" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
 
 
 <br><br>
@@ -154,7 +154,7 @@ The input tokens are converted to 12288 numbers per token (embedding).
 
 ### S2 AH (10^12 FLOPs): Adjust token hidden layer based on context (from other tokens (and self))
 
-This section describes the basic. For more details see 4.2.
+This section describes the basics. For more details see 4.2.
 
 Note: If this is the first layer (AH/FFN subloop 1 of 96) then the token embeddings are converted to hidden states. 
 
@@ -175,15 +175,15 @@ from 3a.2 <br> -->
 
 ### S3 FFN (10^12 FLOPs): Within each token detect features and feed back into the token hidden layer
 
-Details in 4.3.
+This section describes the basics. For more details see 4.3.
 
-GPT: Comparison to attention <br>
+<! -- GPT: Comparison to attention <br>
 From the previous result for T = 2048: <br>
 •	attention per layer ≈ 1.34 × 10^12  <br>
 •	FFN per layer ≈ 2.47 × 10^12  <br>
 So at that context length: <br>
 FFN costs about 1.8× as much as attention <br>
-in one GPT-3 layer. <br>
+in one GPT-3 layer. <br>  -->
 
 <img width="522" height="185" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" />
 
@@ -193,22 +193,22 @@ in one GPT-3 layer. <br>
 
 ### S4 Repeat AH/FFN (total of 96 loops (10^14 FLOPs) 
 
-Simple Emergent Structure develops
+This section describes the basics. For more details see 4.4.
 
-See 4.4 for details.
+A simple emergent structure develops.
 
-Total <br>
+
+<!-- Total <br>
 ≈ 1.287e14 + 2.375e14 (MAC) <br>
 ≈ 3.662e14 <br>
 7.33e14 (FLOPS) <br>
-
 So for T = 2048: <br>
 TOTAL ≈ 366 trillion multiply-adds <br>
 for the 96 transformer layers, considering just: <br>
 •	attention projections + score/value matmuls  <br>
-•	FFN two matmuls <br>
+•	FFN two matmuls <br> -->
 
-<img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" />
+<!-- <img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" /> -->
 
 <img width="405" height="220" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
@@ -218,7 +218,7 @@ for the 96 transformer layers, considering just: <br>
 
 ### S5 (after AH/FFN layer 96): Select new token based on final hidden state of last token
 
-<img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
+<!-- <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> -->
 
 <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
