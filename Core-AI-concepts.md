@@ -120,7 +120,7 @@ This section describes the TF
 - 4.3 FFN details
 
 <br>
- 
+
 ## 4.1 MAIN LOOP (TF algorithm) (GPT-3)
 
 This section describes the AH, FFN h layer, and FFN y output layer (inference only; for training see section 6). 
@@ -133,6 +133,7 @@ The diagram below shows the general GPT-3 workflow.
  
 <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />
 
+
 ### 4.1.1 goal (create new tokens) 
 
 Following shows how the input to the TF starts out as a prompt, and then after each loop the new token (computed by the TF) is added to the input.
@@ -142,7 +143,8 @@ Following shows how the input to the TF starts out as a prompt, and then after e
 ### 4.1.2 algorithm steps 
 
 <img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" />
- 
+
+<br> 
 
 ### 4.1.3 S1 initial embedding
 
@@ -177,6 +179,8 @@ from 3a.2 <br>
 
 <img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
 
+<br>
+
 #### S3 FFN (10^12): within TOKEN: detect from and add to hidden layer
 
 Details in 4.3.
@@ -189,7 +193,9 @@ So at that context length: <br>
 FFN costs about 1.8× as much as attention <br>
 in one GPT-3 layer. <br>
 
-<img width="1044" height="369" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" />
+<img width="522" height="185" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" />
+
+<br>
 
 #### S4 repeat 95 times (10^14) / Simple Emergent Structure develops
 
@@ -210,9 +216,11 @@ for the 96 transformer layers, considering just: <br>
 
 <img width="450" height="245" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
+<br>
+
 ### 4.1.5 S5 (after layer 96) predict next token from final hidden state (in last token)
 
-<img width="797" height="197" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
+<img width="400" height="99" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" />
 
 <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
@@ -220,12 +228,14 @@ https://youtu.be/wjZofJX0v4M?t=1317
  
 <img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
 
+<br>
+
 ### 4.1.6 S6 Repeat the main loop
 
 Then start whole process all over at STEP 2.1 (with new token appended)
 Until the TF or the agent stops the generation of tokens.
 
-<img width="160" height="210" alt="image" src="https://github.com/user-attachments/assets/808a1355-2f29-4588-8e1c-ed736d3a7578" />
+<img width="80" height="105" alt="image" src="https://github.com/user-attachments/assets/808a1355-2f29-4588-8e1c-ed736d3a7578" />
 
 <br><br>
 
