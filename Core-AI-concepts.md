@@ -496,7 +496,7 @@ using neurons that
   - add bias to the sum
   - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
 
-<img width="150" height="73" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
+<img width="240" height="120" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
 
 <!-- 
 h1 (Hidden layer neuron): <br>
