@@ -251,7 +251,7 @@ The description and diagrams in this section are my own original, put together w
 
 The attention head algorithm is quite complex. it should be called "context adjustment", not "attention". But "attention" alludes to intelligent thinking, so its a better marketing hype term. 
 
-<img width="452" height="250" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" />
+<img width="452" height="250" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" /> <br><br>
 
 
 **NOTE: floating-point matrix multiply-accumulate operations to generate 1 new token**
@@ -265,7 +265,7 @@ Example: If you go from: T = 2048 to T = 1024 then: <br>
 
 
 
-<br><br>
+<br>
 
 
 
