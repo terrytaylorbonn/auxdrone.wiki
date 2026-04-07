@@ -349,13 +349,13 @@ DIAGRAM
 
 #### 2) h neurons
 
-The following equation and the diagram below define what happens in the h layer (the FFN detection layer).
+The following pseudo equation and the diagram below define what happens in the h layer (the FFN detection layer).
 
 <img width="872" height="34" alt="image" src="https://github.com/user-attachments/assets/699b0221-ddf4-4cb4-934b-d3d184830bce" />
 
 <!-- GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1] -->
 
-<img width="382" height="148" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
+<img width="230" height="90" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
 
 The following pseudo-equations sum up the h layer computations
 
@@ -383,6 +383,10 @@ The following text sums up in a different way
 
 
 #### 3) y neurons
+
+
+<img width="940" height="310" alt="image" src="https://github.com/user-attachments/assets/7d36fed2-8745-49ea-bd82-a57ce7e8ce4c" />
+
 
 The detections are merged back into the 12288 dims in the y layer.
 
