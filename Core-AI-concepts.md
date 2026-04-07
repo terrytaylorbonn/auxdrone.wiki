@@ -179,9 +179,10 @@ Key point: For GPT-3 sized models: <br>
 from 3a.2 <br> -->
 
 *Information mixing between tokens during AH*
-<img width="422" height="320" alt="image" src="https://github.com/user-attachments/assets/5f97b98d-1ac2-458e-9bb0-ba2ac76d267e" />
 
-<img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
+<img width="380" height="288" alt="image" src="https://github.com/user-attachments/assets/5f97b98d-1ac2-458e-9bb0-ba2ac76d267e" />
+
+<!-- <img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" /> -->
 
 <br><br>
 
