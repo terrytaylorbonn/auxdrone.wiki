@@ -334,6 +334,8 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 ### 4.3.1 Neurons and interconnections 
 
+<br>
+
 
 
 #### 1) overview for a single token
@@ -345,6 +347,8 @@ DIAGRAM
 
 <img width="340" height="242" alt="image" src="https://github.com/user-attachments/assets/84e6a1ab-19a0-4a9e-a1ca-853c24d7ffc3" />
 
+<br>
+
 
 
 #### 2) h neurons
@@ -355,7 +359,7 @@ The following pseudo equation and the diagram below define what happens in the h
 
 <!-- GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1] -->
 
-<img width="230" height="90" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
+<img width="345" height="135" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
 
 The following pseudo-equations sum up the h layer computations
 
@@ -368,7 +372,7 @@ finally
 - GELU ( ( x1 * W[h49152,x1] ) + ( x2 * W[h49152,x2] ) + ... ( x12288 * W[h49152,x12288] ) + b[h49152] ) ) = h49152out
 -->
 
-The following text sums up in a different way
+The following is a text description
 - For h1out
   - multiply x1 * W[h1,x1]
   - repeat for x2...x12288
@@ -378,28 +382,47 @@ The following text sums up in a different way
 - Do the same for h2out ... h49152out
 
 <!--
-<img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
+<img width="156" height="108" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
 --> 
+
+<br>
+
+
 
 
 #### 3) y neurons
 
+The following pseudo equation and the diagram below define what happens in the y layer (FFN feeds forward into the hidden layer).
+
+<img width="758" height="34" alt="image" src="https://github.com/user-attachments/assets/370a7ead-304a-4887-8c66-fa47b16cf30a" />
+
+<!-- ( W2 [12288x49152] * h_input [49152x1] ) + b [12288x1] = y [12288x1] -->
 
 <img width="940" height="310" alt="image" src="https://github.com/user-attachments/assets/7d36fed2-8745-49ea-bd82-a57ce7e8ce4c" />
 
-
 The detections are merged back into the 12288 dims in the y layer.
 
-For each y layer neuron
-- multiply h1 * W(h1) (weight)
-- repeat for h2...h49152
-- add all 49152 results
-- add bias
-- run GELU (??) and output as final result 
+The following is a text description
+- For h1out
+  - multiply x1 * W[h1,x1]
+  - repeat for x2...x12288
+  - add all 12288 results
+  - add bias
+  - run GELU and output as result as h1out
+- Do the same for h2out ... h49152out
 
-<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" /> 
+- For y1out
+  - multiply h1 * W(y1,h1) 
+  - repeat for h2...h49152
+  - add all 49152 results
+  - add bias
+  - output as final result (no GELU)
+- Do the same for y2out ... y12288out
+
+<!-- <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" /> -->
 
 <br><br>
+
 
 
 
