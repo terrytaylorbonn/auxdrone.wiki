@@ -351,7 +351,9 @@ DIAGRAM
 
 The following equation and the diagram below define what happens in the h layer (the FFN detection layer).
 
-GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1]
+<img width="872" height="34" alt="image" src="https://github.com/user-attachments/assets/699b0221-ddf4-4cb4-934b-d3d184830bce" />
+
+<!-- GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1] -->
 
 <img width="382" height="148" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
 
