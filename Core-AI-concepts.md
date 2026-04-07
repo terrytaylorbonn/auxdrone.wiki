@@ -263,8 +263,6 @@ For each layer: Attention ∝ T   +   T² <br>
 Example: If you go from: T = 2048 to T = 1024 then: <br>
 • AH computation becomes about 1/4 <br>
 
-
-
 <br>
 
 
@@ -275,13 +273,13 @@ The main purposed is to adjust a token's hidden layer values (12288 numbers) bas
 
 <img width="332" height="247" alt="image" src="https://github.com/user-attachments/assets/bc254ea1-5095-4770-8eeb-08f1bef728b1" />
 
-The diagrams below show the internals of the AH algorithm. Problem is, AH is too complex to describe good enough with such diagrams. The next section does the job.
+The diagrams below (my own) summarize the AH algorithm. But you can't understand AH from studying these diagrams (the diagrams in 4.2.2 are what you need).
 
 <img width="363" height="161" alt="image" src="https://github.com/user-attachments/assets/aebaae68-ee0c-442d-ad58-791d9789b62c" />
 
 <img width="320" height="225" alt="image" src="https://github.com/user-attachments/assets/9154c331-775d-4ebf-9e33-4b9cc4501c91" />
 
-Note that in GPT-3 the 12288 numbers were broken up in 96 "heads" of 128 numbers. The reason for this was probably because of HW limitations. Diagram below shows how the adjusted (for context) shows how at the end of AH the 96 heads are mixed. 
+Note that in GPT-3 the 12288 numbers were broken up in 96 "heads" of 128 numbers. The reason for this was probably because of HW limitations. Diagram below shows how the 96 AH heads are mixed at the end of a layer. 
 
 <img width="512" height="261" alt="image" src="https://github.com/user-attachments/assets/16634665-401d-48e3-aae9-b3413b02c6cb" />
 
@@ -291,7 +289,7 @@ Note that in GPT-3 the 12288 numbers were broken up in 96 "heads" of 128 numbers
 
 ### 4.2.2 Details (diagrams)
 
-These diagrams are my own. Created 26.0405. The numbering system is my own. The AH algorithm is quite complex, but can be understood with a bit of effort. I will sometime soon create a docx with text descriptions for the diagrams below. 
+These diagrams are my own. Created 26.0405. The numbering system is my own. The AH algorithm is quite complex, but can be understood with a bit of effort. The reason I show them here is to show that AI is brute force probability computation (not intelligence). This is why nationwide AI requires massive numbers of new nuclear power stations (and that's why nuclear power has suddenly become "safe and effective"). 
 
 <img width="292" height="264" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
 
