@@ -450,7 +450,7 @@ An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example fo
 
 The following table shows example values <br>
 
-<img width="160" height="120" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" />
+<img width="128" height="96" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" />
 
 <!--
 x1    x2    y <br> 
