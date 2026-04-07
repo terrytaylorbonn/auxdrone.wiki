@@ -204,8 +204,7 @@ FFN costs about 1.8× as much as attention <br>
 in one GPT-3 layer. <br>  -->
 
 
-
-<img width="1194" height="328" alt="image" src="https://github.com/user-attachments/assets/97dd0da7-ee5a-40ba-b3c6-05ebf879e729" />
+<img width="597" height="328" alt="image" src="https://github.com/user-attachments/assets/97dd0da7-ee5a-40ba-b3c6-05ebf879e729" />
 
 
 *Detect token patterns / update token vectors (simple demo: 2 inputs, 1 output; detect XOR pattern)*
