@@ -150,7 +150,7 @@ The following describes the 6 main steps of the TF main loop:
 
 At the beginning of the loop, each token is converted to an embedding, which is the initial 12288 numbers per token based only on the token ("token" = minimal part of a word that represents meaning). For GPT-3 there are about 50K tokens in the entire vocabulary. 
 
-<img width="69" height="153" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
+<img width="76" height="168" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
 
 Note: These 12288 numbers can be FP16 or BF16 (on GPUs) sometimes FP32 internally (for accumulation). FP = floating point. GPT insists on calling these numbers "vectors", a term you will run into constantly. You will see videos about LLMs with arrows depicting vectors in something like "meaning hyperspace". They are therefore often referred to as token "dimensions" (dims). I usually refer to them simply as "numbers". 
 
@@ -194,7 +194,11 @@ For FFN details see 4.3.
 Note the following:
 - (10^12 FLOPs)
 
+*Detect token patterns / update token vectors (simple demo: 2 inputs, 1 output; detect XOR pattern)*
 
+<img width="597" height="328" alt="image" src="https://github.com/user-attachments/assets/97dd0da7-ee5a-40ba-b3c6-05ebf879e729" />
+
+<!-- <img width="522" height="185" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" /> -->
 <!-- GPT: Comparison to attention <br>
 From the previous result for T = 2048: <br>
 •	attention per layer ≈ 1.34 × 10^12  <br>
@@ -203,24 +207,24 @@ So at that context length: <br>
 FFN costs about 1.8× as much as attention <br>
 in one GPT-3 layer. <br>  -->
 
-
-*Detect token patterns / update token vectors (simple demo: 2 inputs, 1 output; detect XOR pattern)*
-
-<img width="597" height="328" alt="image" src="https://github.com/user-attachments/assets/97dd0da7-ee5a-40ba-b3c6-05ebf879e729" />
-
-<!-- <img width="522" height="185" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" /> -->
-
 <br><br>
 
 
 
-### S4 Repeat AH/FFN (total of 96 loops (10^14 FLOPs) 
+### S4 Repeat AH/FFN (total of 96 loops 
 
-This section describes the basics. For more details see 4.4.
+For emergent structure details see 4.4.
 
-A simple emergent structure develops.
+Note: 
+- A simple emergent structure (ES) develops in each token as the layers progress from 1 to 96.
+- The final ES for the last token is used to generate the probability list for the next token (used for selection in S5).
+- (10^14 FLOPs)
 
+*Emergent structure for a token after final layer 96 (GPT depiction)"
 
+<img width="405" height="220" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
+
+<!-- <img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" /> -->
 <!-- Total <br>
 ≈ 1.287e14 + 2.375e14 (MAC) <br>
 ≈ 3.662e14 <br>
@@ -230,10 +234,6 @@ TOTAL ≈ 366 trillion multiply-adds <br>
 for the 96 transformer layers, considering just: <br>
 •	attention projections + score/value matmuls  <br>
 •	FFN two matmuls <br> -->
-
-<!-- <img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" /> -->
-
-<img width="405" height="220" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
 <br><br>
 
