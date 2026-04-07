@@ -358,6 +358,10 @@ For each h layer neuron
 - add bias
 - run GELU and output as result
 
+
+
+<img width="382" height="148" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
+
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
 
 
