@@ -449,14 +449,14 @@ An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example fo
 <img width="264" height="66" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
 
 The following table shows example values <br>
-<img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" />
+<img width=160" height="120" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" />
 
-
+<!--
 x1    x2    y <br> 
 0     0     0 <br>
 0     1     1 <br>
 1     0     1 <br>
-1     1     0 <br>
+1     1     0 <br> -->
 
  
 
@@ -471,13 +471,14 @@ diagram: boolean xor using simple gates
 
 The following table shows example values <br>
 
-<img width="104" height="60" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" />
+<img width="208" height="120" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" />
 
+<!--
 x1  x2  h1  h2  y <br>
 0   0   0   1   0 <br>
 0   1   0   0   1 <br>
 1   0   0   0   1 <br>
-1   1   1   0   0 <br>
+1   1   1   0   0 <br> -->
 
 <br>
 
@@ -495,7 +496,7 @@ using neurons that
   - add bias to the sum
   - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
 
-<img width="300" height="146" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
+<img width="150" height="73" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
 
 <!-- 
 h1 (Hidden layer neuron): <br>
