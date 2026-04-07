@@ -342,6 +342,9 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 - Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288).
 
 DIAGRAM 
+
+<img width="617" height="439" alt="image" src="https://github.com/user-attachments/assets/84e6a1ab-19a0-4a9e-a1ca-853c24d7ffc3" />
+
  
 <img width="247" height="200" alt="image" src="https://github.com/user-attachments/assets/d85bc5c9-8c55-4f78-929d-3d4142370d64" />
 
