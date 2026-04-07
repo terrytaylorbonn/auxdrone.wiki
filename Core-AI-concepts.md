@@ -133,7 +133,7 @@ Each GPT-3 TF main loop creates a new token that is then appended to the next lo
 <br><br>
 
 The following describes the 6 main steps of the TF main loop:
-- S1 Create initial embedding 
+- S1 Create initial embedding (once only for each new token generation)
 - S2 AH (for more details see 4.2)
 - S3 FFN (for more details see 4.3)
 - S4 Repeat AH/FFN (total of 96 subloops)
@@ -148,7 +148,7 @@ The following describes the 6 main steps of the TF main loop:
 
 ### S1 Create initial embedding 
 
-At the beginning of the loop, each token is converted to an embedding, which is the initial 12288 numbers per token based only on the token (part of a word). For GPT-3 there are about 50K tokens which represent the entire vocabulary. 
+At the beginning of the loop, each token is converted to an embedding, which is the initial 12288 numbers per token based only on the token ("token" = minimal part of a word that represents meaning). For GPT-3 there are about 50K tokens in the entire vocabulary. 
 
 <img width="69" height="153" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
 
@@ -157,14 +157,14 @@ Note: These 12288 numbers can be FP16 or BF16 (on GPUs) sometimes FP32 internall
 <br><br>
 
 
+### S2 AH (attention heads): Mix information between tokens.
 
-### S2 AH (10^12 FLOPs): Create (first loop) / refine the token hidden layer based on context (from other tokens (and self))
+For AH details see 4.2. 
 
-This section describes the basics. For more details see 4.2.
-
-If this is the first loop, the token embedding is converted to a "hidden layer" 
-
-Note: If this is the first layer (AH/FFN subloop 1 of 96) then the token embeddings are converted to hidden states. 
+Note the following: 
+- An attention head refers to 128 vector sections of the 12288 vectors (96 AHs x 128 vectors = 12288). During most of the computation of attention, mixing only occurs between the AH's of tokens. Mixing between token AH's only occurs at the end of the AH layer. This was done in GPT-3 because of computational limitations.  
+- One "layer" (loop) of AH can require up to 10^12 FLOPs of computation (for 2048 tokens, the max for GPT-3).
+- After being modified in the first layer AH, a token's 12288 numbers (vectors) are referred to as the token "hidden states", the layer is called a "hidden layer". This is because the values are now "hidden" from the external world (they are on the GPU). Something like that.
 
 <!-- The algorithm is quite complex. AHs share info between related tokens. Details in 4.2.
 ME: what are the total number of computations in GPT-3 for Attention heads in one layer?
@@ -175,6 +175,8 @@ Key point: For GPT-3 sized models: <br>
 •	Q/K/V and output projections dominate for moderate T  <br>
 •	T² attention term becomes dominant only for very long context <br>
 from 3a.2 <br> -->
+
+*Information mixing between tokens during AH*
 
 <img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
 
