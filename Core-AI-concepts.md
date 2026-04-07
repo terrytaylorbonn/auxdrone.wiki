@@ -356,13 +356,15 @@ GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1]
 <img width="382" height="148" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
 
 The following pseudo-equations sum up the h layer computations
+
+<img width="959" height="83" alt="image" src="https://github.com/user-attachments/assets/a29a7903-48d6-47e7-98ee-12c5db328aa3" />
+
+<!-- 
 - GELU ( ( x1 * W[h1,x1]     ) + ( x2 * W[h1,x2]     ) + ... ( x12288 * W[h1,x12288]     ) + b[h1]     ) ) = h1out
 - GELU ( ( x1 * W[h2,x1]     ) + ( x2 * W[h2,x2]     ) + ... ( x12288 * W[h2,x12288]     ) + b[h2]     ) ) = h2out
 finally    
 - GELU ( ( x1 * W[h49152,x1] ) + ( x2 * W[h49152,x2] ) + ... ( x12288 * W[h49152,x12288] ) + b[h49152] ) ) = h49152out
-
-<img width="959" height="83" alt="image" src="https://github.com/user-attachments/assets/a29a7903-48d6-47e7-98ee-12c5db328aa3" />
-
+-->
 
 The following text sums up in a different way
 - For h1out
