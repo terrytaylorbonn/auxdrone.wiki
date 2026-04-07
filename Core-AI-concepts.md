@@ -222,13 +222,27 @@ for the 96 transformer layers, considering just: <br>
 
 ### S5 (after AH/FFN layer 96): Select new token based on final hidden state of last token
 
+softmax( Wu[50257×12288] · h[12288×1] + b[50257×1] ) = probabilities over all tokens
+
+GPT: If you want your “short list” phrasing <br>
+softmax( Wu · h + b ) → probabilities → pick top tokens
+
+GPT: Even tighter (best version) <br>
+Wu maps the hidden state to one score per token,
+softmax converts scores into probabilities.
+
+GPT: One-line summary <br> 
+Final layer = combine features → score all tokens → normalize to probabilities
+
+
 <!-- <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> -->
 
 <img width="600" height="137" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
-https://youtu.be/wjZofJX0v4M?t=1317 
- 
-<img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" />
+<img width="425" height="153" alt="image" src="https://github.com/user-attachments/assets/891722a8-9e12-485a-a545-8bd24d44fa29" />
+
+<!-- https://youtu.be/wjZofJX0v4M?t=1317 
+<img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" /> -->
 
 <br><br>
 
