@@ -361,7 +361,8 @@ The following pseudo-equations sum up the h layer computations
 finally    
 - GELU ( ( x1 * W[h49152,x1] ) + ( x2 * W[h49152,x2] ) + ... ( x12288 * W[h49152,x12288] ) + b[h49152] ) ) = h49152out
 
-<img width="478" height="42" alt="image" src="https://github.com/user-attachments/assets/0acf9583-5260-47f3-8728-0b38d7fc06c9" />
+<img width="959" height="83" alt="image" src="https://github.com/user-attachments/assets/a29a7903-48d6-47e7-98ee-12c5db328aa3" />
+
 
 The following text sums up in a different way
 - For h1out
