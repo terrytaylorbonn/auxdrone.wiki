@@ -2,6 +2,8 @@
 
 <br>
 
+*This wiki page is a work in progress (WIP). The diagrams are not perfect and won't be anytime soon. My main concern is conceptual and technical accuracy (much of the content is my original material). My main focus currently right now is creating [AI apps](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) (Agentic AI) demos.*  
+
 This wiki page (WIP) focuses on
 - **LLMs**: Summarizes my take on AI LLMs (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models). Much of the material is my original.   
 - **Inference:** Focuses on the mechanics (code, algorithms, math, etc) of GPT-3 inference (run-time prompt processing) while avoiding hype and marketing terms. ML engineers experiment with everything while trying to improve LLM TF (transformer) capabilities and performance. When something works, they come up with theories and marketing terms that are sometimes a bit overdone.  
