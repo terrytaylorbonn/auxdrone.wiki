@@ -239,7 +239,7 @@ Final layer = combine features → score all tokens → normalize to probabiliti
 
 <img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
 
-<img width="468" height="168" alt="image" src="https://github.com/user-attachments/assets/891722a8-9e12-485a-a545-8bd24d44fa29" />
+<img width="468" height="168" alt="image" src="https://github.com/user-attachments/assets/891722a8-9e12-485a-a545-8bd24d44fa29" /> <br>
 
 <!-- https://youtu.be/wjZofJX0v4M?t=1317 
 <img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" /> -->
