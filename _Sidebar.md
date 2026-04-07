@@ -8,7 +8,7 @@
 -->
 
 
-**[AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)** 26.0406
+**[AI concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)** 26.0407
 
 **Phase 4 [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
