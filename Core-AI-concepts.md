@@ -157,7 +157,7 @@ Note: These 12288 numbers can be FP16 or BF16 (on GPUs) sometimes FP32 internall
 <br><br>
 
 
-### S2 AH (attention heads): Mix information between tokens.
+### S2 AH (attention heads): Mix information between tokens
 
 For AH details see 4.2. 
 
@@ -187,9 +187,13 @@ from 3a.2 <br> -->
 <br><br>
 
 
-### S3 FFN (10^12 FLOPs): Within each token detect features and feed back into the token hidden layer
+### S3 FFN: Detect token patterns / update token vectors
 
-This section describes the basics. For more details see 4.3.
+For FFN details see 4.3.
+
+Note the following:
+- (10^12 FLOPs)
+
 
 <!-- GPT: Comparison to attention <br>
 From the previous result for T = 2048: <br>
@@ -198,6 +202,9 @@ From the previous result for T = 2048: <br>
 So at that context length: <br>
 FFN costs about 1.8× as much as attention <br>
 in one GPT-3 layer. <br>  -->
+
+
+*Detect token patterns / update token vectors (for simple 2 input, 2 detections, 1 output example / XOR pattern between inputs)*
 
 <img width="522" height="185" alt="image" src="https://github.com/user-attachments/assets/2f2f80ed-5c2e-4e83-af76-59b7b2f017b1" />
 
