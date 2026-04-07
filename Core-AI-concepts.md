@@ -245,15 +245,15 @@ https://youtu.be/wjZofJX0v4M?t=1317
 
 ## 4.2 AHs
 
-1.3x10^14 floating-point matrix multiply-accumulate operations to generate 1 new token.
-2048 is the max context window, not a fixed computation size.
-Actual compute depends on actual token count.
-For each layer: Attention ∝ T   +   T²
-• Q/K/V projections scale like T 
-• attention score matrix and weighted sum scale like T² 
-Example: If you go from: T = 2048 to T = 1024 then:
-• FFN becomes about 1/2 
-• attention quadratic part becomes about 1/4 
+**floating-point matrix multiply-accumulate operations to generate 1 new token**
+
+MAX = 1.3x10^14 floating-point matrix multiply-accumulate operations to generate 1 new token with 2048 input tokens (GPT-3). <br>
+However, this depends on input token count.  <br>
+For each layer: Attention ∝ T   +   T² <br>
+• Q/K/V projections scale like T  <br>
+• attention score matrix and weighted sum scale like T² <br> 
+Example: If you go from: T = 2048 to T = 1024 then: <br>
+• AH computation becomes about 1/4 
 
 
 
