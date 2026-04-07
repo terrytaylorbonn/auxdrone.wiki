@@ -1,4 +1,4 @@
-26.0406 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0407 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -244,6 +244,18 @@ https://youtu.be/wjZofJX0v4M?t=1317
 <!-- AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH -->
 
 ## 4.2 AHs
+
+1.3x10^14 floating-point matrix multiply-accumulate operations to generate 1 new token.
+2048 is the max context window, not a fixed computation size.
+Actual compute depends on actual token count.
+For each layer: Attention ∝ T   +   T²
+• Q/K/V projections scale like T 
+• attention score matrix and weighted sum scale like T² 
+Example: If you go from: T = 2048 to T = 1024 then:
+• FFN becomes about 1/2 
+• attention quadratic part becomes about 1/4 
+
+
 
 
 See [__ziptieai_BOOK2_LLM_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 for details.
