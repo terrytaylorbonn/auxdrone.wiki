@@ -162,7 +162,9 @@ Note: These 12288 numbers can be FP16 or BF16 (on GPUs) sometimes FP32 internall
 For AH details see 4.2. 
 
 Note the following: 
-- An attention head refers to 128 vector sections of the 12288 vectors (96 AHs x 128 vectors = 12288). During most of the computation of attention, mixing only occurs between the AH's of tokens. Mixing between token AH's only occurs at the end of the AH layer. This was done in GPT-3 because of computational limitations.  
+- An attention head refers to 128 vector sections of the 12288 vectors (96 AHs x 128 vectors = 12288). AH's were split up in GPT-3 because of computational limitations (this is an excellent example of how AI performance is limited by computational power). 
+- During most of the computation of attention, mixing only occurs selectively between the AH's of tokens (black arrow in diagram below)
+- Mixing between token AH's (red arrows in diagram below) only occurs at the end of the AH layer.  
 - One "layer" (loop) of AH can require up to 10^12 FLOPs of computation (for 2048 tokens, the max for GPT-3).
 - After being modified in the first layer AH, a token's 12288 numbers (vectors) are referred to as the token "hidden states", the layer is called a "hidden layer". This is because the values are now "hidden" from the external world (they are on the GPU). Something like that.
 
@@ -177,6 +179,7 @@ Key point: For GPT-3 sized models: <br>
 from 3a.2 <br> -->
 
 *Information mixing between tokens during AH*
+<img width="422" height="320" alt="image" src="https://github.com/user-attachments/assets/5f97b98d-1ac2-458e-9bb0-ba2ac76d267e" />
 
 <img width="378" height="265" alt="image" src="https://github.com/user-attachments/assets/feb77b03-d729-4a93-a13f-1292afa9c545" />
 
