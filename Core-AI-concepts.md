@@ -217,10 +217,12 @@ For emergent structure details see 4.4.
 
 Note: 
 - A simple emergent structure (ES) develops in each token as the layers progress from 1 to 96.
+- The concepts (what I can the "storyline") in the ES become more high level with each layer.
+- The structure for ES develops during training independent of direct human design.
 - The final ES for the last token is used to generate the probability list for the next token (used for selection in S5).
 - (10^14 FLOPs)
 
-*Emergent structure for a token after final layer 96 (GPT depiction)"
+*Emergent structure for a token after final layer 96 (GPT depiction; TODO: create better diagram)"
 
 <img width="405" height="220" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
@@ -239,7 +241,7 @@ for the 96 transformer layers, considering just: <br>
 
 
 
-### S5 (after AH/FFN layer 96): Select new token based on final hidden state of last token
+### S5 (after AH/FFN layer 96): Select new token based on final hidden state EM of last token
 
 softmax( Wu[50257×12288] · h[12288×1] + b[50257×1] ) = probabilities over all tokens
 
