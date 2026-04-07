@@ -375,9 +375,9 @@ The following text sums up in a different way
   - run GELU and output as result as h1out
 - Do the same for h2out ... h49152out
 
-
+<!--
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
-
+--> 
 
 
 #### 3) y neurons
