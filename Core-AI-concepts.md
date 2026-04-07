@@ -115,9 +115,9 @@ An LLM is programmed (not "trained") to output a text response to text input (an
 <img width="173" height="305" alt="image" src="https://github.com/user-attachments/assets/5f885272-83c9-4f10-afca-cac013ba9b42" />
 
 This section describes the (GPT-3) TF
-- 4.1 Main loop
-- 4.2 AH (attention heads)
-- 4.3 FFN (feed forwar networks)
+  - [4.1 TF main loop](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#41-tf-main-loop), 
+  - [4.2 AHs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#42-ahs) ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings"), and
+  - [4.3 FFNs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#43-ffns) ("feed forward networks") that modify the hidden layer within individual tokens.
 
 <br>
 
