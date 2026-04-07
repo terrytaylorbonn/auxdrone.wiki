@@ -396,7 +396,8 @@ The following pseudo equation and the diagram below define what happens in the y
 
 <!-- ( W2 [12288x49152] * h_input [49152x1] ) + b [12288x1] = y [12288x1] -->
 
-<img width="470" height="160" alt="image" src="https://github.com/user-attachments/assets/7d36fed2-8745-49ea-bd82-a57ce7e8ce4c" />
+<img width="428" height="147" alt="image" src="https://github.com/user-attachments/assets/f41e9664-3ccc-4f99-83ee-b4aaccb61bed" />
+
 
 The detections are merged back into the 12288 dims in the y layer.
 
