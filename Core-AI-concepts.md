@@ -534,16 +534,20 @@ y = h1 NOR h2 <br>
 result: <br>
 y = x1 XOR x2 <br>
 -->
- 
-diagram: h1, h2 as f ( x1, x2)
+
+
+*h1, h2 as f ( x1, x2)*
 
 <img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" /> <br>
 
-diagram: y1 as f (h1, h2)
+*y1 as f (h1, h2)*
  
 <img width="285" height="173" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" /> <br>
 
-What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
+ME: What the diagrams above show is that in our very primitive demo the output is replaced by the XOR detection of the 2 inputs. In reality, each y can have up to 49152 inputs.  
+
+GPT: The demo shows the output being replaced by an XOR detection. In a real FFN, each output dimension is a different weighted sum
+of up to 49152 detected patterns.
 
 <br><br>
 
