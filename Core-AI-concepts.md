@@ -419,9 +419,22 @@ The following is a text description
 
 ### 4.3.2 Detector (example)
 
+#### Below: Various text from GPT. I am still trying to distill the gist from GPT's verbose confusing answers.
+
+The FFN hidden layer h **detects** patterns in the input.
+The FFN output layer y adds up the detected patterns to form the updated vector for the token.
+The token now contains more context and extracted patterns.
+
+FFN = detect patterns → combine them into a new representation
+W1 builds detectors
+GELU activates them
+W2 mixes them differently for each output dimension
+
+The FFN replaces the input with a new vector built from detected patterns.
+
 A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors.
 
-This section describes detector with an example.  **Many of the concepts and diagrams in this section are my original.**
+#### in any case, Understanding how the FFN detects is best described by an example. 
 
 <br>
 
@@ -431,16 +444,20 @@ This section describes detector with an example.  **Many of the concepts and dia
 
 An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
 
-diagram: boolean xor gate
+*Boolean xor gate*
 
 <img width="264" height="66" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
 
 The following table shows example values <br>
+<img width="80" height="60" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" />
+
+
 x1    x2    y <br> 
 0     0     0 <br>
 0     1     1 <br>
 1     0     1 <br>
 1     1     0 <br>
+
  
 
 
@@ -453,13 +470,16 @@ diagram: boolean xor using simple gates
 <img width="374" height="126" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
 
 The following table shows example values <br>
+
+<img width="104" height="60" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" />
+
 x1  x2  h1  h2  y <br>
 0   0   0   1   0 <br>
 0   1   0   0   1 <br>
 1   0   0   0   1 <br>
 1   1   1   0   0 <br>
 
-
+<br>
 
 #### 3) ai neuron xor using additive gates
 
@@ -475,12 +495,17 @@ using neurons that
   - add bias to the sum
   - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
 
+<img width="150" height="73" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
+
 h1 (Hidden layer neuron): <br>
 input x1 with W(h1.x1) = 1 <br>
 input x2 with W(h1.x2) = 1 <br>
 bias = -1 <br> 
 GELU <br>
 h1 = x1 AND x2 <br>
+
+<img width="157" height="74" alt="image" src="https://github.com/user-attachments/assets/636000b4-c955-4074-90b3-5db30b499c64" />
+
 
 h2: <br>
 input x1 with W(h2.x1) = -1 <br>
@@ -489,12 +514,19 @@ bias = +1 <br>
 GELU <br>
 h2 = x1 NOR x2 <br>
 
+<img width="153" height="60" alt="image" src="https://github.com/user-attachments/assets/7b4cc5b7-28df-404b-ba71-7d3941994b39" />
+
+
+
 y (output layer neuron): <br>
 input h1 with W(y.h1) = -1 <br>
 input h2 with W(y.h2) = -1 <br>
 bias = +0.5 <br>
 GELU (?)<br>
 y = h1 NOR h2 <br>
+
+<img width="163" height="56" alt="image" src="https://github.com/user-attachments/assets/53e13302-bf2a-4792-9e29-bbe17fd88d7a" />
+
 
 result: <br>
 y = x1 XOR x2 <br>
