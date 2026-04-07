@@ -349,18 +349,27 @@ DIAGRAM
 
 #### 2) h neurons
 
-The h neurons perform detection (detection is explained later).
+The following equation and the diagram below define what happens in the h layer (the FFN detection layer).
 
-For each h layer neuron
-- multiply x1 * W(x1) (weight)
-- repeat for x2...x12288
-- add all 12288 results
-- add bias
-- run GELU and output as result
-
-
+GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1]
 
 <img width="382" height="148" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
+
+The following pseudo-equations sum up the h layer computations
+- GELU ( ( x1 * W[h1,x1]     ) + ( x2 * W[h1,x2]     ) + ... ( x12288 * W[h1,x12288]     ) + b[h1]     ) ) = h1out
+- GELU ( ( x1 * W[h2,x1]     ) + ( x2 * W[h2,x2]     ) + ... ( x12288 * W[h2,x12288]     ) + b[h2]     ) ) = h2out
+finally    
+- GELU ( ( x1 * W[h49152,x1] ) + ( x2 * W[h49152,x2] ) + ... ( x12288 * W[h49152,x12288] ) + b[h49152] ) ) = h49152out
+
+The following text sums up in a different way
+- For h1out
+  - multiply x1 * W[h1,x1]
+  - repeat for x2...x12288
+  - add all 12288 results
+  - add bias
+  - run GELU and output as result as h1out
+- Do the same for h2out ... h49152out
+
 
 <img width="311" height="217" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
 
