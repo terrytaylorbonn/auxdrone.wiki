@@ -495,41 +495,42 @@ using neurons that
   - add bias to the sum
   - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
 
-<img width="150" height="73" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
+<img width="300" height="146" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
 
+<!-- 
 h1 (Hidden layer neuron): <br>
 input x1 with W(h1.x1) = 1 <br>
 input x2 with W(h1.x2) = 1 <br>
 bias = -1 <br> 
 GELU <br>
-h1 = x1 AND x2 <br>
+h1 = x1 AND x2 <br>  -->
 
-<img width="157" height="74" alt="image" src="https://github.com/user-attachments/assets/636000b4-c955-4074-90b3-5db30b499c64" />
+<img width="314" height="148" alt="image" src="https://github.com/user-attachments/assets/636000b4-c955-4074-90b3-5db30b499c64" />
 
-
-h2: <br>
+<!-- h2: <br>
 input x1 with W(h2.x1) = -1 <br>
 input x2 with W(h2.x2) = -1 <br>
 bias = +1 <br>
 GELU <br>
-h2 = x1 NOR x2 <br>
+h2 = x1 NOR x2 <br> -->
 
-<img width="153" height="60" alt="image" src="https://github.com/user-attachments/assets/7b4cc5b7-28df-404b-ba71-7d3941994b39" />
+<img width="306" height="120" alt="image" src="https://github.com/user-attachments/assets/7b4cc5b7-28df-404b-ba71-7d3941994b39" />
 
-
-
+<!--
 y (output layer neuron): <br>
 input h1 with W(y.h1) = -1 <br>
 input h2 with W(y.h2) = -1 <br>
 bias = +0.5 <br>
 GELU (?)<br>
 y = h1 NOR h2 <br>
+-->
 
 <img width="163" height="56" alt="image" src="https://github.com/user-attachments/assets/53e13302-bf2a-4792-9e29-bbe17fd88d7a" />
 
-
+<!--
 result: <br>
 y = x1 XOR x2 <br>
+-->
  
 diagram: h1, h2 as f ( x1, x2)
 
