@@ -126,7 +126,7 @@ This section describes inference (token creation, not training) for the GPT-3 TF
 Each GPT-3 TF main loop creates a new token that is then appended to the next loop [ prompt + response ]. The following diagram shows the 3 main functions of the main loop:
 - (1) AH (attention heads). Sharing context info between tokens.
 - (2) FFN (feed forward network). Detecting and injecting meaning within a token.
-- (3) After doing (1) and (2) 96 times: Generating a new token (based on extensive statistical data stored in the last token). 
+- (3) After doing (1) and (2) 96 times: Generating a new token (based on extensive statistical data (the "emergent structure") stored in the last token). 
 
 <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" /> <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
 
@@ -134,10 +134,10 @@ Each GPT-3 TF main loop creates a new token that is then appended to the next lo
 
 The following describes the 6 main steps of the TF main loop:
 - S1 Create initial embedding 
-- S2 AH
-- S3 FFN 
+- S2 AH (for more details see 4.2)
+- S3 FFN (for more details see 4.3)
 - S4 Repeat AH/FFN (total of 96 subloops)
-- S5 (after layer 96) Select new token
+- S5 (after layer 96) Select new token based on the emergent structure (for more details see 4.4)
 - S6 Repeat the main loop (at S2) (with new token added) 
 
 <!-- <br><br> <img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" /> -->
@@ -146,20 +146,23 @@ The following describes the 6 main steps of the TF main loop:
 
 
 
-### S1 Create initial embedding
+### S1 Create initial embedding 
 
-The input tokens are converted to 12288 numbers per token (embedding).
+At the beginning of the loop, each token is converted to an embedding, which is the initial 12288 numbers per token based only on the token (part of a word). For GPT-3 there are about 50K tokens which represent the entire vocabulary. 
 
 <img width="69" height="153" alt="image" src="https://github.com/user-attachments/assets/1a5f2c78-c229-4edf-8699-753683589453" />
 
+Note: These 12288 numbers can be FP16 or BF16 (on GPUs) sometimes FP32 internally (for accumulation). FP = floating point. GPT insists on calling these numbers "vectors", a term you will run into constantly. You will see videos about LLMs with arrows depicting vectors in something like "meaning hyperspace". They are therefore often referred to as token "dimensions" (dims). I usually refer to them simply as "numbers". 
 
 <br><br>
 
 
 
-### S2 AH (10^12 FLOPs): Adjust token hidden layer based on context (from other tokens (and self))
+### S2 AH (10^12 FLOPs): Create (first loop) / refine the token hidden layer based on context (from other tokens (and self))
 
 This section describes the basics. For more details see 4.2.
+
+If this is the first loop, the token embedding is converted to a "hidden layer" 
 
 Note: If this is the first layer (AH/FFN subloop 1 of 96) then the token embeddings are converted to hidden states. 
 
