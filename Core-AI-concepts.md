@@ -471,7 +471,7 @@ diagram: boolean xor using simple gates
 
 The following table shows example values <br>
 
-<img width="208" height="120" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" />
+<img width="161" height="96" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" />
 
 <!--
 x1  x2  h1  h2  y <br>
@@ -496,7 +496,8 @@ using neurons that
   - add bias to the sum
   - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
 
-<img width="240" height="120" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" />
+<img width="240" height="120" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" /> <br>
+
 
 <!-- 
 h1 (Hidden layer neuron): <br>
@@ -506,7 +507,7 @@ bias = -1 <br>
 GELU <br>
 h1 = x1 AND x2 <br>  -->
 
-<img width="314" height="148" alt="image" src="https://github.com/user-attachments/assets/636000b4-c955-4074-90b3-5db30b499c64" />
+<img width="250" height="120" alt="image" src="https://github.com/user-attachments/assets/636000b4-c955-4074-90b3-5db30b499c64" /> <br>
 
 <!-- h2: <br>
 input x1 with W(h2.x1) = -1 <br>
@@ -515,7 +516,7 @@ bias = +1 <br>
 GELU <br>
 h2 = x1 NOR x2 <br> -->
 
-<img width="306" height="120" alt="image" src="https://github.com/user-attachments/assets/7b4cc5b7-28df-404b-ba71-7d3941994b39" />
+<img width="241" height="96" alt="image" src="https://github.com/user-attachments/assets/7b4cc5b7-28df-404b-ba71-7d3941994b39" /> <br>
 
 <!--
 y (output layer neuron): <br>
@@ -526,7 +527,7 @@ GELU (?)<br>
 y = h1 NOR h2 <br>
 -->
 
-<img width="163" height="56" alt="image" src="https://github.com/user-attachments/assets/53e13302-bf2a-4792-9e29-bbe17fd88d7a" />
+<img width="163" height="56" alt="image" src="https://github.com/user-attachments/assets/53e13302-bf2a-4792-9e29-bbe17fd88d7a" /> <br>
 
 <!--
 result: <br>
@@ -535,11 +536,11 @@ y = x1 XOR x2 <br>
  
 diagram: h1, h2 as f ( x1, x2)
 
-<img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" />
+<img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" /> <br>
 
 diagram: y1 as f (h1, h2)
  
-<img width="285" height="173" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" />
+<img width="285" height="173" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" /> <br>
 
 What the diagrams above show is that our additive gates will perform the (rough) equivalent to an XOR gate. There is much more explanation to write here (TODO). 
 
