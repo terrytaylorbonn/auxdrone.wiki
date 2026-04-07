@@ -419,11 +419,22 @@ The following is a text description
 
 ### 4.3.2 Detector (example)
 
-#### Below: Various text from GPT. I am still trying to distill the gist from GPT's verbose confusing answers.
 
-The FFN hidden layer h **detects** patterns in the input.
-The FFN output layer y adds up the detected patterns to form the updated vector for the token.
-The token now contains more context and extracted patterns.
+GPT does not get it the right summary for this section until I suggest something near the correct answer.
+
+ME: The FFN hidden layer h **detects** patterns in the input (x1....x12288).
+The FFN output layer y uses the detected patterns to create new values for all token dimensions (y1...y12288).
+
+GPT1: The FFN hidden layer h detects patterns in the input (x1...x12288).
+The FFN output layer y combines the detected patterns
+to produce new values for all token dimensions (y1...y12288).
+
+GPT2: The hidden layer builds detectors.
+The output layer combines those detectors into a new representation.
+
+In any case, Understanding how the FFN detects is best described by an example. 
+
+<!--The token now contains more context and extracted patterns.
 
 FFN = detect patterns → combine them into a new representation
 W1 builds detectors
@@ -432,9 +443,8 @@ W2 mixes them differently for each output dimension
 
 The FFN replaces the input with a new vector built from detected patterns.
 
-A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors.
+A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors. -->
 
-#### in any case, Understanding how the FFN detects is best described by an example. 
 
 <br>
 
