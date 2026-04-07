@@ -343,7 +343,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 DIAGRAM 
 
-<img width="308" height="220" alt="image" src="https://github.com/user-attachments/assets/84e6a1ab-19a0-4a9e-a1ca-853c24d7ffc3" />
+<img width="340" height="242" alt="image" src="https://github.com/user-attachments/assets/84e6a1ab-19a0-4a9e-a1ca-853c24d7ffc3" />
 
 
 
