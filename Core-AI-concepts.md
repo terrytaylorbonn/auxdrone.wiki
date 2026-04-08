@@ -272,19 +272,15 @@ Final layer = combine features → score all tokens → normalize to probabiliti
 <!-- https://youtu.be/wjZofJX0v4M?t=1317 
 <img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" /> -->
 
-ME: A token is chosen (typically the closest match, but if the "temperature" option is used, then could be a less close match token.
+A token is chosen (typically the closest match, but if the "temperature" option is used, then could be a less close match token.
 
-GPT1: Here’s a cleaner, more precise version: <br>
-A token is selected from the probability distribution
-(typically the highest-probability token, or a sampled token when temperature is used).
-
-GPT2: Even shorter <br>
-The next token is either the highest-probability choice
-or a sampled choice based on temperature.
-
-GPT3: Slightly more explicit (still clean) <br>
-A token is chosen from the probabilities:
-either the top token (argmax) or a sampled token when temperature is applied.
+GPT summaries (3 versions of my statement above):
+- GPT1: Here’s a cleaner, more precise version: <br>
+A token is selected from the probability distribution (typically the highest-probability token, or a sampled token when temperature is used).
+- GPT2: Even shorter <br>
+The next token is either the highest-probability choice or a sampled choice based on temperature.
+- GPT3: Slightly more explicit (still clean) <br>
+A token is chosen from the probabilities: either the top token (argmax) or a sampled token when temperature is applied.
 
 
 
