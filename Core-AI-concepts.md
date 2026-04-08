@@ -392,8 +392,8 @@ These diagrams (26.0405) give the required detail. The AH algorithm is quite com
 ## 4.3 FFNs 
 
 The FFN detects meanings or patterns in the 12288 dimensions for each token. This section discusses
-- 1 Neurons and interconnections
-- 2 Detectors
+- 4.3.1 Neurons and interconnections
+- 4.3.2 Detectors
 
 <img width="560" height="270" alt="image" src="https://github.com/user-attachments/assets/15976313-8b57-4062-876f-f7364c465420" />
 
