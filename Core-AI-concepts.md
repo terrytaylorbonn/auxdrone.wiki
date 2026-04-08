@@ -2,7 +2,7 @@
 
 <br>
 
-*This wiki page is a work in progress (WIP). My main focus for this page is conceptual and technical accuracy (most of the text/diagrams below are my (and GPT's) original material). But my main priority is creating AI app (Agentic AI) [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap).*
+*This wiki page is a permanent work in progress (WIP). My main focus for this page is conceptual and technical accuracy (most of the text/diagrams below are my (and GPT's) original material). I work on it occassionally (my main priority right now is creating AI app (Agentic AI) [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)).*
 
 <br>
 
