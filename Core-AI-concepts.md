@@ -557,6 +557,10 @@ x1  x2  h1  h2  y <br>
 The h and y neurons will serve as our "additive" gates. That means that you have 12K or 49K inputs, each of which is multiplied by a weight and **added** to the internal sum. Add the bias ot the sum, then do GELU and output.
 
 diagram: neuron xor
+
+
+<img width="603" height="292" alt="image" src="https://github.com/user-attachments/assets/64cd4d8c-dfca-4a9b-ab6e-4e3153695917" />
+
  
 <img width="478" height="165" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
 
