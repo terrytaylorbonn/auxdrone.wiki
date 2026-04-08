@@ -250,10 +250,13 @@ for the 96 transformer layers, considering just: <br>
 
 After AH/FFN layer 96 the emergent structure has reached completion (because it was trained on 96 layers; if the LLM had been trained on 97 layers, we'd need 97 layers during inference). Now it time to generate the last token.
 
-<img width="490" height="77" alt="image" src="https://github.com/user-attachments/assets/2b9cda96-06e1-443a-a43b-51cb7f5b5b53" />
+<img width="540" height="84" alt="image" src="https://github.com/user-attachments/assets/ceaa0a8d-b226-42b2-a694-9cb6013d48f1" />
 
 
-<!-- <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> 
+
+<!-- 
+<img width="540" height="84" alt="image" src="https://github.com/user-attachments/assets/2b9cda96-06e1-443a-a43b-51cb7f5b5b53" />
+<img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> 
 <img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />-->
 
 The following diagram shows how the probabilities of each vocabulary tokens (50257 total) as the next token are computed. 
@@ -301,7 +304,9 @@ Note:
 - Otherwise repeat the main loop starting at S1 (with new token appended).
   - Computation starts with a "clean slate" because the algorithm fails otherwise (this is the only way they could get the algorithm to work). 
 
-<img width="80" height="105" alt="image" src="https://github.com/user-attachments/assets/808a1355-2f29-4588-8e1c-ed736d3a7578" />
+
+<img width="540" height="84" alt="image" src="https://github.com/user-attachments/assets/99f82e4c-40af-4ef7-881b-1f1036823b3f" />
+
 
 <br><br>
 
