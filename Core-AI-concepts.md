@@ -310,14 +310,15 @@ Note:
 
 ## 4.2 AHs
 
-See [__ziptieai_BOOK2_LLM_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 for details.
+*See [\_\_ziptieai_BOOK2_LLM_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) section 17.1.1 for details (a bit outdated, but with details).*
 
-The description and diagrams in this section are my own original (with help from GPT). Diagram below shows where AH is located in the overall TF algorithm.
+*AH in the TF algorithm*
 
+<img width="620" height="297" alt="image" src="https://github.com/user-attachments/assets/338ec060-e8e1-403b-8c8d-597fa9a275f8" />
 
-<img width="452" height="250" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" /> <br><br>
+<!-- -------- <img width="452" height="250" alt="image" src="https://github.com/user-attachments/assets/3e543062-afed-45ad-a218-743324c92af7" /> <br><br> --------------------- -->
 
-The attention head algorithm should be called "context adjustment", not "attention". But "attention" alludes to intelligent thinking, so its a better marketing hype term. The algorithm is the result of experimentation (researchers tried everthing, and this is what worked).
+The AH algorithm performs "context adjustment" ("attention" suggest intelligence, so its better marketing term). The algorithm is the result of extensive experimentation (researchers tried everything, and this is what worked best).
 
 **Floating-point matrix multiply-accumulate operations to generate 1 new token**
 MAX = 1.3x10^14 floating-point matrix multiply-accumulate operations to generate 1 new token with 2048 input tokens (GPT-3). <br>
