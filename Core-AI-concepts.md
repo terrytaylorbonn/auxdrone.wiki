@@ -564,7 +564,7 @@ The h and y neurons serve as our "additive" gates. That means
 
 *AI neuron XOR*
 
-<img width="603" height="292" alt="image" src="https://github.com/user-attachments/assets/64cd4d8c-dfca-4a9b-ab6e-4e3153695917" />
+<img width="603" height="292" alt="image" src="https://github.com/user-attachments/assets/64cd4d8c-dfca-4a9b-ab6e-4e3153695917" /> <br>
 
 <!-- -------------------------------------- 
 <img width="478" height="165" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
@@ -603,7 +603,7 @@ GELU (?)<br>
 y = h1 NOR h2 <br>
 ----------------------------------------------  -->
 
-<img width="163" height="56" alt="image" src="https://github.com/user-attachments/assets/53e13302-bf2a-4792-9e29-bbe17fd88d7a" /> <br>
+<img width="163" height="56" alt="image" src="https://github.com/user-attachments/assets/53e13302-bf2a-4792-9e29-bbe17fd88d7a" /> <br><br>
 
 <!-- -------------------------------------------
 result: <br>
@@ -619,9 +619,11 @@ y = x1 XOR x2 <br>
  
 <img width="285" height="173" alt="image" src="https://github.com/user-attachments/assets/18c25d11-f19c-4dd0-9e08-05ff9f33a176" /> <br>
 
+<!-- ---------------------------------------------------
 ME: What the diagrams above show is that in our very primitive demo the output is replaced by the XOR detection of the 2 inputs. In reality, each y can have up to 49152 inputs.  
+--------------------------------------------------- -->
 
-GPT: The demo shows the output being replaced by an XOR detection. In a real FFN, each output dimension is a different weighted sum
+The demo shows the output being replaced by an XOR detection. In a real FFN, each output dimension is a different weighted sum
 of up to 49152 detected patterns.
 
 <br><br>
