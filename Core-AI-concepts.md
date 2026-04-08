@@ -224,12 +224,12 @@ Note:
 - The final ES for the last token is used to generate the probability list for the next token (used for selection in S5).
 - (10^14 FLOPs)
 
-*Emergent structure for a token after final layer 96 (GPT depiction; TODO: create better diagram)"
+*Emergent structure for a token after final layer 96 (GPT depiction; TODO: create better diagram)"*
 
 <img width="405" height="220" alt="image" src="https://github.com/user-attachments/assets/0a41476d-a7af-4e67-91ac-eff7c1530b42" />
 
-<!-- <img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" /> -->
-<!-- Total <br>
+<!-- ---------------- <img width="135" height="85" alt="image" src="https://github.com/user-attachments/assets/8b9bd57e-6dba-4ce6-b991-5385671932f4" /> 
+Total <br>
 ≈ 1.287e14 + 2.375e14 (MAC) <br>
 ≈ 3.662e14 <br>
 7.33e14 (FLOPS) <br>
@@ -237,7 +237,7 @@ So for T = 2048: <br>
 TOTAL ≈ 366 trillion multiply-adds <br>
 for the 96 transformer layers, considering just: <br>
 •	attention projections + score/value matmuls  <br>
-•	FFN two matmuls <br> -->
+•	FFN two matmuls <br> ----------------------------------------------  -->
 
 <br><br>
 
@@ -245,49 +245,46 @@ for the 96 transformer layers, considering just: <br>
 
 ### S5 Select new token based on the last token final emergent structure (12288 numbers)
 
-After AH/FFN layer 96 the emergent structure has reached completion (because it was trained on 96 layers; if the LLM had been trained on 97 layers, we'd need 97 layers during inference). Now it time to generate the last token.
+After AH/FFN layer 96 the emergent structure has reached completion (because it was trained on 96 layers; if the LLM had been trained on 97 layers, we'd need 97 layers during inference). Now its time to 
+- (1) generate a probability for each vocabulary token that it should be the new token and
+- (2) select a token as the new token.
 
 <img width="540" height="84" alt="image" src="https://github.com/user-attachments/assets/ceaa0a8d-b226-42b2-a694-9cb6013d48f1" />
 
-
-
-<!-- 
-<img width="540" height="84" alt="image" src="https://github.com/user-attachments/assets/2b9cda96-06e1-443a-a43b-51cb7f5b5b53" />
+<!-- ----------- <img width="540" height="84" alt="image" src="https://github.com/user-attachments/assets/2b9cda96-06e1-443a-a43b-51cb7f5b5b53" />
 <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> 
-<img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />-->
+<img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" /> ------------  -->
 
-The following diagram shows how the probabilities of each vocabulary tokens (50257 total) as the next token are computed. 
+The following equation and diagram shows how the probabilities of each vocabulary tokens (50257 total) as the next token are computed. Basically 
+1. Wu maps the hidden state to one score (logit) per token  
+1. A bias is added to each score  
+1. Softmax converts the scores into probabilities
 
-<!-- softmax( Wu[50257×12288] · h[12288×1] + b[50257×1] ) = probabilities over all tokens -->
 
-<img width="784" height="26" alt="image" src="https://github.com/user-attachments/assets/c9f11c89-73f6-4703-b6d2-6cd6fbcb2412" />
-
+<!-- ---------------  softmax( Wu[50257×12288] · h[12288×1] + b[50257×1] ) = probabilities over all tokens 
 GPT summaries (3 versions):
 - GPT: If you want your “short list” phrasing <br>
 softmax( Wu · h + b ) → probabilities → pick top tokens
 - GPT: Even tighter (best version) <br>
-Wu maps the hidden state to one score per token,
-softmax converts scores into probabilities.
 - GPT: One-line summary <br> 
-Final layer = combine features → score all tokens → normalize to probabilities
+Final layer = combine features → score all tokens → normalize to probabilities ----------------------   -->
 
+<img width="784" height="26" alt="image" src="https://github.com/user-attachments/assets/c9f11c89-73f6-4703-b6d2-6cd6fbcb2412" />
 
 <img width="468" height="168" alt="image" src="https://github.com/user-attachments/assets/891722a8-9e12-485a-a545-8bd24d44fa29" /> <br>
 
 <!-- https://youtu.be/wjZofJX0v4M?t=1317 
 <img width="600" height="305" alt="image" src="https://github.com/user-attachments/assets/25a3da19-9f85-4941-a974-c3056b016949" /> -->
 
-A token is chosen (typically the closest match, but if the "temperature" option is used, then could be a less close match token.
+A token is chosen from the probabilities: either the top token (argmax) or a sampled token when temperature is applied.
 
-GPT summaries (3 versions of my statement above):
+<!-- --------------- GPT summaries (3 versions of my statement above):
 - GPT1: Here’s a cleaner, more precise version: <br>
 A token is selected from the probability distribution (typically the highest-probability token, or a sampled token when temperature is used).
 - GPT2: Even shorter <br>
 The next token is either the highest-probability choice or a sampled choice based on temperature.
 - GPT3: Slightly more explicit (still clean) <br>
-A token is chosen from the probabilities: either the top token (argmax) or a sampled token when temperature is applied.
-
-
+A token is chosen from the probabilities: either the top token (argmax) or a sampled token when temperature is applied. ---------------------- -->
 
 <br><br>
 
