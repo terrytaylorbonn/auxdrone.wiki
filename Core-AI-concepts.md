@@ -2,7 +2,7 @@
 
 <br>
 
-*This wiki page is a permanent work in progress (WIP).*
+*This wiki page is a work in progress (WIP).*
 
 <br>
 
@@ -11,7 +11,7 @@ This wiki page (WIP) focuses on
 - **Inference:** Focuses on the mechanics (code, algorithms, math, etc) of GPT-3 inference (run-time prompt processing) while avoiding hype and marketing terms. ML engineers experiment with everything while trying to improve LLM TF (transformer) capabilities and performance. When something works, they come up with theories and marketing terms that are sometimes a bit overdone.  
 - **Training:** Only touches on basic (TF) training concepts. Training is quite important, but also quite complex and probably something you will never do. The main constraint of TF (transformer) design is training convergence. 
 
-*About terminology: The very term "artificial intelligence" is a marketing term. AI is a revolutionary tool, but has no intelligence (and no "thinking", no "hallucinations", no "training", etc etc). Terminology in general for AI is a major challenge for the uninitiated. Examples of what you will encounter on this page: "Attention heads" (AHs) that have nothing to do with attention, feed forward networks (FFNs) that dont feed anything, token "vector" (just 12288 numbers), "hyperspace", "embeddings", "hidden states", "hidden layers", etc etc. When you chat with AI (GPT, Claude, GEMINI, etc) they only repeat what they have been "trained" on (the official lingo). Explaining terminology in detail (and getting it right) is still a TODO for this page.*
+*Note: AI terminology is a challenge. "Attention heads" (AHs) that have nothing to do with attention, feed forward networks (FFNs) that dont feed anything, token "vector" (just 12288 numbers), "hyperspace", "embeddings", "hidden states", "hidden layers", etc etc. When you chat with AI tools (GPT, Claude, GEMINI, etc) they only use the official lingo. I use simple terms wherever possible.*
 
 <!-- *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" /> -->
