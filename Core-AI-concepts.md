@@ -393,7 +393,7 @@ These diagrams (26.0405) give the required detail. The AH algorithm is quite com
 
 The FFN detects meanings or patterns in the 12288 dimensions for each token. This section discusses
 - 4.3.1 Neurons and interconnections
-- 4.3.2 Detectors
+- 4.3.2 Detector example
 
 <img width="560" height="270" alt="image" src="https://github.com/user-attachments/assets/15976313-8b57-4062-876f-f7364c465420" />
 
@@ -409,7 +409,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 
 
-#### 1) Overview of neurons (single token)
+#### 4.3.1.1 Overview of neurons (single token)
 
 - Each of 12288 token hidden layer dimensions (floating point numbers x1...x12288) are input to each of 49152 h layer detector neurons (h1... h49152).
 - Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288) (for the single token).
@@ -420,7 +420,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 
 
-#### 2) h (hidden layer) neurons (detection)
+#### 4.3.1.2 h (hidden layer) neurons (detection)
 
 The following pseudo equation and the diagram below define what happens in the h layer (the FFN detection layer).
 
@@ -459,7 +459,7 @@ The following is a text description
 
 
 
-#### 3) y (output layer) neurons
+#### 4.3.1.3 y (output layer) neurons
 
 The detections are merged back into the 12288 dims in the y layer. The following pseudo equation and the diagram below define what happens in the y layer (adding back into the hidden layer).
 
@@ -485,7 +485,7 @@ The following is a text description
 
 
 
-### 4.3.2 Detector (example)
+### 4.3.2 Detector example
 
 
 GPT does not get it the right summary for this section until I suggest something near the correct answer.
@@ -518,7 +518,7 @@ A hidden layer turns a problem that cannot be solved by adding inputs into one t
 
 
 
-#### 1) boolean XOR 
+#### 4.3.2.1 boolean XOR 
 
 An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
 
@@ -540,7 +540,7 @@ x1    x2    y <br>
  
 
 
-#### 2) boolean XOR using "simple" gates
+#### 4.3.2.2 boolean XOR using "simple" gates
 
 The reason for doing it this way is that to implement an XOR in the FFN we dont have the AI gate equivalents of an XOR.  We need to use "simple" gates (I am not sure what else to call them).
 
@@ -561,7 +561,7 @@ x1  x2  h1  h2  y <br>
 
 <br>
 
-#### 3) ai neuron xor using additive gates
+#### 4.3.2.3 ai neuron xor using additive gates
 
 The h and y neurons will serve as our "additive" gates. That means that you have 12K or 49K inputs, each of which is multiplied by a weight and **added** to the internal sum. Add the bias ot the sum, then do GELU and output.
 
