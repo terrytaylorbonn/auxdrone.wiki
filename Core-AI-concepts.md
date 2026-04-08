@@ -128,7 +128,10 @@ Each GPT-3 TF main loop creates a new token that is then appended to the next lo
 - (2) FFN (feed forward network). Detecting and injecting meaning within a token.
 - (3) After doing (1) and (2) 96 times: Generating a new token (based on extensive statistical data (the "emergent structure") stored in the last token). 
 
-<img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" /> <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
+
+<img width="508" height="243" alt="image" src="https://github.com/user-attachments/assets/4030015d-e36f-483d-b91f-236102bb3dc9" /> <img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
+
+<!-- <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />  -->
 
 <br><br>
 
