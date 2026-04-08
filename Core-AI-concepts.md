@@ -353,14 +353,11 @@ Note that in GPT-3 the token hidden layer (12288 numbers) was divided into 96 at
 
 The diagrams below (my own) summarize the AH algorithm. A great overview, but an incomplete explanation. 
 
-
 <img width="363" height="161" alt="image" src="https://github.com/user-attachments/assets/aebaae68-ee0c-442d-ad58-791d9789b62c" />
 
 <img width="320" height="225" alt="image" src="https://github.com/user-attachments/assets/9154c331-775d-4ebf-9e33-4b9cc4501c91" />
 
-
 The following diagrams give the real detailed required for understanding. 
-
 
 These diagrams (26.0405) give the required detail. The AH algorithm is quite complex, but can be understood with a bit of effort. The reason I show them here is not to suggest you learn these details, but to show how AI is brute force probability computation (not intelligence). I plan to add text to these diagrams in the near future.
 
@@ -397,7 +394,9 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 <img width="560" height="270" alt="image" src="https://github.com/user-attachments/assets/15976313-8b57-4062-876f-f7364c465420" />
 
-<!-- -------- <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" /> --- -->
+<!-- ------------------------------------------
+<img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" /> 
+-------------------------------------------------------- -->
 
 <br><br>
 
@@ -419,14 +418,15 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 
 
-
 #### 4.3.1.2 h (hidden layer) neurons (detection)
 
 The following pseudo equation and the diagram below define what happens in the h layer (the FFN detection layer).
 
 <img width="872" height="34" alt="image" src="https://github.com/user-attachments/assets/699b0221-ddf4-4cb4-934b-d3d184830bce" />
 
-<!-- GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1] -->
+<!-- ---------------------------------------
+GELU ( ( W1 [49152x12288] * x_input [12288x1] ) + b [49152x1] ) = h [49152x1] 
+------------------------------------------ -->
 
 <img width="380" height="148" alt="image" src="https://github.com/user-attachments/assets/b89a7cfc-4f58-42a0-beaf-0c8e4023d7ff" />
 
@@ -434,12 +434,12 @@ The following pseudo-equations sum up the h layer computations
 
 <img width="959" height="83" alt="image" src="https://github.com/user-attachments/assets/a29a7903-48d6-47e7-98ee-12c5db328aa3" />
 
-<!-- 
+<!-- ------------------------------------------------
 - GELU ( ( x1 * W[h1,x1]     ) + ( x2 * W[h1,x2]     ) + ... ( x12288 * W[h1,x12288]     ) + b[h1]     ) ) = h1out
 - GELU ( ( x1 * W[h2,x1]     ) + ( x2 * W[h2,x2]     ) + ... ( x12288 * W[h2,x12288]     ) + b[h2]     ) ) = h2out
 finally    
 - GELU ( ( x1 * W[h49152,x1] ) + ( x2 * W[h49152,x2] ) + ... ( x12288 * W[h49152,x12288] ) + b[h49152] ) ) = h49152out
--->
+-----------------------------------------  -->
 
 The following is a text description
 - For h1out
@@ -450,9 +450,9 @@ The following is a text description
   - run GELU and output as result as h1out
 - Do the same for h2out ... h49152out
 
-<!--
+<!-- -------------------------------------
 <img width="156" height="108" alt="image" src="https://github.com/user-attachments/assets/7da92cab-c4ec-400b-a824-a7532c6033d6" />
---> 
+------------------------------------- --> 
 
 <br>
 
@@ -465,7 +465,9 @@ The detections are merged back into the 12288 dims in the y layer. The following
 
 <img width="758" height="34" alt="image" src="https://github.com/user-attachments/assets/370a7ead-304a-4887-8c66-fa47b16cf30a" />
 
-<!-- ( W2 [12288x49152] * h_input [49152x1] ) + b [12288x1] = y [12288x1] -->
+<!-- ----------------------------
+( W2 [12288x49152] * h_input [49152x1] ) + b [12288x1] = y [12288x1] 
+---------------------------------- -->
 
 <img width="428" height="147" alt="image" src="https://github.com/user-attachments/assets/f41e9664-3ccc-4f99-83ee-b4aaccb61bed" />
 
@@ -478,86 +480,75 @@ The following is a text description
   - output as final result (no GELU)
 - Do the same for y2out ... y12288out
 
-<!-- <img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" /> -->
+<!-- -------------------------------------
+<img width="245" height="249" alt="image" src="https://github.com/user-attachments/assets/1fc85e81-320b-4c9d-bc49-d8d21d4f5546" /> 
+--------------------------------------- -->
 
 <br><br>
 
 
 
-
 ### 4.3.2 Detector example
 
-
-GPT does not get it the right summary for this section until I suggest something near the correct answer.
-
-ME: The FFN hidden layer h **detects** patterns in the input (x1....x12288).
-The FFN output layer y uses the detected patterns to create new values for all token dimensions (y1...y12288).
-
-GPT1: The FFN hidden layer h detects patterns in the input (x1...x12288).
+The FFN hidden layer h detects patterns in the input (x1...x12288).
 The FFN output layer y combines the detected patterns
 to produce new values for all token dimensions (y1...y12288).
 
+The best way to really understand whats really happening is a simplified example. 
+
+<!-- ---------------------- GPT does not get it the right summary for this section until I suggest something near the correct answer.
+ME: The FFN hidden layer h **detects** patterns in the input (x1....x12288).
+The FFN output layer y uses the detected patterns to create new values for all token dimensions (y1...y12288).
 GPT2: The hidden layer builds detectors.
-The output layer combines those detectors into a new representation.
+The output layer combines those detectors into a new representation. -- -------------------------->
 
-In any case, Understanding how the FFN detects is best described by an example. 
-
-<!--The token now contains more context and extracted patterns.
-
+<!-- ------------------------------- The token now contains more context and extracted patterns.
 FFN = detect patterns → combine them into a new representation
 W1 builds detectors
 GELU activates them
 W2 mixes them differently for each output dimension
-
 The FFN replaces the input with a new vector built from detected patterns.
-
-A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors. -->
-
+A hidden layer turns a problem that cannot be solved by adding inputs into one that can — by first building detectors. -------------------- -->
 
 <br>
 
 
 
-#### 4.3.2.1 boolean XOR 
+#### 4.3.2.1 Boolean XOR 
 
-An XOR is used to detect when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such an relationship between 2 dims for a token. 
+An XOR is makes a detection (outputs 1) when only 1 of 2 inputs is 1. This is a good example for FFN dectors which are often used to detect such mutually exclusive relationships between token hidden layers numbers (12288). 
 
 *Boolean xor gate*
 
 <img width="264" height="66" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
 
-The following table shows example values <br>
-
 <img width="128" height="96" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" />
 
-<!--
+<!-- --------------------------------
 x1    x2    y <br> 
 0     0     0 <br>
 0     1     1 <br>
 1     0     1 <br>
-1     1     0 <br> -->
+1     1     0 <br> ---------------------------- -->
 
  
 
+#### 4.3.2.2 Boolean XOR using "simple" gates (no mutual exclusion)
 
-#### 4.3.2.2 boolean XOR using "simple" gates
+Mutual exclusion (XOR) is not possible with a single AI neuron. But AND and NOR are possible. So the XOR needs to be built with AND and XOR gates.
 
-The reason for doing it this way is that to implement an XOR in the FFN we dont have the AI gate equivalents of an XOR.  We need to use "simple" gates (I am not sure what else to call them).
-
-diagram: boolean xor using simple gates
+*Boolean XOR using simple gates*
   
 <img width="374" height="126" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
 
-The following table shows example values <br>
-
 <img width="161" height="96" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" />
 
-<!--
+<!-- -----------------------------------
 x1  x2  h1  h2  y <br>
 0   0   0   1   0 <br>
 0   1   0   0   1 <br>
 1   0   0   0   1 <br>
-1   1   1   0   0 <br> -->
+1   1   1   0   0 <br> ---------------------------  -->
 
 <br>
 
