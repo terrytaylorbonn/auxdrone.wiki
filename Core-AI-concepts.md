@@ -409,10 +409,10 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 
 
-#### 1) overview for a single token
+#### 1) Overview of neurons (single token)
 
 - Each of 12288 token hidden layer dimensions (floating point numbers x1...x12288) are input to each of 49152 h layer detector neurons (h1... h49152).
-- Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288).
+- Each 49152 detector neuron outputs (h1... h49152) is input to each of 12288 y layer output neurons (y1...y12288) (for the single token).
 
 <img width="340" height="242" alt="image" src="https://github.com/user-attachments/assets/84e6a1ab-19a0-4a9e-a1ca-853c24d7ffc3" /> <br>
 
@@ -420,7 +420,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 
 
 
-#### 2) h neurons
+#### 2) h (hidden layer) neurons (detection)
 
 The following pseudo equation and the diagram below define what happens in the h layer (the FFN detection layer).
 
@@ -459,18 +459,15 @@ The following is a text description
 
 
 
-#### 3) y neurons
+#### 3) y (output layer) neurons
 
-The following pseudo equation and the diagram below define what happens in the y layer (FFN feeds forward into the hidden layer).
+The detections are merged back into the 12288 dims in the y layer. The following pseudo equation and the diagram below define what happens in the y layer (adding back into the hidden layer).
 
 <img width="758" height="34" alt="image" src="https://github.com/user-attachments/assets/370a7ead-304a-4887-8c66-fa47b16cf30a" />
 
 <!-- ( W2 [12288x49152] * h_input [49152x1] ) + b [12288x1] = y [12288x1] -->
 
 <img width="428" height="147" alt="image" src="https://github.com/user-attachments/assets/f41e9664-3ccc-4f99-83ee-b4aaccb61bed" />
-
-
-The detections are merged back into the 12288 dims in the y layer.
 
 The following is a text description
 - For y1out
