@@ -395,7 +395,7 @@ The FFN detects meanings or patterns in the 12288 dimensions for each token. Thi
 - 1 Neurons and interconnections
 - 2 Detectors
 
-<img width="625" height="306" alt="image" src="https://github.com/user-attachments/assets/15976313-8b57-4062-876f-f7364c465420" />
+<img width="560" height="270" alt="image" src="https://github.com/user-attachments/assets/15976313-8b57-4062-876f-f7364c465420" />
 
 <!-- -------- <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" /> --- -->
 
