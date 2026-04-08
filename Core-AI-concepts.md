@@ -137,8 +137,8 @@ The following describes the 6 main steps of the TF main loop:
 - S2 AH (for more details see 4.2)
 - S3 FFN (for more details see 4.3)
 - S4 Repeat AH/FFN (total of 96 subloops)
-- S5 (after layer 96) Select new token based on the emergent structure (for more details see 4.4)
-- S6 Repeat the main loop (at S2) (with new token added) 
+- S5 S5 Select new token based on the last token final emergent structure (12288 numbers) (for more details see 4.4)
+- S6 Repeat the main loop (at S2) (with new token added to the prompt + current answer as the TF input) 
 
 <!-- <br><br> <img width="535" height="79" alt="image" src="https://github.com/user-attachments/assets/ee901582-7acb-4c78-9298-db022bd09c00" /> -->
 
@@ -289,10 +289,13 @@ either the top token (argmax) or a sampled token when temperature is applied.
 
 
 
-### S6 Repeat the main loop (until stop occurs)
+### S6 Repeat the main loop (at S2) (until stop occurs)
 
+Note:
+- The new (computed) token is added to the original prompt + current (computed) response tokens to be become the new TF input.
 - End token generation if the TF detects a stop condition or agent commands to stop.
 - Otherwise repeat the main loop starting at S1 (with new token appended).
+  - Computation starts with a "clean slate" because the algorithm fails otherwise (this is the only way they could get the algorithm to work). 
 
 <img width="80" height="105" alt="image" src="https://github.com/user-attachments/assets/808a1355-2f29-4588-8e1c-ed736d3a7578" />
 
