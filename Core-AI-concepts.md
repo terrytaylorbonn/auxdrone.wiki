@@ -250,9 +250,11 @@ for the 96 transformer layers, considering just: <br>
 
 After AH/FFN layer 96 the emergent structure has reached completion (because it was trained on 96 layers; if the LLM had been trained on 97 layers, we'd need 97 layers during inference). Now it time to generate the last token.
 
-<!-- <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> -->
+<img width="490" height="77" alt="image" src="https://github.com/user-attachments/assets/2b9cda96-06e1-443a-a43b-51cb7f5b5b53" />
 
-<img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
+
+<!-- <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> 
+<img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />-->
 
 The following diagram shows how the probabilities of each vocabulary tokens (50257 total) as the next token are computed. 
 
