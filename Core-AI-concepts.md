@@ -2,9 +2,7 @@
 
 <br>
 
-*This wiki page is a work in progress (WIP). My main focus currently is* 
-- *Conceptual and technical accuracy of this page (most of the text/diagrams below are my (and GPT's) original material).*
-- *Creating AI app (Agentic AI) [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap).*  
+*This wiki page is a work in progress (WIP). My main focus for this page is conceptual and technical accuracy (most of the text/diagrams below are my (and GPT's) original material). But my main priority is creating AI app (Agentic AI) [demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap).*
 
 <br>
 
@@ -131,9 +129,6 @@ Each GPT-3 TF main loop creates a new token that is then appended to the next lo
 
 <img width="559" height="267" alt="image" src="https://github.com/user-attachments/assets/4030015d-e36f-483d-b91f-236102bb3dc9" />
 <img width="500" height="111" alt="image" src="https://github.com/user-attachments/assets/3eec9d80-bc22-4328-9b94-480b18129475" />
-
-
-<img width="432" height="132" alt="image" src="https://github.com/user-attachments/assets/700d838f-0be3-4eac-bc6a-5eaab13edc59" />
 
 <!-- <img width="430" height="268" alt="image" src="https://github.com/user-attachments/assets/4f979bad-9894-4c4f-a023-b298362489b0" />  -->
 
