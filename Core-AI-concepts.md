@@ -522,7 +522,7 @@ An XOR is makes a detection (outputs 1) when only 1 of 2 inputs is 1. This is a 
 
 <img width="264" height="66" alt="image" src="https://github.com/user-attachments/assets/1c6cb915-d7e9-4664-ac6b-e4d8c20f87f2" />
 
-<img width="128" height="96" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" />
+<img width="128" height="96" alt="image" src="https://github.com/user-attachments/assets/73f2f394-4334-4c69-a1f8-3419889fa214" /> <br><br>
 
 <!-- --------------------------------
 x1    x2    y <br> 
@@ -541,7 +541,7 @@ Mutual exclusion (XOR) is not possible with a single AI neuron. But AND and NOR 
   
 <img width="374" height="126" alt="image" src="https://github.com/user-attachments/assets/97c6ae12-da64-4625-8543-49d473ae8e4b" />
 
-<img width="161" height="96" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" />
+<img width="161" height="96" alt="image" src="https://github.com/user-attachments/assets/e601b9d8-da60-4785-aa28-57bd74f0fcd6" /> <br><br>
 
 <!-- -----------------------------------
 x1  x2  h1  h2  y <br>
@@ -550,7 +550,7 @@ x1  x2  h1  h2  y <br>
 1   0   0   0   1 <br>
 1   1   1   0   0 <br> ---------------------------  -->
 
-<br>
+
 
 #### 4.3.2.3 ai neuron xor using additive gates
 
