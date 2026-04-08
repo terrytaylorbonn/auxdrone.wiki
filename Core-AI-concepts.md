@@ -245,24 +245,27 @@ for the 96 transformer layers, considering just: <br>
 
 ### S5 Select new token based on the last token final emergent structure (12288 numbers)
 
-(after AH/FFN layer 96) 
-
-softmax( Wu[50257×12288] · h[12288×1] + b[50257×1] ) = probabilities over all tokens
-
-GPT: If you want your “short list” phrasing <br>
-softmax( Wu · h + b ) → probabilities → pick top tokens
-
-GPT: Even tighter (best version) <br>
-Wu maps the hidden state to one score per token,
-softmax converts scores into probabilities.
-
-GPT: One-line summary <br> 
-Final layer = combine features → score all tokens → normalize to probabilities
-
+After AH/FFN layer 96 the emergent structure has reached completion (because it was trained on 96 layers; if the LLM had been trained on 97 layers, we'd need 97 layers during inference). Now it time to generate the last token.
 
 <!-- <img width="320" height="80" alt="image" src="https://github.com/user-attachments/assets/e39ef708-b2c5-4416-ab0b-cf9167f1ee99" /> -->
 
 <img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/e21ac1f3-8dc0-4db8-a42c-f13cbdb0a2a2" />
+
+The following diagram shows how the probabilities of each vocabulary tokens (50257 total) as the next token are computed. 
+
+<!-- softmax( Wu[50257×12288] · h[12288×1] + b[50257×1] ) = probabilities over all tokens -->
+
+<img width="784" height="26" alt="image" src="https://github.com/user-attachments/assets/c9f11c89-73f6-4703-b6d2-6cd6fbcb2412" />
+
+GPT summaries (3 versions):
+- GPT: If you want your “short list” phrasing <br>
+softmax( Wu · h + b ) → probabilities → pick top tokens
+- GPT: Even tighter (best version) <br>
+Wu maps the hidden state to one score per token,
+softmax converts scores into probabilities.
+- GPT: One-line summary <br> 
+Final layer = combine features → score all tokens → normalize to probabilities
+
 
 <img width="468" height="168" alt="image" src="https://github.com/user-attachments/assets/891722a8-9e12-485a-a545-8bd24d44fa29" /> <br>
 
