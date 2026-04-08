@@ -495,6 +495,7 @@ The FFN output layer y combines the detected patterns
 to produce new values for all token dimensions (y1...y12288).
 
 The best way to really understand whats really happening is a simplified example. 
+Most of this demo is my original.
 
 <!-- ---------------------- GPT does not get it the right summary for this section until I suggest something near the correct answer.
 ME: The FFN hidden layer h **detects** patterns in the input (x1....x12288).
@@ -552,61 +553,62 @@ x1  x2  h1  h2  y <br>
 
 
 
-#### 4.3.2.3 ai neuron xor using additive gates
+#### 4.3.2.3 AI neuron XOR using additive gates
 
-The h and y neurons will serve as our "additive" gates. That means that you have 12K or 49K inputs, each of which is multiplied by a weight and **added** to the internal sum. Add the bias ot the sum, then do GELU and output.
+The h and y neurons serve as our "additive" gates. That means 
+- 12K (h) or 49K (y) inputs
+- multiple all inputs by a weight and **add** to the internal sum 
+- add a bias to the sum
+- (h only) do GELU 
+- output
 
-diagram: neuron xor
-
+*AI neuron XOR*
 
 <img width="603" height="292" alt="image" src="https://github.com/user-attachments/assets/64cd4d8c-dfca-4a9b-ab6e-4e3153695917" />
 
- 
+<!-- -------------------------------------- 
 <img width="478" height="165" alt="image" src="https://github.com/user-attachments/assets/e54bbd50-db6c-477b-b2fe-b9854e3a60da" />
+---------------------------------------------- -->
 
-We want an XOR FFN
-using neurons that 
-  - add the weighted inputs 
-  - add bias to the sum
-  - (h only) output non-linear (detection only) outputs (0 or 1, not -1)
+The following describes in detail:
 
 <img width="240" height="120" alt="image" src="https://github.com/user-attachments/assets/349a9e45-4311-4c86-bf70-47b5f60fde06" /> <br>
 
-
-<!-- 
+<!-- ------------------------------------------
 h1 (Hidden layer neuron): <br>
 input x1 with W(h1.x1) = 1 <br>
 input x2 with W(h1.x2) = 1 <br>
 bias = -1 <br> 
 GELU <br>
-h1 = x1 AND x2 <br>  -->
+h1 = x1 AND x2 <br> ----------------------------------- -->
 
 <img width="250" height="120" alt="image" src="https://github.com/user-attachments/assets/636000b4-c955-4074-90b3-5db30b499c64" /> <br>
 
-<!-- h2: <br>
+<!-- ------------------------------
+h2: <br>
 input x1 with W(h2.x1) = -1 <br>
 input x2 with W(h2.x2) = -1 <br>
 bias = +1 <br>
 GELU <br>
-h2 = x1 NOR x2 <br> -->
+h2 = x1 NOR x2 <br> ---------------------------------   -->
 
 <img width="241" height="96" alt="image" src="https://github.com/user-attachments/assets/7b4cc5b7-28df-404b-ba71-7d3941994b39" /> <br>
 
-<!--
+<!-- ----------------------------------------
 y (output layer neuron): <br>
 input h1 with W(y.h1) = -1 <br>
 input h2 with W(y.h2) = -1 <br>
 bias = +0.5 <br>
 GELU (?)<br>
 y = h1 NOR h2 <br>
--->
+----------------------------------------------  -->
 
 <img width="163" height="56" alt="image" src="https://github.com/user-attachments/assets/53e13302-bf2a-4792-9e29-bbe17fd88d7a" /> <br>
 
-<!--
+<!-- -------------------------------------------
 result: <br>
 y = x1 XOR x2 <br>
--->
+---------------------------------------------- -->
 
 
 *h1, h2 as f ( x1, x2)*
