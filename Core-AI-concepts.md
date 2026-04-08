@@ -1,4 +1,4 @@
-26.0407 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0408 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -211,7 +211,9 @@ in one GPT-3 layer. <br>  -->
 
 
 
-### S4 Repeat AH/FFN (total of 96 loops 
+### S4 Repeat AH/FFN (total of 96 loops)
+
+What I've never seen discussed anywhere, except in my discussion with GPT, is what happens to the token hidden layer during each layer of AH/FFN. There are over 12000 FP numbers in the HL for a reason: They are used to store a vast amount of analytical info about not only the token, but the entire storyline (from the viewpoint of the token). Things must be done this way because LLMs have no (0) intelligence. Its a brute force method of "AI". Each layer refines the emergent structure (EH) defined in the token HL. 
 
 For emergent structure details see 4.4.
 
@@ -241,7 +243,9 @@ for the 96 transformer layers, considering just: <br>
 
 
 
-### S5 (after AH/FFN layer 96): Select new token based on final hidden state EM of last token
+### S5 Select new token based on the last token final emergent structure (12288 numbers)
+
+(after AH/FFN layer 96) 
 
 softmax( Wu[50257×12288] · h[12288×1] + b[50257×1] ) = probabilities over all tokens
 
