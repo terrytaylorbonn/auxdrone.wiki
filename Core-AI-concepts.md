@@ -497,6 +497,12 @@ to produce new values for all token dimensions (y1...y12288).
 The best way to really understand whats really happening is a simplified example. 
 Most of this demo is my original.
 
+Note that in this demo there are only
+- 2 inputs (x1, x2) (FFN has 12288)
+- 2 h layer detector neurons (FFN has 49152)
+- 1 y output (FFN has 12288)
+
+
 <!-- ---------------------- GPT does not get it the right summary for this section until I suggest something near the correct answer.
 ME: The FFN hidden layer h **detects** patterns in the input (x1....x12288).
 The FFN output layer y uses the detected patterns to create new values for all token dimensions (y1...y12288).
@@ -611,6 +617,17 @@ y = x1 XOR x2 <br>
 ---------------------------------------------- -->
 
 
+The following 2 diagrams show the result visually
+- In the h layer, h1 and h2 (green) are a function of (x1, x2). 
+- The dark red stripe / dot show where the example FFN output (y1) is closest to 1.
+- This is roughly the equivalent of an XOR (the inputs and outputs, however, are not boolean)
+
+Note that in a real FFN there can be up to 
+- 12288 inputs to an h neuron
+- 49152 inputs to a y neuron
+
+This creates a platform that can make a virtually infinite number of different detection combinations (the inputs are FP numbers). 
+
 *h1, h2 as f ( x1, x2)*
 
 <img width="294" height="176" alt="image" src="https://github.com/user-attachments/assets/4c63df9d-4e52-42fd-8c69-b33ebea4cf2a" /> <br>
@@ -623,8 +640,7 @@ y = x1 XOR x2 <br>
 ME: What the diagrams above show is that in our very primitive demo the output is replaced by the XOR detection of the 2 inputs. In reality, each y can have up to 49152 inputs.  
 --------------------------------------------------- -->
 
-The demo shows the output being replaced by an XOR detection. In a real FFN, each output dimension is a different weighted sum
-of up to 49152 detected patterns.
+
 
 <br><br>
 
