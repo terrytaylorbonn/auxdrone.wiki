@@ -351,7 +351,7 @@ Note that in GPT-3 the token hidden layer (12288 numbers) was divided into 96 at
 
 ### 4.2.2 Details (diagrams)
 
-The diagrams below (my own) summarize the AH algorithm.
+The diagrams below (my own) summarize the AH algorithm. A great overview, but an incomplete explanation. 
 
 
 <img width="363" height="161" alt="image" src="https://github.com/user-attachments/assets/aebaae68-ee0c-442d-ad58-791d9789b62c" />
@@ -362,7 +362,7 @@ The diagrams below (my own) summarize the AH algorithm.
 The following diagrams give the real detailed required for understanding. 
 
 
-These diagrams are my own. Created 26.0405. The numbering system is my own. The AH algorithm is quite complex, but can be understood with a bit of effort. The reason I show them here is to show that AI is brute force probability computation (not intelligence). This is why nationwide AI requires massive numbers of new nuclear power stations (and that's why nuclear power has suddenly become "safe and effective"). 
+These diagrams (26.0405) give the required detail. The AH algorithm is quite complex, but can be understood with a bit of effort. The reason I show them here is not to suggest you learn these details, but to show how AI is brute force probability computation (not intelligence). I plan to add text to these diagrams in the near future.
 
 <img width="292" height="264" alt="image" src="https://github.com/user-attachments/assets/a699bc9d-166c-4119-a247-f224ba185fb6" />
 
