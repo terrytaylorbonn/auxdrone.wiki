@@ -21,6 +21,81 @@ For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/f
   - 3b.1 (TODO) n8n
 
 
+# NEW STUFF
+
+1. AI App Basics (Core Mechanics)
+Goal: understand how agents actually work
+Description:
+Minimal Python demos showing how an AI app controls a model: define output structure, parse responses reliably, and build simple tool loops.
+Focus:
+•	prompt → structured output 
+•	JSON schema / parsing 
+•	deterministic handling 
+•	no real-world complexity 
+________________________________________
+2. Data Intelligence Systems (Palantir-style)
+Rename “palantir” → Data Intelligence Systems
+Description:
+Systems that analyze real-world data using a combination of deterministic logic and LLM reasoning to extract patterns, insights, and decisions.
+Focus:
+•	external data (Gmail, DB, APIs) 
+•	structured queries 
+•	pattern detection (counts, anomalies) 
+•	LLM = planner + explainer 
+Key idea:
+LLM → plan
+Code → compute truth
+LLM → explain
+👉 This is your core job-relevant section
+________________________________________
+3. Workflow Automation (IDEs like n8n)
+Rename “IDEs” → Workflow Automation
+Description:
+Visual tools that connect APIs and automate tasks using triggers, flows, and integrations.
+Focus:
+•	nodes (Gmail, HTTP, Slack) 
+•	triggers + actions 
+•	fast prototyping 
+•	low-code automation 
+Variants:
+•	hosted (n8n cloud) 
+•	local (Docker) 
+________________________________________
+4. Integrated Systems (Automation + Intelligence)
+Rename “Palantir + IDEs” → Integrated Systems
+Description:
+Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions.
+Focus:
+•	n8n (or similar) → orchestration 
+•	Python/PAL → intelligence layer 
+•	approval gates 
+•	secure/self-hosted systems 
+________________________________________
+Why this works
+Clear layering:
+1 = core mechanics
+2 = intelligence over data
+3 = automation/orchestration
+4 = combined systems (real-world)
+________________________________________
+One-line summaries (for wiki)
+•	1. AI App Basics
+Learn how agents work at the lowest level (prompt → structured output → control loop)
+•	2. Data Intelligence Systems
+Analyze real-world data using LLM planning + deterministic computation
+•	3. Workflow Automation
+Use tools like n8n to connect APIs and automate tasks
+•	4. Integrated Systems
+Combine automation and intelligence into full AI-driven applications
+________________________________________
+Small but important change
+👉 Replace “Palantir” label with something generic (like Data Intelligence Systems)
+Then mention Palantir inside description.
+________________________________________
+One-line summary
+Organize by system layer: mechanics → data intelligence → automation → integrated systems.
+
+
 
 
 <br>
