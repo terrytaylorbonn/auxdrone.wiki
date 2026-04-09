@@ -2,18 +2,21 @@
 
 <br>
 
-For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). I did these demos with GPT. Almost no time was spent on writing/debugging python code.
+This page describes agentic AI demos organized by system layer:
+- mechanics → 
+- data intelligence → 
+- automation → 
+- integrated systems
+
+*For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).*
 
 ### TOC
 
 - [1 AI App Basics](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#1-ai-app-basics). Learn how agents work at the lowest level (prompt → structured output → control loop). 
-  - (Core Mechanics) Goal: understand how agents actually work Description: Minimal Python demos showing how an AI app controls a model: define output structure, parse responses reliably, and build simple tool loops. Focus: • prompt → structured output • JSON schema / parsing • deterministic handling • no real-world complexity
 - [2 Data Intelligence Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#2-demos-that-build-an-ai-app-project-from-the-ground-up) (Palantir-style). Analyze real-world data using LLM planning + deterministic computation.
-  - Rename “palantir” → Data Intelligence Systems Description: Systems that analyze real-world data using a combination of deterministic logic and LLM reasoning to extract patterns, insights, and decisions. Focus: • external data (Gmail, DB, APIs) • structured queries • pattern detection (counts, anomalies) • LLM = planner + explainer Key idea: LLM → plan Code → compute truth LLM → explain 👉 This is your core job-relevant section
 - [3 Workflow Automation](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#3-workflow-automation) (IDEs like n8n). Use tools like n8n to connect APIs and automate tasks. 
-  - Rename “IDEs” → Workflow Automation Description: Visual tools that connect APIs and automate tasks using triggers, flows, and integrations. Focus: • nodes (Gmail, HTTP, Slack) • triggers + actions • fast prototyping • low-code automation Variants: • hosted (n8n cloud) • local (Docker)
 - [4 Integrated Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#4-integrated-systems) (Automation + Intelligence). Combine automation and intelligence into full AI-driven applications. 
-  - Rename “Palantir + IDEs” → Integrated Systems Description: Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: • n8n (or similar) → orchestration • Python/PAL → intelligence layer • approval gates • secure/self-hosted systems
+ 
 
 
 ________________________________________
