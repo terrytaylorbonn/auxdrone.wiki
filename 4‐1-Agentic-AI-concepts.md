@@ -46,14 +46,14 @@ How can a python loop reliably interact with a model?
 ## 5 AI agents "on rails" are the only way forward
 
 <!-- Question: How can a traditional binary deterministic (not AI, not "intelligent") program (the "agent") use AI (LLM) without crashing (on bad LLM output)?
-
 Answer (the only answer): Constraining model inputs with "AI on rails" ("harness engineering").
  -->
-<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" /> 
+
+<img width="384" height="241" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" /> 
 
 This is the latest (third) iteration of prompt engineering.
 
-<img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
+<img width="472" height="242" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
 The term "AI on rails" is my own (borrowed from [Ruby on rails](https://en.wikipedia.org/wiki/Ruby_on_Rails)).
 
