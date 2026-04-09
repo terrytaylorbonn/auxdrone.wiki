@@ -5,7 +5,7 @@
 This page describes agentic AI demos organized by system layer:
 - mechanics → 
 - data intelligence → 
-- automation → 
+- automation/orchestration → 
 - integrated systems
 
 *For demo details see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).*
@@ -17,34 +17,6 @@ This page describes agentic AI demos organized by system layer:
 - [3 Workflow Automation](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#3-workflow-automation) (IDEs like n8n). Use tools like n8n to connect APIs and automate tasks. 
 - [4 Integrated Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#4-integrated-systems) (Automation + Intelligence). Combine automation and intelligence into full AI-driven applications. 
  
-
-
-________________________________________
-Why this works
-Clear layering:
-1 = core mechanics
-2 = intelligence over data
-3 = automation/orchestration
-4 = combined systems (real-world)
-________________________________________
-One-line summaries (for wiki)
-•	1. AI App Basics
-Learn how agents work at the lowest level (prompt → structured output → control loop)
-•	2. Data Intelligence Systems
-Analyze real-world data using LLM planning + deterministic computation
-•	3. Workflow Automation
-Use tools like n8n to connect APIs and automate tasks
-•	4. Integrated Systems
-Combine automation and intelligence into full AI-driven applications
-________________________________________
-Small but important change
-👉 Replace “Palantir” label with something generic (like Data Intelligence Systems)
-Then mention Palantir inside description.
-________________________________________
-One-line summary
-Organize by system layer: mechanics → data intelligence → automation → integrated systems.
-
-
 
 
 <br>
@@ -604,6 +576,34 @@ If you want, next I can help you:
 - 3b Demos of AI app ("agentic AI") IDE's
   - 3b.1 (TODO) n8n
 ------------------------------------------------------------
+
+
+________________________________________
+Why this works
+Clear layering:
+1 = core mechanics
+2 = intelligence over data
+3 = automation/orchestration
+4 = combined systems (real-world)
+________________________________________
+One-line summaries (for wiki)
+•	1. AI App Basics
+Learn how agents work at the lowest level (prompt → structured output → control loop)
+•	2. Data Intelligence Systems
+Analyze real-world data using LLM planning + deterministic computation
+•	3. Workflow Automation
+Use tools like n8n to connect APIs and automate tasks
+•	4. Integrated Systems
+Combine automation and intelligence into full AI-driven applications
+________________________________________
+Small but important change
+👉 Replace “Palantir” label with something generic (like Data Intelligence Systems)
+Then mention Palantir inside description.
+________________________________________
+One-line summary
+Organize by system layer: mechanics → data intelligence → automation → integrated systems.
+
+
 
 
 
