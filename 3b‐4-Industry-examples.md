@@ -1,6 +1,7 @@
 26.0317 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-
+# PAGE MOVED TO 
+https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%903-Agentic-AI-industry-examples
 
 # Palantir
 
