@@ -21,15 +21,16 @@ This page describes agentic AI demos organized by system layer:
  
 
 
-<br>
 
 <br><br>
 
 # 1 AI App Basics
 
-Demos that clearly show the core AI app low-level mechanical concepts
-
-(Core Mechanics) Goal: understand how agents actually work Description: Minimal Python demos showing how an AI app controls a model: define output structure, parse responses reliably, and build simple tool loops. Focus: • prompt → structured output • JSON schema / parsing • deterministic handling • no real-world complexity
+Minimal Python demos showing how an AI app controls a model: define output structure, parse responses reliably, and build simple tool loops. Focus: 
+- prompt → structured output 
+- JSON schema / parsing 
+- deterministic handling 
+- no real-world complexity
 
 <br>
 
