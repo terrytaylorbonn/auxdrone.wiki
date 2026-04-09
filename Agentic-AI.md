@@ -6,9 +6,6 @@
 - **[2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos). Working with GPT to create original "from the ground up" demos of core concepts.**
 - [3 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%903-Agentic-AI-industry-examples). Palantir, Fury orchestrator, etc.
 
-<br>
-
-*[Notes](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%904-Agentic-AI-jobs)*
 
 
 
