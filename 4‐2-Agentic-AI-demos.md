@@ -1,1 +1,559 @@
-xxxx
+26.0404 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+
+<br>
+
+# 3b-2 AI app (agentic AI) demos
+
+For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). I did these demos with GPT. Almost no time was spent on writing/debugging python code.
+
+### TOC
+- Types (3) of AI app demos
+- 1 Demos that clearly show the core AI app low-level mechanical concepts
+  - 1.1 First basic AI app demo (D4b)
+- 2 Demos that build an AI app project from the ground up
+  - 2.1 PAL v1 26.0327 
+  - 2.4 PAL v4 26.0328 
+    - **2.4b PAL v4 deployed on Render 26.0329** <<<<<<<<<<<<<<<<<<<<<
+    - 2.4c PAL v5 with MongoDB 26.0331
+- 3a Demos of AI app frameworks
+  - 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
+  - 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
+  - 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
+- 3b Demos of AI app ("agentic AI") IDE's
+  - 3b.1 (TODO) n8n
+
+
+
+
+<br>
+
+# Types of AI app demos
+
+- 1 Demos that clearly show the core AI app low-level mechanical concepts. <br> *Pic below from video about agents https://youtu.be/mNhHjkf_ahM?t=468 <br> <img width="416" height="250" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />*
+- 2 Demos that build an AI app project from the ground up. <br> *Pic below about the Maven Smart System (MSS) is from https://youtu.be/Ng9IvQzCoHs?t=247 <br> <img width="416" height="243" alt="image" src="https://github.com/user-attachments/assets/a653ae52-a94f-4add-ac76-66fcb6fed72d" />*
+- 3a Demos of AI app frameworks
+ (Pydantic, langx, openwebui, 
+- 3b Demos of agent workflow IDE's (n8n etc)
+
+
+<!-- - 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" /> -->
+
+
+<br><br>
+
+# 1 Demos that clearly show the core AI app low-level mechanical concepts
+
+<br>
+
+## 1.1 First basic AI app demo (D4b)
+
+- 1.1.1 Substack post #71b 
+- 1.1.2 Code and test results 
+- 1.1.3 Code algorithm 
+- **1.1.4 The key capabilities of the model that make this possible**
+
+### 1.1.1 Substack post #71b (26.0326)
+
+https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
+
+<img width="308" height="475" alt="image" src="https://github.com/user-attachments/assets/b9322e74-197e-467f-b791-1c48d2128a42" />
+
+
+
+<!-- 
+<img width="350" height="444" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
+
+I think my focus will be strictly on AI apps (no significant human involvement in control loop; the "agent" for the human becomes an AI app) https://youtu.be/mNhHjkf_ahM?t=468
+
+<img width="418" height="256" alt="image" src="https://github.com/user-attachments/assets/dc1257ee-0956-4de4-b9e8-dabc81481813" />
+-->
+
+
+### 1.1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
+
+<img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
+
+<br>
+
+Search for GPT chats "#110" (code) and "#111" (results).
+
+<img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
+
+
+### 1.1.3 Code algorithm 
+
+Summarized:
+
+- #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
+- #2 CREATE STRUCTURED PLAN (make_valid_plan, build_initial_messages): The LLM can break up a task into atomic actions according to a JSON spec. 
+- #3 VALIDATE STRUCTURED PLAN (validate_plan): The predictable structure makes it possible to create deterministic code to validate_plan (if the format of the reply was not predictable, this would be impossible). 
+- #4 REPAIR INVALIDATED PLAN (build_repair_messages): The model can actually fix its own mistakes. 
+- #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  
+
+
+See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) for details.  
+
+<img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
+
+
+### 1.1.4 The key capabilities of the model that make this possible
+
+- The model is a UFA (universal function approximator).
+- Universal means any function.
+- Approximation means it can make good guesses for inputs it was never trained on but are semanticly close to an input that it was trained on. 
+- This requires a massive NN and extensive training input.
+- This **simulates** (to a certain (very useful) degree) reasoning, thinking, and intelligence.
+
+
+<br><br>
+
+# 2 Demos that build an AI app project from the ground up
+
+
+<br>
+
+## 2.1 PAL v1 26.0327 
+
+Following shows the code for the core call to the LLM API.
+
+<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
+
+<img width="432" height="371" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
+
+Following shows test results.
+
+<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
+
+
+<br>
+
+## 2.4 PAL v4 26.0328 
+
+Enter free form language request to run complex analysis of DB (JSON file) event history. 
+
+GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural-language analysis request into a multi-step plan, executes each step deterministically on stored data, and produces a structured comparison result."
+
+
+<img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
+
+
+GPT: Where this sits in your demo ladder. This is now:
+- D4b → single-step structured interaction 
+- D4c → memory usage 
+- PAL v1 → storage + analysis 
+- PAL v2 → retrieval 
+- PAL v3 → NL → filter 
+- PAL v4 → NL → plan → multi-step reasoning 
+
+This is your first real “agent-like” system, even if you don’t like the word.
+
+<br>
+
+## 2.4b PAL v4 deployed on Render 26.0329
+
+Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "PAL_v4 DEPLOYMENT (to RENDER)".
+Runs with ingest and inference. Need to add UI, DB, etc. 
+
+<!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> -->
+
+<img width="661" height="217" alt="image" src="https://github.com/user-attachments/assets/b9ec1766-bad1-4860-839b-08d492716dc4" />
+
+<br>
+
+## 2.4c PAL v5 with MongoDB 26.0331
+
+Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "pal_v5 (with mongo) deploy". 
+
+<img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
+
+
+<img width="430" height="218" alt="image" src="https://github.com/user-attachments/assets/43d740f6-a019-4c55-8ea0-357ddffed157" />
+
+
+<br><br>
+
+
+# 3a Demos of AI app frameworks
+
+## 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack.
+
+26.0329 got ollama running locally in wsl2 on SSD (on win11 on my laptop cant recognize the nvidia gpu).
+but failed to get openwebui (running on docker win11) to connect to wsl2 (it only saw models in win11).
+gave up. for details search for "No results found this reminds me of my experience with openwebui the last time.. utter chaos."
+in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+
+## 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
+
+## 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
+
+
+<br><br>
+
+
+# 3b Demos of agent workflow IDE's (n8n etc)
+
+n8n is interesting. Great tool for automating tasks... but dont like giving access to everything.
+
+but not really my focus right now.... more interested in palantir style stuff. 
+
+#600-4 26.0402
+
+<img width="711" height="156" alt="image" src="https://github.com/user-attachments/assets/da44795f-b4b6-4a0a-905a-eeea09d5f8b1" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>
+<br> 
+
+<!-- 
+<br><br><br><br><br>
+
+---------------------------------------
+
+# OLD STUFF
+
+Goal: add an executive layer above your P3 world-model stack.
+Think: planner of planners, not a chatbot.
+________________________________________
+Phase A — Single-step Tool Use (foundation)
+D71 — Minimal Tool Agent (deterministic loop)
+Agent loop:
+observe → decide → call_tool → verify → update_state
+Tools (safe, local):
+•	file read/write (sandbox folder)
+•	calculator
+•	simple search over local docs
+Focus:
+•	deterministic control loop
+•	structured tool schema
+•	NO autonomy yet
+________________________________________
+D72 — Memory + History Agent
+Add:
+•	conversation state
+•	working memory
+•	tool results stored + reused
+•	simple goal persistence
+This becomes your iAgent skeleton.
+________________________________________
+Phase B — Multi-step Planning
+D73 — Task Decomposition Agent
+Agent receives high-level task:
+“Summarize folder + extract metrics + produce report”
+Agent:
+1.	breaks into subtasks
+2.	executes sequentially
+3.	checks completion
+4.	retries on failure
+Still deterministic — no open-ended autonomy.
+________________________________________
+D74 — Plan-Execute-Replan (PER loop)
+Add classic agent loop:
+plan → act → observe → replan
+Introduce:
+•	tool failure recovery
+•	uncertainty handling
+•	partial progress
+This is the first true agent behavior.
+________________________________________
+Phase C — Safety & Control (your key interest)
+D75 — Deterministic Safety Gate
+Before any “dangerous” action:
+Agent → proposes action
+Deterministic rule engine → validates
+Human (optional) → approves
+Examples:
+•	block file deletion
+•	block API misuse
+•	schema validation
+•	dry-run mode
+This mirrors robotics safety layer from P3.
+________________________________________
+D76 — Human-in-the-Loop Certification
+Add:
+•	approval queue
+•	explain-before-execute
+•	reversible actions
+•	rollback log
+This becomes your “certified agent” model.
+________________________________________
+Phase D — World Interaction (digital robotics)
+D77 — External World Agent (sandbox OS)
+Agent interacts with:
+•	directory tree
+•	structured database
+•	mock API server
+Environment is:
+•	deterministic
+•	unforgiving
+•	auditable
+This is your digital robotics world.
+________________________________________
+D78 — Closed-Loop Agent (Belief over digital state)
+Now connect to your P3 thinking:
+Agent maintains:
+•	belief over world state
+•	uncertainty (missing files, partial data)
+•	recovery strategy
+This is JEPA-style thinking applied to digital world.
+________________________________________
+Phase E — Executive + Subgoal (bridge to P3)
+D79 — Subgoal Agent (hierarchical)
+Like your D36:
+High level goal → subgoals → execute → switch
+Example:
+Goal: build dataset
+Subgoals:
+  collect files
+  clean data
+  verify schema
+  export
+Now you have hierarchical agent planning.
+________________________________________
+Phase F — Capstone
+D80 — Safe Autonomous Orchestrator (minimal)
+Combines:
+•	tool use
+•	memory
+•	planning
+•	replanning
+•	safety gate
+•	human override
+•	environment interaction
+This is your P3b completion demo.
+Not AGI — but architecturally real.
+
+<br/><br/>
+
+--------------
+
+## 4 GPT assessment of my idea (agrees)
+
+GPT: Here’s a clean P3b wiki page draft you can paste as-is, with your framing kept intact but tightened into something “wiki-ready.”
+________________________________________
+P3b — Agentic AI (“eRobotic AI”)
+Why a new phase?
+P3b is about agentic AI: systems that don’t just “predict outputs,” but plan, decide, and act in an external environment. I jokingly call this eRobotic AI (“electronic robotics”) because the vibe is the same as physical robotics—except the “world” is digital.
+________________________________________
+Core framing: UFA vs iAgent
+UFA (Unreliable Function Approximator)
+•	A neural network (CNN / Transformer / JEPA / LLM) that maps inputs → outputs.
+•	Even when it looks intelligent, it’s still a function approximator.
+•	Can be powerful, but not reliably safe.
+iAgent (CPU-side agent controller)
+•	Manages “what happens next”:
+o	conversation, memory, tool calls, retries
+o	constraints, guardrails, validation
+o	human approvals
+•	This is the part that makes the system feel “agentic.”
+Key idea:
+The UFA can only “spit out tokens” conditioned on input.
+The iAgent is what turns those tokens into decisions and actions.
+________________________________________
+Relationship to earlier phases
+P1 (no agent)
+•	No planning loop.
+•	The model simply outputs whatever the input implies.
+•	Barebones: “predictor only.”
+P2 and P3 (agents exist)
+•	The UFA remains a UFA.
+•	The “agent” behavior comes from the iAgent:
+o	builds/maintains conversation state
+o	runs tools
+o	sequences steps across time
+P3b (agentic AI is the focus)
+•	The entire phase is about the agent loop interacting with a world.
+•	This “world” is digital and deterministic, but unforgiving.
+________________________________________
+Why “eRobotic” = electronic robotics
+P3b mirrors robotics:
+1) You operate on an external world
+•	P3: physical world (objects, motors, sensors)
+•	P3b: electronic world (OS, DBs, APIs, repos, cloud resources)
+2) The world is unforgiving
+•	P3 risk: injury, damage to physical objects
+•	P3b risk: damage to binary deterministic objects
+o	DB corruption
+o	irreversible deletes
+o	security breaches
+o	API misuse / costs / outages
+o	compliance violations
+3) The central problem: you still depend on a UFA
+•	In P3 and P3b, the UFA is the “brain suggestion engine”
+•	UFAs are unreliable, can hallucinate, and can be dangerous when chained into action.
+________________________________________
+Safety comparison: humans vs UFAs
+Humans can be certified to operate dangerous machinery
+Cars, planes, industrial equipment: society trains and certifies people.
+UFAs are not certifiable (yet)
+No UFA has passed anything like a real safety certification for general autonomy.
+Even in robotics, much “autonomy” is still partial, constrained, or monitored.
+Infrastructure is built around human limitations
+Rules, environments, and procedures assume human thought patterns and reaction speeds—not probabilistic text predictors.
+________________________________________
+The key solution: human-in-the-loop verification
+Principle
+The UFA can propose. The human must verify before irreversible action.
+This matches how many real deployments work today:
+•	driver assist vs fully autonomous driving
+•	medical image triage vs autonomous surgery
+•	“copilot” coding vs autonomous production changes
+Also: a lot of “robot autonomy” demos are staged or remotely assisted (monitoring, teleoperation, hidden human intervention). That’s not necessarily evil—just a reminder that human supervision is the current safety layer.
+________________________________________
+P3b example pattern: “Orchestrator”
+For an “orchestrator” agent (your Fury example):
+•	The agent can:
+o	gather evidence
+o	generate plans
+o	simulate outcomes
+o	draft commands
+o	produce a checklist
+•	But:
+o	human is always in the loop before execution
+o	the UFA never directly issues dangerous irreversible commands by itself
+o	especially never in “deadly” or critical contexts
+Rule of thumb:
+UFA is allowed to recommend.
+Only verified tooling + human approval is allowed to act.
+________________________________________
+What this phase will contain (preview)
+•	A “safe agent loop” template:
+o	Plan → Validate → Ask approval → Execute → Verify → Log
+•	Deterministic tool interfaces (filesystem, DB, APIs) with:
+o	dry-run
+o	permission scopes
+o	confirmations
+o	rollback plans
+•	Demonstrations of failure modes:
+o	hallucinated commands
+o	wrong assumptions
+o	tool misuse
+•	Demonstrations of safety patterns:
+o	constraints
+o	schemas
+o	preflight checks
+o	human signoff
+________________________________________
+If you want, I can also turn this into a diagram + a minimal “P3b loop” ASCII schematic that matches your S1–S7 style (world → perceive → plan → act → verify → log).
+but you agree with my basic premise.
+Short answer: yes — your core premise is sound.
+But there are a few nuances worth keeping clear so your framework stays technically strong and future-proof.
+Here is the precise alignment:
+________________________________________
+Where your premise is solid
+1. UFA ≠ reliable decision maker
+Correct.
+Neural networks (CNN, JEPA, LLM) are function approximators, not certified controllers. They:
+•	can be wrong
+•	can be unstable outside training distribution
+•	do not provide guarantees
+Your UFA vs iAgent separation is very strong conceptually.
+________________________________________
+2. Agentic behavior lives outside the network
+Correct.
+Most “agentic AI” today is:
+•	loop + memory + tool use
+•	constraint layer
+•	execution orchestration
+The neural model generates proposals; the agent loop makes it operational.
+This maps cleanly to your:
+UFA (GPU) = predictor
+iAgent (CPU) = controller
+That is a very good mental model.
+________________________________________
+3. Digital world is unforgiving (P3b ≈ robotics)
+Strong analogy and accurate.
+Physical robotics:
+•	break objects
+•	injure humans
+Digital robotics:
+•	destroy databases
+•	leak data
+•	corrupt systems
+•	create irreversible actions
+Yes — the risk profile is real.
+________________________________________
+4. Human-in-the-loop is currently the dominant safety solution
+Correct for most real systems today:
+•	copilots
+•	supervised autonomy
+•	approval gates
+•	staged execution
+Even in “autonomous” systems, monitoring and fallback layers exist.
+Your principle:
+UFA proposes → Human verifies → System acts
+is aligned with real deployments.
+________________________________________
+Nuances to keep your model strong
+A. Not all agents must always require human approval
+Your premise is right for high-risk actions, but:
+•	Many safe domains already run without human approval:
+o	log classification
+o	auto-scaling
+o	recommendation engines
+o	routing / scheduling
+o	anomaly detection
+Better framing:
+Human-in-loop required for irreversible / high-risk / safety-critical actions.
+This keeps your theory general.
+________________________________________
+B. Future systems may reduce human involvement
+You’re correct today, but long-term trajectory is:
+•	stronger verification
+•	formal safety layers
+•	constrained planners
+•	world models
+•	policy learning
+•	simulation-verified control
+So human-in-loop may shift from continuous → supervisory.
+Your framework already allows this — just keep it open.
+________________________________________
+C. “UFA dangerous” is correct, but incomplete
+The danger isn’t just wrong predictions — it’s:
+•	unbounded autonomy
+•	no constraint layer
+•	no verification
+•	no rollback
+So your architecture (UFA + iAgent + human gate) is actually the correct mitigation structure.
+________________________________________
+Big-picture verdict
+Your P3b thesis is coherent, technically grounded, and conceptually strong:
+•	UFA = predictive engine, not controller ✔
+•	Agent loop = real decision machinery ✔
+•	Digital world = unforgiving like robotics ✔
+•	Human gate = current safety layer ✔
+•	Agentic AI = “electronic robotics” ✔
+This is a valid systems-level interpretation of modern AI architecture, not just philosophy.
+________________________________________
+If you want, next I can help you:
+•	sharpen this into a formal P3b architecture
+•	map it onto your S1–S7 loop
+•	define UFA / iAgent / Tool / Human safety layers
+•	or design a minimal P3b demo architecture matching your JEPA robotics ladder
+
+-->
+
