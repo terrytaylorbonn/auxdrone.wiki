@@ -99,9 +99,13 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 
 # 2 Data Intelligence Systems
 
-Creating a very simple app that demos what I think are some of the basic functions of Palantir Maven (at least that's the goal).
+Systems (like Palantir Maven) that analyze real-world data using a combination of deterministic logic and LLM reasoning to extract patterns, insights, and decisions. Focus: 
+- external data (Gmail, DB, APIs) 
+- structured queries 
+- pattern detection (counts, anomalies) 
+- LLM = planner + explainer 
 
-(Palantir-style) Rename “palantir” → Data Intelligence Systems Description: Systems that analyze real-world data using a combination of deterministic logic and LLM reasoning to extract patterns, insights, and decisions. Focus: • external data (Gmail, DB, APIs) • structured queries • pattern detection (counts, anomalies) • LLM = planner + explainer Key idea: LLM → plan Code → compute truth LLM → explain 👉 This is your core job-relevant section
+<br>
 
 ## 2.1 PAL v1 26.0327 
 
@@ -115,7 +119,6 @@ Following shows test results.
 
 <img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
 
-
 <br>
 
 ## 2.4 PAL v4 26.0328 
@@ -124,9 +127,7 @@ Enter free form language request to run complex analysis of DB (JSON file) event
 
 GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural-language analysis request into a multi-step plan, executes each step deterministically on stored data, and produces a structured comparison result."
 
-
 <img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
-
 
 GPT: Where this sits in your demo ladder. This is now:
 - D4b → single-step structured interaction 
@@ -160,21 +161,8 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 
 <img width="430" height="218" alt="image" src="https://github.com/user-attachments/assets/43d740f6-a019-4c55-8ea0-357ddffed157" />
 
-
 <br><br>
 
-<!-- ----------------------------------------------------------------------------------
-# 3a Demos of AI app frameworks
-## 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack.
-26.0329 got ollama running locally in wsl2 on SSD (on win11 on my laptop cant recognize the nvidia gpu).
-but failed to get openwebui (running on docker win11) to connect to wsl2 (it only saw models in win11).
-gave up. for details search for "No results found this reminds me of my experience with openwebui the last time.. utter chaos."
-in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-## 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
-## 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
------------------------------------------------------------------------------------------ -->
-
-<br><br>
 
 
 # 3 Workflow Automation
@@ -607,6 +595,14 @@ One-line summary
 Organize by system layer: mechanics → data intelligence → automation → integrated systems.
 
 
+# 3a Demos of AI app frameworks
+## 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack.
+26.0329 got ollama running locally in wsl2 on SSD (on win11 on my laptop cant recognize the nvidia gpu).
+but failed to get openwebui (running on docker win11) to connect to wsl2 (it only saw models in win11).
+gave up. for details search for "No results found this reminds me of my experience with openwebui the last time.. utter chaos."
+in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
+## 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
+## 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
 
 
 
