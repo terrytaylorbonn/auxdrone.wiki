@@ -3,7 +3,7 @@
 <br>
 
 - [1 Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts).
-- [2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos).**
+- **[2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos).**
 - [3 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%903-Agentic-AI-industry-examples). Palantir, Fury orchestrator, etc.
 
 
