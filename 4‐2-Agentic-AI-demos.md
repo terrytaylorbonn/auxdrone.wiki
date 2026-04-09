@@ -48,6 +48,8 @@ Organize by system layer: mechanics → data intelligence → automation → int
 
 Demos that clearly show the core AI app low-level mechanical concepts
 
+(Core Mechanics) Goal: understand how agents actually work Description: Minimal Python demos showing how an AI app controls a model: define output structure, parse responses reliably, and build simple tool loops. Focus: • prompt → structured output • JSON schema / parsing • deterministic handling • no real-world complexity
+
 <br>
 
 ## 1.1 First basic AI app demo (D4b)
@@ -116,6 +118,8 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 # 2 Data Intelligence Systems
 
 Creating a very simple app that demos what I think are some of the basic functions of Palantir Maven (at least that's the goal).
+
+(Palantir-style) Rename “palantir” → Data Intelligence Systems Description: Systems that analyze real-world data using a combination of deterministic logic and LLM reasoning to extract patterns, insights, and decisions. Focus: • external data (Gmail, DB, APIs) • structured queries • pattern detection (counts, anomalies) • LLM = planner + explainer Key idea: LLM → plan Code → compute truth LLM → explain 👉 This is your core job-relevant section
 
 ## 2.1 PAL v1 26.0327 
 
@@ -193,6 +197,8 @@ in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA
 
 # 3 Workflow Automation
 
+(IDEs like n8n) Rename “IDEs” → Workflow Automation Description: Visual tools that connect APIs and automate tasks using triggers, flows, and integrations. Focus: • nodes (Gmail, HTTP, Slack) • triggers + actions • fast prototyping • low-code automation Variants: • hosted (n8n cloud) • local (Docker)
+
 3b Demos of agent workflow IDE's (n8n etc)
 
 n8n is interesting. Great tool for automating tasks... but dont like giving access to everything.
@@ -203,10 +209,13 @@ but not really my focus right now.... more interested in palantir style stuff.
 
 <img width="711" height="156" alt="image" src="https://github.com/user-attachments/assets/da44795f-b4b6-4a0a-905a-eeea09d5f8b1" />
 
+<br><br>
+
+
 
 # 4 Integrated Systems
 
-
+(Automation + Intelligence) Rename “Palantir + IDEs” → Integrated Systems Description: Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: • n8n (or similar) → orchestration • Python/PAL → intelligence layer • approval gates • secure/self-hosted systems
 
 
 
