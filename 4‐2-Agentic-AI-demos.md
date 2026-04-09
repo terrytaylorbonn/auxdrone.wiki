@@ -6,10 +6,10 @@ For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/f
 
 ### TOC
 
-1. AI App Basics (Core Mechanics) Goal: understand how agents actually work Description: Minimal Python demos showing how an AI app controls a model: define output structure, parse responses reliably, and build simple tool loops. Focus: • prompt → structured output • JSON schema / parsing • deterministic handling • no real-world complexity
-1. Data Intelligence Systems (Palantir-style) Rename “palantir” → Data Intelligence Systems Description: Systems that analyze real-world data using a combination of deterministic logic and LLM reasoning to extract patterns, insights, and decisions. Focus: • external data (Gmail, DB, APIs) • structured queries • pattern detection (counts, anomalies) • LLM = planner + explainer Key idea: LLM → plan Code → compute truth LLM → explain 👉 This is your core job-relevant section
-1. Workflow Automation (IDEs like n8n) Rename “IDEs” → Workflow Automation Description: Visual tools that connect APIs and automate tasks using triggers, flows, and integrations. Focus: • nodes (Gmail, HTTP, Slack) • triggers + actions • fast prototyping • low-code automation Variants: • hosted (n8n cloud) • local (Docker)
-1. Integrated Systems (Automation + Intelligence) Rename “Palantir + IDEs” → Integrated Systems Description: Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: • n8n (or similar) → orchestration • Python/PAL → intelligence layer • approval gates • secure/self-hosted systems
+- 1 AI App Basics (Core Mechanics) Goal: understand how agents actually work Description: Minimal Python demos showing how an AI app controls a model: define output structure, parse responses reliably, and build simple tool loops. Focus: • prompt → structured output • JSON schema / parsing • deterministic handling • no real-world complexity
+- 2 Data Intelligence Systems (Palantir-style) Rename “palantir” → Data Intelligence Systems Description: Systems that analyze real-world data using a combination of deterministic logic and LLM reasoning to extract patterns, insights, and decisions. Focus: • external data (Gmail, DB, APIs) • structured queries • pattern detection (counts, anomalies) • LLM = planner + explainer Key idea: LLM → plan Code → compute truth LLM → explain 👉 This is your core job-relevant section
+- 3 Workflow Automation (IDEs like n8n) Rename “IDEs” → Workflow Automation Description: Visual tools that connect APIs and automate tasks using triggers, flows, and integrations. Focus: • nodes (Gmail, HTTP, Slack) • triggers + actions • fast prototyping • low-code automation Variants: • hosted (n8n cloud) • local (Docker)
+- 4 Integrated Systems (Automation + Intelligence) Rename “Palantir + IDEs” → Integrated Systems Description: Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: • n8n (or similar) → orchestration • Python/PAL → intelligence layer • approval gates • secure/self-hosted systems
 
 
 
@@ -64,7 +64,9 @@ Organize by system layer: mechanics → data intelligence → automation → int
 
 <br><br>
 
-# 1 Demos that clearly show the core AI app low-level mechanical concepts
+# 1 AI App Basics
+
+Demos that clearly show the core AI app low-level mechanical concepts
 
 <br>
 
@@ -135,7 +137,9 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 
 <br>
 
-## 2.1 PAL v1 26.0327 
+## 2 Data Intelligence Systems
+
+2.1 PAL v1 26.0327 
 
 Following shows the code for the core call to the LLM API.
 
@@ -195,25 +199,23 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 
 <br><br>
 
-
+<!-- ----------------------------------------------------------------------------------
 # 3a Demos of AI app frameworks
-
 ## 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack.
-
 26.0329 got ollama running locally in wsl2 on SSD (on win11 on my laptop cant recognize the nvidia gpu).
 but failed to get openwebui (running on docker win11) to connect to wsl2 (it only saw models in win11).
 gave up. for details search for "No results found this reminds me of my experience with openwebui the last time.. utter chaos."
 in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).
-
 ## 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
-
 ## 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
-
+----------------------------------------------------------------------------------------- -->
 
 <br><br>
 
 
-# 3b Demos of agent workflow IDE's (n8n etc)
+# 3 Workflow Automation
+
+3b Demos of agent workflow IDE's (n8n etc)
 
 n8n is interesting. Great tool for automating tasks... but dont like giving access to everything.
 
@@ -224,7 +226,7 @@ but not really my focus right now.... more interested in palantir style stuff.
 <img width="711" height="156" alt="image" src="https://github.com/user-attachments/assets/da44795f-b4b6-4a0a-905a-eeea09d5f8b1" />
 
 
-
+# 4 Integrated Systems
 
 
 
