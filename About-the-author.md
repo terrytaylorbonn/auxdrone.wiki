@@ -9,14 +9,35 @@
 <br/>
 
 
-## 1 Research focus (2026)
+## Research focus (2026)
 
 - transformer architecture fundamentals
 - AI system design
 - **[agent-based AI systems](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**  
 - practical deployment of LLM technologies
 
-<!--
+<br/>
+
+## Languages 
+
+Listed in order of proficiency. I have worked for local private sector tech employers in all of these countries except Ukraine.
+
+
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/020f1c88-268c-4036-b18f-755bf23a03b7" />
+<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
+
+
+<br/><br/>
+
+
+
+
+
+<!--  ===============================================================================
 Teaming up with AI tools to 
 - build and deploy demo AI apps and
 - write detailed documentation (in various formats) that
@@ -70,23 +91,6 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/9256c3c1-2fb2-48bd-9a04-ca1da227790c" /> Public sites: [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [websites](Tech-stacks), and stack [deployments](Stack-deployments). 
 -->
-
-<br/>
-
-## 3 Languages 
-
-Listed in order of proficiency. I have worked for local private sector tech employers in all of these countries except Ukraine.
-
-
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/3a19d69f-60d9-4a2c-9008-9525feaf42e7" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8de4cb06-c172-413a-8a9e-49fb5f3d7156" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/713bc252-7f06-4731-b42f-22f444c510b4" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/5f1458b5-0191-40d0-998b-a3667c753ecd" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/020f1c88-268c-4036-b18f-755bf23a03b7" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/cfb90928-fea2-4a17-9dc7-777f871a30f9" />
-
-
-<br/><br/>
 
 
 
