@@ -1,28 +1,5 @@
-[Skip to content](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes/_edit#start-of-content)
-[terrytaylorbonn](https://github.com/terrytaylorbonn)
-[auxdrone](https://github.com/terrytaylorbonn/auxdrone)
-Repository navigation
-[Code](https://github.com/terrytaylorbonn/auxdrone)
-[Issues](https://github.com/terrytaylorbonn/auxdrone/issues)
-[Pull requests](https://github.com/terrytaylorbonn/auxdrone/pulls)
-[Agents](https://github.com/terrytaylorbonn/auxdrone/agents?author=terrytaylorbonn)
-[Actions](https://github.com/terrytaylorbonn/auxdrone/actions)
-[Projects](https://github.com/terrytaylorbonn/auxdrone/projects)
-[Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki)
-[Security and quality](https://github.com/terrytaylorbonn/auxdrone/security)
-[Insights](https://github.com/terrytaylorbonn/auxdrone/pulse)
-[Settings](https://github.com/terrytaylorbonn/auxdrone/settings)
-Editing 3b‐5 Notes
- 
- 
-3b‐5 Notes
-Write
-Preview
-    Edit mode: 
-Markdown
 26.0402 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-# 3b-5 Jobs
 
 This page posts notes (job ads).. the main goal is to get an idea of what's happening in the field. Whats being used.
 
@@ -102,20 +79,3 @@ YTs, articles:
 - https://youtu.be/PEFso88LkC4 My Honest Thoughts on AI and the Job Market in 2026 (No Hype) Tech With Tim
 - https://www.youtube.com/watch?v=d_LbQwoWI7I AI Engineering: A Realistic Roadmap for Beginners [Tech With Tim](https://www.youtube.com/@TechWithTim)
 
-
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
-Edit message
-Write a small message here explaining this change. (Optional)
-Footer
-© 2026 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Community](https://github.community/)
-[Docs](https://docs.github.com/)
-[Contact](https://support.github.com/?tags=dotcom-footer)
-Manage cookies
-Do not share my personal information
