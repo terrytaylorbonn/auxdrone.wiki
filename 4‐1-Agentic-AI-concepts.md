@@ -49,7 +49,7 @@ How can a python loop reliably interact with a model?
 Answer (the only answer): Constraining model inputs with "AI on rails" ("harness engineering").
  -->
 
-<img width="384" height="241" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" /> 
+<img width="384" height="241" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
 
 This is the latest (third) iteration of prompt engineering.
 
