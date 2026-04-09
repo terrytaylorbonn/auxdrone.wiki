@@ -2,8 +2,6 @@
 
 <br>
 
-# 3b-2 AI app (agentic AI) demos
-
 For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). I did these demos with GPT. Almost no time was spent on writing/debugging python code.
 
 ### TOC
