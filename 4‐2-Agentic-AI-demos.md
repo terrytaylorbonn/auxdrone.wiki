@@ -109,17 +109,15 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 - This requires a massive NN and extensive training input.
 - This **simulates** (to a certain (very useful) degree) reasoning, thinking, and intelligence.
 
-
 <br><br>
 
-# 2 Demos that build an AI app project from the ground up
 
 
-<br>
+# 2 Data Intelligence Systems
 
-## 2 Data Intelligence Systems
+Creating a very simple app that demos what I think are some of the basic functions of Palantir Maven (at least that's the goal).
 
-2.1 PAL v1 26.0327 
+## 2.1 PAL v1 26.0327 
 
 Following shows the code for the core call to the LLM API.
 
