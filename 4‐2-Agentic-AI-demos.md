@@ -12,26 +12,6 @@ For demo details see [#600-2_core_AI_concepts_](https://drive.google.com/drive/f
 - [4 Integrated Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#4-integrated-systems) (Automation + Intelligence) Rename “Palantir + IDEs” → Integrated Systems Description: Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: • n8n (or similar) → orchestration • Python/PAL → intelligence layer • approval gates • secure/self-hosted systems
 
 
-
-- Types (3) of AI app demos
-- 1 Demos that clearly show the core AI app low-level mechanical concepts
-  - 1.1 First basic AI app demo (D4b)
-- 2 Demos that build an AI app project from the ground up
-  - 2.1 PAL v1 26.0327 
-  - 2.4 PAL v4 26.0328 
-    - **2.4b PAL v4 deployed on Render 26.0329** <<<<<<<<<<<<<<<<<<<<<
-    - 2.4c PAL v5 with MongoDB 26.0331
-- 3a Demos of AI app frameworks
-  - 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
-  - 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
-  - 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
-- 3b Demos of AI app ("agentic AI") IDE's
-  - 3b.1 (TODO) n8n
-
-
-# NEW STUFF
-
-
 ________________________________________
 Why this works
 Clear layering:
@@ -590,5 +570,29 @@ If you want, next I can help you:
 - 3b Demos of agent workflow IDE's (n8n etc)
 
 
-- 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" /> -->
+- 3 Demos for the most common AI app ("agentic AI") dev environments. <br> <img width="533" height="214" alt="image" src="https://github.com/user-attachments/assets/6acebfa2-e0bd-4ad4-b9ff-7021e9816256" /> 
+
+
+
+ ---------------------------------------------------------------------------------
+- Types (3) of AI app demos
+- 1 Demos that clearly show the core AI app low-level mechanical concepts
+  - 1.1 First basic AI app demo (D4b)
+- 2 Demos that build an AI app project from the ground up
+  - 2.1 PAL v1 26.0327 
+  - 2.4 PAL v4 26.0328 
+    - **2.4b PAL v4 deployed on Render 26.0329** <<<<<<<<<<<<<<<<<<<<<
+    - 2.4c PAL v5 with MongoDB 26.0331
+- 3a Demos of AI app frameworks
+  - 3a.1 (FAIL) OpenWebUI + Ollama → fastest bridge from your current local stack
+  - 3a.2 (TODO) Pydantic AI → closest to your “structured + deterministic” philosophy
+  - 3a.3 (TODO) LangChain or LangGraph → maps almost directly to PAL v4 concepts
+- 3b Demos of AI app ("agentic AI") IDE's
+  - 3b.1 (TODO) n8n
+------------------------------------------------------------
+
+
+
+
+-->
 
