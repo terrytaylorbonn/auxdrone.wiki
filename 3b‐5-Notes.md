@@ -1,5 +1,9 @@
 26.0402 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+# PAGE MOVE TO 
+https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%904-Agentic-AI-jobs
+
+
 # 3b-5 Jobs
 
 This page posts notes (job ads).. the main goal is to get an idea of what's happening in the field. Whats being used.
