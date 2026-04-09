@@ -10,6 +10,8 @@ This page describes agentic AI demos organized by system layer:
 
 *For demo details see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).*
 
+<br>
+
 ### TOC
 
 - [1 AI App Basics](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#1-ai-app-basics). Learn how agents work at the lowest level (prompt → structured output → control loop). 
