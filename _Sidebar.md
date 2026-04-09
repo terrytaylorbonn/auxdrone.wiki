@@ -12,11 +12,10 @@
 
 **Phase 4 [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**
 
-- [4-1 Agent concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%901-Agent-concepts) 26.0404
-- [4-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap) 26.0404
-- [4-4 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%904-Industry-examples)
-- [4-5 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%905-Notes)
-
+- [4-1 Concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts) 26.0404
+- [4-2 Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos) 26.0404
+- [4-3 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%903-Agentic-AI-industry-examples)
+- [4-4 Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%904-Agentic-AI-jobs)
 
 
 Phase 3 [Robotic intelligence](Robotic-AI-demos) (2026)
