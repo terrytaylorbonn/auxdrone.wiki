@@ -16,7 +16,6 @@
 - **[agent-based AI systems](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)**  
 - practical deployment of LLM technologies
 
-<br/>
 
 ## Languages 
 
