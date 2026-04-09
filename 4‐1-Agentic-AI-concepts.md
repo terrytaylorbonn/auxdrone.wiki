@@ -83,24 +83,11 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
  <!-- ------------------------------------------------------------------------------------ -->
 
-## 7 My Substack posts
+## 7 Substack posts
 
-These are typically quick rough draft posts on various topics.
-
-- #72 Demo: A simple AI app ("agentic" AI)
-  - Created based only on chats with GPT; deployed on Render.com; uses the GPT LLM (v1 26.0330)
-  - https://ziptieai.substack.com/p/72-demo-a-simple-ai-app-agentic-ai
-- #71 A very basic AI application (that also describes core "AI agent" concepts)
-  - https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo
-- #70 “AI is simply a new tool to allow humanity to fly even higher, even faster (and, perhaps, to fall even harder) 
-  - This post explains (with analogies) the core differences between AI and real (human) intelligence (v2)” 
-  - https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
-- #69 "The future of AI platforms (AIPs)
-  - AIPs will always be binary agentic deterministic programs wrapped around an AI NN (such as an LLM)" 
-  - https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
-- #68 "What is an AI platform? 
-  - Basically a new iteration of the traditional app/POSIX/OS architecture" 
-  - https://ziptieai.substack.com/p/68-what-is-an-ai-platform
+These are typically quick rough draft posts on various topics. A few examples:
+- #72 [A simple AI app demo](https://ziptieai.substack.com/p/72-demo-a-simple-ai-app-agentic-ai). Deployed on Render.com.
+- #68 [What is an AI platform?](https://ziptieai.substack.com/p/68-what-is-an-ai-platform) Basically a new iteration of the traditional app/POSIX/OS architecture.
 
 <br><br> <!-- ------------------------------------------------------------------------------------ -->
 
