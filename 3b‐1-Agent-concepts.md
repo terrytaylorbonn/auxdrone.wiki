@@ -1,5 +1,8 @@
 26.0404 (0331) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+# WIKI PAGE MOVED TO
+https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts
+
 <br>
 
 <!-- *Note: Need to add sections 0 and 1 from https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo to this page.* 
