@@ -1,12 +1,10 @@
-26.0318 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0409 [terrytaylorbonn@gmail.com](mailto:terrytaylorbonn@gmail.com), [linkedin.com/in/terry-taylor-biz](https://www.linkedin.com/in/terry-taylor-biz), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <!-- 133 98 , 100 72 , 89 64 , 70 50 -->
 
 <br/>
 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b5a4fd1b-6d2f-47dd-aa2b-6d44b531fcf8" />
-
-### I will be in Taiwan (mobile +886 979 473 179) from 26.0223 to 26.0325.
 
 <br/>
 
@@ -23,14 +21,14 @@ Teaming up with AI tools to
 - build and deploy demo AI apps and
 - write detailed documentation (in various formats) that
 - reveal the gist of AI. 
--->
+
 
 My AI activities for the past 3 years and plans for the future are summarized on the [wiki home page](https://github.com/terrytaylorbonn/auxdrone/wiki):
 - 4 (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI) (current focus)
 - 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (current focus)
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)
 - 1 (2023-2024): [AI Drones](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)
-
+-->
 
 <!-- 
 - 4 (FUTURE): [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)
@@ -47,7 +45,7 @@ My AI activities for the past 3 years and plans for the future are summarized on
 **Previous project:** [Autonomous AI (object recognition) drones](https://ziptieai.com/aidrones/) 
 Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview), [Docs](https://docs.ziptieai.com/en/latest/), [Gdrive](https://drive.google.com/drive/folders/1HrzLExPTAL5PIKx_j_y0GJ6_RANR8Tjm), [YouTube](https://www.youtube.com/@ziptieai) -->
    
-
+<!--
 <br/>
 
 ## 2 Docx's, code, websites
@@ -56,7 +54,7 @@ Resources: [Website](https://ziptieai.com/aidrones/), [Wiki](https://github.com/
 - [Git](https://github.com/terrytaylorbonn?tab=repositories). 
 - Public sites (updated occcasionally): [ZiptieAI.com](https://ziptieai.com/sandbox/), [web test sites](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-Websites), [websites](Tech-stacks), and stack [deployments](Stack-deployments). 
 
-<!--
+
 
 <img width="52" height="44" alt="image" src="https://github.com/user-attachments/assets/aeb1c666-f6ef-4da0-8f61-c23fa0cdbd40" /> [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).  
 
