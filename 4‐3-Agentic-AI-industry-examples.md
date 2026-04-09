@@ -100,3 +100,5 @@ Fury Orchestrator acts as an AI interoperability layer, bridging the gap between
 
 It keeps the human at the center, but enables one operator to direct coordinated mass across autonomous systems. **ME: Fury should simply suggest battle plans, and modifications; A human is SURELY ALWAYS IN COMMAND... just like anyone in a Tesla.**
 
+
+*[Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%904-Agentic-AI-jobs)*
