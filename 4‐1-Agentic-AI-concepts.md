@@ -9,7 +9,7 @@
 
 -->
 
-[Agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos)
+*This page is (WIP) ... [Agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos)*
 
 <br>
 
