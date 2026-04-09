@@ -7,7 +7,7 @@
 - [3 Industry examples](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%903-Agentic-AI-industry-examples). Palantir, Fury orchestrator, etc.
 
 
-*[Jobs](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%904-Agentic-AI-jobs)*
+*[Notes](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%904-Agentic-AI-jobs)*
 
 
 
