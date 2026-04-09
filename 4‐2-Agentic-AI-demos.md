@@ -167,17 +167,11 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 
 # 3 Workflow Automation
 
-(IDEs like n8n) Rename “IDEs” → Workflow Automation Description: Visual tools that connect APIs and automate tasks using triggers, flows, and integrations. Focus: • nodes (Gmail, HTTP, Slack) • triggers + actions • fast prototyping • low-code automation Variants: • hosted (n8n cloud) • local (Docker)
-
-3b Demos of agent workflow IDE's (n8n etc)
-
-n8n is interesting. Great tool for automating tasks... but dont like giving access to everything.
-
-but not really my focus right now.... more interested in palantir style stuff. 
-
-#600-4 26.0402
-
-<img width="711" height="156" alt="image" src="https://github.com/user-attachments/assets/da44795f-b4b6-4a0a-905a-eeea09d5f8b1" />
+(IDEs like n8n) Visual tools that connect APIs and automate tasks using triggers, flows, and integrations. Focus: 
+- nodes (Gmail, HTTP, Slack) 
+- triggers + actions • fast prototyping 
+- low-code automation Variants: 
+- hosted (n8n cloud) / local (Docker)
 
 <br><br>
 
@@ -185,36 +179,23 @@ but not really my focus right now.... more interested in palantir style stuff.
 
 # 4 Integrated Systems
 
-(Automation + Intelligence) Rename “Palantir + IDEs” → Integrated Systems Description: Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: • n8n (or similar) → orchestration • Python/PAL → intelligence layer • approval gates • secure/self-hosted systems
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+(Automation + Intelligence) Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: 
+- n8n (or similar) → orchestration 
+- Python/PAL → intelligence layer 
+- approval gates 
+- secure/self-hosted systems
 
 <br><br>
-<br> 
 
-<!-- 
-<br><br><br><br><br>
 
----------------------------------------
+
+
+
+
+
+
+
+<!-- ===================================================================================================
 
 # OLD STUFF
 
