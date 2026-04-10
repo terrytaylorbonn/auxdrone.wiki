@@ -38,9 +38,9 @@ key principle:
 - LLM = propose
 - Code = enforce
 
-<img width="384" height="241" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
+<img width="310" height="190" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
 
-<img width="472" height="242" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" /> <br>
+<img width="500" height="218" alt="image" src="https://github.com/user-attachments/assets/b8fd5ba0-13de-4093-8a55-550a0e7ad773" />
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" />
 
