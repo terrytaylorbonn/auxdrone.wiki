@@ -48,8 +48,6 @@ To achieve this, the agent focuses on:
 
 ### 4) Application design constraints
 
-i would also add a section called "4) Application design constraints". the idea is that even with agent constraints, there are some applciation types that agentic ai is not capable of handling (yet). for example, safe operation of humanoid robots around people with AI capabilites.
-
 Even with controlled agent design, not all applications are suitable for agentic AI.
 
 Agentic AI is best used for decision support and automation, not safety-critical control.
