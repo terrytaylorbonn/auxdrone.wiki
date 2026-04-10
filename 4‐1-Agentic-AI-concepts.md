@@ -1,15 +1,5 @@
 26.0410 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
-<br>
-
-<!-- *Note: Need to add sections 0 and 1 from https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo to this page.* 
-- 1 The general public's honeymoon with AI (and its gurus) is over
-- 2 The hype started 70 years ago with the word "intelligence"
-- 3 The brain plays a symphony; an LLM is a clocked number cruncher
-
--->
-
-*This page is (WIP)*
 
 <br><br>
 
@@ -308,6 +298,19 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 
 <img width="515" height="163" alt="image" src="https://github.com/user-attachments/assets/ab3441bc-09d0-4fe1-9bbd-62000005be2e" />  
 <img width="163" height="163" alt="image" src="https://github.com/user-attachments/assets/b389d9a3-2389-4b1c-8045-b316a7093121" />
+
+
+<br>
+
+*Note: Need to add sections 0 and 1 from https://ziptieai.substack.com/p/71-a-very-basic-ai-application-demo to this page.* 
+- 1 The general public's honeymoon with AI (and its gurus) is over
+- 2 The hype started 70 years ago with the word "intelligence"
+- 3 The brain plays a symphony; an LLM is a clocked number cruncher
+
+
+*This page is (WIP)*
+
+
 -->
 
 
