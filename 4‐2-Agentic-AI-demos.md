@@ -46,7 +46,7 @@ https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes m
 
 <!-- <img width="308" height="475" alt="image" src="https://github.com/user-attachments/assets/b9322e74-197e-467f-b791-1c48d2128a42" /> -->
 
-<img width="340" height="269" alt="image" src="https://github.com/user-attachments/assets/bdda51cd-fcba-4b34-87b8-e7283e90b9cc" />
+<img width="374" height="297" alt="image" src="https://github.com/user-attachments/assets/bdda51cd-fcba-4b34-87b8-e7283e90b9cc" />
 
 
 <!-- 
