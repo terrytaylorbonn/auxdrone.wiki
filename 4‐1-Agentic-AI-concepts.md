@@ -5,7 +5,7 @@
 
 # NEW PAGE (WIP) 26.0410
 
-### 1) What is an agent (my definition)
+### 1) What is an agent
 An agent is:
 - a loop
 - that uses an LLM
