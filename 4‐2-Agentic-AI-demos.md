@@ -67,13 +67,11 @@ Systems (like Palantir Maven) that analyze real-world data using a combination o
 
 Following shows the code for the core call to the LLM API. See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
-<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
-
-<img width="432" height="371" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
+<img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" /> <img width="390" height="334" alt="image" src="https://github.com/user-attachments/assets/195eff9c-0e87-496f-a862-a73a3302cf38" />
 
 Following shows test results.
 
-<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="355" height="525" alt="image" src="https://github.com/user-attachments/assets/2b783a29-6084-421b-9cd3-811d2d5c26b2" />
+<img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="327" height="250" alt="image" src="https://github.com/user-attachments/assets/808b6100-7f1e-4771-b1ae-ee497b260ca1" />
 
 <br>
 
