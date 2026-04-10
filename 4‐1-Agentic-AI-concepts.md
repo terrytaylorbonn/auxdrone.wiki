@@ -71,7 +71,7 @@ Agents are NOT appropriate when:
 
 For example, Safe operation of humanoid robots around people requires strict real-time control and safety guarantees that current LLM-based agents cannot provide.
 
-<img width="366" height="160" alt="image" src="https://github.com/user-attachments/assets/039c61c2-bbfe-4dcc-a7de-d4ef8b493007" />
+<img width="366" height="160" alt="image" src="https://github.com/user-attachments/assets/039c61c2-bbfe-4dcc-a7de-d4ef8b493007" /> <br>
 
 
 <br>
