@@ -1,9 +1,8 @@
 26.0410 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 
-<br><br>
+<br>
 
-# NEW PAGE (WIP) 26.0410
 
 ### 1) What is an agent
 An agent is:
@@ -63,30 +62,13 @@ These concepts are demonstrated in: <br>
 - PAL demos → planning + execution
 - n8n demos → workflow automation
 
-### 7) AI guru posts
-(update)
-
-<br><br>
-
-
-
-
-
-# OLD SECTIONS
-
-
-
- <!-- ------------------------------------------------------------------------------------ -->
-
-## 7 Substack posts
+### 7) Substack posts
 
 These are typically quick rough draft posts on various topics. A few examples:
 - #72 [A simple AI app demo](https://ziptieai.substack.com/p/72-demo-a-simple-ai-app-agentic-ai). Deployed on Render.com.
 - #68 [What is an AI platform?](https://ziptieai.substack.com/p/68-what-is-an-ai-platform) Basically a new iteration of the traditional app/POSIX/OS architecture.
 
-<br><br> <!-- ------------------------------------------------------------------------------------ -->
-
-## 8 Guru posts (mainly Youtube videos)
+### 8 Guru posts (mainly Youtube videos)
 
 Recent videos (most are from my favorite AI blogger “Best Partner”) that are very relevant to my agent demos focus.
 - 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
@@ -96,7 +78,7 @@ Recent videos (most are from my favorite AI blogger “Best Partner”) that are
  
 <br><br>
 
-### 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
+#### 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 
 https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
 
@@ -108,7 +90,7 @@ https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么
 <br><br>
 
 
-### 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
+#### 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
 
 【人工智能】Agent Harness Engineering | Agent驾驭/管控工程 | 长时任务的缺陷 | 计算机的操作系统 | 通用型和垂直型 | 苦涩的教训 | 工程实践
 https://www.youtube.com/watch?v=qua6FfJmydo 
@@ -121,7 +103,7 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 <br><br>
 
-### 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
+#### 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
 
 The following is a quote from Richard Sutton (AI guru) in the recent YT video “Can humans make AI any better?” (from Welch Labs https://youtu.be/2hcsmtkSzIw?t=547 ). This article states that it was a bitter lesson to discover that the “contents” of minds are so “irredeemably” complex (intelligent) that AI can not fake human intelligence.  
 
@@ -135,7 +117,7 @@ Note: Yan LeCun has some harsh words for LLMs. I spent a few months doing variou
 
 <br><br>
 
-### 8.4  An AI guru who has far more modest expectations (and no empty promises) for AI (#376)
+#### 8.4  An AI guru who has far more modest expectations (and no empty promises) for AI (#376)
 
 Andrew Ng is brilliant, soft-spoken and unassuming. This video is full of his brilliant insights (too many to list) on what AI really is. The biggest thing I took from this video is that he originally tried to study the human brain to understand how it hosts intelligence. But the brain was too complex, so he dropped the idea and instead focused on GPU-based binary AI. Such honesty is refreshing. This video is a must watch for anyone who really wants to understand AI.
 
