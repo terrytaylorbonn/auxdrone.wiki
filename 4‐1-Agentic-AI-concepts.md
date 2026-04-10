@@ -110,7 +110,7 @@ The [first demo](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Ag
 
 <br>
 
-### 6) [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#11-first-basic-ai-app-demo-d4b) 
+### 6) [Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos) 
 These concepts are demonstrated in: <br>
 [tie every concept directly to demos]
 - AI app basics → output control
