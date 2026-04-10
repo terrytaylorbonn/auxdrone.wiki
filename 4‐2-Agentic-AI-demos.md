@@ -137,6 +137,8 @@ This includes the following (see [#603_PAL_.docx](https://drive.google.com/drive
 - N3 n8n_local Gmail read many.
 - N4 python replaces n8n. N4 still belongs in (3) because it’s: replacing automation layer, not adding intelligence.
 
+*n8n running locally (Docker/Win11)*
+
 <img width="466" height="293" alt="image" src="https://github.com/user-attachments/assets/d1895711-7013-4e4d-b8fe-1f5a11bba66d" />
 
 
