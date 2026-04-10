@@ -20,12 +20,16 @@ LLM outputs are unpredictable
 - may break JSON / format 
 - cannot be trusted directly in code 
 
+<br>
+
 ### 3) Agent constraints
 Therefore agents must operate inside strict constraints:
 - fixed actions 
 - JSON outputs 
 - validation 
 - deterministic execution
+
+<br>
 
 ### 4) Solution: Controlled agent design
 To make the LLM usable inside reliable systems,
@@ -45,6 +49,8 @@ key principle:
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" />
 
+<br>
+
 ### 5) Standard agent loop 
 This leads to the standard loop:
  - 1 User 
@@ -57,6 +63,8 @@ This leads to the standard loop:
 This loop is the foundation of all demos in this section. <br>
 [make this into diagram]
 
+<br>
+
 ### 6) Demos 
 These concepts are demonstrated in: <br>
 [tie every concept directly to demos]
@@ -64,11 +72,15 @@ These concepts are demonstrated in: <br>
 - PAL demos → planning + execution
 - n8n demos → workflow automation
 
+<br>
+
 ### 7) Substack posts
 
 These are typically quick rough draft posts on various topics. A few examples:
 - #72 [A simple AI app demo](https://ziptieai.substack.com/p/72-demo-a-simple-ai-app-agentic-ai). Deployed on Render.com.
 - #68 [What is an AI platform?](https://ziptieai.substack.com/p/68-what-is-an-ai-platform) Basically a new iteration of the traditional app/POSIX/OS architecture.
+
+<br>
 
 ### 8 Guru posts (mainly Youtube videos)
 
@@ -78,8 +90,6 @@ Recent videos (most are from my favorite AI blogger “Best Partner”) that are
 - 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
 - 8.4 An AI guru who has far more modest expectations (and no empty promises) for AI (#376)
  
-<br><br>
-
 #### 8.1 A VC analysis of the future agent market (it belongs to those who adapt quickly) (#375)
 
 https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
@@ -89,7 +99,6 @@ https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么
 
 <!-- <img width="700" height="420" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" /> -->
 
-<br><br>
 
 
 #### 8.2 The future of AI belongs to framework tools that maximize AI model reliability (such as Harness) (#377)
@@ -103,7 +112,6 @@ https://www.youtube.com/watch?v=qua6FfJmydo
 
 <img width="150" height="78" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
-<br><br>
 
 #### 8.3 An AI guru talks about the “bitter lesson” (bitter for AI gurus) of the unrealized promises of AI (#Welch)
 
@@ -117,7 +125,6 @@ Note: Yan LeCun has some harsh words for LLMs. I spent a few months doing variou
 
 <img width="515" height="180" alt="image" src="https://github.com/user-attachments/assets/43de3a08-96c5-4416-bcf1-6a36124d9187" />
 
-<br><br>
 
 #### 8.4  An AI guru who has far more modest expectations (and no empty promises) for AI (#376)
 
