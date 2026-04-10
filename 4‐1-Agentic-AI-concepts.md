@@ -145,7 +145,7 @@ https://www.youtube.com/watch?v=D5rlQiSvbek
  
 <img width="106" height="117" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
 
-<br><br><br><br><br><br><br><br>
+<br><br>
 
 
 
