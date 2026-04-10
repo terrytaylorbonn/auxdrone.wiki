@@ -47,11 +47,11 @@ This leads to the standard loop:
  - 5 Data
  - 6 LLM (explain)
 
-This loop is the foundation of all demos in this section.
+This loop is the foundation of all demos in this section. <br>
 [make this into diagram]
 
 ### 6) Demos 
-These concepts are demonstrated in:
+These concepts are demonstrated in: <br>
 [tie every concept directly to demos]
 - AI app basics → output control
 - PAL demos → planning + execution
