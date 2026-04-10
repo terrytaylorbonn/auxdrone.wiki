@@ -26,7 +26,7 @@ Therefore agents must operate inside strict constraints:
 - validation 
 - deterministic execution” 
 
-### 4) Solution: controlled agent design
+### 4) Solution: Controlled agent design
 To make the LLM usable inside reliable systems,
 
 the agent must 
