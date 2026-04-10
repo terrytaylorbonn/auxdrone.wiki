@@ -155,6 +155,8 @@ Combine automation with LLM planning and structured execution (PAL-style systems
 This includes the following (see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details). 
 - N5 (replacing automation layer, not adding intelligence)
 
+<img width="622" height="351" alt="image" src="https://github.com/user-attachments/assets/42d07f48-dbd4-4c0c-a3b5-2142c32a1506" />
+
 <img width="581" height="351" alt="image" src="https://github.com/user-attachments/assets/26d68815-319b-4f94-b585-9a766abacd5e" />
 
 
