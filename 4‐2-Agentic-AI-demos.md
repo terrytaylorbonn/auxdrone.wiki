@@ -2,12 +2,6 @@
 
 <br>
 
-<!-- This page describes agentic AI demos organized by system layer:
-- mechanics → 
-- data intelligence → 
-- automation/orchestration → 
-- integrated systems -->
-
 *For demo details see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).*
 
 
@@ -35,7 +29,7 @@ Minimal Python demos showing how an AI app controls a model: define output struc
 
 ## 1.1 First basic AI app demo (D4b)
 
-**Substack post #71b (26.0326)**. https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
+**[Substack post #71b (26.0326)](https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo)**. Describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
 
 <img width="411" height="326" alt="image" src="https://github.com/user-attachments/assets/bdda51cd-fcba-4b34-87b8-e7283e90b9cc" />
 
@@ -71,7 +65,7 @@ Systems (like Palantir Maven) that analyze real-world data using a combination o
 
 ## 2.1 PAL v1 26.0327 
 
-Following shows the code for the core call to the LLM API.
+Following shows the code for the core call to the LLM API. See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 <img width="415" height="295" alt="image" src="https://github.com/user-attachments/assets/d3c7b358-06d4-4b6e-b919-829cb99ee9f1" />
 
@@ -85,7 +79,7 @@ Following shows test results.
 
 ## 2.4 PAL v4 26.0328 
 
-Enter free form language request to run complex analysis of DB (JSON file) event history. 
+Enter free form language request to run complex analysis of DB (JSON file) event history. See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural-language analysis request into a multi-step plan, executes each step deterministically on stored data, and produces a structured comparison result."
 
@@ -106,7 +100,7 @@ This is your first real “agent-like” system, even if you don’t like the wo
 ## 2.4b PAL v4 deployed on Render 26.0329
 
 Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "PAL_v4 DEPLOYMENT (to RENDER)".
-Runs with ingest and inference. Need to add UI, DB, etc. 
+Runs with ingest and inference. Need to add UI, DB, etc.  See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 <!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> -->
 
@@ -116,7 +110,7 @@ Runs with ingest and inference. Need to add UI, DB, etc.
 
 ## 2.4c PAL v5 with MongoDB 26.0331
 
-Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "pal_v5 (with mongo) deploy". 
+Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "pal_v5 (with mongo) deploy".  See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 <img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
 
@@ -137,7 +131,7 @@ Connect APIs and automate tasks using tools like n8n or equivalent Python workfl
 - low-code automation Variants: 
 - hosted (n8n cloud) / local (Docker)
 
-This includes the following in #603_PAL_.docx 
+This includes the following (see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details). 
 - N1 cloud n8n / gmail.  
 - N2 n8n_local install/test.  
 - N3 n8n_local Gmail read many.
@@ -155,8 +149,8 @@ Combine automation with LLM planning and structured execution (PAL-style systems
 - approval gates 
 - secure/self-hosted systems
 
-This includes the following in #603_PAL_.docx 
-- N4 (replacing automation layer, not adding intelligence)
+This includes the following (see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details). 
+- N5 (replacing automation layer, not adding intelligence)
 
 <br><br>
 
@@ -581,3 +575,13 @@ in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA
 I think my focus will be strictly on AI apps (no significant human involvement in control loop; the "agent" for the human becomes an AI app) https://youtu.be/mNhHjkf_ahM?t=468
 <img width="418" height="256" alt="image" src="https://github.com/user-attachments/assets/dc1257ee-0956-4de4-b9e8-dabc81481813" />
 -->
+
+
+<!-- This page describes agentic AI demos organized by system layer:
+- mechanics → 
+- data intelligence → 
+- automation/orchestration → 
+- integrated systems -->
+
+
+
