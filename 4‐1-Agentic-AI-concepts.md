@@ -22,32 +22,50 @@ LLM outputs are unpredictable
 
 <br>
 
-### 3) Agent constraints
-Therefore agents must operate inside strict constraints:
-- fixed actions 
-- JSON outputs 
-- validation 
+### 3) Agent design constraints
+
+Agents (typically Python scripts) are deterministic, and therefore must be designed carefully to work reliably with an LLM.
+
+Because LLM outputs are unpredictable, agents must operate inside strict constraints:
+- fixed actions
+- JSON outputs
+- validation
 - deterministic execution
 
-<br>
-
-### 4) Solution: Controlled agent design
-To make the LLM usable inside reliable systems,
-
-the agent must 
-- validate
-- parse
-- constrain outputs
-
-key principle:
-- LLM = propose
-- Code = enforce
+To achieve this, the agent focuses on:
+- validation
+- parsing
+- output constraints
+- structured data models (ontology / schema)
 
 <img width="310" height="190" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
 
 <img width="500" height="218" alt="image" src="https://github.com/user-attachments/assets/b8fd5ba0-13de-4093-8a55-550a0e7ad773" /> <br>
 
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" /> <br>
+
+<br>
+
+### 4) Application design constraints
+
+i would also add a section called "4) Application design constraints". the idea is that even with agent constraints, there are some applciation types that agentic ai is not capable of handling (yet). for example, safe operation of humanoid robots around people with AI capabilites.
+
+Even with controlled agent design, not all applications are suitable for agentic AI.
+
+Agentic AI is best used for decision support and automation, not safety-critical control.
+
+Agents are appropriate when:
+- errors are low-cost
+- outputs can be validated
+- actions are reversible or supervised
+
+Agents are NOT appropriate when:
+- errors have high physical or safety consequences
+- real-time guarantees are required
+- full determinism is needed
+
+For example, Safe operation of humanoid robots around people requires strict real-time control and safety guarantees that current LLM-based agents cannot provide.
+
 
 <br>
 
