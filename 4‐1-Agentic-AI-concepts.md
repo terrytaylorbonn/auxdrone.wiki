@@ -68,15 +68,40 @@ For example, Safe operation of humanoid robots around people requires strict rea
 <br>
 
 ### 5) Standard agent loop 
-This leads to the standard loop:
- - 1 User 
- - 2 LLM (plan) 
- - 3 Python (execute) 
- - 4 Tool (Gmail/DB) 
- - 5 Data
- - 6 LLM (explain)
+This leads to the standard agent loop:
 
-This loop is the foundation of all demos in this section. <br>
+1. User input (to the agent) (if there is a user)
+
+2. Agent → LLM (plan request)
+   message includes:
+      - ANALYSIS SCHEMA TEXT
+      - events_json (for PAL agent)
+
+3. LLM → Agent
+   returns structured plan
+
+4. Agent validates plan
+   4b. if invalid → ask LLM to fix
+
+5. Agent executes plan
+   - deterministic code execution
+   - may call Tools (Gmail/DB) if required
+
+6. Tools → Agent
+   return data
+
+7. Agent → LLM (explain / finalize)
+   sends results + context
+
+8. LLM → Agent
+   returns final response
+
+9. Agent → User (if there is a user)
+
+10. Loop back to step 1
+
+All demos in this section are variations of this loop, with different tools and constraints. <br>
+
 [make this into diagram]
 
 <br>
