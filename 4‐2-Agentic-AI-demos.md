@@ -35,56 +35,25 @@ Minimal Python demos showing how an AI app controls a model: define output struc
 
 ## 1.1 First basic AI app demo (D4b)
 
-- 1.1.1 Substack post #71b 
-- 1.1.2 Code and test results 
-- 1.1.3 Code algorithm 
-- **1.1.4 The key capabilities of the model that make this possible**
-
-### 1.1.1 Substack post #71b (26.0326)
+#### Substack post #71b (26.0326)
 
 https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
 
-<!-- <img width="308" height="475" alt="image" src="https://github.com/user-attachments/assets/b9322e74-197e-467f-b791-1c48d2128a42" /> -->
-
 <img width="411" height="326" alt="image" src="https://github.com/user-attachments/assets/bdda51cd-fcba-4b34-87b8-e7283e90b9cc" />
 
-
-<!-- 
-<img width="350" height="444" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
-
-I think my focus will be strictly on AI apps (no significant human involvement in control loop; the "agent" for the human becomes an AI app) https://youtu.be/mNhHjkf_ahM?t=468
-
-<img width="418" height="256" alt="image" src="https://github.com/user-attachments/assets/dc1257ee-0956-4de4-b9e8-dabc81481813" />
--->
-
-
-### 1.1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-
-<!-- <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" /> -->
+#### Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 Search for GPT chats "#110" (code) and "#111" (results).
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
 
-
-### 1.1.3 Code algorithm 
-
-<!-- Summarized:
-- #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
-- #2 CREATE STRUCTURED PLAN (make_valid_plan, build_initial_messages): The LLM can break up a task into atomic actions according to a JSON spec. 
-- #3 VALIDATE STRUCTURED PLAN (validate_plan): The predictable structure makes it possible to create deterministic code to validate_plan (if the format of the reply was not predictable, this would be impossible). 
-- #4 REPAIR INVALIDATED PLAN (build_repair_messages): The model can actually fix its own mistakes. 
-- #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  -->
+#### Code algorithm 
 
 See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) for details.  
 
-<!-- <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" /> -->
-
 <img width="585" height="256" alt="image" src="https://github.com/user-attachments/assets/4e7015f1-b6bc-40ec-ac5a-5ee90a26b958" />
 
-
-
-### 1.1.4 The key capabilities of the model that make this possible
+#### The key capabilities of the model that make this possible
 
 - The model is a UFA (universal function approximator).
 - Universal means any function.
@@ -602,3 +571,19 @@ in [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA
 
 -->
 
+<!-- <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" /> -->
+<!-- Summarized:
+- #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
+- #2 CREATE STRUCTURED PLAN (make_valid_plan, build_initial_messages): The LLM can break up a task into atomic actions according to a JSON spec. 
+- #3 VALIDATE STRUCTURED PLAN (validate_plan): The predictable structure makes it possible to create deterministic code to validate_plan (if the format of the reply was not predictable, this would be impossible). 
+- #4 REPAIR INVALIDATED PLAN (build_repair_messages): The model can actually fix its own mistakes. 
+- #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  -->
+<!-- <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" /> -->
+<!-- 
+<img width="350" height="444" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
+<!-- <img width="308" height="475" alt="image" src="https://github.com/user-attachments/assets/b9322e74-197e-467f-b791-1c48d2128a42" /> -->
+<!-- 
+<img width="350" height="444" alt="image" src="https://github.com/user-attachments/assets/1dce8112-e9c9-41f4-811d-22ff20c83182" />
+I think my focus will be strictly on AI apps (no significant human involvement in control loop; the "agent" for the human becomes an AI app) https://youtu.be/mNhHjkf_ahM?t=468
+<img width="418" height="256" alt="image" src="https://github.com/user-attachments/assets/dc1257ee-0956-4de4-b9e8-dabc81481813" />
+-->
