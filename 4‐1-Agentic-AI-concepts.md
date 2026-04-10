@@ -42,9 +42,6 @@ key principle:
 
 <img width="472" height="242" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" /> <br>
 
-
-The term "AI on rails" I borrowed from [Ruby on rails](https://en.wikipedia.org/wiki/Ruby_on_Rails).
-
 <img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" />
 
 ### 5) Standard agent loop 
