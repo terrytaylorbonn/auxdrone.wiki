@@ -4,7 +4,6 @@
 
 This page is a WIP (reorganized 26.0410).
 
-<br>
 
 ### TOC 
 - [1) What is an agent](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#1-what-is-an-agent)
@@ -15,6 +14,8 @@ This page is a WIP (reorganized 26.0410).
 - [6) Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#6-demos)
 - [7) Substack posts](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#7-substack-posts)
 
+
+<br>
 
 ### 1) What is an agent
 An agent is:
