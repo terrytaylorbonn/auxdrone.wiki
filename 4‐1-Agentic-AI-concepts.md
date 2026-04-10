@@ -38,6 +38,12 @@ key principle:
 - LLM = propose
 - Code = enforce
 
+<img width="384" height="241" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
+
+The term "AI on rails" I borrowed from [Ruby on rails](https://en.wikipedia.org/wiki/Ruby_on_Rails).
+
+<img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" />
+
 ### 5) Standard agent loop 
 This leads to the standard loop:
  - 1 User 
@@ -61,6 +67,10 @@ These concepts are demonstrated in: <br>
 (update)
 
 <br><br>
+
+
+
+
 
 # OLD PAGE 
 
