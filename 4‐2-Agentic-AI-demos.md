@@ -44,8 +44,9 @@ Minimal Python demos showing how an AI app controls a model: define output struc
 
 https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
 
-<img width="308" height="475" alt="image" src="https://github.com/user-attachments/assets/b9322e74-197e-467f-b791-1c48d2128a42" />
+<!-- <img width="308" height="475" alt="image" src="https://github.com/user-attachments/assets/b9322e74-197e-467f-b791-1c48d2128a42" /> -->
 
+<img width="340" height="269" alt="image" src="https://github.com/user-attachments/assets/bdda51cd-fcba-4b34-87b8-e7283e90b9cc" />
 
 
 <!-- 
@@ -60,8 +61,6 @@ I think my focus will be strictly on AI apps (no significant human involvement i
 ### 1.1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
 <!-- <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" /> -->
-
-<br>
 
 Search for GPT chats "#110" (code) and "#111" (results).
 
@@ -81,7 +80,7 @@ See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/fold
 
 <!-- <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" /> -->
 
-<img width="730" height="320" alt="image" src="https://github.com/user-attachments/assets/4e7015f1-b6bc-40ec-ac5a-5ee90a26b958" />
+<img width="585" height="256" alt="image" src="https://github.com/user-attachments/assets/4e7015f1-b6bc-40ec-ac5a-5ee90a26b958" />
 
 
 
