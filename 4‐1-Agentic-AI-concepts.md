@@ -74,72 +74,6 @@ These concepts are demonstrated in: <br>
 
 # OLD PAGE 
 
-This page describes basic agent concepts:
-
-- 4 LLM outputs are unpredictable
-- **5 AI agents "on rails" are the only way forward**
-- 7 My Substack posts
-- 8 Guru posts (mainly Youtube videos) **
-
-** *The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. The Youtube video in 8.4 is well worth watching.*
-
-<!-- To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever; he says the only way it will be sooner is if the AI titans redefine what super-human intelligence is). Andrew's style is very non-combative and polite, while remaining brutally honest.  -->
-
-
-<br><br> <!-- ------------------------------------------------------------------------------------ -->
-
-## 4 LLM outputs are unpredictable
-
-How can a python loop reliably interact with a model?
-
-
-<!--
-- If you input (1) junk or (2) good data that is too unlike anything the model has been programmed ("trained") on, then the (3) AI outputs the most probable match (an error).
-- AI does not warn you when it outputs junk.
-
-<img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
--->
-
-
-<br><br> <!-- ------------------------------------------------------------------------------------ -->
-
-
-## 5 AI agents "on rails" are the only way forward
-
-<!-- Question: How can a traditional binary deterministic (not AI, not "intelligent") program (the "agent") use AI (LLM) without crashing (on bad LLM output)?
-Answer (the only answer): Constraining model inputs with "AI on rails" ("harness engineering").
- -->
-
-<img width="384" height="241" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
-
-This is the latest (third) iteration of prompt engineering.
-
-<img width="472" height="242" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" /> <br>
-
-
-
-The term "AI on rails" I borrowed from [Ruby on rails](https://en.wikipedia.org/wiki/Ruby_on_Rails).
-
-<img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" />
-
-
-
-<br><br> 
-<!-- 
-
-## 6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
-
-My near term focus (after I get back to the USA) will be agents "on rails" (a year ago I focused mainly on Langchain and Langgraph). My possible goals:
-- Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
-- Test the most common tools and apps (get to know the market)
-- Create a fairly realistic project
-- Document (1) steps and (2) concepts (my own take on these systems).
-
-https://youtu.be/mNhHjkf_ahM?t=468
-
-<img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
------------------------------------------------------------------------------------- -->
-
 
 
  <!-- ------------------------------------------------------------------------------------ -->
@@ -321,7 +255,77 @@ GPU-based AI computers simply compute an output for the input on every clock pul
 *This page is (WIP)*
 
 
+This page describes basic agent concepts:
+
+- 4 LLM outputs are unpredictable
+- **5 AI agents "on rails" are the only way forward**
+- 7 My Substack posts
+- 8 Guru posts (mainly Youtube videos) **
+
+** *The last section on this page "8.4 An AI guru who has far more modest expectations for AI" is an interview with Andrew Ng. The Youtube video in 8.4 is well worth watching.*
+
+ To me he is the most influential AI guru who not only understands deeply the underlying concepts but also gives you nothing but straight talk (while Musk and the other AI titans claim super-duper super-human AI is just a few years away, Andrew says it will be decades.. if ever; he says the only way it will be sooner is if the AI titans redefine what super-human intelligence is). Andrew's style is very non-combative and polite, while remaining brutally honest.  
+
+
+<br><br> 
+
+## 4 LLM outputs are unpredictable
+
+How can a python loop reliably interact with a model?
+
+
+
+- If you input (1) junk or (2) good data that is too unlike anything the model has been programmed ("trained") on, then the (3) AI outputs the most probable match (an error).
+- AI does not warn you when it outputs junk.
+
+<img width="700" height="280" alt="image" src="https://github.com/user-attachments/assets/7ae0e5ca-cc80-44c0-a4dd-9e15f5875c82" />
+
+
+
+
+
+## 5 AI agents "on rails" are the only way forward
+
+ Question: How can a traditional binary deterministic (not AI, not "intelligent") program (the "agent") use AI (LLM) without crashing (on bad LLM output)?
+Answer (the only answer): Constraining model inputs with "AI on rails" ("harness engineering").
+ 
+
+<img width="384" height="241" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
+
+This is the latest (third) iteration of prompt engineering.
+
+<img width="472" height="242" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" /> <br>
+
+
+
+The term "AI on rails" I borrowed from [Ruby on rails](https://en.wikipedia.org/wiki/Ruby_on_Rails).
+
+<img width="627" height="110" alt="image" src="https://github.com/user-attachments/assets/f6eaa4ca-0db2-4178-a976-635460cf00e8" />
+
+
+
+<br><br> 
+ 
+
+## 6 [My agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/3b%E2%80%902-Demo-roadmap)
+
+My near term focus (after I get back to the USA) will be agents "on rails" (a year ago I focused mainly on Langchain and Langgraph). My possible goals:
+- Create a mini AI-on-rails system from 0 that demos the main concepts (of systems like the Maven Smart System (MSS) (that has drastically shortened the length and suffering of the war in Iran)).
+- Test the most common tools and apps (get to know the market)
+- Create a fairly realistic project
+- Document (1) steps and (2) concepts (my own take on these systems).
+
+https://youtu.be/mNhHjkf_ahM?t=468
+
+<img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
+------------------------------------------------------------------------------------ 
+
+
+
+
+
 -->
+
 
 
 
