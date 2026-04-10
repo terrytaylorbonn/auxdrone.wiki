@@ -1,4 +1,4 @@
-26.0409 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0410 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -9,9 +9,9 @@
 
 -->
 
-*This page is (WIP) ... [Agent demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos)*
+*This page is (WIP)*
 
-<br>
+<br><br>
 
 # NEW PAGE (WIP)
 
@@ -70,6 +70,7 @@ These concepts are demonstrated in:
 ### 7) AI guru posts
 (update)
 
+<br><br>
 
 # OLD PAGE 
 
