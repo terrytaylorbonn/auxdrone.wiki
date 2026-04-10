@@ -83,15 +83,15 @@ GPT: "Clean one-line description for PAL v4: Use this: PAL v4 converts a natural
 
 <img width="675" height="138" alt="image" src="https://github.com/user-attachments/assets/78adcadf-a552-4137-9024-a63ad135b438" />
 
-GPT: Where this sits in your demo ladder. This is now:
+<! --GPT: Where this sits in your demo ladder. This is now:
 - D4b → single-step structured interaction 
 - D4c → memory usage 
 - PAL v1 → storage + analysis 
 - PAL v2 → retrieval 
 - PAL v3 → NL → filter 
-- PAL v4 → NL → plan → multi-step reasoning 
+- PAL v4 → NL → plan → multi-step reasoning  -->
 
-This is your first real “agent-like” system, even if you don’t like the word.
+This is the first real “agent-like” system.
 
 <br>
 
@@ -100,9 +100,10 @@ This is your first real “agent-like” system, even if you don’t like the wo
 Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "PAL_v4 DEPLOYMENT (to RENDER)".
 Runs with ingest and inference. Need to add UI, DB, etc.  See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
-<!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> -->
+<img width="510" height="50" alt="image" src="https://github.com/user-attachments/assets/f68365b7-4d15-4fce-a3b1-69e9ef37eb35" />
 
-<img width="661" height="217" alt="image" src="https://github.com/user-attachments/assets/b9ec1766-bad1-4860-839b-08d492716dc4" />
+<!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> 
+<img width="661" height="217" alt="image" src="https://github.com/user-attachments/assets/b9ec1766-bad1-4860-839b-08d492716dc4" /> -->
 
 <br>
 
@@ -110,10 +111,10 @@ Runs with ingest and inference. Need to add UI, DB, etc.  See [#603_PAL_.docx](h
 
 Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "pal_v5 (with mongo) deploy".  See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
-<img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
+<img width="455" height="241" alt="image" src="https://github.com/user-attachments/assets/f15ddd70-c4d2-4af8-ad9e-7e1d2335dcc9" />
 
-
-<img width="430" height="218" alt="image" src="https://github.com/user-attachments/assets/43d740f6-a019-4c55-8ea0-357ddffed157" />
+<!-- <img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
+<img width="430" height="218" alt="image" src="https://github.com/user-attachments/assets/43d740f6-a019-4c55-8ea0-357ddffed157" /> -->
 
 <br><br>
 
