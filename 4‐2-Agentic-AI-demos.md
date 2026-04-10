@@ -137,6 +137,9 @@ This includes the following (see [#603_PAL_.docx](https://drive.google.com/drive
 - N3 n8n_local Gmail read many.
 - N4 python replaces n8n. N4 still belongs in (3) because it’s: replacing automation layer, not adding intelligence.
 
+<img width="466" height="293" alt="image" src="https://github.com/user-attachments/assets/d1895711-7013-4e4d-b8fe-1f5a11bba66d" />
+
+
 <br><br>
 
 # 4 Integrated Systems
@@ -151,6 +154,9 @@ Combine automation with LLM planning and structured execution (PAL-style systems
 
 This includes the following (see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details). 
 - N5 (replacing automation layer, not adding intelligence)
+
+<img width="778" height="439" alt="image" src="https://github.com/user-attachments/assets/26d68815-319b-4f94-b585-9a766abacd5e" />
+
 
 <br><br>
 
