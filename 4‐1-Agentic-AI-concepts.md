@@ -6,13 +6,13 @@ This page is a WIP (reorganized 26.0410).
 
 
 ### TOC 
-- [1) What is an agent](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#1-what-is-an-agent)
-- [2) LLM limitations](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#2-llm-limitations)
-- [3) Agent design constraints](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#3-agent-design-constraints)
-- [4) Application design constraints](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#4-application-design-constraints)
-- [5) Standard agent loop](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#5-standard-agent-loop)
-- [6) Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#6-demos)
-- [7) Substack posts](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#7-substack-posts)
+- [1) What is an agent](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#1-what-is-an-agent). An agent is (in this wiki a Python) control loop that uses an LLM to decide actions on external data and tools.
+- [2) LLM limitations](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#2-llm-limitations). LLM outputs are inherently unpredictable and cannot be used (by a Python script) directly without safeguards.
+- [3) Agent design constraints](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#3-agent-design-constraints). Agents enforce strict structure (schemas, validation, deterministic execution) to make LLMs reliable.
+- [4) Application design constraints](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#4-application-design-constraints). Agentic AI is only suitable for domains where errors are manageable, outcomes can be controlled/validated, and (most importantly) errors can be tolerated.
+- [5) Standard agent loop](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#5-standard-agent-loop). Agents operate in a loop: plan with LLM, execute with code and tools, then interpret results.
+- [6) Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#6-demos). The demos implement variations of the agent loop to illustrate core concepts in practice.
+- [7) Substack posts](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#7-substack-posts). Informal write-ups exploring ideas, experiments, and evolving perspectives on agentic AI.
 
 
 <br>
