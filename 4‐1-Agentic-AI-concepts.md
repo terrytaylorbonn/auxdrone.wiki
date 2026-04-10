@@ -68,7 +68,10 @@ For example, Safe operation of humanoid robots around people requires strict rea
 <br>
 
 ### 5) Standard agent loop 
-This leads to the standard agent loop:
+This leads to the following standard agent loop.
+All demos are variations of this loop, with different tools and constraints. 
+The [first demo](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#11-first-basic-ai-app-demo-d4b) is the simplest demo that shows the core basics.
+
 
 1. User input (to the agent) (if there is a user)
 
@@ -99,8 +102,6 @@ This leads to the standard agent loop:
 9. Agent → User (if there is a user)
 
 10. Loop back to step 1
-
-All demos in this section are variations of this loop, with different tools and constraints. <br>
 
 [make this into diagram]
 
