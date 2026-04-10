@@ -101,6 +101,8 @@ Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 Runs with ingest and inference. Need to add UI, DB, etc.  See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
 <img width="510" height="50" alt="image" src="https://github.com/user-attachments/assets/f68365b7-4d15-4fce-a3b1-69e9ef37eb35" />
+<img width="816" height="79" alt="image" src="https://github.com/user-attachments/assets/c0dbb1bd-6a21-45c4-b580-a2b002d527c4" />
+
 
 <!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> 
 <img width="793" height="260" alt="image" src="https://github.com/user-attachments/assets/b9ec1766-bad1-4860-839b-08d492716dc4" /> -->
