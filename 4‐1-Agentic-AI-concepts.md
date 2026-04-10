@@ -24,7 +24,7 @@ Therefore agents must operate inside strict constraints:
 - fixed actions 
 - JSON outputs 
 - validation 
-- deterministic execution” 
+- deterministic execution
 
 ### 4) Solution: Controlled agent design
 To make the LLM usable inside reliable systems,
