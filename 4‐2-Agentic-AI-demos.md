@@ -2,11 +2,11 @@
 
 <br>
 
-This page describes agentic AI demos organized by system layer:
+<!-- This page describes agentic AI demos organized by system layer:
 - mechanics → 
 - data intelligence → 
 - automation/orchestration → 
-- integrated systems
+- integrated systems -->
 
 *For demo details see [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO).*
 
