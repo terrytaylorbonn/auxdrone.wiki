@@ -157,7 +157,6 @@ This includes the following (see [#603_PAL_.docx](https://drive.google.com/drive
 
 <img width="622" height="351" alt="image" src="https://github.com/user-attachments/assets/42d07f48-dbd4-4c0c-a3b5-2142c32a1506" />
 
-<img width="581" height="351" alt="image" src="https://github.com/user-attachments/assets/26d68815-319b-4f94-b585-9a766abacd5e" />
 
 
 <br><br>
