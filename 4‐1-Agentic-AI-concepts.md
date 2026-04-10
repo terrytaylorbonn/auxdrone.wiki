@@ -48,7 +48,7 @@ key principle:
 - LLM = propose
 - Code = enforce
 
-### 5) standard agent loop 
+### 5) Standard agent loop 
 This leads to the standard loop:
   1 User 
   2 LLM (plan) 
