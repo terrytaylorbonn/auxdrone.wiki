@@ -104,7 +104,7 @@ All demos are variations of this loop, with different tools and constraints.
 
 The [first demo](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#11-first-basic-ai-app-demo-d4b) is the simplest demo that shows the core basics.
 
-<img width="696" height="322" alt="image" src="https://github.com/user-attachments/assets/d260a7e2-aba6-461e-a76b-c8774dcd75d0" />
+<img width="490" height="224" alt="image" src="https://github.com/user-attachments/assets/d260a7e2-aba6-461e-a76b-c8774dcd75d0" />
 
 
 
