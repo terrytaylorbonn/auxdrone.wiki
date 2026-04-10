@@ -1,5 +1,9 @@
 26.0410 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
+<br> 
+
+This page is a WIP (reorganized 26.0410).
+
 
 <br>
 
