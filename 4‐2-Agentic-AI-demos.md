@@ -35,25 +35,19 @@ Minimal Python demos showing how an AI app controls a model: define output struc
 
 ## 1.1 First basic AI app demo (D4b)
 
-#### Substack post #71b (26.0326)
-
-https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
+**Substack post #71b (26.0326)**. https://ziptieai.substack.com/p/71b-a-very-basic-ai-application-demo describes my first 2026 Agentic AI demo. This is a minimal demo (code on GIT) that shows the core of what Agentic AI really is (AI applications, not AI agents). 
 
 <img width="411" height="326" alt="image" src="https://github.com/user-attachments/assets/bdda51cd-fcba-4b34-87b8-e7283e90b9cc" />
 
-#### Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
-
-Search for GPT chats "#110" (code) and "#111" (results).
+**Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))**. Search for GPT chats "#110" (code) and "#111" (results).
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/d07eea9f-8cac-42a4-935c-8ba51a0befe8" />
 
-#### Code algorithm 
-
-See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) for details.  
+**Code algorithm**. See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) for details.  
 
 <img width="585" height="256" alt="image" src="https://github.com/user-attachments/assets/4e7015f1-b6bc-40ec-ac5a-5ee90a26b958" />
 
-#### The key capabilities of the model that make this possible
+**The key capabilities of the model that make this possible**. 
 
 - The model is a UFA (universal function approximator).
 - Universal means any function.
