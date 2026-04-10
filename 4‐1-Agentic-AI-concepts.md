@@ -4,8 +4,16 @@
 
 This page is a WIP (reorganized 26.0410).
 
-
 <br>
+
+### TOC 
+- [1) What is an agent](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#1-what-is-an-agent)
+- [2) LLM limitations](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#2-llm-limitations)
+- [3) Agent design constraints](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#3-agent-design-constraints)
+- [4) Application design constraints](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#4-application-design-constraints)
+- [5) Standard agent loop](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#5-standard-agent-loop)
+- [6) Demos](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#6-demos)
+- [7) Substack posts](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%901-Agentic-AI-concepts#7-substack-posts)
 
 
 ### 1) What is an agent
