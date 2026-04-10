@@ -38,6 +38,9 @@ To achieve this, the agent focuses on:
 - output constraints
 - structured data models (ontology / schema)
 
+<img width="635" height="331" alt="image" src="https://github.com/user-attachments/assets/4cd33888-077f-4a7f-b4fb-b0c6692642a6" />
+
+
 <img width="310" height="190" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />  <br>
 
 <img width="500" height="218" alt="image" src="https://github.com/user-attachments/assets/b8fd5ba0-13de-4093-8a55-550a0e7ad773" /> <br>
