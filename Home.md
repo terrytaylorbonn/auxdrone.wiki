@@ -74,7 +74,8 @@ My primary focus is designing agent-based AI systems that leverage the capabilit
 
 <img width="505" height="264" alt="image" src="https://github.com/user-attachments/assets/4cd33888-077f-4a7f-b4fb-b0c6692642a6" />
 
-<img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" />
+<!-- 
+<img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" /> -->
 
 <br><br>
 
