@@ -72,7 +72,7 @@ These concepts are demonstrated in: <br>
 
 
 
-# OLD PAGE 
+# OLD SECTIONS
 
 
 
@@ -100,7 +100,7 @@ Recent videos (most are from my favorite AI blogger “Best Partner”) that are
 
 https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么 | 顶级风投杰瑞·默多克警告过时 | 自主Agent | SaaS海啸主浪潮未至 | 编排层革命 | 软件买家剧变 | 基础设施重构 | AI原生公司 | 科技趋势
 
-<img width="282" height="243" alt="image" src="https://github.com/user-attachments/assets/5499c5be-c16e-4949-b436-2bee2f50c520" />
+<img width="140" height="120" alt="image" src="https://github.com/user-attachments/assets/5499c5be-c16e-4949-b436-2bee2f50c520" />
 
 
 <!-- <img width="700" height="420" alt="image" src="https://github.com/user-attachments/assets/686c9851-2462-4536-9fab-1576fe6a9c61" /> -->
@@ -114,10 +114,10 @@ https://www.youtube.com/watch?v=mNhHjkf_ahM 【人工智能】Cursor要凉了么
 https://www.youtube.com/watch?v=qua6FfJmydo 
  
 
-<img width="480" height="310" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
+<img width="120" height="78" alt="image" src="https://github.com/user-attachments/assets/b6cd976d-d030-483d-a12d-7583a3f7e641" />
 
 
-<img width="590" height="315" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
+<img width="150" height="78" alt="image" src="https://github.com/user-attachments/assets/09607540-7d76-476a-bbaf-bcb96bd43975" />
 
 <br><br>
 
@@ -143,7 +143,7 @@ Andrew Ng is brilliant, soft-spoken and unassuming. This video is full of his br
 
 https://www.youtube.com/watch?v=D5rlQiSvbek 
  
-<img width="160" height="170" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
+<img width="106" height="117" alt="image" src="https://github.com/user-attachments/assets/7f3c96bf-b368-4194-80a0-99423a78da24" />
 
 <br><br><br><br><br><br><br><br>
 
