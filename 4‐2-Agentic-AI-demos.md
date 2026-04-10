@@ -8,7 +8,7 @@
 ### TOC
 
 - [1 AI App Basics](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#1-ai-app-basics). Learn how agents work at the lowest level (prompt → structured output → control loop). 
-- [2 Data Intelligence Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#2-demos-that-build-an-ai-app-project-from-the-ground-up) (Palantir Maven). Analyze real-world data using LLM planning + deterministic computation.
+- [2 Data Intelligence Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#2-data-intelligence-systems) (Palantir Maven). Analyze real-world data using LLM planning + deterministic computation.
 - [3 Workflow Automation](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#3-workflow-automation) (IDEs like n8n). Use tools like n8n to connect APIs and automate tasks. 
 - [4 Integrated Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#4-integrated-systems) (Automation + Intelligence). Combine automation and intelligence into full AI-driven applications. 
  
