@@ -40,12 +40,12 @@ key principle:
 
 ### 5) Standard agent loop 
 This leads to the standard loop:
-  1 User 
-  2 LLM (plan) 
-  3 Python (execute) 
-  4 Tool (Gmail/DB) 
-  5 Data
-  6 LLM (explain)
+ - 1 User 
+ - 2 LLM (plan) 
+ - 3 Python (execute) 
+ - 4 Tool (Gmail/DB) 
+ - 5 Data
+ - 6 LLM (explain)
 
 This loop is the foundation of all demos in this section.
 [make this into diagram]
