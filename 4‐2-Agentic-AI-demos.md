@@ -167,17 +167,25 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 
 # 3 Workflow Automation
 
+Connect APIs and automate tasks using tools like n8n or equivalent Python workflows.
+
 (IDEs like n8n) Visual tools that connect APIs and automate tasks using triggers, flows, and integrations. Focus: 
 - nodes (Gmail, HTTP, Slack) 
 - triggers + actions • fast prototyping 
 - low-code automation Variants: 
 - hosted (n8n cloud) / local (Docker)
 
+This includes the following in #603_PAL_.docx 
+- N1 cloud n8n / gmail.  
+- N2 n8n_local install/test.  
+- N3 n8n_local Gmail read many.
+- N4 python replaces n8n. N4 still belongs in (3) because it’s: replacing automation layer, not adding intelligence.
+
 <br><br>
 
-
-
 # 4 Integrated Systems
+
+Combine automation with LLM planning and structured execution (PAL-style systems).
 
 (Automation + Intelligence) Combining workflow automation with data intelligence: automated pipelines that gather data, analyze it, and take controlled actions. Focus: 
 - n8n (or similar) → orchestration 
@@ -185,7 +193,12 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 - approval gates 
 - secure/self-hosted systems
 
+This includes the following in #603_PAL_.docx 
+- N4 (replacing automation layer, not adding intelligence)
+
 <br><br>
+
+
 
 
 
