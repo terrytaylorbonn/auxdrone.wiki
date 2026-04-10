@@ -13,6 +13,66 @@
 
 <br>
 
+# NEW PAGE (WIP)
+
+### 1) What is an agent (my definition)
+An agent is:
+- a loop
+- that uses an LLM
+- to decide actions
+- on external tools/data
+- under strict control
+
+### 2) LLM limitations
+LLM outputs are unpredictable
+- outputs vary for same input 
+- may break JSON / format 
+- cannot be trusted directly in code 
+
+### 3) Agent constraints
+Therefore agents must operate inside strict constraints:
+- fixed actions 
+- JSON outputs 
+- validation 
+- deterministic execution” 
+
+### 4) Solution: controlled agent design
+To make the LLM usable inside reliable systems,
+
+the agent must 
+- validate
+- parse
+- constrain outputs
+
+key principle:
+- LLM = propose
+- Code = enforce
+
+### 5) standard agent loop 
+This leads to the standard loop:
+  1 User 
+  2 LLM (plan) 
+  3 Python (execute) 
+  4 Tool (Gmail/DB) 
+  5 Data
+  6 LLM (explain)
+
+This loop is the foundation of all demos in this section.
+[make this into diagram]
+
+### 6) Demos 
+These concepts are demonstrated in:
+[tie every concept directly to demos]
+- AI app basics → output control
+- PAL demos → planning + execution
+- n8n demos → workflow automation
+
+### 7) AI guru posts
+(update)
+
+
+# OLD PAGE 
+
 This page describes basic agent concepts:
 
 - 4 LLM outputs are unpredictable
