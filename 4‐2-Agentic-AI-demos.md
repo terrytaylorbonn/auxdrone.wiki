@@ -100,7 +100,7 @@ This is the first real “agent-like” system.
 Search [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "PAL_v4 DEPLOYMENT (to RENDER)".
 Runs with ingest and inference. Need to add UI, DB, etc.  See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
-<img width="734" height="72" alt="image" src="https://github.com/user-attachments/assets/c0dbb1bd-6a21-45c4-b580-a2b002d527c4" />
+<img width="734" height="72" alt="image" src="https://github.com/user-attachments/assets/c0dbb1bd-6a21-45c4-b580-a2b002d527c4" /><br>
 
 
 <!-- <img width="606" height="112" alt="image" src="https://github.com/user-attachments/assets/0d24b86a-dd6e-43bf-b524-54cb19a00e3d" /> 
