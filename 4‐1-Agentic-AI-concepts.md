@@ -12,6 +12,8 @@ An agent is:
 - on external tools/data
 - under strict control
 
+<br>
+
 ### 2) LLM limitations
 LLM outputs are unpredictable
 - outputs vary for same input 
