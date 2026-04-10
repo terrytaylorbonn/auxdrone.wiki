@@ -70,7 +70,6 @@ For example, Safe operation of humanoid robots around people requires strict rea
 ### 5) Standard agent loop 
 This leads to the following standard agent loop.
 All demos are variations of this loop, with different tools and constraints. 
-The [first demo](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#11-first-basic-ai-app-demo-d4b) is the simplest demo that shows the core basics.
 
 
 1. User input (to the agent) (if there is a user)
@@ -83,7 +82,7 @@ The [first demo](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Ag
 3. LLM → Agent
    returns structured plan
 
-4. Agent validates plan
+4. Agent validates plan <br>
    4b. if invalid → ask LLM to fix
 
 5. Agent executes plan
@@ -103,7 +102,11 @@ The [first demo](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Ag
 
 10. Loop back to step 1
 
-[make this into diagram]
+The [first demo](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#11-first-basic-ai-app-demo-d4b) is the simplest demo that shows the core basics.
+
+<img width="696" height="322" alt="image" src="https://github.com/user-attachments/assets/d260a7e2-aba6-461e-a76b-c8774dcd75d0" />
+
+
 
 <br>
 
