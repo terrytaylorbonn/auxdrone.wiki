@@ -59,7 +59,7 @@ I think my focus will be strictly on AI apps (no significant human involvement i
 
 ### 1.1.2 Code and test results (docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO))
 
-<img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" />
+<!-- <img width="388" height="182" alt="image" src="https://github.com/user-attachments/assets/9e4d28cd-00ef-459a-a50f-0a015494e085" /> -->
 
 <br>
 
@@ -70,18 +70,19 @@ Search for GPT chats "#110" (code) and "#111" (results).
 
 ### 1.1.3 Code algorithm 
 
-Summarized:
-
+<!-- Summarized:
 - #1 CREATE TASK (user_input): The LLM model can interpret correctly user_input word combinations it has never seen before. 
 - #2 CREATE STRUCTURED PLAN (make_valid_plan, build_initial_messages): The LLM can break up a task into atomic actions according to a JSON spec. 
 - #3 VALIDATE STRUCTURED PLAN (validate_plan): The predictable structure makes it possible to create deterministic code to validate_plan (if the format of the reply was not predictable, this would be impossible). 
 - #4 REPAIR INVALIDATED PLAN (build_repair_messages): The model can actually fix its own mistakes. 
-- #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  
-
+- #5 EXECUTE PLAN (execute_plan). Model calls tools (usually external APIs) to execute a plan (for dangerous actions, a human must first OK this).  -->
 
 See #112 (in docx [#600-2_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)) for details.  
 
-<img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" />
+<!-- <img width="475" height="375" alt="image" src="https://github.com/user-attachments/assets/2cf52767-b03e-42c6-881f-5c8e267fe175" /> -->
+
+<img width="730" height="320" alt="image" src="https://github.com/user-attachments/assets/4e7015f1-b6bc-40ec-ac5a-5ee90a26b958" />
+
 
 
 ### 1.1.4 The key capabilities of the model that make this possible
