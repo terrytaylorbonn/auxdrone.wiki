@@ -5,7 +5,7 @@
 <br>
 
 This wiki page (WIP) focuses on
-- **LLMs**: Summarizes my take on AI LLMs (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models). Much of the material is my original.   
+- **LLMs**: Summarizes AI LLM concepts (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models). Much of the material is my original.   
 - **Inference:** Focuses on the mechanics (code, algorithms, math, etc) of GPT-3 inference (run-time prompt processing). ML engineers try everything to improve LLM TF (transformer) capabilities and performance. The end product is amazing. 
 - **Training:** Only touches on basic (TF) training concepts (most of us will never train a model). The main constraint of TF (transformer) design is training convergence. 
 
