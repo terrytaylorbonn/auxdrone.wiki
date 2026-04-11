@@ -20,7 +20,7 @@ This wiki page (WIP) focuses on
 
 #### The most important stuff: 
 
-- **[1 Real intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-Real-intelligence)** is something magical (that AI does not have). 
+- **[1 Real intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-Real-intelligence)** is something magical (that only higher order animals have). 
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is an amazing technological revolution. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
 - **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF; a NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
 - **[4 LLM TFs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** (GPT-3) generate output tokens based on input tokens. TFs contain
