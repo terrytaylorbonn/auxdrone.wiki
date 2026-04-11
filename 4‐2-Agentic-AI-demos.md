@@ -1,4 +1,4 @@
-26.0410 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0411 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -74,6 +74,16 @@ Following shows test results.
 <img width="307" height="232" alt="image" src="https://github.com/user-attachments/assets/2942a932-7bf7-4bb9-8f6d-e674bbca2d0a" /> <img width="327" height="250" alt="image" src="https://github.com/user-attachments/assets/808b6100-7f1e-4771-b1ae-ee497b260ca1" />
 
 <br>
+
+## 2.1 PAL v1 with Gemma-4 (code modified; could haved used MIL) 26.0411 
+
+Ran same test with local Gemma-4. Required minimal code changes. But demos the need for an MIL (model interface layer) if you want to often switch models. That could get complicated quickly. 
+
+<img width="297" height="147" alt="image" src="https://github.com/user-attachments/assets/8e0e3a8e-4527-4eb9-8faf-7178f218f7de" />
+
+
+<br>
+
 
 ## 2.4 PAL v4 26.0328 
 
