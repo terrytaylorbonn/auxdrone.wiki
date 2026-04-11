@@ -6,8 +6,8 @@
 
 This wiki page (WIP) focuses on
 - **LLMs**: Summarizes my take on AI LLMs (based on GPT-3; the core concepts are probably remarkably similar for the latest LLM models). Much of the material is my original.   
-- **Inference:** Focuses on the mechanics (code, algorithms, math, etc) of GPT-3 inference (run-time prompt processing) while avoiding hype and marketing terms. ML engineers experiment with everything while trying to improve LLM TF (transformer) capabilities and performance. When something works, they come up with theories and marketing terms that are sometimes a bit overdone.  
-- **Training:** Only touches on basic (TF) training concepts. Training is quite important, but also quite complex and probably something you will never do. The main constraint of TF (transformer) design is training convergence. 
+- **Inference:** Focuses on the mechanics (code, algorithms, math, etc) of GPT-3 inference (run-time prompt processing). ML engineers try everything to improve LLM TF (transformer) capabilities and performance. The end product is amazing. 
+- **Training:** Only touches on basic (TF) training concepts (most of us will never train a model). The main constraint of TF (transformer) design is training convergence. 
 
 *Note: AI terminology is a challenge. "Attention heads" (AHs) (that have nothing to do with attention), feed forward networks (FFNs) (that dont feed anything), token "vectors" (12288 FP numbers), "hyperspace", "embeddings", "hidden states", "hidden layers", etc etc. When you chat with AI tools (GPT, Claude, GEMINI, etc) they use the official lingo. I use simple terms wherever possible.*
 
