@@ -22,7 +22,7 @@ This wiki page (WIP) focuses on
 
 - **[1 Real intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#1-Real-intelligence)** is something magical (that only higher order animals have). 
 - **[2 Machine (AI) intelligence](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#2-machine-ai-intelligence)** is an amazing technological revolution. The strength of AI is electronic signal/switching speeds and virtually unlimited power/size (compared to biological platforms).
-- **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF; a NN) and an internal "agent". Both working together are critical for creating the simulation of intelligence.
+- **[3 LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#3-llm)** contain a transformer (TF) neural network (NN) and an internal "agent". Both working together create the simulation of intelligence.
 - **[4 LLM TFs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)** (GPT-3) generate output tokens based on input tokens. TFs contain
   - [4.1 TF main loop](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#41-tf-main-loop), 
   - [4.2 AHs](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#42-ahs) ("attention heads") that mix context info between tokens (modifying token "hidden layers" that started out as token "embeddings"), and
