@@ -71,7 +71,7 @@ Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us
 AI "intelligence" is based on clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. 
 
 <!-- AI INSIDE 
-<img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br> ->
+<img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br> -->
 
 AI has become so succcessful recently because it is the ultimate man-machine interface (MMI). Bridging the gap between time-based intelligence and machine computation.
 
