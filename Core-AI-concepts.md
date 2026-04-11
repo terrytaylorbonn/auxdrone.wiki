@@ -9,7 +9,7 @@ This wiki page (WIP) focuses on
 - **Inference:** Focuses on the mechanics (code, algorithms, math, etc) of GPT-3 inference (run-time prompt processing). ML engineers try everything to improve LLM TF (transformer) capabilities and performance. The end product is amazing. 
 - **Training:** Only touches on basic (TF) training concepts (most of us will never train a model). The main constraint of TF (transformer) design is training convergence. 
 
-*Note: AI terminology is a challenge. "Attention heads" (AHs) (that have nothing to do with attention), feed forward networks (FFNs) (that dont feed anything), token "vectors" (12288 FP numbers), "hyperspace", "embeddings", "hidden states", "hidden layers", etc etc. When you chat with AI tools (GPT, Claude, GEMINI, etc) they use the official lingo. I use simple terms wherever possible.*
+*Note: AI terminology is a challenge. "Attention heads" (AHs) (that have nothing to do with attention), feed forward networks (FFNs) (that dont feed anything), token "vectors" (12288 FP numbers), "hyperspace", "embeddings", "hidden states", "hidden layers", etc etc. AI chat tools use the official lingo. I try to explain using simple terms wherever possible.*
 
 <!-- *Below: 3d visualizations of inference algorithms. Beautiful. But they don't convey the gist of the LLM algorithms. This wiki page does.* 
 <img width="100" height="111" alt="image" src="https://github.com/user-attachments/assets/4f87a8ae-d564-4638-b0af-46d7fe8dea62" /> <img width="280" height="111" alt="image" src="https://github.com/user-attachments/assets/bc74ff72-3b13-4bd9-9a05-3580616223c7" /> -->
