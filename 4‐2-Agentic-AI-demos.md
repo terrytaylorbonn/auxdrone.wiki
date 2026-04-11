@@ -75,11 +75,11 @@ Following shows test results.
 
 <br>
 
-## 2.1 PAL v1 with Gemma-4 (code modified; could haved used MIL) 26.0411 
+## 2.1b PAL v1 with Gemma-4 (code modified; could haved used MIL) 26.0411 
 
 Ran same test with local Gemma-4. Required minimal code changes. But demos the need for an MIL (model interface layer) if you want to often switch models. That could get complicated quickly. 
 
-<img width="297" height="147" alt="image" src="https://github.com/user-attachments/assets/8e0e3a8e-4527-4eb9-8faf-7178f218f7de" />
+<img width="297" height="147" alt="image" src="https://github.com/user-attachments/assets/8e0e3a8e-4527-4eb9-8faf-7178f218f7de" /><br>
 
 
 <br>
