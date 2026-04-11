@@ -47,7 +47,7 @@ This wiki page (WIP) focuses on
 # 1 Real intelligence
 
 Real intelligence is the a mystery that is 
-- Hosted/incarnated exclusively (as far as we know) in brains of higher order animals. Such animals have feelings, senses (vision, hearing, touch, etc) and an awareness of one's self. AI devices do not.
+- Hosted exclusively (as far as we know) in brains of higher order animals. Such animals have feelings, senses (vision, hearing, touch, etc) and an awareness of one's self. AI devices do not.
 - Bound to time. Thoughts are like music in that they only exist with the passage of time. <br><br> <img width="376" height="212" alt="image" src="https://github.com/user-attachments/assets/e040f51c-0861-4737-916f-b13879e66e1a" /> 
 
 Written languages are an amazing invention customized to the unique capabilities of humans. 
@@ -70,11 +70,9 @@ Something that most AI gurbrilliant all-knowing AI gurus, those who will lead us
 
 AI "intelligence" is based on clocked binary computation. A clock pulse causes circuits to compute outputs from inputs. After enough time has passed for the output signals to become input signals (propagation), the next clock pulse is generated. And so on. 
 
-*Artificial intelligence is computation*
-
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br>
 
-AI has become so succcessful recently because it is the ultimate man-machine interface (MMI). 
+AI has become so succcessful recently because it is the ultimate man-machine interface (MMI). Bridging the gap between time-based intelligence and machine computation.
 
 <img width="230" height="126" alt="image" src="https://github.com/user-attachments/assets/c1b8b8aa-c33b-4cf7-b6ca-bbcdd05c4129" />
 
