@@ -64,7 +64,7 @@ Systems (like Palantir Maven) that analyze real-world data using a combination o
 ### TOC
 
 - [2.1 PAL v1 26.0327](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#21-pal-v1-260327)
-- [2.1b PAL v1 with Gemma-4](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#21b-pal-v1-with-gemma-4-code-modified-could-haved-used-mil-260411)
+- [2.1b PAL v1 with Gemma-4 26.0411](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#21b-pal-v1-with-gemma-4-code-modified-could-haved-used-mil-260411)
 - [2.4 PAL v4 26.0328](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#24-pal-v4-260328)
 - [2.4b PAL v4 deployed on Render 26.0329](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#24b-pal-v4-deployed-on-render-260329)
 - [2.4c PAL v5 with MongoDB 26.0331](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#24c-pal-v5-with-mongodb-260331)
