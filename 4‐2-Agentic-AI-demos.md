@@ -70,11 +70,11 @@ Systems (like Palantir Maven) that analyze real-world data using a combination o
 - [2.4b PAL v4 deployed on Render 26.0329](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#24b-pal-v4-deployed-on-render-260329)
 - [2.4c PAL v5 with MongoDB 26.0331](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#24c-pal-v5-with-mongodb-260331)
 ### CORE TRILOGY
-- pal_core_01_detect_ids.py
-- pal_core_02_predict.py
-- pal_core_03_allocate.py
+- [pal_core_01_detect_ids.py](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#221-pal_core_01_detect_idspy)
+- [pal_core_02_predict.py](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#222-pal_core_02_predictpy)
+- [pal_core_03_allocate.py](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#223-pal_core_03_allocatepy)
 ### ADVANCED TOPICS
-- pal_core_04_graph_semantic.py
+- [pal_core_04_graph_semantic.py](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#224-pal_core_04_graph_semanticpy)
 
 
 
