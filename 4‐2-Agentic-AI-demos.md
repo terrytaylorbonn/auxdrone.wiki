@@ -145,7 +145,26 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 <!-- <img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
 <img width="430" height="218" alt="image" src="https://github.com/user-attachments/assets/43d740f6-a019-4c55-8ea0-357ddffed157" /> -->
 
+
+## 2.21 pal_core_01_detect_ids.py
+
+## 2.22 pal_core_02_predict.py
+
+## 2.23 pal_core_03_allocate.py
+
+ADVANCED TOPICS
+
+## 2.24 pal_core_04_graph_semantic.py
+
+[#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)
+
+<img width="366" height="352" alt="image" src="https://github.com/user-attachments/assets/06ef6772-3ea7-4dee-92e7-3baa59b78193" />
+
+
 <br><br>
+
+
+
 
 
 
