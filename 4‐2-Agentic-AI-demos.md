@@ -140,7 +140,7 @@ Runs with ingest and inference. Need to add UI, DB, etc.  See [#603_PAL_.docx](h
 
 Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for "pal_v5 (with mongo) deploy".  See [#603_PAL_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) for details.
 
-<img width="600" height="319" alt="image" src="https://github.com/user-attachments/assets/f15ddd70-c4d2-4af8-ad9e-7e1d2335dcc9" />
+<img width="300" height="160" alt="image" src="https://github.com/user-attachments/assets/f15ddd70-c4d2-4af8-ad9e-7e1d2335dcc9" />
 
 <!-- <img width="418" height="349" alt="image" src="https://github.com/user-attachments/assets/9287249e-26b8-4cb6-b1cc-14cfc40985b9" />
 <img width="430" height="218" alt="image" src="https://github.com/user-attachments/assets/43d740f6-a019-4c55-8ea0-357ddffed157" /> -->
