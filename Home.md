@@ -26,7 +26,7 @@ While working through the five AI development phases listed below (my personal A
 
 
 <!-- 
-My current primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build 
+My current primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models. The goal is to build 
 
 My recent Substack posts about agents:
 - #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
@@ -70,12 +70,13 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 ### **PHASE 4 (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus) 
 
-My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments, using python (below left) or visual tools (n8n below right) 
+My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments. 
 
-<img width="390" height="120" alt="image" src="https://github.com/user-attachments/assets/e66e090b-4bba-4704-aedb-966ba2626e74" />  <img width="330" height="161" alt="image" src="https://github.com/user-attachments/assets/7cd4a6f8-0f73-4bce-90d8-797f5649d399" />
+<img width="390" height="120" alt="image" src="https://github.com/user-attachments/assets/e66e090b-4bba-4704-aedb-966ba2626e74" />  
 
 
 <!-- 
+<img width="330" height="161" alt="image" src="https://github.com/user-attachments/assets/7cd4a6f8-0f73-4bce-90d8-797f5649d399" />
 <img width="555" height="290" alt="image" src="https://github.com/user-attachments/assets/4cd33888-077f-4a7f-b4fb-b0c6692642a6" />
 
 <img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" /> -->
