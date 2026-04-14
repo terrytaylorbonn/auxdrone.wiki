@@ -164,7 +164,7 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 
 pal_core_04 shows how human language can add new runtime relationship semantics to a structured graph system without rewriting the core code.
 
-<img width="706" height="302" alt="image" src="https://github.com/user-attachments/assets/069b776a-391d-411e-866a-2245b72602af" />
+<img width="350" height="150" alt="image" src="https://github.com/user-attachments/assets/069b776a-391d-411e-866a-2245b72602af" />
 
 <img width="366" height="352" alt="image" src="https://github.com/user-attachments/assets/06ef6772-3ea7-4dee-92e7-3baa59b78193" />
 
