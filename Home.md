@@ -72,7 +72,7 @@ https://youtu.be/mNhHjkf_ahM?t=468
 
 My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments.
 
-<img width="260" height="80" alt="image" src="https://github.com/user-attachments/assets/e66e090b-4bba-4704-aedb-966ba2626e74" />
+<img width="390" height="120" alt="image" src="https://github.com/user-attachments/assets/e66e090b-4bba-4704-aedb-966ba2626e74" />
 
 
 <!-- 
