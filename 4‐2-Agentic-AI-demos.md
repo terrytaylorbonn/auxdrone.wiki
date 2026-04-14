@@ -1,4 +1,4 @@
-26.0412 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0414 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -161,6 +161,10 @@ Search [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawa
 ## 2.24 pal_core_04_graph_semantic.py
 
 26.0412 [#600-3_core_AI_concepts_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). LLM added a rule. Py script then added the derive semantic edges. Kind of a "patch" to add something not programmed in the script. The script code (not the LLM) does almost all of the heaving lifting. The LLM is kind of just an "add on". The LLM prompt has a detailed "cheat sheet" example, which is recommended (greatly increased chance of success). 
+
+pal_core_04 shows how human language can add new runtime relationship semantics to a structured graph system without rewriting the core code.
+
+<img width="706" height="302" alt="image" src="https://github.com/user-attachments/assets/069b776a-391d-411e-866a-2245b72602af" />
 
 <img width="366" height="352" alt="image" src="https://github.com/user-attachments/assets/06ef6772-3ea7-4dee-92e7-3baa59b78193" />
 
