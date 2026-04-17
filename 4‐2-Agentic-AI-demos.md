@@ -75,6 +75,8 @@ Systems (like Palantir Maven) that analyze real-world data using a combination o
 - [pal_core_03_allocate.py](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#223-pal_core_03_allocatepy)
 ### ADVANCED TOPICS
 - [pal_core_04_graph_semantic.py](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#224-pal_core_04_graph_semanticpy)
+- [pal_core_05_operate.py (combines 01-04)](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#225-pal_core_05_operatepy-combines-01-04-260416
+- [pal_core_06: simplest demo of all core LLM roles](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#226-pal_core_06-simplest-demo-of-all-core-llm-roles-260417-wip
 
 
 
