@@ -179,7 +179,7 @@ pal_core_04 shows how human language can add new runtime relationship semantics 
 
 ## 2.26 pal_core_06: simplest demo of all core LLM roles 26.0417 (WIP)
 
-<img width="200" height="270" alt="image" src="https://github.com/user-attachments/assets/1a0bd00a-5597-42ce-98c7-b90abc7b5222" />
+<img width="400" height="270" alt="image" src="https://github.com/user-attachments/assets/1a0bd00a-5597-42ce-98c7-b90abc7b5222" />
 
 
 <br><br>
