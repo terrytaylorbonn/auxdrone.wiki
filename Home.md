@@ -48,7 +48,7 @@ The LLM TF NN (transformer neural network) is a UFA that can input previously un
 
 ### **PHASE 4 (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus) 
 
-My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments. *See Sustack post [#73 Understanding Palantir Maven through demos](https://ziptieai.substack.com/p/73-understanding-palantir-maven-through).*
+My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments. *See Substack post [#73 Understanding Palantir Maven through demos](https://ziptieai.substack.com/p/73-understanding-palantir-maven-through).*
 
 <img width="390" height="120" alt="image" src="https://github.com/user-attachments/assets/e66e090b-4bba-4704-aedb-966ba2626e74" />  
 
