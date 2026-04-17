@@ -1,4 +1,4 @@
-26.0414 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0417 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -8,7 +8,7 @@
 ### TOC
 
 - [1 AI App Basics](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#1-ai-app-basics). Learn how agents work at the lowest level (prompt → structured output → control loop). 
-- **[2 Data Intelligence Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#2-data-intelligence-systems) (main demos / Palantir Maven concepts)**. Analyze real-world data using LLM planning + deterministic computation.
+- **[2 Data Intelligence Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#2-data-intelligence-systems) (main demos / Palantir Maven concepts)**. Analyze real-world data using LLM planning + deterministic computation. *See Sustack post [#73 Understanding Palantir Maven through demos](https://ziptieai.substack.com/p/73-understanding-palantir-maven-through).*
 - [3 Workflow Automation](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#3-workflow-automation) (IDEs like n8n). Use tools like n8n to connect APIs and automate tasks. 
 - [4 Integrated Systems](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#4-integrated-systems) (Automation + Intelligence). Combine automation and intelligence into full AI-driven applications. 
  
