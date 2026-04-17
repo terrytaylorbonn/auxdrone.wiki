@@ -1,4 +1,4 @@
-26.0414 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0417 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
 
@@ -16,37 +16,22 @@ While working through the five AI development phases listed below (my personal A
 ### AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
 
 
-<!-- 
+<!-- --------------------------------------------------------------------------------------------------------------------------------
 ### [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)). Practical systems that can interact reliably with real-world environments.
-
 <img width="505" height="264" alt="image" src="https://github.com/user-attachments/assets/4cd33888-077f-4a7f-b4fb-b0c6692642a6" />
-
 <img width="500" height="144" alt="image" src="https://github.com/user-attachments/assets/ab04bf77-d88e-4cbe-9da4-28087c8101a2" />
--->
-
-
-<!-- 
+------------
 My current primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models. The goal is to build 
-
 My recent Substack posts about agents:
 - #70 https://ziptieai.substack.com/p/70-ai-is-simply-a-new-tool-to-allow
 - #69 https://ziptieai.substack.com/p/69-the-future-of-ai-platforms-aips
 - #68 https://ziptieai.substack.com/p/68-what-is-an-ai-platform
-
 https://youtu.be/mNhHjkf_ahM?t=468
-
 <img width="523" height="320" alt="image" src="https://github.com/user-attachments/assets/f6c0adfc-f63f-4b71-93fc-f7365d6ea232" />
-
--->
-
-
-
-
-
-
-<!-- 
+-------
 <img width="131" height="121" alt="image" src="https://github.com/user-attachments/assets/49d259a7-cf8f-4eae-ac18-d9801c5bf4d0" />
-<img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" /> -->
+<img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" /> 
+-------------------------------------------------------------------------------------------  -->
 
 
 
@@ -56,30 +41,27 @@ https://youtu.be/mNhHjkf_ahM?t=468
 - 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks) 
 - 1 (2023-2024): [AI Drones](AI-drone-overview)
 
-<!-- - 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), and [blogs](https://substack.com/@ziptieai)
+<!-- --------------------------------------------------------------------------------------------------
+- 4 [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), and [blogs](https://substack.com/@ziptieai)
 *OLD [Phase 1-3b concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)*
--->
-
-
-
-
-
-<!-- The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail** (even for valid input). Note that such failures do not occur with deterministic functions. *In the diagrams below, the light bulb icon (below) signifies the "intelligent" response of a  UFA (GPU) or deterministic function (CPU).* -->
+-----
+The LLM TF NN (transformer neural network) is a UFA that can input previously unknown combinations of tokens (that the TF was never "trained on") but still produce (99.9...% of the time) a correct token response. **There is a trade off however: The output is determined by probability statistics, and can therefore fail** (even for valid input). Note that such failures do not occur with deterministic functions. *In the diagrams below, the light bulb icon (below) signifies the "intelligent" response of a  UFA (GPU) or deterministic function (CPU).* 
+------------------------------------------------------------------------------------------------- -->
 
 <br>
 
 ### **PHASE 4 (2026): [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus) 
 
-My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments. 
+My primary focus is designing agent-based AI systems that leverage the capabilities of modern foundation models together with structured world representations. The goal is to build practical systems that can interact reliably with real-world environments. *See Sustack post [#73 Understanding Palantir Maven through demos](https://ziptieai.substack.com/p/73-understanding-palantir-maven-through).*
 
 <img width="390" height="120" alt="image" src="https://github.com/user-attachments/assets/e66e090b-4bba-4704-aedb-966ba2626e74" />  
 
 
-<!-- 
+<!-- -----------------------------------------------------------------------------
 <img width="330" height="161" alt="image" src="https://github.com/user-attachments/assets/7cd4a6f8-0f73-4bce-90d8-797f5649d399" />
 <img width="555" height="290" alt="image" src="https://github.com/user-attachments/assets/4cd33888-077f-4a7f-b4fb-b0c6692642a6" />
-
-<img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" /> -->
+<img width="485" height="160" alt="image" src="https://github.com/user-attachments/assets/53f29094-508a-444d-9ba3-1b397aacb417" /> 
+---------------------------------------------------------------------------------------  -->
 
 <br><br>
 
