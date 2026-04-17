@@ -4,17 +4,15 @@
 
 This wiki documents my work with artificial intelligence. The structure, content, and main concepts were developed independently, with assistance from ChatGPT as a research and learning tool. [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
-<!-- *Note: The light bulb icon in the text below marks where (according to GPT) “intelligence” occurs — running on GPU-based code (UFA NN) or a CPU-based deterministic function. I dont agree with the assessment that this has anything to do with real intelligence.*
+<!-- ------------------------------------------------------------------------------------------------------------
+*Note: The light bulb icon in the text below marks where (according to GPT) “intelligence” occurs — running on GPU-based code (UFA NN) or a CPU-based deterministic function. I dont agree with the assessment that this has anything to do with real intelligence.*
 .[Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI)
 While working through the five AI development phases listed below (my personal AI development plan) over the past two years, I repeatedly asked a simple question: what are the minimum requirements for an application to legitimately claim “AI inside”? The concept of [Core AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts) answers this question in the simplest way possible.
-
--->
-
+---------------------------------------------------------------------------------------------------------   -->
 
 <br>
 
 ### AI [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts)
-
 
 <!-- --------------------------------------------------------------------------------------------------------------------------------
 ### [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)). Practical systems that can interact reliably with real-world environments.
@@ -32,8 +30,6 @@ https://youtu.be/mNhHjkf_ahM?t=468
 <img width="131" height="121" alt="image" src="https://github.com/user-attachments/assets/49d259a7-cf8f-4eae-ac18-d9801c5bf4d0" />
 <img width="198" height="153" alt="image" src="https://github.com/user-attachments/assets/8be69ae3-7f0a-426e-9097-c825e6195872" /> 
 -------------------------------------------------------------------------------------------  -->
-
-
 
 ### Project phases:
 - **4 (2026) [Agentic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Agentic-AI)** (current focus)
@@ -56,7 +52,6 @@ My primary focus is designing agent-based AI systems that leverage the capabilit
 
 <img width="390" height="120" alt="image" src="https://github.com/user-attachments/assets/e66e090b-4bba-4704-aedb-966ba2626e74" />  
 
-
 <!-- -----------------------------------------------------------------------------
 <img width="330" height="161" alt="image" src="https://github.com/user-attachments/assets/7cd4a6f8-0f73-4bce-90d8-797f5649d399" />
 <img width="555" height="290" alt="image" src="https://github.com/user-attachments/assets/4cd33888-077f-4a7f-b4fb-b0c6692642a6" />
@@ -67,11 +62,11 @@ My primary focus is designing agent-based AI systems that leverage the capabilit
 
 ### **PHASE 3 (2026): [Robotic AI](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)**
 
-<!-- *(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though not shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.*    Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (these demos focus on basic algorithms). The following diagram shows the core RI components. -->
+<!-- ----------------------------------------------------------------------------------------------------
+*(1) Drones (phase 1) rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. (2) Though not shown in my current set of demos, LLMs (phase 2) (for text/audio) could serve as communication between the robot and human.*    Drones rely on forgiving physical dynamics (air, inertia) to absorb error, but close-range robots and self-driving systems operate in unforgiving environments where errors cannot be tolerated. This makes functionality like uncertainty-aware belief maintenance a core requirement. For details see [Robotic AI demos](https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos) (these demos focus on basic algorithms). The following diagram shows the core RI components. 
+------------------------------------------------------------------------------------------------ -->
 
 Unlike drones, which benefit from forgiving physical dynamics, close-range robots and autonomous systems operate in environments where small errors cannot be tolerated. This makes uncertainty-aware belief and reliable world modeling essential. The [demos]((https://github.com/terrytaylorbonn/auxdrone/wiki/Robotic-AI-demos)) in this phase focus on the core algorithms required to maintain and use an internal representation of the world. The diagram below shows the main Robotic AI components.
-
-
 
 <img width="490" height="120" alt="image" src="https://github.com/user-attachments/assets/da9033cd-bb79-4b14-80a9-ac71bf8e1a94" />
 
@@ -81,11 +76,7 @@ Unlike drones, which benefit from forgiving physical dynamics, close-range robot
 - **3.4 Neural Assist (Correction / Uncertainty / Measurement Learning)**. Neural networks refine the deterministic state by correcting errors, estimating uncertainty, and improving measurement quality. They enhance the belief but do not replace the explicit state. For details see [#524-RAI-4_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)).  <br> <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 - **3.5 JEPA++ World Model and Simulation**. JEPA-based models enable internal simulation of world dynamics. The system can apply actions to its internal model and predict resulting changes without affecting the real world, enabling imagination, planning, and decision-making under uncertainty. For details see [#525_RAI-5_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) and [JEPA world model](https://github.com/terrytaylorbonn/auxdrone/wiki/TF-vision-JEPA).   <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="165" height="152" alt="image" src="https://github.com/user-attachments/assets/38c30d51-c0b6-4598-bdd6-b3948922fd44" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
-
-
 <br><br>
-
-
 
 ### **PHASE 2 (2024-2025): [LLMs](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-stacks)** 
 
@@ -99,14 +90,12 @@ I developed a range of LLM-based systems including remote and local models, fine
 - **2.2 Internal LLM Agent (iAgent, CPU)**. The internal agent manages interaction between the chat interface and the Transformer. It maintains conversation history, formats prompts, and controls response generation. Together with the Transformer, it forms the system’s functional “intelligence”. <br> <img width="80" height="70" alt="image" src="https://github.com/user-attachments/assets/fd4f9620-dded-49bf-bcc0-eef5b78e8753" /> 
 - **2.3 Transformer (TF) — Neural Network (UFA)**. The Transformer is the neural network inside the LLM and acts as a Universal Function Approximator. It maps input tokens to output tokens by modeling complex learned relationships, enabling flexible but non-deterministic responses. <br>  <img width="83" height="77" alt="image" src="https://github.com/user-attachments/assets/6b23f274-9996-44c3-872c-c23122c91e8d" /> <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/4268f55f-2dd3-4f83-a861-452e1bd1688e" />
 
-<!-- 
+<!-- --------------------------------------------------------------------------------------------------------------
 <img width="95" height="66" alt="image" src="https://github.com/user-attachments/assets/795d67fe-7aee-44c6-8f4d-fa0eebd10068" /> 
-openAI logo + light bulb explanation  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" />  <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" />  -->
-
+openAI logo + light bulb explanation  <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2d15756b-8daa-4691-b568-594faefcf572" /> <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/ba9906f1-f6e4-4d6c-92c3-e1f7ed21f1d1" />  <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/5d1a9ceb-7667-4569-a216-30e912df89d7" /> 
+-------------------------------------------------------------------------------------------------------------- -->
 
 <br>
-
-
 
 ### **PHASE 1 (2023-2024): [AI Drones](AI-drone-overview)**
 
@@ -121,22 +110,15 @@ I built AI drones using CNN-based object recognition while in the USA and Ukrain
 
 <br>
 
-
-
-
-<!-- 
+<!-- ---------------------------------------------------------------------------------------------------------------------- 
 <img width="131" height="121" alt="image" src="https://github.com/user-attachments/assets/49d259a7-cf8f-4eae-ac18-d9801c5bf4d0" />
--->
-
-
-<!-- <br><br>
-
+-----------------
 ### **PHASE 4: [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus), [books](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-books), [videos](https://www.youtube.com/@ziptieai), [blogs](https://substack.com/@ziptieai)**
-
+----
 This project forms the foundation for future work. Planned directions include formal [study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) of robotics and AI, writing [books](AI-books) distilled from the lab notes, producing educational [Youtube videos](https://www.youtube.com/@ziptieai), and publishing structured articles and research insights through blogs and [Substack](https://substack.com/@ziptieai).
-
+-------
 (1) [Study](https://github.com/terrytaylorbonn/auxdrone/wiki/Author's-AI-focus) robotics/AI at a university, (2) write a few [books about AI](AI-books) (distilled from the docx [lab notes](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)), (3) make [Youtube videos](https://www.youtube.com/@ziptieai), and (4) create substack [blogs](https://substack.com/@ziptieai). <br> <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/d8c567a3-f4a8-4a9a-b9b3-9fe5a7f26f15" />
--->
+--------------------------------------------------------------------------------------------------------------------  -->
 
 <br><br>
 
