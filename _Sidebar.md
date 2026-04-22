@@ -1,4 +1,4 @@
-[Wiki home](Home) ([ZiptieAI.com](https://ziptieai.com/))
+[Wiki home](Home) **([ZiptieAI.com](https://ziptieai.com/))**
 
 <!-- (OLD [concepts](https://github.com/terrytaylorbonn/auxdrone/wiki/Phase-concepts)) 
   - **2 [Limitations and hype](https://github.com/terrytaylorbonn/auxdrone/wiki/Limitations-and-hype)** 
