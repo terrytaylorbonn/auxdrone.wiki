@@ -76,8 +76,9 @@ Systems (like Palantir Maven) that analyze real-world data using a combination o
 ### ADVANCED TOPICS
 - [pal_core_04_graph_semantic.py](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#224-pal_core_04_graph_semanticpy)
 - [pal_core_05_operate.py (combines 01-04)](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#225-pal_core_05_operatepy-combines-01-04-260416)
-- [pal_core_06: simplest demo of all core LLM roles](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#226-pal_core_06-simplest-demo-of-all-core-llm-roles-260417-wip)
-
+- [pal_core_06: simplest demo of all core LLM roles](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#226-pal_core_06-simplest-demo-of-all-core-llm-roles-260417)
+- [pal_core_07: gmail emails as sensor stream](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#227-pal_core_07-gmail-emails-as-sensor-stream-260423) 26.0423
+- [pal_core_08: natural language → plan JSON → controlled execution](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#228-pal_core_08-natural-language--plan-json--controlled-execution-260424) 26.0424
 
 
 
@@ -193,6 +194,8 @@ pal_core_04 shows how human language can add new runtime relationship semantics 
 <br>
 
 ## 2.28 pal_core_08: natural language → plan JSON → controlled execution 26.0424
+
+<img width="274" height="94" alt="image" src="https://github.com/user-attachments/assets/6c5d7056-4d12-42e3-adae-6daac170a77c" />
 
 <img width="454" height="451" alt="image" src="https://github.com/user-attachments/assets/05014038-d859-4c60-829f-09b63d8f96d8" />
 
