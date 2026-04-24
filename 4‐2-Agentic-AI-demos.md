@@ -195,7 +195,7 @@ pal_core_04 shows how human language can add new runtime relationship semantics 
 
 ## 2.28 pal_core_08: natural language → plan JSON → controlled execution 26.0424
 
-<img width="274" height="94" alt="image" src="https://github.com/user-attachments/assets/6c5d7056-4d12-42e3-adae-6daac170a77c" />
+<img width="274" height="94" alt="image" src="https://github.com/user-attachments/assets/6c5d7056-4d12-42e3-adae-6daac170a77c" /> <br>
 
 <img width="454" height="451" alt="image" src="https://github.com/user-attachments/assets/05014038-d859-4c60-829f-09b63d8f96d8" />
 
