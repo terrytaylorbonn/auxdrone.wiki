@@ -179,9 +179,22 @@ pal_core_04 shows how human language can add new runtime relationship semantics 
 
 <br>
 
-## 2.26 pal_core_06: simplest demo of all core LLM roles 26.0417 (WIP)
+## 2.26 pal_core_06: simplest demo of all core LLM roles 26.0417
 
 <img width="400" height="270" alt="image" src="https://github.com/user-attachments/assets/1a0bd00a-5597-42ce-98c7-b90abc7b5222" />
+
+
+<br>
+
+## 2.27 pal_core_07: gmail emails as sensor stream 26.0423
+
+<img width="426" height="350" alt="image" src="https://github.com/user-attachments/assets/40d6b456-aaf0-463f-bf20-2f26124114f4" />
+
+<br>
+
+## 2.28 pal_core_08: natural language → plan JSON → controlled execution 26.0424
+
+<img width="454" height="451" alt="image" src="https://github.com/user-attachments/assets/05014038-d859-4c60-829f-09b63d8f96d8" />
 
 
 <br><br>
