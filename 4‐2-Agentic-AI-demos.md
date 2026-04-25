@@ -79,6 +79,8 @@ Systems (like Palantir Maven) that analyze real-world data using a combination o
 - [pal_core_06: simplest demo of all core LLM roles](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#226-pal_core_06-simplest-demo-of-all-core-llm-roles-260417)
 - [pal_core_07: gmail emails as sensor stream](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#227-pal_core_07-gmail-emails-as-sensor-stream-260423) 26.0423
 - [pal_core_08: natural language → plan JSON → controlled execution](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#228-pal_core_08-natural-language--plan-json--controlled-execution-260424) 26.0424
+- [pal_core_08b: natural language → (AI-created) plan JSON → controlled execution](https://github.com/terrytaylorbonn/auxdrone/wiki/4%E2%80%902-Agentic-AI-demos#229-pal_core_08b-natural-language--ai-created-plan-json--controlled-execution-260425) 26.0425
+
 
 
 
