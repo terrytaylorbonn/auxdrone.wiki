@@ -52,7 +52,7 @@ Real intelligence is the a mystery that is
 
 Written languages are an amazing invention customized to the unique capabilities of humans. 
 - They are a primitive but effective method of communicating complex thoughts, concepts, and ideas.
-- Each language has different structures for distilling / encoding meaning into written/audio form (I speak 4 languages, so I know this from personal experience).
+- Each language has different structures for distilling / encoding meaning into written/audio form.
 
 <br>
 <br>
