@@ -73,7 +73,7 @@ AI "intelligence" is based on clocked binary computation. A clock pulse causes c
 <!-- AI INSIDE 
 <img width="125" height="100" alt="image" src="https://github.com/user-attachments/assets/56b0b452-d302-4c57-a25c-d38adabd359d" /> <br> -->
 
-AI has become so succcessful recently because it is the ultimate man-machine interface (MMI). Bridging the gap between time-based intelligence and machine computation.
+AI has become so successful recently because it is the ultimate man-machine interface (MMI). Bridging the gap between time-based intelligence and machine computation.
 
 <img width="230" height="126" alt="image" src="https://github.com/user-attachments/assets/c1b8b8aa-c33b-4cf7-b6ca-bbcdd05c4129" />
 
