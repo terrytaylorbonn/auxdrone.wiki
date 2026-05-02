@@ -2,7 +2,7 @@
 
 <br>
 
-**Most of my activity has switched for now to the [ZiptieAI.com](https://ziptieai.com/) website (I will update this wiki later)**
+**Most of my activity has switched for now to the [ZiptieAI.com](https://ziptieai.com/) website (I will update this wiki later).**
 
 This wiki documents my work with artificial intelligence. The structure, content, and main concepts were developed independently, with assistance from ChatGPT as a research and learning tool. [ZiptieAI.com](https://ziptieai.com/). [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
