@@ -1,4 +1,4 @@
-DEMO. ANALYZE. DOCUMENT. REPEAT. <br> 26.0425 [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [ZiptieAI.com](https://ziptieai.com), [Substack](https://substack.com/@ziptieai), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories), [Youtube](https://www.youtube.com/@ziptieai), [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)
+DEMO. ANALYZE. DOCUMENT. REPEAT. <br> 26.0502 [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author), [ZiptieAI.com](https://ziptieai.com), [Substack](https://substack.com/@ziptieai), [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO), [Git](https://github.com/terrytaylorbonn?tab=repositories), [Youtube](https://www.youtube.com/@ziptieai), [Deployments](https://github.com/terrytaylorbonn/auxdrone/wiki/LLM-stacks-%5C-2-Demo-deployments)
 
 <!-- [Wiki](https://github.com/terrytaylorbonn/auxdrone/wiki), [docs3.ZiptieAI.com](https://docs3.ziptieai.com)
 -->
