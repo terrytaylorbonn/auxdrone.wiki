@@ -1,6 +1,8 @@
-26.0425 [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
+26.0502 (0425) [Lab notes (Gdrive)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) [Git](https://github.com/terrytaylorbonn?tab=repositories)
 
 <br>
+
+**Most of my activity has switched for now to the ZiptieAI.com website (I will update this wiki later)**
 
 This wiki documents my work with artificial intelligence. The structure, content, and main concepts were developed independently, with assistance from ChatGPT as a research and learning tool. [ZiptieAI.com](https://ziptieai.com/). [About the author](https://github.com/terrytaylorbonn/auxdrone/wiki/About-the-author).
 
